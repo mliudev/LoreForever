@@ -1,0 +1,93 @@
+{
+ "key": "quest:8371",
+ "type": "quest",
+ "name": "Concerted Efforts",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8371
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An Alliance Brigadier General asks you to bring marks from every active battleground. The request reflects how victories and losses on one front can affect another.",
+ "sections": [
+  {
+   "title": "Across the Fronts",
+   "body": "The Alliance Brigadier General needs seasoned veterans who understand how its battles are connected. You are asked to bring three Marks of Honor from each active battleground: Alterac Valley, Arathi Basin, Warsong Gulch, and Darkspear Islands. A victory can deny the Horde resources for another fight, while a loss can give the enemy an advantage elsewhere.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these marks?",
+   "aliases": [
+    "who wants the marks",
+    "brigadier general task"
+   ],
+   "answer": "An Alliance Brigadier General outside the battlegrounds asks you to bring the marks."
+  },
+  {
+   "q": "Which battlegrounds count?",
+   "aliases": [
+    "where do I get marks",
+    "which battleground marks"
+   ],
+   "answer": "The marks come from Alterac Valley, Arathi Basin, Warsong Gulch, and Darkspear Islands."
+  },
+  {
+   "q": "How many marks are needed?",
+   "aliases": [
+    "how many marks",
+    "marks needed"
+   ],
+   "answer": "You are asked for three Marks of Honor from each of the four battlegrounds."
+  },
+  {
+   "q": "Why does the Alliance want marks from every front?",
+   "aliases": [
+    "why all battlegrounds",
+    "what's the point"
+   ],
+   "answer": "The Alliance sees its battles as connected: victory can deny the Horde resources elsewhere, while defeat can give the Horde an advantage."
+  },
+  {
+   "q": "Where do I bring the marks?",
+   "aliases": [
+    "where to take marks",
+    "who do I give them to"
+   ],
+   "answer": "Bring them to an Alliance Brigadier General outside the battlegrounds."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As an Alliance combatant, you are asked to serve against the Horde across all active battlegrounds."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "alterac valley",
+  "arathi basin",
+  "battlegrounds",
+  "brigadier general",
+  "concerted efforts",
+  "darkspear islands",
+  "marks of honor",
+  "warsong gulch"
+ ],
+ "related": [
+  "zone:alteracvalley",
+  "zone:arathibasin",
+  "zone:warsonggulch",
+  "zone:darkspearislands",
+  "topic:alliance",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Concerted Efforts"
+ ]
+}

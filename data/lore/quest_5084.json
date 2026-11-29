@@ -1,0 +1,89 @@
+{
+ "key": "quest:5084",
+ "type": "quest",
+ "name": "Falling to Corruption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5084
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A flask's greenish liquid recalls Felwood sludge, while Winterfall Runners have been seen entering Timbermaw. You are asked to search the Deadwood camp for evidence of dealings between the two tribes.",
+ "sections": [
+  {
+   "title": "A Clue in Felwood",
+   "body": "A flask and sightings of Winterfall Runners point toward Felwood. You are asked to search the Deadwood furbolg camp in northern Felwood for a clue about possible dealings between the tribes.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I looking for?",
+   "aliases": [
+    "what clue",
+    "find a clue",
+    "falling to corruption objective"
+   ],
+   "answer": "You are looking for a clue at the Deadwood furbolg camp in northern Felwood."
+  },
+  {
+   "q": "Why search the Deadwood camp?",
+   "aliases": [
+    "why deadwood",
+    "deadwood clue",
+    "what is at the camp"
+   ],
+   "answer": "The search may reveal evidence of dealings between the Deadwood and Winterfall tribes."
+  },
+  {
+   "q": "Who are the Deadwood?",
+   "aliases": [
+    "deadwood furbolg",
+    "deadwood tribe"
+   ],
+   "answer": "The Deadwood are a large furbolg tribe in Felwood, past Timbermaw Hold. They have been corrupted and driven mad by fel."
+  },
+  {
+   "q": "Why is the flask connected to Felwood?",
+   "aliases": [
+    "green liquid flask",
+    "what does the liquid remind him of"
+   ],
+   "answer": "The liquid is greenish and reminds the speaker of sludge seen while traveling through Felwood."
+  },
+  {
+   "q": "Where have Winterfall Runners been seen?",
+   "aliases": [
+    "winterfall runners timbermaw",
+    "where did the runners go"
+   ],
+   "answer": "Winterfall Runners have been seen passing into Timbermaw."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deadwood",
+  "falling to corruption",
+  "fel",
+  "felwood",
+  "flask",
+  "furbolg",
+  "green liquid",
+  "timbermaw hold",
+  "winterfall",
+  "winterfall runners"
+ ],
+ "related": [
+  "zone:felwood",
+  "subzone:timbermaw-hold",
+  "topic:furbolg",
+  "quest:5087"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Falling to Corruption"
+ ]
+}

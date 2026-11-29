@@ -74,11 +74,11 @@ P.transport["subzone:bear-s-head"] = {
   },
 }
 P.transport["subzone:beezil-s-wreck"] = {
-  hash = "613ef9",
-  fullHash = "613ef9",
-  text = "Beezil's Wreck. East of Tabetha's Farm, Beezil's Wreck draws scavengers to its broken zeppelin and scattered cargo. East of Tabetha's Farm, the goblin zeppelin lies split apart in the muck. It carried cargo south across Kalimdor before plunging into the swamp. Captain Beezil is gone from the marsh. Crates and ticking machinery lie among the reeds, rotting in the brine. Beasts prowl around the crash site, but scavengers still brave them for the cargo that survived. The zeppelin carried volatile goods, including Seaforium boosters and heavy crates. They risk their lives to salvage what remains before marsh water corrodes it.",
+  hash = "32bdf9",
+  fullHash = "32bdf9",
+  text = "Beezil's Wreck. East of Tabetha's Farm, Beezil's Wreck draws scavengers to its broken zeppelin and scattered cargo. In the muck of Dustwallow Marsh lies a goblin zeppelin, split apart. It carried cargo south across Kalimdor before plunging into the swamp. Captain Beezil is gone from the marsh. Crates and ticking machinery lie among the reeds, rotting in the brine. Beasts prowl around the crash site, but scavengers still brave them for the cargo that survived. The zeppelin carried volatile goods, including Seaforium boosters and heavy crates. They risk their lives to salvage what remains before marsh water corrodes it.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_beezil-s-wreck-7b58a891ba383d60c92f/1-0000.mp3", duration = 40.5420408, start = 0},
+    {file = "Audio/Transport/full_subzone_beezil-s-wreck-22dfb05eb87f6b3b8d0a/1-0000.mp3", duration = 41.7697959, start = 0},
   },
 }
 P.transport["subzone:bitter-reaches"] = {
@@ -90,11 +90,11 @@ P.transport["subzone:bitter-reaches"] = {
   },
 }
 P.transport["subzone:black-channel-marsh"] = {
-  hash = "75bfbd",
-  fullHash = "75bfbd",
-  text = "Black Channel Marsh. Raptors prowl Black Channel Marsh beside the road to Menethil Harbor. In the southwestern Wetlands, travelers and couriers face danger along the coast. Black Channel Marsh covers the low ground southwest of the main road to Menethil Harbor. Caravan drivers and couriers know to beware. The raised road may look safe, yet territorial raptors lurk among the still channels and thick reeds. Hungry beasts often stray onto the road and ambush recruits or weary travelers who wander even a little from the path.",
+  hash = "5ec52c",
+  fullHash = "5ec52c",
+  text = "Black Channel Marsh. Raptors prowl Black Channel Marsh beside the road to Menethil Harbor. In the southwestern Wetlands, travelers and couriers face danger along the coast. Southwest of the main road to Menethil Harbor, the low ground is anything but safe. Caravan drivers and couriers know to beware. The raised road may look safe, yet territorial raptors lurk among the still channels and thick reeds. Hungry beasts often stray onto the road and ambush recruits or weary travelers who wander even a little from the path.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_black-channel-marsh-9811459b1f7794a59142/1-0000.mp3", duration = 34.0636735, start = 0},
+    {file = "Audio/Transport/full_subzone_black-channel-marsh-57260c7c647a57c0daee/1-0000.mp3", duration = 33.7763265, start = 0},
   },
 }
 P.transport["subzone:blackchar-cave"] = {
@@ -122,11 +122,11 @@ P.transport["subzone:blackrock-mountain"] = {
   },
 }
 P.transport["subzone:blackrock-pass"] = {
-  hash = "139e6d",
-  fullHash = "139e6d",
-  text = "Blackrock Pass. At Blackrock Pass, a heavy iron gate marks the road from Redridge Mountains into the Burning Steppes. The corridor runs north beneath the cliffs, from human heartlands to the war grounds of Dark Iron dwarves and Blackrock orcs. Travelers on foot cross a harsh frontier. Blackrock Pass cuts through the mountains between Redridge Mountains and the Burning Steppes. A heavy iron gate marks the rocky boundary, beyond the forests and lakes of the southern valleys. South of the gate, Lakeshire's beleaguered militia protects pastoral lands. North of it, fire elementals, dragonkin, and hostile orc warbands fill an open wasteland. Few cross on foot unless bound for the shadow of Blackrock Mountain itself.",
+  hash = "50a984",
+  fullHash = "50a984",
+  text = "Blackrock Pass. At Blackrock Pass, a heavy iron gate marks the road from Redridge Mountains into the Burning Steppes. The corridor runs north beneath the cliffs, from human heartlands to the war grounds of Dark Iron dwarves and Blackrock orcs. Travelers on foot cross a harsh frontier. Neither Stormwind nor the Horde fully holds Blackrock Pass, the chokepoint cutting through the mountains. A heavy iron gate marks the rocky boundary, beyond the forests and lakes of the southern valleys. South of the gate, Lakeshire's beleaguered militia protects pastoral lands. North of it, fire elementals, dragonkin, and hostile orc warbands fill an open wasteland. Few cross on foot unless bound for the shadow of Blackrock Mountain itself.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_blackrock-pass-2fdaddd032913c3d9954/1-0000.mp3", duration = 46.7853061, start = 0},
+    {file = "Audio/Transport/full_subzone_blackrock-pass-5234818a193561e83417/1-0000.mp3", duration = 50.0244898, start = 0},
   },
 }
 P.transport["subzone:blackrock-stronghold"] = {
@@ -146,11 +146,11 @@ P.transport["subzone:blackwood-lake"] = {
   },
 }
 P.transport["subzone:bloodfen-burrow"] = {
-  hash = "6983c7",
-  fullHash = "6983c7",
-  text = "Bloodfen Burrow. Bloodfen raptors now crowd the cavern and clearing in southwestern Dustwallow Marsh. They have overrun the ruins of a settlement that once struggled to survive the wetlands. Bloodfen raptors crowd the cave and hollow in southwestern Dustwallow Marsh. The sheltered crevice and rich hunting grounds draw the pack. Outside the entrance, scattered debris and splintered remains mark an unidentified settlement. Travelers also whisper that Cortello, an adventurous buccaneer, left one of his hidden riddle clues somewhere in the den.",
+  hash = "71314f",
+  fullHash = "71314f",
+  text = "Bloodfen Burrow. Bloodfen raptors now crowd the cavern and clearing in southwestern Dustwallow Marsh. They have overrun the ruins of a settlement that once struggled to survive the wetlands. Bloodfen Burrow has become home to a whole raptor pack. The sheltered crevice and rich hunting grounds draw the pack. Outside the entrance, scattered debris and splintered remains mark an unidentified settlement. Travelers also whisper that Cortello, an adventurous buccaneer, left one of his hidden riddle clues somewhere in the den.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_bloodfen-burrow-09d8a29e872d5a1f300c/1-0000.mp3", duration = 32.7314286, start = 0},
+    {file = "Audio/Transport/full_subzone_bloodfen-burrow-69468c98d689a9da15c6/1-0000.mp3", duration = 33.0710204, start = 0},
   },
 }
 P.transport["subzone:bloodvenom-falls"] = {
@@ -162,11 +162,11 @@ P.transport["subzone:bloodvenom-falls"] = {
   },
 }
 P.transport["subzone:bloodvenom-post"] = {
-  hash = "521ee8",
-  fullHash = "521ee8",
-  text = "Bloodvenom Post. At Bloodvenom Post, Horde guards watch Felwood’s high cliffs above Darkshore. Their tauren-style settlement stands amid demonic taint and corrupted wildlife. Bloodvenom Post clings to Felwood’s high cliffs above Darkshore. A narrow trail follows the corrupted southern bank of the Bloodvenom River from the main road. Traditional tauren tents, totems, and watch posts give Horde wanderers a base in the dying forest. Scouts watch demonic forces advancing through the region and study the corruption in the waters. They also track wildlife changed by the Burning Legion’s lingering power. From the cliffs, Bloodvenom Post overlooks Felwood’s tainted wilds and northern Darkshore. Its remote position lets Horde forces watch night elf movements along the western coast. The camp also lies well beyond easy reach of Alliance patrols on the forest’s central road.",
+  hash = "bfa8a3",
+  fullHash = "bfa8a3",
+  text = "Bloodvenom Post. At Bloodvenom Post, Horde guards watch Felwood’s high cliffs above Darkshore. Their tauren-style settlement stands amid demonic taint and corrupted wildlife. Named for the river nearby, Bloodvenom Post holds the western ridges of central Felwood. A narrow trail follows the corrupted southern bank of the Bloodvenom River from the main road. Traditional tauren tents, totems, and watch posts give Horde wanderers a base in the dying forest. Scouts watch demonic forces advancing through the region and study the corruption in the waters. They also track wildlife changed by the Burning Legion’s lingering power. From the cliffs, Bloodvenom Post overlooks Felwood’s tainted wilds and northern Darkshore. Its remote position lets Horde forces watch night elf movements along the western coast. The camp also lies well beyond easy reach of Alliance patrols on the forest’s central road.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_bloodvenom-post-688c527e4a0953c98eee/1-0000.mp3", duration = 56.7379592, start = 0},
+    {file = "Audio/Transport/full_subzone_bloodvenom-post-3731e2a3fac09a4d3220/1-0000.mp3", duration = 60.5779592, start = 0},
   },
 }
 P.transport["subzone:bloodvenom-river"] = {
@@ -222,15 +222,15 @@ P.transport["subzone:boulder-gor"] = {
   fullHash = "fb4313",
   text = "Boulder'gor. Boulder'gor commands western Arathi, north of Stromgarde, where Boulderfist ogres and Witherbark trolls share an encampment. North of Stromgarde Keep’s crumbling ramparts, Boulder'gor rises above the central roads of Arathi. The Boulderfist Outpost mound stands among its shadows, a stronghold of ogre power across the highlands. Boulderfist ogres share fires and fortifications with Witherbark forest trolls. Their shadowy spellcasters add dark magic to the clan’s brute force, and together they endanger travelers on the roads. From Boulder'gor’s slopes, you can look across the open highlands of western Arathi. The hill lies between Stromgarde’s Syndicate-infiltrated ruins and the plains’ wild elemental sites. Heavily guarded and hostile, Boulder'gor remains a tribal stronghold against Alliance and Horde wanderers.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_boulder-gor-e668aff92ea850c65e98/1-0000.mp3", duration = 56.5289796, start = 0},
+    {file = "Audio/Transport/full_subzone_boulder-gor-bfd692ad0b22818ce6af/1-0000.mp3", duration = 55.2489796, start = 0},
   },
 }
 P.transport["subzone:boulderfist-hall"] = {
-  hash = "640b55",
-  fullHash = "640b55",
-  text = "Boulderfist Hall. Boulderfist ogres hold the southern hills of the Arathi Highlands, north of Thandol Span. Under Kor'gresh Coldrage, they threaten the nearby roads and valleys. Boulderfist Hall shelters the Boulderfist clan in the southern bluffs of the Arathi Highlands. Its earthen walls and deep caverns house ogre brutes and magi, near Witherbark Village and the bridge at Thandol Span. Kor'gresh Coldrage leads the clan from deep within the mound, with enforcers such as Phalanax at his side. The ogres hold the surrounding roads by force, making travel between Arathi and the Wetlands dangerous for travelers and supply caravans.",
+  hash = "22c0ff",
+  fullHash = "22c0ff",
+  text = "Boulderfist Hall. Boulderfist ogres hold the southern hills of the Arathi Highlands, north of Thandol Span. Under Kor'gresh Coldrage, they threaten the nearby roads and valleys. Boulderfist Hall is a fortified mound, and the clan makes its base there. Its earthen walls and deep caverns house ogre brutes and magi, near Witherbark Village and the bridge at Thandol Span. Kor'gresh Coldrage leads the clan from deep within the mound, with enforcers such as Phalanax at his side. The ogres hold the surrounding roads by force, making travel between Arathi and the Wetlands dangerous for travelers and supply caravans.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_boulderfist-hall-4f284a5693d1675323ee/1-0000.mp3", duration = 39.9412245, start = 0},
+    {file = "Audio/Transport/full_subzone_boulderfist-hall-9db9935b342f1c28b452/1-0000.mp3", duration = 40.9338776, start = 0},
   },
 }
 P.transport["subzone:boulderfist-outpost"] = {
@@ -318,15 +318,15 @@ P.transport["subzone:camp-mojache"] = {
   fullHash = "44db93",
   text = "Camp Mojache. At Camp Mojache, the Horde holds a foothold in eastern Feralas beside the stream that feeds Wildwind Lake. The tauren outpost offers provisions and flight connections amid dangerous wildlife and ancient ruins. In eastern Feralas, Camp Mojache gives Horde travelers shelter beside the stream that feeds Wildwind Lake. Deep forest surrounds the camp, with savage wildlife, Gordunni ogres, and Woodpaw gnolls nearby. Lodging, trade supplies, and a wind rider roost support travelers crossing the region. Tauren hunters and braves watch for attacks from the wilderness. Holding Mojache extends the Horde's reach across Feralas, where Night Elves hold the coast and dark forces lurk within Dire Maul.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_camp-mojache-7f4a01875b397d21e7d6/1-0000.mp3", duration = 46.315102, start = 0},
+    {file = "Audio/Transport/full_subzone_camp-mojache-e2a16f2870e07510eb90/1-0000.mp3", duration = 48.4571429, start = 0},
   },
 }
 P.transport["subzone:camp-wurg"] = {
-  hash = "6b9073",
-  fullHash = "6b9073",
-  text = "Camp Wurg. Dustbelcher ogres hold Camp Wurg among the Badlands crags. Their camps reach across much of the harsh region. Dustbelcher ogres guard Camp Wurg among the Badlands crags. It is one of their four main camps, with Camp Cagg, Camp Boff, and Camp Kosh. The ogres scavenge across the desert wastes and defend their rugged territory fiercely. Brutes and enforcers gather around crude fires and rough hides. Boss Tho'grun, their chieftain, has no permanent seat at Wurg. He roams the Badlands trails and watches over all four camps.",
+  hash = "8a49e6",
+  fullHash = "8a49e6",
+  text = "Camp Wurg. Dustbelcher ogres hold Camp Wurg among the Badlands crags. Their camps reach across much of the harsh region. The crags of the Badlands shelter Camp Wurg, a rough stronghold of the Dustbelcher ogres. It is one of their four main camps, with Camp Cagg, Camp Boff, and Camp Kosh. The ogres scavenge across the desert wastes and defend their rugged territory fiercely. Brutes and enforcers gather around crude fires and rough hides. Boss Tho'grun, their chieftain, has no permanent seat at Wurg. He roams the Badlands trails and watches over all four camps.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_camp-wurg-b96bd8cf55857ac4b23f/1-0000.mp3", duration = 31.2163265, start = 0},
+    {file = "Audio/Transport/full_subzone_camp-wurg-d502791c0e99f991a2e4/1-0000.mp3", duration = 38.1387755, start = 0},
   },
 }
 P.transport["subzone:cape-of-stranglethorn"] = {
@@ -418,11 +418,11 @@ P.transport["subzone:circle-of-inner-binding"] = {
   },
 }
 P.transport["subzone:circle-of-west-binding"] = {
-  hash = "c4b493",
-  fullHash = "c4b493",
-  text = "Circle of West Binding. Near Thoradin's Wall, Burning Exiles overrun the Circle of West Binding and guard its stone. The ancient ritual site is one of several scattered across the Arathi Highlands. Near Thoradin's Wall, the Stone of West Binding stands at the Circle of West Binding. The site belongs to a wider network of ancient ritual places scattered across the Arathi Highlands. Burning Exiles overrun the grounds and guard the stone. Their fiery presence makes an approach perilous for travelers crossing the western plains.",
+  hash = "8d918a",
+  fullHash = "8d918a",
+  text = "Circle of West Binding. Near Thoradin's Wall, Burning Exiles overrun the Circle of West Binding and guard its stone. The ancient ritual site is one of several scattered across the Arathi Highlands. The Stone of West Binding stands in the circle, an ancient magical focus. The site belongs to a wider network of ancient ritual places scattered across the Arathi Highlands. Burning Exiles overrun the grounds and guard the stone. Their fiery presence makes an approach perilous for travelers crossing the western plains.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_circle-of-west-binding-c10d048f45eded8e983a/1-0000.mp3", duration = 31.764898, start = 0},
+    {file = "Audio/Transport/full_subzone_circle-of-west-binding-f369d91a62ccbaeadb69/1-0000.mp3", duration = 34.2204082, start = 0},
   },
 }
 P.transport["subzone:clockwerk-run"] = {
@@ -490,11 +490,11 @@ P.transport["subzone:crystal-shore"] = {
   },
 }
 P.transport["subzone:crystal-vale"] = {
-  hash = "fcca75",
-  fullHash = "fcca75",
-  text = "Crystal Vale. In northwestern Silithus, Crystal Vale gathers stone, wind, and ancient power. Jagged spires rise above rocky flats where earth and air elementals roam among rich ore veins. Potent summoning magic here is tied to the ancient elemental lords. Crystal Vale cuts a rocky basin into southern Silithus. Steep cliffs frame shimmering mineral formations, earthen elementals, and roaring whirlwinds of living air. Rich thorium draws a few prospectors, though the valley remains dangerous. Hostile elementals guard ground shaped by the primal conflicts of ancient Azeroth.",
+  hash = "42d864",
+  fullHash = "42d864",
+  text = "Crystal Vale. In northwestern Silithus, Crystal Vale gathers stone, wind, and ancient power. Jagged spires rise above rocky flats where earth and air elementals roam among rich ore veins. Potent summoning magic here is tied to the ancient elemental lords. Crystal Vale lies in a rocky basin, apart from the barren desert sands of southern Silithus. Steep cliffs frame shimmering mineral formations, earthen elementals, and roaring whirlwinds of living air. Rich thorium draws a few prospectors, though the valley remains dangerous. Hostile elementals guard ground shaped by the primal conflicts of ancient Azeroth.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_crystal-vale-1552bb9664d0cc4243e0/1-0000.mp3", duration = 44.8, start = 0},
+    {file = "Audio/Transport/full_subzone_crystal-vale-4ee161d850ea045a0431/1-0000.mp3", duration = 49.2669388, start = 0},
   },
 }
 P.transport["subzone:crystalvein-mine"] = {
@@ -506,11 +506,11 @@ P.transport["subzone:crystalvein-mine"] = {
   },
 }
 P.transport["subzone:dabyrie-s-farmstead"] = {
-  hash = "6efa03",
-  fullHash = "6efa03",
-  text = "Dabyrie's Farmstead. In northern Arathi, the Dabyries keep their farm against the dangers around them. Kenata Dabyrie holds fast with her sons, loyal to Stromgarde and the Alliance in a realm broken by the Third War. Kenata Dabyrie and her sons hold their farm against the dangers around them. Fardel and Marcel work the fields while a local family militia guards the grounds. Few human homesteads still endure in the broken kingdom of Stromgarde. Aggressive wildlife and bandits threaten the farm, and the Forsaken press from the north. The Dabyries keep their home in a land where few human settlements remain.",
+  hash = "9ca0ab",
+  fullHash = "9ca0ab",
+  text = "Dabyrie's Farmstead. In northern Arathi, the Dabyries keep their farm against the dangers around them. Kenata Dabyrie holds fast with her sons, loyal to Stromgarde and the Alliance in a realm broken by the Third War. Kenata Dabyrie does not keep the land alone. Fardel and Marcel work the fields while a local family militia guards the grounds. Few human homesteads still endure in the broken kingdom of Stromgarde. Aggressive wildlife and bandits threaten the farm, and the Forsaken press from the north. The Dabyries keep their home in a land where few human settlements remain.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_dabyrie-s-farmstead-f28515da636f629f6457/1-0000.mp3", duration = 40.4114286, start = 0},
+    {file = "Audio/Transport/full_subzone_dabyrie-s-farmstead-8ccacdf285bbe86d2434/1-0000.mp3", duration = 38.7918367, start = 0},
   },
 }
 P.transport["subzone:dalaran"] = {
@@ -546,11 +546,11 @@ P.transport["subzone:dark-portal"] = {
   },
 }
 P.transport["subzone:darkmist-cavern"] = {
-  hash = "21a43e",
-  fullHash = "21a43e",
-  text = "Darkmist Cavern. Darkmist spiders swarm the old mine in northwestern Dustwallow Marsh. Ruined shacks stand by its entrance, and locals still dispute whether cave or brood bore the name first. Rotting shacks stand outside Darkmist Cavern in northwestern Dustwallow Marsh. Thick webs choke the tunnels. People once came here for the mine, but no human presence remains. Now Darkmist spiders fill its passages. Their size and venom make them deadly to unwary wanderers.\n\nMarsh dwellers still dispute how the cavern got its name. Some say it was named for the brood nesting inside. Others say the spiders took their name from the misty cave. Even this web choked cavern draws scavengers. The hermit ‘Swamp Eye’ Jarl sends travelers deep into its webs to gather the eyes of monstrous spiders. He claims they make fine broth. Most sensible travelers keep clear of the web strewn entrance.",
+  hash = "408887",
+  fullHash = "408887",
+  text = "Darkmist Cavern. Darkmist spiders swarm the old mine in northwestern Dustwallow Marsh. Ruined shacks stand by its entrance, and locals still dispute whether cave or brood bore the name first. Whoever once lived outside Darkmist Cavern left nothing behind but rotting shacks. Thick webs choke the tunnels. People once came here for the mine, but no human presence remains. Now Darkmist spiders fill its passages. Their size and venom make them deadly to unwary wanderers.\n\nMarsh dwellers still dispute how the cavern got its name. Some say it was named for the brood nesting inside. Others say the spiders took their name from the misty cave. Even this web choked cavern draws scavengers. The hermit ‘Swamp Eye’ Jarl sends travelers deep into its webs to gather the eyes of monstrous spiders. He claims they make fine broth. Most sensible travelers keep clear of the web strewn entrance.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_darkmist-cavern-9f54747453c2f5e3a1fe/1-0000.mp3", duration = 50.2857143, start = 0},
+    {file = "Audio/Transport/full_subzone_darkmist-cavern-abc242b22c59b8c41546/1-0000.mp3", duration = 59.6636735, start = 0},
   },
 }
 P.transport["subzone:darkwhisper-gorge"] = {
@@ -642,11 +642,11 @@ P.transport["subzone:direforge-hill"] = {
   },
 }
 P.transport["subzone:dragonmaw-gates"] = {
-  hash = "827e84",
-  fullHash = "827e84",
-  text = "Dragonmaw Gates. At the Dragonmaw Gates, heavy fortifications bar the road climbing from the eastern Wetlands. They guard the ascent to Grim Batol, a mountain fortress among cursed dwarven ruins. The Dragonmaw Gates seal the winding road through rugged peaks in the eastern Wetlands. The Dragonmaw orcs held Grim Batol during the Second War, and the gates bear their name. The road remains fortified, but the climb is still dangerous. Powerful drakes haunt the pass, and grim reminders of the clan’s dark history linger in the mountains. The Dragonmaw orcs were broken and scattered after the Demon Soul was destroyed. Yet the mountain path remains dangerous. Powerful red dragons have been seen watching the winding slopes and perches around the gates. Monstrous drakes and Dragonmaw remnants still lurk in the nearby hills, while the gates bar travelers bold enough to venture into the heights.",
+  hash = "aee6c2",
+  fullHash = "aee6c2",
+  text = "Dragonmaw Gates. At the Dragonmaw Gates, heavy fortifications bar the road climbing from the eastern Wetlands. They guard the ascent to Grim Batol, a mountain fortress among cursed dwarven ruins. You climb a winding road through rugged peaks, and the gates stand across it. The Dragonmaw orcs held Grim Batol during the Second War, and the gates bear their name. The road remains fortified, but the climb is still dangerous. Powerful drakes haunt the pass, and grim reminders of the clan’s dark history linger in the mountains. The Dragonmaw orcs were broken and scattered after the Demon Soul was destroyed. Yet the mountain path remains dangerous. Powerful red dragons have been seen watching the winding slopes and perches around the gates. Monstrous drakes and Dragonmaw remnants still lurk in the nearby hills, while the gates bar travelers bold enough to venture into the heights.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_dragonmaw-gates-8df32987bc75844ac933/1-0000.mp3", duration = 63.6604082, start = 0},
+    {file = "Audio/Transport/full_subzone_dragonmaw-gates-1662bda34432a5476f87/1-0000.mp3", duration = 58.9583673, start = 0},
   },
 }
 P.transport["subzone:dragonmurk"] = {
@@ -698,11 +698,11 @@ P.transport["subzone:drowned-reef"] = {
   },
 }
 P.transport["subzone:drowned-sacellum"] = {
-  hash = "83d2a7",
-  fullHash = "83d2a7",
-  text = "Drowned Sacellum. At Blackfathom Deeps' entrance, the Drowned Sacellum lies beneath the coast. Murlocs and makrura now haunt its broken stones amid brackish pools and cavern roots. You pass Blackfathom Deeps' threshold into the Drowned Sacellum. Once a quiet place of worship to Elune, the chapel has long lain collapsed beneath Ashenvale's coast. Brackish pools cover its ancient marble flagstones. Starfish cling beneath great roots in the cavern ceiling, while dark wisps flicker through the gloom. Follow the broken stone path with care, and it leads deeper into the temple complex toward the Pool of Ask'ar. Night elf caretakers left the Drowned Sacellum long ago. Now shoreline scavengers hold the ruins. Aggressive murlocs and heavily armored makrura share the murky waters, attacking anyone who disturbs their nesting grounds. Darker cultic threats lie deeper in the temple. These predators guard the first stretch of the underground ruins.",
+  hash = "5120fd",
+  fullHash = "5120fd",
+  text = "Drowned Sacellum. At Blackfathom Deeps' entrance, the Drowned Sacellum lies beneath the coast. Murlocs and makrura now haunt its broken stones amid brackish pools and cavern roots. Past the threshold of Blackfathom Deeps, you come upon a flooded chapel. Once a quiet place of worship to Elune, the chapel has long lain collapsed beneath Ashenvale's coast. Brackish pools cover its ancient marble flagstones. Starfish cling beneath great roots in the cavern ceiling, while dark wisps flicker through the gloom. Follow the broken stone path with care, and it leads deeper into the temple complex toward the Pool of Ask'ar. Night elf caretakers left the Drowned Sacellum long ago. Now shoreline scavengers hold the ruins. Aggressive murlocs and heavily armored makrura share the murky waters, attacking anyone who disturbs their nesting grounds. Darker cultic threats lie deeper in the temple. These predators guard the first stretch of the underground ruins.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_drowned-sacellum-45ff49ab60e252931463/1-0000.mp3", duration = 59.7420408, start = 0},
+    {file = "Audio/Transport/full_subzone_drowned-sacellum-aa14b1576db9e7d470bd/1-0000.mp3", duration = 61.7273469, start = 0},
   },
 }
 P.transport["subzone:drywhisker-gorge"] = {
@@ -722,11 +722,11 @@ P.transport["subzone:dun-mandarr"] = {
   },
 }
 P.transport["subzone:dunemaul-compound"] = {
-  hash = "3776d0",
-  fullHash = "3776d0",
-  text = "Dunemaul Compound. At the western edge of Tanaris, Dunemaul ogres gather around their central settlement. The clan’s mound and cave network lie among rocky ridges. In western Tanaris, Dunemaul ogres guard their stronghold from travelers crossing the dunes. The harsh arid climate has taught the clan to survive through brute force and opportunism. Their settlement gathers around an ogre mound and a network of caves. Warriors and enforcers patrol beside twisted spellcasters who wield dark warlock and mage magic. The ogres violently reject uninvited guests.",
+  hash = "ca602e",
+  fullHash = "ca602e",
+  text = "Dunemaul Compound. At the western edge of Tanaris, Dunemaul ogres gather around their central settlement. The clan’s mound and cave network lie among rocky ridges. Few travelers crossing the dunes of western Tanaris come near the Dunemaul stronghold unchallenged. The harsh arid climate has taught the clan to survive through brute force and opportunism. Their settlement gathers around an ogre mound and a network of caves. Warriors and enforcers patrol beside twisted spellcasters who wield dark warlock and mage magic. The ogres violently reject uninvited guests.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_dunemaul-compound-b2c2174be5ff9988b866/1-0000.mp3", duration = 34.6906122, start = 0},
+    {file = "Audio/Transport/full_subzone_dunemaul-compound-5e9b271a06ea43afc8ce/1-0000.mp3", duration = 37.0938776, start = 0},
   },
 }
 P.transport["subzone:dustbowl"] = {
@@ -754,11 +754,11 @@ P.transport["subzone:dustwallow-bay"] = {
   },
 }
 P.transport["subzone:eastern-strand"] = {
-  hash = "e09e36",
-  fullHash = "e09e36",
-  text = "Eastern Strand. Daggerspine naga hold the Eastern Strand along Hillsbrad's southeastern coast. Its beaches and shallows reach toward the Arathi Highlands border. Daggerspine naga dominate the Eastern Strand on Hillsbrad's southeastern edge. Across the bay lies the Western Strand. Southshore and Tarren Mill clash over the region's human farms, while the naga dominate these sandy flats and tidelines. They come from the Great Sea, crossing the sandbars and settling among rocky outcrops. From there, they watch the mainland.",
+  hash = "07c2df",
+  fullHash = "07c2df",
+  text = "Eastern Strand. Daggerspine naga hold the Eastern Strand along Hillsbrad's southeastern coast. Its beaches and shallows reach toward the Arathi Highlands border. The Eastern Strand sits at the edge of Hillsbrad, on a bay that the naga have made their own. Across the bay lies the Western Strand. Southshore and Tarren Mill clash over the region's human farms, while the naga dominate these sandy flats and tidelines. They come from the Great Sea, crossing the sandbars and settling among rocky outcrops. From there, they watch the mainland.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_eastern-strand-88a1254cbde4f63c6fe1/1-0000.mp3", duration = 30.5371429, start = 0},
+    {file = "Audio/Transport/full_subzone_eastern-strand-f177f0f82442ce47c793/1-0000.mp3", duration = 34.5861224, start = 0},
   },
 }
 P.transport["subzone:eastmoon-ruins"] = {
@@ -794,11 +794,11 @@ P.transport["subzone:eldreth-row"] = {
   },
 }
 P.transport["subzone:emerald-sanctuary"] = {
-  hash = "286e4f",
-  fullHash = "286e4f",
-  text = "Emerald Sanctuary. At Felwood’s southern entrance, druids gather at Emerald Sanctuary to study the demonic taint and heal the woods. At Felwood’s southern edge, Emerald Sanctuary is the Cenarion Circle’s base in the blighted woods. Night elven and tauren druids work side by side here, setting aside the factional conflicts spreading across Kalimdor to restore the land. Researchers track corrupted flora and study Jaedenar, seeking a way to cleanse the poisoned soil.",
+  hash = "dc8fa7",
+  fullHash = "dc8fa7",
+  text = "Emerald Sanctuary. At Felwood’s southern entrance, druids gather at Emerald Sanctuary to study the demonic taint and heal the woods. The Cenarion Circle established Emerald Sanctuary as a camp in the blighted woods. Night elven and tauren druids work side by side here, setting aside the factional conflicts spreading across Kalimdor to restore the land. Researchers track corrupted flora and study Jaedenar, seeking a way to cleanse the poisoned soil.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_emerald-sanctuary-5007f2966f47599812a1/1-0000.mp3", duration = 31.1379592, start = 0},
+    {file = "Audio/Transport/full_subzone_emerald-sanctuary-b474006996247f3e8276/1-0000.mp3", duration = 32.7053061, start = 0},
   },
 }
 P.transport["subzone:ethel-rethor"] = {
@@ -842,11 +842,11 @@ P.transport["subzone:feathermoon-stronghold-classic"] = {
   },
 }
 P.transport["subzone:felpaw-village"] = {
-  hash = "7f783a",
-  fullHash = "7f783a",
-  text = "Felpaw Village. At Felpaw Village, corrupted furbolgs guard Felwood’s northern path to Timbermaw Hold. Demonic blight has turned the settlement against all outsiders. Corrupted Deadwood furbolgs hold Felwood’s northern edge at Felpaw Village. Once gentle wardens of the forest, they fell to the demonic blight unleashed during the Third War and became feral. Crude huts and ritual totems fill their blighted enclave. Near the tunnel entrance to Timbermaw Hold, hostile warriors attack anyone who comes close. At Felwood’s northern mouth, Timbermaw guards watch over the few uncorrupted furbolgs left in the region. They mourn their fallen cousins, yet keep their guard. The Deadwood threaten the passage to Timbermaw Hold and could carry corruption through its gates into Moonglade and Winterspring. So the guards call on travelers to thin their ranks and seize their ritual fetishes.",
+  hash = "5897ab",
+  fullHash = "5897ab",
+  text = "Felpaw Village. At Felpaw Village, corrupted furbolgs guard Felwood’s northern path to Timbermaw Hold. Demonic blight has turned the settlement against all outsiders. The Deadwood furbolgs of Felpaw Village are not what they once were. Once gentle wardens of the forest, they fell to the demonic blight unleashed during the Third War and became feral. Crude huts and ritual totems fill their blighted enclave. Near the tunnel entrance to Timbermaw Hold, hostile warriors attack anyone who comes close. At Felwood’s northern mouth, Timbermaw guards watch over the few uncorrupted furbolgs left in the region. They mourn their fallen cousins, yet keep their guard. The Deadwood threaten the passage to Timbermaw Hold and could carry corruption through its gates into Moonglade and Winterspring. So the guards call on travelers to thin their ranks and seize their ritual fetishes.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_felpaw-village-71edda68e185f70f6c58/1-0000.mp3", duration = 56.3983673, start = 0},
+    {file = "Audio/Transport/full_subzone_felpaw-village-1e4bcd033581f75be811/1-0000.mp3", duration = 55.1706122, start = 0},
   },
 }
 P.transport["subzone:felstone-field"] = {
@@ -866,11 +866,11 @@ P.transport["subzone:feral-scar-vale"] = {
   },
 }
 P.transport["subzone:fire-plume-ridge"] = {
-  hash = "c34ffd",
-  fullHash = "c34ffd",
-  text = "Fire Plume Ridge. Fire Plume Ridge burns at Un'Goro Crater's heart. Its magma warms the basin and feeds the geysers and steam pools. Fire elementals roam its slopes. Lava runs down Fire Plume Ridge into Un'Goro Crater's jungle basin. Beneath the rock, magma channels spread under the soil and feed the geysers and hot springs. The heat is fierce, so travelers climbing the ridge need water and shade. Fire elementals roam the glowing lava flows, drawn by the deep heat below the ridge. Blazerunner dwells in a cavern near the summit and rules Un'Goro's elementals. Those who climb toward the peak face scorching heat and spirits defending their fiery home.",
+  hash = "427e06",
+  fullHash = "427e06",
+  text = "Fire Plume Ridge. Fire Plume Ridge burns at Un'Goro Crater's heart. Its magma warms the basin and feeds the geysers and steam pools. Fire elementals roam its slopes. Fire Plume Ridge is a volcano whose lava spills down into the jungle below. Beneath the rock, magma channels spread under the soil and feed the geysers and hot springs. The heat is fierce, so travelers climbing the ridge need water and shade. Fire elementals roam the glowing lava flows, drawn by the deep heat below the ridge. Blazerunner dwells in a cavern near the summit and rules Un'Goro's elementals. Those who climb toward the peak face scorching heat and spirits defending their fiery home.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_fire-plume-ridge-b70a24a5cd28e32a7c90/1-0000.mp3", duration = 49.3714286, start = 0},
+    {file = "Audio/Transport/full_subzone_fire-plume-ridge-7f58c0ea0e2bfc58619b/1-0000.mp3", duration = 54.6742857, start = 0},
   },
 }
 P.transport["subzone:firewatch-ridge"] = {
@@ -954,19 +954,19 @@ P.transport["subzone:frostsaber-rock"] = {
   },
 }
 P.transport["subzone:frostwhisper-gorge"] = {
-  hash = "2950e9",
-  fullHash = "2950e9",
-  text = "Frostwhisper Gorge. In southern Winterspring, Frostwhisper Gorge runs just north of Darkwhisper Gorge. Ancient night elven ruins lie across its icy floor and cliffs, now held by Frostmaul giants. A lone dwarf camp overlooks the ocean from the eastern rim. Frostwhisper Gorge cuts through Winterspring's southern mountains, just north of Darkwhisper Gorge. Snow covers the ravine floor and cliff ridges, where stonework from ancient night elven settlements remains. Frostmaul giants and their preservers claim the gorge now. They fiercely defend its frozen crags, making travel into the ravine perilous. A narrow, quiet track leads to a small outpost atop the gorge's eastern cliffs. Travelers flying by wyvern or gryphon between Azshara, Orgrimmar, and Winterspring may spot it from above. An Ironforge banner marks the solitary dwarven camp at the cliff's edge. Crates of provisions, barrels of ale, a comfortable chair, and a rifle leaning against its rest sit there. The camp overlooks the drop to the Great Sea below.",
+  hash = "e0256f",
+  fullHash = "e0256f",
+  text = "Frostwhisper Gorge. In southern Winterspring, Frostwhisper Gorge runs just north of Darkwhisper Gorge. Ancient night elven ruins lie across its icy floor and cliffs, now held by Frostmaul giants. A lone dwarf camp overlooks the ocean from the eastern rim. Winterspring's southern mountains are cut through by a ravine, Frostwhisper Gorge. Snow covers the ravine floor and cliff ridges, where stonework from ancient night elven settlements remains. Frostmaul giants and their preservers claim the gorge now. They fiercely defend its frozen crags, making travel into the ravine perilous. A narrow, quiet track leads to a small outpost atop the gorge's eastern cliffs. Travelers flying by wyvern or gryphon between Azshara, Orgrimmar, and Winterspring may spot it from above. An Ironforge banner marks the solitary dwarven camp at the cliff's edge. Crates of provisions, barrels of ale, a comfortable chair, and a rifle leaning against its rest sit there. The camp overlooks the drop to the Great Sea below.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_frostwhisper-gorge-18b5de13a4fc0ea407e4/1-0000.mp3", duration = 82.5991837, start = 0},
+    {file = "Audio/Transport/full_subzone_frostwhisper-gorge-f1ba7f21cc90546b78ae/1-0000.mp3", duration = 79.9346939, start = 0},
   },
 }
 P.transport["subzone:fungal-rock"] = {
-  hash = "924dea",
-  fullHash = "924dea",
-  text = "Fungal Rock. At Un'Goro Crater's northeastern cliff, gorillas make their den in Fungal Rock. Ghost Mushrooms grow in its damp passages, among the crater's most dangerous ape dens. A waterfall and pool mark Fungal Rock's entrance on Un'Goro Crater's northeastern edge. Massive gorillas make their den in the damp underground corridors. Un'Goro Stompers and Thunderers move among Ghost Mushrooms there. Deep inside, the silverback U'cha and the albino gorilla Uhk'loc hold their territory. Near the cave mouth, a curious traveler may find A-Me 01, a damaged mechanical ape abandoned by gnome researchers.",
+  hash = "d89523",
+  fullHash = "d89523",
+  text = "Fungal Rock. At Un'Goro Crater's northeastern cliff, gorillas make their den in Fungal Rock. Ghost Mushrooms grow in its damp passages, among the crater's most dangerous ape dens. A waterfall and pool mark Fungal Rock's entrance on Un'Goro Crater's northeastern edge. Massive gorillas make their den in the damp underground corridors. Un'Goro Stompers and Thunderers move among Ghost Mushrooms there. Deep inside, the silverback U'cha and the albino gorilla Uhk'loc hold their territory. Near the cave mouth, a curious traveler may find A-Me 01, a damaged mechanical ape left behind by the dwarf inventor Karna Remtravel.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_fungal-rock-cfa794e104e480f8827a/1-0000.mp3", duration = 40.4636735, start = 0},
+    {file = "Audio/Transport/full_subzone_fungal-rock-58fc74948b7581e97b78/1-0000.mp3", duration = 41.6391837, start = 0},
   },
 }
 P.transport["subzone:fungal-vale"] = {
@@ -994,11 +994,11 @@ P.transport["subzone:gahrron-s-withering"] = {
   },
 }
 P.transport["subzone:gallery-of-treasures"] = {
-  hash = "8b0c06",
-  fullHash = "8b0c06",
-  text = "Gallery of Treasures. In the Scarlet Monastery, the Gallery of Treasures joins the Huntsman's Cloister to the Athenaeum. The Scarlet Crusade guards a corridor of Lordaeron's paintings, relics, and illuminated texts as it wages war against the undead. Deep in the Library wing, the Gallery of Treasures runs from the Huntsman's Cloister kennels to the Athenaeum archives. Paintings and historical artifacts line the corridor. Small chambers hold books salvaged from across fallen Lordaeron.\n\nThe Scarlet Crusade calls these relics humanity's untainted legacy and has sworn to protect that heritage. Its zealots guard the passage against outsiders who enter their sanctuary.",
+  hash = "20a73c",
+  fullHash = "20a73c",
+  text = "Gallery of Treasures. In the Scarlet Monastery, the Gallery of Treasures joins the Huntsman's Cloister to the Athenaeum. The Scarlet Crusade guards a corridor of Lordaeron's paintings, relics, and illuminated texts as it wages war against the undead. The Gallery of Treasures is a decorated passage through the Library wing, just past the kennels. Paintings and historical artifacts line the corridor. Small chambers hold books salvaged from across fallen Lordaeron.\n\nThe Scarlet Crusade calls these relics humanity's untainted legacy and has sworn to protect that heritage. Its zealots guard the passage against outsiders who enter their sanctuary.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_gallery-of-treasures-34517d5207f423155085/1-0000.mp3", duration = 49.1885714, start = 0},
+    {file = "Audio/Transport/full_subzone_gallery-of-treasures-594560d98ca963285b39/1-0000.mp3", duration = 45.2963265, start = 0},
   },
 }
 P.transport["subzone:gaping-chasm"] = {
@@ -1074,19 +1074,19 @@ P.transport["subzone:gordunni-outpost"] = {
   },
 }
 P.transport["subzone:green-belt"] = {
-  hash = "24a6be",
-  fullHash = "24a6be",
-  text = "Green Belt. In eastern Wetlands, Green Belt lies below the ridges of Grim Batol. Bog beasts, crocolisks, and toxic oozes roam the marsh, while Rethiel the Greenwarden keeps watch alone. In eastern Wetlands, Green Belt’s mossy waters make travel hazardous. Massive crocolisks, shifting oozes, and shambling bog beasts roam the fen. Deep within, Rethiel the Greenwarden mans a solitary watch post. The night elf studies the fen’s ecology and keeps its hostile creatures in check. Wreckage from a Dragonmaw clan caravan lies scattered in the muck. It was left after the catastrophic battle at nearby Grim Batol. Crimson whelplings linger around the broken carts and crushed cages, reminders of the clan’s past enslavement of Alexstrasza and her red dragon brood.",
+  hash = "8e6992",
+  fullHash = "8e6992",
+  text = "Green Belt. In eastern Wetlands, Green Belt lies below the ridges of Grim Batol. Bog beasts, crocolisks, and toxic oozes roam the marsh, while Rethiel the Greenwarden keeps watch alone. Mossy waters fill Green Belt's fen, and crossing it is hazardous. Massive crocolisks, shifting oozes, and shambling bog beasts roam the fen. Deep within, Rethiel the Greenwarden mans a solitary watch post. The night elf studies the fen’s ecology and keeps its hostile creatures in check. Wreckage from a Dragonmaw clan caravan lies scattered in the muck. It was left after the catastrophic battle at nearby Grim Batol. Crimson whelplings linger around the broken carts and crushed cages, reminders of the clan’s past enslavement of Alexstrasza and her red dragon brood.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_green-belt-954c62e361405b6b95db/1-0000.mp3", duration = 50.8604082, start = 0},
+    {file = "Audio/Transport/full_subzone_green-belt-ecbcd21c83cdba2efce9/1-0000.mp3", duration = 51.6963265, start = 0},
   },
 }
 P.transport["subzone:grimesilt-dig-site"] = {
-  hash = "605551",
-  fullHash = "605551",
-  text = "Grimesilt Dig Site. Dark Iron sentries patrol the Grimesilt Dig Site in the Searing Gorge. Ironforge's search for relics began here, and its surviving crew struggles to endure in hiding. Dark Iron sentries patrol the Grimesilt Dig Site in the Searing Gorge. Ironforge scholars first sent an expedition beneath the crags to seek relics. The native Dark Iron dwarves drove the excavators out and seized their equipment. Wounded and scattered, the original crew remains trapped in and around the pit.",
+  hash = "f7fd07",
+  fullHash = "f7fd07",
+  text = "Grimesilt Dig Site. Dark Iron sentries patrol the Grimesilt Dig Site in the Searing Gorge. Ironforge's search for relics began here, and its surviving crew struggles to endure in hiding. The Dark Iron clan now holds the pits and guards what tools remain. Ironforge scholars first sent an expedition beneath the crags to seek relics. The native Dark Iron dwarves drove the excavators out and seized their equipment. Wounded and scattered, the original crew remains trapped in and around the pit.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_grimesilt-dig-site-37576cb77f4457f86db0/1-0000.mp3", duration = 47.2555102, start = 0},
+    {file = "Audio/Transport/full_subzone_grimesilt-dig-site-82813e22afc2f3441e35/1-0000.mp3", duration = 35.5787755, start = 0},
   },
 }
 P.transport["subzone:grimtotem-compound"] = {
@@ -1106,11 +1106,11 @@ P.transport["subzone:grom-gol-base-camp"] = {
   },
 }
 P.transport["subzone:growless-cave"] = {
-  hash = "d5803c",
-  fullHash = "d5803c",
-  text = "Growless Cave. Mountain yetis roam Growless Cave in the Alterac Mountains, while its Flame of Uzel keeps Helcular's dark purpose close. Mountain yetis roam Growless Cave in the crags above Alterac's foothills. Travelers avoid its entrance on the treacherous slopes, especially when Skhowl, a notorious yeti, prowls outside. Yet the beasts are not the cave's only danger.\n\nWithin stands the Flame of Uzel, an arcane brazier left by the human mage Helcular. Before his death, Helcular meant to use the pyre in a dark ritual to become a lich. Its foul warmth once drew Frostmaw, a massive predator, from the frozen wastes.",
+  hash = "718405",
+  fullHash = "718405",
+  text = "Growless Cave. Mountain yetis roam Growless Cave in the Alterac Mountains, while its Flame of Uzel keeps Helcular's dark purpose close. Growless Cave opens in the crags above Alterac's foothills, and yetis claim the ground around it. Travelers avoid its entrance on the treacherous slopes, especially when Skhowl, a notorious yeti, prowls outside. Yet the beasts are not the cave's only danger.\n\nWithin stands the Flame of Uzel, an arcane brazier left by the human mage Helcular. Before his death, Helcular meant to use the pyre in a dark ritual to become a lich. Its foul warmth once drew Frostmaw, a massive predator, from the frozen wastes.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_growless-cave-8e028fce0b7c55542ee2/1-0000.mp3", duration = 42.9191837, start = 0},
+    {file = "Audio/Transport/full_subzone_growless-cave-14fdd11e634728c4f8bc/1-0000.mp3", duration = 43.9118367, start = 0},
   },
 }
 P.transport["subzone:gurubashi-arena"] = {
@@ -1130,11 +1130,11 @@ P.transport["subzone:haldarr-encampment"] = {
   },
 }
 P.transport["subzone:hall-of-arms-tyr-s-hand"] = {
-  hash = "d88d0a",
-  fullHash = "d88d0a",
-  text = "Hall of Arms. Scarlet fighters hold the Hall of Arms in Tyr's Hand, deep in the southeastern Plaguelands. This wing of Tyr's Hand Abbey houses the crusade's martial vanguard, across the abbey from its library. Scarlet fighters keep watch in the Hall of Arms, south of Tyr's Hand Abbey's main hall. Their armory and quarters fill this wing, while archives and holy texts are kept opposite. The defenders wear heavy armor and swear to destroy the undead and anyone they judge impure. As horrors surround them in the Plaguelands, they guard the abbey and keep their weapons and shields ready.",
+  hash = "76b4fe",
+  fullHash = "76b4fe",
+  text = "Hall of Arms. Scarlet fighters hold the Hall of Arms in Tyr's Hand, deep in the southeastern Plaguelands. This wing of Tyr's Hand Abbey houses the crusade's martial vanguard, across the abbey from its library. The Scarlet fighters keep watch in the wing south of the abbey's main hall. Their armory and quarters fill this wing, while archives and holy texts are kept opposite. The defenders wear heavy armor and swear to destroy the undead and anyone they judge impure. As horrors surround them in the Plaguelands, they guard the abbey and keep their weapons and shields ready.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_hall-of-arms-tyr-s-hand-df1f2cc312c415ef9c0d/1-0000.mp3", duration = 38.9485714, start = 0},
+    {file = "Audio/Transport/full_subzone_hall-of-arms-tyr-s-hand-93f30673ad1ae58e5526/1-0000.mp3", duration = 38.3477551, start = 0},
   },
 }
 P.transport["subzone:hall-of-champions"] = {
@@ -1282,11 +1282,11 @@ P.transport["subzone:isle-of-dread"] = {
   },
 }
 P.transport["subzone:itharius-s-cave"] = {
-  hash = "a92bc9",
-  fullHash = "a92bc9",
-  text = "Itharius's Cave. Green whelps roam the marsh around Itharius's Cave, where Itharius keeps watch. The cave lies among the far southwestern cliffs of the Swamp of Sorrows. Green whelps wander the mire outside Itharius's Cave in the southwestern Swamp of Sorrows. Itharius lives in the damp cavern, far from civilization. He appears to be a high elf, a people rarely found alone in these southern swamps. He keeps watch over the young dragonkin as they grow, sharing their remote home.",
+  hash = "d52242",
+  fullHash = "d52242",
+  text = "Itharius's Cave. Green whelps roam the marsh around Itharius's Cave, where Itharius keeps watch. The cave lies among the far southwestern cliffs of the Swamp of Sorrows. The green whelps of the mire are unruly young dragons, and they do not roam unwatched. Itharius lives in the damp cavern, far from civilization. He appears to be a high elf, a people rarely found alone in these southern swamps. He keeps watch over the young dragonkin as they grow, sharing their remote home.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_itharius-s-cave-c726295fa6f114f99f75/1-0000.mp3", duration = 33.044898, start = 0},
+    {file = "Audio/Transport/full_subzone_itharius-s-cave-2e56bb116a9dbd2dda5b/1-0000.mp3", duration = 34.3510204, start = 0},
   },
 }
 P.transport["subzone:jadefire-run"] = {
@@ -1430,7 +1430,7 @@ P.transport["subzone:lariss-pavilion"] = {
   fullHash = "262352",
   text = "Lariss Pavilion. At Lariss Pavilion, dryads attack those who draw near. The ancient retreat north of Camp Mojache now shelters an exiled Highborne mage. You stand on the bluffs north of Camp Mojache, where graceful stonework and towering arches overlook Feralas's dense canopy. The kaldorei empire built Lariss Pavilion to serve Eldre'Thalas, the great city now called Dire Maul. Yet the glades around it offer no safe refuge. Dryads once wandered here gently, but madness and corruption have taken hold. Now they attack anyone who draws near. Azj'Tordin, an elusive elf, has made his home at Lariss Pavilion. He broke from Prince Tortheldrin's decadent rule in Dire Maul and escaped through a secret passage linking the pavilion to the ancient city's underbelly. But his quiet exile was disturbed by Pusillin, an erratic imp who stole his treasured book of incantations. Now the Highborne seeks outside aid to recover it.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_lariss-pavilion-9016614c9ee5eaeec994/1-0000.mp3", duration = 71.5493878, start = 0},
+    {file = "Audio/Transport/full_subzone_lariss-pavilion-264a63fdeebce50f301d/1-0000.mp3", duration = 61.4661224, start = 0},
   },
 }
 P.transport["subzone:launch-bay"] = {
@@ -1442,11 +1442,11 @@ P.transport["subzone:launch-bay"] = {
   },
 }
 P.transport["subzone:lethlor-ravine"] = {
-  hash = "7bf970",
-  fullHash = "7bf970",
-  text = "Lethlor Ravine. Black dragons roost and rear their young in Lethlor Ravine, deep in the eastern Badlands. Scorched plateaus rise around Lethlor Ravine in the eastern Badlands. Craggy walls shelter the black dragonflight’s nests. Fierce whelps crowd beneath the watch of larger drakes that breathe fire. Few travelers dare approach the ravine floor. Overhead, shadows mark winged predators circling among the rocky spires. Crystalline obelisks lie scattered among the crags beside the dragon brood. They are involved in a local chain of tasks, but their origin is not established.",
+  hash = "48ab56",
+  fullHash = "48ab56",
+  text = "Lethlor Ravine. Black dragons roost and rear their young in Lethlor Ravine, deep in the eastern Badlands. Scorched plateaus close in around Lethlor Ravine on every side. Craggy walls shelter the black dragonflight’s nests. Fierce whelps crowd beneath the watch of larger drakes that breathe fire. Few travelers dare approach the ravine floor. Overhead, shadows mark winged predators circling among the rocky spires. Crystalline obelisks lie scattered among the crags beside the dragon brood. They are involved in a local chain of tasks, but their origin is not established.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_lethlor-ravine-e441a17b54b424bcb79c/1-0000.mp3", duration = 37.1983673, start = 0},
+    {file = "Audio/Transport/full_subzone_lethlor-ravine-120edfc426a9fe9651da/1-0000.mp3", duration = 38.4522449, start = 0},
   },
 }
 P.transport["subzone:library-wing-tyr-s-hand"] = {
@@ -1510,7 +1510,7 @@ P.transport["subzone:lower-wilds"] = {
   fullHash = "09ab87",
   text = "Lower Wilds. In eastern Feralas, the road runs west from Thalanaar toward the settlements beyond. Humid forest gives way to the dry canyons of Thousand Needles. At Thalanaar, night elves guard the mountain pass where the road enters Feralas from Thousand Needles. You travel west beneath dense canopies, with ancient treants and native wildlife in the woods around you. Leave the road, and the forest grows perilous. Travelers, scouts, and couriers use the Lower Wilds road between southern wilderness and eastern territories. Night elves hold Thalanaar at the gateway, while the Horde keeps Camp Mojache further inland. The road carries supplies across southern Kalimdor, though woodland dangers and faction tensions make the journey fraught.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_lower-wilds-a42f4b67cb5c44a5861c/1-0000.mp3", duration = 46.3673469, start = 0},
+    {file = "Audio/Transport/full_subzone_lower-wilds-6562a0d50026cdd3c476/1-0000.mp3", duration = 47.8563265, start = 0},
   },
 }
 P.transport["subzone:magram-village"] = {
@@ -1562,11 +1562,11 @@ P.transport["subzone:marshal-s-refuge"] = {
   },
 }
 P.transport["subzone:marshlands"] = {
-  hash = "435924",
-  fullHash = "435924",
-  text = "Marshlands. The Tanaris trail brings travelers into Un'Goro through the Marshlands. Raptors hunt among the wetlands, where Blue Power Crystals lie scattered and two wilderness experts keep apart. From Tanaris, the trail descends into the Marshlands. It is the only safe way down Un'Goro's sheer crater rim. Dense canopies, standing water, and mud conceal packs of fierce raptors. Some are venomous hunters that stalk the reeds. Blue Power Crystals, found nowhere else in Un'Goro, lie across damp clearings. Several wilderness experts keep solitary outposts in the dangerous marsh. Torwa Pathfinder, a tauren hunter, watches the primeval fauna from a prominent earthen mound. Across the wetlands, Mor'vek studies and trains native ravasaurs. Mor'vek is a troll.",
+  hash = "f873ac",
+  fullHash = "f873ac",
+  text = "Marshlands. The Tanaris trail brings travelers into Un'Goro through the Marshlands. Raptors hunt among the wetlands, where Blue Power Crystals lie scattered and two wilderness experts keep apart. Un'Goro Crater is hard to enter, and the trail from Tanaris is the way in. It is the only safe way down Un'Goro's sheer crater rim. Dense canopies, standing water, and mud conceal packs of fierce raptors. Some are venomous hunters that stalk the reeds. Blue Power Crystals, found nowhere else in Un'Goro, lie across damp clearings. Several wilderness experts keep solitary outposts in the dangerous marsh. Torwa Pathfinder, a tauren hunter, watches the primeval fauna from a prominent earthen mound. Across the wetlands, Mor'vek studies and trains native ravasaurs. Mor'vek is a troll.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_marshlands-e7f30d89dc2dd462fc9f/1-0000.mp3", duration = 51.3044898, start = 0},
+    {file = "Audio/Transport/full_subzone_marshlands-84cafc71ed0d842843c3/1-0000.mp3", duration = 55.04, start = 0},
   },
 }
 P.transport["subzone:master-s-cellar"] = {
@@ -1610,11 +1610,11 @@ P.transport["subzone:menethil-keep"] = {
   },
 }
 P.transport["subzone:mirage-flats"] = {
-  hash = "b1031d",
-  fullHash = "b1031d",
-  text = "Mirage Flats. East of Dustbelch Grotto, heat shimmers over Mirage Flats in the Badlands. Hungry predators roam the dry plateau beneath the desert sun. East of Dustbelch Grotto, cracked red dirt runs beneath wavering heat. Few civilized souls linger on Mirage Flats. Giant buzzards circle overhead, watching for scraps left by ferocious ridge stalkers and crag coyotes that hunt in packs through the brush.",
+  hash = "af2d8c",
+  fullHash = "af2d8c",
+  text = "Mirage Flats. East of Dustbelch Grotto, heat shimmers over Mirage Flats in the Badlands. Hungry predators roam the dry plateau beneath the desert sun. Underfoot lies cracked red dirt, baked hard under the wavering heat. Few civilized souls linger on Mirage Flats. Giant buzzards circle overhead, watching for scraps left by ferocious ridge stalkers and crag coyotes that hunt in packs through the brush.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_mirage-flats-5556bb4c01ab1e354a66/1-0000.mp3", duration = 24.1632653, start = 0},
+    {file = "Audio/Transport/full_subzone_mirage-flats-7fc6b4cb07f2eb48a54d/1-0000.mp3", duration = 28.682449, start = 0},
   },
 }
 P.transport["subzone:misty-reed-post"] = {
@@ -1626,11 +1626,11 @@ P.transport["subzone:misty-reed-post"] = {
   },
 }
 P.transport["subzone:misty-reed-strand"] = {
-  hash = "8ba7c5",
-  fullHash = "8ba7c5",
-  text = "Misty Reed Strand. At Misty Reed Strand, the Great Sea meets the eastern edge of the Swamp of Sorrows. Crabs, crocolisks, and murlocs contest its foggy shore, where driftwood and wreckage wash ashore. Fog rolls in from the Great Sea along Misty Reed Strand, the eastern edge of the Swamp of Sorrows. It hides the water and dulls the cries of wildlife. Driftwood, sea debris, and rotting plants from the inland bog litter the beach. No permanent settlement holds this remote shore. Aggressive crabs forage among the debris, crocolisks stalk the water’s edge, and territorial murlocs defend their grounds. Neither the Alliance nor the Horde claims the beach, though scouts from both send adventurers there. Alliance parties gather driftwood and salvage while thinning the crab population. Farther inland, Horde outposts watch the murloc camps. They send fighters to curb the tribes before raiders push toward Stonard or threaten travel through the marsh.",
+  hash = "86ec73",
+  fullHash = "86ec73",
+  text = "Misty Reed Strand. At Misty Reed Strand, the Great Sea meets the eastern edge of the Swamp of Sorrows. Crabs, crocolisks, and murlocs contest its foggy shore, where driftwood and wreckage wash ashore. Fog drifts in off the sea and blankets the strand. It hides the water and dulls the cries of wildlife. Driftwood, sea debris, and rotting plants from the inland bog litter the beach. No permanent settlement holds this remote shore. Aggressive crabs forage among the debris, crocolisks stalk the water’s edge, and territorial murlocs defend their grounds. Neither the Alliance nor the Horde claims the beach, though scouts from both send adventurers there. Alliance parties gather driftwood and salvage while thinning the crab population. Farther inland, Horde outposts watch the murloc camps. They send fighters to curb the tribes before raiders push toward Stonard or threaten travel through the marsh.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_misty-reed-strand-a81316b882efe9a0b3b1/1-0000.mp3", duration = 55.5363265, start = 0},
+    {file = "Audio/Transport/full_subzone_misty-reed-strand-e878ec86b1eb11dda877/1-0000.mp3", duration = 60.0816327, start = 0},
   },
 }
 P.transport["subzone:misty-shore"] = {
@@ -1770,11 +1770,11 @@ P.transport["subzone:nijel-s-point"] = {
   },
 }
 P.transport["subzone:northdale"] = {
-  hash = "ce39ca",
-  fullHash = "ce39ca",
-  text = "Northdale. Northdale lies in ruins north of Light's Hope Chapel, near the border of Quel'Thalas. Banshees, hidden watchers, and corrupted elementals haunt its streets. Here, Taelan Fordring left the Order of the Silver Hand for the Scarlet Crusade. Northdale lies among the hills north of Light's Hope Chapel, beside the northern highway to Quel'Thalas. The Third War shattered this once peaceful town. Its people were slain or driven away, and its hearths went cold. Now wailing banshees drift among the broken walls. Invisible Eyeless Watchers watch the cursed roads from the dark. The nearby lake has fallen to the plague, too, and corrupted water elementals churn its waters.",
+  hash = "b408b0",
+  fullHash = "b408b0",
+  text = "Northdale. Northdale lies in ruins north of Light's Hope Chapel, near the border of Quel'Thalas. Banshees, hidden watchers, and corrupted elementals haunt its streets. Here, Taelan Fordring left the Order of the Silver Hand for the Scarlet Crusade. Northdale was a town among the hills beside the northern highway to Quel'Thalas. The Third War shattered this once peaceful town. Its people were slain or driven away, and its hearths went cold. Now wailing banshees drift among the broken walls. Invisible Eyeless Watchers watch the cursed roads from the dark. The nearby lake has fallen to the plague, too, and corrupted water elementals churn its waters.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_northdale-5e398b38120cad0964ea/1-0000.mp3", duration = 44.9567347, start = 0},
+    {file = "Audio/Transport/full_subzone_northdale-db862e484fa1238496b3/1-0000.mp3", duration = 44.9828571, start = 0},
   },
 }
 P.transport["subzone:northfold-manor"] = {
@@ -1786,11 +1786,11 @@ P.transport["subzone:northfold-manor"] = {
   },
 }
 P.transport["subzone:northpass-tower"] = {
-  hash = "277edd",
-  fullHash = "277edd",
-  text = "Northpass Tower. Northpass Tower watches over the northern road to Quel'Thalas as a ruin. Shattered during the Third War, the old Lordaeron scout tower still looks toward the elven lands. Northpass Tower once guarded Lordaeron's road north into Quel'Thalas. During the Scourge invasion, the tower was reduced to a broken shell. From its high ground, it still overlooks the frontier between Stratholme's blighted outskirts and the distant elven lands. No garrison mans Northpass Tower today. Its broken walls stand beside the road, now haunted by the Scourge. The ruin marks the watch Lordaeron once kept over the route to Quel'Thalas.",
+  hash = "8525ce",
+  fullHash = "8525ce",
+  text = "Northpass Tower. Northpass Tower watches over the northern road to Quel'Thalas as a ruin. Shattered during the Third War, the old Lordaeron scout tower still looks toward the elven lands. The Kingdom of Lordaeron built Northpass Tower as a post to watch its northern road. During the Scourge invasion, the tower was reduced to a broken shell. From its high ground, it still overlooks the frontier between Stratholme's blighted outskirts and the distant elven lands. No garrison mans Northpass Tower today. Its broken walls stand beside the road, now haunted by the Scourge. The ruin marks the watch Lordaeron once kept over the route to Quel'Thalas.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_northpass-tower-ef12b1fb39dab52c77c1/1-0000.mp3", duration = 45.4008163, start = 0},
+    {file = "Audio/Transport/full_subzone_northpass-tower-f625a19b66ff5d66d2d0/1-0000.mp3", duration = 46.2367347, start = 0},
   },
 }
 P.transport["subzone:northridge-lumber-camp"] = {
@@ -1890,11 +1890,11 @@ P.transport["subzone:plaguewood"] = {
   },
 }
 P.transport["subzone:plaguewood-tower"] = {
-  hash = "c7152c",
-  fullHash = "c7152c",
-  text = "Plaguewood Tower. Plaguewood Tower watches over the northern trails near Terrordale, its stones broken. Lordaeron kept a watchpost here until the Scourge invasion brought it to ruin. Plaguewood Tower's fractured stones overlook the northern trails between the Plaguewood and blighted Terrordale. The Kingdom of Lordaeron kept this post to guard the region.\n\nWhen the Scourge swept across the land, the tower was battered into ruins among corrupted fungal canopies. Its broken walls still face the trails, the last remnant of Lordaeron's watch here.",
+  hash = "63eced",
+  fullHash = "63eced",
+  text = "Plaguewood Tower. Plaguewood Tower watches over the northern trails near Terrordale, its stones broken. Lordaeron kept a watchpost here until the Scourge invasion brought it to ruin. Plaguewood Tower rises in the northern Eastern Plaguelands, south of the blighted outer reaches of Stratholme. The Kingdom of Lordaeron kept this post to guard the region.\n\nWhen the Scourge swept across the land, the tower was battered into ruins among corrupted fungal canopies. Its broken walls still face the trails, the last remnant of Lordaeron's watch here.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_plaguewood-tower-83f601b4ce4cb7a3b809/1-0000.mp3", duration = 36.5714286, start = 0},
+    {file = "Audio/Transport/full_subzone_plaguewood-tower-0bfd6c684931f275858f/1-0000.mp3", duration = 38.0081633, start = 0},
   },
 }
 P.transport["subzone:pool-of-tears"] = {
@@ -1938,11 +1938,11 @@ P.transport["subzone:rage-scar-hold"] = {
   },
 }
 P.transport["subzone:raptor-ridge"] = {
-  hash = "2daf39",
-  fullHash = "2daf39",
-  text = "Raptor Ridge. Razormaw raptors hunt the crags of Raptor Ridge in the eastern Wetlands, northwest of the Dragonmaw Gates. Their matriarch guards her brood deep in the caverns. Razormaw raptors hunt in packs along Raptor Ridge's rocky trails, high above the eastern Wetlands. Travelers near the foothills of Khaz Modan risk crossing their path. Deep in the ridge's central cavern, the Razormaw Matriarch guards her brood and nests from intruders. The Dragonmaw Gates lie close by.",
+  hash = "42e947",
+  fullHash = "42e947",
+  text = "Raptor Ridge. Razormaw raptors hunt the crags of Raptor Ridge in the eastern Wetlands, northwest of the Dragonmaw Gates. Their matriarch guards her brood deep in the caverns. Raptor packs rule the rocky trails high above the eastern Wetlands. Travelers near the foothills of Khaz Modan risk crossing their path. Deep in the ridge's central cavern, the Razormaw Matriarch guards her brood and nests from intruders. The Dragonmaw Gates lie close by.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_raptor-ridge-e521aced7b0ff7bd1f26/1-0000.mp3", duration = 28.8130612, start = 0},
+    {file = "Audio/Transport/full_subzone_raptor-ridge-889349849457a225b562/1-0000.mp3", duration = 30.4326531, start = 0},
   },
 }
 P.transport["subzone:ravaged-twilight-camp"] = {
@@ -1954,11 +1954,11 @@ P.transport["subzone:ravaged-twilight-camp"] = {
   },
 }
 P.transport["subzone:ravencrest-monument"] = {
-  hash = "bac7bb",
-  fullHash = "bac7bb",
-  text = "Ravencrest Monument. On southern Azshara’s windswept cliffs, Ravencrest Monument lies broken above the Great Sea. Hostile Spitelash naga stalk the remains of the ancient night elven colossus. Southeast of the Ruins of Eldarath, Ravencrest Monument rises above the ocean. The ancient colossus once showed the skill of Kaldorei stoneworkers. Now only its enormous legs remain, fixed to a stone base. Its torso and head lie in fragments, buried in the cliff dirt or lost beneath the waves.\n\nTo reach this remote coast, you must cross Azshara’s mainland bridges. Steep, rocky drops block any approach from the sea. Some scholars believe Ravencrest Monument honors Lord Kur'talos Ravencrest, the famed noble who rallied and led the night elven host after Zin-Azshari fell in the War of the Ancients. Its closeness to ancient Eldarath and the surviving stonework leave its origins uncertain.\n\nSpitelash naga now claim the cliff. They defend the fallen monument with fierce aggression, where pilgrims or night elven caretakers once might have stood.",
+  hash = "4a3b95",
+  fullHash = "4a3b95",
+  text = "Ravencrest Monument. On southern Azshara’s windswept cliffs, Ravencrest Monument lies broken above the Great Sea. Hostile Spitelash naga stalk the remains of the ancient night elven colossus. Southeast of the Ruins of Eldarath, a colossus of stone still rises above the ocean. The ancient colossus once showed the skill of Kaldorei stoneworkers. Now only its enormous legs remain, fixed to a stone base. Its torso and head lie in fragments, buried in the cliff dirt or lost beneath the waves.\n\nTo reach this remote coast, you must cross Azshara’s mainland bridges. Steep, rocky drops block any approach from the sea. Some scholars believe Ravencrest Monument honors Lord Kur'talos Ravencrest, the famed noble who rallied and led the night elven host after Zin-Azshari fell in the War of the Ancients. Its closeness to ancient Eldarath and the surviving stonework leave its origins uncertain.\n\nSpitelash naga now claim the cliff. They defend the fallen monument with fierce aggression, where pilgrims or night elven caretakers once might have stood.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_ravencrest-monument-f99b5c1d369148595498/1-0000.mp3", duration = 82.4163265, start = 0},
+    {file = "Audio/Transport/full_subzone_ravencrest-monument-fffbdd526d7acf322a00/1-0000.mp3", duration = 84.6889796, start = 0},
   },
 }
 P.transport["subzone:rebel-camp"] = {
@@ -1978,11 +1978,11 @@ P.transport["subzone:refuge-pointe"] = {
   },
 }
 P.transport["subzone:roguefeather-den"] = {
-  hash = "341f2c",
-  fullHash = "341f2c",
-  text = "Roguefeather Den. In the southern cliffs of Thousand Needles, Roguefeather harpies guard their roost. Deep in the cavern, they keep scavenged provisions and stolen supplies. Among the sandstone bluffs of southern Thousand Needles, Roguefeather harpies guard their roost. Their screeching carries through the cavern as they defend the food and stolen supplies gathered in its dark recesses.",
+  hash = "42379e",
+  fullHash = "42379e",
+  text = "Roguefeather Den. In the southern cliffs of Thousand Needles, Roguefeather harpies guard their roost. Deep in the cavern, they keep scavenged provisions and stolen supplies. A small cavern shelters the Roguefeather harpies among the sandstone bluffs of southern Thousand Needles. Their screeching carries through the cavern as they defend the food and stolen supplies gathered in its dark recesses.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_roguefeather-den-5c53f08f5fbeafdeb886/1-0000.mp3", duration = 23.5885714, start = 0},
+    {file = "Audio/Transport/full_subzone_roguefeather-den-b2b1f5c41f990c32fb01/1-0000.mp3", duration = 24.1893878, start = 0},
   },
 }
 P.transport["subzone:ruined-reaches"] = {
@@ -2170,11 +2170,11 @@ P.transport["subzone:savage-coast"] = {
   },
 }
 P.transport["subzone:scarab-dais"] = {
-  hash = "6fe50b",
-  fullHash = "6fe50b",
-  text = "Scarab Dais. Northwest of the Scarab Wall, the Scarab Dais holds the Scarab Gong in southern Silithus. The gong is tied to the wards that seal the qiraji within Ahn'Qiraj. Before the Scarab Wall, the Scarab Dais overlooks the sands where Ahn'Qiraj was sealed a millennium ago. The Scarab Gong rests on its stone platform, forged during the War of the Shifting Sands. Ancient night elven history and the bronze dragonflight say only the reconstructed Scepter of the Shifting Sands can break the magical barrier when it strikes the gong. Until then, horrors remain sealed beyond the wall.",
+  hash = "bc186b",
+  fullHash = "bc186b",
+  text = "Scarab Dais. Northwest of the Scarab Wall, the Scarab Dais holds the Scarab Gong in southern Silithus. The gong is tied to the wards that seal the qiraji within Ahn'Qiraj. A millennium ago, Ahn'Qiraj was sealed away on the sands that now lie before the Scarab Wall. The Scarab Gong rests on its stone platform, forged during the War of the Shifting Sands. Ancient night elven history and the bronze dragonflight say only the reconstructed Scepter of the Shifting Sands can break the magical barrier when it strikes the gong. Until then, horrors remain sealed beyond the wall.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_scarab-dais-6995414899f11b8a36ac/1-0000.mp3", duration = 42.9191837, start = 0},
+    {file = "Audio/Transport/full_subzone_scarab-dais-050ad580ccd6919eae30/1-0000.mp3", duration = 46.9681633, start = 0},
   },
 }
 P.transport["subzone:scarab-wall"] = {
@@ -2194,11 +2194,11 @@ P.transport["subzone:scarlet-base-camp"] = {
   },
 }
 P.transport["subzone:scarlet-basilica"] = {
-  hash = "a749d2",
-  fullHash = "a749d2",
-  text = "Scarlet Basilica. At Tyr's Hand, Scarlet Basilica commands the Scarlet Crusade's eastern forces. Crusader Lord Valdelmar oversees the cathedral, a stronghold against the Scourge in the Eastern Plaguelands. At Tyr's Hand, Scarlet Basilica rises above the Eastern Plaguelands as the Scarlet Crusade's cathedral and command center. The Scarlet Monastery in Tirisfal Glades remains the order's spiritual heart, while the basilica anchors its surviving stronghold in Lordaeron. Elite crusaders guard its walls. Inside, Crusader Lord Valdelmar directs the local defense and drives away outsiders who approach.",
+  hash = "6b36f7",
+  fullHash = "6b36f7",
+  text = "Scarlet Basilica. At Tyr's Hand, Scarlet Basilica commands the Scarlet Crusade's eastern forces. Crusader Lord Valdelmar oversees the cathedral, a stronghold against the Scourge in the Eastern Plaguelands. In the east, the Scarlet Crusade prays and gives its orders from Scarlet Basilica. The Scarlet Monastery in Tirisfal Glades remains the order's spiritual heart, while the basilica anchors its surviving stronghold in Lordaeron. Elite crusaders guard its walls. Inside, Crusader Lord Valdelmar directs the local defense and drives away outsiders who approach.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_scarlet-basilica-77aaa84a6674d280c777/1-0000.mp3", duration = 40.9077551, start = 0},
+    {file = "Audio/Transport/full_subzone_scarlet-basilica-b3e584baa395290ad9ea/1-0000.mp3", duration = 39.7583673, start = 0},
   },
 }
 P.transport["subzone:scarlet-monastery"] = {
@@ -2378,19 +2378,19 @@ P.transport["subzone:slaughter-hollow"] = {
   },
 }
 P.transport["subzone:slither-rock"] = {
-  hash = "ef8747",
-  fullHash = "ef8747",
-  text = "Slither Rock. Cyrus Therepentous keeps to Slither Rock in the far northeastern cliffs of the Burning Steppes. Beyond the perilous Terror Wing Path, the cave is his solitary refuge, and his sharp tongue masks an agenda of his own. Beyond the Terror Wing Path, Slither Rock lies among the scorched crags of the Burning Steppes. Far from Blackrock Spire's roaring forges and marching orc warbands, this remote hollow shelters Cyrus Therepentous, a solitary black dragonspawn.\n\nDragonspawn usually serve the Black Dragonflight with fierce loyalty, but Cyrus keeps apart from his kin. He speaks with mortal travelers instead of killing them on sight. Yet every exchange brings an insult.",
+  hash = "daa0d9",
+  fullHash = "daa0d9",
+  text = "Slither Rock. Cyrus Therepentous keeps to Slither Rock in the far northeastern cliffs of the Burning Steppes. Beyond the perilous Terror Wing Path, the cave is his solitary refuge, and his sharp tongue masks an agenda of his own. Slither Rock is a hollow in the scorched crags, and the way there is hard. Far from Blackrock Spire's roaring forges and marching orc warbands, this remote hollow shelters Cyrus Therepentous, a solitary black dragonspawn.\n\nDragonspawn usually serve the Black Dragonflight with fierce loyalty, but Cyrus keeps apart from his kin. He speaks with mortal travelers instead of killing them on sight. Yet every exchange brings an insult.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_slither-rock-1f08b764addecf21dd4a/1-0000.mp3", duration = 46.9942857, start = 0},
+    {file = "Audio/Transport/full_subzone_slither-rock-a077df32a85bb150492e/1-0000.mp3", duration = 46.9942857, start = 0},
   },
 }
 P.transport["subzone:slithering-scar"] = {
-  hash = "744a4a",
-  fullHash = "744a4a",
-  text = "Slithering Scar. In southern Un'Goro, the Gorishi swarm presses into the crater. Their hive tunnels through the cliffs and threatens life in the basin. In southern Un'Goro, the Gorishi hive cuts into the cliffs. This organized strain of silithid has burrows and egg chambers through the rock. Workers and tunnelers tend eggs and grubs, while towering wasp broods fill the warrens below.\n\nThe colony also raises fledgling silithid colossi, behemoths meant to carve an uncontested path through the crater's ecology. Strange crystals pulse inside the hive with an unnatural resonance, focusing the colony's dark, coordinated will. Scholars and explorers crossing Un'Goro's perimeter find no ancient crystalline pylon on its southern boundary. Pylons stand sentinel along the basin's northern, eastern, and western edges. Through this unprotected gap, the Gorishi have burrowed inward from the neighboring deserts.\n\nDid the silithid undermine a forgotten southern ward, or enter where the crater's primordial wards were weakest? Those watching the swarm's rapid expansion have no answer.",
+  hash = "7b1dc3",
+  fullHash = "7b1dc3",
+  text = "Slithering Scar. In southern Un'Goro, the Gorishi swarm presses into the crater. Their hive tunnels through the cliffs and threatens life in the basin. The Slithering Scar is a Gorishi stronghold, and its swarm is far from a mindless horde. This organized strain of silithid has burrows and egg chambers through the rock. Workers and tunnelers tend eggs and grubs, while towering wasp broods fill the warrens below.\n\nThe colony also raises fledgling silithid colossi, behemoths meant to carve an uncontested path through the crater's ecology. Strange crystals pulse inside the hive with an unnatural resonance, focusing the colony's dark, coordinated will. Scholars and explorers crossing Un'Goro's perimeter find no ancient crystalline pylon on its southern boundary. Pylons stand sentinel along the basin's northern, eastern, and western edges. Through this unprotected gap, the Gorishi have burrowed inward from the neighboring deserts.\n\nDid the silithid undermine a forgotten southern ward, or enter where the crater's primordial wards were weakest? Those watching the swarm's rapid expansion have no answer.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_slithering-scar-fb48f473d6e611ac0676/1-0000.mp3", duration = 83.5918367, start = 0},
+    {file = "Audio/Transport/full_subzone_slithering-scar-4dae0f6ce5ccc0da3bd3/1-0000.mp3", duration = 89.0514286, start = 0},
   },
 }
 P.transport["subzone:sorrow-hill"] = {
@@ -2450,11 +2450,11 @@ P.transport["subzone:southpoint-tower"] = {
   },
 }
 P.transport["subzone:southridge-beach"] = {
-  hash = "7f9815",
-  fullHash = "7f9815",
-  text = "Southridge Beach. Along Azshara’s southern coast, Southridge Beach borders the turbulent Bay of Storms. Its broken ruins now shelter naga, murlocs, and towering sea giants. On Southridge Beach, the southern shore meets the turbulent Bay of Storms. Thousands of years ago, this coast belonged to Eldarath, a magnificent Highborne city. The Great Sundering broke the land and drowned most of its palaces. Crumbling marble pillars and weathered stone pavilions still dot the sand. Spitelash naga, prowling makrura, vicious hydras, and scavenging murloc tribes now contest the shore. Even massive sea giants sometimes wander ashore from the deep.",
+  hash = "b00f59",
+  fullHash = "b00f59",
+  text = "Southridge Beach. Along Azshara’s southern coast, Southridge Beach borders the turbulent Bay of Storms. Its broken ruins now shelter naga, murlocs, and towering sea giants. The ruins on Southridge Beach were not always ruins. Thousands of years ago, this coast belonged to Eldarath, a magnificent Highborne city. The Great Sundering broke the land and drowned most of its palaces. Crumbling marble pillars and weathered stone pavilions still dot the sand. Spitelash naga, prowling makrura, vicious hydras, and scavenging murloc tribes now contest the shore. Even massive sea giants sometimes wander ashore from the deep.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_southridge-beach-54c7e223448bf89783e9/1-0000.mp3", duration = 43.0497959, start = 0},
+    {file = "Audio/Transport/full_subzone_southridge-beach-541a5bb18debdc0670d3/1-0000.mp3", duration = 43.4938776, start = 0},
   },
 }
 P.transport["subzone:southshore-town-hall"] = {
@@ -2474,11 +2474,11 @@ P.transport["subzone:southwind-village"] = {
   },
 }
 P.transport["subzone:splinterspear-junction"] = {
-  hash = "827d8f",
-  fullHash = "827d8f",
-  text = "Splinterspear Junction. Horde sentries hold Splinterspear Junction where the Swamp of Sorrows road forks. North lies the Harborage and Fallow Sanctuary; south, the road passes Stonard toward the Blasted Lands. At Splinterspear Junction, the road through the Swamp of Sorrows divides. The northern trail leads toward the Lost One refuge of the Harborage and the Fallow Sanctuary. South, the road passes Stonard on its way to the Blasted Lands.\n\nAn ancient orcish watchtower overlooks the fork. Horde troops hold it and patrol the roads. For Horde travelers, the tower offers a secure point in a treacherous marsh. For Alliance travelers, it is a deadly ambush on an unforgiving trail.",
+  hash = "bb48bc",
+  fullHash = "bb48bc",
+  text = "Splinterspear Junction. Horde sentries hold Splinterspear Junction where the Swamp of Sorrows road forks. North lies the Harborage and Fallow Sanctuary; south, the road passes Stonard toward the Blasted Lands. At Splinterspear Junction, a traveler has two ways onward, and they lead to very different places. The northern trail leads toward the Lost One refuge of the Harborage and the Fallow Sanctuary. South, the road passes Stonard on its way to the Blasted Lands.\n\nAn ancient orcish watchtower overlooks the fork. Horde troops hold it and patrol the roads. For Horde travelers, the tower offers a secure point in a treacherous marsh. For Alliance travelers, it is a deadly ambush on an unforgiving trail.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_splinterspear-junction-488b588f90c0aecddfc9/1-0000.mp3", duration = 44.0685714, start = 0},
+    {file = "Audio/Transport/full_subzone_splinterspear-junction-70f402863545c02a18e1/1-0000.mp3", duration = 47.9346939, start = 0},
   },
 }
 P.transport["subzone:stagalbog"] = {
@@ -2546,11 +2546,11 @@ P.transport["subzone:stonewrought-pass"] = {
   },
 }
 P.transport["subzone:stormrage-barrow-dens"] = {
-  hash = "05cf2d",
-  fullHash = "05cf2d",
-  text = "Stormrage Barrow Dens. Beneath Moonglade, druids sleep in the Stormrage Barrow Dens. Their bodies rest here while their spirits journey through the Emerald Dream. Beneath Moonglade, the Stormrage Barrow Dens hold druids in deep sleep. Barrow dens across night elven lands guard their bodies while their spirits journey through the Emerald Dream. These earthen halls bear the name of Archdruid Malfurion Stormrage. Clintar Dreamwalker still sleeps in one of their alcoves. Malfurion is absent, and his brethren keep watch over the quiet chambers. The Stormrage Barrow Dens nearly fell during the Third War. Tichondrius and the Burning Legion sought to destroy the sleeping druids before they could rally. High Priestess Tyrande Whisperwind fought demons and corrupted wildlife in the tunnels, then sounded the Horn of Cenarius. The call woke Malfurion Stormrage in time. After Archimonde fell at Mount Hyjal, Malfurion's spirit returned to the Emerald Dream. His brethren still watch over the dens.",
+  hash = "4c879c",
+  fullHash = "4c879c",
+  text = "Stormrage Barrow Dens. Beneath Moonglade, druids sleep in the Stormrage Barrow Dens. Their bodies rest here while their spirits journey through the Emerald Dream. Druids who lie down in the dens leave the waking world behind. Barrow dens across night elven lands guard their bodies while their spirits journey through the Emerald Dream. These earthen halls bear the name of Archdruid Malfurion Stormrage. Clintar Dreamwalker still sleeps in one of their alcoves. Malfurion is absent, and his brethren keep watch over the quiet chambers. The Stormrage Barrow Dens nearly fell during the Third War. Tichondrius and the Burning Legion sought to destroy the sleeping druids before they could rally. High Priestess Tyrande Whisperwind fought demons and corrupted wildlife in the tunnels, then sounded the Horn of Cenarius. The call woke Malfurion Stormrage in time. After Archimonde fell at Mount Hyjal, Malfurion's spirit returned to the Emerald Dream. His brethren still watch over the dens.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stormrage-barrow-dens-64a88b4a855ce9bec319/1-0000.mp3", duration = 71.2359184, start = 0},
+    {file = "Audio/Transport/full_subzone_stormrage-barrow-dens-16be3bc946141441c960/1-0000.mp3", duration = 76.4342857, start = 0},
   },
 }
 P.transport["subzone:stormwind-city"] = {
@@ -2682,11 +2682,11 @@ P.transport["subzone:temple-of-zin-malor"] = {
   },
 }
 P.transport["subzone:terrace-of-repose"] = {
-  hash = "974a00",
-  fullHash = "974a00",
-  text = "Terrace of Repose. At the Scarlet Monastery, the Terrace of Repose remains green and clear amid Tirisfal Glades. The Scarlet Crusade tends this courtyard garden, untouched by the Plague of Undeath. Just north of the Scarlet Monastery's grand entrance, the Terrace of Repose is a green garden amid the blight. Beyond its hedges, grey mist hangs over Tirisfal Glades, where the soil is corrupt and the bogs lie stagnant. Here, a fountain runs with fresh, uncontaminated water, and the Scarlet Crusade tends the garden. Its zealots take these grounds as proof of their divine righteousness and purity. They believe holy devotion can ward off the Scourge's corruption.",
+  hash = "04987c",
+  fullHash = "04987c",
+  text = "Terrace of Repose. At the Scarlet Monastery, the Terrace of Repose remains green and clear amid Tirisfal Glades. The Scarlet Crusade tends this courtyard garden, untouched by the Plague of Undeath. A garden of hedges lies just north of the Scarlet Monastery's grand entrance. Beyond its hedges, grey mist hangs over Tirisfal Glades, where the soil is corrupt and the bogs lie stagnant. Here, a fountain runs with fresh, uncontaminated water, and the Scarlet Crusade tends the garden. Its zealots take these grounds as proof of their divine righteousness and purity. They believe holy devotion can ward off the Scourge's corruption.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_terrace-of-repose-2c43d01263dc785e0781/1-0000.mp3", duration = 42.3706122, start = 0},
+    {file = "Audio/Transport/full_subzone_terrace-of-repose-210a599169fdc01843c9/1-0000.mp3", duration = 40.9861224, start = 0},
   },
 }
 P.transport["subzone:terror-run"] = {
@@ -2714,11 +2714,11 @@ P.transport["subzone:terrordale"] = {
   },
 }
 P.transport["subzone:terrorweb-tunnel"] = {
-  hash = "e8a596",
-  fullHash = "e8a596",
-  text = "Terrorweb Tunnel. Crypt fiends swarm through Terrorweb Tunnel, the mountain way between Terrordale and the Thondroril River. Terrorweb Tunnel cuts through the mountains beside the Thondroril River. It runs from Terrordale to the riverbanks south of the village. Crypt fiends fill the passage where ghouls or skeletal sentries might be found. These mummified nerubian arachnids were raised to serve the Lich King. The tunnel shortens the route around the mountain slopes, but thick webs and towering Nerubian Overseers make the dark way dangerous to cross.",
+  hash = "786cf7",
+  fullHash = "786cf7",
+  text = "Terrorweb Tunnel. Crypt fiends swarm through Terrorweb Tunnel, the mountain way between Terrordale and the Thondroril River. Terrorweb Tunnel is a dark passage through the mountain range northwest of Terrordale. It runs from Terrordale to the riverbanks south of the village. Crypt fiends fill the passage where ghouls or skeletal sentries might be found. These mummified nerubian arachnids were raised to serve the Lich King. The tunnel shortens the route around the mountain slopes, but thick webs and towering Nerubian Overseers make the dark way dangerous to cross.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_terrorweb-tunnel-fee489b61dcbd3042062/1-0000.mp3", duration = 32.3134694, start = 0},
+    {file = "Audio/Transport/full_subzone_terrorweb-tunnel-04bf4082e3ff26ef6a8b/1-0000.mp3", duration = 35.1346939, start = 0},
   },
 }
 P.transport["subzone:thalanaar"] = {
@@ -2750,7 +2750,7 @@ P.transport["subzone:thelgen-rock"] = {
   fullHash = "5bcb90",
   text = "Thelgen Rock. In the Wetlands, Thelgen Rock’s caverns draw miners after volatile Incendicite Ore. Venomous spiders fill the passages. Thelgen Rock cuts into the mountain wall between the Wetlands and Loch Modan. Aggressive spiders crowd its web-choked passages, and their venom makes every step perilous. Still, miners and adventurers brave the tunnels for the valuable Incendicite Ore in the rock.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_thelgen-rock-6d980a6f9fe983da2917/1-0000.mp3", duration = 25.7828571, start = 0},
+    {file = "Audio/Transport/full_subzone_thelgen-rock-3e1fea60a6420115142d/1-0000.mp3", duration = 26.9322449, start = 0},
   },
 }
 P.transport["subzone:theramore-isle"] = {
@@ -2874,19 +2874,19 @@ P.transport["subzone:twilight-outpost"] = {
   },
 }
 P.transport["subzone:twilight-post"] = {
-  hash = "a78921",
-  fullHash = "a78921",
-  text = "Twilight Post. Twilight Post holds the Twilight's Hammer in a fortified camp in northwestern Silithus. Far west of Cenarion Hold and northwest of Twilight Base Camp, its cultists use wind stones to contact otherworldly forces. Adventurers here face zealous defenders and the stones that serve their rites. Twilight Post is a fortified outpost in northwestern Silithus. Heavily armed defenders and ritualists fill the camp, among them Twilight Avengers, Geolords, and Stonecallers. Twilight Keeper Mayna leads them, with the rare fanatic Twilight Lord Everun at her side.\n\nAt the heart of the post stand Lesser, regular, and Greater Wind Stones. Through dark rites and communion with the elements, the cultists use them to call elemental horrors from realms beyond and bind them. Such rites threaten the fragile peace the Cenarion Circle keeps in the region.",
+  hash = "d4dce7",
+  fullHash = "d4dce7",
+  text = "Twilight Post. Twilight Post holds the Twilight's Hammer in a fortified camp in northwestern Silithus. Far west of Cenarion Hold and northwest of Twilight Base Camp, its cultists use wind stones to contact otherworldly forces. Adventurers here face zealous defenders and the stones that serve their rites. The cultists have made Twilight Post their own, and they defend it with zeal. Heavily armed defenders and ritualists fill the camp, among them Twilight Avengers, Geolords, and Stonecallers. Twilight Keeper Mayna leads them, with the rare fanatic Twilight Lord Everun at her side.\n\nAt the heart of the post stand Lesser, regular, and Greater Wind Stones. Through dark rites and communion with the elements, the cultists use them to call elemental horrors from realms beyond and bind them. Such rites threaten the fragile peace the Cenarion Circle keeps in the region.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_twilight-post-1a34eee92ecd20500c23/1-0000.mp3", duration = 59.5069388, start = 0},
+    {file = "Audio/Transport/full_subzone_twilight-post-a765deb17ef48c0c26f4/1-0000.mp3", duration = 60.7346939, start = 0},
   },
 }
 P.transport["subzone:twilight-s-run"] = {
-  hash = "29e095",
-  fullHash = "29e095",
-  text = "Twilight's Run. Beneath Staghelm Point in northern Silithus, Twilight's Run shelters the Twilight's Hammer. Its cavern walls shield their rituals and forces from the desert winds. Beneath Staghelm Point, Twilight's Run opens into the northern cliffs of Silithus. The Twilight's Hammer has made its tunnels a stronghold, sheltered from desert winds and the silithid hives that roam the dunes. Its cultists gather to commune with dark forces, guard ritual materials, and marshal their forces.\n\nVyral the Vile and other overseers direct the cultists. They keep a hostile watch and stand ready to strike down any traveler or scout who comes too close.",
+  hash = "d97a0c",
+  fullHash = "d97a0c",
+  text = "Twilight's Run. Beneath Staghelm Point in northern Silithus, Twilight's Run shelters the Twilight's Hammer. Its cavern walls shield their rituals and forces from the desert winds. Twilight's Run is a doorway into the northern cliffs of Silithus, and a guarded one. The Twilight's Hammer has made its tunnels a stronghold, sheltered from desert winds and the silithid hives that roam the dunes. Its cultists gather to commune with dark forces, guard ritual materials, and marshal their forces.\n\nVyral the Vile and other overseers direct the cultists. They keep a hostile watch and stand ready to strike down any traveler or scout who comes too close.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_twilight-s-run-10320315da43b5ad9e2f/1-0000.mp3", duration = 43.3632653, start = 0},
+    {file = "Audio/Transport/full_subzone_twilight-s-run-79e42f639b32e399cd72/1-0000.mp3", duration = 45.9755102, start = 0},
   },
 }
 P.transport["subzone:twin-colossals"] = {
@@ -2906,11 +2906,11 @@ P.transport["subzone:tyr-s-hand"] = {
   },
 }
 P.transport["subzone:tyr-s-hand-abbey"] = {
-  hash = "76e5c4",
-  fullHash = "76e5c4",
-  text = "Tyr's Hand Abbey. In Tyr's Hand, the Scarlet Crusade keeps the abbey for worship and study. The fortified city stands in the southeastern Eastern Plaguelands, where the abbey supports the grand Scarlet Basilica. Tyr's Hand Abbey gives the Scarlet Crusade a quieter place for worship and martial teaching. The Scarlet Basilica rises over the city's skyline, while the abbey follows a design familiar from Northshire Abbey in Elwynn Forest. Its Main Hall stands between the Hall of Arms and Library Wing. Though horrors plague the land, the Crusade keeps the abbey in careful repair and guards its cloisters fiercely from outsiders.",
+  hash = "15fae9",
+  fullHash = "15fae9",
+  text = "Tyr's Hand Abbey. In Tyr's Hand, the Scarlet Crusade keeps the abbey for worship and study. The fortified city stands in the southeastern Eastern Plaguelands, where the abbey supports the grand Scarlet Basilica. Soldiers of the Crusade seek out the quieter halls of Tyr's Hand Abbey to pray and to train. The Scarlet Basilica rises over the city's skyline, while the abbey follows a design familiar from Northshire Abbey in Elwynn Forest. Its Main Hall stands between the Hall of Arms and Library Wing. Though horrors plague the land, the Crusade keeps the abbey in careful repair and guards its cloisters fiercely from outsiders.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_tyr-s-hand-abbey-18d7ae2d6609729df04d/1-0000.mp3", duration = 44.8522449, start = 0},
+    {file = "Audio/Transport/full_subzone_tyr-s-hand-abbey-07740befa4266fb82bc6/1-0000.mp3", duration = 41.6914286, start = 0},
   },
 }
 P.transport["subzone:uldaman"] = {
@@ -2986,11 +2986,11 @@ P.transport["subzone:valley-of-fangs"] = {
   },
 }
 P.transport["subzone:valley-of-spears"] = {
-  hash = "9ec8c2",
-  fullHash = "9ec8c2",
-  text = "Valley of Spears. In western Desolace, the Maraudine guard their stronghold in the Valley of Spears. Beyond the valley lies Maraudon, the sacred burial ground of all centaurkind. The Maraudine hold the Valley of Spears in western Desolace. On foot, you can enter only through narrow mountain passes from the south and east. Rocky chokepoints guard those approaches, while hostile nomad camps fill the way to the clan’s most revered holy site. At the valley’s southwestern end, an entrance opens into Maraudon. The sacred cavern holds the tomb of Zaetar, father of the centaur, and Princess Theradras dwells within. The Maraudine defend the canyon fiercely from rival clans and outsiders. Gnome cartographer Melizza Brimbuzzle and scouts who wander in unaware may be captured or slain.",
+  hash = "489425",
+  fullHash = "489425",
+  text = "Valley of Spears. In western Desolace, the Maraudine guard their stronghold in the Valley of Spears. Beyond the valley lies Maraudon, the sacred burial ground of all centaurkind. The Maraudine hold the Valley of Spears in western Desolace. On foot, you can enter only through narrow mountain passes from the south and east. Rocky chokepoints guard those approaches, while hostile nomad camps fill the way to the clan’s most revered holy site. At the valley’s southwestern end, an entrance opens into Maraudon. The sacred cavern holds the tomb of Zaetar, father of the centaur, and Princess Theradras dwells within. The Maraudine defend the canyon fiercely from rival clans and outsiders. Goblin cartographer Melizza Brimbuzzle and scouts who wander in unaware may be captured or slain.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_valley-of-spears-eb32c10cd6535efd56bd/1-0000.mp3", duration = 53.3681633, start = 0},
+    {file = "Audio/Transport/full_subzone_valley-of-spears-d8ca53e221e399a28a6c/1-0000.mp3", duration = 55.1444898, start = 0},
   },
 }
 P.transport["subzone:valley-of-the-watchers"] = {
@@ -3002,11 +3002,11 @@ P.transport["subzone:valley-of-the-watchers"] = {
   },
 }
 P.transport["subzone:valor-s-rest"] = {
-  hash = "41d362",
-  fullHash = "41d362",
-  text = "Valor's Rest. At Silithus's eastern edge, Valor's Rest gives travelers shelter beside its cemetery. At Silithus's eastern border, Valor's Rest stands beside the ramp down from Un'Goro Crater. The Cenarion Circle keeps the camp neutral. Alliance and Horde travelers gather there before crossing into the arid wastes. Its graveyard marks those lost to the desert, where insectoid horrors and ancient threats endanger even the hardiest travelers.",
+  hash = "a54a05",
+  fullHash = "a54a05",
+  text = "Valor's Rest. At Silithus's eastern edge, Valor's Rest gives travelers shelter beside its cemetery. Valor's Rest is a camp beside the ramp that leads down from Un'Goro Crater. The Cenarion Circle keeps the camp neutral. Alliance and Horde travelers gather there before crossing into the arid wastes. Its graveyard marks those lost to the desert, where insectoid horrors and ancient threats endanger even the hardiest travelers.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_valor-s-rest-331a352c1e5291e93b2f/1-0000.mp3", duration = 28.3167347, start = 0},
+    {file = "Audio/Transport/full_subzone_valor-s-rest-1b826da29cbf450dd2d2/1-0000.mp3", duration = 28.3689796, start = 0},
   },
 }
 P.transport["subzone:valormok"] = {
@@ -3026,19 +3026,19 @@ P.transport["subzone:venture-co-base-camp"] = {
   },
 }
 P.transport["subzone:vice"] = {
-  hash = "b2da35",
-  fullHash = "b2da35",
-  text = "Vice. Deadwind ogres hold the Vice beside the road to Karazhan. Their camps and earthen mounds mark a bleak, scarred stretch of Deadwind Pass, where travelers face brute strength and dark magic. The Deadwind ogres hold camps across southern Deadwind Pass, beside the road toward Karazhan. Their rough mounds rise among barren earth and jagged rock. Vengeful ghosts and scavenger vultures haunt much of the canyon, yet the ogres defend their camps with fierce violence.\n\nTravelers on the road between Duskwood and the Swamp of Sorrows must cross their territory. No one knows why the clan chose this bleak, magically scarred waste. Deadwind ogres fight with heavy weapons and dangerous arcane magic. Among them, Deadwind warlocks practice crude but lethal fel sorceries among the earthen mounds. Their camps lie close to Karazhan, the abandoned seat of Medivh.\n\nThe road through the canyon is perilous for wandering scholars and solitary scouts.",
+  hash = "634de5",
+  fullHash = "634de5",
+  text = "Vice. Deadwind ogres hold the Vice beside the road to Karazhan. Their camps and earthen mounds mark a bleak, scarred stretch of Deadwind Pass, where travelers face brute strength and dark magic. Rocky ravines split the Vice, and the Deadwind ogres make their camps among them. Their rough mounds rise among barren earth and jagged rock. Vengeful ghosts and scavenger vultures haunt much of the canyon, yet the ogres defend their camps with fierce violence.\n\nTravelers on the road between Duskwood and the Swamp of Sorrows must cross their territory. No one knows why the clan chose this bleak, magically scarred waste. Deadwind ogres fight with heavy weapons and dangerous arcane magic. Among them, Deadwind warlocks practice crude but lethal fel sorceries among the earthen mounds. Their camps lie close to Karazhan, the abandoned seat of Medivh.\n\nThe road through the canyon is perilous for wandering scholars and solitary scouts.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_vice-59bda95da7df71aed6be/1-0000.mp3", duration = 55.9542857, start = 0},
+    {file = "Audio/Transport/full_subzone_vice-3aff32842a8083ecfa4c/1-0000.mp3", duration = 62.4326531, start = 0},
   },
 }
 P.transport["subzone:vile-reef"] = {
-  hash = "d6121f",
-  fullHash = "d6121f",
-  text = "Vile Reef. Murlocs guard Vile Reef beneath the Great Sea, just off Stranglethorn Vale near Grom'gol Base Camp. Coral, troll ruins, shipwrecks, and giant clams fill its waters. Beneath the Great Sea, Vile Reef lies just offshore from Grom'gol Base Camp. Vivid coral grows across the seabed beside weathered troll ruins and the Altar of the Tides. Territorial murlocs lurk among the coral and shattered ship timbers. They defend the shallows and prey on divers seeking giant clams and rare blue pearls.",
+  hash = "0ad941",
+  fullHash = "0ad941",
+  text = "Vile Reef. Murlocs guard Vile Reef beneath the Great Sea, just off Stranglethorn Vale near Grom'gol Base Camp. Coral, troll ruins, shipwrecks, and giant clams fill its waters. Below the waves at Vile Reef lies a whole sunken world. Vivid coral grows across the seabed beside weathered troll ruins and the Altar of the Tides. Territorial murlocs lurk among the coral and shattered ship timbers. They defend the shallows and prey on divers seeking giant clams and rare blue pearls.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_vile-reef-ca115f7d77ae3ffe57a0/1-0000.mp3", duration = 28.8391837, start = 0},
+    {file = "Audio/Transport/full_subzone_vile-reef-73d649057bab9dde7028/1-0000.mp3", duration = 34.4032653, start = 0},
   },
 }
 P.transport["subzone:wailing-caverns"] = {
@@ -3154,11 +3154,11 @@ P.transport["subzone:woodpaw-hills"] = {
   },
 }
 P.transport["subzone:workshop-entrance"] = {
-  hash = "9f0056",
-  fullHash = "9f0056",
-  text = "Workshop Entrance. Past the Train Depot, Workshop Entrance offers another way into Gnomeregan. The passage skirts the front gates and reaches the Engineering Labs in the irradiated city. Past the Train Depot, Workshop Entrance crosses the cavernous workshop floor toward Gnomeregan’s industrial heart. The opening to the Loading Room lies on one side. The passage runs straight to the Engineering Labs, away from the fortified gates near the surface. There, leper gnomes and troggs contest the way. Those seeking to reclaim the underground capital can use this side door to bypass the first perimeter.",
+  hash = "3eae6f",
+  fullHash = "3eae6f",
+  text = "Workshop Entrance. Past the Train Depot, Workshop Entrance offers another way into Gnomeregan. The passage skirts the front gates and reaches the Engineering Labs in the irradiated city. A cavernous workshop floor stretches ahead toward Gnomeregan’s industrial heart. The opening to the Loading Room lies on one side. The passage runs straight to the Engineering Labs, away from the fortified gates near the surface. There, leper gnomes and troggs contest the way. Those seeking to reclaim the underground capital can use this side door to bypass the first perimeter.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_workshop-entrance-07776078db232b598af5/1-0000.mp3", duration = 43.9118367, start = 0},
+    {file = "Audio/Transport/full_subzone_workshop-entrance-b154ab57cf4c94ec9833/1-0000.mp3", duration = 37.9297959, start = 0},
   },
 }
 P.transport["subzone:writhing-deep"] = {

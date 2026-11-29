@@ -1,0 +1,84 @@
+{
+ "key": "quest:8461",
+ "type": "quest",
+ "name": "Deadwood of the North",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8461
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nafien asks you to thin the Deadwood ranks in northern Felwood. Their numbers concern him near the entrance to Timbermaw Hold.",
+ "sections": [
+  {
+   "title": "Northern Felwood",
+   "body": "Near the entrance to Timbermaw Hold in northern Felwood, Nafien asks you to kill Deadwood Den Watchers, Deadwood Avengers, and Deadwood Shamans. He wants six of each. Return to Nafien there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help?",
+   "aliases": [
+    "who is Nafien",
+    "Nafien request"
+   ],
+   "answer": "Nafien asks you to kill Deadwood Den Watchers, Deadwood Avengers, and Deadwood Shamans in northern Felwood."
+  },
+  {
+   "q": "Where do I find Nafien?",
+   "aliases": [
+    "Nafien location",
+    "where Nafien"
+   ],
+   "answer": "Nafien is in northern Felwood near the entrance to Timbermaw Hold."
+  },
+  {
+   "q": "Which Deadwood does Nafien want killed?",
+   "aliases": [
+    "Deadwood targets",
+    "which Deadwood"
+   ],
+   "answer": "Nafien names Deadwood Den Watchers, Deadwood Avengers, and Deadwood Shamans."
+  },
+  {
+   "q": "How many of each does Nafien ask for?",
+   "aliases": [
+    "Deadwood count",
+    "how many Deadwood"
+   ],
+   "answer": "Nafien asks you to kill six Deadwood Den Watchers, six Deadwood Avengers, and six Deadwood Shamans."
+  },
+  {
+   "q": "Where should I return?",
+   "aliases": [
+    "return to Nafien",
+    "where to go back"
+   ],
+   "answer": "Return to Nafien in northern Felwood near the entrance to Timbermaw Hold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deadwood",
+  "deadwood avengers",
+  "deadwood den watchers",
+  "deadwood of the north",
+  "deadwood shamans",
+  "nafien",
+  "northern felwood",
+  "timbermaw hold"
+ ],
+ "related": [
+  "zone:felwood",
+  "subzone:timbermaw-hold",
+  "topic:shaman"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deadwood of the North"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "key": "quest:5096",
+ "type": "quest",
+ "name": "Scarlet Diversions",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5096
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Executor Derrington sends you against a Scarlet Crusade camp between Felstone Field and Dalson\u2019s Tears. He wants its command tent destroyed and a Scourge banner raised there.",
+ "sections": [
+  {
+   "title": "At the Camp",
+   "body": "High Executor Derrington waits at the Bulwark in the Western Plaguelands. Between Felstone Field and Dalson\u2019s Tears, the Scarlet Crusade has a base camp. You are sent to destroy its command tent and place a Scourge banner at the camp. Then you are to return to Derrington.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives this task?",
+   "aliases": [
+    "who asks",
+    "giver",
+    "derrington task"
+   ],
+   "answer": "High Executor Derrington gives it to you at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "Where is the Scarlet Crusade camp?",
+   "aliases": [
+    "where camp",
+    "scarlet camp location",
+    "camp between fields"
+   ],
+   "answer": "The Scarlet Crusade\u2019s base camp lies between Felstone Field and Dalson\u2019s Tears."
+  },
+  {
+   "q": "What does Derrington want done?",
+   "aliases": [
+    "what do i do",
+    "scarlet diversions task",
+    "what's the job"
+   ],
+   "answer": "Derrington wants you to destroy the camp\u2019s command tent and place a Scourge banner there."
+  },
+  {
+   "q": "Where do I return?",
+   "aliases": [
+    "where turn in",
+    "return to who",
+    "where derrington"
+   ],
+   "answer": "After placing the Scourge banner, you are to return to High Executor Derrington at the Bulwark."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bulwark",
+  "command tent",
+  "dalson's tears",
+  "felstone field",
+  "high executor derrington",
+  "scarlet crusade",
+  "scarlet diversions",
+  "scourge banner"
+ ],
+ "related": [
+  "quest:381",
+  "zone:westernplaguelands",
+  "subzone:bulwark",
+  "subzone:dalson-s-tears",
+  "subzone:felstone-field",
+  "npc:high-executor-derrington",
+  "topic:scourge",
+  "topic:scarlet-crusade"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Scarlet Diversions"
+ ]
+}

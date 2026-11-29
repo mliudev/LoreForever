@@ -1,0 +1,95 @@
+{
+ "key": "quest:95378",
+ "type": "quest",
+ "name": "The Hydra's Head",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95378
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Felflick asks you to kill three leaders and bring back their bones. Their deaths may also break the wards on his cage.",
+ "sections": [
+  {
+   "title": "Felflick's Request",
+   "body": "Felflick asks you to kill Frezzlie Popwhiz, Tyaeha Darkoath and Dazka Shadowsleep. Their deaths would slow the leaders' operations and may remove the wards on his cage. He wants their bones brought back to him.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Cage Unbound",
+   "body": "When you return, Felflick says the cage wards seem to have fallen. He cackles over the leaders' deaths and hints that he has more steps in mind.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks me to kill the leaders?",
+   "aliases": [
+    "who wants them dead",
+    "felflick request"
+   ],
+   "answer": "Felflick asks you to kill Frezzlie Popwhiz, Tyaeha Darkoath and Dazka Shadowsleep, then bring him their bones."
+  },
+  {
+   "q": "Why does Felflick want the leaders killed?",
+   "aliases": [
+    "why kill leaders",
+    "what's the point"
+   ],
+   "answer": "Felflick says their deaths will slow the leaders' operations and may remove the wards on his cage."
+  },
+  {
+   "q": "Who are the three leaders?",
+   "aliases": [
+    "names of leaders",
+    "three heads"
+   ],
+   "answer": "The three leaders are Frezzlie Popwhiz, Tyaeha Darkoath and Dazka Shadowsleep."
+  },
+  {
+   "q": "Where can I find Tyaeha Darkoath?",
+   "aliases": [
+    "tyaeha location",
+    "where is tyaeha"
+   ],
+   "answer": "Tyaeha Darkoath is in the House of Diseases by the creepy tree."
+  },
+  {
+   "q": "Where can I find Dazka Shadowsleep?",
+   "aliases": [
+    "dazka location",
+    "where is dazka"
+   ],
+   "answer": "Dazka Shadowsleep is in the Alchemist ward among the potions."
+  },
+  {
+   "q": "Where can I find Frezzlie Popwhiz?",
+   "aliases": [
+    "frezzlie location",
+    "where is frezzlie"
+   ],
+   "answer": "Frezzlie Popwhiz is beside the slime pits along the encampment's northern ridge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bones",
+  "cage wards",
+  "dazka shadowsleep",
+  "felflick",
+  "frezzlie popwhiz",
+  "hydra's head",
+  "slime pits",
+  "tyaeha darkoath"
+ ],
+ "related": [
+  "quest:95562"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Hydra's Head"
+ ]
+}

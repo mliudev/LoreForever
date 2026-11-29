@@ -1,0 +1,83 @@
+{
+ "key": "quest:5901",
+ "type": "quest",
+ "name": "A Plague Upon Thee",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5901
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mickey Levine at the Bulwark asks you to gather Plagueland Termites in the Eastern Plaguelands. The Empty Termite Jar is meant for the termite mounds.",
+ "sections": [
+  {
+   "title": "Mickey's Request",
+   "body": "At the Bulwark in Tirisfal Glades, Mickey Levine needs Plagueland Termites. You have an Empty Termite Jar for gathering them from the mounds in the Eastern Plaguelands. Once you have one hundred, return to Mickey at the Bulwark.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for termites?",
+   "aliases": [
+    "who wants termites",
+    "Mickey Levine request"
+   ],
+   "answer": "Mickey Levine at the Bulwark in Tirisfal Glades asks you to gather Plagueland Termites."
+  },
+  {
+   "q": "Where do I find Plagueland Termites?",
+   "aliases": [
+    "where termites",
+    "termite mound location"
+   ],
+   "answer": "The termite mounds are in the Eastern Plaguelands."
+  },
+  {
+   "q": "What do I use to gather the termites?",
+   "aliases": [
+    "termite jar",
+    "empty jar"
+   ],
+   "answer": "Use the Empty Termite Jar on the termite mounds."
+  },
+  {
+   "q": "How many termites does Mickey need?",
+   "aliases": [
+    "how many termites",
+    "100 termites"
+   ],
+   "answer": "Mickey asks you to gather one hundred Plagueland Termites."
+  },
+  {
+   "q": "Where do I return with the termites?",
+   "aliases": [
+    "where to take termites",
+    "return to Mickey"
+   ],
+   "answer": "Return to Mickey Levine at the Bulwark in Tirisfal Glades."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a plague upon thee",
+  "bulwark",
+  "eastern plaguelands",
+  "empty termite jar",
+  "mickey levine",
+  "plagueland termites",
+  "termite mounds"
+ ],
+ "related": [
+  "subzone:bulwark",
+  "zone:easternplaguelands",
+  "zone:tirisfal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Plague Upon Thee"
+ ]
+}

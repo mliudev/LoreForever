@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Janice Felstone asks you to find Jeremiah Payson in the Undercity and learn whether he is her kin. If he is, she has a package prepared for him.",
+ "summary": "Royal Overseer Bauhaus sends you to find Jeremiah Payson in the Undercity. If he is indeed Jeremiah Felstone, Janice Felstone's package is meant for him.",
  "sections": [
   {
    "title": "A Family Question",
-   "body": "Janice Felstone has a package for Jeremiah Felstone, but she does not know whether he now lives in the Undercity under the name Jeremiah Payson. You are asked to find him and see if the two names belong to the same man.",
+   "body": "From the Undercity census, Royal Overseer Bauhaus points to Jeremiah Payson as the likely recipient of Janice Felstone's parcel. You are sent to locate Payson near the bank and learn whether he was once Jeremiah Felstone.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "jeremiah felstone",
     "who is jeremiah"
    ],
-   "answer": "Janice Felstone asks you to find Jeremiah Payson in the Undercity and check whether he is Jeremiah Felstone."
+   "answer": "Janice Felstone addressed her package to Jeremiah Felstone, and Royal Overseer Bauhaus sends you to find Jeremiah Payson in the Undercity to confirm he is the same man."
   },
   {
    "q": "Where is Jeremiah Payson?",
@@ -45,7 +45,7 @@
     "janice's request",
     "find jeremiah quest"
    ],
-   "answer": "Janice asks you to find Jeremiah Payson and learn whether he is Jeremiah Felstone."
+   "answer": "Janice wanted her package delivered to Jeremiah Felstone, so Royal Overseer Bauhaus directs you to find Jeremiah Payson in the Undercity and verify his identity."
   },
   {
    "q": "What is the package for?",

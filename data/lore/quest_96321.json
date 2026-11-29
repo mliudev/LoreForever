@@ -1,0 +1,95 @@
+{
+ "key": "quest:96321",
+ "type": "quest",
+ "name": "The Dying God",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96321
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A dying Wild God gives you a corrupted staff and asks you to take it to the crow on Mount Hyjal. The staff brings a grave message about Velician.",
+ "sections": [
+  {
+   "title": "A Branch in Hand",
+   "body": "A dying Wild God gives you a staff, a branch of the world tree, and says it is corrupted. He asks you to bring it to the crow so the Wild Gods may know. His form breaks apart, leaving the faintly glowing staff with a sickly green crystal on the ground.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Crow's Answer",
+   "body": "On Mount Hyjal, the crow reacts with alarm when you show her the staff. You recount what happened, and she recognizes the dying Wild God as Velician, a demigod. She says it takes tremendous power even to wound one of the Wild Gods, and calls the matter grave.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives me the staff?",
+   "aliases": [
+    "who gave staff",
+    "dying god identity"
+   ],
+   "answer": "A dying Wild God gives you the staff and asks you to take it to the crow."
+  },
+  {
+   "q": "What is wrong with the staff?",
+   "aliases": [
+    "staff corrupted",
+    "green crystal staff"
+   ],
+   "answer": "The Wild God says the staff, a branch of the world tree, is corrupted. It has a sickly green crystal fixed to its head."
+  },
+  {
+   "q": "Who is the crow?",
+   "aliases": [
+    "crow on hyjal",
+    "who is the crow"
+   ],
+   "answer": "She is the crow on Mount Hyjal who receives the staff."
+  },
+  {
+   "q": "What does the crow ask about?",
+   "aliases": [
+    "where staff from",
+    "what crow wants"
+   ],
+   "answer": "The crow asks where you found the staff."
+  },
+  {
+   "q": "Who is Velician?",
+   "aliases": [
+    "velician god",
+    "owl wild god"
+   ],
+   "answer": "Velician is a demigod and one of the Wild Gods. The crow recognizes the dying figure as Velician."
+  },
+  {
+   "q": "Why is the matter grave?",
+   "aliases": [
+    "why serious",
+    "wild god danger"
+   ],
+   "answer": "The crow says it takes tremendous power even to hurt a Wild God, and Velician has died."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corrupted staff",
+  "crow",
+  "dying god",
+  "faintly glowing staff",
+  "mount hyjal",
+  "velician",
+  "wild gods",
+  "world tree"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Dying God"
+ ]
+}

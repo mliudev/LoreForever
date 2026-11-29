@@ -289,9 +289,9 @@
     "quest:1022": {
       "1": [
         {
-          "duration": 35.76163265306123,
-          "file": "Audio/Transport/full_quest_1022-285c3520017fcac8def0/1-0000.mp3",
-          "sha256": "ea7c2964876102d0b44702e55e6fb2a80e31d3cf1663526b608ef2661ec9e099",
+          "duration": 35.39591836734694,
+          "file": "Audio/Transport/full_quest_1022-3b538703cdea8043111a/1-0000.mp3",
+          "sha256": "fa025b3e2c4a415b14cd5406016db9b395fc51ea71d95ddfd67686bc2abf3efb",
           "start": 0
         }
       ],
@@ -302,15 +302,15 @@
           "1"
         ]
       },
-      "fullHash": "857c56",
-      "generation": "42edeab0ff9e7bf7c7ca",
-      "hash": "857c56",
+      "fullHash": "3217a2",
+      "generation": "91a5ab48399e02507dfb",
+      "hash": "3217a2",
       "source": {
-        "duration": 35.787755,
+        "duration": 35.422041,
         "file": null,
-        "sha256": "285c3520017fcac8def00f0e325188836aa4ab93f7450eccb71abd16b112b2e2"
+        "sha256": "3b538703cdea8043111ab73bd6193698505d63a37a4bd2adf14b131dea88dd48"
       },
-      "text": "The Howling Vale. Worgen have overrun a ruined shrine at the Howling Vale near Felwood. Sentinel Melyria Frostshadow seeks the cause of their arrival in Ashenvale. Worgen cries echo from a ruined shrine in northern Ashenvale. Beyond a cavern path near the Felwood border, the shrine of Mel'Thandris lies overrun. Sentinel Melyria Frostshadow fears the worgen may bring another disaster to the woodland realm. Night elf sentinels already spend great effort holding back demonic corruption from Felwood."
+      "text": "The Howling Vale. Worgen have overrun a ruined shrine at the Howling Vale near Felwood. Sentinel Melyria Frostshadow seeks the cause of their arrival in Ashenvale. Worgen have suddenly appeared in Kalimdor, and their cries now echo through northern Ashenvale. Beyond a cavern path near the Felwood border, the shrine of Mel'Thandris lies overrun. Sentinel Melyria Frostshadow fears the worgen may bring another disaster to the woodland realm. Night elf sentinels already spend great effort holding back demonic corruption from Felwood."
     },
     "quest:1023": {
       "1": [
@@ -1771,9 +1771,9 @@
     "quest:1094": {
       "1": [
         {
-          "duration": 56.13714285714286,
-          "file": "Audio/Transport/full_quest_1094-eb4c94abfd840ae33584/1-0000.mp3",
-          "sha256": "143048400bef2760d1a415af7b096bb131b5d47201ec32e9adb2722d3251b39d",
+          "duration": 58.14857142857143,
+          "file": "Audio/Transport/full_quest_1094-1113cc8b53e1f7a2c147/1-0000.mp3",
+          "sha256": "df7f6c9eb4d2ee5690f293efe6541543264960b88bb65d38f0c8bcb5a86e6133",
           "start": 0
         }
       ],
@@ -1784,15 +1784,15 @@
           "1"
         ]
       },
-      "fullHash": "072b60",
-      "generation": "e4d5098a5da96fe2359f",
-      "hash": "072b60",
+      "fullHash": "6e982a",
+      "generation": "ec3047977442e50292e9",
+      "hash": "6e982a",
       "source": {
-        "duration": 56.163265,
+        "duration": 58.174694,
         "file": null,
-        "sha256": "eb4c94abfd840ae33584243bd1075cd42f0d8efc4b790f9a0e793a2e2b36a71b"
+        "sha256": "1113cc8b53e1f7a2c1470ffd66b0b5289402994ad6918941e4989249304d335f"
       },
-      "text": "Further Instructions. Ziz Fizziks sends stolen Venture Company plans from Windshear Crag to Ratchet. They may give his rival Sputtervalve an edge. Ziz Fizziks carries the Venture Company’s secrets from Windshear Crag. The company cast him out of its logging operations, and he took sensitive documents with him. He sealed internal manuals and technical schematics in an envelope bound for Ratchet. Among them are blueprints for the experimental Super Reaper 6000. Bitter over his dismissal, Fizziks hopes to find a buyer or ally willing to use what he stole. In Ratchet, the neutral port in the Barrens, engineer Sputtervalve waits. He has little trust or affection for Fizziks, yet their common rival makes the offer hard to refuse. The Steamwheedle-aligned goblins seek ways to weaken the ruthless Venture Company. They eagerly reverse-engineer superior mechanical inventions they come across."
+      "text": "Further Instructions. Ziz Fizziks sends stolen Venture Company plans from Windshear Crag to Ratchet. They may give his rival Sputtervalve an edge. Bitterness drives Ziz Fizziks, and the secrets he carries are his revenge on the Venture Company. The company cast him out of its logging operations, and he took sensitive documents with him. He sealed internal manuals and technical schematics in an envelope bound for Ratchet. Among them are blueprints for the experimental Super Reaper 6000. Bitter over his dismissal, Fizziks hopes to find a buyer or ally willing to use what he stole. In Ratchet, the neutral port in the Barrens, engineer Sputtervalve waits. He has little trust or affection for Fizziks, yet their common rival makes the offer hard to refuse. The Steamwheedle-aligned goblins seek ways to weaken the ruthless Venture Company. They eagerly reverse-engineer superior mechanical inventions they come across."
     },
     "quest:1095": {
       "1": [
@@ -1953,9 +1953,9 @@
     "quest:1104": {
       "1": [
         {
-          "duration": 53.394285714285715,
-          "file": "Audio/Transport/full_quest_1104-12ed30a7e0d351559840/1-0000.mp3",
-          "sha256": "f3c51796a0ae7a890808a850c775ea2f7558212f7351bca100d0145639def176",
+          "duration": 54.70040816326531,
+          "file": "Audio/Transport/full_quest_1104-d7d789d002c301b7396c/1-0000.mp3",
+          "sha256": "c399b651485a478243f5da0c28549f755b3bc4a5ae9bc1c078401f82d9809b00",
           "start": 0
         }
       ],
@@ -1966,22 +1966,22 @@
           "1"
         ]
       },
-      "fullHash": "9b6fc1",
-      "generation": "7605cdbfa88a0efb755b",
-      "hash": "9b6fc1",
+      "fullHash": "dba78b",
+      "generation": "18d3435a07f9683d4000",
+      "hash": "dba78b",
       "source": {
-        "duration": 53.420408,
+        "duration": 54.726531,
         "file": null,
-        "sha256": "12ed30a7e0d351559840535eeabf85a5f93768b4bdc8e03020e141d2dbf122d4"
+        "sha256": "d7d789d002c301b7396c23f4d85c0e6b1e0d2462b8befbab96ebc3c6bb99175c"
       },
-      "text": "Salt Flat Venom. At the Mirage Raceway, Fizzle Brassbolts seeks hotter fuel for his rocket car. He believes scorpid venom from the Shimmering Flats can give it the fierce burn he needs. At the Mirage Raceway, gnomish precision meets goblin audacity in contests of speed and invention. Fizzle Brassbolts wants more from fuel and clockwork parts. He seeks a mixture that burns hotter than common propellants and sends rocket cars racing across the dry salt lake at blistering speed. Scorpids in the Shimmering Flats may hold the key to Fizzle's new fuel. They endure an arid wasteland crusted with salt, and their venom carries an unusual amount of it. Fizzle sees a useful chemical payload in their deadly sting. He believes boiling and refining the venom, then treating it with exotic catalysts, can create the fierce combustion needed to leave the goblin pit crews behind."
+      "text": "Salt Flat Venom. At the Mirage Raceway, Fizzle Brassbolts seeks hotter fuel for his rocket car. He believes scorpid venom from the Shimmering Flats can give it the fierce burn he needs. Gnomish precision and goblin audacity vie across the raceway in contests of speed and invention. Fizzle Brassbolts wants more from fuel and clockwork parts. He seeks a mixture that burns hotter than common propellants and sends rocket cars racing across the dry salt lake at blistering speed. Scorpids in the Shimmering Flats may hold the key to Fizzle's new fuel. They endure an arid wasteland crusted with salt, and their venom carries an unusual amount of it. Fizzle sees a useful chemical payload in their deadly sting. He believes boiling and refining the venom, then treating it with exotic catalysts, can create the fierce combustion needed to leave the goblin pit crews behind."
     },
     "quest:1105": {
       "1": [
         {
-          "duration": 49.136326530612244,
-          "file": "Audio/Transport/full_quest_1105-00ae6a3c6f74de8592bb/1-0000.mp3",
-          "sha256": "e25db6afdc8ee13c1c05ea9941683421d9cab0b1153a02c19f294af5be164a1a",
+          "duration": 49.6065306122449,
+          "file": "Audio/Transport/full_quest_1105-4c8c51cfcefbf194b2f2/1-0000.mp3",
+          "sha256": "f59a35e3d161716d3aa241c738772e85d96b02bf09a00a33a63ad8cc95e56d65",
           "start": 0
         }
       ],
@@ -1992,15 +1992,15 @@
           "1"
         ]
       },
-      "fullHash": "139213",
-      "generation": "9e7453e6045b6e25158b",
-      "hash": "139213",
+      "fullHash": "ded18b",
+      "generation": "031092b2f2da0ad6b11b",
+      "hash": "ded18b",
       "source": {
-        "duration": 49.162449,
+        "duration": 49.606531,
         "file": null,
-        "sha256": "00ae6a3c6f74de8592bbab09c348bc4aba5f0f15413d3d07b27ca2025c277fba"
+        "sha256": "4c8c51cfcefbf194b2f20d90b479ae16b86fd2567d2519ec2135865064ae9c28"
       },
-      "text": "Hardened Shells. At the Mirage Raceway, Wizzle Brassbolts fears his brother’s fuel will eat through their racer. He seeks tortoise shells to shield the tanks. At the Mirage Raceway, Wizzle Brassbolts and his brother race to outdo goblin engineers. Their custom rocket car runs on an experimental fuel mixture his brother has made. The mixture is so potent that Wizzle fears it will eat through the car’s usual chassis and tanks. He needs a container sturdy enough to hold it across the Shimmering Flats. Wizzle turns to the tortoises native to Thousand Needles. Their shells resist harsh elements and mechanical wear, so they may hold where refined metal fails. He hopes to gather the hardened shells and shape them into fuel tanks. They must contain the volatile mixture and keep the rocket car from blowing to pieces."
+      "text": "Hardened Shells. At the Mirage Raceway, Wizzle Brassbolts fears his brother’s fuel will eat through their racer. He seeks tortoise shells to shield the tanks. Wizzle and his brother have set out to outdo the goblin engineers. Their custom rocket car runs on an experimental fuel mixture his brother has made. The mixture is so potent that Wizzle fears it will eat through the car’s usual chassis and tanks. He needs a container sturdy enough to hold it across the Shimmering Flats. Wizzle turns to the tortoises native to Thousand Needles. Their shells resist harsh elements and mechanical wear, so they may hold where refined metal fails. He hopes to gather the hardened shells and shape them into fuel tanks. They must contain the volatile mixture and keep the rocket car from blowing to pieces."
     },
     "quest:1110": {
       "1": [
@@ -2525,9 +2525,9 @@
     "quest:1179": {
       "1": [
         {
-          "duration": 64.20897959183674,
-          "file": "Audio/Transport/full_quest_1179-dfed49c4378f444c671b/1-0000.mp3",
-          "sha256": "132ca617712d8d9561fe43c8ce6edd0a52d2cbc53f520e564284e59d799a8681",
+          "duration": 63.947755102040816,
+          "file": "Audio/Transport/full_quest_1179-c729899f5a1bd0466859/1-0000.mp3",
+          "sha256": "13132567b06e69cb3ffbd2f9b4c4824df1f044af24db9680d6bb140aea227621",
           "start": 0
         }
       ],
@@ -2538,15 +2538,15 @@
           "1"
         ]
       },
-      "fullHash": "96cb62",
-      "generation": "b987477123c3543355b2",
-      "hash": "96cb62",
+      "fullHash": "ff4985",
+      "generation": "185411e1b419707bf2c1",
+      "hash": "ff4985",
       "source": {
-        "duration": 64.235102,
+        "duration": 63.973878,
         "file": null,
-        "sha256": "dfed49c4378f444c671b74f2f25ee32d7c283cbe8c4ed670a55be9662a6a10f0"
+        "sha256": "c729899f5a1bd046685942ba20b1f150b76a6287d6a36653a5aa3c2eb7ec1538"
       },
-      "text": "The Brassbolts Brothers. Pilot Longbeard in Ironforge needs a traveler to carry helmets to the Brassbolts Brothers. Their test drivers keep crashing rocket cars at the Shimmering Flats, so the gnomes need head protection. Pilot Longbeard, a dwarven aviator in Ironforge, has an urgent request from the Shimmering Flats in southern Kalimdor. His friends, the inventive gnome Brassbolts brothers, have settled on its vast salt pans to race experimental machines. Longbeard's military and piloting duties keep him busy, so he cannot carry their supplies himself. The Brassbolts' rocket car races across the salt beds at extraordinary speed. Yet its test drivers keep crashing and suffering severe concussions. Longbeard has gathered a crate of heavy-duty dwarven Siege Engine helmets to protect them. You carry the crate across the sea to Kalimdor, giving the gnomes the protection they need to bring reluctant pilots back behind the wheel."
+      "text": "The Brassbolts Brothers. Pilot Longbeard in Ironforge needs a traveler to carry helmets to the Brassbolts Brothers. Their test drivers keep crashing rocket cars at the Shimmering Flats, so the gnomes need head protection. Pilot Longbeard, a dwarven siege engine pilot in Ironforge, has an urgent request from the Shimmering Flats in southern Kalimdor. His friends, the inventive gnome Brassbolts brothers, have settled on its vast salt pans to race experimental machines. Longbeard's military and piloting duties keep him busy, so he cannot carry their supplies himself. The Brassbolts' rocket car races across the salt beds at extraordinary speed. Yet its test drivers keep crashing and suffering severe concussions. Longbeard has gathered a crate of heavy-duty dwarven Siege Engine helmets to protect them. You carry the crate across the sea to Kalimdor, giving the gnomes the protection they need to bring reluctant pilots back behind the wheel."
     },
     "quest:1195": {
       "1": [
@@ -2837,9 +2837,9 @@
     "quest:1244": {
       "1": [
         {
-          "duration": 37.27673469387755,
-          "file": "Audio/Transport/full_quest_1244-766b43d71da044b0785a/1-0000.mp3",
-          "sha256": "ece0ae143fe012d43354564a42d0c43e82bf042d9cf785f19bfd3450a6cc585e",
+          "duration": 34.37714285714286,
+          "file": "Audio/Transport/full_quest_1244-6739ae835165f6296df4/1-0000.mp3",
+          "sha256": "697d06eaefdffa560fd42f081290cb2e08bb5ef7e2d88c7b9bc2b82ceffc93db",
           "start": 0
         }
       ],
@@ -2850,15 +2850,15 @@
           "1"
         ]
       },
-      "fullHash": "cc8a28",
-      "generation": "60731cf56259ca91b102",
-      "hash": "cc8a28",
+      "fullHash": "05ecef",
+      "generation": "9176f6f5a9dcfb49e144",
+      "hash": "05ecef",
       "source": {
-        "duration": 37.302857,
+        "duration": 34.403265,
         "file": null,
-        "sha256": "766b43d71da044b0785a4a2c6c4c7acf10fba7b435af7709bc4879b9a03cc2e9"
+        "sha256": "6739ae835165f6296df42a39c239d1645c1c08cce08a841792263dd4d220d00e"
       },
-      "text": "The Missing Diplomat. Watcher Backus has brought the search for Stormwind’s missing diplomat to Duskwood. A gathering of Defias bandits at Addle’s Stead may hold a lead. Watcher Backus of the Night Watch brings you to Duskwood. Several weeks ago, an unusually large gathering of Defias bandits came to Addle’s Stead. They usually keep to themselves across the border in Westfall, so their presence in the dark woods is a troubling change. Now you search the abandoned farmstead for the papers they left behind."
+      "text": "The Missing Diplomat. Watcher Backus has brought the search for Stormwind’s missing diplomat to Duskwood. A gathering of Defias bandits at Addle’s Stead may hold a lead. Backus of the Night Watch has been following the Defias through Duskwood. Several weeks ago, an unusually large gathering of Defias bandits came to Addle’s Stead. They usually keep to themselves across the border in Westfall, so their presence in the dark woods is a troubling change. Now you search the abandoned farmstead for the papers they left behind."
     },
     "quest:1245": {
       "1": [
@@ -3149,9 +3149,9 @@
     "quest:1387": {
       "1": [
         {
-          "duration": 37.328979591836735,
-          "file": "Audio/Transport/full_quest_1387-d2a401660a75afc15996/1-0000.mp3",
-          "sha256": "16ec22a5512dbb87f3ab052407b75933b32d09e69477fad2d7fb72d2726505e3",
+          "duration": 41.48244897959184,
+          "file": "Audio/Transport/full_quest_1387-6981384247f00b4eb0a2/1-0000.mp3",
+          "sha256": "fe01d48d4be7316c1b7b4d271f90e7e9ac067ff16bac90c8b3a38f462b05208d",
           "start": 0
         }
       ],
@@ -3162,15 +3162,15 @@
           "1"
         ]
       },
-      "fullHash": "4f7da5",
-      "generation": "c57c4cfb0135a98cabb2",
-      "hash": "4f7da5",
+      "fullHash": "bfd528",
+      "generation": "6072d42028105b4d3b35",
+      "hash": "bfd528",
       "source": {
-        "duration": 37.355102,
+        "duration": 41.508571,
         "file": null,
-        "sha256": "d2a401660a75afc159967c4a106e57656da8b8a2b6660c3664140f90241d6ef9"
+        "sha256": "6981384247f00b4eb0a2c2c02802b370fdf7b83d70f6edc74da1495cc9afabac"
       },
-      "text": "Centaur Bounty. At Nijel's Point, Corporal Melkins sends you after Desolace's centaur clans. He asks for fifteen ears, believing peace cannot come while they remain. At Nijel's Point, Corporal Melkins speaks of Desolace's centaur clans. Each has its own leader and plans. Yet all share the same cruelty. Melkins says peace can come only when the centaur are gone. As you wander Desolace, you hunt centaur and take their ears. Melkins asks you to bring fifteen. He calls this service to the Alliance, bringing the war's end nearer."
+      "text": "Centaur Bounty. At Nijel's Point, Corporal Melkins sends you after Desolace's centaur clans. He asks for fifteen ears, believing peace cannot come while they remain. Corporal Melkins looks across Desolace and sees not one enemy but many clans of centaur. Each has its own leader and plans. Yet all share the same cruelty. Melkins says peace can come only when the centaur are gone. As you wander Desolace, you hunt centaur and take their ears. Melkins asks you to bring fifteen. He calls this service to the Alliance, bringing the war's end nearer."
     },
     "quest:1431": {
       "1": [
@@ -3227,9 +3227,9 @@
     "quest:1442": {
       "1": [
         {
-          "duration": 64.44408163265307,
-          "file": "Audio/Transport/full_quest_1442-da8b5737cf7f4982964f/1-0000.mp3",
-          "sha256": "6a92338ae2e3a4344aaad08464ebf44976e569330d6843d99b701645bfc542c1",
+          "duration": 64.15673469387755,
+          "file": "Audio/Transport/full_quest_1442-55edc7c8707f4581fadd/1-0000.mp3",
+          "sha256": "9fecfe6209d97f436443a482b6e3a61fb0e715acca9601b72454e878852824eb",
           "start": 0
         }
       ],
@@ -3240,15 +3240,15 @@
           "1"
         ]
       },
-      "fullHash": "ef8ff9",
-      "generation": "b98d66c72fb24049e0b5",
-      "hash": "ef8ff9",
+      "fullHash": "4b6c33",
+      "generation": "97f86485103fd5b0c008",
+      "hash": "4b6c33",
       "source": {
-        "duration": 64.470204,
+        "duration": 64.182857,
         "file": null,
-        "sha256": "da8b5737cf7f4982964fe9ae529f84bcf1ac2fd70bb0e5251b411c0e6bdc45a4"
+        "sha256": "55edc7c8707f4581fadda0ff102ed3a6a97873dc40daef5fde99d6440b88b55c"
       },
-      "text": "Seeking the Kor Gem. You cross the sea to Darkshore seeking a Kor gem for Jordan Stilwell. Thundris Windweaver sends an Alliance paladin initiate into Blackfathom Deeps, where naga have corrupted the potent stone. Jordan needs it for his craft. Paladins in training travel across the sea to Darkshore for materials Jordan Stilwell needs. In Auberdine, the night elf Thundris Windweaver remembers the human blacksmith with respect. Night elves keep their distance, and some fallen humans have betrayed their trust. Yet Thundris believes paladins can still follow a righteous path. He tells them where ancient gems may be found. Blackfathom Deeps lies beneath Ashenvale's foggy northwestern coast. Twilight's Hammer cultists and treacherous sea-dwellers dwell in its submerged halls. Naga priestesses channel foul magic through ancient Kor gems. The gem you seek lies deep within the temple complex, among its dark halls and dangerous inhabitants."
+      "text": "Seeking the Kor Gem. You cross the sea to Darkshore seeking a Kor gem for Jordan Stilwell. Thundris Windweaver sends an Alliance paladin initiate into Blackfathom Deeps, where naga have corrupted the potent stone. Jordan needs it for his craft. Jordan Stilwell's name opens a door for paladins in training who cross the sea to Darkshore. In Auberdine, the night elf Thundris Windweaver remembers the human blacksmith with respect. Night elves keep their distance, and some fallen humans have betrayed their trust. Yet Thundris believes paladins can still follow a righteous path. He tells them where ancient gems may be found. Blackfathom Deeps lies beneath Ashenvale's foggy northwestern coast. Twilight's Hammer cultists and treacherous sea-dwellers dwell in its submerged halls. Naga priestesses channel foul magic through ancient Kor gems. The gem you seek lies deep within the temple complex, among its dark halls and dangerous inhabitants."
     },
     "quest:1447": {
       "1": [
@@ -3435,9 +3435,9 @@
     "quest:149": {
       "1": [
         {
-          "duration": 51.87918367346939,
-          "file": "Audio/Transport/full_quest_149-27b703622bb1bd37b76a/1-0000.mp3",
-          "sha256": "5e99f0649e4139339a9a8bb0c0a6da333bdacac77c1b4fe2ddb32654f54298d3",
+          "duration": 54.62204081632653,
+          "file": "Audio/Transport/full_quest_149-13c598a2f97cc7ed9239/1-0000.mp3",
+          "sha256": "56d557f1832dce29665bf01e08d62caaf98b27e9656151c34de0abb9d04aa6f4",
           "start": 0
         }
       ],
@@ -3448,15 +3448,15 @@
           "1"
         ]
       },
-      "fullHash": "e8bd9f",
-      "generation": "2ca9c7c2f39770e7e261",
-      "hash": "e8bd9f",
+      "fullHash": "3782c4",
+      "generation": "e698de829d1d0dac1d28",
+      "hash": "3782c4",
       "source": {
-        "duration": 51.905306,
+        "duration": 54.648163,
         "file": null,
-        "sha256": "27b703622bb1bd37b76a18d255a3d80c660b19fd21fda8a529ded987f025224f"
+        "sha256": "13c598a2f97cc7ed9239e5402a87a66764ddf76803bb809241f3dafc817e76fe"
       },
-      "text": "Ghost Hair Thread. In Duskwood, Madame Eva seeks ghost hair to spin into Ghost Hair Thread for Abercrombie. She sends you south of Darkshire to Blind Mary at an abandoned farmhouse, where an ethereal comb can gather hair from the tormented spirit. Madame Eva needs ghost hair to spin thread for Abercrombie. Linen and wool cannot serve Duskwood's rituals, so she gives you a Spectral Comb to gather strands from a spirit. The comb passes through the veil of death and catches loose spectral hair without violence. South of Darkshire, Blind Mary haunts an abandoned farmhouse. The tormented spirit despairs over her appearance and screams at intruders to look away. In anguish over what she had become, she tore out her own eyes. The Spectral Comb offers brief comfort: she can groom her ghostly hair, though her torment continues."
+      "text": "Ghost Hair Thread. In Duskwood, Madame Eva seeks ghost hair to spin into Ghost Hair Thread for Abercrombie. She sends you south of Darkshire to Blind Mary at an abandoned farmhouse, where an ethereal comb can gather hair from the tormented spirit. Madame Eva relies on occult materials for her work and her protective enchantments. Linen and wool cannot serve Duskwood's rituals, so she gives you a Spectral Comb to gather strands from a spirit. The comb passes through the veil of death and catches loose spectral hair without violence. South of Darkshire, Blind Mary haunts an abandoned farmhouse. The tormented spirit despairs over her appearance and screams at intruders to look away. In anguish over what she had become, she tore out her own eyes. The Spectral Comb offers brief comfort: she can groom her ghostly hair, though her torment continues."
     },
     "quest:150": {
       "1": [
@@ -3591,9 +3591,9 @@
     "quest:1511": {
       "1": [
         {
-          "duration": 38.713469387755104,
-          "file": "Audio/Transport/full_quest_1511-294ccdcbc291aa453bd1/1-0000.mp3",
-          "sha256": "b13dfd53ed3c8bc7cc0c5041e3dd02be77a2acbb3bc657e1d6144fcae4d277fb",
+          "duration": 34.795102040816325,
+          "file": "Audio/Transport/full_quest_1511-57a81d318640d4c0af73/1-0000.mp3",
+          "sha256": "681cf54b67b2fe53a8f70ec5136454dce5b583dc48e6a36ba64983a2a9e9a9b7",
           "start": 0
         }
       ],
@@ -3604,15 +3604,15 @@
           "1"
         ]
       },
-      "fullHash": "607568",
-      "generation": "6b5a6c455efa6d3e0b07",
-      "hash": "607568",
+      "fullHash": "8bc9c0",
+      "generation": "13b96263f47d026ca419",
+      "hash": "8bc9c0",
       "source": {
-        "duration": 38.739592,
+        "duration": 34.821224,
         "file": null,
-        "sha256": "294ccdcbc291aa453bd1504d0584cda6240356da2d119a406bd7e6d60d6c4b49"
+        "sha256": "57a81d318640d4c0af73e61959e0ddeaf7a617ace0f28bfd4deacf5aaaca063c"
       },
-      "text": "Ken'zigla's Draught. On the road to Camp Taurajo, Dogran's life depends on Ken'zigla's Draught. The troll apothecary prepared it in the Stonetalon Mountains for the missing operative. After the first courier failed to return, Ken'zigla prepared another dose. The troll apothecary had sent that emissary to find medicine for the missing scout Dogran. His draught is volatile and powerful. Half a dose gives a mortally wounded soldier strength to move without making the wounds bleed anew. The rest must wait until the next day, when it completes the recovery."
+      "text": "Ken'zigla's Draught. On the road to Camp Taurajo, Dogran's life depends on Ken'zigla's Draught. The troll apothecary prepared it in the Stonetalon Mountains for the missing operative. After the first courier failed to return, Ken'zigla prepared another dose. That emissary had come to the troll apothecary for medicine for the missing scout Dogran. His draught is volatile and powerful. Half a dose gives a mortally wounded soldier strength to move without making the wounds bleed anew. The rest must wait until the next day, when it completes the recovery."
     },
     "quest:1512": {
       "1": [
@@ -4319,9 +4319,9 @@
     "quest:167": {
       "1": [
         {
-          "duration": 37.95591836734694,
-          "file": "Audio/Transport/full_quest_167-16342b8c6247e6dfbf6b/1-0000.mp3",
-          "sha256": "69decd3b6f3e5ee45849c4af207ee1dab2939a74342c040a391d237440086b74",
+          "duration": 35.76163265306123,
+          "file": "Audio/Transport/full_quest_167-d606d93275f2b21440a1/1-0000.mp3",
+          "sha256": "7604243030e698695b9151cc6eedd862c76e04f29256f71329bf40cbfba79e95",
           "start": 0
         }
       ],
@@ -4332,15 +4332,15 @@
           "1"
         ]
       },
-      "fullHash": "f6db6d",
-      "generation": "42a8ee5e922b133daedf",
-      "hash": "f6db6d",
+      "fullHash": "c37d96",
+      "generation": "0f33353dda99e57f90ae",
+      "hash": "c37d96",
       "source": {
-        "duration": 37.982041,
+        "duration": 35.787755,
         "file": null,
-        "sha256": "16342b8c6247e6dfbf6bc7991abdbe5481e09d5e17c0b377a74db0a53ead079f"
+        "sha256": "d606d93275f2b21440a1e19b0afaa5514686e2937aca10594d94e9752175751f"
       },
-      "text": "Oh Brother. . .. In Stormwind, Wilder Thistlenettle waits after escaping a cave-in beneath Moonbrook. His brother, Foreman Thistlenettle, and the rest of the crew remain behind the rubble, and Wilder asks you to find his brother or recover the dwarf's Explorers' League Badge. Wilder Thistlenettle and his brother worked for a mining company in the tunnels beneath Moonbrook. Then thieves swarmed the mines, and a cave-in sealed the lower passages. Wilder escaped to Stormwind. His brother and the rest of the crew remained trapped behind the rubble."
+      "text": "Oh Brother. . .. In Stormwind, Wilder Thistlenettle waits after escaping a cave-in beneath Moonbrook. His brother, Foreman Thistlenettle, and the rest of the crew remain behind the rubble, and Wilder asks you to find his brother or recover the dwarf's Explorers' League Badge. Both Thistlenettle brothers worked in the tunnels for a mining company. Then thieves swarmed the mines, and a cave-in sealed the lower passages. Wilder escaped to Stormwind. His brother and the rest of the crew remained trapped behind the rubble."
     },
     "quest:169": {
       "1": [
@@ -5463,9 +5463,9 @@
     "quest:1838": {
       "1": [
         {
-          "duration": 68.41469387755102,
-          "file": "Audio/Transport/full_quest_1838-c258119bd6014aac954f/1-0000.mp3",
-          "sha256": "c74ccbd2bdaf5e6c20965be4e9f600a6b3191915cd493011ab4fdc62e0f054da",
+          "duration": 71.28816326530612,
+          "file": "Audio/Transport/full_quest_1838-d7ed1a2b7bc6daff0c68/1-0000.mp3",
+          "sha256": "1a24828df08e2ba3d99cac6f90974943f99c32aef99d7cf909097831df805e23",
           "start": 0
         }
       ],
@@ -5476,15 +5476,15 @@
           "1"
         ]
       },
-      "fullHash": "3279b9",
-      "generation": "ad8226810279f02b2fba",
-      "hash": "3279b9",
+      "fullHash": "dc021e",
+      "generation": "6b15712af7e42bcfd9e2",
+      "hash": "dc021e",
       "source": {
-        "duration": 68.440816,
+        "duration": 71.314286,
         "file": null,
-        "sha256": "c258119bd6014aac954fec6d5db413875cbaa2e861fa0e2aaaa5ce142431b9ee"
+        "sha256": "d7ed1a2b7bc6daff0c68c01a37dfee569a00eac256ddcb94a1b950019a46b2c7"
       },
-      "text": "Brutal Armor. In the northern Barrens, a warrior faces Thun'grim Firegaze's test. The near-blind smith sends seasoned Horde warriors across distant lands for rare ingredients and smelting agents. Bring him what his scroll calls for, and he can begin forging a full set of brutal battle gear. In the northern Barrens, Thun'grim Firegaze listens for news of war. The veteran orc smith's eyesight is failing, yet no hand at the forge is more skilled. Rumors tell him of a warrior whose strength and valor surpass those of ordinary soldiers. So Thun'grim sets out to forge mail fit for the fiercest battles across Kalimdor and the Eastern Kingdoms. Thun'grim's armor requires more than common ore. By firelight, his failing eyes guide him as he writes a precise scroll for the core chestpiece. It calls for refined iron, smoky iron ingots carried by burrowing kobolds, powdered azurite worked by miners across the sea, and a volatile vial of phlogiston. Only a warrior ready for trials across distant lands can gather all the required materials."
+      "text": "Brutal Armor. In the northern Barrens, a warrior faces Thun'grim Firegaze's test. The near-blind smith sends seasoned Horde warriors across distant lands for rare ingredients and smelting agents. Bring him what his scroll calls for, and he can begin forging a full set of brutal battle gear. Thun'grim Firegaze keeps to his hill and listens for any rumor of war. The veteran orc smith's eyesight is failing, yet no hand at the forge is more skilled. Rumors tell him of a warrior whose strength and valor surpass those of ordinary soldiers. So Thun'grim sets out to forge mail fit for the fiercest battles across Kalimdor and the Eastern Kingdoms. Thun'grim's armor requires more than common ore. By firelight, his failing eyes guide him as he writes a precise scroll for the core chestpiece. It calls for refined iron, smoky iron ingots carried by burrowing kobolds, powdered azurite worked by miners across the sea, and a volatile vial of phlogiston. Only a warrior ready for trials across distant lands can gather all the required materials."
     },
     "quest:1839": {
       "1": [
@@ -5593,9 +5593,9 @@
     "quest:1843": {
       "1": [
         {
-          "duration": 52.27102040816327,
-          "file": "Audio/Transport/full_quest_1843-8c5226006835a7fcc0cb/1-0000.mp3",
-          "sha256": "21b98c295a26d03f727a5471c6cc5812cfa717475e7a3246bfd5a79834bb0358",
+          "duration": 52.97632653061225,
+          "file": "Audio/Transport/full_quest_1843-0b1fa12271a0fdaacbd3/1-0000.mp3",
+          "sha256": "d2509caae5ec41248f12fbfd443dcd5d20b1b39a74d46a879710c94f713d6d4e",
           "start": 0
         }
       ],
@@ -5606,15 +5606,15 @@
           "1"
         ]
       },
-      "fullHash": "c944ac",
-      "generation": "ee021fb0c8b7bf0c7488",
-      "hash": "c944ac",
+      "fullHash": "d90046",
+      "generation": "e17ef8069dbd200c3ca7",
+      "hash": "d90046",
       "source": {
-        "duration": 52.297143,
+        "duration": 53.002449,
         "file": null,
-        "sha256": "8c5226006835a7fcc0cb48c64b001d176b1eb757666b62b64903cbf075731532"
+        "sha256": "0b1fa12271a0fdaacbd3cb5f7167da9ff9de814dbfd8cd97eab3ef3699a00e1d"
       },
-      "text": "Brutal Gauntlets. In Durotar, Ula'elek has finished Brutal Gauntlets for a seasoned Horde warrior. Rare materials from distant lands went into the work, meant to honor both maker and bearer. In Durotar, Ula'elek brings his lineage and skill to armor for a seasoned frontline warrior. He shapes brutal gauntlets from hardened trophies taken from dangerous foes. The finished armor can withstand fierce blows and strengthen the wearer's attacks. Among orcs and trolls, fine arms and armor carry the forge's prestige and the maker's spirit into battle. When Ula'elek presents the finished gauntlets, he entrusts a warrior with his ancestors' legacy. He expects a champion who wears them to answer that craft with courage, martial discipline, and strength."
+      "text": "Brutal Gauntlets. In Durotar, Ula'elek has finished Brutal Gauntlets for a seasoned Horde warrior. Rare materials from distant lands went into the work, meant to honor both maker and bearer. Ula'elek has both the skill and the lineage to forge armor fit for a frontline warrior. He shapes brutal gauntlets from hardened trophies taken from dangerous foes. The finished armor can withstand fierce blows and strengthen the wearer's attacks. Among orcs and trolls, fine arms and armor carry the forge's prestige and the maker's spirit into battle. When Ula'elek presents the finished gauntlets, he entrusts a warrior with his ancestors' legacy. He expects a champion who wears them to answer that craft with courage, martial discipline, and strength."
     },
     "quest:1844": {
       "1": [
@@ -6867,9 +6867,9 @@
     "quest:254": {
       "1": [
         {
-          "duration": 28.57795918367347,
-          "file": "Audio/Transport/full_quest_254-4ace5b09e47f60f3c4b9/1-0000.mp3",
-          "sha256": "bab4dc03e3602c2d68ec03c304d46c6414bdd091467048e8556112d44bccb2b0",
+          "duration": 29.231020408163268,
+          "file": "Audio/Transport/full_quest_254-356dfaca590a63d8a394/1-0000.mp3",
+          "sha256": "e852782433662dd8a5891808cf31ac7e2dce426be1b290a1524e451986fd7768",
           "start": 0
         }
       ],
@@ -6880,15 +6880,15 @@
           "1"
         ]
       },
-      "fullHash": "6566df",
-      "generation": "386849d55006339b4f6a",
-      "hash": "6566df",
+      "fullHash": "5a693c",
+      "generation": "4362d4c0711315d69ab4",
+      "hash": "5a693c",
       "source": {
-        "duration": 28.604082,
+        "duration": 29.257143,
         "file": null,
-        "sha256": "4ace5b09e47f60f3c4b9b44da4628fb0d80837e02ebdcbad007c9b3b4a874334"
+        "sha256": "356dfaca590a63d8a39486d0a73a5d3d09b1ba025c612bfd85d515200603f753"
       },
-      "text": "Digging Through the Dirt. At Raven Hill Cemetery, you search for the Embalmer’s missing heart. A mound marked Eliza may hold the answer, buried beneath the dirt. At Raven Hill Cemetery, one patch of loose soil bears the name Eliza. Other graves in Duskwood lie open to scavengers or feral ghouls, yet this earth was laid with care. Dig beneath the topsoil and you find splintered coffin boards. They cover the remnant the Embalmer meant to hide from daylight."
+      "text": "Digging Through the Dirt. At Raven Hill Cemetery, you search for the Embalmer’s missing heart. A mound marked Eliza may hold the answer, buried beneath the dirt. One patch of loose soil in the cemetery stands apart from the rest. Other graves in Duskwood lie open to scavengers or feral ghouls, yet this earth was laid with care. Dig beneath the topsoil and you find splintered coffin boards. They cover the remnant the Embalmer meant to hide from daylight."
     },
     "quest:256": {
       "1": [
@@ -7751,9 +7751,9 @@
     "quest:296": {
       "1": [
         {
-          "duration": 65.5934693877551,
-          "file": "Audio/Transport/full_quest_296-c8b17195f50cc1da8bee/1-0000.mp3",
-          "sha256": "c39e01b0f663bce92dbd0b5c5a7dbe0ffbd46d5559e7e747a45e80d9d8dd1a63",
+          "duration": 57.02530612244898,
+          "file": "Audio/Transport/full_quest_296-fd7c0ecdab42fe85d081/1-0000.mp3",
+          "sha256": "ee365a3a98d0b199c8e7025f9eda200cb7a227cfa83b7d1b8ad9873f20d826ac",
           "start": 0
         }
       ],
@@ -7764,15 +7764,15 @@
           "1"
         ]
       },
-      "fullHash": "4b6167",
-      "generation": "e66e0174f35f8dbc2865",
-      "hash": "4b6167",
+      "fullHash": "387f38",
+      "generation": "125e869ad23e213e97b5",
+      "hash": "387f38",
       "source": {
-        "duration": 65.619592,
+        "duration": 57.051429,
         "file": null,
-        "sha256": "c8b17195f50cc1da8bee05116553f4ed9ecc22e4da901760ec736fb283572c24"
+        "sha256": "fd7c0ecdab42fe85d08124517247e0b92fff3c395d6ca7ecfb4a2ac028afad3b"
       },
-      "text": "Ormer's Revenge. Ormer Ironbraid seeks vengeance at Whelgar Excavation Site. He believes Sarltooth led the raptor attack that slaughtered dwarven excavators, and asks you to bring back one of its talons as proof. After the Explorer's League diggers were slaughtered at Whelgar Excavation Site, Ormer Ironbraid watched the raptors from his ridge. One beast stood larger than the rest. Sarltooth perched above the dig works, where Ormer saw it lead the pack that drove the dwarves out. To Ormer, Sarltooth was more than a wild beast. He believed it had led the attack on King Magni Bronzebeard's subjects. Ormer demands death for the massacre. He sends you up the high paths along the excavation walls to kill Sarltooth. Bring back one of the raptor's formidable talons, and the fallen workers will be avenged. Ormer wants the marshes to know that attacks on dwarven expeditions will not go unanswered."
+      "text": "Ormer's Revenge. Ormer Ironbraid seeks vengeance at Whelgar Excavation Site. He believes Sarltooth led the raptor attack that slaughtered dwarven excavators, and asks you to bring back one of its talons as proof. After the Explorer's League diggers were slaughtered at Whelgar Excavation Site, Ormer Ironbraid watched the raptors from his ridge. One beast stood larger than the rest. Sarltooth perched above the dig works. To Ormer, Sarltooth was more than a wild beast. He believed it had led the attack on King Magni Bronzebeard's subjects. Ormer demands death for the massacre. He sends you up the high paths along the excavation walls to kill Sarltooth. Bring back one of the raptor's formidable talons, and the fallen workers will be avenged. Ormer wants the marshes to know that attacks on dwarven expeditions will not go unanswered."
     },
     "quest:2962": {
       "1": [
@@ -8245,9 +8245,9 @@
     "quest:3370": {
       "1": [
         {
-          "duration": 37.30285714285714,
-          "file": "Audio/Transport/full_quest_3370-6b8a706b6141835993ee/1-0000.mp3",
-          "sha256": "f2e3f6936fb8dc5250a792c47e70a21123312a673359f39683c0e2d3ae923dc5",
+          "duration": 39.26204081632653,
+          "file": "Audio/Transport/full_quest_3370-8fdc57c6be5ccfc9b6ce/1-0000.mp3",
+          "sha256": "640981c794f2bbd926fb3bcdc53ec4168c466b88c09c963ab2210260c674b63b",
           "start": 0
         }
       ],
@@ -8258,15 +8258,15 @@
           "1"
         ]
       },
-      "fullHash": "4f4a12",
-      "generation": "27a069da9aa2f41a0f13",
-      "hash": "4f4a12",
+      "fullHash": "885d7b",
+      "generation": "925547aa1a7110742a6d",
+      "hash": "885d7b",
       "source": {
-        "duration": 37.32898,
+        "duration": 39.288163,
         "file": null,
-        "sha256": "6b8a706b6141835993ee9bc9cca9b66bbe69a6999621b20e73c58dedeb3e3045"
+        "sha256": "8fdc57c6be5ccfc9b6ce4ea3864b566ba25a7237385c9826644b95a028461f6c"
       },
-      "text": "In Nightmares. Falla Sagewind sends a glowing shard to the elder druids in Darnassus. It holds the essence of the Emerald Dream, clouded by dark visions. Falla Sagewind sees more than a crystal in the glowing shard recovered from the depths of Wailing Caverns. Within it lies the pure essence of the Emerald Dream. Yet the shard shows fearful visions where nature should be in harmony. Shaken, Falla will study it no further. She sends you to carry the shard to the senior druids of the Cenarion Circle."
+      "text": "In Nightmares. Falla Sagewind sends a glowing shard to the elder druids in Darnassus. It holds the essence of the Emerald Dream, clouded by dark visions. The glowing shard from the depths of Wailing Caverns is no common crystal, as Falla Sagewind soon sees. Within it lies the pure essence of the Emerald Dream. Yet the shard shows fearful visions where nature should be in harmony. Shaken, Falla will study it no further. She sends you to carry the shard to the senior druids of the Cenarion Circle."
     },
     "quest:34": {
       "1": [
@@ -8401,9 +8401,9 @@
     "quest:347": {
       "1": [
         {
-          "duration": 64.07836734693878,
-          "file": "Audio/Transport/full_quest_347-6c71f0bd4f3a43a8c732/1-0000.mp3",
-          "sha256": "e726d552d2e6a25948156980cb4fdd14dd4c9d8d025732e91235310d4e9fdd9c",
+          "duration": 65.12326530612245,
+          "file": "Audio/Transport/full_quest_347-48f46e07132178679d42/1-0000.mp3",
+          "sha256": "c2b64e99dea0829f08655754b5c29b918d6403284db1b3b7ba5e5775fd48e028",
           "start": 0
         }
       ],
@@ -8414,15 +8414,15 @@
           "1"
         ]
       },
-      "fullHash": "530f51",
-      "generation": "972dc6127c3427387c01",
-      "hash": "530f51",
+      "fullHash": "9360ec",
+      "generation": "4931934552c74c4f37f7",
+      "hash": "9360ec",
       "source": {
-        "duration": 64.078367,
+        "duration": 65.149388,
         "file": null,
-        "sha256": "6c71f0bd4f3a43a8c7325be711ad7cc3b7c3f2ec8fff07fb044b192af7d0fc6e"
+        "sha256": "48f46e07132178679d42f7b5f451162f67822000ec66ea83cb32359c2487b88e"
       },
-      "text": "Rethban Ore. In Redridge, Rethban Ore is needed at Northshire Abbey for its dark color. Foreman Oslow sends you into Rethban Caverns to gather the soft mineral, which cannot make strong weapons or armor. Scribes at Northshire Abbey prize Rethban Ore for its dark, flat color. Bart Rethban discovered it, but the mineral has little use at an armorer’s anvil. Smelted metal from the ore is too weak for sturdy weapons or plate. Its raw color instead makes a valued base for manuscript dyes. The main ore deposits lie in Redridge’s northern mountains, inside Rethban Caverns. Lakeshire’s stoneworkers have left, driven out by a fierce band of Redridge gnolls. The gnolls force drudgers to chip ore from the rocky veins for their own crude purposes. Brother Paxton, a monk at Northshire Abbey, needs the pigment to copy historic texts. His work on The Stresses of Iron has stopped without the proper dye. Messengers and adventurers now travel into gnoll-held territory to bring him the raw stone."
+      "text": "Rethban Ore. In Redridge, Rethban Ore is needed at Northshire Abbey for its dark color. Foreman Oslow sends you into Rethban Caverns to gather the soft mineral, which cannot make strong weapons or armor. The mineral gives scribes a dark, flat base for their inks and dyes. Bart Rethban discovered it, but the mineral has little use at an armorer’s anvil. Smelted metal from the ore is too weak for sturdy weapons or plate. Its raw color instead makes a valued base for manuscript dyes. The main ore deposits lie in Redridge’s northern mountains, inside Rethban Caverns. Lakeshire’s stoneworkers have left, driven out by a fierce band of Redridge gnolls. The gnolls force drudgers to chip ore from the rocky veins for their own crude purposes. Brother Paxton, a monk at Northshire Abbey, needs the pigment to copy historic texts. His work on The Stresses of Iron has stopped without the proper dye. Messengers and adventurers now travel into gnoll-held territory to bring him the raw stone."
     },
     "quest:350": {
       "1": [
@@ -8505,9 +8505,9 @@
     "quest:3567": {
       "1": [
         {
-          "duration": 18.677551020408163,
-          "file": "Audio/Transport/full_quest_3567-3a5b3d202f8739bbb31f/1-0000.mp3",
-          "sha256": "a8ce8d401dc2ace3112c23e17fa5d93c346d2503885aedaa58b2fb076de99b6e",
+          "duration": 18.5730612244898,
+          "file": "Audio/Transport/full_quest_3567-499682469e7c0bb0c7e3/1-0000.mp3",
+          "sha256": "b21b8a7b21d4918d11c1d8f10908b9f3bc05917323e631e113d574fc935e18bc",
           "start": 0
         }
       ],
@@ -8518,15 +8518,15 @@
           "1"
         ]
       },
-      "fullHash": "563c03",
-      "generation": "7d36de83cf580ea62873",
-      "hash": "563c03",
+      "fullHash": "65bbfe",
+      "generation": "9663ba1ef71ee1d05dac",
+      "hash": "65bbfe",
       "source": {
-        "duration": 18.703673,
+        "duration": 18.599184,
         "file": null,
-        "sha256": "3a5b3d202f8739bbb31fd046afd29c73e03765698a483c8e8be398f309d451b6"
+        "sha256": "499682469e7c0bb0c7e3b13f929aaf468f9fb5f7656a2e0ac5f500e81c751203"
       },
-      "text": "To the Top. Marli Wishrunner offers you a view from one of Feralas's twin colossals, with one warning: the way up is one way. Marli Wishrunner can send you to the top of one of Feralas's twin colossals for a view. She warns you to think about how you will get down. The journey goes only one way."
+      "text": "To the Top. Marli Wishrunner offers you a view from one of Feralas's twin colossals, with one warning: the way up is one way. Marli Wishrunner can lift a traveler to the summit of a colossal. She warns you to think about how you will get down. The journey goes only one way."
     },
     "quest:373": {
       "1": [
@@ -9103,9 +9103,9 @@
     "quest:4581": {
       "1": [
         {
-          "duration": 65.12326530612245,
-          "file": "Audio/Transport/full_quest_4581-fad55a1de5812e18112c/1-0000.mp3",
-          "sha256": "46bffc10e78b9251d85c19ab3f7976e35005f149286b974777d46b55e3a8a8f8",
+          "duration": 68.38857142857142,
+          "file": "Audio/Transport/full_quest_4581-09cc87674d8d6d0bbbde/1-0000.mp3",
+          "sha256": "1ba3feaac0028e6f18ffc49ecab8a506b00932b4759c38e9f357cd9c4445008b",
           "start": 0
         }
       ],
@@ -9116,15 +9116,15 @@
           "1"
         ]
       },
-      "fullHash": "c3aff5",
-      "generation": "de13056ce8d8e2552c68",
-      "hash": "c3aff5",
+      "fullHash": "f370bb",
+      "generation": "037accfa96277460c71b",
+      "hash": "f370bb",
       "source": {
-        "duration": 65.123265,
+        "duration": 68.388571,
         "file": null,
-        "sha256": "fad55a1de5812e18112c3ca76986c5d26c360d6a9f0d930cf54febf336820275"
+        "sha256": "09cc87674d8d6d0bbbdee91be36cf0cace48bae50013f5e97276bfdb9be92c02"
       },
-      "text": "Kayneth Stillwind. In Ashenvale, Sentinel Shindrell Swiftfire sends a scouting report east from Astranaar. Druid Kayneth Stillwind needs help watching corruption spread through the ancient woods. In Astranaar, Sentinel Shindrell Swiftfire watches over western Ashenvale. Kayneth Stillwind, a druid at Forest Song in the eastern forest, has asked her to judge the region's security. Shifting wildlife and dark omens along the coasts and through the woods trouble him. So Swiftfire seals her observations in a note and entrusts it to a traveler crossing the dangerous central forest. The road to Forest Song crosses Nightsong Woods, where satyrs encroach, wildlife turns hostile, and the Horde ventures from the south. At the shrine, Kayneth Stillwind studies the balance of Ashenvale's natural spirits. Swiftfire's report confirms his fear: corruption spreads through the forest, neither confined to one place nor passing quickly. The druids need more help to confront the wickedness taking root."
+      "text": "Kayneth Stillwind. In Ashenvale, Sentinel Shindrell Swiftfire sends a scouting report east from Astranaar. Druid Kayneth Stillwind needs help watching corruption spread through the ancient woods. Shindrell Swiftfire is a Sentinel of Astranaar, and western Ashenvale is hers to watch. Kayneth Stillwind, a druid at Forest Song in the eastern forest, has asked her to judge the region's security. Shifting wildlife and dark omens along the coasts and through the woods trouble him. So Swiftfire seals her observations in a note and entrusts it to a traveler crossing the dangerous central forest. The road to Forest Song crosses Nightsong Woods, where satyrs encroach, wildlife turns hostile, and the Horde ventures from the south. At the shrine, Kayneth Stillwind studies the balance of Ashenvale's natural spirits. Swiftfire's report confirms his fear: corruption spreads through the forest, neither confined to one place nor passing quickly. The druids need more help to confront the wickedness taking root."
     },
     "quest:463": {
       "1": [
@@ -9623,9 +9623,9 @@
     "quest:4821": {
       "1": [
         {
-          "duration": 31.71265306122449,
-          "file": "Audio/Transport/full_quest_4821-74f8fe54cf96853b6a09/1-0000.mp3",
-          "sha256": "9d57cfcd2c8b517ed75be36dbffc3a13181d76a9ad2825b6bb707c69fbcb6ddd",
+          "duration": 33.41061224489796,
+          "file": "Audio/Transport/full_quest_4821-d6fa34fdc99eb6b1d940/1-0000.mp3",
+          "sha256": "e1d2cc53a4fd2abc904df7599e27f8591697056e561543fb1a6e9f4cf9a7d661",
           "start": 0
         }
       ],
@@ -9636,15 +9636,15 @@
           "1"
         ]
       },
-      "fullHash": "b8d22a",
-      "generation": "8a673f8d395c4fb68f1c",
-      "hash": "b8d22a",
+      "fullHash": "3db4d8",
+      "generation": "918b73769785266c15c7",
+      "hash": "3db4d8",
       "source": {
-        "duration": 31.712653,
+        "duration": 33.436735,
         "file": null,
-        "sha256": "74f8fe54cf96853b6a09406a16850d31a034743c9faea9cc3bb136f3aa8d4f35"
+        "sha256": "d6fa34fdc99eb6b1d940d66478396024a1077e09451aaa881fcf2795fd313df6"
       },
-      "text": "Alien Egg. At Freewind Post, Hagar Lightninghoof sends you after an egg guarded by serpents beneath the stone needles. He wants it brought back before anything inside can break free. Hagar Lightninghoof hears of an unusual egg in the serpent dens below the stone needles. The canyon serpents guard it as though it were their own brood, striking at travelers who draw near. Concerned for the hunting grounds, Hagar asks you to find the nest, pass its sentries, and bring the strange egg back for study."
+      "text": "Alien Egg. At Freewind Post, Hagar Lightninghoof sends you after an egg guarded by serpents beneath the stone needles. He wants it brought back before anything inside can break free. The serpent dens below the stone needles hide an unusual egg, and word of it has reached Hagar Lightninghoof. The canyon serpents guard it as though it were their own brood, striking at travelers who draw near. Concerned for the hunting grounds, Hagar asks you to find the nest, pass its sentries, and bring the strange egg back for study."
     },
     "quest:484": {
       "1": [
@@ -10897,9 +10897,9 @@
     "quest:5643": {
       "1": [
         {
-          "duration": 57.12979591836735,
-          "file": "Audio/Transport/full_quest_5643-42ed57d1eee40e817789/1-0000.mp3",
-          "sha256": "8b2be3d14a5a953829df233fd1377392829d40906bb5f457779bb02e0f96c8b2",
+          "duration": 52.74122448979592,
+          "file": "Audio/Transport/full_quest_5643-49015db725af85ab981e/1-0000.mp3",
+          "sha256": "2a54b9f9ad400a95d5241e3b6af44adb2e4d8998b7ef3c87034b395f4152d442",
           "start": 0
         }
       ],
@@ -10910,15 +10910,15 @@
           "1"
         ]
       },
-      "fullHash": "89aeb5",
-      "generation": "696375e512bac77b3918",
-      "hash": "89aeb5",
+      "fullHash": "0c0b6c",
+      "generation": "512b6e46c604354b7613",
+      "hash": "0c0b6c",
       "source": {
-        "duration": 57.155918,
+        "duration": 52.767347,
         "file": null,
-        "sha256": "42ed57d1eee40e81778912773e77ecf5ca40c3d6e3ad647d32f4abb4e9554875"
+        "sha256": "49015db725af85ab981e91b0bf20da09acfeda6e080e3e889a35dea0fded7f75"
       },
-      "text": "Shadowguard. In the Undercity, Aelthalyste sends a Darkspear priest across the Great Sea to Orgrimmar. She has seen the young troll grow ready for the tribe’s sacred rites, and Ur'kyo awaits in the Valley of Spirits. In the Undercity, Aelthalyste watches the troll priests who come to learn. When an initiate grows strong enough for the tribe’s trials, she sends them across the Great Sea to their own elders. She does not press Forsaken teachings upon them. Their faith follows the traditions of their people. In Orgrimmar’s Valley of Spirits, Ur'kyo tends to the Darkspear tribe’s spiritual needs and ancient rites. He welcomes the returning initiate and prepares them for a rite of passage. The rite deepens the priest’s bond with the loa and uses spells to ward off harm."
+      "text": "Shadowguard. In the Undercity, Aelthalyste sends a Darkspear priest across the Great Sea to Orgrimmar. She has seen the young troll grow ready for the tribe’s sacred rites, and Ur'kyo awaits in the Valley of Spirits. Aelthalyste trains priests in the War Quarter, and some of her pupils are trolls. When an initiate grows strong enough for the tribe’s trials, she sends them across the Great Sea to their own elders. She does not press Forsaken teachings upon them. Their faith follows the traditions of their people. In Orgrimmar’s Valley of Spirits, Ur'kyo tends to the Darkspear tribe’s spiritual needs and ancient rites. He welcomes the returning initiate and prepares them for a rite of passage. The rite deepens the priest’s bond with the loa and uses spells to ward off harm."
     },
     "quest:5644": {
       "1": [
@@ -12015,9 +12015,9 @@
     "quest:6571": {
       "1": [
         {
-          "duration": 56.39836734693878,
-          "file": "Audio/Transport/full_quest_6571-e14dec951f65e02b456a/1-0000.mp3",
-          "sha256": "91e3886061d41da2c331906faa9e9530eff9101ae77315a3ce04ee46527f64f3",
+          "duration": 56.607346938775514,
+          "file": "Audio/Transport/full_quest_6571-e7c44cc68c4a5e92d1d2/1-0000.mp3",
+          "sha256": "b819df87aff552f2eb74eb73a2ad1a7741a04f76039fb253870e8d1648b75f1d",
           "start": 0
         }
       ],
@@ -12028,15 +12028,15 @@
           "1"
         ]
       },
-      "fullHash": "e4b659",
-      "generation": "e50b3d44df80b76a7b42",
-      "hash": "e4b659",
+      "fullHash": "52441a",
+      "generation": "245345b386444b1a6645",
+      "hash": "52441a",
       "source": {
-        "duration": 56.42449,
+        "duration": 56.633469,
         "file": null,
-        "sha256": "e14dec951f65e02b456a1d30b50cf69a10ffbac4514b5edfa85880b77256d1ea"
+        "sha256": "e7c44cc68c4a5e92d1d2eb7e87ad0a6c24df0d5b0405c00559f110b89a506838"
       },
-      "text": "Warsong Supplies. At Splintertree Post, Locke Okarr needs Warsong Supplies to keep the lumber camp working. Some wait in town, some in Booty Bay, and others lie in enemy hands across Ashenvale. From Splintertree Post, Locke Okarr works to keep the Warsong Lumber Camp supplied. The Warsong Clan needs a steady flow of heavy tools to harvest Ashenvale's ancient timber. Furbolg and satyr raids have scattered or seized local supplies, leaving the camp short of vital gear. You gather equipment from across Kalimdor and beyond. Pixel, the goblin courier at Splintertree Post, has circular saw blades. In Booty Bay, Wharfmaster Lozgil holds a crate of heavy axes. Foulweald and Thistlefur furbolgs have taken logging ropes, while satyrs at Night Run, Satyrnaar, and Xavian stole barrels of Warsong machinery oil for their profane rites."
+      "text": "Warsong Supplies. At Splintertree Post, Locke Okarr needs Warsong Supplies to keep the lumber camp working. Some wait in town, some in Booty Bay, and others lie in enemy hands across Ashenvale. Locke Okarr coordinates the deliveries on which the Warsong Lumber Camp depends. The Warsong Clan needs a steady flow of heavy tools to harvest Ashenvale's ancient timber. Furbolg and satyr raids have scattered or seized local supplies, leaving the camp short of vital gear. You gather equipment from across Kalimdor and beyond. Pixel, the goblin courier at Splintertree Post, has circular saw blades. In Booty Bay, Wharfmaster Lozgil holds a crate of heavy axes. Foulweald and Thistlefur furbolgs have taken logging ropes, while satyrs at Night Run, Satyrnaar, and Xavian stole barrels of Warsong machinery oil for their profane rites."
     },
     "quest:6581": {
       "1": [
@@ -12171,9 +12171,9 @@
     "quest:67": {
       "1": [
         {
-          "duration": 62.85061224489796,
-          "file": "Audio/Transport/full_quest_67-78b777088fa2dbdea1e9/1-0000.mp3",
-          "sha256": "c2f7cb09560a6dd63531e0d79e4b07f14eb03cca59891b37a6a848c91b7c0e8a",
+          "duration": 61.10040816326531,
+          "file": "Audio/Transport/full_quest_67-58b8779d4a55e7f9c46d/1-0000.mp3",
+          "sha256": "227d7e1eea2db04eadc2c2e4f56eda58a321041fb235ca9a7411d62c7e4136af",
           "start": 0
         }
       ],
@@ -12184,15 +12184,15 @@
           "1"
         ]
       },
-      "fullHash": "1e2afc",
-      "generation": "c61d4314d1cb114f5960",
-      "hash": "1e2afc",
+      "fullHash": "b3c147",
+      "generation": "19d76a15a56a32fecc60",
+      "hash": "b3c147",
       "source": {
-        "duration": 62.876735,
+        "duration": 61.126531,
         "file": null,
-        "sha256": "78b777088fa2dbdea1e90f73e836d432c621b750fd5758206576ff2bcf2cb0f0"
+        "sha256": "58b8779d4a55e7f9c46d78150a075c6bff81bbf6dc381a9202b87d7df16ad00b"
       },
-      "text": "The Legend of Stalvan. In Darkshire, Clerk Daltry searches the town records for Stalvan Mistmantle. An old address points west to Moonbrook in Westfall, where the search for Stalvan’s past begins. After your inquiries in Darkshire, Clerk Daltry searches the town registry for Stalvan Mistmantle. The ledger has gone years without an update, and lists Stalvan’s last known home as the schoolhouse in Moonbrook, far to the west. Daltry takes the old address as routine record keeping. He asks you to investigate and bring back any records that could bring Darkshire’s archives up to date. The trail runs from Duskwood into Westfall, where the Defias Brotherhood holds Moonbrook. Once a thriving farming settlement, the town is now under outlaw control. Near its center stands the abandoned schoolhouse. Inside, an old footlocker holds the first clear clues to Stalvan’s former life as an educator. A sorrow still lingers around the chest."
+      "text": "The Legend of Stalvan. In Darkshire, Clerk Daltry searches the town records for Stalvan Mistmantle. An old address points west to Moonbrook in Westfall, where the search for Stalvan’s past begins. The questions you ask send Clerk Daltry to the registry. The ledger has gone years without an update, and lists Stalvan’s last known home as the schoolhouse in Moonbrook, far to the west. Daltry takes the old address as routine record keeping. He asks you to investigate and bring back any records that could bring Darkshire’s archives up to date. The trail runs from Duskwood into Westfall, where the Defias Brotherhood holds Moonbrook. Once a thriving farming settlement, the town is now under outlaw control. Near its center stands the abandoned schoolhouse. Inside, an old footlocker holds the first clear clues to Stalvan’s former life as an educator. A sorrow still lingers around the chest."
     },
     "quest:68": {
       "1": [
@@ -12223,9 +12223,9 @@
     "quest:681": {
       "1": [
         {
-          "duration": 44.1730612244898,
-          "file": "Audio/Transport/full_quest_681-f7f1decbfa19dfd84d8b/1-0000.mp3",
-          "sha256": "da4881e0079d78bd8a1d74fe1fd002904f6476e4b30c2de0b0ba376ef0fa52b5",
+          "duration": 46.419591836734696,
+          "file": "Audio/Transport/full_quest_681-e8a91f9fda236ba2c76f/1-0000.mp3",
+          "sha256": "3981090e2b74448a550f0c649d202eb50d88fe9ec772ff39cf0648cd8f85c331",
           "start": 0
         }
       ],
@@ -12236,15 +12236,15 @@
           "1"
         ]
       },
-      "fullHash": "1b8d2b",
-      "generation": "c0b5245ab41b89c47e3c",
-      "hash": "1b8d2b",
+      "fullHash": "c7b542",
+      "generation": "a2770ce246308e1b0b64",
+      "hash": "c7b542",
       "source": {
-        "duration": 44.199184,
+        "duration": 46.445714,
         "file": null,
-        "sha256": "f7f1decbfa19dfd84d8bb57cdff7d77f86e0b64780834dc5069b8076d7b7e59c"
+        "sha256": "e8a91f9fda236ba2c76f6fdd199cdc4493d75452e7f642c7c32ea879c75af8c9"
       },
-      "text": "Northfold Manor. At Refuge Pointe, Captain Nials seeks your help against the Syndicate at Northfold Manor. Their hold between Stromgarde's defenders and Southshore slows supplies. Ogres, the Syndicate and the Alliance divide Stromgarde, and the factions fight to a bloody stalemate. The Alliance's forces dwindle as their enemies grow. The defenders need help from Southshore, but supplies arrive slowly. The Syndicate holds the ground between the defenders and Southshore. Captain Nials asks you to go to Northfold Manor, the Syndicate's base, and cut down their highwaymen and mercenaries. He hopes easing their pressure will let more supply trains through."
+      "text": "Northfold Manor. At Refuge Pointe, Captain Nials seeks your help against the Syndicate at Northfold Manor. Their hold between Stromgarde's defenders and Southshore slows supplies. Ogres, the Syndicate and the Alliance divide Stromgarde, and the factions fight to a bloody stalemate. The Alliance's forces dwindle as their enemies grow. The defenders need help from Southshore, but supplies arrive slowly. The Syndicate holds the ground between the defenders and Southshore. Captain Nials asks you to go to Northfold Manor, the Syndicate's base, and cut down their highwaymen and mercenaries. She hopes easing their pressure will let more supply trains through."
     },
     "quest:683": {
       "1": [
@@ -12925,9 +12925,9 @@
     "quest:79095": {
       "1": [
         {
-          "duration": 49.18857142857143,
-          "file": "Audio/Transport/full_quest_79095-67be20c949bbddec2665/1-0000.mp3",
-          "sha256": "5fb85319be82510f6c422c74f9fd91aab5df97620642454562cea807379f19f7",
+          "duration": 46.654693877551026,
+          "file": "Audio/Transport/full_quest_79095-ae887dc9024b0bb56840/1-0000.mp3",
+          "sha256": "32975a843703725f7bfb796fe02a677c49d7791288ef14fb27a2a661838278eb",
           "start": 0
         }
       ],
@@ -12938,15 +12938,15 @@
           "1"
         ]
       },
-      "fullHash": "68ba2a",
-      "generation": "124137ee8e95ea77b75f",
-      "hash": "68ba2a",
+      "fullHash": "2bf66f",
+      "generation": "5b25e239a5479fdd8ad5",
+      "hash": "2bf66f",
       "source": {
-        "duration": 49.214694,
+        "duration": 46.680816,
         "file": null,
-        "sha256": "67be20c949bbddec2665b683f5fb7db49c5ad0500bbf41bebd0315e34e17ddfb"
+        "sha256": "ae887dc9024b0bb568409d1c306880cd4422de298bd8fc8b808560b0f46d7426"
       },
-      "text": "The Apothecary's Metaphysical Primer. Curators seek The Apothecary's Metaphysical Primer to enrich their archives. Its delivery helps preserve rare alchemical and arcane theory for researchers and spellcasters. Curators welcome The Apothecary's Metaphysical Primer for its study of esoteric and magical principles. Owen Thadd adds the text directly to his working collection of magical references. Owen Thadd's collection in Undercity preserves specialized treatises. By bringing him rare primers on arcane and alchemical theory, you help keep metaphysical insights safe in the archives and accessible to researchers instead of leaving them lost in the wilderness."
+      "text": "The Apothecary's Metaphysical Primer. Curators seek The Apothecary's Metaphysical Primer to enrich their archives. Its delivery helps preserve rare alchemical and arcane theory for researchers and spellcasters. The primer is a rare apothecary's study of esoteric and magical principles. Owen Thadd adds the text directly to his working collection of magical references. Owen Thadd's collection in Undercity preserves specialized treatises. By bringing him rare primers on arcane and alchemical theory, you help keep metaphysical insights safe in the archives and accessible to researchers instead of leaving them lost in the wilderness."
     },
     "quest:79097": {
       "1": [
@@ -14199,9 +14199,9 @@
     "quest:94499": {
       "1": [
         {
-          "duration": 37.40734693877551,
-          "file": "Audio/Transport/full_quest_94499-5a9d9ea62ad4d59ff4e2/1-0000.mp3",
-          "sha256": "02f162a3a02b91f2a569c4eba512288106337bd56e8cfdefd23a83a2a27fd98d",
+          "duration": 35.604897959183674,
+          "file": "Audio/Transport/full_quest_94499-4e924d592919fe73f273/1-0000.mp3",
+          "sha256": "86c78466de006dc0f49ec2e79ebc6cec26838f9266b4f31e02aa67c1167da86d",
           "start": 0
         }
       ],
@@ -14212,15 +14212,15 @@
           "1"
         ]
       },
-      "fullHash": "a0b1f5",
-      "generation": "118fe5e24f6b4a1417b9",
-      "hash": "a0b1f5",
+      "fullHash": "243ddb",
+      "generation": "23a49ab431aa8fedd8e7",
+      "hash": "243ddb",
       "source": {
-        "duration": 37.433469,
+        "duration": 35.63102,
         "file": null,
-        "sha256": "5a9d9ea62ad4d59ff4e2a9a1e0328880fe2c3ffc1829aaa711a1562b592d0154"
+        "sha256": "4e924d592919fe73f273829c29e37fad4502ab665b1ad244abdfac3caad138ff"
       },
-      "text": "Call of Water. Hervdana Saegrund sends you from the Wetlands to test the waters at Stonewatch Falls in Redridge. What you bring back will serve in your spiritual trials. Hervdana Saegrund sends you south from the Wetlands to examine the waters at Stonewatch Falls in Redridge. Lake Everstill supplies clean water to Lakeshire, but murlocs lurk beneath the cascade. They have grown unusually large and twisted. Hervdana suspects venom, foul sorcery, or seepage from the old fortress above. She asks you to gather a sample in an Empty Red Waterskin."
+      "text": "Call of Water. Hervdana Saegrund sends you from the Wetlands to test the waters at Stonewatch Falls in Redridge. What you bring back will serve in your spiritual trials. Hervdana Saegrund fears that something foul has tainted the falls. Lake Everstill supplies clean water to Lakeshire, but murlocs lurk beneath the cascade. They have grown unusually large and twisted. Hervdana suspects venom, foul sorcery, or seepage from the old fortress above. She asks you to gather a sample in an Empty Red Waterskin."
     },
     "quest:94500": {
       "1": [
@@ -14719,9 +14719,9 @@
     "quest:95883": {
       "1": [
         {
-          "duration": 37.92979591836735,
-          "file": "Audio/Transport/full_quest_95883-fb8dba11e1c87bf54541/1-0000.mp3",
-          "sha256": "9220b2b7fe492fc76defd4e6f5f9b5c2496aa32de31e44831208bc61cf9194fe",
+          "duration": 33.88081632653061,
+          "file": "Audio/Transport/full_quest_95883-0d8e0460341f3776dbf8/1-0000.mp3",
+          "sha256": "cc1aae64dc01df9bddb403a36b3c0dd9ab7259bfd630a52e20e4df1b6b568cf2",
           "start": 0
         }
       ],
@@ -14732,15 +14732,15 @@
           "1"
         ]
       },
-      "fullHash": "21eb9a",
-      "generation": "0975e2f5e100797579b2",
-      "hash": "21eb9a",
+      "fullHash": "b9168a",
+      "generation": "5d8d0766439fbb4c0301",
+      "hash": "b9168a",
       "source": {
-        "duration": 37.955918,
+        "duration": 33.906939,
         "file": null,
-        "sha256": "fb8dba11e1c87bf54541b18ed568e9869950dbc7e7abed3da49c437de75b71d4"
+        "sha256": "0d8e0460341f3776dbf89ead96e95e40daaa76730bfa35692c52e9054168c28f"
       },
-      "text": "The Tortured Soul. At Beren's Peril in Silverpine Forest, a dark rite waits unfinished. An abandoned note names the last offerings still needed: blood and a soul marked by suffering. At Beren's Peril in Silverpine Forest, an altar bears the remains of a hastily assembled dark rite. A scrawled note lies among the scattered materials. Most of the ingredients are already gathered, but the rite still calls for blood and a Tortured Soul."
+      "text": "The Tortured Soul. At Beren's Peril in Silverpine Forest, a dark rite waits unfinished. An abandoned note names the last offerings still needed: blood and a soul marked by suffering. Someone built an altar at Beren's Peril in haste, then left the work behind. A scrawled note lies among the scattered materials. Most of the ingredients are already gathered, but the rite still calls for blood and a Tortured Soul."
     },
     "quest:95884": {
       "1": [
@@ -15031,9 +15031,9 @@
     "quest:97250": {
       "1": [
         {
-          "duration": 47.673469387755105,
-          "file": "Audio/Transport/full_quest_97250-3978a158d71a94322c7d/1-0000.mp3",
-          "sha256": "e9eb1dbf77e0d5925bb918b73397ec745b0091d1470a8b56114fdc453a0b0c6e",
+          "duration": 48.953469387755106,
+          "file": "Audio/Transport/full_quest_97250-3cfae2a543f2fbde708c/1-0000.mp3",
+          "sha256": "6b2f9f3f528b7b58f81bedccdb1fdef23ee45076bbbf4f83a93904536baf7387",
           "start": 0
         }
       ],
@@ -15044,15 +15044,15 @@
           "1"
         ]
       },
-      "fullHash": "232a30",
-      "generation": "37be03655b161b3a5931",
-      "hash": "232a30",
+      "fullHash": "56e1da",
+      "generation": "78e8dfb99a9bc0c229a5",
+      "hash": "56e1da",
       "source": {
-        "duration": 47.699592,
+        "duration": 48.979592,
         "file": null,
-        "sha256": "3978a158d71a94322c7d9e48f531d239cea22f25a8c61e56d16f8d5dee1cf0a5"
+        "sha256": "3cfae2a543f2fbde708cc04438b1581dedc786c75ac8c0b94b863317b43fa411"
       },
-      "text": "Wrongly Blamed, Justly Corrected. Along the eastern coast, Wrongly Blamed, Justly Corrected follows rising Horde and Alliance tensions after a roadside tavern is destroyed. The incident warns Alliance forces, while the question of who threatened a vital civilian trade route remains open. Along the eastern coast, Horde and Alliance skirmishes are reaching contested ground. Then a tavern on a major thoroughfare is destroyed. Ordinary travelers now face danger, and the region's stability is at risk. The affair ends in victory for Horde forces in the area, though questions about the tavern remain. The result warns the Alliance that any move into Horde territory along the coast will meet immediate resistance."
+      "text": "Wrongly Blamed, Justly Corrected. Along the eastern coast, Wrongly Blamed, Justly Corrected follows rising Horde and Alliance tensions after a roadside tavern is destroyed. The incident warns Alliance forces, while the question of who threatened a vital civilian trade route remains open. Skirmishes between the Horde and the Alliance have spread onto contested ground. Then a tavern on a major thoroughfare is destroyed. Ordinary travelers now face danger, and the region's stability is at risk. The affair ends in victory for Horde forces in the area, though questions about the tavern remain. The result warns the Alliance that any move into Horde territory along the coast will meet immediate resistance."
     },
     "quest:97288": {
       "1": [
@@ -15109,9 +15109,9 @@
     "quest:97290": {
       "1": [
         {
-          "duration": 54.38693877551021,
-          "file": "Audio/Transport/full_quest_97290-8d8ca859f374f8f28c49/1-0000.mp3",
-          "sha256": "e00fbd8b976209d5f98dfa4c2b875310178faba307a6d96c94b7b9596019961e",
+          "duration": 47.542857142857144,
+          "file": "Audio/Transport/full_quest_97290-f467fa19a8efa3f619ff/1-0000.mp3",
+          "sha256": "ae3edc8fb699db930e37d6ae6cf0ca3b0a02e6d5960a88600b6f56bef25792f0",
           "start": 0
         }
       ],
@@ -15122,15 +15122,15 @@
           "1"
         ]
       },
-      "fullHash": "d9b3c5",
-      "generation": "f98fcdfde0fc9a79e20e",
-      "hash": "d9b3c5",
+      "fullHash": "fabd84",
+      "generation": "94fd70ada964b4b8c83a",
+      "hash": "fabd84",
       "source": {
-        "duration": 54.413061,
+        "duration": 47.56898,
         "file": null,
-        "sha256": "8d8ca859f374f8f28c49239b277ff434405c1f88a010c951c46ea06706b13f7c"
+        "sha256": "f467fa19a8efa3f619ff1d955fd4d602281b624ea681fa89a1d98cf3abfd7008"
       },
-      "text": "Unending Torment. At the Undercity, a defiant subject refuses the Royal Apothecary Society's demands. Master Apothecary Faranell welcomes the news, eager to break a difficult captive. A subject under the Royal Apothecary Society's scrutiny despises you. The captive calls you an abomination and refuses to help. Such hatred is familiar to the Forsaken, for many living beings and captives recoil from Lordaeron's undead. You bring the subject's refusal to Master Apothecary Faranell in the Undercity. The head of the Royal Apothecary Society greets the news with wicked delight. To him, resistance makes the subject a challenge, fit for the cruel experiments of the Apothecarium."
+      "text": "Unending Torment. At the Undercity, a defiant subject refuses the Royal Apothecary Society's demands. Master Apothecary Faranell welcomes the news, eager to break a difficult captive. The Royal Apothecary Society's subject loathes the sight of you. The captive calls you an abomination and refuses to help. Such hatred is familiar to the Forsaken, for many living beings and captives recoil from Lordaeron's undead. You bring the subject's refusal to Master Apothecary Faranell in the Undercity. The head of the Royal Apothecary Society greets the news with wicked delight. To him, resistance makes the subject a challenge, fit for the cruel experiments of the Apothecarium."
     },
     "quest:97291": {
       "1": [
@@ -15187,9 +15187,9 @@
     "quest:973": {
       "1": [
         {
-          "duration": 39.183673469387756,
-          "file": "Audio/Transport/full_quest_973-d528b82f7b1cb0d6d9f9/1-0000.mp3",
-          "sha256": "4b2a551db71ecbd1eb3ddaf8900d8a039eab8a7889f316c816d9704d12fb5673",
+          "duration": 39.31428571428572,
+          "file": "Audio/Transport/full_quest_973-8c42b8b2b80436452ade/1-0000.mp3",
+          "sha256": "70e299397aac7f4b0ec7a0fbe440063173a1b605e0ad8fba733e140e1d0807dc",
           "start": 0
         }
       ],
@@ -15200,15 +15200,15 @@
           "1"
         ]
       },
-      "fullHash": "a74817",
-      "generation": "1ad32872d9898cbafe91",
-      "hash": "a74817",
+      "fullHash": "02bd64",
+      "generation": "c9117d8d46ba968ee3f5",
+      "hash": "02bd64",
       "source": {
-        "duration": 39.209796,
+        "duration": 39.314286,
         "file": null,
-        "sha256": "d528b82f7b1cb0d6d9f9134b627c9b9191d0c24eeb3184a29bd960c84facd39a"
+        "sha256": "8c42b8b2b80436452adec337c8f54062a59d3abec318d12f2cf70b4ca2125315"
       },
-      "text": "The Tower of Althalaxx. At the Tower of Althalaxx, dark cultists lead Delgren the Purifier to Ilkrud Magthrull. He sends you south through Darkshore into Ashenvale to slay the orc warlock at Fire Scar Shrine and recover his tome. Delgren the Purifier traces the dark cultists at the Tower of Althalaxx to Ilkrud Magthrull, an orc warlock. Ilkrud works from Fire Scar Shrine in southwestern Ashenvale. Delgren fears his magic could spread through the elven woodlands, so he sends you to kill the warlock and take his tome. He hopes its contents will reveal his master's designs."
+      "text": "The Tower of Althalaxx. At the Tower of Althalaxx, dark cultists lead Delgren the Purifier to Ilkrud Magthrull. He sends you south to slay the orc warlock at Fire Scar Shrine in Ashenvale and recover his tome. Delgren the Purifier traces the dark cultists at the Tower of Althalaxx to Ilkrud Magthrull, an orc warlock. Ilkrud works from Fire Scar Shrine in southwestern Ashenvale. Delgren fears his magic could spread through the elven woodlands, so he sends you to kill the warlock and take his tome. He hopes its contents will reveal his master's designs."
     },
     "quest:97538": {
       "1": [
@@ -15837,9 +15837,9 @@
     "quest:98459": {
       "1": [
         {
-          "duration": 26.592653061224492,
-          "file": "Audio/Transport/full_quest_98459-bbfd8aca0dc38b984c48/1-0000.mp3",
-          "sha256": "ddc4b1887c9fe23ce857191234328b0debcaa69a36cc2f9da9d16581dd31654a",
+          "duration": 27.480816326530615,
+          "file": "Audio/Transport/full_quest_98459-efeb6e588280e022cd6a/1-0000.mp3",
+          "sha256": "0f692bfc69bce94b23cacb451ebefafdf26fc57ba01c94135e4a549893927a5c",
           "start": 0
         }
       ],
@@ -15850,15 +15850,15 @@
           "1"
         ]
       },
-      "fullHash": "e2c31f",
-      "generation": "1f70bab6506a1c5dbe65",
-      "hash": "e2c31f",
+      "fullHash": "492437",
+      "generation": "cc2f8f12ce10f1b2f65e",
+      "hash": "492437",
       "source": {
-        "duration": 26.618776,
+        "duration": 27.506939,
         "file": null,
-        "sha256": "bbfd8aca0dc38b984c48e30a6d5c9e4482c4699e38a04fca551172871b9e70da"
+        "sha256": "efeb6e588280e022cd6a7db1170dfe58d1c247b9915213c5998063cb6a0ae473"
       },
-      "text": "A Lack of Virtue. Tom Half-fish sends a parcel across the sea to Bart Tidewater in Menethil Harbor. Their old quarrel over cards and the Maiden's Virtue now reaches a traveler carrying it. Tom Half-fish asks you to carry a parcel across the water to Bart Tidewater in Menethil Harbor. The delivery is meant to sting his former companion. Tom says Bart is no true sea dog, but an actor who cheated at cards to buy his command."
+      "text": "A Lack of Virtue. Tom Half-fish sends a parcel across the sea to Bart Tidewater in Menethil Harbor. Their old quarrel over cards and the Maiden's Virtue now reaches a traveler carrying it. The parcel Tom Half-fish sends is called a gift, but it carries a grudge. The delivery is meant to sting his former companion. Tom says Bart is no true sea dog, but an actor who cheated at cards to buy his command."
     },
     "quest:98461": {
       "1": [
@@ -16172,14 +16172,6 @@
       413,
       650,
       889
-    ],
-    "02f162a3a02b91f2a569c4eba512288106337bd56e8cfdefd23a83a2a27fd98d": [
-      263,
-      425,
-      696,
-      932,
-      1116,
-      1275
     ],
     "031d6769aaf45ddebee9cc6773a8c1da31e6ed3c1c145e9cd2ceb5c710a86ee8": [
       290,
@@ -16520,6 +16512,11 @@
       2094,
       2302
     ],
+    "0f692bfc69bce94b23cacb451ebefafdf26fc57ba01c94135e4a549893927a5c": [
+      282,
+      503,
+      695
+    ],
     "103a447f55ba8ce0e304c837638c82eabb7261a473a84c1a2c3cbfa900ef9b36": [
       272,
       462,
@@ -16590,21 +16587,22 @@
       1353,
       1542
     ],
+    "13132567b06e69cb3ffbd2f9b4c4824df1f044af24db9680d6bb140aea227621": [
+      188,
+      343,
+      620,
+      960,
+      1101,
+      1283,
+      1533,
+      1726,
+      1902,
+      2112
+    ],
     "1324e02eb7e8cd1f6eb895400dea9f63e00030410fb1046f0218ef6a0d300546": [
       300,
       476,
       687
-    ],
-    "132ca617712d8d9561fe43c8ce6edd0a52d2cbc53f520e564284e59d799a8681": [
-      257,
-      541,
-      691,
-      866,
-      1217,
-      1498,
-      1704,
-      1887,
-      2108
     ],
     "13622711de830d6cff146fbd888e0015697f2a2f515316aa677bdd272eec834f": [
       200,
@@ -16615,17 +16613,6 @@
     ],
     "140e3a932a5d69d6524b49cd3d0455dd7ea5f54cc7a1074a32556da0f6a64527": [
       712
-    ],
-    "143048400bef2760d1a415af7b096bb131b5d47201ec32e9adb2722d3251b39d": [
-      337,
-      511,
-      718,
-      914,
-      1080,
-      1348,
-      1539,
-      1784,
-      1968
     ],
     "1468244d7b4cb2fc26c7c49c95609c8793db6bbb88bbb6f471e64651f9fe82bd": [
       261,
@@ -16678,14 +16665,6 @@
     "167e8ecdf0742fb0009cca20d6bb7e7aa374a3a1a7b941deee10c5461c76bca8": [
       407,
       663
-    ],
-    "16ec22a5512dbb87f3ab052407b75933b32d09e69477fad2d7fb72d2726505e3": [
-      216,
-      419,
-      628,
-      822,
-      987,
-      1156
     ],
     "1823119359510ad62455f901f6de051b473d8a1570c71b4911f02394522d4012": [
       221,
@@ -16762,6 +16741,18 @@
       705,
       917
     ],
+    "1a24828df08e2ba3d99cac6f90974943f99c32aef99d7cf909097831df805e23": [
+      135,
+      277,
+      560,
+      819,
+      1012,
+      1217,
+      1416,
+      1706,
+      2057,
+      2495
+    ],
     "1a51ceff669d0dbb2345e379d2dd9e58534b119259054848269499a1ff38e4c5": [
       231,
       477,
@@ -16805,6 +16796,17 @@
       2459,
       2638,
       2842
+    ],
+    "1ba3feaac0028e6f18ffc49ecab8a506b00932b4759c38e9f357cd9c4445008b": [
+      311,
+      571,
+      802,
+      1087,
+      1282,
+      1583,
+      1778,
+      1942,
+      2144
     ],
     "1cd26d8110b712ea3c7d449a35fbb2198f1546687a8b53020de9bc340461d107": [
       307,
@@ -16950,15 +16952,6 @@
       2876,
       3147
     ],
-    "21b98c295a26d03f727a5471c6cc5812cfa717475e7a3246bfd5a79834bb0358": [
-      246,
-      514,
-      780,
-      983,
-      1203,
-      1406,
-      1730
-    ],
     "21df78bfc388266010fbda6e4bf06308591fc39403ea0183835f7449fdf29cae": [
       292,
       584,
@@ -16987,6 +16980,16 @@
       1551,
       1706,
       2030
+    ],
+    "227d7e1eea2db04eadc2c2e4f56eda58a321041fb235ca9a7411d62c7e4136af": [
+      297,
+      560,
+      719,
+      1072,
+      1217,
+      1459,
+      1683,
+      1871
     ],
     "22dabc98b93b002562b2d8ac1717faf4fd4cfdc0f057dfb49cbe058eb9392438": [
       295,
@@ -17136,6 +17139,15 @@
       1970,
       2355
     ],
+    "2a54b9f9ad400a95d5241e3b6af44adb2e4d8998b7ef3c87034b395f4152d442": [
+      300,
+      588,
+      810,
+      1082,
+      1331,
+      1618,
+      1799
+    ],
     "2b5ae9d9c2472b182eca30b404946ab9754ae820bdf1f4c13e80d3111014685f": [
       243,
       547,
@@ -17263,6 +17275,15 @@
       1560,
       1865,
       2228
+    ],
+    "32975a843703725f7bfb796fe02a677c49d7791288ef14fb27a2a661838278eb": [
+      135,
+      367,
+      675,
+      895,
+      1115,
+      1295,
+      1450
     ],
     "33594b2f48a0c3cdf1ede4adbe63cd2c25aa0d33c44b62a5b42282638761f37c": [
       268,
@@ -17442,6 +17463,16 @@
       1704,
       1854,
       1996
+    ],
+    "3981090e2b74448a550f0c649d202eb50d88fe9ec772ff39cf0648cd8f85c331": [
+      321,
+      539,
+      700,
+      953,
+      1147,
+      1307,
+      1443,
+      1610
     ],
     "3a0c1f10d7829ed97d52ec84a1393b438585886005688deb15b379b2e04518c1": [
       176,
@@ -17733,18 +17764,6 @@
       1542,
       1744
     ],
-    "46bffc10e78b9251d85c19ab3f7976e35005f149286b974777d46b55e3a8a8f8": [
-      258,
-      489,
-      688,
-      968,
-      1157,
-      1447,
-      1641,
-      1808,
-      2018,
-      2213
-    ],
     "4704efeb9223b2a7f3140347ec71fa72f6ff80728e7fb2a7a72006cd29dfe2b1": [
       372,
       695
@@ -17824,13 +17843,6 @@
       454,
       706,
       935
-    ],
-    "4b2a551db71ecbd1eb3ddaf8900d8a039eab8a7889f316c816d9704d12fb5673": [
-      260,
-      588,
-      848,
-      1077,
-      1217
     ],
     "4b2d45503fc59710a305c141885e14945b96427a37779b5466ff476dfc1a6e8d": [
       215,
@@ -18088,6 +18100,17 @@
       757,
       905
     ],
+    "56d557f1832dce29665bf01e08d62caaf98b27e9656151c34de0abb9d04aa6f4": [
+      276,
+      449,
+      620,
+      808,
+      1081,
+      1315,
+      1478,
+      1687,
+      1840
+    ],
     "57bec992b28a810145be47457794bc6d5c7a3ec85566fbe60107cc86dc696ef1": [
       318,
       516,
@@ -18268,17 +18291,6 @@
       1762,
       1943
     ],
-    "5e99f0649e4139339a9a8bb0c0a6da333bdacac77c1b4fe2ddb32654f54298d3": [
-      228,
-      398,
-      566,
-      713,
-      988,
-      1209,
-      1373,
-      1577,
-      1825
-    ],
     "5f1a6ed7f83413d1edcbb815b02d1434a2661cb381998572cc3a4a1f4b15fae2": [
       278,
       454,
@@ -18295,14 +18307,6 @@
       1363,
       1569,
       1757
-    ],
-    "5fb85319be82510f6c422c74f9fd91aab5df97620642454562cea807379f19f7": [
-      180,
-      570,
-      889,
-      1132,
-      1327,
-      1511
     ],
     "600e8cb7bce117201ad6b6188460dafeb6bb00d88c00bbd98e88cc21fea48ff8": [
       229,
@@ -18440,6 +18444,12 @@
       2114,
       2284
     ],
+    "640981c794f2bbd926fb3bcdc53ec4168c466b88c09c963ab2210260c674b63b": [
+      520,
+      718,
+      982,
+      1157
+    ],
     "640e1214430e6d3816553c601d3ef07ddba63ba3e23ff5f413bcbcd6525f8e0e": [
       397
     ],
@@ -18512,6 +18522,13 @@
       1353,
       1692
     ],
+    "681cf54b67b2fe53a8f70ec5136454dce5b583dc48e6a36ba64983a2a9e9a9b7": [
+      155,
+      488,
+      678,
+      865,
+      1171
+    ],
     "682b5ddb49d4b03ffc2e850b43262fc86ca9162ce08d789b57a973f9035fdef6": [
       202,
       403,
@@ -18535,6 +18552,13 @@
       508,
       854
     ],
+    "697d06eaefdffa560fd42f081290cb2e08bb5ef7e2d88c7b9bc2b82ceffc93db": [
+      272,
+      468,
+      642,
+      877,
+      1147
+    ],
     "69b5daac64d98a2e51b2a58d6dcce14f8251a647f0bf11b24f0204dde4619827": [
       262,
       436,
@@ -18547,31 +18571,12 @@
       2083,
       2270
     ],
-    "69decd3b6f3e5ee45849c4af207ee1dab2939a74342c040a391d237440086b74": [
-      254,
-      727,
-      965,
-      1176
-    ],
     "6a5e66881b51ef5ae2cdab05164fd8c4855a3247f4a74e28f74596d7e5ef0288": [
       248,
       442,
       690,
       991,
       1233
-    ],
-    "6a92338ae2e3a4344aaad08464ebf44976e569330d6843d99b701645bfc542c1": [
-      215,
-      407,
-      621,
-      871,
-      1118,
-      1314,
-      1478,
-      1619,
-      1814,
-      2018,
-      2192
     ],
     "6aa93274fb099456eabeb9efbb0d61938b09f975194e6f449899c289d99ad329": [
       222,
@@ -18596,6 +18601,15 @@
       1375,
       1595,
       1730
+    ],
+    "6b2f9f3f528b7b58f81bedccdb1fdef23ee45076bbbf4f83a93904536baf7387": [
+      209,
+      524,
+      821,
+      1016,
+      1159,
+      1370,
+      1509
     ],
     "6ba6e6f893098440b82a3ab9e2679b70939e193114409fcba4616247c01ca54d": [
       295,
@@ -18699,6 +18713,14 @@
       1062,
       1257,
       1470
+    ],
+    "70e299397aac7f4b0ec7a0fbe440063173a1b605e0ad8fba733e140e1d0807dc": [
+      175,
+      344,
+      609,
+      894,
+      1076,
+      1222
     ],
     "71452fa5aa72af97e0716bb5779575f815cafbd7d3b4ebb1ddff9dc99362b10f": [
       459
@@ -18849,6 +18871,13 @@
       1046,
       1203,
       1423
+    ],
+    "7604243030e698695b9151cc6eedd862c76e04f29256f71329bf40cbfba79e95": [
+      291,
+      501,
+      736,
+      904,
+      1116
     ],
     "761c98e1b53f8e50859b8b481729c2d97695ad186021b02a3efe425f33d905e9": [
       241,
@@ -19269,6 +19298,13 @@
       2189,
       2486
     ],
+    "86c78466de006dc0f49ec2e79ebc6cec26838f9266b4f31e02aa67c1167da86d": [
+      313,
+      465,
+      640,
+      872,
+      1067
+    ],
     "87113929e6f967e3144056210d3b90eb6981e434c5904134ccda909ad0ef60d2": [
       240,
       615,
@@ -19368,18 +19404,6 @@
       1703,
       1851,
       2061
-    ],
-    "8b2be3d14a5a953829df233fd1377392829d40906bb5f457779bb02e0f96c8b2": [
-      265,
-      446,
-      584,
-      804,
-      958,
-      1111,
-      1246,
-      1385,
-      1729,
-      1937
     ],
     "8b8dc1be37b2bc17f140a134dbd51229ac4bcdaf7a5a47cc9a076c57e91a866c": [
       185,
@@ -19553,23 +19577,6 @@
       1180,
       1350,
       1589
-    ],
-    "91e3886061d41da2c331906faa9e9530eff9101ae77315a3ce04ee46527f64f3": [
-      238,
-      481,
-      704,
-      925,
-      1205,
-      1533,
-      1710
-    ],
-    "9220b2b7fe492fc76defd4e6f5f9b5c2496aa32de31e44831208bc61cf9194fe": [
-      172,
-      474,
-      637,
-      781,
-      973,
-      1128
     ],
     "923530a0d61e9a13ffaae8d189d5b0789bab6f0b307e9ae3e94413c4b2b71b57": [
       340,
@@ -19773,13 +19780,6 @@
       1596,
       1796
     ],
-    "9d57cfcd2c8b517ed75be36dbffc3a13181d76a9ad2825b6bb707c69fbcb6ddd": [
-      277,
-      443,
-      672,
-      894,
-      1056
-    ],
     "9d77dedb289f6479ab40ef5c8482ba576928d7eba815458c1e2868ba3e3fa2a4": [
       167,
       317,
@@ -19857,6 +19857,18 @@
       647,
       986,
       1149
+    ],
+    "9fecfe6209d97f436443a482b6e3a61fb0e715acca9601b72454e878852824eb": [
+      259,
+      458,
+      673,
+      895,
+      1115,
+      1317,
+      1616,
+      1804,
+      2019,
+      2189
     ],
     "a03c1d08a14b61253bba3de2d4067774d26c317b698d1c68ad0cbab3dd4e6616": [
       230,
@@ -20071,10 +20083,6 @@
       999,
       1146
     ],
-    "a8ce8d401dc2ace3112c23e17fa5d93c346d2503885aedaa58b2fb076de99b6e": [
-      318,
-      520
-    ],
     "a95755753413b7ae7653e1f3fc79b4001d08f43a3a71c026aa4d5dfb400f128a": [
       283,
       498,
@@ -20193,6 +20201,15 @@
     "ae34d33f983b09f56a245f72c0e4775ba0ce690847a6151e4ba1b35de5a3dbbe": [
       475
     ],
+    "ae3edc8fb699db930e37d6ae6cf0ca3b0a02e6d5960a88600b6f56bef25792f0": [
+      310,
+      543,
+      725,
+      870,
+      1163,
+      1359,
+      1551
+    ],
     "ae9d6fc309945764bc25d9de83428d328038344b7da839a13ae46a8b461b8a12": [
       250,
       404,
@@ -20274,13 +20291,6 @@
       1711,
       1905
     ],
-    "b13dfd53ed3c8bc7cc0c5041e3dd02be77a2acbb3bc657e1d6144fcae4d277fb": [
-      245,
-      467,
-      682,
-      923,
-      1291
-    ],
     "b144470fe6354bfedf6e89e0b1a33f38b63f9116b8eca8157f0dd232c75af2b3": [
       238,
       403,
@@ -20310,6 +20320,10 @@
       2052,
       2316,
       2503
+    ],
+    "b21b8a7b21d4918d11c1d8f10908b9f3bc05917323e631e113d574fc935e18bc": [
+      356,
+      513
     ],
     "b23933c73500d6962556ff673582ce7c790422e49d1b7a9e6b7bbbb0f035ef10": [
       214,
@@ -20488,6 +20502,16 @@
       1388,
       1526
     ],
+    "b819df87aff552f2eb74eb73a2ad1a7741a04f76039fb253870e8d1648b75f1d": [
+      304,
+      555,
+      746,
+      969,
+      1252,
+      1566,
+      1740,
+      1887
+    ],
     "b81e9310120425442306548244c431b65b75680a7fb136b52c70f8a0e0e13675": [
       498
     ],
@@ -20570,12 +20594,6 @@
       634,
       804,
       1054
-    ],
-    "bab4dc03e3602c2d68ec03c304d46c6414bdd091467048e8556112d44bccb2b0": [
-      175,
-      366,
-      550,
-      712
     ],
     "bb12a6480efdf2feda8c33101c7ecb50bc646fb8a43502942c4ceeceb1c2e7cf": [
       205,
@@ -20710,6 +20728,19 @@
       302,
       611
     ],
+    "c2b64e99dea0829f08655754b5c29b918d6403284db1b3b7ba5e5775fd48e028": [
+      258,
+      539,
+      708,
+      891,
+      1063,
+      1257,
+      1471,
+      1678,
+      1888,
+      2117,
+      2269
+    ],
     "c2ecc3f0a3ab1f0277ae24ac6a3861238d8b9fb00af58c9903d27c2ece68ee9e": [
       219,
       424,
@@ -20720,16 +20751,6 @@
       1651,
       1823
     ],
-    "c2f7cb09560a6dd63531e0d79e4b07f14eb03cca59891b37a6a848c91b7c0e8a": [
-      228,
-      488,
-      766,
-      1103,
-      1249,
-      1497,
-      1721,
-      1917
-    ],
     "c30f0350f20f2c23ed263653080be59f88749447b83e7b82dcf2fef70ddf52af": [
       243,
       479,
@@ -20739,18 +20760,15 @@
       1654,
       1842
     ],
-    "c39e01b0f663bce92dbd0b5c5a7dbe0ffbd46d5559e7e747a45e80d9d8dd1a63": [
-      207,
-      426,
-      591,
-      796,
-      951,
-      1175,
-      1329,
-      1494,
-      1691,
-      2016,
-      2250
+    "c399b651485a478243f5da0c28549f755b3bc4a5ae9bc1c078401f82d9809b00": [
+      266,
+      475,
+      733,
+      887,
+      1211,
+      1373,
+      1594,
+      1731
     ],
     "c39eeaaccb1312b85e0588b5cdebe9ecbee0bc97f0736f58504398efc3276ae4": [
       156,
@@ -20855,17 +20873,6 @@
     ],
     "c72377e437bd634f0fe79ee81253961b9f8bb6428a538e53227f618625cf2e3d": [
       538
-    ],
-    "c74ccbd2bdaf5e6c20965be4e9f600a6b3191915cd493011ab4fdc62e0f054da": [
-      200,
-      481,
-      720,
-      1000,
-      1309,
-      1617,
-      1954,
-      2169,
-      2390
     ],
     "c774c4c5b33f3925bdab219b6ccd692b3b347e6adf9659244963c24e18cd450d": [
       166,
@@ -21008,6 +21015,13 @@
       899,
       1046,
       1202
+    ],
+    "cc1aae64dc01df9bddb403a36b3c0dd9ab7259bfd630a52e20e4df1b6b568cf2": [
+      218,
+      485,
+      630,
+      774,
+      1010
     ],
     "cc57bb0d5f38d8a6e4b3bbf4705feada86f98ceee5575b0bdff7665723a16140": [
       217,
@@ -21210,6 +21224,15 @@
       1645,
       1814
     ],
+    "d2509caae5ec41248f12fbfd443dcd5d20b1b39a74d46a879710c94f713d6d4e": [
+      294,
+      551,
+      796,
+      997,
+      1196,
+      1493,
+      1743
+    ],
     "d2583b41cb1edb283b02fd47b65de2851a77ca0f330b0972c25bfc6c838f05a4": [
       329,
       504,
@@ -21399,15 +21422,6 @@
       1207,
       1456
     ],
-    "da4881e0079d78bd8a1d74fe1fd002904f6476e4b30c2de0b0ba376ef0fa52b5": [
-      243,
-      454,
-      737,
-      874,
-      1066,
-      1230,
-      1532
-    ],
     "da8614bec16a117f8cf52c851a9f84e46b6aa7e7a1d008da0c364ecb2c221d1b": [
       277,
       485,
@@ -21515,11 +21529,6 @@
       2432,
       2684
     ],
-    "ddc4b1887c9fe23ce857191234328b0debcaa69a36cc2f9da9d16581dd31654a": [
-      208,
-      434,
-      668
-    ],
     "ddf7490e2d44aecb6aa96770c22ceb58a0ce9a6c9cbd2c5cc1b0851a1dca19cd": [
       236,
       599,
@@ -21557,6 +21566,15 @@
       1851,
       2105
     ],
+    "df7f6c9eb4d2ee5690f293efe6541543264960b88bb65d38f0c8bcb5a86e6133": [
+      395,
+      621,
+      1012,
+      1182,
+      1440,
+      1634,
+      2043
+    ],
     "dfa704f4554d0c4c8aa6f100c5fbd1d798fc490571791c6fb7b412719da34831": [
       208,
       416,
@@ -21565,15 +21583,6 @@
       991,
       1183,
       1332
-    ],
-    "e00fbd8b976209d5f98dfa4c2b875310178faba307a6d96c94b7b9596019961e": [
-      285,
-      556,
-      773,
-      945,
-      1279,
-      1533,
-      1771
     ],
     "e09ce9d26e8bdb7806d014ca1f6683990d5d6cc119dccc97beba774e23e211ea": [
       342,
@@ -21584,6 +21593,12 @@
       1589,
       1761,
       2055
+    ],
+    "e1d2cc53a4fd2abc904df7599e27f8591697056e561543fb1a6e9f4cf9a7d661": [
+      310,
+      473,
+      618,
+      868
     ],
     "e205d141005fbe54b7c902c09e837be74acd5796ba67be4569bcf08e9b064365": [
       248,
@@ -21609,15 +21624,6 @@
     ],
     "e2502afb41c38ba0d365463a26182eb828ef5601ba6dbc80b9c39f97d47b803e": [
       459
-    ],
-    "e25db6afdc8ee13c1c05ea9941683421d9cab0b1153a02c19f294af5be164a1a": [
-      356,
-      575,
-      758,
-      958,
-      1129,
-      1396,
-      1680
     ],
     "e26ac46d5984f9e3037f1cb689c14c9c1562996329d212343fd19872b8b4a6fb": [
       199,
@@ -21729,19 +21735,6 @@
       1785,
       2042
     ],
-    "e726d552d2e6a25948156980cb4fdd14dd4c9d8d025732e91235310d4e9fdd9c": [
-      203,
-      487,
-      683,
-      876,
-      1036,
-      1217,
-      1352,
-      1638,
-      1841,
-      2075,
-      2227
-    ],
     "e72f638fc55340cb4b0b73ca9a97bb348fb2de692ba2805d4a997e4770cabb6c": [
       215,
       448,
@@ -21786,6 +21779,12 @@
       1579,
       1763
     ],
+    "e852782433662dd8a5891808cf31ac7e2dce426be1b290a1524e451986fd7768": [
+      240,
+      432,
+      586,
+      750
+    ],
     "e86944bb0fe8bc40326fc5ded06953c18b1af517fbce7cb9a6be58050e7d8d21": [
       249,
       585,
@@ -21828,14 +21827,6 @@
       296,
       633
     ],
-    "e9eb1dbf77e0d5925bb918b73397ec745b0091d1470a8b56114fdc453a0b0c6e": [
-      186,
-      417,
-      711,
-      940,
-      1278,
-      1436
-    ],
     "ea09a9315530db64d0d44b11717d55b4000efb32af7d538b8f8056dd1e5d16f1": [
       212,
       442,
@@ -21863,13 +21854,6 @@
       1312,
       1502
     ],
-    "ea7c2964876102d0b44702e55e6fb2a80e31d3cf1663526b608ef2661ec9e099": [
-      208,
-      442,
-      633,
-      877,
-      1127
-    ],
     "eb34f538d61c57b6d067b1406de7b5a71deaab398a298b31ef5291851d8ad522": [
       321,
       501,
@@ -21890,18 +21874,20 @@
       1655,
       1853
     ],
-    "ece0ae143fe012d43354564a42d0c43e82bf042d9cf785f19bfd3450a6cc585e": [
-      227,
-      447,
-      610,
-      889,
-      1058,
-      1222
-    ],
     "ed8168f768fe43dfe4aae1984b5c0ac413ce8911b74588f40ac2c0bb52080eff": [
       190,
       325,
       463
+    ],
+    "ee365a3a98d0b199c8e7025f9eda200cb7a227cfa83b7d1b8ad9873f20d826ac": [
+      242,
+      599,
+      795,
+      1028,
+      1262,
+      1452,
+      1743,
+      1949
     ],
     "eecc720f17dda941bbdc708fda6bf8602321acc420790545c94a1f0c3239bbbe": [
       202,
@@ -21980,13 +21966,6 @@
       1119,
       1269
     ],
-    "f2e3f6936fb8dc5250a792c47e70a21123312a673359f39683c0e2d3ae923dc5": [
-      233,
-      464,
-      748,
-      911,
-      1100
-    ],
     "f35daedf6305f92bb43d68420f6febe16f00698118d16410f1649269d723f14c": [
       261,
       475,
@@ -21996,16 +21975,6 @@
       1467,
       1701,
       1841
-    ],
-    "f3c51796a0ae7a890808a850c775ea2f7558212f7351bca100d0145639def176": [
-      203,
-      432,
-      697,
-      848,
-      1173,
-      1342,
-      1560,
-      1694
     ],
     "f46f960fcc5223259879a6731376a6f88819c283810aba408fd8930a212ae518": [
       256,
@@ -22046,6 +22015,16 @@
       1311,
       1595,
       1797
+    ],
+    "f59a35e3d161716d3aa241c738772e85d96b02bf09a00a33a63ad8cc95e56d65": [
+      401,
+      558,
+      751,
+      969,
+      1163,
+      1300,
+      1538,
+      1699
     ],
     "f5dbb9eafda4cf597ef65ffe19217494190077a68c4467d40392d32edd27b6e8": [
       434
@@ -22156,6 +22135,13 @@
     "f9e71ec6887a4ed82706028bc3b61afca3312066cc3bae9e33343b309725f4b8": [
       559
     ],
+    "fa025b3e2c4a415b14cd5406016db9b395fc51ea71d95ddfd67686bc2abf3efb": [
+      255,
+      461,
+      688,
+      917,
+      1134
+    ],
     "fa9479ff61d86965e4346e934c047bc1b35fc81af93c61533d61b5d3993d8952": [
       213,
       407,
@@ -22227,6 +22213,15 @@
     ],
     "fdbd15fa66535bea5c5a12964b485e3fdbd5ceef18de8b93f2a31333d03c017b": [
       418
+    ],
+    "fe01d48d4be7316c1b7b4d271f90e7e9ac067ff16bac90c8b3a38f462b05208d": [
+      139,
+      303,
+      505,
+      747,
+      945,
+      1120,
+      1298
     ],
     "fe49e3e873146889b1be2b0b3529701f7f2a450a0570403e5de1ebe94a7d2cf5": [
       182,
@@ -22314,9 +22309,6 @@
     },
     "029606b5d7f5af65da61257fa576aecbc7f271180c4ee7ec304e36c0127927cb": {
       "413": 1
-    },
-    "02f162a3a02b91f2a569c4eba512288106337bd56e8cfdefd23a83a2a27fd98d": {
-      "425": 1
     },
     "031d6769aaf45ddebee9cc6773a8c1da31e6ed3c1c145e9cd2ceb5c710a86ee8": {
       "1297": 2,
@@ -22448,6 +22440,9 @@
       "1478": 2,
       "467": 1
     },
+    "0f692bfc69bce94b23cacb451ebefafdf26fc57ba01c94135e4a549893927a5c": {
+      "503": 1
+    },
     "103a447f55ba8ce0e304c837638c82eabb7261a473a84c1a2c3cbfa900ef9b36": {
       "1523": 2,
       "462": 1
@@ -22474,19 +22469,15 @@
       "1353": 2,
       "429": 1
     },
+    "13132567b06e69cb3ffbd2f9b4c4824df1f044af24db9680d6bb140aea227621": {
+      "1533": 2,
+      "620": 1
+    },
     "1324e02eb7e8cd1f6eb895400dea9f63e00030410fb1046f0218ef6a0d300546": {
       "300": 1
     },
-    "132ca617712d8d9561fe43c8ce6edd0a52d2cbc53f520e564284e59d799a8681": {
-      "1498": 2,
-      "541": 1
-    },
     "13622711de830d6cff146fbd888e0015697f2a2f515316aa677bdd272eec834f": {
       "693": 1
-    },
-    "143048400bef2760d1a415af7b096bb131b5d47201ec32e9adb2722d3251b39d": {
-      "1348": 2,
-      "337": 1
     },
     "1468244d7b4cb2fc26c7c49c95609c8793db6bbb88bbb6f471e64651f9fe82bd": {
       "1129": 2,
@@ -22507,10 +22498,6 @@
     "1644e5a4ea10191c69d4879722dfc8dcd21ed7c90f7d3df4bbae5c484ec14591": {
       "1296": 2,
       "538": 1
-    },
-    "16ec22a5512dbb87f3ab052407b75933b32d09e69477fad2d7fb72d2726505e3": {
-      "419": 1,
-      "987": 2
     },
     "1823119359510ad62455f901f6de051b473d8a1570c71b4911f02394522d4012": {
       "1542": 2,
@@ -22540,6 +22527,10 @@
     "19e37725fd4b24c90e439678480e5cec1e587666e75904a7040817293a0b7c35": {
       "414": 1
     },
+    "1a24828df08e2ba3d99cac6f90974943f99c32aef99d7cf909097831df805e23": {
+      "1706": 2,
+      "819": 1
+    },
     "1a51ceff669d0dbb2345e379d2dd9e58534b119259054848269499a1ff38e4c5": {
       "1538": 2,
       "477": 1
@@ -22555,6 +22546,10 @@
     "1b2750d5d515f90fecf7025a9b4de78635f89565f6973c5c1dcaae947681416f": {
       "1932": 2,
       "749": 1
+    },
+    "1ba3feaac0028e6f18ffc49ecab8a506b00932b4759c38e9f357cd9c4445008b": {
+      "1583": 2,
+      "571": 1
     },
     "1cd26d8110b712ea3c7d449a35fbb2198f1546687a8b53020de9bc340461d107": {
       "1633": 2,
@@ -22609,10 +22604,6 @@
       "2148": 2,
       "859": 1
     },
-    "21b98c295a26d03f727a5471c6cc5812cfa717475e7a3246bfd5a79834bb0358": {
-      "1203": 2,
-      "514": 1
-    },
     "21df78bfc388266010fbda6e4bf06308591fc39403ea0183835f7449fdf29cae": {
       "1481": 2,
       "584": 1
@@ -22623,6 +22614,10 @@
     "226436e237f79fbea085a4cca629916198f7169449d0767b024fa5e5047386e6": {
       "1407": 2,
       "538": 1
+    },
+    "227d7e1eea2db04eadc2c2e4f56eda58a321041fb235ca9a7411d62c7e4136af": {
+      "1459": 2,
+      "560": 1
     },
     "22dabc98b93b002562b2d8ac1717faf4fd4cfdc0f057dfb49cbe058eb9392438": {
       "295": 1,
@@ -22686,6 +22681,10 @@
       "1836": 3,
       "467": 1
     },
+    "2a54b9f9ad400a95d5241e3b6af44adb2e4d8998b7ef3c87034b395f4152d442": {
+      "1331": 2,
+      "588": 1
+    },
     "2b5ae9d9c2472b182eca30b404946ab9754ae820bdf1f4c13e80d3111014685f": {
       "1782": 2,
       "708": 1
@@ -22729,6 +22728,10 @@
     "320bb72616c6b100b830be5ab9a81cfef4ea605d88f705cda5adf141a525e765": {
       "1560": 2,
       "534": 1
+    },
+    "32975a843703725f7bfb796fe02a677c49d7791288ef14fb27a2a661838278eb": {
+      "1115": 2,
+      "675": 1
     },
     "33594b2f48a0c3cdf1ede4adbe63cd2c25aa0d33c44b62a5b42282638761f37c": {
       "1198": 2,
@@ -22799,6 +22802,10 @@
     "388fb0f2231f12cde359dff54393562cb866b27aa25c0c16b52cf37cbdd62d92": {
       "1339": 2,
       "535": 1
+    },
+    "3981090e2b74448a550f0c649d202eb50d88fe9ec772ff39cf0648cd8f85c331": {
+      "1147": 2,
+      "539": 1
     },
     "3a0c1f10d7829ed97d52ec84a1393b438585886005688deb15b379b2e04518c1": {
       "1047": 2,
@@ -22913,10 +22920,6 @@
       "1211": 2,
       "486": 1
     },
-    "46bffc10e78b9251d85c19ab3f7976e35005f149286b974777d46b55e3a8a8f8": {
-      "1447": 2,
-      "489": 1
-    },
     "4711862c88809b0fc3fdf7869fe89a5280989dcc37482a29e388ae7ab8d2a569": {
       "1521": 2,
       "495": 1
@@ -22947,9 +22950,6 @@
     },
     "4ad059116979df5b4dec09e2976f2db1e7b9579ce05536ec10b2a9ebd9516ac6": {
       "454": 1
-    },
-    "4b2a551db71ecbd1eb3ddaf8900d8a039eab8a7889f316c816d9704d12fb5673": {
-      "588": 1
     },
     "4b2d45503fc59710a305c141885e14945b96427a37779b5466ff476dfc1a6e8d": {
       "1174": 2,
@@ -23045,6 +23045,10 @@
     "56cfd8518afbb3e369390a68c394b0054fe7377a7944f473c84a037fa753f4d5": {
       "496": 1
     },
+    "56d557f1832dce29665bf01e08d62caaf98b27e9656151c34de0abb9d04aa6f4": {
+      "1315": 2,
+      "620": 1
+    },
     "57bec992b28a810145be47457794bc6d5c7a3ec85566fbe60107cc86dc696ef1": {
       "1441": 2,
       "694": 1
@@ -23111,10 +23115,6 @@
       "1393": 2,
       "605": 1
     },
-    "5e99f0649e4139339a9a8bb0c0a6da333bdacac77c1b4fe2ddb32654f54298d3": {
-      "1209": 2,
-      "566": 1
-    },
     "5f1a6ed7f83413d1edcbb815b02d1434a2661cb381998572cc3a4a1f4b15fae2": {
       "1185": 2,
       "454": 1
@@ -23122,10 +23122,6 @@
     "5f5631d4ce4d984a87a4c9567a38979774247d40bb062ba86a74a1887fd21a4e": {
       "1363": 2,
       "501": 1
-    },
-    "5fb85319be82510f6c422c74f9fd91aab5df97620642454562cea807379f19f7": {
-      "1132": 2,
-      "570": 1
     },
     "600e8cb7bce117201ad6b6188460dafeb6bb00d88c00bbd98e88cc21fea48ff8": {
       "1242": 2,
@@ -23179,6 +23175,9 @@
       "1500": 2,
       "512": 1
     },
+    "640981c794f2bbd926fb3bcdc53ec4168c466b88c09c963ab2210260c674b63b": {
+      "520": 1
+    },
     "64dac19dd4f571dbff73a491ac2d65fc9d9aefc5c5dd2e8add632e8507900c28": {
       "1322": 2,
       "2036": 3,
@@ -23205,6 +23204,9 @@
       "1199": 2,
       "314": 1
     },
+    "681cf54b67b2fe53a8f70ec5136454dce5b583dc48e6a36ba64983a2a9e9a9b7": {
+      "488": 1
+    },
     "682b5ddb49d4b03ffc2e850b43262fc86ca9162ce08d789b57a973f9035fdef6": {
       "403": 1
     },
@@ -23212,19 +23214,15 @@
       "1961": 2,
       "733": 1
     },
+    "697d06eaefdffa560fd42f081290cb2e08bb5ef7e2d88c7b9bc2b82ceffc93db": {
+      "468": 1
+    },
     "69b5daac64d98a2e51b2a58d6dcce14f8251a647f0bf11b24f0204dde4619827": {
       "1716": 2,
       "673": 1
     },
-    "69decd3b6f3e5ee45849c4af207ee1dab2939a74342c040a391d237440086b74": {
-      "727": 1
-    },
     "6a5e66881b51ef5ae2cdab05164fd8c4855a3247f4a74e28f74596d7e5ef0288": {
       "442": 1
-    },
-    "6a92338ae2e3a4344aaad08464ebf44976e569330d6843d99b701645bfc542c1": {
-      "1619": 2,
-      "621": 1
     },
     "6aa93274fb099456eabeb9efbb0d61938b09f975194e6f449899c289d99ad329": {
       "1796": 2,
@@ -23233,6 +23231,10 @@
     "6ae8bd4dcc5b6a1778149b019254b9588e7b5de71f583b06baa4f67d67eb2ec2": {
       "1187": 2,
       "384": 1
+    },
+    "6b2f9f3f528b7b58f81bedccdb1fdef23ee45076bbbf4f83a93904536baf7387": {
+      "1370": 3,
+      "821": 1
     },
     "6ba6e6f893098440b82a3ab9e2679b70939e193114409fcba4616247c01ca54d": {
       "1202": 2,
@@ -23273,6 +23275,9 @@
     },
     "70a303f11b19277655c64b94829109a1d57e60c3e6cf3940d10701ed3ec0acce": {
       "513": 1
+    },
+    "70e299397aac7f4b0ec7a0fbe440063173a1b605e0ad8fba733e140e1d0807dc": {
+      "609": 1
     },
     "721e0286fa97c64a683c88336c8f2a741ed03e68d72d842b3cb5a88ecdbafa43": {
       "1581": 2,
@@ -23326,6 +23331,9 @@
     "757ee6e110f82072c9a5c45c892391dac0f0c15add9da14de032e99b04f950f9": {
       "1046": 2,
       "371": 1
+    },
+    "7604243030e698695b9151cc6eedd862c76e04f29256f71329bf40cbfba79e95": {
+      "736": 1
     },
     "761c98e1b53f8e50859b8b481729c2d97695ad186021b02a3efe425f33d905e9": {
       "1625": 2,
@@ -23486,6 +23494,9 @@
       "1616": 2,
       "615": 1
     },
+    "86c78466de006dc0f49ec2e79ebc6cec26838f9266b4f31e02aa67c1167da86d": {
+      "465": 1
+    },
     "87113929e6f967e3144056210d3b90eb6981e434c5904134ccda909ad0ef60d2": {
       "615": 1
     },
@@ -23521,10 +23532,6 @@
     "8a454416db0fe857541235567c55649384faa120b11f36848460b272b2bf59a5": {
       "1320": 2,
       "450": 1
-    },
-    "8b2be3d14a5a953829df233fd1377392829d40906bb5f457779bb02e0f96c8b2": {
-      "1385": 2,
-      "584": 1
     },
     "8b8dc1be37b2bc17f140a134dbd51229ac4bcdaf7a5a47cc9a076c57e91a866c": {
       "1548": 2,
@@ -23592,13 +23599,6 @@
     "919fe805e2714b78fb77d4a5a516db3fc687708121aea0ffccc9172f441ffe36": {
       "1180": 2,
       "397": 1
-    },
-    "91e3886061d41da2c331906faa9e9530eff9101ae77315a3ce04ee46527f64f3": {
-      "1205": 2,
-      "481": 1
-    },
-    "9220b2b7fe492fc76defd4e6f5f9b5c2496aa32de31e44831208bc61cf9194fe": {
-      "637": 1
     },
     "923530a0d61e9a13ffaae8d189d5b0789bab6f0b307e9ae3e94413c4b2b71b57": {
       "1432": 2,
@@ -23671,9 +23671,6 @@
       "1258": 2,
       "482": 1
     },
-    "9d57cfcd2c8b517ed75be36dbffc3a13181d76a9ad2825b6bb707c69fbcb6ddd": {
-      "443": 1
-    },
     "9d77dedb289f6479ab40ef5c8482ba576928d7eba815458c1e2868ba3e3fa2a4": {
       "1686": 2,
       "660": 1
@@ -23701,6 +23698,10 @@
     },
     "9f85475a0c17d50bf0f018225c036b0fcb9a3387be623b9f1902ccb997fcab39": {
       "488": 1
+    },
+    "9fecfe6209d97f436443a482b6e3a61fb0e715acca9601b72454e878852824eb": {
+      "1616": 2,
+      "673": 1
     },
     "a03c1d08a14b61253bba3de2d4067774d26c317b698d1c68ad0cbab3dd4e6616": {
       "463": 1,
@@ -23780,9 +23781,6 @@
       "344": 1,
       "846": 2
     },
-    "a8ce8d401dc2ace3112c23e17fa5d93c346d2503885aedaa58b2fb076de99b6e": {
-      "318": 1
-    },
     "a95755753413b7ae7653e1f3fc79b4001d08f43a3a71c026aa4d5dfb400f128a": {
       "498": 1
     },
@@ -23825,6 +23823,10 @@
       "1400": 2,
       "529": 1
     },
+    "ae3edc8fb699db930e37d6ae6cf0ca3b0a02e6d5960a88600b6f56bef25792f0": {
+      "1163": 2,
+      "543": 1
+    },
     "ae9d6fc309945764bc25d9de83428d328038344b7da839a13ae46a8b461b8a12": {
       "404": 1
     },
@@ -23857,9 +23859,6 @@
       "1340": 2,
       "475": 1
     },
-    "b13dfd53ed3c8bc7cc0c5041e3dd02be77a2acbb3bc657e1d6144fcae4d277fb": {
-      "467": 1
-    },
     "b144470fe6354bfedf6e89e0b1a33f38b63f9116b8eca8157f0dd232c75af2b3": {
       "1264": 2,
       "403": 1
@@ -23870,6 +23869,9 @@
     "b1e12320892f5efd65b2ae4a36026832b0aff517606727f29cd7910cb7a6d07d": {
       "1862": 2,
       "852": 1
+    },
+    "b21b8a7b21d4918d11c1d8f10908b9f3bc05917323e631e113d574fc935e18bc": {
+      "356": 1
     },
     "b23933c73500d6962556ff673582ce7c790422e49d1b7a9e6b7bbbb0f035ef10": {
       "470": 1
@@ -23939,6 +23941,10 @@
       "1179": 2,
       "489": 1
     },
+    "b819df87aff552f2eb74eb73a2ad1a7741a04f76039fb253870e8d1648b75f1d": {
+      "1252": 2,
+      "555": 1
+    },
     "b9873328eacd4fab16a2b8416af5009e68830527845e2ae053729528b47713ef": {
       "1015": 2,
       "454": 1
@@ -23967,9 +23973,6 @@
     },
     "ba6b03dad1f31e8fe6ecd15d357a4c7bddf3627f78a45da6f86b12ee47b22f96": {
       "387": 1
-    },
-    "bab4dc03e3602c2d68ec03c304d46c6414bdd091467048e8556112d44bccb2b0": {
-      "366": 1
     },
     "bb12a6480efdf2feda8c33101c7ecb50bc646fb8a43502942c4ceeceb1c2e7cf": {
       "686": 1
@@ -24020,21 +24023,22 @@
       "1319": 2,
       "418": 1
     },
+    "c2b64e99dea0829f08655754b5c29b918d6403284db1b3b7ba5e5775fd48e028": {
+      "1257": 2,
+      "1888": 3,
+      "539": 1
+    },
     "c2ecc3f0a3ab1f0277ae24ac6a3861238d8b9fb00af58c9903d27c2ece68ee9e": {
       "1215": 2,
       "424": 1
-    },
-    "c2f7cb09560a6dd63531e0d79e4b07f14eb03cca59891b37a6a848c91b7c0e8a": {
-      "1497": 2,
-      "488": 1
     },
     "c30f0350f20f2c23ed263653080be59f88749447b83e7b82dcf2fef70ddf52af": {
       "1256": 2,
       "479": 1
     },
-    "c39e01b0f663bce92dbd0b5c5a7dbe0ffbd46d5559e7e747a45e80d9d8dd1a63": {
-      "1691": 2,
-      "591": 1
+    "c399b651485a478243f5da0c28549f755b3bc4a5ae9bc1c078401f82d9809b00": {
+      "1211": 2,
+      "475": 1
     },
     "c39eeaaccb1312b85e0588b5cdebe9ecbee0bc97f0736f58504398efc3276ae4": {
       "1016": 2,
@@ -24074,10 +24078,6 @@
     "c7199f301cba6fbd548337fbec409e5163565eed46b536c3e6b9c0f65cf9e905": {
       "1513": 2,
       "605": 1
-    },
-    "c74ccbd2bdaf5e6c20965be4e9f600a6b3191915cd493011ab4fdc62e0f054da": {
-      "1617": 2,
-      "720": 1
     },
     "c774c4c5b33f3925bdab219b6ccd692b3b347e6adf9659244963c24e18cd450d": {
       "1130": 2,
@@ -24135,6 +24135,9 @@
     "cbdea44ab7962cc1988c551f6e09f8982c2b03cfebdc989321862350ad0cd633": {
       "1046": 2,
       "373": 1
+    },
+    "cc1aae64dc01df9bddb403a36b3c0dd9ab7259bfd630a52e20e4df1b6b568cf2": {
+      "630": 1
     },
     "cc57bb0d5f38d8a6e4b3bbf4705feada86f98ceee5575b0bdff7665723a16140": {
       "1208": 2,
@@ -24210,6 +24213,10 @@
       "1248": 2,
       "450": 1
     },
+    "d2509caae5ec41248f12fbfd443dcd5d20b1b39a74d46a879710c94f713d6d4e": {
+      "1196": 2,
+      "551": 1
+    },
     "d2583b41cb1edb283b02fd47b65de2851a77ca0f330b0972c25bfc6c838f05a4": {
       "1702": 2,
       "639": 1
@@ -24284,10 +24291,6 @@
       "1038": 2,
       "368": 1
     },
-    "da4881e0079d78bd8a1d74fe1fd002904f6476e4b30c2de0b0ba376ef0fa52b5": {
-      "1066": 2,
-      "454": 1
-    },
     "da8614bec16a117f8cf52c851a9f84e46b6aa7e7a1d008da0c364ecb2c221d1b": {
       "1250": 2,
       "485": 1
@@ -24324,9 +24327,6 @@
       "1863": 2,
       "724": 1
     },
-    "ddc4b1887c9fe23ce857191234328b0debcaa69a36cc2f9da9d16581dd31654a": {
-      "434": 1
-    },
     "ddf7490e2d44aecb6aa96770c22ceb58a0ce9a6c9cbd2c5cc1b0851a1dca19cd": {
       "1356": 2,
       "599": 1
@@ -24342,16 +24342,19 @@
       "1437": 2,
       "487": 1
     },
+    "df7f6c9eb4d2ee5690f293efe6541543264960b88bb65d38f0c8bcb5a86e6133": {
+      "1440": 2,
+      "395": 1
+    },
     "dfa704f4554d0c4c8aa6f100c5fbd1d798fc490571791c6fb7b412719da34831": {
       "593": 1
-    },
-    "e00fbd8b976209d5f98dfa4c2b875310178faba307a6d96c94b7b9596019961e": {
-      "1279": 2,
-      "556": 1
     },
     "e09ce9d26e8bdb7806d014ca1f6683990d5d6cc119dccc97beba774e23e211ea": {
       "1589": 2,
       "497": 1
+    },
+    "e1d2cc53a4fd2abc904df7599e27f8591697056e561543fb1a6e9f4cf9a7d661": {
+      "473": 1
     },
     "e205d141005fbe54b7c902c09e837be74acd5796ba67be4569bcf08e9b064365": {
       "1417": 2,
@@ -24360,10 +24363,6 @@
     "e207d55ffe1c998f2ac98db69dda2398047ae194b49ea03a8b923b4c50e17c54": {
       "1450": 2,
       "491": 1
-    },
-    "e25db6afdc8ee13c1c05ea9941683421d9cab0b1153a02c19f294af5be164a1a": {
-      "1129": 2,
-      "356": 1
     },
     "e26ac46d5984f9e3037f1cb689c14c9c1562996329d212343fd19872b8b4a6fb": {
       "1280": 2,
@@ -24409,11 +24408,6 @@
       "1422": 2,
       "473": 1
     },
-    "e726d552d2e6a25948156980cb4fdd14dd4c9d8d025732e91235310d4e9fdd9c": {
-      "1217": 2,
-      "1841": 3,
-      "487": 1
-    },
     "e72f638fc55340cb4b0b73ca9a97bb348fb2de692ba2805d4a997e4770cabb6c": {
       "448": 1
     },
@@ -24433,6 +24427,9 @@
       "1052": 2,
       "416": 1
     },
+    "e852782433662dd8a5891808cf31ac7e2dce426be1b290a1524e451986fd7768": {
+      "432": 1
+    },
     "e86944bb0fe8bc40326fc5ded06953c18b1af517fbce7cb9a6be58050e7d8d21": {
       "1321": 2,
       "585": 1
@@ -24447,10 +24444,6 @@
     "e917c025c7d5f186faf25c8bf73ff9d7be0f025674c718f671ecb765d59e4ce6": {
       "296": 1
     },
-    "e9eb1dbf77e0d5925bb918b73397ec745b0091d1470a8b56114fdc453a0b0c6e": {
-      "1278": 3,
-      "711": 1
-    },
     "ea09a9315530db64d0d44b11717d55b4000efb32af7d538b8f8056dd1e5d16f1": {
       "720": 1
     },
@@ -24462,9 +24455,6 @@
       "1146": 2,
       "459": 1
     },
-    "ea7c2964876102d0b44702e55e6fb2a80e31d3cf1663526b608ef2661ec9e099": {
-      "442": 1
-    },
     "eb34f538d61c57b6d067b1406de7b5a71deaab398a298b31ef5291851d8ad522": {
       "1435": 2,
       "501": 1
@@ -24473,11 +24463,12 @@
       "1349": 2,
       "367": 1
     },
-    "ece0ae143fe012d43354564a42d0c43e82bf042d9cf785f19bfd3450a6cc585e": {
-      "447": 1
-    },
     "ed8168f768fe43dfe4aae1984b5c0ac413ce8911b74588f40ac2c0bb52080eff": {
       "325": 1
+    },
+    "ee365a3a98d0b199c8e7025f9eda200cb7a227cfa83b7d1b8ad9873f20d826ac": {
+      "1452": 2,
+      "599": 1
     },
     "eecc720f17dda941bbdc708fda6bf8602321acc420790545c94a1f0c3239bbbe": {
       "1301": 2,
@@ -24507,16 +24498,9 @@
     "f2d9b4bbb8d1091c1e6ff98e535077b4fd5a70387151b9082d8dbc27b38961f5": {
       "536": 1
     },
-    "f2e3f6936fb8dc5250a792c47e70a21123312a673359f39683c0e2d3ae923dc5": {
-      "464": 1
-    },
     "f35daedf6305f92bb43d68420f6febe16f00698118d16410f1649269d723f14c": {
       "1311": 2,
       "475": 1
-    },
-    "f3c51796a0ae7a890808a850c775ea2f7558212f7351bca100d0145639def176": {
-      "1173": 2,
-      "432": 1
     },
     "f46f960fcc5223259879a6731376a6f88819c283810aba408fd8930a212ae518": {
       "448": 1
@@ -24532,6 +24516,10 @@
     "f571db72e9b4c59c060807e52ead4f59244e3f0fe5954c9c77e2d6c0d68f012e": {
       "1311": 2,
       "531": 1
+    },
+    "f59a35e3d161716d3aa241c738772e85d96b02bf09a00a33a63ad8cc95e56d65": {
+      "1163": 2,
+      "401": 1
     },
     "f63214cdb8ffad4a79a9bb9fe6a752e2421e1212875fff4180b12860dcae31b0": {
       "1571": 2,
@@ -24571,6 +24559,9 @@
       "1110": 2,
       "262": 1
     },
+    "fa025b3e2c4a415b14cd5406016db9b395fc51ea71d95ddfd67686bc2abf3efb": {
+      "461": 1
+    },
     "fa9479ff61d86965e4346e934c047bc1b35fc81af93c61533d61b5d3993d8952": {
       "1170": 2,
       "407": 1
@@ -24596,6 +24587,10 @@
     },
     "fcf2e64874f057c38847105d1ea0e444515bc91dab007cd00cefe091a45e1e00": {
       "432": 1
+    },
+    "fe01d48d4be7316c1b7b4d271f90e7e9ac067ff16bac90c8b3a38f462b05208d": {
+      "1120": 2,
+      "505": 1
     },
     "fe49e3e873146889b1be2b0b3529701f7f2a450a0570403e5de1ebe94a7d2cf5": {
       "1945": 2,

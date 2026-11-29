@@ -1323,7 +1323,7 @@ local function versionOf(name)
   return ok and type(v) == "string" and v or nil
 end
 -- A pack's recorded stories and quest pages whose words have changed since (as Options > Packs > Installed packs counts them).
-local function outdatedIn(name, data)
+local function outdatedIn(name, data, ids)
   local n, siblings = 0, siblingsOf(name)
   for id in pairs(data.clips or {}) do
     if not id:find("#faq", 1, true) then
@@ -1338,6 +1338,7 @@ local function outdatedIn(name, data)
           and not (not quest and Voice.Transport and Voice.Transport(id, name, true))
           and not currentIn(siblings, id, expected, quest) then
         n = n + 1
+        if ids then ids[#ids + 1] = id end
       end
     end
   end
@@ -1351,15 +1352,21 @@ end
 function Voice.NoticeOutdated()
   local core = versionOf("LoreForever")
   if not core then return end
-  local titles, affected, count = {}, {}, 0
+  local titles, affected, seen, count = {}, {}, {}, 0
   for _, rec in ipairs(ns.Packs.registry) do
     local data = ns.Packs.data[rec.name]
     if rec.kind == "voice" and data and not rec.transportFor and sameLanguage(rec.locale, readingLocale()) then
-      local n = outdatedIn(rec.name, data)
+      local ids = {}
+      local n = outdatedIn(rec.name, data, ids)
       if n >= OUTDATED_AT then
         titles[#titles + 1] = rec.title or rec.name
         affected[#affected + 1] = rec.name .. "@" .. (versionOf(rec.name) or rec.version or "?")
-        count = count + n
+        for _, id in ipairs(ids) do
+          if not seen[id] then
+            seen[id] = true
+            count = count + 1
+          end
+        end
       end
     end
   end
@@ -1368,8 +1375,10 @@ function Voice.NoticeOutdated()
   local key = core .. "|" .. table.concat(affected, ",")
   if S().outdatedNoted == key then return end
   S().outdatedNoted = key
-  say(string.format(L["%d recorded stories show as text because %s has outdated recordings. Update the pack in the CurseForge app, Willo, or at %s, then type /reload."],
-    count, table.concat(titles, ", "), Voice.DOWNLOADS))
+  local msg = #titles == 1
+    and L["%d recorded stories show as text because %s has outdated recordings. Update the pack in the CurseForge app, Willo, or at %s, then type /reload."]
+    or L["%d recorded stories show as text because %s have outdated recordings. Update the packs in the CurseForge app, Willo, or at %s, then type /reload."]
+  say(string.format(msg, count, table.concat(titles, ", "), Voice.DOWNLOADS))
 end
 
 -- At login: find the installed packs and load the chosen voice.

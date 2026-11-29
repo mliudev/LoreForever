@@ -1,0 +1,79 @@
+{
+ "key": "quest:94314",
+ "type": "quest",
+ "name": "Craftsman's Writ: Cindercloth Robe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94314
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A transferable writ requests one Cindercloth Robe and gives details for delivery and payment. You need the writ with you to complete the exchange.",
+ "sections": [
+  {
+   "title": "A Customer's Request",
+   "body": "A customer\u2019s faded-ink writ asks you to provide one Cindercloth Robe. It includes a delivery location and payment details, and the writ can be transferred. You need to possess it when you deliver the requested item.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ request?",
+   "aliases": [
+    "cindercloth robe writ",
+    "what robe do they want"
+   ],
+   "answer": "The writ requests one Cindercloth Robe."
+  },
+  {
+   "q": "Where do I deliver the robe?",
+   "aliases": [
+    "delivery location",
+    "where to take it"
+   ],
+   "answer": "The writ gives a delivery location, marked on your map."
+  },
+  {
+   "q": "Do I need to keep the writ?",
+   "aliases": [
+    "need the writ",
+    "writ required"
+   ],
+   "answer": "Yes. You must have the writ in your possession to complete the transaction."
+  },
+  {
+   "q": "Can I transfer the writ?",
+   "aliases": [
+    "pass writ to someone",
+    "is the writ transferable"
+   ],
+   "answer": "Yes. The writ says it is transferable."
+  },
+  {
+   "q": "Does the writ say how payment works?",
+   "aliases": [
+    "robe payment",
+    "how much do they pay"
+   ],
+   "answer": "The writ includes information about payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cindercloth robe",
+  "craftsman's writ",
+  "delivery",
+  "payment",
+  "robe",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Cindercloth Robe"
+ ]
+}

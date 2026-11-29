@@ -66,6 +66,25 @@ local function call(f, ...)
   if ok then return a, b, c, d end
 end
 local function usable(v) return ns.Context.Usable(v) and type(v) == "string" and v:find("%S") ~= nil end
+-- Text with at least one readable character once HTML tags, WoW texture/atlas/colour/link/newline escapes and &nbsp;
+-- are stripped. Uses %S rather than %w so non-Latin scripts (zhCN, koKR, ruRU) count as readable.
+local function readable(v)
+  if not usable(v) then return false end
+  local s = v:gsub("||", "\1")
+  if s:lower():find("^%s*<html[%s>]") then s = s:gsub("<[^>]+>", " ") end
+  s = s
+    :gsub("|T.-|t", " ")
+    :gsub("|A.-|a", " ")
+    :gsub("|H.-|h", " ")
+    :gsub("|h", " ")
+    :gsub("|c%x%x%x%x%x%x%x%x", " ")
+    :gsub("|r", " ")
+    :gsub("|n", " ")
+    :gsub("&[Nn][Bb][Ss][Pp];", " ")
+    :gsub("\194\160", " ")
+  return s:find("%S") ~= nil
+end
+Capture.ReadableText = readable
 local function settings() return (LoreForeverDB and LoreForeverDB.settings) or {} end
 local function db() return type(LoreForeverDB) == "table" and LoreForeverDB.capture or nil end
 local function count(t) local n = 0 for _ in pairs(type(t) == "table" and t or {}) do n = n + 1 end return n end
@@ -297,7 +316,7 @@ function Capture.EachLine(fn)
       if type(lines) == "table" then
         for part, v in pairs(lines) do
           local text = type(v) == "table" and v.text or v
-          if usable(text) then
+          if usable(text) and (kind ~= "books" or readable(text)) then
             local k = kind == "books" and "book" or kind
             fn(k .. ":" .. ref .. "#" .. part, k, ref, part, text, lines, part)
           end
@@ -500,7 +519,13 @@ function Capture.NoteGossip(name, h)
   Capture.Note("gossip:" .. name .. "#" .. h, "gossip", name, true)
 end
 
-function Capture.NoteBook(title, page)
+function Capture.NoteBook(title, page, text)
+  local body = text
+  if body == nil then
+    local books = type(LoreForeverDB) == "table" and type(LoreForeverDB.texts) == "table" and LoreForeverDB.texts.books
+    body = type(books) == "table" and type(books[title]) == "table" and books[title][page] or nil
+  end
+  if body ~= nil and not readable(body) then return end
   Capture.Note("book:" .. title .. "#" .. page, "book", title, true)
 end
 
@@ -695,7 +720,7 @@ function Capture.BookLine()
   local title = call(_G.ItemTextGetItem)
   if not usable(title) or call(_G.ItemTextGetCreator) then return nil end   -- a letter a player wrote
   local raw, page = call(_G.ItemTextGetText), tonumber(call(_G.ItemTextGetPage)) or 1
-  if not usable(raw) or ns.Voice.BookPageRecorded() then return nil end   -- (Mike, 11/9: not beside what we've recorded)
+  if not readable(raw) or ns.Voice.BookPageRecorded() then return nil end   -- (Mike, 11/9: not beside what we've recorded)
   title = ns.Log.ScrubName(title)   -- the key texts.books has it under (Journey.lua)
   return shareable({ kind = "book", id = title, part = page, text = Capture.Placeholders(raw),
     player = Capture.PlayerTag(), key = "book:" .. title .. "#" .. page, label = title })
@@ -783,7 +808,12 @@ end
 
 function Capture.PlaceLog()
   local b = buttons.log
-  if b then place(b, ns.Hooks.AtLogRow, ns.Hooks.questLogPlay, ns.Hooks.questLogButton) end
+  if not b then return end
+  local row = ns.Hooks.logRow
+  local hide = row and row.tight and row.sole ~= b
+  b:SetShown(b.line ~= nil and not hide)
+  if not b:IsShown() then return end
+  place(b, ns.Hooks.AtLogRow, ns.Hooks.questLogPlay, ns.Hooks.questLogButton)
 end
 
 -- The book's page number, where its text is drawn (left and right), while it shows: a long "Next" (Suivant, Siguiente)

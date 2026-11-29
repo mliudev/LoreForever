@@ -1,0 +1,85 @@
+{
+ "key": "quest:97198",
+ "type": "quest",
+ "name": "Blackmaw Magic",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97198
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Blackmaw furbolgs near Azshara are corrupted by dark magic. You are asked to bring back a ritual totem so its effects can be better understood.",
+ "sections": [
+  {
+   "title": "A Corrupted Hold",
+   "body": "Those studying the corruption ask you to recover a Blackmaw Ritual Totem from Blackmaw Hold, in the mountains overlooking Azshara. The magic's reach and its effect on the area's elements remain uncertain, and the totem may help them learn more.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is wrong with the Blackmaw furbolgs?",
+   "aliases": [
+    "blackmaw corruption",
+    "why are blackmaw corrupted"
+   ],
+   "answer": "The Blackmaw furbolgs have been corrupted by dark magic."
+  },
+  {
+   "q": "Where is Blackmaw Hold?",
+   "aliases": [
+    "blackmaw hold location",
+    "where is the hold"
+   ],
+   "answer": "Blackmaw Hold is in the mountains overlooking Azshara."
+  },
+  {
+   "q": "What do you need from Blackmaw Hold?",
+   "aliases": [
+    "blackmaw totem",
+    "what to recover"
+   ],
+   "answer": "You are asked to recover a Blackmaw Ritual Totem."
+  },
+  {
+   "q": "Who carries a Blackmaw Ritual Totem?",
+   "aliases": [
+    "who has the ritual totem",
+    "blackmaw shaman totem"
+   ],
+   "answer": "Only the most powerful Blackmaw shamans carry a Blackmaw Ritual Totem."
+  },
+  {
+   "q": "Why is the totem being sought?",
+   "aliases": [
+    "why get the totem",
+    "what can the totem show"
+   ],
+   "answer": "The corruption's full extent and its effect on the area's elements are unknown. The totem may help those studying it understand more."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "blackmaw furbolgs",
+  "blackmaw hold",
+  "blackmaw magic",
+  "blackmaw ritual totem",
+  "corruption",
+  "elements",
+  "shamans"
+ ],
+ "related": [
+  "zone:azshara",
+  "topic:furbolg",
+  "topic:shaman",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blackmaw Magic"
+ ]
+}

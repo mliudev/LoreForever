@@ -1,0 +1,85 @@
+{
+ "key": "quest:95569",
+ "type": "quest",
+ "name": "Hope for Hatchlings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95569
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ketharas asks you to bring abandoned Hyjal owl eggs to safety. Fel corruption threatens the owls and their nests on the mountainside.",
+ "sections": [
+  {
+   "title": "Eggs in Danger",
+   "body": "Fel corruption afflicts the mountainside, and creatures poisoned by it threaten the owls. Many have left their nests for safer ground higher up the mountain. Others have died defending their young. Ketharas asks you to bring abandoned eggs to him so the hatchlings can be cared for.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Chance to Heal",
+   "body": "Ketharas will keep the eggs warm and raise the hatchlings before releasing them into the wild. He hopes the mountain's slow healing will leave them places to build new nests.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are the owls leaving their nests?",
+   "aliases": [
+    "why owls leave",
+    "owls abandoned nests"
+   ],
+   "answer": "Fel corruption afflicts the mountainside, and creatures poisoned by it threaten the owls. Many have moved to safer places higher up the mountain."
+  },
+  {
+   "q": "Who is Ketharas?",
+   "aliases": [
+    "Ketharas",
+    "who wants owl eggs"
+   ],
+   "answer": "Ketharas asks you to bring him abandoned Hyjal owl eggs so he can keep them warm and raise the hatchlings."
+  },
+  {
+   "q": "What is happening to the owl eggs?",
+   "aliases": [
+    "owl eggs",
+    "hatchling eggs"
+   ],
+   "answer": "Some owl nests have been abandoned as the owls flee to safer ground. Ketharas will keep the eggs warm and nurture the hatchlings."
+  },
+  {
+   "q": "Why are the owls in danger?",
+   "aliases": [
+    "owls threatened",
+    "fel corruption owls"
+   ],
+   "answer": "Fel corruption afflicts the mountainside, and creatures poisoned and enraged by those energies threaten the owls."
+  },
+  {
+   "q": "What does Ketharas plan to do with the hatchlings?",
+   "aliases": [
+    "what happens to hatchlings",
+    "release owl babies"
+   ],
+   "answer": "Ketharas plans to nurture the hatchlings until they have grown, then release them into the wild."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abandoned nests",
+  "fel corruption",
+  "hatchlings",
+  "hope for hatchlings",
+  "hyjal",
+  "ketharas",
+  "owl eggs",
+  "owls"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Hope for Hatchlings"
+ ]
+}

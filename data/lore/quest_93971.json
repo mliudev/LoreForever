@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Krom'rosh at Rog'mar wants a sealed report from Farholde. It may hold news of human activity and a growing cultist threat.",
+ "summary": "You recover a scouting report sealed with Farholde's sigil. Its contents may interest Krom'rosh at Rog'mar.",
  "sections": [
   {
    "title": "A Sealed Report",
-   "body": "At Rog'mar, Krom'rosh receives the report bearing Farholde's sigil. Its contents mention increased patrols to the west and reinforcements against a growing cultist threat. Krom'rosh says you have done well, and the Horde has word of those movements.",
+   "body": "A sealed report bearing Farholde's sigil has fallen into your hands. Carry it to Rog'mar so Krom'rosh can break the seal and read what it holds.",
    "spoiler": 0
   }
  ],
@@ -76,9 +76,7 @@
   "rog'mar",
   "scouting report"
  ],
- "related": [
-  "topic:human"
- ],
+ "related": [],
  "style": 2,
  "attribution": [
   "In-game quest text: Farholde Scouting Report"

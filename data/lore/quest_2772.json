@@ -1,0 +1,65 @@
+{
+ "key": "quest:2772",
+ "type": "quest",
+ "name": "The World At Your Feet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2772
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Trenton Lighthammer asks you for two Heavy Mithril Boots and one pair of Ornate Mithril Pants. You are to bring the finished armor to him.",
+ "sections": [
+  {
+   "title": "Armor for Trenton",
+   "body": "Heavy Mithril Boots and Ornate Mithril Pants are what Trenton Lighthammer asks you to bring. He needs two pairs of boots and one pair of pants.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Trenton need?",
+   "aliases": [
+    "trenton items",
+    "what armor",
+    "mithril gear"
+   ],
+   "answer": "Trenton Lighthammer asks you to bring two Heavy Mithril Boots and one pair of Ornate Mithril Pants."
+  },
+  {
+   "q": "Who do I bring the armor to?",
+   "aliases": [
+    "who gets boots",
+    "where turn in",
+    "trenton lighthammer"
+   ],
+   "answer": "Bring the Heavy Mithril Boots and Ornate Mithril Pants to Trenton Lighthammer."
+  },
+  {
+   "q": "How many Heavy Mithril Boots are needed?",
+   "aliases": [
+    "how many boots",
+    "two boots",
+    "mithril boots count"
+   ],
+   "answer": "Trenton asks for two Heavy Mithril Boots."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "boots",
+  "heavy mithril boots",
+  "mithril armor",
+  "ornate mithril pants",
+  "pants",
+  "trenton lighthammer"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The World At Your Feet"
+ ]
+}

@@ -650,11 +650,11 @@ P.transport["quest:1780"] = {
   },
 }
 P.transport["quest:1781"] = {
-  hash = "95920e",
-  fullHash = "95920e",
-  text = "The Tome of Divinity. At Stormwind's Cathedral of Light, a trial awaits paladin initiates: they must focus the holy Symbol of Life. Those who prove their virtue are sent to aid Gazin Tenorm, who barely escaped a Defias ambush near Heroes' Vigil in Elwynn Forest. In Stormwind's Cathedral of Light, patient and charitable paladin initiates receive the Symbol of Life. Duthorian Rall entrusts them with this holy vessel to test their devotion to the Light. Only a worthy champion can focus one of the Light's greatest gifts, the power to restore life to the fallen. Gazin Tenorm shows why the Symbol is needed. He crawled back to Stormwind after Defias bandits attacked him near Heroes' Vigil in Elwynn Forest. Priests tend his severe wounds at the cathedral altar. His companion Henze remains in danger where the outlaws struck.",
+  hash = "94b610",
+  fullHash = "94b610",
+  text = "The Tome of Divinity. At Stormwind's Cathedral of Light, a trial awaits paladin initiates: they must focus the holy Symbol of Life. Those who prove their virtue are sent to aid Gazin Tenorm, who barely escaped a Defias ambush near Heroes' Vigil in Elwynn Forest. Paladin initiates earn the Symbol of Life through patience and charity. Duthorian Rall entrusts them with this holy vessel to test their devotion to the Light. Only a worthy champion can focus one of the Light's greatest gifts, the power to restore life to the fallen. Gazin Tenorm shows why the Symbol is needed. He crawled back to Stormwind after Defias bandits attacked him near Heroes' Vigil in Elwynn Forest. Priests tend his severe wounds at the cathedral altar. His companion Henze remains in danger where the outlaws struck.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1781-ab5cfe6593bff7dc8802/1-0000.mp3", duration = 61.6489796, start = 0},
+    {file = "Audio/Transport/full_quest_1781-5406165838983c22e9c3/1-0000.mp3", duration = 59.6897959, start = 0},
   },
 }
 P.transport["quest:1783"] = {
@@ -762,11 +762,11 @@ P.transport["quest:1941"] = {
   },
 }
 P.transport["quest:1959"] = {
-  hash = "57b5a5",
-  fullHash = "57b5a5",
-  text = "Report to Anastasia. Across Kalimdor and the Eastern Kingdoms, Horde mages are called to the Undercity. Anastasia Hartwell has sensed an unknown magical disturbance there and needs capable spellcasters to investigate. Horde mages across Kalimdor and the Eastern Kingdoms hear the same call. It reaches those studying atop Thunder Bluff, in Durotar's dusty heat, and among Lordaeron's ruins. The Undercity's mages have sensed an unexplained disturbance within their domain. They need help learning what it means. Anastasia Hartwell oversees arcane matters in the Undercity's Magic Quarter. Mages there have detected strange energies within the city, but no one knows if the magic is harmless or hostile. Anastasia needs a capable mage to investigate quietly. The inquiry begins in the Apothecarium.",
+  hash = "4ce2cd",
+  fullHash = "4ce2cd",
+  text = "Report to Anastasia. Across Kalimdor and the Eastern Kingdoms, Horde mages are called to the Undercity. Anastasia Hartwell has sensed an unknown magical disturbance there and needs capable spellcasters to investigate. Word from the Undercity travels through the Horde's mage mentors to their promising pupils. It reaches those studying atop Thunder Bluff, in Durotar's dusty heat, and among Lordaeron's ruins. The Undercity's mages have sensed an unexplained disturbance within their domain. They need help learning what it means. Anastasia Hartwell oversees arcane matters in the Undercity's Magic Quarter. Mages there have detected strange energies within the city, but no one knows if the magic is harmless or hostile. Anastasia needs a capable mage to investigate quietly. The inquiry begins in the Apothecarium.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1959-68a76ff041349369e78e/1-0000.mp3", duration = 61.0481633, start = 0},
+    {file = "Audio/Transport/full_quest_1959-3d3bbda7ab8368660ec2/1-0000.mp3", duration = 60.2383673, start = 0},
   },
 }
 P.transport["quest:1960"] = {
@@ -970,11 +970,11 @@ P.transport["quest:2379"] = {
   },
 }
 P.transport["quest:2380"] = {
-  hash = "0936ed",
-  fullHash = "0936ed",
-  text = "To Orgrimmar!. Kaplak sends a young rogue from Razor Hill north to Orgrimmar. You are to find Shenthul in the Cleft of Shadow and enter the Shattered Hand's network. Kaplak sends you north from Razor Hill to Orgrimmar. Your growing skill has drawn the notice of handlers with greater standing, though your craft is still rough. You leave Durotar's red crags behind and make for the capital.",
+  hash = "bb9da7",
+  fullHash = "bb9da7",
+  text = "To Orgrimmar!. Kaplak sends a young rogue from Razor Hill north to Orgrimmar. You are to find Shenthul in the Cleft of Shadow and enter the Shattered Hand's network. Someone in Orgrimmar has been watching how you work. Your growing skill has drawn the notice of handlers with greater standing, though your craft is still rough. You leave Durotar's red crags behind and make for the capital.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2380-dd7b7b3a993cc3c8521c/1-0000.mp3", duration = 25.9918367, start = 0},
+    {file = "Audio/Transport/full_quest_2380-435fb350062a7f7d62a4/1-0000.mp3", duration = 28.1338776, start = 0},
   },
 }
 P.transport["quest:2381"] = {
@@ -1018,11 +1018,11 @@ P.transport["quest:250"] = {
   },
 }
 P.transport["quest:2518"] = {
-  hash = "1b926c",
-  fullHash = "1b926c",
-  text = "Tears of the Moon. At the Temple of the Moon, Priestess A'moora grieves for Lady Sathrah. Once blessed by Elune, the spider now brings danger, and the Sisterhood seeks to ease her suffering and recover her sacred spinnerets. At the Temple of the Moon in Darnassus, Priestess A'moora grieves for Lady Sathrah. Elune once blessed the spider. Beneath the night sky, Sathrah wove silver webs across Teldrassil's boughs, and evening mist gathered on them. The Sisterhood of Elune collected the shimmering dew for its healing power in sacred rites.",
+  hash = "a10382",
+  fullHash = "a10382",
+  text = "Tears of the Moon. At the Temple of the Moon, Priestess A'moora grieves for Lady Sathrah. Once blessed by Elune, the spider now brings danger, and the Sisterhood seeks to ease her suffering and recover her sacred spinnerets. Lady Sathrah is an ancient spider of Teldrassil, and the Temple of the Moon in Darnassus has not forgotten her. Elune once blessed the spider. Beneath the night sky, Sathrah wove silver webs across Teldrassil's boughs, and evening mist gathered on them. The Sisterhood of Elune collected the shimmering dew for its healing power in sacred rites.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2518-a9946f6cf068967edaf3/1-0000.mp3", duration = 39.68, start = 0},
+    {file = "Audio/Transport/full_quest_2518-e0624ab7f0c0e5f196e4/1-0000.mp3", duration = 42.0832653, start = 0},
   },
 }
 P.transport["quest:2520"] = {
@@ -1242,11 +1242,11 @@ P.transport["quest:301"] = {
   },
 }
 P.transport["quest:302"] = {
-  hash = "ccb4b8",
-  fullHash = "ccb4b8",
-  text = "Powder to Ironband. In Ironforge, the Explorer's League sends blasting powder south to Prospector Ironband's dig in Loch Modan. Prospector Stormpike approves the request, and the shipment goes to Thelsamar before continuing to Ironband's Excavation. The Explorer's League sends blasting powder from Ironforge to Prospector Ironband's expedition in southern Loch Modan. When the dig runs short, word reaches the League's leaders. Prospector Stormpike approves the request and sends the runner to Jern Hornhelm in Thelsamar, the valley's main supply hub.",
+  hash = "f5875b",
+  fullHash = "f5875b",
+  text = "Powder to Ironband. In Ironforge, the Explorer's League sends blasting powder south to Prospector Ironband's dig in Loch Modan. Prospector Stormpike approves the request, and the shipment goes to Thelsamar before continuing to Ironband's Excavation. Digging through dense rock in southern Loch Modan, Prospector Ironband's team uses up its blasting powder. When the dig runs short, word reaches the League's leaders. Prospector Stormpike approves the request and sends the runner to Jern Hornhelm in Thelsamar, the valley's main supply hub.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_302-d3361696847ad2eb7777/1-0000.mp3", duration = 40.5420408, start = 0},
+    {file = "Audio/Transport/full_quest_302-eb554dbf7d19d650c190/1-0000.mp3", duration = 40.8293878, start = 0},
   },
 }
 P.transport["quest:307"] = {
@@ -1330,11 +1330,11 @@ P.transport["quest:3524"] = {
   },
 }
 P.transport["quest:353"] = {
-  hash = "330e56",
-  fullHash = "330e56",
-  text = "Stormpike's Delivery. Grimand Elmore sends travelers north with an axe for Mountaineer Gringer Stormpike. From Stormwind's Dwarven District, the road reaches an Ironforge outpost in Loch Modan. Grimand Elmore has been asked to make an axe for Mountaineer Gringer Stormpike. In Ironforge, the Stormpike clan is respected for its discerning taste and martial pride. Elmore entrusts travelers with carrying the weapon north, across the distance from Stormwind to the dwarven borderlands. At Loch Modan's northern guard tower, Mountaineer Stormpike watches over lands troubled by wandering troggs and burrowing kobolds. Rumors of unrest and banditry reach the southern human kingdoms, while the dwarven frontier has dangers of its own. Stormpike needs a new blade to help keep the mountain passes secure.",
+  hash = "b1f644",
+  fullHash = "b1f644",
+  text = "Stormpike's Delivery. Grimand Elmore sends travelers north with an axe for Mountaineer Gringer Stormpike. From Stormwind's Dwarven District, the road reaches an Ironforge outpost in Loch Modan. The axe is finished, but the Mountaineer who asked for it is far to the north. In Ironforge, the Stormpike clan is respected for its discerning taste and martial pride. Elmore entrusts travelers with carrying the weapon north, across the distance from Stormwind to the dwarven borderlands. At Loch Modan's northern guard tower, Mountaineer Stormpike watches over lands troubled by wandering troggs and burrowing kobolds. Rumors of unrest and banditry reach the southern human kingdoms, while the dwarven frontier has dangers of its own. Stormpike needs a new blade to help keep the mountain passes secure.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_353-ecd618bba948839c61b6/1-0000.mp3", duration = 53.7077551, start = 0},
+    {file = "Audio/Transport/full_quest_353-52142c9153d1ce1e529e/1-0000.mp3", duration = 60.1338776, start = 0},
   },
 }
 P.transport["quest:354"] = {
@@ -1770,11 +1770,11 @@ P.transport["quest:4728"] = {
   },
 }
 P.transport["quest:4730"] = {
-  hash = "fd9c57",
-  fullHash = "fd9c57",
-  text = "Beached Sea Creature. Along Darkshore, a great sea mammal lies half-devoured on the sand. Murlocs gather around it, and Priestess Gwennyth Bly'Leggonde in Auberdine seeks bone samples to learn why gentle sea beasts are dying on the shore. Far north along Darkshore's lonely beaches, a great sea mammal lies rotting and half-eaten. Murlocs pick over its bones, more vicious than usual. These beasts were gentle in life, and their deaths trouble the coast as much as the blighted forests inland. Priestess Gwennyth Bly'Leggonde says these gentle mammals live in the waters around Teldrassil's base. Unlike aggressive threshers, they have never been known to drive themselves onto the rocks. The Temple of the Moon is gathering bone samples to learn what corruption or threat drives them from the deep.",
+  hash = "2e60c4",
+  fullHash = "2e60c4",
+  text = "Beached Sea Creature. Along Darkshore, a great sea mammal lies half-devoured on the sand. Murlocs gather around it, and Priestess Gwennyth Bly'Leggonde in Auberdine seeks bone samples to learn why gentle sea beasts are dying on the shore. Far to the north on Darkshore, the lonely beaches hold a carcass left to rot. Murlocs pick over its bones, more vicious than usual. These beasts were gentle in life, and their deaths trouble the coast as much as the blighted forests inland. Priestess Gwennyth Bly'Leggonde says these gentle mammals live in the waters around Teldrassil's base. Unlike aggressive threshers, they have never been known to drive themselves onto the rocks. The Temple of the Moon is gathering bone samples to learn what corruption or threat drives them from the deep.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4730-ff424e24b8a5ebe6bf1b/1-0000.mp3", duration = 53.0285714, start = 0},
+    {file = "Audio/Transport/full_quest_4730-cf916a7aea3e9d23cc6d/1-0000.mp3", duration = 57.0514286, start = 0},
   },
 }
 P.transport["quest:4731"] = {
@@ -2050,11 +2050,11 @@ P.transport["quest:6121"] = {
   },
 }
 P.transport["quest:6122"] = {
-  hash = "536e7e",
-  fullHash = "536e7e",
-  text = "The Principal Source. At Cliffspring Falls, sick deer have drawn the Cenarion Circle to the water. Dendrite Starblaze sends young druids from Moonglade to gather a sample for Auberdine naturalist Alanndarian Nightsong. Cliffspring Falls feeds northern Darkshore with fresh water. When deer began to suffer a lingering sickness, the Cenarion Circle looked to the river for its cause. Dendrite Starblaze in Moonglade suspects the water is tainted. He sends novice druids to gather a sample at the cavern mouth beneath the falls. Vicious naga dwell inside Cliffspring River Cave, near the falls' headwaters. Their presence endangers anyone who comes to study the blight. The Cenarion Circle needs a sample from the cave mouth to learn what is making the wilderness sick.",
+  hash = "e32417",
+  fullHash = "e32417",
+  text = "The Principal Source. At Cliffspring Falls, sick deer have drawn the Cenarion Circle to the water. Dendrite Starblaze sends young druids from Moonglade to gather a sample for Auberdine naturalist Alanndarian Nightsong. The streams and rivers of northern Darkshore draw on Cliffspring Falls for their fresh water. When deer began to suffer a lingering sickness, the Cenarion Circle looked to the river for its cause. Dendrite Starblaze in Moonglade suspects the water is tainted. He sends novice druids to gather a sample at the cavern mouth beneath the falls. Vicious naga dwell inside Cliffspring River Cave, near the falls' headwaters. Their presence endangers anyone who comes to study the blight. The Cenarion Circle needs a sample from the cave mouth to learn what is making the wilderness sick.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6122-eb267bfdc92a6c99d640/1-0000.mp3", duration = 50.2595918, start = 0},
+    {file = "Audio/Transport/full_quest_6122-3895790ce003ab6a6336/1-0000.mp3", duration = 53.8383673, start = 0},
   },
 }
 P.transport["quest:6123"] = {
@@ -2090,11 +2090,11 @@ P.transport["quest:6126"] = {
   },
 }
 P.transport["quest:6127"] = {
-  hash = "219ff9",
-  fullHash = "219ff9",
-  text = "The Principal Source. From Moonglade, Dendrite Starblaze sends Horde druids to Dreadmist Peak for a sample of water. She asks them to carry it to Tonga Runetotem at the Crossroads, where it may explain the poison harming wildlife. Dendrite Starblaze fears the Burning Blade has tainted Dreadmist Peak. The mountain rises northwest of the Crossroads, above the dry northern Barrens. Springs and pools crown its heights, shaping the local weather and moisture. Now a cult devoted to demons has taken hold on the crags, and its foul sorcery may poison the basin. Sick gazelles stumble across the northern savanna, north of the main east-west trail through the Crossroads. Tonga Runetotem seeks help for the local tauren and asks the Cenarion Circle to learn what is poisoning the herd. A water sample from the peak will let him study the sickness and brew an antidote.",
+  hash = "4b07e9",
+  fullHash = "4b07e9",
+  text = "The Principal Source. From Moonglade, Dendrite Starblaze sends Horde druids to Dreadmist Peak for a sample of water. He asks them to carry it to Tonga Runetotem at the Crossroads, where it may explain the poison harming wildlife. Dendrite Starblaze fears the Burning Blade has tainted Dreadmist Peak. The mountain rises northwest of the Crossroads, above the dry northern Barrens. Springs and pools crown its heights, shaping the local weather and moisture. Now a cult devoted to demons has taken hold on the crags, and its foul sorcery may poison the basin. Sick gazelles stumble across the northern savanna, north of the main east-west trail through the Crossroads. Tonga Runetotem seeks help for the local tauren and asks the Cenarion Circle to learn what is poisoning the herd. A water sample from the peak will let him study the sickness and brew an antidote.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6127-bda77e19fc3e72ef87a3/1-0000.mp3", duration = 61.7012245, start = 0},
+    {file = "Audio/Transport/full_quest_6127-15b6c8fe25eb9b547b8f/1-0000.mp3", duration = 62.3020408, start = 0},
   },
 }
 P.transport["quest:6128"] = {
@@ -2442,11 +2442,11 @@ P.transport["quest:809"] = {
   },
 }
 P.transport["quest:816"] = {
-  hash = "a2e0ba",
-  fullHash = "a2e0ba",
-  text = "Lost But Not Forgotten. Misha Tor'kren waits at her Durotar homestead for news of her son, Kron. He went west to hunt crocolisks along the Southfury River, and she fears the worst. Misha Tor'kren lives at a farmstead northwest of Razor Hill. Days ago, her son Kron went west to hunt fierce crocolisks along the Southfury River, near the Barrens border. Misha warned him how deadly the beasts were, but pride drove him to prove his strength. No one has seen him since.",
+  hash = "49d2a8",
+  fullHash = "49d2a8",
+  text = "Lost But Not Forgotten. Misha Tor'kren waits at her Durotar homestead for news of her son, Kron. He went west to hunt crocolisks along the Southfury River, and she fears the worst. Northwest of Razor Hill, Misha Tor'kren's farmstead has been far too quiet. Days ago, her son Kron went west to hunt fierce crocolisks along the Southfury River, near the Barrens border. Misha warned him how deadly the beasts were, but pride drove him to prove his strength. No one has seen him since.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_816-b03fa2dbb36e73c5e4f1/1-0000.mp3", duration = 30.6155102, start = 0},
+    {file = "Audio/Transport/full_quest_816-37e45f26ab8c7646106c/1-0000.mp3", duration = 34.9257143, start = 0},
   },
 }
 P.transport["quest:819"] = {
@@ -2562,11 +2562,11 @@ P.transport["quest:8359"] = {
   },
 }
 P.transport["quest:8360"] = {
-  hash = "0a9ab0",
-  fullHash = "0a9ab0",
-  text = "Dancing for Marzipan. During Hallow's End, Innkeeper Pala asks visitors to dance for Thunder Bluff Marzipan. The treat is meant for a sick orphan, and the custom brings holiday cheer to Mulgore's high mesas. During Hallow's End, Innkeeper Pala keeps the trick-or-treat custom in Thunder Bluff. You come seeking a sweet for an ailing child, but Pala asks for a festive dance first. Then she gives you Thunder Bluff Marzipan. For Pala, the custom is simple. Step forward and dance to earn a sweet. Once you have entertained her, she gives you the marzipan and warm wishes for the sick youth waiting for it.",
+  hash = "145009",
+  fullHash = "145009",
+  text = "Dancing for Marzipan. During Hallow's End, Innkeeper Pala asks visitors to dance for Thunder Bluff Marzipan. The treat is meant for a sick orphan, and the custom brings holiday cheer to Mulgore's high mesas. In Thunder Bluff, Innkeeper Pala keeps the trick-or-treat custom, and a sweet must be earned. You come seeking a sweet for an ailing child, but Pala asks for a festive dance first. Then she gives you Thunder Bluff Marzipan. For Pala, the custom is simple. Step forward and dance to earn a sweet. Once you have entertained her, she gives you the marzipan and warm wishes for the sick youth waiting for it.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8360-9a762a7577cc5ee3592f/1-0000.mp3", duration = 41.195102, start = 0},
+    {file = "Audio/Transport/full_quest_8360-e08b068a0536bef4891f/1-0000.mp3", duration = 42.997551, start = 0},
   },
 }
 P.transport["quest:840"] = {
@@ -2594,11 +2594,11 @@ P.transport["quest:844"] = {
   },
 }
 P.transport["quest:845"] = {
-  hash = "7638c0",
-  fullHash = "7638c0",
-  text = "The Zhevra. At the Crossroads, Sergra Darkthorn sends young Horde warriors to hunt zhevra. Their trial prepares them for the Barrens' more dangerous beasts. After the plainstriders, Sergra Darkthorn sets you after tougher prey. Zhevras run in herds across the northern and southern Barrens. They are swift and stubborn, though not the savanna's fiercest beasts. Their kicks can break bone. Sergra uses the hunt to test your growing skill. She asks for four intact hooves as proof of the kill. A zhevra's rear kick can knock a grown tauren onto their haunches. Pass this trial, and you draw closer to facing the plains' predatory prowlers.",
+  hash = "ca44ca",
+  fullHash = "ca44ca",
+  text = "The Zhevra. At the Crossroads, Sergra Darkthorn sends young Horde warriors to hunt zhevra. Their trial prepares them for the Barrens' more dangerous beasts. With the plainstriders behind you, Sergra judges you ready for tougher prey. Zhevras run in herds across the northern and southern Barrens. They are swift and stubborn, though not the savanna's fiercest beasts. Their kicks can break bone. Sergra uses the hunt to test your growing skill. She asks for four intact hooves as proof of the kill. A zhevra's rear kick can knock a grown tauren onto their haunches. Pass this trial, and you draw closer to facing the plains' predatory prowlers.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_845-2e6fe3fab7311ebe2a5f/1-0000.mp3", duration = 40.9861224, start = 0},
+    {file = "Audio/Transport/full_quest_845-6c7e5e7ac6816f475777/1-0000.mp3", duration = 44.5910204, start = 0},
   },
 }
 P.transport["quest:848"] = {
@@ -2738,11 +2738,11 @@ P.transport["quest:86585"] = {
   },
 }
 P.transport["quest:867"] = {
-  hash = "9bbe9c",
-  fullHash = "9bbe9c",
-  text = "Harpy Raiders. Across the northwestern Barrens, Witchwing harpies prey on supply caravans. Darsok Swiftdagger at the Crossroads sends you after their raiders and roguefeathers, whose talons will prove each kill. Witchwing harpies make the northwestern Barrens dangerous for every caravan. From rocky crags, they swoop on merchant trains and supply wagons. They kill pack animals and seize goods bound for orcish outposts. Darsok Swiftdagger, an orc rogue, has watched the flock's habits and ranks for days. He believes an unfocused attack on their mountain roosts would scatter them. So he means to break the Witchwing from the lowest rank upward, beginning with raiders before turning to their commanders.",
+  hash = "b715b9",
+  fullHash = "b715b9",
+  text = "Harpy Raiders. Across the northwestern Barrens, Witchwing harpies prey on supply caravans. Darsok Swiftdagger at the Crossroads sends you after their raiders and roguefeathers, whose talons will prove each kill. Horde caravans travel the main trails at the mercy of the Witchwing harpies. From rocky crags, they swoop on merchant trains and supply wagons. They kill pack animals and seize goods bound for orcish outposts. Darsok Swiftdagger, an orc rogue, has watched the flock's habits and ranks for days. He believes an unfocused attack on their mountain roosts would scatter them. So he means to break the Witchwing from the lowest rank upward, beginning with raiders before turning to their commanders.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_867-5a020612cc2c15d5a805/1-0000.mp3", duration = 46.7591837, start = 0},
+    {file = "Audio/Transport/full_quest_867-8d116aad30fa7fe71181/1-0000.mp3", duration = 47.2555102, start = 0},
   },
 }
 P.transport["quest:8670"] = {
@@ -2754,11 +2754,11 @@ P.transport["quest:8670"] = {
   },
 }
 P.transport["quest:8673"] = {
-  hash = "63e2b2",
-  fullHash = "63e2b2",
-  text = "Bloodhoof the Elder. During the Lunar Festival, travelers honor Bloodhoof the Elder near the bridge north of Bloodhoof Village. The ancestral spirit offers them a Coin of Ancestry. During the Lunar Festival, spirits of heroes and elders from ages past return to Azeroth. Elder Bloodhoof appears near the bridge north of Bloodhoof Village. Travelers honor the sacrifices of the past by approaching him. He offers words of encouragement and a Coin of Ancestry. On Mulgore’s ancestral lands, Elder Bloodhoof joins the living tauren tribes to the memory of their forebears. Honoring the dead is central to tauren spiritual life. It keeps the Earth Mother, the ancestors, and those walking the plains in harmony.",
+  hash = "5ab235",
+  fullHash = "5ab235",
+  text = "Bloodhoof the Elder. During the Lunar Festival, travelers honor Bloodhoof the Elder near the bridge north of Bloodhoof Village. The ancestral spirit offers them a Coin of Ancestry. Heroes and elders from ages past walk Azeroth again as spirits when the festival comes. Elder Bloodhoof appears near the bridge north of Bloodhoof Village. Travelers honor the sacrifices of the past by approaching him. He offers words of encouragement and a Coin of Ancestry. On Mulgore’s ancestral lands, Elder Bloodhoof joins the living tauren tribes to the memory of their forebears. Honoring the dead is central to tauren spiritual life. It keeps the Earth Mother, the ancestors, and those walking the plains in harmony.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8673-ff4e299fe609aeb2dc71/1-0000.mp3", duration = 64, start = 0},
+    {file = "Audio/Transport/full_quest_8673-816e62734946e237c4b9/1-0000.mp3", duration = 56.9208163, start = 0},
   },
 }
 P.transport["quest:8675"] = {
@@ -2778,11 +2778,11 @@ P.transport["quest:8677"] = {
   },
 }
 P.transport["quest:8678"] = {
-  hash = "e85fbf",
-  fullHash = "e85fbf",
-  text = "Proudhorn the Elder. During the Lunar Festival, Proudhorn the Elder welcomes visitors on Thunder Bluff's high mesas. Tauren honor him as an ancestral spirit and seek the wisdom of those who watch over Mulgore and the Horde. During the Lunar Festival, Proudhorn the Elder appears on Thunder Bluff's windblown mesas. Tauren hold their ancestors' voices in the highest regard. They believe ancient leaders and sages remain as spirits, offering guidance and strength to the living. Travelers who climb Thunder Bluff's heights to honor Elder Proudhorn are welcomed as vital flames of life. In return, he gives them a Coin of Ancestry. The coin marks a bond between the enduring past and the living champions who fight for the world's future.",
+  hash = "e7e28b",
+  fullHash = "e7e28b",
+  text = "Proudhorn the Elder. During the Lunar Festival, Proudhorn the Elder welcomes visitors on Thunder Bluff's high mesas. Tauren honor him as an ancestral spirit and seek the wisdom of those who watch over Mulgore and the Horde. Elder Proudhorn walks the windblown mesas as a spirit of the tauren's own past. Tauren hold their ancestors' voices in the highest regard. They believe ancient leaders and sages remain as spirits, offering guidance and strength to the living. Travelers who climb Thunder Bluff's heights to honor Elder Proudhorn are welcomed as vital flames of life. In return, he gives them a Coin of Ancestry. The coin marks a bond between the enduring past and the living champions who fight for the world's future.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8678-97ac0d5a00afdbf4d2bd/1-0000.mp3", duration = 55.4057143, start = 0},
+    {file = "Audio/Transport/full_quest_8678-cdf7403fa2449825c3f6/1-0000.mp3", duration = 55.0138776, start = 0},
   },
 }
 P.transport["quest:8680"] = {
@@ -2826,11 +2826,11 @@ P.transport["quest:8717"] = {
   },
 }
 P.transport["quest:8718"] = {
-  hash = "5f2925",
-  fullHash = "5f2925",
-  text = "Bladeswift the Elder. During the Lunar Festival, Bladeswift the Elder is honored beneath the boughs of Darnassus. Travelers seek his wisdom in the Cenarion Enclave and receive a blessing rooted in night elf tradition. During the Lunar Festival, ancestral spirits appear across Azeroth to share wisdom and bless travelers. In Darnassus, Bladeswift the Elder appears among the boughs of the Cenarion Enclave. He looks to the night sky and its mysteries while the living face the trials of the present. Night elves have long read the heavens as reflections of Elune and signs of deeper truths. Bladeswift urges the wise and fortunate to seek answers among the stars. Those who honor him receive a Coin of Ancestry and join a ceremony linking the living with spirits of the past.",
+  hash = "2bf6c2",
+  fullHash = "2bf6c2",
+  text = "Bladeswift the Elder. During the Lunar Festival, Bladeswift the Elder is honored beneath the boughs of Darnassus. Travelers seek his wisdom in the Cenarion Enclave and receive a blessing rooted in night elf tradition. The festival brings ancestral spirits across Azeroth to share their wisdom and bless travelers. In Darnassus, Bladeswift the Elder appears among the boughs of the Cenarion Enclave. He looks to the night sky and its mysteries while the living face the trials of the present. Night elves have long read the heavens as reflections of Elune and signs of deeper truths. Bladeswift urges the wise and fortunate to seek answers among the stars. Those who honor him receive a Coin of Ancestry and join a ceremony linking the living with spirits of the past.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8718-d8f7ab67c521df5cc52b/1-0000.mp3", duration = 54.9877551, start = 0},
+    {file = "Audio/Transport/full_quest_8718-6c6a2c11823da5d0737b/1-0000.mp3", duration = 55.7453061, start = 0},
   },
 }
 P.transport["quest:872"] = {
@@ -2874,11 +2874,11 @@ P.transport["quest:877"] = {
   },
 }
 P.transport["quest:880"] = {
-  hash = "6c748b",
-  fullHash = "6c748b",
-  text = "Altered Beings. At the Crossroads, Tonga Runetotem investigates strange changes in the Barrens' oasis waters. Fissures beneath the pools may be changing the creatures there, so he asks you to bring him shells from altered snapjaws. Tonga Runetotem seeks the cause of strange changes in the Barrens' oases. Though the savanna is dry, a handful of pools keep fertile ground alive. Beneath the waters, Tonga found peculiar fissures that send out potent energies. He cannot tell whether that force came from outside or rose from deep within the earth.\n\nNow Tonga studies the creatures that drink from and live in the pools. He hopes they will show what the fissures are doing to them. You are sent to the Lushwater Oasis and the Stagnant Oasis to gather altered snapjaw shells. Snapjaws live in the shallows, taking in the strange essence through food and exposure. Their changed carapaces may show Tonga how the fissures affect local wildlife. He hopes the shells will help him understand the disturbance before it spreads farther across Kalimdor.",
+  hash = "408a1d",
+  fullHash = "408a1d",
+  text = "Altered Beings. At the Crossroads, Tonga Runetotem investigates strange changes in the Barrens' oasis waters. Fissures beneath the pools may be changing the creatures there, so he asks you to bring him shells from altered snapjaws. Tonga Runetotem has seen the oases of the Barrens change, and a dry land can ill spare them. Though the savanna is dry, a handful of pools keep fertile ground alive. Beneath the waters, Tonga found peculiar fissures that send out potent energies. He cannot tell whether that force came from outside or rose from deep within the earth.\n\nNow Tonga studies the creatures that drink from and live in the pools. He hopes they will show what the fissures are doing to them. You are sent to the Lushwater Oasis and the Stagnant Oasis to gather altered snapjaw shells. Snapjaws live in the shallows, taking in the strange essence through food and exposure. Their changed carapaces may show Tonga how the fissures affect local wildlife. He hopes the shells will help him understand the disturbance before it spreads farther across Kalimdor.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_880-f6d735e458228dde0018/1-0000.mp3", duration = 68.0228571, start = 0},
+    {file = "Audio/Transport/full_quest_880-5d8c63db284a82368605/1-0000.mp3", duration = 71.6016327, start = 0},
   },
 }
 P.transport["quest:881"] = {
@@ -2906,19 +2906,19 @@ P.transport["quest:8846"] = {
   },
 }
 P.transport["quest:8851"] = {
-  hash = "481151",
-  fullHash = "481151",
-  text = "Five Signets for War Supplies. Across Kalimdor, the Horde gathers what its campaign needs. Workers earn commendation signets for their contributions, and Warlord Gorchuk trades them for supplies to equip the fighters. Across Kalimdor, the Horde gathers raw goods, weapons, and provisions for a vast campaign. Gatherers and tradesfolk bring bandages, metals, and herbs into the cities. There, military overseers award commendation signets for their work. Each token marks a contribution to the stockpile growing along Orgrimmar's central avenues. Warlord Gorchuk knows the wider war effort needs supplies. Each warrior also needs gear and provisions to survive the march into battle. Fighters can trade their commendation signets back to the Horde's stores for field supplies and surplus materiel. They give up personal recognition for what they need on the front.",
+  hash = "f8b2b8",
+  fullHash = "f8b2b8",
+  text = "Five Signets for War Supplies. Across Kalimdor, the Horde gathers what its campaign needs. Workers earn commendation signets for their contributions, and Warlord Gorchuk trades them for supplies to equip the fighters. The Horde's vast campaign demands raw goods, weapons, and provisions in great quantity. Gatherers and tradesfolk bring bandages, metals, and herbs into the cities. There, military overseers award commendation signets for their work. Each token marks a contribution to the stockpile growing along Orgrimmar's central avenues. Warlord Gorchuk knows the wider war effort needs supplies. Each warrior also needs gear and provisions to survive the march into battle. Fighters can trade their commendation signets back to the Horde's stores for field supplies and surplus materiel. They give up personal recognition for what they need on the front.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8851-c5526277017b899b666d/1-0000.mp3", duration = 60.6302041, start = 0},
+    {file = "Audio/Transport/full_quest_8851-6b11e1fd7d306bb004dc/1-0000.mp3", duration = 64.3657143, start = 0},
   },
 }
 P.transport["quest:8866"] = {
-  hash = "44433b",
-  fullHash = "44433b",
-  text = "Bronzebeard the Elder. During the Lunar Festival, travelers honor Bronzebeard the Elder beneath Ironforge. His greeting offers wisdom and a token of esteem. Across Khaz Modan, people revere their forebears and their long-lived heritage. During the Lunar Festival, spirits and venerable elders appear across Azeroth to share wisdom with travelers who honor the past. In Ironforge, Elder Bronzebeard carries the Bronzebeard clan’s stalwart resilience. He is quietly pleased when travelers come to pay their respects and the people honor the lineage of the old races. No great trial or perilous journey is needed. Travelers pause to greet Elder Bronzebeard and offer their good wishes. He returns the greeting with a Coin of Ancestry, a festival token recalling the living bond between the present and the generations who forged Khaz Modan from stone and fire.",
+  hash = "bcfc96",
+  fullHash = "bcfc96",
+  text = "Bronzebeard the Elder. During the Lunar Festival, travelers honor Bronzebeard the Elder beneath Ironforge. His greeting offers wisdom and a token of esteem. Across Khaz Modan, people revere their forebears and their long-lived heritage. Across Azeroth, spirits and venerable elders appear to share wisdom with travelers who honor the past. In Ironforge, Elder Bronzebeard carries the Bronzebeard clan’s stalwart resilience. He is quietly pleased when travelers come to pay their respects and the people honor the lineage of the old races. No great trial or perilous journey is needed. Travelers pause to greet Elder Bronzebeard and offer their good wishes. He returns the greeting with a Coin of Ancestry, a festival token recalling the living bond between the present and the generations who forged Khaz Modan from stone and fire.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8866-14c42c73e66642cc3672/1-0000.mp3", duration = 66.9518367, start = 0},
+    {file = "Audio/Transport/full_quest_8866-edb0dceddd194bf6fc2f/1-0000.mp3", duration = 62.7461224, start = 0},
   },
 }
 P.transport["quest:887"] = {
@@ -2954,11 +2954,11 @@ P.transport["quest:892"] = {
   },
 }
 P.transport["quest:894"] = {
-  hash = "ef29a7",
-  fullHash = "ef29a7",
-  text = "Samophlange. At a Venture Company outpost in the northern Barrens, Sputtervalve seeks a device called a samophlange. He sends you southwest of the Sludge Fen to find it. In the northern Barrens, Sputtervalve cannot say what the Venture Company is building. The goblin engineer and tinker works in Ratchet, while the rival company experiments southwest of the Sludge Fen. Its workers call one device a samophlange. Sputtervalve knows neither its purpose nor its value, but wants to study its design before his competitors profit from it. Armed overseers, deforesters, and machinery guard the Venture Company research site. Sputtervalve gives you an intercepted operating manual to help shut down the rig safely. At the central control station, you find a locked console fitted with levers, lights, and gauges. Three control valves keep the rig's pressure in order.",
+  hash = "5500d2",
+  fullHash = "5500d2",
+  text = "Samophlange. In Ratchet, Sputtervalve seeks a device called a samophlange. He sends you north to a Venture Company site southwest of the Sludge Fen to find it. In the northern Barrens, Sputtervalve cannot say what the Venture Company is building. The goblin engineer and tinker works in Ratchet, while the rival company experiments southwest of the Sludge Fen. Its workers call one device a samophlange. Sputtervalve knows neither its purpose nor its value, but wants to study its design before his competitors profit from it. Armed overseers, deforesters, and machinery guard the Venture Company research site. Sputtervalve gives you an intercepted operating manual to help shut down the rig safely. At the central control station, you find a locked console fitted with levers, lights, and gauges. Three control valves keep the rig's pressure in order.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_894-8c54b0fba66f69482dcb/1-0000.mp3", duration = 55.8759184, start = 0},
+    {file = "Audio/Transport/full_quest_894-790a66062ceab0ecd668/1-0000.mp3", duration = 58.3836735, start = 0},
   },
 }
 P.transport["quest:895"] = {
@@ -2986,11 +2986,11 @@ P.transport["quest:9"] = {
   },
 }
 P.transport["quest:900"] = {
-  hash = "e2bc33",
-  fullHash = "e2bc33",
-  text = "Samophlange. At the Sludge Fen, Samophlange machinery keeps the Venture Company's digging rig running. Seal its three valves before the central apparatus can be shut down safely. At the Sludge Fen, the Venture Company's machinery is complex and dangerous. The central console shows that one switch cannot stop its core. First, the feed lines must be handled by hand. Otherwise, the apparatus could fail or explode. Three valves feed the rig: the Main Control Valve, the Fuel Control Valve, and the Regulator Valve. Each must be sealed by hand against high pressure. As they close, the console's green indicators fade to yellow. Then the central shutoff is safe to engage.",
+  hash = "8813c6",
+  fullHash = "8813c6",
+  text = "Samophlange. At the Sludge Fen, Samophlange machinery keeps the Venture Company's digging rig running. Seal its three valves before the central apparatus can be shut down safely. Shutting down the Venture Company's machinery at the Sludge Fen takes more care than it seems. The central console shows that one switch cannot stop its core. First, the feed lines must be handled by hand. Otherwise, the apparatus could fail or explode. Three valves feed the rig: the Main Control Valve, the Fuel Control Valve, and the Regulator Valve. Each must be sealed by hand against high pressure. As they close, the console's green indicators fade to yellow. Then the central shutoff is safe to engage.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_900-055621ac80cbfc570dc1/1-0000.mp3", duration = 45.7926531, start = 0},
+    {file = "Audio/Transport/full_quest_900-571cb4ca21bc86d0b3bf/1-0000.mp3", duration = 47.7257143, start = 0},
   },
 }
 P.transport["quest:901"] = {
@@ -3018,11 +3018,11 @@ P.transport["quest:903"] = {
   },
 }
 P.transport["quest:905"] = {
-  hash = "38dfa4",
-  fullHash = "38dfa4",
-  text = "The Angry Scytheclaws. South of the Crossroads, Sergra Darkthorn sends hunters against the scytheclaws stalking the Barrens. Carry sunscale raptor feathers to their nests, and show you can face these beasts without fear. Sergra Darkthorn tests hunters against the Barrens' beasts. After lesser trials, she sends you south of the Crossroads to hunt vicious sunscale raptors and gather their feathers. Then you carry them southwest of the Stagnant Oasis, deep into raptor territory. Place the feathers in the nests, and prove you can face the scytheclaws without fear. Southwest of the Stagnant Oasis, three raptor nests lie near the Gold Road. Red, blue, and yellow eggs mark the separate clutches. Scytheclaws fiercely defend their nests from anything that draws near. Place feathers from fallen raptors among the eggs, and the challenge is plain to the beasts. After entering the nests, return to the Crossroads. Sergra can see you faced the danger and lived. Walking out of a raptor den takes raw courage. The Barrens test every hunter; each fight may harden you or leave your bones among the kodo ribs scattered across the dirt.",
+  hash = "f7b74c",
+  fullHash = "f7b74c",
+  text = "The Angry Scytheclaws. South of the Crossroads, Sergra Darkthorn sends hunters against the scytheclaws stalking the Barrens. Carry sunscale raptor feathers to their nests, and show you can face these beasts without fear. Sergra Darkthorn is an experienced orc at the Crossroads who measures hunters by their courage. After lesser trials, she sends you south of the Crossroads to hunt vicious sunscale raptors and gather their feathers. Then you carry them southwest of the Stagnant Oasis, deep into raptor territory. Place the feathers in the nests, and prove you can face the scytheclaws without fear. Southwest of the Stagnant Oasis, three raptor nests lie near the Gold Road. Red, blue, and yellow eggs mark the separate clutches. Scytheclaws fiercely defend their nests from anything that draws near. Place feathers from fallen raptors among the eggs, and the challenge is plain to the beasts. After entering the nests, return to the Crossroads. Sergra can see you faced the danger and lived. Walking out of a raptor den takes raw courage. The Barrens test every hunter; each fight may harden you or leave your bones among the kodo ribs scattered across the dirt.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_905-864e9fa0808e261dbdf7/1-0000.mp3", duration = 74.7363265, start = 0},
+    {file = "Audio/Transport/full_quest_905-7ce36ab43e9cef60a21a/1-0000.mp3", duration = 78.2889796, start = 0},
   },
 }
 P.transport["quest:907"] = {
@@ -3038,7 +3038,7 @@ P.transport["quest:91282"] = {
   fullHash = "b64b3f",
   text = "A Second Home. Newly risen Forsaken are being invited to join an order in Tirisfal Glades. They are directed to Bandarion Keep, a monastery on the bluffs northwest of the Solliden Farmstead near the Whispering Woods. The order offers community, shared faith, and mutual support as they make a place in their new unlife. Newly risen Forsaken in Tirisfal Glades are urged to find fellowship among their peers. Together, they can face unlife through mutual faith and community, and discover their full potential. Travelers are directed to Bandarion Keep, a monastery on the bluffs northwest of the Solliden Farmstead. Beside the Whispering Woods, it offers the new order a refuge to study, practice, and establish roots in Tirisfal.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_91282-081652f8107f9c58e2b1/1-0000.mp3", duration = 55.1706122, start = 0},
+    {file = "Audio/Transport/full_quest_91282-2e10534e57f3de2ee670/1-0000.mp3", duration = 52.0359184, start = 0},
   },
 }
 P.transport["quest:91920"] = {
@@ -3074,11 +3074,11 @@ P.transport["quest:924"] = {
   },
 }
 P.transport["quest:926"] = {
-  hash = "9237fe",
-  fullHash = "9237fe",
-  text = "Flawed Power Stone. Across the Barrens, flawed stones sit charged with arcane energy on ritual tables. Their makers left them unstable, and they consume their power soon after they are moved. Across the Barrens, flawed power stones hold arcane essence in compromised structures. Their makers left them unstable, so they decay into inert matter moments after someone handles them. A stone starts consuming its power as soon as it leaves the ritual table where it rests. Its energy burns away too quickly for anyone to carry it far.",
+  hash = "bffc59",
+  fullHash = "bffc59",
+  text = "Flawed Power Stone. Across the Barrens, flawed stones sit charged with arcane energy on ritual tables. Their makers left them unstable, and they consume their power soon after they are moved. Arcane essence fills each stone, but the structure that holds it is flawed from the start. Their makers left them unstable, so they decay into inert matter moments after someone handles them. A stone starts consuming its power as soon as it leaves the ritual table where it rests. Its energy burns away too quickly for anyone to carry it far.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_926-ccce887ddd4dbe2f3d40/1-0000.mp3", duration = 35.3959184, start = 0},
+    {file = "Audio/Transport/full_quest_926-c73fe82a529fe8e0cc6c/1-0000.mp3", duration = 36.4146939, start = 0},
   },
 }
 P.transport["quest:92640"] = {
@@ -3098,11 +3098,11 @@ P.transport["quest:92642"] = {
   },
 }
 P.transport["quest:92643"] = {
-  hash = "0526f6",
-  fullHash = "0526f6",
-  text = "The Turncoat. A cultist of the Al'Aketh offers to defect and reveal what the cult intends for the island. You are sent to bring him from a secluded highland retreat northwest of Valanaar, where the meeting may be a trap. A cultist within the Al'Aketh ranks claims to know the cult's true intentions for the island. He offers to defect, but demands firm assurances of protection. The cult guards its plans closely, so reaching out may be worth the danger. The defector waits alone in a secluded residence in the highlands northwest of Valanaar. You must reach him with care. The meeting may be an Al'Aketh ambush meant to draw out those who pry into the cult's affairs.",
+  hash = "15c04b",
+  fullHash = "15c04b",
+  text = "The Turncoat. A cultist of the Al'Aketh offers to defect and reveal what the cult intends for the island. You are sent to bring him from a secluded highland retreat northwest of Valanaar, where the meeting may be a trap. One Al'Aketh cultist wants out, and he is ready to talk. He offers to defect, but demands firm assurances of protection. The cult guards its plans closely, so reaching out may be worth the danger. The defector waits alone in a secluded residence in the highlands northwest of Valanaar. You must reach him with care. The meeting may be an Al'Aketh ambush meant to draw out those who pry into the cult's affairs.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92643-a4326d4b667439db9da1/1-0000.mp3", duration = 51.9053061, start = 0},
+    {file = "Audio/Transport/full_quest_92643-ebb0a5b64e8584650667/1-0000.mp3", duration = 45.7665306, start = 0},
   },
 }
 P.transport["quest:92644"] = {
@@ -3114,19 +3114,19 @@ P.transport["quest:92644"] = {
   },
 }
 P.transport["quest:92645"] = {
-  hash = "e084b2",
-  fullHash = "e084b2",
-  text = "Breaking the Breaker. In the Gustberry Lowlands, cultists press the defenders hard. Commander Belguilos leads the assault from her hillside villa, and striking her there may be the defenders’ only chance to survive. Cultists assault the Gustberry Lowlands, driving the local defenders to the brink. Repelling them seems nearly impossible while Commander Belguilos directs the attack. All fear her as “the Breaker.”\n\nHer villa is the operation’s base. Slaying her there is perilous, near-suicidal, yet passivity leaves the defenders doomed. Before she commanded the cultists, Belguilos kept order as a peacekeeper. Even then, those around her found something deeply unsettling in her manner. When the cult’s influence spread beyond control, she embraced its extremism. Now she commands the cultists and is a terror.",
+  hash = "cfb85d",
+  fullHash = "cfb85d",
+  text = "Breaking the Breaker. In the Gustberry Lowlands, cultists press the defenders hard. Commander Belguilos leads the assault from her hillside villa, and striking her there may be the defenders’ only chance to survive. The defenders of the Gustberry Lowlands need more than courage to turn back the cultists. Repelling them seems nearly impossible while Commander Belguilos directs the attack. All fear her as “the Breaker.”\n\nHer villa is the operation’s base. Slaying her there is perilous, near-suicidal, yet passivity leaves the defenders doomed. Before she commanded the cultists, Belguilos kept order as a peacekeeper. Even then, those around her found something deeply unsettling in her manner. When the cult’s influence spread beyond control, she embraced its extremism. Now she commands the cultists and is a terror.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92645-fe636fc7bfa15ef7fe02/1-0000.mp3", duration = 64.8097959, start = 0},
+    {file = "Audio/Transport/full_quest_92645-a4664e068b2cd64697b7/1-0000.mp3", duration = 61.4922449, start = 0},
   },
 }
 P.transport["quest:92646"] = {
-  hash = "a3ffb7",
-  fullHash = "a3ffb7",
-  text = "Confront Lorthuna. Elaadrin Evengale and Ayessa Dawnsinger pursue High Priestess Lorthuna through a portal into the Rohashi Spires above Zephras. They call for your aid before she can escape justice or strengthen her power. High Priestess Lorthuna flees through a mystic gateway into the Rohashi Spires above Zephras. An injured ally remains behind at the portal's threshold. Elaadrin Evengale and Ayessa Dawnsinger follow her into the heights and call for your help before she escapes justice or strengthens her power.",
+  hash = "6311ed",
+  fullHash = "6311ed",
+  text = "Confront Lorthuna. Elaadrin Evengale and Ayessa Dawnsinger pursue High Priestess Lorthuna through a portal into the Rohashi Spires above Zephras. They call for your aid before she can escape justice or strengthen her power. High Priestess Lorthuna has fled the fighting through a mystic gateway. An injured ally remains behind at the portal's threshold. Elaadrin Evengale and Ayessa Dawnsinger follow her into the heights and call for your help before she escapes justice or strengthens her power.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92646-a347da956481ff22fd9d/1-0000.mp3", duration = 39.0530612, start = 0},
+    {file = "Audio/Transport/full_quest_92646-3e72065d3ddaffa6838f/1-0000.mp3", duration = 37.5379592, start = 0},
   },
 }
 P.transport["quest:927"] = {
@@ -3154,11 +3154,11 @@ P.transport["quest:92741"] = {
   },
 }
 P.transport["quest:92742"] = {
-  hash = "5a0786",
-  fullHash = "5a0786",
-  text = "Testing the Wells. Across Westfall, Alba Fairmoon sends you to test the farm wells. Their samples may show what is poisoning the soil and groundwater. Alba Fairmoon asks you to test the water beneath Westfall. Neglect and banditry have already harmed the open plains. Now poison below the earth threatens the farmland that remains. You gather samples from farm wells so Alba can learn what is tainting the soil and water. You gather samples from the wells at Jansen Stead and Molsen Farm. These homesteads lie among scattered farms, exposed to Defias outlaws and feral wildlife. Their water may show whether the blight rises from the ground, comes from magic, or was put there deliberately.",
+  hash = "5c3215",
+  fullHash = "5c3215",
+  text = "Testing the Wells. Across Westfall, Alba Fairmoon sends you to test the farm wells. Their samples may show what is poisoning the soil and groundwater. Alba Fairmoon believes Westfall's troubles do not end at the surface. Neglect and banditry have already harmed the open plains. Now poison below the earth threatens the farmland that remains. You gather samples from farm wells so Alba can learn what is tainting the soil and water. You gather samples from the wells at Jansen Stead and Molsen Farm. These homesteads lie among scattered farms, exposed to Defias outlaws and feral wildlife. Their water may show whether the blight rises from the ground, comes from magic, or was put there deliberately.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92742-9b96894b675f7f80aff4/1-0000.mp3", duration = 46.2106122, start = 0},
+    {file = "Audio/Transport/full_quest_92742-4a57d5cae323c62f21d4/1-0000.mp3", duration = 48.0130612, start = 0},
   },
 }
 P.transport["quest:92744"] = {
@@ -3290,11 +3290,11 @@ P.transport["quest:92909"] = {
   },
 }
 P.transport["quest:92947"] = {
-  hash = "152ce4",
-  fullHash = "152ce4",
-  text = "Making Our Move. At the Shrine of Akir, a strike force moves against the Al'Aketh and their High Priestess. A frontal charge will draw the defenders while the main force approaches from the flank. At the Shrine of Akir, the assault depends on timing and divided forces. A small band of elite fighters charges the front gates to raise the alarm and draw out the defenders. Meanwhile, the commander leads the main strike team in from the flank. Their push divides the defenders' attention and opens a path toward the shrine's leadership. The Al'Aketh defend the Shrine of Akir with armored Guardians, mystical Spiritcallers and martial Blademasters. The strike force must break through their front lines to reach the inner sanctum, where the High Priestess directs her followers. Once the outer defenders are beaten, you meet the force's second-in-command, Hyusaa Quickbreeze, at the shrine steps.",
+  hash = "a1c510",
+  fullHash = "a1c510",
+  text = "Making Our Move. At the Shrine of Akir, a strike force moves against the Al'Aketh and their High Priestess. A frontal charge will draw the defenders while the main force approaches from the flank. Two blows must fall together on the Shrine of Akir for the plan to work. A small band of elite fighters charges the front gates to raise the alarm and draw out the defenders. Meanwhile, the commander leads the main strike team in from the flank. Their push divides the defenders' attention and opens a path toward the shrine's leadership. The Al'Aketh defend the Shrine of Akir with armored Guardians, mystical Spiritcallers and martial Blademasters. The strike force must break through their front lines to reach the inner sanctum, where the High Priestess directs her followers. Once the outer defenders are beaten, you meet the force's second-in-command, Hyusaa Quickbreeze, at the shrine steps.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92947-f182fbcacbb3c06382c5/1-0000.mp3", duration = 63.4514286, start = 0},
+    {file = "Audio/Transport/full_quest_92947-4959d1bb297100a6ff9c/1-0000.mp3", duration = 62.3804082, start = 0},
   },
 }
 P.transport["quest:93065"] = {
@@ -3354,11 +3354,11 @@ P.transport["quest:93320"] = {
   },
 }
 P.transport["quest:934"] = {
-  hash = "0eb55a",
-  fullHash = "0eb55a",
-  text = "Crown of the Earth. At the Oracle Glade, Corithras Moonrage sends you to gather water from Teldrassil’s sacred moonwell. The journey begins to reveal why the World Tree’s creation went awry. Corithras Moonrage sends you northwest across Teldrassil to the Oracle Glade. Beneath the Oracle Tree’s great boughs lies the island’s first and most powerful moonwell. You draw water from its sacred pool into an Amethyst Phial. Druids and the tree itself watch over their new homeland’s health from this sanctuary.",
+  hash = "d54060",
+  fullHash = "d54060",
+  text = "Crown of the Earth. At the Oracle Glade, Corithras Moonrage sends you to gather water from Teldrassil’s sacred moonwell. The journey begins to reveal why the World Tree’s creation went awry. Northwest across Teldrassil, just north of the main road to Darnassus, lies the Oracle Glade. Beneath the Oracle Tree’s great boughs lies the island’s first and most powerful moonwell. You draw water from its sacred pool into an Amethyst Phial. Druids and the tree itself watch over their new homeland’s health from this sanctuary.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_934-b78dad08cdd55cf4f1e5/1-0000.mp3", duration = 38.4, start = 0},
+    {file = "Audio/Transport/full_quest_934-5735b2da8970edfd10bc/1-0000.mp3", duration = 40.7771429, start = 0},
   },
 }
 P.transport["quest:935"] = {
@@ -3410,11 +3410,11 @@ P.transport["quest:940"] = {
   },
 }
 P.transport["quest:941"] = {
-  hash = "414709",
-  fullHash = "414709",
-  text = "Planting the Heart. At Lake Al'Ameth, you help Denalan care for a wooden heart taken from a corrupted timberling. He clears away its moss, then asks you to place it in his planter and see if it can be healed. Denalan has scraped the foul moss from the wooden heart taken from Blackmoss the Fetid, a corrupted timberling. Yet an unnatural taint still pulses within the wood. So the herbalist trusts his years of tending plants and soil. He asks you to bury the heart in his personal planter, hoping his enriched soil can draw its remaining natural vitality back toward health.",
+  hash = "8696e1",
+  fullHash = "8696e1",
+  text = "Planting the Heart. At Lake Al'Ameth, you help Denalan care for a wooden heart taken from a corrupted timberling. He clears away its moss, then asks you to place it in his planter and see if it can be healed. The heart of Blackmoss the Fetid looks clean now, free of the foul moss that choked it. Yet an unnatural taint still pulses within the wood. So the herbalist trusts his years of tending plants and soil. He asks you to bury the heart in his personal planter, hoping his enriched soil can draw its remaining natural vitality back toward health.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_941-29406eeffa68b88dbd13/1-0000.mp3", duration = 49.5020408, start = 0},
+    {file = "Audio/Transport/full_quest_941-347e1f77209b124405d9/1-0000.mp3", duration = 42.0310204, start = 0},
   },
 }
 P.transport["quest:944"] = {
@@ -3426,11 +3426,11 @@ P.transport["quest:944"] = {
   },
 }
 P.transport["quest:94465"] = {
-  hash = "345fa9",
-  fullHash = "345fa9",
-  text = "Call of Fire. You carry the Torch of the Dormant Flame through Loch Modan to seek Braldir Ashmantle. The trial tests whether an initiate is ready to wield elemental flame. To earn the totem of fire, you carry the unlit Torch of the Dormant Flame into the crags of Loch Modan. Beyond the stone carvings of the Valley of Kings, a steep path climbs to an isolated mountain summit. There the elements hold sway, far from the roads travelers know. Braldir Ashmantle watches over the Shrine of the Dormant Flame on a high, windswept peak. Unprepared wanderers and fortune hunters find only silence and bare stone. But when you arrive as a true initiate bearing the sacred torch, Braldir reveals the elemental power sleeping within the shrine's brazier, waiting to be rekindled.",
+  hash = "3a77c4",
+  fullHash = "3a77c4",
+  text = "Call of Fire. You carry the Torch of the Dormant Flame through Loch Modan to seek Braldir Ashmantle. The trial tests whether an initiate is ready to wield elemental flame. Earning the totem of fire begins with an unlit torch and a trek into the crags. Beyond the stone carvings of the Valley of Kings, a steep path climbs to an isolated mountain summit. There the elements hold sway, far from the roads travelers know. Braldir Ashmantle watches over the Shrine of the Dormant Flame on a high, windswept peak. Unprepared wanderers and fortune hunters find only silence and bare stone. But when you arrive as a true initiate bearing the sacred torch, Braldir reveals the elemental power sleeping within the shrine's brazier, waiting to be rekindled.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_94465-199627e199c39f4120cf/1-0000.mp3", duration = 58.0440816, start = 0},
+    {file = "Audio/Transport/full_quest_94465-cc7df21bdb90ec5b6e83/1-0000.mp3", duration = 58.3314286, start = 0},
   },
 }
 P.transport["quest:94466"] = {
@@ -3626,11 +3626,11 @@ P.transport["quest:95349"] = {
   },
 }
 P.transport["quest:95350"] = {
-  hash = "f0aa0a",
-  fullHash = "f0aa0a",
-  text = "Welcome to Azeroth. In Kalimdor, the Windshapers reach beyond their isolated home to seek allies. Guided by their ties to the Earthen Ring, an emissary travels from Thunder Bluff to meet Warchief Thrall in Orgrimmar. The Windshapers look beyond their isolated origins to the peoples of Kalimdor. They know isolation cannot shield them from Azeroth’s threats, so they seek companions to face the wilderness together. Their search reaches the neighboring tauren city of Thunder Bluff and the orcish bastions to the east. The envoys travel first to the soaring towers of Thunder Bluff, then across the barrens to Orgrimmar, the Horde’s capital. Warchief Thrall waits in the tranquil Valley of Wisdom. An audience with him draws the Windshapers into Kalimdor’s political and spiritual life, joining them to the Horde through shared purpose and respect for the elements.",
+  hash = "59db4f",
+  fullHash = "59db4f",
+  text = "Welcome to Azeroth. In Kalimdor, the Windshapers reach beyond their isolated home to seek allies. Guided by their ties to the Earthen Ring, an emissary travels from Thunder Bluff to meet Warchief Thrall in Orgrimmar. Until now, the Windshapers have kept apart from the peoples of Kalimdor. They know isolation cannot shield them from Azeroth’s threats, so they seek companions to face the wilderness together. Their search reaches the neighboring tauren city of Thunder Bluff and the orcish bastions to the east. The envoys travel first to the soaring towers of Thunder Bluff, then across the barrens to Orgrimmar, the Horde’s capital. Warchief Thrall waits in the tranquil Valley of Wisdom. An audience with him draws the Windshapers into Kalimdor’s political and spiritual life, joining them to the Horde through shared purpose and respect for the elements.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_95350-6586f740241da380c9dc/1-0000.mp3", duration = 61.0220408, start = 0},
+    {file = "Audio/Transport/full_quest_95350-d05b903488e31d1f74e3/1-0000.mp3", duration = 62.8244898, start = 0},
   },
 }
 P.transport["quest:954"] = {
@@ -3650,11 +3650,11 @@ P.transport["quest:95494"] = {
   },
 }
 P.transport["quest:95495"] = {
-  hash = "b987b7",
-  fullHash = "b987b7",
-  text = "The Hermit Tanner. You carry raw hides across the Barrens to The Hermit Tanner, who lives above the Dry Hills. Vrang cannot make the climb, so he sends you to his secluded trading partner. Across the Barrens, Vrang trades with a tanner who lives on a ridge above the Dry Hills. The steep, rocky climb is too hard for Vrang, so he asks passing travelers to carry raw hides to his partner's homestead. Vrang warns you that the solitary tanner's unusual appearance may startle you, but says he is no danger to visitors. When you bring the hides to the ridge, the hermit welcomes you warmly. He regrets that Vrang could not come himself, for there is something he hoped to discuss with the trader.",
+  hash = "1a21a9",
+  fullHash = "1a21a9",
+  text = "The Hermit Tanner. You carry raw hides across the Barrens to The Hermit Tanner, who lives above the Dry Hills. Vrang cannot make the climb, so he sends you to his secluded trading partner. Vrang's trading partner is a hermit tanner whose homestead sits high on a ridge. The steep, rocky climb is too hard for Vrang, so he asks passing travelers to carry raw hides to his partner's homestead. Vrang warns you that the solitary tanner's unusual appearance may startle you, but says he is no danger to visitors. When you bring the hides to the ridge, the hermit welcomes you warmly. He regrets that Vrang could not come himself, for there is something he hoped to discuss with the trader.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_95495-132189e5064148ae7fe1/1-0000.mp3", duration = 44.4081633, start = 0},
+    {file = "Audio/Transport/full_quest_95495-4ecc9f507f7856866053/1-0000.mp3", duration = 45.1657143, start = 0},
   },
 }
 P.transport["quest:955"] = {
@@ -3834,11 +3834,11 @@ P.transport["quest:96895"] = {
   },
 }
 P.transport["quest:96896"] = {
-  hash = "b562d4",
-  fullHash = "b562d4",
-  text = "A Righteous Cause. Leonid Barthalomew the Revered and Danitha Morr meet again to remember the Undercity's defense against Naxxramas. They speak of Garek Bandarion, a fallen undead hero who found the Holy Light again as a paladin, and of the Forsaken who carry his path onward. Leonid Barthalomew the Revered and Danitha Morr meet again after defending Lordaeron together. They survived Naxxramas's assault on the Undercity, though many comrades fell. Now they remember the dead and the hard road faced by Forsaken who still honor the Holy Light. Leonid and Danitha remember Garek Bandarion, the fallen hero whose name was given to the keep. Leonid believes Garek may have been the first Forsaken to wield the Holy Light again as a true paladin. Most Forsaken have turned from the Light. Danitha and her cohort keep Garek's legacy alive and explore what holy unlife may allow. After speaking with Danitha, Leonid prepares to leave the keep and return to the fight against the Scourge in the ravaged east. He is stationed at Light's Hope Chapel in the Eastern Plaguelands. There, he welcomes able-bodied adventurers ready to take up arms.",
+  hash = "46c0ab",
+  fullHash = "46c0ab",
+  text = "A Righteous Cause. Leonid Barthalomew the Revered and Danitha Morr meet again to remember the Undercity's defense against Naxxramas. They speak of Garek Bandarion, a fallen undead hero who found the Holy Light again as a paladin, and of the Forsaken who carry his path onward. Leonid and Danitha first stood side by side in the defense of Lordaeron. They survived Naxxramas's assault on the Undercity, though many comrades fell. Now they remember the dead and the hard road faced by Forsaken who still honor the Holy Light. Leonid and Danitha remember Garek Bandarion, the fallen hero whose name was given to the keep. Leonid believes Garek may have been the first Forsaken to wield the Holy Light again as a true paladin. Most Forsaken have turned from the Light. Danitha and her cohort keep Garek's legacy alive and explore what holy unlife may allow. After speaking with Danitha, Leonid prepares to leave the keep and return to the fight against the Scourge in the ravaged east. He is stationed at Light's Hope Chapel in the Eastern Plaguelands. There, he welcomes able-bodied adventurers ready to take up arms.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_96896-597041b5ee3e100670cd/1-0000.mp3", duration = 97.3583673, start = 0},
+    {file = "Audio/Transport/full_quest_96896-05ec1e4b97064b5e3ba7/1-0000.mp3", duration = 84.4016327, start = 0},
   },
 }
 P.transport["quest:96897"] = {
@@ -3862,7 +3862,7 @@ P.transport["quest:96899"] = {
   fullHash = "f5acef",
   text = "Bandarion Keep. At Bandarion Keep, Commander Leonid Barthalomew waits for travelers in western Tirisfal Glades. The Argent Dawn once held the secluded fortress against the Scourge, and Danitha and her paladins now guard its walls. After you aid the Argent Dawn against Cult of the Damned activity, you are sent northwest across Tirisfal Glades. Commander Leonid Barthalomew waits at the fortress to speak with you about the order's ongoing crusade against darkness. The Argent Dawn once used the stronghold as a staging post against Scourge incursions across Tirisfal Glades. Then the order turned its focus to the Eastern and Western Plaguelands. The fort was left behind and began to decay, until Paladin Danitha and her companions took stewardship of its walls.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_96899-18cc18dd0b7821436aae/1-0000.mp3", duration = 56.1632653, start = 0},
+    {file = "Audio/Transport/full_quest_96899-f7ee199374d27a7079e4/1-0000.mp3", duration = 53.002449, start = 0},
   },
 }
 P.transport["quest:97220"] = {
@@ -4082,11 +4082,11 @@ P.transport["quest:98386"] = {
   },
 }
 P.transport["quest:98392"] = {
-  hash = "ef6dac",
-  fullHash = "ef6dac",
-  text = "Darkness in the Glade. Sentinel Arynia Cloudsbreak investigates tainted harpy belts in the Oracle Glade. Their amulets may show what is spreading through Teldrassil. Sentinel Arynia Cloudsbreak finds something wrong among the harpies of the Oracle Glade. Their leather belts carry an unnatural taint woven through the fibers. She suspects demonic corruption, not ordinary aggression. Before she warns Darnassus, she needs proof.",
+  hash = "bd019a",
+  fullHash = "bd019a",
+  text = "Darkness in the Glade. Sentinel Arynia Cloudsbreak investigates tainted harpy belts in the Oracle Glade. Their amulets may show what is spreading through Teldrassil. Harpies are no strangers in the Oracle Glade, but Sentinel Arynia Cloudsbreak sees something wrong in them. Their leather belts carry an unnatural taint woven through the fibers. She suspects demonic corruption, not ordinary aggression. Before she warns Darnassus, she needs proof.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_98392-5bd2811a88ef8fdfe4cc/1-0000.mp3", duration = 28.917551, start = 0},
+    {file = "Audio/Transport/full_quest_98392-f5cfe0d859c9980e4757/1-0000.mp3", duration = 30.6155102, start = 0},
   },
 }
 P.transport["quest:98398"] = {
@@ -4138,11 +4138,11 @@ P.transport["quest:985"] = {
   },
 }
 P.transport["quest:98512"] = {
-  hash = "623180",
-  fullHash = "623180",
-  text = "Al'Aketh Assassins. A scout asks you to end the Al'Aketh Assassins' deadly threat. Your survival and aid will be recorded for Valanaar. Scouts in the field call the Al'Aketh assassins stone-cold killers. They move together with ruthless purpose, putting nearby scouts and travelers in grave danger. You face a perilous fight before they can strike their targets. After the Al'Aketh force is defeated, the scout is relieved to find you alive. Your timely aid will go into an official report for Valanaar.",
+  hash = "87d80a",
+  fullHash = "87d80a",
+  text = "Al'Aketh Assassins. A scout asks you to end the Al'Aketh Assassins' deadly threat. Your survival and aid will be recorded for Valanaar. Scouts in the field speak of the Al'Aketh as stone-cold killers. They move together with ruthless purpose, putting nearby scouts and travelers in grave danger. You face a perilous fight before they can strike their targets. After the Al'Aketh force is defeated, the scout is relieved to find you alive. Your timely aid will go into an official report for Valanaar.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_98512-a06f5b966c5dbb4956b4/1-0000.mp3", duration = 36.9632653, start = 0},
+    {file = "Audio/Transport/full_quest_98512-1320a809f52247f2b10d/1-0000.mp3", duration = 37.9559184, start = 0},
   },
 }
 P.transport["quest:98545"] = {
@@ -4222,6 +4222,6 @@ P.transport["quest:99156"] = {
   fullHash = "a4456a",
   text = "Rear Guard Patrol. In Tirisfal Glades, Deathguard Linnea calls the patrollers to defend the border. She sends them after Riptear, an abomination roaming near Venomweb Vale that should never have passed the Bulwark. The Bulwark is the only fortified barrier between Tirisfal Glades and the horrors of the Western Plaguelands. Forsaken strategy depends on holding one front. If mindless undead slip behind the lines, they can choke the supply routes that feed it. Spirits and ghouls sometimes get past the barricades, but an abomination roaming the glades means containment has failed badly.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_99156-d903c688f673e4c8b9ed/1-0000.mp3", duration = 45.0873469, start = 0},
+    {file = "Audio/Transport/full_quest_99156-96d241e711c6ba2e12ed/1-0000.mp3", duration = 39.3142857, start = 0},
   },
 }

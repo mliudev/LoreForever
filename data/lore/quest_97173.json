@@ -1,0 +1,80 @@
+{
+ "key": "quest:97173",
+ "type": "quest",
+ "name": "Blackmaw Magic",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97173
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A scholar asks you to retrieve a Blackmaw Ritual Totem from Blackmaw Hold. The Blackmaw furbolgs' dark magic has drawn interest in their spell foci.",
+ "sections": [
+  {
+   "title": "At Blackmaw Hold",
+   "body": "The Blackmaw furbolgs practice dark magic in the mountains overlooking Azshara. At Blackmaw Hold, you are asked to recover a ritual totem so its spell focus can be studied. Only the most powerful Blackmaw shamans carry one, and the request warns you to bring allies.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do they want from Blackmaw Hold?",
+   "aliases": [
+    "blackmaw totem",
+    "what to recover",
+    "blackmaw magic quest"
+   ],
+   "answer": "You are asked to recover a Blackmaw Ritual Totem from Blackmaw Hold for study."
+  },
+  {
+   "q": "Who carries a Blackmaw Ritual Totem?",
+   "aliases": [
+    "who has the totem",
+    "blackmaw shaman totem",
+    "ritual totem carrier"
+   ],
+   "answer": "The most powerful Blackmaw shamans carry the ritual totems."
+  },
+  {
+   "q": "Why are the Blackmaw being studied?",
+   "aliases": [
+    "blackmaw dark magic",
+    "why study them",
+    "furbolg magic"
+   ],
+   "answer": "The Blackmaw furbolgs have been dabbling in dark magic, and scholars want to study their spell foci."
+  },
+  {
+   "q": "Where is Blackmaw Hold?",
+   "aliases": [
+    "blackmaw hold location",
+    "where are blackmaw",
+    "azshara furbolgs"
+   ],
+   "answer": "Blackmaw Hold is the Blackmaw furbolgs' stronghold in the mountains overlooking Azshara."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "blackmaw",
+  "blackmaw hold",
+  "blackmaw magic",
+  "dark magic",
+  "furbolg",
+  "ritual totem",
+  "shaman"
+ ],
+ "related": [
+  "zone:azshara",
+  "topic:furbolg",
+  "topic:shaman"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blackmaw Magic"
+ ]
+}

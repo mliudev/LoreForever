@@ -1,0 +1,88 @@
+{
+ "key": "quest:95568",
+ "type": "quest",
+ "name": "Seeds for a New Season",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95568
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ketharas asks you to gather untainted seeds on Mount Hyjal, where fel energies scar the land. The seeds offer a chance for nature to bloom again.",
+ "sections": [
+  {
+   "title": "Life in the Undergrowth",
+   "body": "Ketharas asks for your help on Mount Hyjal, where the landscape bears scars from the old war and fel energies. Nature must bloom again if the mountain is to survive. Small red or yellow flowers grow in the wild lands east of here, and their untainted seeds may help.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Spark of Life",
+   "body": "Ketharas values each seed as a spark of new life. Archimonde's destruction brought corruption down upon Mount Hyjal, yet nature may still recover.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for seeds?",
+   "aliases": [
+    "who wants seeds",
+    "Ketharas seeds"
+   ],
+   "answer": "Ketharas asks you to gather untainted seeds on Mount Hyjal."
+  },
+  {
+   "q": "Why does Ketharas want the seeds?",
+   "aliases": [
+    "why seeds",
+    "what are seeds for"
+   ],
+   "answer": "Ketharas hopes nature will bloom again on Mount Hyjal, and sees each seed as a spark of new life."
+  },
+  {
+   "q": "Where do the flowers grow?",
+   "aliases": [
+    "where flowers",
+    "seed location"
+   ],
+   "answer": "Small red or yellow flowers grow in the wild lands east of Ketharas."
+  },
+  {
+   "q": "What is wrong with Mount Hyjal?",
+   "aliases": [
+    "hyjal corruption",
+    "what happened to hyjal"
+   ],
+   "answer": "The mountain is scarred by the old war and tainted by fel energies."
+  },
+  {
+   "q": "Can nature recover on Mount Hyjal?",
+   "aliases": [
+    "hyjal nature recover",
+    "can plants grow"
+   ],
+   "answer": "Ketharas believes nature may recover despite the corruption that Archimonde's destruction brought to the mountain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fel corruption",
+  "flowers",
+  "ketharas",
+  "mount hyjal",
+  "nature",
+  "seeds for a new season",
+  "untainted seeds"
+ ],
+ "related": [
+  "zone:hyjal",
+  "quest:6381",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Seeds for a New Season"
+ ]
+}

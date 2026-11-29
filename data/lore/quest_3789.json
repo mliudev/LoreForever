@@ -1,0 +1,77 @@
+{
+ "key": "quest:3789",
+ "type": "quest",
+ "name": "Assisting Arch Druid Staghelm",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3789
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Cenarion Circle seeks seasoned adventurers in Darnassus for a research project led by Arch Druid Fandral Staghelm. You can speak with him in the Cenarion Enclave to learn more.",
+ "sections": [
+  {
+   "title": "Research in Darnassus",
+   "body": "A call from the Cenarion Circle reaches you in Darnassus. Its members seek seasoned adventurers to aid a research project, and Arch Druid Fandral Staghelm leads it. The details remain with him in the Cenarion Enclave.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is leading the research?",
+   "aliases": [
+    "who leads it",
+    "research leader"
+   ],
+   "answer": "Arch Druid Fandral Staghelm is leading the Cenarion Circle's research project."
+  },
+  {
+   "q": "What does the Cenarion Circle need?",
+   "aliases": [
+    "what do they need",
+    "cenarion circle request"
+   ],
+   "answer": "The Cenarion Circle seeks seasoned adventurers to aid a research project in Darnassus."
+  },
+  {
+   "q": "Where can I find Fandral Staghelm?",
+   "aliases": [
+    "where is fandral",
+    "staghelm location"
+   ],
+   "answer": "Fandral Staghelm is in the Cenarion Enclave within Darnassus."
+  },
+  {
+   "q": "What is the research about?",
+   "aliases": [
+    "research details",
+    "what are they studying"
+   ],
+   "answer": "The research details are not known to the one making this appeal; speak with Fandral Staghelm in the Cenarion Enclave."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "assisting arch druid staghelm",
+  "cenarion circle",
+  "cenarion enclave",
+  "darnassus",
+  "druid",
+  "fandral staghelm",
+  "research"
+ ],
+ "related": [
+  "npc:fandral-staghelm",
+  "subzone:cenarion-enclave",
+  "zone:darnassus",
+  "topic:cenarion-circle",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Assisting Arch Druid Staghelm"
+ ]
+}

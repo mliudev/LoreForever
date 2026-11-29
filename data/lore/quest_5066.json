@@ -1,0 +1,66 @@
+{
+ "key": "quest:5066",
+ "type": "quest",
+ "name": "A Call to Arms: The Plaguelands!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5066
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent to Chillwind Camp to seek out Commander Ashlam Valorfist. His camp lies north of the Alterac Mountains.",
+ "sections": [
+  {
+   "title": "Chillwind Camp",
+   "body": "Chillwind Camp lies north of the Alterac Mountains, where Commander Ashlam Valorfist has his base. You are sent to find him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Commander Ashlam Valorfist?",
+   "aliases": [
+    "ashlam location",
+    "where is valorfist",
+    "find commander ash"
+   ],
+   "answer": "Commander Ashlam Valorfist is at Chillwind Camp, north of the Alterac Mountains."
+  },
+  {
+   "q": "Who am I supposed to seek out?",
+   "aliases": [
+    "who to find",
+    "who is ash ash"
+   ],
+   "answer": "You are sent to seek out Commander Ashlam Valorfist at Chillwind Camp."
+  },
+  {
+   "q": "Where is Chillwind Camp?",
+   "aliases": [
+    "chillwind location",
+    "camp where"
+   ],
+   "answer": "Chillwind Camp is north of the Alterac Mountains."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac mountains",
+  "ashlam valorfist",
+  "call to arms",
+  "chillwind camp",
+  "commander",
+  "plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Call to Arms: The Plaguelands!"
+ ]
+}

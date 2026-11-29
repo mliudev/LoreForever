@@ -1,0 +1,73 @@
+{
+ "key": "quest:8470",
+ "type": "quest",
+ "name": "Deadwood Ritual Totem",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8470
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry the Deadwood Ritual Totem into Timbermaw Hold to see whether a furbolg there can use it. The Timbermaw will speak with you only if they regard you as Neutral or better.",
+ "sections": [
+  {
+   "title": "A Totem for the Hold",
+   "body": "The Deadwood Ritual Totem is meant for the furbolgs inside Timbermaw Hold. You bring it there and see if one of them will find a use for it. The Timbermaw will speak with you only when your standing with them is Neutral or higher.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I do with the Deadwood Ritual Totem?",
+   "aliases": [
+    "totem use",
+    "deadwood totem"
+   ],
+   "answer": "Take the Deadwood Ritual Totem into Timbermaw Hold and see whether one of the furbolgs there can use it."
+  },
+  {
+   "q": "Where do I take the totem?",
+   "aliases": [
+    "totem location",
+    "where to bring it"
+   ],
+   "answer": "Take the Deadwood Ritual Totem inside Timbermaw Hold."
+  },
+  {
+   "q": "Who might use the totem?",
+   "aliases": [
+    "furbolg totem",
+    "who wants it"
+   ],
+   "answer": "One of the furbolgs inside Timbermaw Hold may find a use for the Deadwood Ritual Totem."
+  },
+  {
+   "q": "Why won't the Timbermaw speak with me?",
+   "aliases": [
+    "timbermaw wont talk",
+    "neutral reputation"
+   ],
+   "answer": "The Timbermaw will speak with you only if your standing with them is Neutral or higher."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deadwood ritual totem",
+  "deadwood totem",
+  "furbolg",
+  "reputation",
+  "timbermaw",
+  "timbermaw hold"
+ ],
+ "related": [
+  "subzone:timbermaw-hold",
+  "topic:furbolg"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deadwood Ritual Totem"
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "key": "quest:95611",
+ "type": "quest",
+ "name": "Rites of Respect",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95611
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ketharas asks you to return unused remains to the mountain through a rite at the shrine. The offering honors the land and its cycle of life.",
+ "sections": [
+  {
+   "title": "An offering to the earth",
+   "body": "Ketharas asks you to carry a bundle of unused remains to a shrine west of you, marked by two standing stones. The wildlife on the mountain can thrive, and this offering is a way to show respect for the land.",
+   "spoiler": 0
+  },
+  {
+   "title": "The mountain's cycle",
+   "body": "After the rite, Ketharas says that life is precious and what sustains it carries on through those it helps. By showing respect, you become part of the mountain's cycle, and it becomes part of you.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Ketharas ask me to do?",
+   "aliases": [
+    "rites of respect quest",
+    "bury the remains",
+    "what do i do for ketharas"
+   ],
+   "answer": "Ketharas asks you to take a bundle of unused remains to the shrine marked by two standing stones west of you."
+  },
+  {
+   "q": "Where is Ketharas' shrine?",
+   "aliases": [
+    "ketharas shrine location",
+    "shrine west",
+    "standing stones"
+   ],
+   "answer": "The shrine is west of you and is marked by a pair of standing stones."
+  },
+  {
+   "q": "Why am I taking the remains to the shrine?",
+   "aliases": [
+    "why bury the remains",
+    "what is the offering for",
+    "respect rite"
+   ],
+   "answer": "The rite returns unused remains to the ground as a way to show respect for the land."
+  },
+  {
+   "q": "What does Ketharas say about the mountain?",
+   "aliases": [
+    "mountain cycle",
+    "life is precious",
+    "what does ketharas say"
+   ],
+   "answer": "Ketharas says that what helps sustain life carries on through those it helps, and that you are part of the mountain's cycle."
+  },
+  {
+   "q": "Why does Ketharas value this rite?",
+   "aliases": [
+    "why respect the land",
+    "simple acts",
+    "veneration"
+   ],
+   "answer": "Ketharas says simple acts of respect remind people that the world still has room for veneration amid turmoil."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cycle of life",
+  "ketharas",
+  "mountain",
+  "offering",
+  "remains",
+  "rites of respect",
+  "shrine",
+  "standing stones"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rites of Respect"
+ ]
+}

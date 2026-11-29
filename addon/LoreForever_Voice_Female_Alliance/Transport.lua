@@ -11,10 +11,10 @@ P.transport["npc:abercrombie"] = {
 }
 P.transport["npc:alanndarian-nightsong"] = {
   hash = "e1fb77",
-  fullHash = "e2aded",
-  text = "Alanndarian Nightsong. In Auberdine, Alanndarian Nightsong tends to Darkshore's sickened wildlife. She works with travelers to ease the afflictions spreading through the region, especially among its deer. From the coastal settlement of Auberdine, Alanndarian Nightsong watches over Darkshore's wildlife. Taints in the soil and water have left creatures of the ancient woods sick and strangely aggressive. She seeks ways to ease their suffering and restore their strength. Alanndarian Nightsong searches for what is making Darkshore's animals ill. She gathers plants and studies the region's water sources, then prepares salves and healing draughts. Travelers help her apply these cures to ailing creatures, hoping to stop the corruption from overtaking the wildlife.",
+  fullHash = "ec0168",
+  text = "Alanndarian Nightsong. In Auberdine, Alanndarian Nightsong tends to Darkshore's sickened wildlife. She works with travelers to ease the afflictions spreading through the region, especially among its deer. Something is wrong in the wilds of Darkshore, and Alanndarian Nightsong has taken note. Taints in the soil and water have left creatures of the ancient woods sick and strangely aggressive. She seeks ways to ease their suffering and restore their strength. Alanndarian Nightsong searches for what is making Darkshore's animals ill. She gathers plants and studies the region's water sources, then prepares salves and healing draughts. Travelers help her apply these cures to ailing creatures, hoping to stop the corruption from overtaking the wildlife.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_alanndarian-nightsong-fd1ed9d2700dd9c812ef/1-0000.mp3", duration = 49.5542857, start = 0},
+    {file = "Audio/Transport/full_npc_alanndarian-nightsong-76cd2da1f269ee27ba45/1-0000.mp3", duration = 50.0244898, start = 0},
   },
 }
 P.transport["npc:althea-ebonlocke"] = {
@@ -50,11 +50,11 @@ P.transport["npc:auntie-bernice-stonefield"] = {
   },
 }
 P.transport["npc:balthule-shadowstrike"] = {
-  hash = "0d5383",
-  fullHash = "0d5383",
-  text = "Balthule Shadowstrike. Near the Tower of Althalaxx, Balthule Shadowstrike keeps watch over northern Darkshore. He scouts for Delgren the Purifier, watching the dark practitioners in ancient elven ruins. West of the Tower of Althalaxx, Balthule Shadowstrike keeps watch alone. Restless spirits haunt northern Darkshore, and shadowed ruins fill its coast. Yet the tower poses a special danger. Under Delgren the Purifier’s direction, Balthule watches the dark casters who have entered the ancient Highborne ruins.",
+  hash = "f79bf5",
+  fullHash = "f79bf5",
+  text = "Balthule Shadowstrike. Near the Tower of Althalaxx, Balthule Shadowstrike keeps watch over northern Darkshore. He scouts for Delgren the Purifier, watching the dark practitioners in ancient elven ruins. Balthule Shadowstrike has no company at his post west of the Tower of Althalaxx. Restless spirits haunt northern Darkshore, and shadowed ruins fill its coast. Yet the tower poses a special danger. Under Delgren the Purifier’s direction, Balthule watches the dark casters who have entered the ancient Highborne ruins.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_balthule-shadowstrike-2816f22581e11ff77cf6/1-0000.mp3", duration = 37.877551, start = 0},
+    {file = "Audio/Transport/full_npc_balthule-shadowstrike-138fa9067d6ff523a17f/1-0000.mp3", duration = 40.202449, start = 0},
   },
 }
 P.transport["npc:baros-alexston"] = {
@@ -195,10 +195,10 @@ P.transport["npc:dorn-plainstalker"] = {
 }
 P.transport["npc:duthorian-rall"] = {
   hash = "3eadf2",
-  fullHash = "d083e8",
-  text = "Duthorian Rall. In Stormwind's Cathedral of Light, Duthorian Rall guides new holy warriors through their trials. A respected human knight of the Silver Hand, he is one of the Alliance's most influential paladins. He oversees their training and spiritual tests, teaching charity, valor, and devotion as they prepare to defend Azeroth from the Scourge and threats within the kingdom. In the Cathedral of Light, Duthorian Rall upholds the traditions of the Knights of the Silver Hand. The kingdom is unsettled by strife within its borders, and King Varian Wrynn is missing. Duthorian bears the duty of teaching discipline to new initiates. Respected paladins in the field send promising recruits to him: Brother Wilhelm in Goldshire and Brandur Ironhammer in Ironforge. There, the recruits begin their sacred trials. Duthorian teaches that martial power without a moral foundation is hollow. In the Tome of Divinity trials, he tests an initiate's empathy through acts of mercy and selfless service across Stormwind. Only then does he entrust candidates with deeper mysteries.\n\nNear Heroes' Vigil, he tests them with the Symbol of Life. Then he sends them to aid wounded allies and learn to channel the Light's power, restoring fallen comrades from death.",
+  fullHash = "0cf8d2",
+  text = "Duthorian Rall. In Stormwind's Cathedral of Light, Duthorian Rall guides new holy warriors through their trials. A respected human knight of the Silver Hand, he is one of the Alliance's most influential paladins. He oversees their training and spiritual tests, teaching charity, valor, and devotion as they prepare to defend Azeroth from the Scourge and threats within the kingdom. In Duthorian Rall, Stormwind has a keeper of the old traditions of the Knights of the Silver Hand. The kingdom is unsettled by strife within its borders, and King Varian Wrynn is missing. Duthorian bears the duty of teaching discipline to new initiates. Respected paladins in the field send promising recruits to him: Brother Wilhelm in Goldshire and Brandur Ironhammer in Ironforge. There, the recruits begin their sacred trials. Duthorian teaches that martial power without a moral foundation is hollow. In the Tome of Divinity trials, he tests an initiate's empathy through acts of mercy and selfless service across Stormwind. Only then does he entrust candidates with deeper mysteries.\n\nNear Heroes' Vigil, he tests them with the Symbol of Life. Then he sends them to aid wounded allies and learn to channel the Light's power, restoring fallen comrades from death.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_duthorian-rall-441bd031e88ff914e9af/1-0000.mp3", duration = 89.6, start = 0},
+    {file = "Audio/Transport/full_npc_duthorian-rall-01b48107b18b7683c8dc/1-0000.mp3", duration = 91.402449, start = 0},
   },
 }
 P.transport["npc:elling-trias"] = {
@@ -238,7 +238,7 @@ P.transport["npc:foreman-oslow"] = {
   fullHash = "68904f",
   text = "Foreman Oslow. At Lakeshire, Foreman Oslow works to rebuild the Everstill Bridge, shattered by Blackrock orcs. Lost tools and stolen supplies have halted the repairs, leaving the town's trade route broken. Foreman Oslow works beside the broken Everstill Bridge, trying to reconnect Lakeshire. The span crosses Lake Everstill, joining western roads toward Elwynn to the eastern shore. Blackrock orcs descended from Stonewatch's crags and struck the crossing to cripple Lakeshire's trade and military movement. Now the town is split and exposed. Foreman Oslow has lost the tools and materials needed for repairs. Replacement tools came overland from Goldshire, then went aboard a lake ferry. Blackrock orc catapults struck the vessel, sending Oslow's heavy iron toolbox to Lake Everstill's muddy bed.\n\nGnolls in Redridge also seized a caravan carrying new materials from Stormwind. They took the iron pikes and rivets needed to raise the bridge's arches.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_foreman-oslow-16b557b842364db26782/1-0000.mp3", duration = 65.5934694, start = 0},
+    {file = "Audio/Transport/full_npc_foreman-oslow-3a5c3e3898eab925e59c/1-0000.mp3", duration = 67.6571429, start = 0},
   },
 }
 P.transport["npc:furen-longbeard"] = {
@@ -323,10 +323,10 @@ P.transport["npc:gwennyth-bly-leggonde"] = {
 }
 P.transport["npc:high-executor-darthalia"] = {
   hash = "bbc7c6",
-  fullHash = "356b19",
-  text = "High Executor Darthalia. At Tarren Mill, High Executor Darthalia directs the Forsaken war in Hillsbrad. Under Lady Sylvanas Windrunner and Varimathras, she targets Southshore and the Syndicate. From Tarren Mill, High Executor Darthalia commands Forsaken forces. She works to contain the human forces in Southshore and hunt Syndicate brigands across the Hillsbrad Foothills. Every Forsaken offensive in southern Hillsbrad passes through her command. High Executor Darthalia follows orders from Lady Sylvanas Windrunner and Varimathras, the Undercity's leaders. She directs the war across Hillsbrad through scouting and strikes against human leaders. Bounties target outlaws who threaten Forsaken control of northern Lordaeron.",
+  fullHash = "abfdd9",
+  text = "High Executor Darthalia. At Tarren Mill, High Executor Darthalia directs the Forsaken war in Hillsbrad. Under Lady Sylvanas Windrunner and Varimathras, she targets Southshore and the Syndicate. Two foes press the Forsaken of Tarren Mill, and Darthalia answers both. She works to contain the human forces in Southshore and hunt Syndicate brigands across the Hillsbrad Foothills. Every Forsaken offensive in southern Hillsbrad passes through her command. High Executor Darthalia follows orders from Lady Sylvanas Windrunner and Varimathras, the Undercity's leaders. She directs the war across Hillsbrad through scouting and strikes against human leaders. Bounties target outlaws who threaten Forsaken control of northern Lordaeron.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_high-executor-darthalia-75b4e4e89e6acc45fe4c/1-0000.mp3", duration = 53.995102, start = 0},
+    {file = "Audio/Transport/full_npc_high-executor-darthalia-97c6a300e5729d75b741/1-0000.mp3", duration = 55.9281633, start = 0},
   },
 }
 P.transport["npc:high-priestess-laurena"] = {
@@ -339,10 +339,10 @@ P.transport["npc:high-priestess-laurena"] = {
 }
 P.transport["npc:illiyana"] = {
   hash = "fbcce9",
-  fullHash = "6f1dd7",
-  text = "Illiyana. Near the Shrine of Aessina, Illiyana patrols the woods of southwestern Ashenvale. This ancient dryad guards the woodland against corruption and calls on Alliance champions to drive back the satyrs. Illiyana, one of Cenarius's daughters, patrols the woods of southwestern Ashenvale. Dryads live in peace, yet defend wild lands fiercely. As corruption spreads through the woodland, she guards sacred relics and groves. She keeps watch over nature's primal sanctity. Satyrs threaten the glades and Illiyana's dryad sisters. Twisted by demonic corruption, these creatures seek to taint the woods. Illiyana calls on travelers to slay them and recover lost relics, including the Branch of Cenarius. So the woodland may remain free of demonic taint.",
+  fullHash = "44a553",
+  text = "Illiyana. Near the Shrine of Aessina, Illiyana patrols the woods of southwestern Ashenvale. This ancient dryad guards the woodland against corruption and calls on Alliance champions to drive back the satyrs. Illiyana is one of Cenarius's daughters, a dryad of the southwestern Ashenvale woods. Dryads live in peace, yet defend wild lands fiercely. As corruption spreads through the woodland, she guards sacred relics and groves. She keeps watch over nature's primal sanctity. Satyrs threaten the glades and Illiyana's dryad sisters. Twisted by demonic corruption, these creatures seek to taint the woods. Illiyana calls on travelers to slay them and recover lost relics, including the Branch of Cenarius. So the woodland may remain free of demonic taint.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_illiyana-a5b4e9b8a3de292a44cc/1-0000.mp3", duration = 64.3657143, start = 0},
+    {file = "Audio/Transport/full_npc_illiyana-f362efb5c846258349b6/1-0000.mp3", duration = 59.7942857, start = 0},
   },
 }
 P.transport["npc:iverron"] = {
@@ -362,11 +362,11 @@ P.transport["npc:jaina-proudmoore"] = {
   },
 }
 P.transport["npc:je-neu-sancrea"] = {
-  hash = "000978",
-  fullHash = "000978",
-  text = "Je'neu Sancrea. At Zoram'gar Outpost, Je'neu Sancrea watches the Ashenvale coast for signs of dark unrest. This Darkspear shaman sends Horde adventurers to seek corruption beneath the waves at Blackfathom Deeps. From Zoram'gar Outpost, Je'neu Sancrea keeps watch over the dangerous Zoram Strand. The Earthen Ring works to keep Kalimdor's elements in harmony, while he watches this coast. Dark tremors and unnatural tides stir near the ruined temple of Blackfathom Deeps. His shamanic duties bind him to the Earthen Ring, yet his Darkspear ties and loyalty to Thrall's Horde lead him to work only with Horde champions.",
+  hash = "9ce985",
+  fullHash = "9ce985",
+  text = "Je'neu Sancrea. At Zoram'gar Outpost, Je'neu Sancrea watches the Ashenvale coast for signs of dark unrest. This Darkspear shaman sends Horde adventurers to seek corruption beneath the waves at Blackfathom Deeps. Je'neu Sancrea has taken his post on the dangerous Zoram Strand. The Earthen Ring works to keep Kalimdor's elements in harmony, while he watches this coast. Dark tremors and unnatural tides stir near the ruined temple of Blackfathom Deeps. His shamanic duties bind him to the Earthen Ring, yet his Darkspear ties and loyalty to Thrall's Horde lead him to work only with Horde champions.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_je-neu-sancrea-ca444f85cdf0e3805e1d/1-0000.mp3", duration = 45.3746939, start = 0},
+    {file = "Audio/Transport/full_npc_je-neu-sancrea-9659f408b2c14a5f37a2/1-0000.mp3", duration = 46.5763265, start = 0},
   },
 }
 P.transport["npc:jern-hornhelm"] = {
@@ -411,10 +411,10 @@ P.transport["npc:kaela-shadowspear"] = {
 }
 P.transport["npc:laurna-morninglight"] = {
   hash = "10684d",
-  fullHash = "1ff054",
-  text = "Laurna Morninglight. In Dolanaar, Laurna Morninglight guides young priests as threats gather in Teldrassil. Devoted to the Sisterhood of Elune, she teaches acolytes from Shadowglen healing and the rites of Elune. In Dolanaar, Laurna Morninglight guides young priests from Shadowglen. As the new initiates travel farther into Teldrassil, she helps them deepen their bond with Elune. Her lessons join healing with defensive rites, skills needed as the wild grows more hostile. Among the kaldorei, priests follow Elune rather than the Holy Light revered by humans and dwarves. Laurna sends her students for sacred robes and to heal a wounded Sentinel. Through these rites, acolytes learn that the Mother Moon grants power to preserve and mend the kaldorei people.",
+  fullHash = "897a77",
+  text = "Laurna Morninglight. In Dolanaar, Laurna Morninglight guides young priests as threats gather in Teldrassil. Devoted to the Sisterhood of Elune, she teaches acolytes from Shadowglen healing and the rites of Elune. Young priests from Shadowglen come to Laurna Morninglight to carry their training further. As the new initiates travel farther into Teldrassil, she helps them deepen their bond with Elune. Her lessons join healing with defensive rites, skills needed as the wild grows more hostile. Among the kaldorei, priests follow Elune rather than the Holy Light revered by humans and dwarves. Laurna sends her students for sacred robes and to heal a wounded Sentinel. Through these rites, acolytes learn that the Mother Moon grants power to preserve and mend the kaldorei people.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_laurna-morninglight-e833196cba46b41ac5d4/1-0000.mp3", duration = 56.1371429, start = 0},
+    {file = "Audio/Transport/full_npc_laurna-morninglight-de1d1c85d8c17e5f9f1c/1-0000.mp3", duration = 58.0963265, start = 0},
   },
 }
 P.transport["npc:lieutenant-farren-orinelle"] = {
@@ -486,7 +486,7 @@ P.transport["npc:marshal-dughan"] = {
   fullHash = "4bcf42",
   text = "Marshal Dughan. In Goldshire, Marshal Dughan holds the roads against threats from the mines and woods. He commands Stormwind's small army detachment, stretched thin by kobolds, gnolls, and bandits. To guard the town and nearby farms, he depends on independent adventurers. From Goldshire, Marshal Dughan directs Elwynn Forest's defense outside the Lion's Pride Inn. Stormwind's soldiers are tied up elsewhere as trouble grows in the woods. Kobolds crowd the mines, gnolls gather along the riverbanks, and highwaymen harass travelers on the King's Road. With too few footmen, Dughan sends new recruits to reinforce outposts and scout dangerous ground. Kobolds overrun Fargodeep and Jasperlode Mines, threatening Goldshire's mineral supply. West of town, Hogger's Riverpaw gnolls press against Westbrook Garrison. Eastward, Guard Thomas reports vicious murlocs killing patrols along the river. Dughan has too few soldiers to meet each threat, so he needs capable mercenaries to help contain them.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_marshal-dughan-73bea1c93ab1289d5d32/1-0000.mp3", duration = 59.1934694, start = 0},
+    {file = "Audio/Transport/full_npc_marshal-dughan-6036ae7a8e7eba931a70/1-0000.mp3", duration = 69.0416327, start = 0},
   },
 }
 P.transport["npc:marshal-marris"] = {
@@ -515,10 +515,10 @@ P.transport["npc:mathias-shaw"] = {
 }
 P.transport["npc:mathrengyl-bearwalker"] = {
   hash = "9779ca",
-  fullHash = "f6465b",
-  text = "Mathrengyl Bearwalker. From Darnassus, Mathrengyl Bearwalker guides Alliance druids through spiritual trials and the art of shapeshifting. Once Fandral Staghelm's direct assistant, he now helps young druids serve across Kalimdor. In the Cenarion Enclave of Darnassus, Mathrengyl Bearwalker guides Alliance druids through their first rites. A respected elder of the Cenarion Circle, he sends initiates to commune with Moonglade and judges when they are ready to take animal forms. He remembers his own bewildering communion with the Great Bear Spirit. Before they enter the path of the Druid of the Claw, he asks each initiate to test their spirit against Lunaclaw, the sacred moonkin. For many years, Mathrengyl has served as Fandral Staghelm's second. He tends the Cenarion Circle's daily affairs and finds recruits for the Archdruid's plans. When Fandral sought great stores of morrowgrain, Mathrengyl arranged for returning adventurers to gather it. In private, he admitted unease about the plant's unnatural essence.\n\nMathrengyl also coordinates Alliance responses to calls from Moonglade and handles the Circle's delicate politics. Meanwhile, Fandral turns his attention to southern Kalimdor. Mathrengyl thinks more openly than Fandral Staghelm, whose pride and disdain for other races are well known. Relics from Mulgris Deepriver reached Darnassus after the druid died fighting the Scourge in the Western Plaguelands. Mathrengyl was moved to learn that the investigator was a tauren. The Cenarion Circle shares one mission, he reflected, and tauren may not have strayed as far from Cenarius's teachings as Fandral claims.",
+  fullHash = "dbced4",
+  text = "Mathrengyl Bearwalker. From Darnassus, Mathrengyl Bearwalker guides Alliance druids through spiritual trials and the art of shapeshifting. Once Fandral Staghelm's direct assistant, he now helps young druids serve across Kalimdor. Mathrengyl Bearwalker keeps his post in the Cenarion Enclave, where young druids begin their training. A respected elder of the Cenarion Circle, he sends initiates to commune with Moonglade and judges when they are ready to take animal forms. He remembers his own bewildering communion with the Great Bear Spirit. Before they enter the path of the Druid of the Claw, he asks each initiate to test their spirit against Lunaclaw, the sacred moonkin. For many years, Mathrengyl has served as Fandral Staghelm's second. He tends the Cenarion Circle's daily affairs and finds recruits for the Archdruid's plans. When Fandral sought great stores of morrowgrain, Mathrengyl arranged for returning adventurers to gather it. In private, he admitted unease about the plant's unnatural essence.\n\nMathrengyl also coordinates Alliance responses to calls from Moonglade and handles the Circle's delicate politics. Meanwhile, Fandral turns his attention to southern Kalimdor. Mathrengyl thinks more openly than Fandral Staghelm, whose pride and disdain for other races are well known. Relics from Mulgris Deepriver reached Darnassus after the druid died fighting the Scourge in the Western Plaguelands. Mathrengyl was moved to learn that the investigator was a tauren. The Cenarion Circle shares one mission, he reflected, and tauren may not have strayed as far from Cenarius's teachings as Fandral claims.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_mathrengyl-bearwalker-185306f66231d91dcfeb/1-0000.mp3", duration = 115.069388, start = 0},
+    {file = "Audio/Transport/full_npc_mathrengyl-bearwalker-ee237d42ea91b53f3d4b/1-0000.mp3", duration = 118.700408, start = 0},
   },
 }
 P.transport["npc:motega-firemane"] = {
@@ -554,11 +554,11 @@ P.transport["npc:ozzie-togglevolt"] = {
   },
 }
 P.transport["npc:pelturas-whitemoon"] = {
-  hash = "43b038",
-  fullHash = "43b038",
-  text = "Pelturas Whitemoon. In Astranaar, Pelturas Whitemoon is fighting to save his gravely ill daughter, Relara. He seeks aid from herbalist Orendil Broadleaf and Alliance travelers, who search Ashenvale for sacred remedies. Pelturas Whitemoon lives in Astranaar with his young daughter, Relara. Father and daughter often gather moonstones at Fallen Sky Lake. Then Relara falls critically ill with a mysterious affliction, and Pelturas turns from their quiet days to the urgent work of saving her. Astranaar faces dangers on many fronts, but all his thoughts are on his daughter.",
+  hash = "27de2d",
+  fullHash = "27de2d",
+  text = "Pelturas Whitemoon. In Astranaar, Pelturas Whitemoon is fighting to save his gravely ill daughter, Relara. He seeks aid from herbalist Orendil Broadleaf and Alliance travelers, who search Ashenvale for sacred remedies. Young Relara and her father, Pelturas Whitemoon, make a quiet home in Astranaar. Father and daughter often gather moonstones at Fallen Sky Lake. Then Relara falls critically ill with a mysterious affliction, and Pelturas turns from their quiet days to the urgent work of saving her. Astranaar faces dangers on many fronts, but all his thoughts are on his daughter.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_pelturas-whitemoon-810c889e41c6afd685fc/1-0000.mp3", duration = 41.0644898, start = 0},
+    {file = "Audio/Transport/full_npc_pelturas-whitemoon-fbaa824eafb38c6c9c63/1-0000.mp3", duration = 43.4938776, start = 0},
   },
 }
 P.transport["npc:priestess-alathea"] = {
@@ -627,10 +627,10 @@ P.transport["npc:shael-dryn"] = {
 }
 P.transport["npc:sprite-jumpsprocket"] = {
   hash = "e8f25f",
-  fullHash = "db0599",
-  text = "Sprite Jumpsprocket. In Stormwind's Dwarven District, Sprite Jumpsprocket works beside gnomish and dwarven artisans. Like many gnomes who sought refuge after Gnomeregan fell, she learns engineering among fellow tinkers. In Stormwind's Dwarven District, Sprite Jumpsprocket trains as an apprentice engineer. Gnomes and dwarves work side by side there, forging metal and shaping intricate devices. The capital gives apprentice tinkers room to learn from experienced masters. Their work keeps the Alliance's everyday mechanisms and marvels in good order. After Gnomeregan fell, displaced gnomes carried their skills in tinkering, chemistry, and mechanics across Alliance lands. In Stormwind, the Dwarven District offered them a welcome refuge, with blast furnaces and workbenches at hand. Sprite Jumpsprocket shares their resolve to master engineering despite the hardships her kin have faced.",
+  fullHash = "c710f3",
+  text = "Sprite Jumpsprocket. In Stormwind's Dwarven District, Sprite Jumpsprocket works beside gnomish and dwarven artisans. Like many gnomes who sought refuge after Gnomeregan fell, she learns engineering among fellow tinkers. Sprite Jumpsprocket is an apprentice engineer among the blast furnaces and workbenches of the Dwarven District. Gnomes and dwarves work side by side there, forging metal and shaping intricate devices. The capital gives apprentice tinkers room to learn from experienced masters. Their work keeps the Alliance's everyday mechanisms and marvels in good order. After Gnomeregan fell, displaced gnomes carried their skills in tinkering, chemistry, and mechanics across Alliance lands. In Stormwind, the Dwarven District offered them a welcome refuge, with blast furnaces and workbenches at hand. Sprite Jumpsprocket shares their resolve to master engineering despite the hardships her kin have faced.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_sprite-jumpsprocket-4445ee79c397b57e8d33/1-0000.mp3", duration = 74.2138776, start = 0},
+    {file = "Audio/Transport/full_npc_sprite-jumpsprocket-afb6378cda88478c2c8d/1-0000.mp3", duration = 69.2506122, start = 0},
   },
 }
 P.transport["npc:sten-stoutarm"] = {
@@ -682,11 +682,11 @@ P.transport["npc:theocritus"] = {
   },
 }
 P.transport["npc:thyn-tel-bladeweaver"] = {
-  hash = "9b1e73",
-  fullHash = "9b1e73",
-  text = "Thyn'tel Bladeweaver. On Darnassus's Warrior's Terrace, Thyn'tel Bladeweaver searches for the vanished Priestess Velinde Starsong. She sends trusted Alliance adventurers to seek clues to Velinde's whereabouts and the mystery of the Scythe of Elune. On Darnassus's Warrior's Terrace, Thyn'tel Bladeweaver keeps watch as a night elf sentinel. Priestess Velinde Starsong vanished without a word, and Thyn'tel will not let her trail go cold. She fears grave forces may be involved, so she sends trusted adventurers to search Velinde's belongings and learn where her journey led.",
+  hash = "eb3745",
+  fullHash = "eb3745",
+  text = "Thyn'tel Bladeweaver. On Darnassus's Warrior's Terrace, Thyn'tel Bladeweaver searches for the vanished Priestess Velinde Starsong. She sends trusted Alliance adventurers to seek clues to Velinde's whereabouts and the mystery of the Scythe of Elune. Thyn'tel Bladeweaver, a night elf sentinel, has taken up the case of a priestess from Ashenvale. Priestess Velinde Starsong vanished without a word, and Thyn'tel will not let her trail go cold. She fears grave forces may be involved, so she sends trusted adventurers to search Velinde's belongings and learn where her journey led.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_thyn-tel-bladeweaver-a1d4651f5ca695d81333/1-0000.mp3", duration = 43.284898, start = 0},
+    {file = "Audio/Transport/full_npc_thyn-tel-bladeweaver-44880fab8ba8234a1e23/1-0000.mp3", duration = 42.9191837, start = 0},
   },
 }
 P.transport["npc:tirion-fordring"] = {
@@ -742,7 +742,7 @@ P.transport["npc:william-pestle"] = {
   fullHash = "d7f394",
   text = "William Pestle. At the Lion's Pride Inn in Goldshire, William Pestle gathers supplies for Stormwind's apothecary. He and his brother Morgan run the shop in the Trade District. William hires travelers to find candles, kelp, and herbs. William works from the Lion's Pride Inn in Goldshire. His brother Morgan Pestle tends the counter at Pestle's Apothecary in Stormwind City's Trade District. In Elwynn Forest, William works with local gatherers to secure raw materials for the city's shops. He sends regular shipments to Stormwind, where citizens rely on restorative salves, draughts, and powders. Common garden herbs do not always meet William's needs. He hires newcomers to gather wax candles carried by Elwynn's kobolds and crystal kelp from the murlocs of Crystal Lake, just east of Goldshire. The ingredients may seem strange to those unfamiliar with alchemy. William believes they have potent virtues in a mixture.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_william-pestle-a92d893958d8cf7f978f/1-0000.mp3", duration = 60.0032653, start = 0},
+    {file = "Audio/Transport/full_npc_william-pestle-38778b8414305036e16e/1-0000.mp3", duration = 62.5371429, start = 0},
   },
 }
 P.transport["npc:wizbang-cranktoggle"] = {
@@ -778,11 +778,11 @@ P.transport["subzone:alexston-farmstead"] = {
   },
 }
 P.transport["subzone:algaz-station"] = {
-  hash = "4b2fd6",
-  fullHash = "4b2fd6",
-  text = "Algaz Station. At Algaz Station, Mountaineers keep watch over the northern road from Loch Modan to the Wetlands. South of Dun Algaz, the outpost guards the mountain pass. Dwarven Mountaineers watch the road north from Loch Modan at Algaz Station. East of North Gate Pass and south of Dun Algaz, the post guards the route between Ironforge and the northern lowlands. Trade and troops travel through the mountain tunnels, though beasts and troggs threaten the hills. The Mountaineers keep the way open and give weary travelers a place to rest, make repairs, and find martial support before entering the pass.",
+  hash = "7a5e76",
+  fullHash = "7a5e76",
+  text = "Algaz Station. At Algaz Station, Mountaineers keep watch over the northern road from Loch Modan to the Wetlands. South of Dun Algaz, the outpost guards the mountain pass. The dwarven Mountaineers of this post stand ready for whatever comes down out of the hills. East of North Gate Pass and south of Dun Algaz, the post guards the route between Ironforge and the northern lowlands. Trade and troops travel through the mountain tunnels, though beasts and troggs threaten the hills. The Mountaineers keep the way open and give weary travelers a place to rest, make repairs, and find martial support before entering the pass.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_algaz-station-97016f3187b01d123fd5/1-0000.mp3", duration = 34.2465306, start = 0},
+    {file = "Audio/Transport/full_subzone_algaz-station-da3ba22d1c96c2c0f0c2/1-0000.mp3", duration = 41.6653061, start = 0},
   },
 }
 P.transport["subzone:alther-s-mill"] = {
@@ -914,11 +914,11 @@ P.transport["subzone:blackwood-den"] = {
   },
 }
 P.transport["subzone:bloodtooth-camp"] = {
-  hash = "55e097",
-  fullHash = "55e097",
-  text = "Bloodtooth Camp. In central Ashenvale, Bloodtooth Camp lies west of the Falfarren River. Ran Bloodtooth leads the corrupted furbolgs, who attack anyone approaching. Alliance scouts seek to cleanse the surrounding woodlands. Bloodtooth Camp lies southwest of the southern Moonwell and west of the Falfarren River. The furbolgs were once bound to Kalimdor’s sacred wilderness, but lingering spiritual corruption has consumed their tribe. Ran Bloodtooth commands the crude settlement. His followers attack travelers and night elven protectors alike.",
+  hash = "d3989a",
+  fullHash = "d3989a",
+  text = "Bloodtooth Camp. In central Ashenvale, Bloodtooth Camp lies west of the Falfarren River. Ran Bloodtooth leads the corrupted furbolgs, who attack anyone approaching. Alliance scouts seek to cleanse the surrounding woodlands. Furbolgs of the Bloodtooth clan have raised a settlement southwest of the southern Moonwell. The furbolgs were once bound to Kalimdor’s sacred wilderness, but lingering spiritual corruption has consumed their tribe. Ran Bloodtooth commands the crude settlement. His followers attack travelers and night elven protectors alike.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_bloodtooth-camp-7a088987c4fdc423c389/1-0000.mp3", duration = 38.3477551, start = 0},
+    {file = "Audio/Transport/full_subzone_bloodtooth-camp-4a39a6336e404192f9e9/1-0000.mp3", duration = 38.4783673, start = 0},
   },
 }
 P.transport["subzone:bough-shadow"] = {
@@ -950,7 +950,7 @@ P.transport["subzone:brackwell-pumpkin-patch"] = {
   fullHash = "91fd3a",
   text = "Brackwell Pumpkin Patch. Defias brigands hold Brackwell Pumpkin Patch in southeastern Elwynn Forest. The farm belonged to the Brackwell family, but now conspirators meet in its cottage and fields, where stolen mine gold arrives. Southeast of the Stonefield homestead, Brackwell's fields lie untended. The family vanished as crime spread through the area, driven away or worse. The Defias Brotherhood now occupies the sturdy cottage and overgrown fields. Beyond the reach of Goldshire's patrols, brigands regroup here. Morgan the Collector and other prominent conspirators use the isolated farm to receive illicit gold from the forest's mines.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_brackwell-pumpkin-patch-f7046a0864c8a38748ce/1-0000.mp3", duration = 43.2587755, start = 0},
+    {file = "Audio/Transport/full_subzone_brackwell-pumpkin-patch-d9424bc7c78e42c6163b/1-0000.mp3", duration = 44.5910204, start = 0},
   },
 }
 P.transport["subzone:brewnall-village"] = {
@@ -990,7 +990,7 @@ P.transport["subzone:canals-stormwind-city"] = {
   fullHash = "f1d30a",
   text = "The Canals. Walkers and anglers share the paths beside Stormwind's Canals, winding between the city's districts. You can follow the Canals from the Trade District's markets to Old Town's aged alleys, the cathedral gardens, and the Dwarven District. Stone bridges and archways cross the water, while paths pass the Gallina Winery, tailor shops, and quiet homes. Merchants and fishermen use these waterways. Beneath the streets, the fortified Stockade entrance holds Stormwind's most dangerous criminals and rebels. The Horde sacked Stormwind during the First War, leaving the Canals in ruins. The waterways were restored as the capital rose again after the Second War. Now they are clean and repaired, though rumors speak of a massive albino crocolisk beneath the docks.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_canals-stormwind-city-87f78056a2ed2ea58098/1-0000.mp3", duration = 55.275102, start = 0},
+    {file = "Audio/Transport/full_subzone_canals-stormwind-city-df56297838797bc1b7b8/1-0000.mp3", duration = 51.5134694, start = 0},
   },
 }
 P.transport["subzone:cathedral-of-light"] = {
@@ -1050,19 +1050,19 @@ P.transport["subzone:clean-zone"] = {
   },
 }
 P.transport["subzone:cleft"] = {
-  hash = "404e97",
-  fullHash = "404e97",
-  text = "Cleft. Northwest of Dolanaar, Gnarlpine furbolgs ambush travelers in the Cleft. Off the road between Dolanaar and Darnassus, Gnarlpine furbolgs have made their den in the Cleft. Teldrassil’s spreading corruption has driven them mad, and they have fortified the hollow. From there, they threaten travelers on the main road and may cut Dolanaar off from Darnassus.",
+  hash = "3b7f9d",
+  fullHash = "3b7f9d",
+  text = "Cleft. Northwest of Dolanaar, Gnarlpine furbolgs ambush travelers in the Cleft. The Cleft is a hollow off the road between Dolanaar and Darnassus, and the furbolgs have made it their den. Teldrassil’s spreading corruption has driven them mad, and they have fortified the hollow. From there, they threaten travelers on the main road and may cut Dolanaar off from Darnassus.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_cleft-fa7cd8fd4b8405dbe4fd/1-0000.mp3", duration = 24.2938776, start = 0},
+    {file = "Audio/Transport/full_subzone_cleft-1515cc4f66e6bcf0b4d0/1-0000.mp3", duration = 25.2342857, start = 0},
   },
 }
 P.transport["subzone:cliffspring-falls"] = {
-  hash = "557b58",
-  fullHash = "557b58",
-  text = "Cliffspring Falls. At Cliffspring Falls, water pours from Darkshore’s eastern cliffs into the forest below. The falls feed the Cliffspring River and once supplied nearby night elf settlements. Now a foul taint spreads through the river basin. Cliffspring Falls rises from caves high in Darkshore’s eastern bluffs and feeds the Cliffspring River. The river winds west through the woods before emptying into the sea. Its clear waters once gave nearby night elf settlements their purest drinking water.\n\nNow the water runs murky and foul, carrying sickness and decay through the river basin. Naturalists who investigate the falls find naga and cultists overrunning the caves. They plot in the shadows as demonic corruption from neighboring Felwood threatens to seep through the highland bedrock.",
+  hash = "97de93",
+  fullHash = "97de93",
+  text = "Cliffspring Falls. At Cliffspring Falls, water pours from Darkshore’s eastern cliffs into the forest below. The falls feed the Cliffspring River and once supplied nearby night elf settlements. Now a foul taint spreads through the river basin. Caves high in Darkshore’s eastern bluffs are where the Cliffspring River begins. The river winds west through the woods before emptying into the sea. Its clear waters once gave nearby night elf settlements their purest drinking water.\n\nNow the water runs murky and foul, carrying sickness and decay through the river basin. Naturalists who investigate the falls find naga and cultists overrunning the caves. They plot in the shadows as demonic corruption from neighboring Felwood threatens to seep through the highland bedrock.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_cliffspring-falls-fcedd009b8f36fd6ac35/1-0000.mp3", duration = 50.5991837, start = 0},
+    {file = "Audio/Transport/full_subzone_cliffspring-falls-e7073330668da116edc4/1-0000.mp3", duration = 52.9502041, start = 0},
   },
 }
 P.transport["subzone:coldridge-pass"] = {
@@ -1110,7 +1110,7 @@ P.transport["subzone:crystal-lake"] = {
   fullHash = "e82dbe",
   text = "Crystal Lake. At Crystal Lake, murlocs claim the shore east of Goldshire. Their attacks endanger villagers and travelers passing by. East of Goldshire, Crystal Lake lies within walking distance of the Lion's Pride Inn. Freshwater murlocs claim its shore and shallow shoals, attacking anyone who comes too close. William Pestle, an alchemist at the inn, hires travelers to drive them back and gather the crystal kelp they carry for his experiments.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_crystal-lake-97fe609c8494728b07f3/1-0000.mp3", duration = 30.3804082, start = 0},
+    {file = "Audio/Transport/full_subzone_crystal-lake-7ca6c58e059f830d5a18/1-0000.mp3", duration = 31.5559184, start = 0},
   },
 }
 P.transport["subzone:cut-throat-alley"] = {
@@ -1182,15 +1182,15 @@ P.transport["subzone:deeprun-tram"] = {
   fullHash = "a3b730",
   text = "Deeprun Tram. Beneath the mountains, the Deeprun Tram carries travelers between Ironforge and Stormwind City. King Magni Bronzebeard commissioned it after the Second War, and its twin tracks carry citizens, soldiers, and goods between the Alliance capitals. After the Second War, King Magni Bronzebeard sought a faster way to send dwarven aid and supplies to Stormwind. Mountain passes made the journey slow, so he asked High Tinker Gelbin Mekkatorque to design an underground railway.\n\nGnomish engineers cut a route beneath a mountain and through a vast subterranean lake. Rats plagued the work, but the tram was finished. It carries thousands between Ironforge and Stormwind without charge.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_deeprun-tram-e6a0facbc3c19b7edaf5/1-0000.mp3", duration = 50.7820408, start = 0},
+    {file = "Audio/Transport/full_subzone_deeprun-tram-089e1fba6f8ff9bcc084/1-0000.mp3", duration = 46.8114286, start = 0},
   },
 }
 P.transport["subzone:deepwater-tavern"] = {
-  hash = "d28b69",
-  fullHash = "d28b69",
-  text = "Deepwater Tavern. At Menethil Harbor, the Deepwater Tavern gives travelers a place to rest and seek work. Sailors and adventurers meet there, and harbor rumors may end in a brawl. In Menethil Harbor, the Deepwater Tavern offers shelter from the marsh rain and rough roads. Sailors, dockworkers, merchants, and weary adventurers gather beneath its timber beams. They trade news, meet, warm themselves, and tend their wounds.\n\nLocal merchants and a first aid trainer help those bound for the marsh or setting out across the Great Sea. The tavern stays lively, and spilled ale can turn a dispute into a brawl. Tapoke 'Slim' Jahn is known to spark them.",
+  hash = "1a7d88",
+  fullHash = "1a7d88",
+  text = "Deepwater Tavern. At Menethil Harbor, the Deepwater Tavern gives travelers a place to rest and seek work. Sailors and adventurers meet there, and harbor rumors may end in a brawl. The Deepwater Tavern is the only major inn in the harbor, and the marsh rain drives travelers inside. Sailors, dockworkers, merchants, and weary adventurers gather beneath its timber beams. They trade news, meet, warm themselves, and tend their wounds.\n\nLocal merchants and a first aid trainer help those bound for the marsh or setting out across the Great Sea. The tavern stays lively, and spilled ale can turn a dispute into a brawl. Tapoke 'Slim' Jahn is known to spark them.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_deepwater-tavern-9746111f87ca58af149d/1-0000.mp3", duration = 41.9526531, start = 0},
+    {file = "Audio/Transport/full_subzone_deepwater-tavern-ab254d3e21a3edc14597/1-0000.mp3", duration = 46.6546939, start = 0},
   },
 }
 P.transport["subzone:defias-hideout"] = {
@@ -1259,10 +1259,10 @@ P.transport["subzone:dun-algaz"] = {
 }
 P.transport["subzone:dun-garok"] = {
   hash = "53341e",
-  fullHash = "30f809",
-  text = "Dun Garok. Dun Garok holds the southeastern heights of the Hillsbrad Foothills. Captain Ironhill leads its dwarven garrison, defending Alliance interests and nearby operations at the Azurelode Mine. The Forsaken of Tarren Mill see the stronghold as a threat on their border. Dun Garok holds the crags in southeastern Hillsbrad. Captain Ironhill leads the Ironforge mountaineers and riflemen who defend the outpost. They guard human settlements and protect Alliance operations at the Azurelode Mine. Stone walls and deep entrenchments help the garrison withstand nearby threats. Dun Garok lies close to Tarren Mill, and the Forsaken see it as an intrusion on their southern border. Sylvanas Windrunner's forces resent the armed dwarves near their stronghold. They plot to enter the fortress, break its defenses, and kill Captain Ironhill's garrison to secure Forsaken control of Hillsbrad.",
+  fullHash = "a46d32",
+  text = "Dun Garok. Dun Garok holds the southeastern heights of the Hillsbrad Foothills. Captain Ironhill leads its dwarven garrison, defending Alliance interests and nearby operations at the Azurelode Mine. The Forsaken of Tarren Mill see the stronghold as a threat on their border. Dwarves from Ironforge have fortified Dun Garok, an outpost in the crags. Captain Ironhill leads the Ironforge mountaineers and riflemen who defend the outpost. They guard human settlements and protect Alliance operations at the Azurelode Mine. Stone walls and deep entrenchments help the garrison withstand nearby threats. Dun Garok lies close to Tarren Mill, and the Forsaken see it as an intrusion on their southern border. Sylvanas Windrunner's forces resent the armed dwarves near their stronghold. They plot to enter the fortress, break its defenses, and kill Captain Ironhill's garrison to secure Forsaken control of Hillsbrad.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_dun-garok-ab6d5536c397a36a28f7/1-0000.mp3", duration = 63.6604082, start = 0},
+    {file = "Audio/Transport/full_subzone_dun-garok-38dd91c265fb69bc2300/1-0000.mp3", duration = 66.795102, start = 0},
   },
 }
 P.transport["subzone:dun-modr"] = {
@@ -1342,7 +1342,7 @@ P.transport["subzone:fargodeep-mine"] = {
   fullHash = "cc9f11",
   text = "Fargodeep Mine. Kobolds now swarm through Fargodeep Mine, south of Goldshire in central Elwynn Forest. Its gold once filled Stormwind's treasury, but now kobolds make their home in its tunnels. Gold once flowed from Fargodeep Mine into Stormwind's treasury. As the Kingdom's military presence in Elwynn dwindled, the outlying mine grew vulnerable. Kobolds filled its dark tunnels and made a warren beneath the hills. Now Marshal Dughan and Goldshire's authorities fear the lost ore and the danger to nearby farms, including the Stonefield and Maclure holdings. Fargodeep Mine runs through several levels, with lower shafts reaching deep beneath the forest floor. Kobold laborers and vermin hurry along wooden scaffolds, guarding the wax and gold dust they have scavenged. Goldtooth, a cunning kobold leader, lurks in a den above the main tunnels. He hoards trinkets stolen from travelers and nearby residents.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_fargodeep-mine-617e4c66b1af598ab9d6/1-0000.mp3", duration = 54.517551, start = 0},
+    {file = "Audio/Transport/full_subzone_fargodeep-mine-dee7f06490e92aaf5f90/1-0000.mp3", duration = 63.8693878, start = 0},
   },
 }
 P.transport["subzone:farstrider-lodge"] = {
@@ -1355,10 +1355,10 @@ P.transport["subzone:farstrider-lodge"] = {
 }
 P.transport["subzone:fel-rock"] = {
   hash = "2d904e",
-  fullHash = "8f81a8",
-  text = "Fel Rock. North of Dolanaar, corruption spreads through Fel Rock and threatens Teldrassil’s woods. Lord Melenas and his grells have made the once-tranquil cavern a danger. North of Dolanaar, Fel Rock lies among Teldrassil’s wooded hills. Once peaceful, the cavern is now choked by twisted roots and strange shadows. Wild grells and grellkin roam within. The taint reaches into the boughs of the world tree. Lord Melenas, a satyr, has made Fel Rock his stronghold. From the cavern, he spreads corruption while night elf sentinels keep watch. Druids in Dolanaar, among them Tallonkai Swiftroot, seek defenders to cleanse the cave and slay Melenas. They must stop the blight before it reaches farther into the surrounding woods.",
+  fullHash = "dfc459",
+  text = "Fel Rock. North of Dolanaar, corruption spreads through Fel Rock and threatens Teldrassil’s woods. Lord Melenas and his grells have made the once-tranquil cavern a danger. Fel Rock is a cavern sunk into the wooded hills of Teldrassil. Once peaceful, the cavern is now choked by twisted roots and strange shadows. Wild grells and grellkin roam within. The taint reaches into the boughs of the world tree. Lord Melenas, a satyr, has made Fel Rock his stronghold. From the cavern, he spreads corruption while night elf sentinels keep watch. Druids in Dolanaar, among them Tallonkai Swiftroot, seek defenders to cleanse the cave and slay Melenas. They must stop the blight before it reaches farther into the surrounding woods.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_fel-rock-fcca89d90f321911c377/1-0000.mp3", duration = 44.9306122, start = 0},
+    {file = "Audio/Transport/full_subzone_fel-rock-e6d2f75546c85d600f1b/1-0000.mp3", duration = 51.3044898, start = 0},
   },
 }
 P.transport["subzone:felfire-hill"] = {
@@ -1442,11 +1442,11 @@ P.transport["subzone:furlbrow-s-pumpkin-farm"] = {
   },
 }
 P.transport["subzone:galardell-valley"] = {
-  hash = "edc173",
-  fullHash = "edc173",
-  text = "Galardell Valley. Gnolls prowl Galardell Valley beneath the Tower of Ilgalar in northeastern Redridge. The valley threatens the nearby settlements. Redridge gnolls prowl Galardell Valley, beyond the reach of Lakeshire's defenders. They roam the lowlands and camp along the canyon floor, under brutal pack leaders such as Lieutenant Fangore. Above the ravines rises the Tower of Ilgalar, stronghold of the renegade mage Morganth. Together, gnolls and tower make the valley a source of dread for nearby settlements.",
+  hash = "d987b8",
+  fullHash = "d987b8",
+  text = "Galardell Valley. Gnolls prowl Galardell Valley beneath the Tower of Ilgalar in northeastern Redridge. The valley threatens the nearby settlements. Galardell Valley lies beyond the reach of Lakeshire's defenders, and the gnolls have made it theirs. They roam the lowlands and camp along the canyon floor, under brutal pack leaders such as Lieutenant Fangore. Above the ravines rises the Tower of Ilgalar, stronghold of the renegade mage Morganth. Together, gnolls and tower make the valley a source of dread for nearby settlements.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_galardell-valley-b0662efb08e5fd9fc0c0/1-0000.mp3", duration = 34.1681633, start = 0},
+    {file = "Audio/Transport/full_subzone_galardell-valley-adaac325928fd48cb046/1-0000.mp3", duration = 36.3102041, start = 0},
   },
 }
 P.transport["subzone:gates-of-ironforge"] = {
@@ -1494,7 +1494,7 @@ P.transport["subzone:goldshire"] = {
   fullHash = "8549d4",
   text = "Goldshire. Goldshire stands where Elwynn’s roads meet, between Stormwind City, Westfall, Redridge, and the southern frontier. Rebuilt after the First War, it offers travelers the Lion’s Pride Inn, while a hard-pressed Stormwind Guard defends the town. Goldshire holds the crossroads in rural Elwynn, where the king’s highways meet. Threats press closer as Stormwind’s forces thin and King Varian Wrynn remains mysteriously absent. Marshal Dughan must rely on passing adventurers instead of regular troops to guard the borders. Riverpaw gnolls push in from the west, while hostile murlocs claim the shores of Stone Cairn Lake and Crystal Lake. Their attacks have killed royal guards and brought danger close to town. Goldshire and Moonbrook were the last strongholds to fall in the First War. Warchief Blackhand cut King Llane Wrynn I off from his realm before sacking Stormwind Keep, and the Orcish Horde overwhelmed both towns. Goldshire was reduced to ash and lay barren until it was rebuilt after the Second War.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_goldshire-a110a3a19be85b986175/1-0000.mp3", duration = 64.5485714, start = 0},
+    {file = "Audio/Transport/full_subzone_goldshire-943882bda106392e4008/1-0000.mp3", duration = 69.9820408, start = 0},
   },
 }
 P.transport["subzone:grand-vestibule"] = {
@@ -1515,10 +1515,10 @@ P.transport["subzone:great-forge"] = {
 }
 P.transport["subzone:great-lift"] = {
   hash = "0d098a",
-  fullHash = "294f73",
-  text = "Great Lift. At the Great Lift, travelers cross between the southern Barrens and Thousand Needles. Tauren platforms carry people and supplies between the rim and canyon floor, while quilboar threaten the southern road. At the rim between the southern Barrens and Thousand Needles, two wooden platforms hang over the canyon. Heavy timber, braided rope, and counterweighted pulleys carry caravans, couriers, and warriors across the sheer drop. Brave Moonhorn watches from the top platform, and Grish Longrunner keeps watch below. They guide travelers along the road and help cargo pass safely. The road to the Great Lift crosses hostile ground in the southern Barrens. Quilboar tribes have pushed south and now threaten the route between Thousand Needles and the northern trails. Travelers making the long journey must fend off razorfen raiders before they reach the wooden platforms.",
+  fullHash = "ee4ad1",
+  text = "Great Lift. At the Great Lift, travelers cross between the southern Barrens and Thousand Needles. Tauren platforms carry people and supplies between the rim and canyon floor, while quilboar threaten the southern road. Two wooden platforms hang over the canyon's sheer drop, built by the tauren to span the gap. Heavy timber, braided rope, and counterweighted pulleys carry caravans, couriers, and warriors across the sheer drop. Brave Moonhorn watches from the top platform, and Grish Longrunner keeps watch below. They guide travelers along the road and help cargo pass safely. The road to the Great Lift crosses hostile ground in the southern Barrens. Quilboar tribes have pushed south and now threaten the route between Thousand Needles and the northern trails. Travelers making the long journey must fend off razorfen raiders before they reach the wooden platforms.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_great-lift-d8eef62c6fb9874e25fa/1-0000.mp3", duration = 57.5738776, start = 0},
+    {file = "Audio/Transport/full_subzone_great-lift-24d31996da99a74e9029/1-0000.mp3", duration = 58.88, start = 0},
   },
 }
 P.transport["subzone:greatwood-vale"] = {
@@ -1531,10 +1531,10 @@ P.transport["subzone:greatwood-vale"] = {
 }
 P.transport["subzone:greenpaw-village"] = {
   hash = "dfe18e",
-  fullHash = "aa4be0",
-  text = "Greenpaw Village. Greenpaw Village lies between Raynewood Retreat and Silverwind Refuge, where the Foulweald furbolgs remain hostile. Chief Murgut and Shaman Oakpaw lead the corrupted tribe as Alliance and Horde forces clash with them in Ashenvale. South of Raynewood Retreat and northeast of Silverwind Refuge, Greenpaw Village holds the Foulweald furbolgs. Since the Third War, corruption in Ashenvale’s soil and spirits has tainted them. Chief Murgut leads the tribe, with Shaman Oakpaw as their corrupted spiritual guide. Travelers who enter their forest territory face attack. The Foulweald’s attacks bring fighting to every side of Greenpaw Village. Alliance sentinels and night elf druids seek to purge the furbolgs and protect nearby outposts and sacred moonwells. Horde forces advancing through Ashenvale clash with them too, as both factions press through the woodland.",
+  fullHash = "842f82",
+  text = "Greenpaw Village. Greenpaw Village lies between Raynewood Retreat and Silverwind Refuge, where the Foulweald furbolgs remain hostile. Chief Murgut and Shaman Oakpaw lead the corrupted tribe as Alliance and Horde forces clash with them in Ashenvale. The Foulweald furbolgs of Greenpaw Village were not always so hostile. Since the Third War, corruption in Ashenvale’s soil and spirits has tainted them. Chief Murgut leads the tribe, with Shaman Oakpaw as their corrupted spiritual guide. Travelers who enter their forest territory face attack. The Foulweald’s attacks bring fighting to every side of Greenpaw Village. Alliance sentinels and night elf druids seek to purge the furbolgs and protect nearby outposts and sacred moonwells. Horde forces advancing through Ashenvale clash with them too, as both factions press through the woodland.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_greenpaw-village-f9bac0d4d162c13820ba/1-0000.mp3", duration = 65.4367347, start = 0},
+    {file = "Audio/Transport/full_subzone_greenpaw-village-f298d38b337cf6e449d5/1-0000.mp3", duration = 62.0930612, start = 0},
   },
 }
 P.transport["subzone:grim-batol"] = {
@@ -1630,7 +1630,7 @@ P.transport["subzone:heroes-vigil"] = {
   fullHash = "72724c",
   text = "Heroes' Vigil. On Stone Cairn Lake's island, Heroes' Vigil lies neglected and overrun by renegade wizards. The Stone of Remembrance honors those who fell in the First War. Heroes' Vigil gathers around the Stone of Remembrance on an island in Stone Cairn Lake. Erected after the First War, its inscribed circle honors the soldiers and citizens slain when the Old Horde sacked Goldshire and the surrounding valleys. Once a sacred place of faith and sacrifice, the memorial has slipped from Stormwind's attention. Its grounds are overgrown, and no soldiers tend them. Without a kingdom garrison, outcasts have claimed the island. Rogue wizards control Stone Cairn Lake and the memorial grounds. They practice wild, undisciplined magic beyond the oversight of the Kirin Tor and the Academy of Arcane Sciences. Near the stones lies Henze Faulk's body among other tragic casualties. Travelers can only wonder whether the shrine will know peace again.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_heroes-vigil-d736ffa0189187c58533/1-0000.mp3", duration = 68.884898, start = 0},
+    {file = "Audio/Transport/full_subzone_heroes-vigil-4b42bea9afc4fcf1df9a/1-0000.mp3", duration = 64.7053061, start = 0},
   },
 }
 P.transport["subzone:high-seat"] = {
@@ -1742,7 +1742,7 @@ P.transport["subzone:jansen-stead"] = {
   fullHash = "14baf8",
   text = "Jansen Stead. Defias bandits and mechanical Harvest Watchers roam the fields of Jansen Stead, just west of Elwynn. Jansen Stead stands beside the road from Elwynn into Westfall. Once its farm fed the kingdom, but unrest has driven the family from the land. Now mechanical Harvest Watchers patrol the fields alongside brigands. The Watchers are tied to the Defias Brotherhood. Couriers and travelers between Goldshire and Sentinel Hill pass close by.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_jansen-stead-7d3f5316876d4b9fb1c1/1-0000.mp3", duration = 27.1412245, start = 0},
+    {file = "Audio/Transport/full_subzone_jansen-stead-d8e415612e7d71965d10/1-0000.mp3", duration = 32.8097959, start = 0},
   },
 }
 P.transport["subzone:jasperlode-mine"] = {
@@ -1754,11 +1754,11 @@ P.transport["subzone:jasperlode-mine"] = {
   },
 }
 P.transport["subzone:jerod-s-landing"] = {
-  hash = "1e0827",
-  fullHash = "1e0827",
-  text = "Jerod's Landing. Defias smugglers hold Jerod's Landing beside the Nazferiti River in Elwynn Forest. Its dock gives them a hidden route for stolen goods across the kingdom's waterways. Defias outlaws control the dock at Jerod's Landing, where Elwynn Forest meets the Nazferiti River. Once an ordinary boat dock, it now receives goods plundered from the Redridge Mountains. A Defias dockmaster watches over the cargo as the outlaws move it downstream toward holdings such as Klaven's Tower in Westfall.",
+  hash = "3381bd",
+  fullHash = "3381bd",
+  text = "Jerod's Landing. Defias smugglers hold Jerod's Landing beside the Nazferiti River in Elwynn Forest. Its dock gives them a hidden route for stolen goods across the kingdom's waterways. On the river's western bank, Jerod's Landing looks across to the Redridge Mountains. Once an ordinary boat dock, it now receives goods plundered from the Redridge Mountains. A Defias dockmaster watches over the cargo as the outlaws move it downstream toward holdings such as Klaven's Tower in Westfall.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_jerod-s-landing-4756bfe0f6fcd99ef8e3/1-0000.mp3", duration = 33.1493878, start = 0},
+    {file = "Audio/Transport/full_subzone_jerod-s-landing-fbfc4cd7bc97c6d0c568/1-0000.mp3", duration = 34.2465306, start = 0},
   },
 }
 P.transport["subzone:kargathia-keep"] = {
@@ -1803,10 +1803,10 @@ P.transport["subzone:lake-falathim"] = {
 }
 P.transport["subzone:lakeridge-highway"] = {
   hash = "0354b7",
-  fullHash = "4475fb",
-  text = "Lakeridge Highway. Gnolls and Blackrock orcs make Lakeridge Highway perilous along Lake Everstill's southern shore. Before the First War, the road carried trade through Redridge; now ruin and danger bar the way. Before the First War, Lakeridge Highway carried goods and travelers through Redridge along Lake Everstill's southern shore. Travelers crossed between the valley settlements and the eastern heights under Stormwind's protection. Then the Horde marched through, and that safety was shattered. Eastern Redridge remains contested and desolate. After Blackrock orcs seized Stonewatch Keep, road repairs and patrols ceased. Lakeridge Highway crumbled into an overgrown track, where savage gnoll packs roam. Stormwind's forces are spread thin and cannot reinforce Lakeshire, so the highway remains officially unsafe. Travelers bound for the eastern ridges face gnoll ambushes along the way.",
+  fullHash = "ee842d",
+  text = "Lakeridge Highway. Gnolls and Blackrock orcs make Lakeridge Highway perilous along Lake Everstill's southern shore. Before the First War, the road carried trade through Redridge; now ruin and danger bar the way. Lakeridge Highway was a well-kept road that tied Redridge's heartland to its eastern outposts. Travelers crossed between the valley settlements and the eastern heights under Stormwind's protection. Then the Horde marched through, and that safety was shattered. Eastern Redridge remains contested and desolate. After Blackrock orcs seized Stonewatch Keep, road repairs and patrols ceased. Lakeridge Highway crumbled into an overgrown track, where savage gnoll packs roam. Stormwind's forces are spread thin and cannot reinforce Lakeshire, so the highway remains officially unsafe. Travelers bound for the eastern ridges face gnoll ambushes along the way.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_lakeridge-highway-b23ac5b667ec89b7459a/1-0000.mp3", duration = 52.7934694, start = 0},
+    {file = "Audio/Transport/full_subzone_lakeridge-highway-30feed10a911d23c4361/1-0000.mp3", duration = 59.0889796, start = 0},
   },
 }
 P.transport["subzone:lakeshire"] = {
@@ -1854,7 +1854,7 @@ P.transport["subzone:lion-s-pride-inn"] = {
   fullHash = "b7aa6c",
   text = "Lion's Pride Inn. At the Lion's Pride Inn, travelers rest and find work just south of Stormwind. Innkeeper Farley welcomes them to Goldshire's gathering place in Elwynn Forest. Goldshire's crossroads bring travelers to the Lion's Pride Inn. Innkeeper Farley keeps the old motto: “Rest and relaxation for the tired and cold.” Hearths, strong drinks, and rooms welcome weary travelers from Northshire. The roads link Stormwind with Westfall, Redridge, and Duskwood, so town marshals, local crafters, and seasoned trainers gather here to share news and hire passing mercenaries.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_lion-s-pride-inn-2f3fa40bb38fbb6ccde9/1-0000.mp3", duration = 31.5036735, start = 0},
+    {file = "Audio/Transport/full_subzone_lion-s-pride-inn-4fe4716ca216f4baf386/1-0000.mp3", duration = 42.5795918, start = 0},
   },
 }
 P.transport["subzone:long-wash"] = {
@@ -2050,11 +2050,11 @@ P.transport["subzone:moonshrine-ruins"] = {
   },
 }
 P.transport["subzone:moonspray"] = {
-  hash = "8dd2d3",
-  fullHash = "8dd2d3",
-  text = "Moonspray. Moonspray carries travelers across the sea between Darkshore and Teldrassil. The Alliance ship sails between mainland Kalimdor and the great World Tree. Moonspray carries travelers between Auberdine and Rut'theran Village. Across the Veiled Sea, it bears adventurers, couriers, and provisions from Darkshore's coast to the night elf sanctuary at Teldrassil's crown.",
+  hash = "6511d9",
+  fullHash = "6511d9",
+  text = "Moonspray. Moonspray carries travelers across the sea between Darkshore and Teldrassil. The Alliance ship sails between mainland Kalimdor and the great World Tree. Auberdine and Rut'theran Village are bound together by the ship Moonspray. Across the Veiled Sea, it bears adventurers, couriers, and provisions from Darkshore's coast to the night elf sanctuary at Teldrassil's crown.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_moonspray-7695b329791eaa4a69fa/1-0000.mp3", duration = 26.2269388, start = 0},
+    {file = "Audio/Transport/full_subzone_moonspray-6f6eaf18007379d9352a/1-0000.mp3", duration = 30.5632653, start = 0},
   },
 }
 P.transport["subzone:moonwell-ashenvale"] = {
@@ -2134,7 +2134,7 @@ P.transport["subzone:northshire-valley"] = {
   fullHash = "1f0519",
   text = "Northshire Valley. Northshire Valley, in the hills of northern Elwynn, is where Stormwind's newest defenders begin. Mountain ridges guard it on every side but one. At its heart stands the ancient abbey, with fertile vineyards and a rich mine close by. But bandits and kobolds trouble the valley now, and wolves prowl its quiet pastures. The only way out is the road south. It runs through a fortified gatehouse, on toward Goldshire and the rest of the forest. A clear river crosses the pastures and flows into Crystal Lake. In the abbey, recruits train under seasoned veterans and the Knights of the Silver Hand. With its vineyards and its mine, the valley has all it needs, far from the wars beyond its ridges. But even here, Stormwind's defenses are stretched thin. In the valley, Marshal McBride and his detachment of the Guard struggle to keep order. So the commanders here take on every able-bodied soul who reaches the gates. They need every one of them.\n\nWolves have come north out of darkened Duskwood. Kobolds have overrun the tunnels of Echo Ridge Mine. And masked thugs of the Defias Brotherhood harass the vineyards. They threaten even the abbey grounds.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_northshire-valley-c97f9754c68a30cc1520/1-0000.mp3", duration = 78.1322449, start = 0},
+    {file = "Audio/Transport/full_subzone_northshire-valley-c0d024a918fabe49116c/1-0000.mp3", duration = 78.2106122, start = 0},
   },
 }
 P.transport["subzone:northshire-vineyards"] = {
@@ -2218,11 +2218,11 @@ P.transport["subzone:raven-hill"] = {
   },
 }
 P.transport["subzone:raven-hill-cemetery"] = {
-  hash = "d1ee23",
-  fullHash = "d1ee23",
-  text = "Raven Hill Cemetery. In western Duskwood, the dead rise from their graves at Raven Hill Cemetery. The burial ground once served nearby hamlets, but undead, spiders, and grave robbers now roam among the tombs. Settlements around the Dawning Wood once buried their dead at Raven Hill Cemetery. Then dark sorceries fell upon the region, and the dead began clawing out of their plots. Skeletons, ghouls, and shambling horrors crowd the graveyard now. Rotting abominations and giant spiders prowl among the tombs, while desperate grave robbers plunder ancestral crypts beyond the reach of local authorities. Raven Hill remains one of Duskwood's most dangerous places.",
+  hash = "2b368b",
+  fullHash = "2b368b",
+  text = "Raven Hill Cemetery. In western Duskwood, the dead rise from their graves at Raven Hill Cemetery. The burial ground once served nearby hamlets, but undead, spiders, and grave robbers now roam among the tombs. Raven Hill was where the settlements of the Dawning Wood laid their dead. Then dark sorceries fell upon the region, and the dead began clawing out of their plots. Skeletons, ghouls, and shambling horrors crowd the graveyard now. Rotting abominations and giant spiders prowl among the tombs, while desperate grave robbers plunder ancestral crypts beyond the reach of local authorities. Raven Hill remains one of Duskwood's most dangerous places.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_raven-hill-cemetery-3bad951c4c201a35c006/1-0000.mp3", duration = 43.7289796, start = 0},
+    {file = "Audio/Transport/full_subzone_raven-hill-cemetery-2e5d943f262c30868f56/1-0000.mp3", duration = 46.6546939, start = 0},
   },
 }
 P.transport["subzone:ravenholdt-manor"] = {
@@ -2242,11 +2242,11 @@ P.transport["subzone:raynewood-retreat"] = {
   },
 }
 P.transport["subzone:remtravel-s-excavation"] = {
-  hash = "6e4c18",
-  fullHash = "6e4c18",
-  text = "Remtravel's Excavation. Prospector Remtravel's dig in southern Darkshore has broken into ancient ruins. Prospector Remtravel came to southern Darkshore in search of relics from the distant past. He set up a large dig, far from Auberdine's safety. As his team cut through old layers of earth, they uncovered Gravelflint troggs and hulking stone golems. The creatures overran the quarry and scattered the miners. Now Remtravel scrambles to recover his most promising finds.",
+  hash = "f9eab1",
+  fullHash = "f9eab1",
+  text = "Remtravel's Excavation. Prospector Remtravel's dig in southern Darkshore has broken into ancient ruins. Prospector Remtravel came hunting for fossils and relics of the distant past. He set up a large dig, far from Auberdine's safety. As his team cut through old layers of earth, they uncovered Gravelflint troggs and hulking stone golems. The creatures overran the quarry and scattered the miners. Now Remtravel scrambles to recover his most promising finds.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_remtravel-s-excavation-ffdfe0b3a0f84f3aed7c/1-0000.mp3", duration = 31.9738776, start = 0},
+    {file = "Audio/Transport/full_subzone_remtravel-s-excavation-246ec58ca9af2d212eb7/1-0000.mp3", duration = 32.3134694, start = 0},
   },
 }
 P.transport["subzone:render-s-rock"] = {
@@ -2278,7 +2278,7 @@ P.transport["subzone:ridgepoint-tower"] = {
   fullHash = "e1f046",
   text = "Ridgepoint Tower. Stormwind guards watch eastern Elwynn from Ridgepoint Tower, where forest roads lead into neighboring wilderness. The garrison scans the valleys for threats to the kingdom’s farms and settlements. Ridgepoint Tower looks out from high ground at the eastern edge of Stormwind’s authority, with wild country beyond. Its guards watch the routes toward farms and settlements nearer Northshire and Goldshire. They remain alert for danger crossing the border. Threats press in from several directions. East lie the Redridge Mountains, where aggressive gnoll packs and blackrock orc raiders test human defenses. Across the southern river, undead horrors prowl Duskwood’s timberline. Nearby wilderness camps shelter rogue Defias Brotherhood bandits seeking gaps in the guard’s defenses.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_ridgepoint-tower-fc565293fc356a1e95a1/1-0000.mp3", duration = 51.6702041, start = 0},
+    {file = "Audio/Transport/full_subzone_ridgepoint-tower-634ec834a2c15e719277/1-0000.mp3", duration = 53.995102, start = 0},
   },
 }
 P.transport["subzone:roland-s-doom"] = {
@@ -2315,10 +2315,10 @@ P.transport["subzone:royal-library"] = {
 }
 P.transport["subzone:ruins-of-mathystra"] = {
   hash = "676f6d",
-  fullHash = "e0ab9a",
-  text = "Ruins of Mathystra. Stormscale naga hold Mathystra's broken halls on Darkshore's northern coast. Ghost Sabers haunt the ruins of this ancient night elven city, shattered in the Great Sundering ten thousand years ago. Mathystra once sheltered Highborne nobles on Darkshore's northern coast. When the Well of Eternity collapsed in the Great Sundering, great waves broke the city. They toppled its marble arches and swept much of its stonework into the sea. The surviving night elves left for smaller woodland villages farther south. Sunken courtyards and cracked foundations still face the battered coast. Stormscale naga guard Mathystra's broken halls and drive away travelers who venture north past the Tower of Althalaxx. Ancient Highborne relics lie half-buried among flagstones, sand, and seafoam. Young night elves sometimes brave the naga to recover remnants of their heritage. Meanwhile, spectral Ghost Sabers stalk the broken streets.",
+  fullHash = "a087d8",
+  text = "Ruins of Mathystra. Stormscale naga hold Mathystra's broken halls on Darkshore's northern coast. Ghost Sabers haunt the ruins of this ancient night elven city, shattered in the Great Sundering ten thousand years ago. Mathystra rose at the height of the Highborne empire and sheltered its nobles. When the Well of Eternity collapsed in the Great Sundering, great waves broke the city. They toppled its marble arches and swept much of its stonework into the sea. The surviving night elves left for smaller woodland villages farther south. Sunken courtyards and cracked foundations still face the battered coast. Stormscale naga guard Mathystra's broken halls and drive away travelers who venture north past the Tower of Althalaxx. Ancient Highborne relics lie half-buried among flagstones, sand, and seafoam. Young night elves sometimes brave the naga to recover remnants of their heritage. Meanwhile, spectral Ghost Sabers stalk the broken streets.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_ruins-of-mathystra-18118ec2bed2c4c94651/1-0000.mp3", duration = 71.3142857, start = 0},
+    {file = "Audio/Transport/full_subzone_ruins-of-mathystra-3fa60cbbfd41edf2aed0/1-0000.mp3", duration = 73.1428571, start = 0},
   },
 }
 P.transport["subzone:ruins-of-ordil-aran"] = {
@@ -2331,10 +2331,10 @@ P.transport["subzone:ruins-of-ordil-aran"] = {
 }
 P.transport["subzone:ruins-of-stardust"] = {
   hash = "c2d7dd",
-  fullHash = "2005c8",
-  text = "Ruins of Stardust. South of Astranaar, corruption from Felwood reaches the island sanctuary at the Ruins of Stardust. Bog beasts prowl its fallen stones, while healing shrubs still grow among them. South of Astranaar, you find the Ruins of Stardust on a lone island. The night elves once revered this holy place. Now demonic rot spreads south from Felwood, turning the water sickly yellow-green, as it does at nearby Iris Lake. The corruption has twisted local plant life into hostile bog beasts. They prowl the fallen stones, warped by the tainted water. Stardust shrubs still bloom among the ruins, untouched by corruption in the soil and along the shore. Their leaves and blossoms can cleanse and heal. Shamans, herbalists, and local night elf defenders seek them for remedies against Ashenvale's encroaching decay.",
+  fullHash = "12d8da",
+  text = "Ruins of Stardust. South of Astranaar, corruption from Felwood reaches the island sanctuary at the Ruins of Stardust. Bog beasts prowl its fallen stones, while healing shrubs still grow among them. You find the ruins on a lone island, where marble pillars still rise among the fallen stones. The night elves once revered this holy place. Now demonic rot spreads south from Felwood, turning the water sickly yellow-green, as it does at nearby Iris Lake. The corruption has twisted local plant life into hostile bog beasts. They prowl the fallen stones, warped by the tainted water. Stardust shrubs still bloom among the ruins, untouched by corruption in the soil and along the shore. Their leaves and blossoms can cleanse and heal. Shamans, herbalists, and local night elf defenders seek them for remedies against Ashenvale's encroaching decay.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_ruins-of-stardust-75f1a60394aab188be78/1-0000.mp3", duration = 50.155102, start = 0},
+    {file = "Audio/Transport/full_subzone_ruins-of-stardust-5542756a3616d5ab6c0c/1-0000.mp3", duration = 59.6636735, start = 0},
   },
 }
 P.transport["subzone:rut-theran-village"] = {
@@ -2558,7 +2558,7 @@ P.transport["subzone:stonefield-farm"] = {
   fullHash = "416b04",
   text = "Stonefield Farm. In southern Elwynn Forest, the Stonefield family works its fields while a long feud divides them from the Maclures. South of Goldshire, the Stonefields grow crops for the realm. For decades, they have quarreled with the nearby Maclure Vineyards. Each household accuses the other of theft and trespassing, and even small disputes keep tensions high. Gramma Stonefield, Ma Stonefield, and young Tommy Joe Stonefield make their home here.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stonefield-farm-4a6a4ca4ff2abbdcfca3/1-0000.mp3", duration = 29.8579592, start = 0},
+    {file = "Audio/Transport/full_subzone_stonefield-farm-99ba5f85bc9dbc928ed6/1-0000.mp3", duration = 31.0857143, start = 0},
   },
 }
 P.transport["subzone:stonefire-tavern"] = {
@@ -2746,11 +2746,11 @@ P.transport["subzone:thistlefur-village"] = {
   },
 }
 P.transport["subzone:thistlefuzz-arcanery"] = {
-  hash = "ee19f7",
-  fullHash = "ee19f7",
-  text = "Thistlefuzz Arcanery. East of the Great Forge, Thistlefuzz Arcanery draws enchanters and scholars to a prominent gnome-run workshop and academy. Its chambers hum with arcane energy beside the fires of dwarven industry, offering a haven to those who weave magic into metal and parchment. East of the Great Forge, Thistlefuzz Arcanery offers a quieter craft beside the clanging anvils of dwarven smiths. Across its two levels, scholars, practitioners, and apprentices gather to study enchanting and the arcane arts. Dwarves reshape steel with muscle and fire, while the gnomes bind raw arcane energy into weapons, armor, and curious tools. For spellcasters making their way through the mountain stronghold, the Arcanery remains an essential sanctuary.",
+  hash = "060474",
+  fullHash = "060474",
+  text = "Thistlefuzz Arcanery. East of the Great Forge, Thistlefuzz Arcanery draws enchanters and scholars to a prominent gnome-run workshop and academy. Its chambers hum with arcane energy beside the fires of dwarven industry, offering a haven to those who weave magic into metal and parchment. Arcane apparatus and enchanting supplies are displayed around the doors of Thistlefuzz Arcanery. Across its two levels, scholars, practitioners, and apprentices gather to study enchanting and the arcane arts. Dwarves reshape steel with muscle and fire, while the gnomes bind raw arcane energy into weapons, armor, and curious tools. For spellcasters making their way through the mountain stronghold, the Arcanery remains an essential sanctuary.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_thistlefuzz-arcanery-2d0bbdb5660424b066e7/1-0000.mp3", duration = 53.8122449, start = 0},
+    {file = "Audio/Transport/full_subzone_thistlefuzz-arcanery-3d9caad2ff1b346016be/1-0000.mp3", duration = 54.7004082, start = 0},
   },
 }
 P.transport["subzone:three-corners"] = {
@@ -2758,7 +2758,7 @@ P.transport["subzone:three-corners"] = {
   fullHash = "3d62a3",
   text = "Three Corners. At Three Corners, guards watch the western edge of the Redridge Mountains. Roads run from there to Goldshire, Lakeshire, and Darkshire, while gnolls threaten travelers and supply wagons. Three roads meet here, linking the southern settlements of Stormwind. Goldshire lies west in Elwynn Forest, Lakeshire northeast in Redridge, and Darkshire south in Duskwood. Stormwind built Tower Watch at the junction, where guards and scouts work to keep the roads clear. Gnolls from Redridge threaten travelers and supply wagons moving between the regions.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_three-corners-9bdbb8a06039d6a6714c/1-0000.mp3", duration = 33.3322449, start = 0},
+    {file = "Audio/Transport/full_subzone_three-corners-70ae2bda45e12e0ae48e/1-0000.mp3", duration = 39.6277551, start = 0},
   },
 }
 P.transport["subzone:thunder-falls"] = {
@@ -2934,7 +2934,7 @@ P.transport["subzone:warsong-labor-camp"] = {
   fullHash = "a1ab0c",
   text = "Warsong Labor Camp. Warsong loggers cut Ashenvale timber at Warsong Labor Camp to supply the growing Horde. They work in the southeast, far from help and under threat from the forest's defenders. East of Fallen Sky Lake and southwest of the Dor'Danil Barrow Den, Warsong loggers cut Ashenvale's dense timber. Durotar's dry plains offer little wood for building cities such as Orgrimmar, so the Warsong clan has entered these contested woods. Far from other Horde settlements, loggers and orcish guards fell ancient trees while night elf scouts and Alliance warbands threaten the camp. Warsong Labor Camp lies far from the main road and fortified bases such as Splintertree Post. Alliance raiders strike its working peons and watchmen, knowing help may be slow to arrive. Night elves see each felled tree as a desecration. So the camp remains a point of conflict in the war.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_warsong-labor-camp-93b645b9e7ebc22120f4/1-0000.mp3", duration = 51.722449, start = 0},
+    {file = "Audio/Transport/full_subzone_warsong-labor-camp-a07d62a39e99f43a1900/1-0000.mp3", duration = 62.4065306, start = 0},
   },
 }
 P.transport["subzone:warsong-lumber-camp"] = {
@@ -2970,11 +2970,11 @@ P.transport["subzone:wellspring-lake"] = {
   },
 }
 P.transport["subzone:wellspring-river"] = {
-  hash = "5bdf83",
-  fullHash = "5bdf83",
-  text = "Wellspring River. In Teldrassil, Wellspring River carries water north from Wellspring Lake and over the World Tree's edge to the sea. Timberlings along its banks have grown dangerous. Wellspring River runs north from Wellspring Lake through Teldrassil's forest. At the edge of the great tree, its waters plunge to the sea below.\n\nThe riverbanks have grown unsafe. Timberlings there have gone crazed, attacking travelers and druids who come near the water.",
+  hash = "54005e",
+  fullHash = "54005e",
+  text = "Wellspring River. In Teldrassil, Wellspring River carries water north from Wellspring Lake and over the World Tree's edge to the sea. Timberlings along its banks have grown dangerous. A spring deep within the World Tree feeds Wellspring Lake, and Wellspring River carries the water through Teldrassil's forest. At the edge of the great tree, its waters plunge to the sea below.\n\nThe riverbanks have grown unsafe. Timberlings there have gone crazed, attacking travelers and druids who come near the water.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_wellspring-river-a3345dd7bc9553dedc0b/1-0000.mp3", duration = 36.9632653, start = 0},
+    {file = "Audio/Transport/full_subzone_wellspring-river-4ab8563e03f71ed82404/1-0000.mp3", duration = 40.0718367, start = 0},
   },
 }
 P.transport["subzone:westbrook-garrison"] = {
@@ -2982,7 +2982,7 @@ P.transport["subzone:westbrook-garrison"] = {
   fullHash = "b12354",
   text = "Westbrook Garrison. At Westbrook Garrison, Deputy Rainer's few guards watch Elwynn's western road. Gnolls and bandits threaten the border, and the outpost lacks the men and supplies to hold it alone. Westbrook Garrison watches the road where Elwynn Forest thins toward Westfall. Deputy Rainer and a handful of guards patrol the western roads, too few to cover them. Much of the Stormwind Army serves abroad, and indecision in the capital leaves the outpost without needed support.\n\nThieves grow bolder, and Riverpaw gnolls have overrun the southern woods. Marshal Dughan in Goldshire has sent no formal reinforcements, so the guards depend on travelers to help secure the highway. Riverpaw gnolls gather south of Forest's Edge, raiding supply lines and homesteads. The packs follow Hogger, a fearsome chieftain whose forces outnumber the garrison and overwhelm its guards with brute strength.\n\nA high bounty is posted across the outpost. It seeks fighters willing to enter the hills and bring down Hogger before the gnolls press farther east.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_westbrook-garrison-dfe3da7f892d1c5b8b33/1-0000.mp3", duration = 76.0946939, start = 0},
+    {file = "Audio/Transport/full_subzone_westbrook-garrison-e92a1b1eef73936f66dd/1-0000.mp3", duration = 71.7322449, start = 0},
   },
 }
 P.transport["subzone:westfall-lighthouse"] = {
@@ -3002,11 +3002,11 @@ P.transport["subzone:whelgar-s-excavation-site"] = {
   },
 }
 P.transport["subzone:whitereach-post"] = {
-  hash = "937fbd",
-  fullHash = "937fbd",
-  text = "Whitereach Post. Horde travelers find rest at Whitereach Post beside the canyon path in Thousand Needles. Near Camp E'thok, the small camp overlooks the harsh road between Feralas and the salt flats beneath the sandstone pillars. Whitereach Post watches over the canyon road through Thousand Needles. Near Camp E'thok, this modest Horde foothold is one of several posts in the rugged wastes. Scouts monitor travel along the canyon floor between the mesas. Couriers and travelers crossing the contested wastes can stop here, though the post has fewer defenses than the great lift or the major tribal settlements.",
+  hash = "4fec24",
+  fullHash = "4fec24",
+  text = "Whitereach Post. Horde travelers find rest at Whitereach Post beside the canyon path in Thousand Needles. Near Camp E'thok, the small camp overlooks the harsh road between Feralas and the salt flats beneath the sandstone pillars. The canyon floor of Thousand Needles is rough going, and Whitereach Post watches over it. Near Camp E'thok, this modest Horde foothold is one of several posts in the rugged wastes. Scouts monitor travel along the canyon floor between the mesas. Couriers and travelers crossing the contested wastes can stop here, though the post has fewer defenses than the great lift or the major tribal settlements.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_whitereach-post-acab3c4dbf0fe128ea7e/1-0000.mp3", duration = 39.7322449, start = 0},
+    {file = "Audio/Transport/full_subzone_whitereach-post-921a3149d366c5127bf5/1-0000.mp3", duration = 43.6244898, start = 0},
   },
 }
 P.transport["subzone:wildbend-river"] = {

@@ -1,0 +1,86 @@
+{
+ "key": "quest:7489",
+ "type": "quest",
+ "name": "Lethtendris's Web",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7489
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Talo Thornhoof asks you to bring Lethtendris's Web to Camp Mojache. Its magic from Dire Maul may cause harm in careless hands.",
+ "sections": [
+  {
+   "title": "A Web of Power",
+   "body": "Talo Thornhoof waits at Camp Mojache in Feralas for Lethtendris's Web. Its threads hold great stores of Dire Maul's magic, and Talo fears what Lethtendris might have done with that power. You bring the web to him so its magic can be entrusted to careful students.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Web's Keeper",
+   "body": "Lethtendris is dead, and Talo believes she would never have surrendered the web while she lived. He plans to send it to students of magic he considers more responsible, who will guard its power.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Lethtendris's Web?",
+   "aliases": [
+    "lethtendris web",
+    "what's the web",
+    "dire maul web"
+   ],
+   "answer": "Lethtendris's Web holds great stores of the magic of Dire Maul."
+  },
+  {
+   "q": "Who is Talo Thornhoof?",
+   "aliases": [
+    "talo",
+    "who wants the web",
+    "camp mojache giver"
+   ],
+   "answer": "Talo Thornhoof is waiting at Camp Mojache in Feralas for Lethtendris's Web."
+  },
+  {
+   "q": "Why does Talo want the web?",
+   "aliases": [
+    "why bring web",
+    "what does talo want",
+    "web purpose"
+   ],
+   "answer": "Talo fears the harm that could come if Lethtendris's magic were harnessed by someone irresponsible."
+  },
+  {
+   "q": "Where do I bring Lethtendris's Web?",
+   "aliases": [
+    "where take web",
+    "web turn in",
+    "talo location"
+   ],
+   "answer": "Bring Lethtendris's Web to Talo Thornhoof at Camp Mojache in Feralas."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "camp mojache",
+  "dire maul",
+  "feralas",
+  "lethtendris",
+  "lethtendris's web",
+  "magic",
+  "talo thornhoof",
+  "web"
+ ],
+ "related": [
+  "quest:7488",
+  "subzone:camp-mojache",
+  "subzone:dire-maul",
+  "zone:feralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Lethtendris's Web"
+ ]
+}

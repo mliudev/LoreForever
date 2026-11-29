@@ -993,26 +993,30 @@ end
 local function ringPage(payload)
   -- Idle: first repaint and at least every eight seconds, also where Journey.Here has no map spot. Over an answer,
   -- require its own capability: older spot readers treat any unknown page as the answer gone. Questions stay intact.
-  local kind = ring and math.floor(ring[1] / 64)
+  local kind, t = ring and math.floor(ring[1] / 64), now()
   -- A moment or a question going round takes the ring: the sky-up pages give way, and nothing is left to repaint for.
-  if skyUpStage > 0 and ((moment and kind ~= 2) or not (ring == nil or kind == 1)) then
+  -- An identity page at sky-up (skyUpStage == 1, or already held while t < skyUpUntil) finishes before yielding to a moment.
+  local keepIdent = moment and kind ~= 2 and (ring == nil or kind == 1)
+    and ((skyUpStage == 1 and identityFromWillo() and Strip.Identity())
+      or (skyUpPage and skyUpPage[1] == 0xC3 and skyUpUntil and t < skyUpUntil))
+  if skyUpStage > 0 and ((moment and kind ~= 2 and not keepIdent) or not (ring == nil or kind == 1)) then
     skyUpStage, skyUpUntil, skyUpPage, skyUpRepaintAt = 0, nil, nil, nil
   end
   if (names.pages or names.owed) and (moment or not (ring == nil or kind == 1)) then dropNames() end
-  if moment and kind ~= 2 then return momentPage(moment) end
+  if moment and kind ~= 2 and not keepIdent then return momentPage(moment) end
   if skyUpStage > 0 then
-    local t = now()
     if skyUpPage and t < skyUpUntil then return skyUpPage end   -- a repaint for an event before then keeps it up
     if skyUpStage == 1 then
       skyUpStage = 2
-      local identity = identityFromWillo() and Strip.Identity()
+      local identity = type(keepIdent) == "table" and keepIdent or (identityFromWillo() and Strip.Identity())
       if identity then
-        skyUpPage, skyUpUntil, skyUpRepaintAt = identity, t + SKY_UP_HOLD, t + SKY_UP_HOLD
+        skyUpPage, skyUpUntil = identity, t + ((Strip.Asking and Strip.Asking()) and SKY_UP_HOLD or 0.65)
+        skyUpRepaintAt = skyUpUntil
         lastIdentity, identityTurn, sheetNext = table.concat(identity, ":"), 0, sheetFromWillo()
         return identity
       end
     end
-    if skyUpStage == 2 then
+    if skyUpStage == 2 and not (moment and kind ~= 2) then
       skyUpStage, skyUpRepaintAt = 3, nil
       local recipe = Strip.RecipePage()
       if recipe then
@@ -1023,6 +1027,7 @@ local function ringPage(payload)
       end
     end
     skyUpStage, skyUpUntil, skyUpPage = 0, nil, nil
+    if moment and kind ~= 2 then return momentPage(moment) end
   end
   if ring == nil or kind == 1 then
     local t = now()
@@ -1203,14 +1208,20 @@ function Strip.QuestsFromWillo()
   return type(data) == "table" and data.skyQuests == true
 end
 
+-- Look up this character in a table Willo wrote (prepQuests, planQuests, prepEnds, skyBosses, prepCarry).
+-- Delegates to Journey.WilloChar so all LoreForeverJourneyData character-keyed reads share one Forever Name-? fallback.
+function Strip.WilloChar(tbl)
+  if not (ns.Journey and ns.Journey.WilloChar) then return nil end
+  return ns.Journey.WilloChar(tbl)
+end
+
 -- Whether this quest is on one of the playing character's prep lists ("prep"), or only a step of one of their quest
 -- plans ("plan", LOR-1546 piece 4), as Willo last wrote them (prepQuests, planQuests); nil for neither.
 local function onAList(id)
   local data = Strip.FromWilloLately()
-  local key = type(data) == "table" and ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()
-  if type(key) ~= "string" then return nil end
+  if type(data) ~= "table" then return nil end
   for _, k in ipairs({ { "prepQuests", "prep" }, { "planQuests", "plan" } }) do
-    local ids = type(data[k[1]]) == "table" and data[k[1]][key]
+    local ids = Strip.WilloChar(data[k[1]])
     if type(ids) == "table" then
       for _, q in ipairs(ids) do if q == id then return k[2] end end
     end
@@ -1306,9 +1317,7 @@ function Strip.FinishedPage(name)
   if not (type(name) == "string" and ns.Moments and ns.Moments.Final and ns.Moments.Final(name)) then return end
   if not (Strip.On() and Strip.QuestsFromWillo()) then return end
   local data = Strip.FromWilloLately()
-  local ends = type(data) == "table" and data.prepEnds
-  local key = type(ends) == "table" and ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()
-  local maps = type(key) == "string" and ends[key]
+  local maps = type(data) == "table" and Strip.WilloChar(data.prepEnds)
   local inst = tonumber((select(9, pcall(GetInstanceInfo))))
   if type(maps) ~= "table" or not inst then return end
   for _, m in ipairs(maps) do
@@ -1342,9 +1351,7 @@ end
 -- This character's boss reminders as Willo last wrote them: {kills = {encounter ids}, items = {item ids}}, else nil.
 function kills.watch()
   local data = Strip.FromWilloLately()
-  local all = type(data) == "table" and data.skyBosses
-  local key = type(all) == "table" and ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()
-  local w = type(key) == "string" and all[key]
+  local w = type(data) == "table" and Strip.WilloChar(data.skyBosses)
   return type(w) == "table" and type(w.kills) == "table" and type(w.items) == "table" and w or nil
 end
 
@@ -1463,9 +1470,7 @@ local door = { wait = 1, at = nil }
 
 function door.carry(inst)
   local data = Strip.FromWilloLately()
-  local all = type(data) == "table" and data.prepCarry
-  local key = type(all) == "table" and ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()
-  local mine = type(key) == "string" and all[key]
+  local mine = type(data) == "table" and Strip.WilloChar(data.prepCarry)
   local things = type(mine) == "table" and mine[inst]
   return type(things) == "table" and things or nil
 end
@@ -1835,7 +1840,7 @@ local function create()
     if momentFrame(t) or hiddenForShot then return end
     glanceFrame(t)
     if t - lastPaint < MIN_GAP then return end
-    if skyUpUntil and t < skyUpUntil then return end              -- a sky-up page's hold: events wait (stale stays)
+    if skyUpUntil and t < skyUpUntil and not (ring and math.floor(ring[1] / 64) == 2) then return end -- a sky-up page's hold: events wait (stale stays)
     local due = skyUpRepaintAt and t >= skyUpRepaintAt
     if due then skyUpRepaintAt = nil end                          -- once: never a loop of repaints
     if nameAt and t >= nameAt then due, nameAt = true, nil end    -- the next name page (namePage sets it again)

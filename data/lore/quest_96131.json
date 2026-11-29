@@ -1,0 +1,90 @@
+{
+ "key": "quest:96131",
+ "type": "quest",
+ "name": "An Oldstone But An Old Friend",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96131
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A stranger asks you to bring a faintly glowing branch and a feather to Ketharas, an oldstone living in a cave near Hyjal. The staff's magic may mark a grave turning point on the mountain.",
+ "sections": [
+  {
+   "title": "A Message for Ketharas",
+   "body": "Near Hyjal, someone who calls you Dirtwalker entrusts you with a faintly glowing branch and a feather for Ketharas. The oldstone lives in a cave south of the stranger. They trust him with a grave matter and fear an unseen shadow is falling over the mountain.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Mountain's Turning",
+   "body": "When Ketharas takes the branch and feather, he studies the feather with his eyes closed, then frowns. He senses that the staff's magic may begin an important turning point for the mountain. He fears the change may bring ill rather than good.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ketharas?",
+   "aliases": [
+    "ketharas",
+    "oldstone guy",
+    "who is the oldstone"
+   ],
+   "answer": "Ketharas is an oldstone who lives in a cave south of the stranger who sends you to him. The stranger considers him reliable."
+  },
+  {
+   "q": "What am I carrying to Ketharas?",
+   "aliases": [
+    "what do i bring",
+    "staff and feather",
+    "branch delivery"
+   ],
+   "answer": "You carry a faintly glowing branch, called a staff by the stranger, and their feather to Ketharas."
+  },
+  {
+   "q": "Where does Ketharas live?",
+   "aliases": [
+    "where is ketharas",
+    "oldstone cave",
+    "cave south"
+   ],
+   "answer": "Ketharas lives in a cave south of the stranger who gives you the branch and feather."
+  },
+  {
+   "q": "Why does the stranger trust Ketharas?",
+   "aliases": [
+    "why ketharas",
+    "is oldstone reliable",
+    "trust the oldstone"
+   ],
+   "answer": "The stranger calls Ketharas reliable and trusts him with a grave matter."
+  },
+  {
+   "q": "What does the stranger fear?",
+   "aliases": [
+    "shadow over hyjal",
+    "what's happening on the mountain",
+    "hyjal danger"
+   ],
+   "answer": "The stranger fears that an unseen shadow is falling over Hyjal."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cave",
+  "faintly glowing branch",
+  "feather",
+  "hyjal",
+  "ketharas",
+  "oldstone",
+  "shadow",
+  "staff"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Oldstone But An Old Friend"
+ ]
+}

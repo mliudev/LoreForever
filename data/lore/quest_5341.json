@@ -1,0 +1,73 @@
+{
+ "key": "quest:5341",
+ "type": "quest",
+ "name": "Barov Family Fortune",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5341
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Alexi Barov asks you to recover the Barov family fortune from Scholomance. Four deeds make up the fortune, naming lands from Brill to Southshore.",
+ "sections": [
+  {
+   "title": "The Four Deeds",
+   "body": "The fortune lies in four deeds bearing the names Caer Darrow, Brill, Tarren Mill and Southshore. Alexi Barov asks you to recover them from Scholomance and return to him with the fortune complete.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What makes up the Barov family fortune?",
+   "aliases": [
+    "barov fortune",
+    "barov deeds",
+    "what are the deeds"
+   ],
+   "answer": "The Barov family fortune consists of deeds to Caer Darrow, Brill, Tarren Mill and Southshore."
+  },
+  {
+   "q": "Where are the deeds?",
+   "aliases": [
+    "where barov deeds",
+    "fortune location",
+    "deeds scholomance"
+   ],
+   "answer": "Alexi Barov asks you to recover the four deeds from Scholomance."
+  },
+  {
+   "q": "Who wants the Barov family fortune recovered?",
+   "aliases": [
+    "who asked for barov fortune",
+    "alexi barov request",
+    "barov family quest"
+   ],
+   "answer": "Alexi Barov asks you to recover the family fortune and return it to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alexi barov",
+  "barov family fortune",
+  "brill",
+  "caer darrow",
+  "deed",
+  "scholomance",
+  "southshore",
+  "tarren mill"
+ ],
+ "related": [
+  "subzone:scholomance-classic",
+  "subzone:caer-darrow",
+  "subzone:brill",
+  "subzone:tarren-mill",
+  "subzone:southshore"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Barov Family Fortune"
+ ]
+}

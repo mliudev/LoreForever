@@ -83,10 +83,10 @@ P.transport["npc:bloodmage-thalnos"] = {
 }
 P.transport["npc:bruegal-ironknuckle"] = {
   hash = "300765",
-  fullHash = "d9e771",
-  text = "Bruegal Ironknuckle. In the Stormwind Stockade, Bruegal Ironknuckle prowls the halls during an open revolt. The dangerous dwarf is a powerful brawler, and anyone trying to restore order may face his fists. Bruegal Ironknuckle prowls the Stormwind Stockade during its open revolt. The dwarf is known for his brutal strength in a brawl. Many of the city's most volatile cutthroats have seized the underground cellblocks, and Bruegal is among them. He leaves his cell and roams the halls, ready to bash anyone trying to quell the uprising. Bruegal Ironknuckle is among the rogues and outlaws held deep beneath Stormwind. The Defias Brotherhood and its ringleaders direct much of the revolt, while inmates like Bruegal show that the prison holds criminals from across the eastern realms. No record here tells what crimes brought him there. His fierce resilience makes him elusive and one of the deadliest lone inmates in the corridors.",
+  fullHash = "78ec36",
+  text = "Bruegal Ironknuckle. In the Stormwind Stockade, Bruegal Ironknuckle prowls the halls during an open revolt. The dangerous dwarf is a powerful brawler, and anyone trying to restore order may face his fists. Few inmates of the Stockade are as feared as Bruegal Ironknuckle. The dwarf is known for his brutal strength in a brawl. Many of the city's most volatile cutthroats have seized the underground cellblocks, and Bruegal is among them. He leaves his cell and roams the halls, ready to bash anyone trying to quell the uprising. Bruegal Ironknuckle is among the rogues and outlaws held deep beneath Stormwind. The Defias Brotherhood and its ringleaders direct much of the revolt, while inmates like Bruegal show that the prison holds criminals from across the eastern realms. No record here tells what crimes brought him there. His fierce resilience makes him elusive and one of the deadliest lone inmates in the corridors.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_bruegal-ironknuckle-ce451871062c4554c849/1-0000.mp3", duration = 63.9738776, start = 0},
+    {file = "Audio/Transport/full_npc_bruegal-ironknuckle-7c4fdd932632e27e878a/1-0000.mp3", duration = 62.1191837, start = 0},
   },
 }
 P.transport["npc:captain-greenskin"] = {
@@ -122,11 +122,11 @@ P.transport["npc:cookie"] = {
   },
 }
 P.transport["npc:dark-iron-ambassador"] = {
-  hash = "e11f56",
-  fullHash = "e11f56",
-  text = "Dark Iron Ambassador. Deep in Gnomeregan, the Dark Iron Ambassador moves among the ruined halls as an envoy of his clan. Why the clan has come to the fallen gnome capital remains unclear. In Gnomeregan’s irradiated halls, the Dark Iron Ambassador speaks for his clan. The purpose of his mission is unknown.",
+  hash = "9e254a",
+  fullHash = "9e254a",
+  text = "Dark Iron Ambassador. Deep in Gnomeregan, the Dark Iron Ambassador moves among the ruined halls as an envoy of his clan. Why the clan has come to the fallen gnome capital remains unclear. Few travelers ever meet the Dark Iron Ambassador in Gnomeregan's irradiated halls. The purpose of his mission is unknown.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_dark-iron-ambassador-f21bc560adf3e0b51377/1-0000.mp3", duration = 22.6742857, start = 0},
+    {file = "Audio/Transport/full_npc_dark-iron-ambassador-71176229661430732220/1-0000.mp3", duration = 24.8946939, start = 0},
   },
 }
 P.transport["npc:dextren-ward"] = {
@@ -178,11 +178,11 @@ P.transport["npc:ghamoo-ra-classic"] = {
   },
 }
 P.transport["npc:gilnid"] = {
-  hash = "9b4adb",
-  fullHash = "9b4adb",
-  text = "Gilnid. Deep in the Deadmines, Gilnid directs the Defias Brotherhood's goblin forges. Known as the Smelter, he oversees the work that turns raw ore into refined metal and munitions for Edwin VanCleef's hidden ironclad juggernaut. His foundry produces the heavy cannons the Brotherhood needs to strike Stormwind. Deep in the Deadmines, the Defias Brotherhood relies on the foundry for weapons of war. Gilnid, VanCleef's head smelter, commands goblin laborers, tinkers, and smiths there. Taller than most of his kin, he drives them through smoke and slag, barking orders and allowing no breaks. Their work turns raw iron ore into heavy plating and deadly ordnance.",
+  hash = "31ee7c",
+  fullHash = "31ee7c",
+  text = "Gilnid. Deep in the Deadmines, Gilnid directs the Defias Brotherhood's goblin forges. Known as the Smelter, he oversees the work that turns raw ore into refined metal and munitions for Edwin VanCleef's hidden ironclad juggernaut. His foundry produces the heavy cannons the Brotherhood needs to strike Stormwind. The foundry stands in the way to the hidden docks deeper inside the mines. Gilnid, VanCleef's head smelter, commands goblin laborers, tinkers, and smiths there. Taller than most of his kin, he drives them through smoke and slag, barking orders and allowing no breaks. Their work turns raw iron ore into heavy plating and deadly ordnance.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_gilnid-7255ba2ed331d0e32b15/1-0000.mp3", duration = 50.6514286, start = 0},
+    {file = "Audio/Transport/full_npc_gilnid-d1c8669bdd0f819d2b75/1-0000.mp3", duration = 49.2408163, start = 0},
   },
 }
 P.transport["npc:hamhock"] = {
@@ -218,11 +218,11 @@ P.transport["npc:houndmaster-loksey"] = {
   },
 }
 P.transport["npc:interrogator-vishas"] = {
-  hash = "18ace5",
-  fullHash = "18ace5",
-  text = "Interrogator Vishas. Deep in the Scarlet Monastery, Interrogator Vishas has captives at his mercy. The Scarlet Crusade’s master of torment takes pleasure in breaking prisoners and testing mortal flesh. In the Scarlet Monastery’s crypts and burial grounds, Interrogator Vishas tends the Crusade’s captives. Outside, zealots march in gleaming armor beneath banners of purity. Inside, Vishas reveals the cruelty behind their righteous fury.\n\nInterrogation serves the Crusade’s need for intelligence, and Vishas prizes it as a craft. He revels in the agony of Forsaken captives, captured Scourge, and living travelers branded heretics.",
+  hash = "b298e6",
+  fullHash = "b298e6",
+  text = "Interrogator Vishas. Deep in the Scarlet Monastery, Interrogator Vishas has captives at his mercy. The Scarlet Crusade’s master of torment takes pleasure in breaking prisoners and testing mortal flesh. The crypts and burial grounds of the Scarlet Monastery are where the Crusade keeps its captives. Outside, zealots march in gleaming armor beneath banners of purity. Inside, Vishas reveals the cruelty behind their righteous fury.\n\nInterrogation serves the Crusade’s need for intelligence, and Vishas prizes it as a craft. He revels in the agony of Forsaken captives, captured Scourge, and living travelers branded heretics.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_interrogator-vishas-c22fd7975e3ac08269d0/1-0000.mp3", duration = 48.9012245, start = 0},
+    {file = "Audio/Transport/full_npc_interrogator-vishas-dd5a4467fd10a7a56dd4/1-0000.mp3", duration = 49.3191837, start = 0},
   },
 }
 P.transport["npc:jergosh-the-invoker"] = {
@@ -259,26 +259,26 @@ P.transport["npc:lady-sarevess"] = {
 }
 P.transport["npc:lord-cobrahn"] = {
   hash = "b6cfd1",
-  fullHash = "f8a065",
-  text = "Lord Cobrahn. Deep in the Wailing Caverns, Lord Cobrahn commands the corrupted Druids of the Fang. He was a night elf druid in Naralex's order, until the nightmare in the cavern springs claimed him. Now he guards the twisted labyrinth in a deadly serpent guise. Lord Cobrahn once served Naralex in his druid order. When Naralex entered the Wailing Caverns beneath the Barrens, he hoped to draw upon the underground springs and restore life to the arid wastes. Cobrahn went with him. But Naralex's communion with the Emerald Dream decayed into a twisting nightmare, and Cobrahn's mind shattered with those of his brothers. The nightmare warped Cobrahn's shapeshifting into a predatory reptilian form unlike the totemic beasts of Cenarion tradition. In battle, he takes the guise of a deadly serpent. Venomous deviate pythons flank him, and a vicious claw marks his right hand. Cobrahn rules his part of the grottos and violently purges anyone who tries to break the nightmare's hold on the caverns.",
+  fullHash = "1ffd63",
+  text = "Lord Cobrahn. Deep in the Wailing Caverns, Lord Cobrahn is one of the four leaders of the corrupted Druids of the Fang. He was a night elf druid in Naralex's order, until the nightmare in the cavern springs claimed him. Now he guards the twisted labyrinth in a deadly serpent guise. Lord Cobrahn once served Naralex in his druid order. When Naralex entered the Wailing Caverns beneath the Barrens, he hoped to draw upon the underground springs and restore life to the arid wastes. Cobrahn went with him. But Naralex's communion with the Emerald Dream decayed into a twisting nightmare, and Cobrahn's mind shattered with those of his brothers. The nightmare warped Cobrahn's shapeshifting into a predatory reptilian form unlike the totemic beasts of Cenarion tradition. In battle, he takes the guise of a deadly serpent. Venomous deviate pythons flank him, and a vicious claw marks his right hand. Cobrahn rules his part of the grottos and violently purges anyone who tries to break the nightmare's hold on the caverns.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lord-cobrahn-c27186d2e11e2705087c/1-0000.mp3", duration = 77.6881633, start = 0},
+    {file = "Audio/Transport/full_npc_lord-cobrahn-9361ee35c93d12e3b2d0/1-0000.mp3", duration = 74.9714286, start = 0},
   },
 }
 P.transport["npc:lord-pythas"] = {
   hash = "274a76",
-  fullHash = "87d92e",
-  text = "Lord Pythas. Deep in the Wailing Caverns, Lord Pythas guards Naralex's slumber. Once a night elf warrior in Naralex's personal guard, he now leads the corrupted Druids of the Fang. His skill in battle and serpent magic bar the way to his master. Pythas joined Naralex's personal guard when the druid's expedition entered the Barrens' dry wastes. A seasoned night elf warrior, he studied druidism to help Naralex restore life to the arid realm. Yet discipline and valor could not shield him from the corruption hidden in the caverns' depths. Dark nightmares seized Naralex's connection to the Emerald Dream. Pythas and his fellow acolytes fell under their sway. He forsook his old loyalty and became a leader of the Druids of the Fang.\n\nSome serpent lords favor spells or beast forms. Pythas wields nature magic alongside deadly combat skill. Now he prowls the winding caverns and guards the nightmare's hold on the spring.",
+  fullHash = "0da61b",
+  text = "Lord Pythas. Deep in the Wailing Caverns, Lord Pythas guards Naralex's slumber. Once a night elf warrior in Naralex's personal guard, he is now one of the four leaders of the corrupted Druids of the Fang. His skill in battle and serpent magic bar the way to his master. Pythas joined Naralex's personal guard when the druid's expedition entered the Barrens' dry wastes. A seasoned night elf warrior, he studied druidism to help Naralex restore life to the arid realm. Yet discipline and valor could not shield him from the corruption hidden in the caverns' depths. Dark nightmares seized Naralex's connection to the Emerald Dream. Pythas and his fellow acolytes fell under their sway. He forsook his old loyalty and became a leader of the Druids of the Fang.\n\nSome serpent lords favor spells or beast forms. Pythas wields nature magic alongside deadly combat skill. Now he prowls the winding caverns and guards the nightmare's hold on the spring.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lord-pythas-fa96ea068862252dce7d/1-0000.mp3", duration = 68.7281633, start = 0},
+    {file = "Audio/Transport/full_npc_lord-pythas-7e05455168341ef31f08/1-0000.mp3", duration = 70.2171429, start = 0},
   },
 }
 P.transport["npc:lord-serpentis"] = {
   hash = "36c6db",
-  fullHash = "3c4abc",
-  text = "Lord Serpentis. Deep in the Wailing Caverns, Lord Serpentis leads the Druids of the Fang. Once a mighty druid in Naralex's order, he fell to madness when Naralex's dream soured in the cavern springs. Now he helps command the serpent-worshipping sect near the corrupted Naralex, who lies slumbering. Before the cavern springs darkened, Serpentis held great power and prestige as a druid. He belonged to the noble order led by Naralex. Together, they hoped to heal the Barrens with the springs and the Emerald Dream. But Naralex's vision became a corrupting nightmare, and its rising madness took hold of Serpentis and the other druids. Naralex's twisted dreams spread corruption through his followers. Serpentis and the others became the Druids of the Fang, abandoning Cenarion balance and the totem animals of old. Now they seek to remake the Barrens in the image of their twisted dreams instead of healing it. Serpentis shares leadership with Lady Anacondra, Lord Cobrahn and Lord Pythas.",
+  fullHash = "88499c",
+  text = "Lord Serpentis. Deep in the Wailing Caverns, Lord Serpentis is one of the four leaders of the Druids of the Fang. Once a mighty druid in Naralex's order, he fell to madness when Naralex's dream soured in the cavern springs. Now he helps command the serpent-worshipping sect near the corrupted Naralex, who lies slumbering. Before the cavern springs darkened, Serpentis held great power and prestige as a druid. He belonged to the noble order led by Naralex. Together, they hoped to heal the Barrens with the springs and the Emerald Dream. But Naralex's vision became a corrupting nightmare, and its rising madness took hold of Serpentis and the other druids. Naralex's twisted dreams spread corruption through his followers. Serpentis and the others became the Druids of the Fang, abandoning Cenarion balance and the totem animals of old. Now they seek to remake the Barrens in the image of their twisted dreams instead of healing it. Serpentis shares leadership with Lady Anacondra, Lord Cobrahn and Lord Pythas.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lord-serpentis-4bac98d597be03a2da17/1-0000.mp3", duration = 71.9412245, start = 0},
+    {file = "Audio/Transport/full_npc_lord-serpentis-09de7a649df5a8f5ee9f/1-0000.mp3", duration = 73.2995918, start = 0},
   },
 }
 P.transport["npc:lorgus-jett"] = {
@@ -299,10 +299,10 @@ P.transport["npc:miner-johnson"] = {
 }
 P.transport["npc:mr-smite"] = {
   hash = "7b17d5",
-  fullHash = "d08b82",
-  text = "Mr. Smite. At Ironclad Cove, Mr. Smite guards the Defias ship and its crew. The tauren serves Captain Greenskin as first mate and watches the docks where Edwin VanCleef's dreadnaught is being fitted out. Intruders meet his great strength and a changing array of weapons. At Ironclad Cove, Mr. Smite keeps order on the docks as first mate to the goblin Captain Greenskin. Most of the Defias Brotherhood are disaffected humans and goblin tinkerers, but Smite is a battle-hardened tauren from far beyond Kalimdor's plains. He commands a rowdy pirate crew as they fit out Edwin VanCleef's secret dreadnaught. No one may disrupt their work. Mr. Smite is a showman and a versatile weaponmaster, not just a fighter of brute force. He toys with challengers and draws out the fight, leaving them a false hope of victory. When pressed, he stamps the ground hard enough to stun his foes, then searches a nearby chest for another weapon. First comes a quick dueling blade, then twin cleaving reavers, and at last a huge two-handed warhammer.",
+  fullHash = "569866",
+  text = "Mr. Smite. At Ironclad Cove, Mr. Smite guards the Defias ship and its crew. The tauren serves Captain Greenskin as first mate and watches the docks where Edwin VanCleef's dreadnaught is being fitted out. Intruders meet his great strength and a changing array of weapons. Ironclad Cove is the last cavern of the Deadmines, and the Defias ship lies at anchor there. Smite keeps order on the docks as first mate to the goblin Captain Greenskin. Most of the Defias Brotherhood are disaffected humans and goblin tinkerers, but Smite is a battle-hardened tauren from far beyond Kalimdor's plains. He commands a rowdy pirate crew as they fit out Edwin VanCleef's secret dreadnaught. No one may disrupt their work. Mr. Smite is a showman and a versatile weaponmaster, not just a fighter of brute force. He toys with challengers and draws out the fight, leaving them a false hope of victory. When pressed, he stamps the ground hard enough to stun his foes, then searches a nearby chest for another weapon. First comes a quick dueling blade, then twin cleaving reavers, and at last a huge two-handed warhammer.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_mr-smite-3f8dc337aa564221d188/1-0000.mp3", duration = 77.4530612, start = 0},
+    {file = "Audio/Transport/full_npc_mr-smite-cc7a4964437dd36168da/1-0000.mp3", duration = 81.92, start = 0},
   },
 }
 P.transport["npc:mutanus-the-devourer"] = {
@@ -354,11 +354,11 @@ P.transport["npc:rhahk-zor"] = {
   },
 }
 P.transport["npc:scarlet-commander-mograine"] = {
-  hash = "b6dd99",
-  fullHash = "b6dd99",
-  text = "Scarlet Commander Mograine. Within the Scarlet Monastery, Scarlet Commander Mograine guards the Cathedral with the Scarlet Crusade. A zealous paladin, he faces efforts by the Horde and Alliance to disrupt the Crusade's threat to Tirisfal Glades and the lands around it. At the heart of the Scarlet Monastery, Scarlet Commander Mograine leads the Scarlet Crusade garrison in the Crusader's Chapel. A devoted paladin, he strikes with holy power and shields himself. Those the Crusade judges corrupted or unclean meet his stunning blows.",
+  hash = "78cb07",
+  fullHash = "78cb07",
+  text = "Scarlet Commander Mograine. Within the Scarlet Monastery, Scarlet Commander Mograine guards the Cathedral with the Scarlet Crusade. A zealous paladin, he faces efforts by the Horde and Alliance to disrupt the Crusade's threat to Tirisfal Glades and the lands around it. Scarlet Commander Mograine holds the Crusader's Chapel, and the garrison there answers to him. A devoted paladin, he strikes with holy power and shields himself. Those the Crusade judges corrupted or unclean meet his stunning blows.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_scarlet-commander-mograine-851932aa98f99e131c9f/1-0000.mp3", duration = 41.2995918, start = 0},
+    {file = "Audio/Transport/full_npc_scarlet-commander-mograine-96f0db92587f35d4ad82/1-0000.mp3", duration = 40.4114286, start = 0},
   },
 }
 P.transport["npc:sneed"] = {
@@ -371,18 +371,18 @@ P.transport["npc:sneed"] = {
 }
 P.transport["npc:sneed-s-shredder"] = {
   hash = "a850c3",
-  fullHash = "c9d866",
-  text = "Sneed's Shredder. Deep in the Deadmines, Sneed pilots a lumber machine for Edwin VanCleef's shipwrights. Its blades cut timber and meet intruders with armored force. In the Deadmines foundry, goblin shredders cut timber for Edwin VanCleef's hidden juggernaut. They also turn their armored force against intruders. Sneed oversees the lumber works and pilots this modified machine himself. Its oversized buzzsaw is a weapon of defense. Sneed rides above the spinning blades in an open cockpit, behind heavy iron plating. The shredder's clatter can scatter his foes. When the machine breaks down in a burst of sparks, Sneed leaps from the wreckage and fights on.",
+  fullHash = "aae490",
+  text = "Sneed's Shredder. Deep in the Deadmines, Sneed pilots a lumber machine for Edwin VanCleef's shipwrights. Its blades cut timber and meet intruders with armored force. Goblin shredders in the foundry cut the timber that Edwin VanCleef's hidden juggernaut needs. They also turn their armored force against intruders. Sneed oversees the lumber works and pilots this modified machine himself. Its oversized buzzsaw is a weapon of defense. Sneed rides above the spinning blades in an open cockpit, behind heavy iron plating. The shredder's clatter can scatter his foes. When the machine breaks down in a burst of sparks, Sneed leaps from the wreckage and fights on.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_sneed-s-shredder-c56e81d0a95516696276/1-0000.mp3", duration = 45.1918367, start = 0},
+    {file = "Audio/Transport/full_npc_sneed-s-shredder-6745ceb167ce7ea65a22/1-0000.mp3", duration = 46.1322449, start = 0},
   },
 }
 P.transport["npc:taragaman-the-hungerer"] = {
-  hash = "36ed05",
-  fullHash = "36ed05",
-  text = "Taragaman the Hungerer. Beneath Orgrimmar, Taragaman the Hungerer prowls Ragefire Chasm and threatens the city above. The Horde seeks his death to end the demonic taint below its capital. Taragaman the Hungerer prowls among Ragefire Chasm's magma pools, threatening Orgrimmar. Scouts and young warriors sent into the dark caverns see the demonic felguard as the Searing Blade cult's leader. With infernal strength, he bends the weak-willed and corrupts the passages beneath Thrall's fortress.",
+  hash = "fce8c5",
+  fullHash = "fce8c5",
+  text = "Taragaman the Hungerer. Beneath Orgrimmar, Taragaman the Hungerer prowls Ragefire Chasm and threatens the city above. The Horde seeks his death to end the demonic taint below its capital. Magma pools mark the ground Taragaman has made his own. Scouts and young warriors sent into the dark caverns see the demonic felguard as the Searing Blade cult's leader. With infernal strength, he bends the weak-willed and corrupts the passages beneath Thrall's fortress.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_taragaman-the-hungerer-c3265d306a0f1662ce6a/1-0000.mp3", duration = 36.3102041, start = 0},
+    {file = "Audio/Transport/full_npc_taragaman-the-hungerer-584dfa555e8d19cfd12f/1-0000.mp3", duration = 34.4816327, start = 0},
   },
 }
 P.transport["npc:targorr-the-dread"] = {
@@ -594,11 +594,11 @@ P.transport["topic:dark-iron-clan"] = {
   },
 }
 P.transport["topic:dark-iron-dwarf"] = {
-  hash = "b158a4",
-  fullHash = "b158a4",
-  text = "Dark Iron dwarf. Beneath Blackrock Mountain, Dark Iron dwarves live under Ragnaros's rule. Banished from Ironforge after the War of the Three Hammers, they have built a society shaped by fire and tyranny. Dark Iron dwarves have dark gray or soot-black skin and eyes like glowing embers. Their Bronzebeard and Wildhammer cousins look different. Their people split during the War of the Three Hammers, when Sorcerer-thane Thaurissan tried to conquer Ironforge. Defeated, he led them south into the Redridge Mountains.\n\nThere, he sought dark powers to avenge his losses and released Ragnaros the Firelord from the Elemental Plane. The summoning shattered the surrounding peaks into the volcanic waste of Blackrock Mountain. It bound the Dark Iron to fiery servitude. Life in Shadowforge, deep beneath the mountain, is brutal. The Dark Irons were once ambitious and cunning, but generations beneath Ragnaros's oppressive aura have warped much of their culture. Cruelty, paranoia, and tyranny now shape it.\n\nDark Iron law gives one sentence for infractions: trial by combat in the Ring of the Law. Poisoning and political intrigue run so deep that Dark Iron travelers bring their own rations rather than trust food from strangers. Not all Dark Iron dwarves serve Emperor Dagran Thaurissan and the cult of Ragnaros. Dissident factions have broken away to follow their own ends. The best known is the Thorium Brotherhood, a guild of master smiths based at Thorium Point in Searing Gorge. They left the main clan and hire outsiders to fight their former masters.\n\nOther Dark Irons work as mercenaries, spies, or trade engineers alongside neutral groups such as the Venture Company.",
+  hash = "fefd70",
+  fullHash = "fefd70",
+  text = "Dark Iron dwarf. Beneath Blackrock Mountain, Dark Iron dwarves live under a fiery master's rule. Banished from Ironforge after the War of the Three Hammers, they have built a society shaped by fire and tyranny. Dark Iron dwarves have dark gray or soot-black skin and eyes like glowing embers. Their Bronzebeard and Wildhammer cousins look different. Their people split during the War of the Three Hammers, when their sorcerer-thane tried to conquer Ironforge. Defeated, he led them south into the Redridge Mountains.\n\nThere, he sought dark powers to avenge his losses. What he called up shattered the surrounding peaks into the volcanic waste of Blackrock Mountain. It bound the Dark Iron to fiery servitude. Life in Shadowforge, deep beneath the mountain, is brutal. The Dark Irons were once ambitious and cunning, but generations beneath their master's oppressive aura have warped much of their culture. Cruelty, paranoia, and tyranny now shape it.\n\nDark Iron law gives one sentence for infractions: trial by combat in the Ring of the Law. Poisoning and political intrigue run so deep that Dark Iron travelers bring their own rations rather than trust food from strangers. Not all Dark Iron dwarves serve their emperor and his fiery master. Dissident factions have broken away to follow their own ends, and some hire outsiders to fight their former masters.\n\nOther Dark Irons work as mercenaries, spies, or trade engineers alongside neutral groups such as the Venture Company.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_dark-iron-dwarf-38a0607a98bdb8024690/1-0000.mp3", duration = 126.563265, start = 0},
+    {file = "Audio/Transport/full_topic_dark-iron-dwarf-d5e1afd10f21ee981f8c/1-0000.mp3", duration = 113.763265, start = 0},
   },
 }
 P.transport["topic:dark-riders"] = {
@@ -702,7 +702,7 @@ P.transport["topic:grimtotem-tribe"] = {
   fullHash = "4792be",
   text = "Grimtotem tribe. Across Kalimdor, the Grimtotem tribe raids settlements and keeps apart from Thrall's Horde. Dark hides and fierce warpaint mark them, and they seek to drive foreign races from Kalimdor and reclaim ancestral lands by any means. Their matriarch, Elder Crone Magatha Grimtotem, resides atop Thunder Bluff while her kin raid across the continent. Grimtotem warriors train for ruthless combat rather than the patient harmony of the Great Hunt. They believe Kalimdor belongs only to the tauren. Their peaceful cousins honor the Earth Mother with reverence, but the Grimtotem disdain the other races settled on their ancient lands.\n\nCairne Bloodhoof welcomed them into Thunder Bluff, hoping to unite all tauren. Yet the Grimtotem remain the only major tribe never to formally join Thrall's Horde. They keep apart and pursue a violent cause. Beyond Thunder Bluff's watch, Grimtotem hostility turns to violence. In Stonetalon Mountains, they butcher local settlements and threaten Horde supply outposts. Across the mesas of Thousand Needles, they gather around Darkcloud Pinnacle, menace Freewind Post, and plot to seize the canyon.\n\nFeralas is no safer. They attack Horde travelers, Alliance caravans, and fellow tauren without hesitation. Horde garrisons at Sun Rock Retreat and Camp Mojache regularly post bounties and send warriors to cut down these violent outcasts.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_grimtotem-tribe-9298ac18dbdcbf0b6bb9/1-0000.mp3", duration = 101.590204, start = 0},
+    {file = "Audio/Transport/full_topic_grimtotem-tribe-24151bdd2d3ffa0c90a2/1-0000.mp3", duration = 103.418776, start = 0},
   },
 }
 P.transport["topic:grommash-hellscream"] = {
@@ -738,11 +738,11 @@ P.transport["topic:horde"] = {
   },
 }
 P.transport["topic:juggernaught"] = {
-  hash = "6cb03a",
-  fullHash = "6cb03a",
-  text = "Juggernaught. During the Second War, ogres forged the Horde's answer to the Alliance fleet: the juggernaught. Its iron hull and heavy guns made it a floating fortress built to batter ships and coastal strongholds. During the Second War, the Horde needed ships to cross the Great Sea and meet the Alliance fleet. Orcs had little seafaring tradition, so they turned to ogre ingenuity. The ogre juggernaught became the backbone of the Horde armada. Slower and less nimble than troll destroyers, these great ships bore heavy plating and broadside guns. Their volleys broke Alliance hulls and reduced shore fortifications to rubble.",
+  hash = "37bbee",
+  fullHash = "37bbee",
+  text = "Juggernaught. During the Second War, ogres forged the Horde's answer to the Alliance fleet: the juggernaught. Its iron hull and heavy guns made it a floating fortress built to batter ships and coastal strongholds. The Horde could not cross the Great Sea to meet the enemy fleet without ships of its own. Orcs had little seafaring tradition, so they turned to ogre ingenuity. The ogre juggernaught became the backbone of the Horde armada. Slower and less nimble than troll destroyers, these great ships bore heavy plating and broadside guns. Their volleys broke Alliance hulls and reduced shore fortifications to rubble.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_juggernaught-76666f84630c4738533f/1-0000.mp3", duration = 43.8334694, start = 0},
+    {file = "Audio/Transport/full_topic_juggernaught-dcd5952a64dd1f7d724a/1-0000.mp3", duration = 46.4718367, start = 0},
   },
 }
 P.transport["topic:knights-of-the-silver-hand"] = {
@@ -910,7 +910,7 @@ P.transport["topic:refugee"] = {
   fullHash = "729392",
   text = "Refugee. Across Azeroth, Refugees flee as invasion and betrayal bring war to their homes. From Stormwind's fall in the First War to Lordaeron's ruin in the Third, civilians lose their homes and face plague and worse. The Orcish Horde swept through Stormwind in the First War, burning Goldshire, Moonbrook, and Grand Hamlet. After King Llane Wrynn was assassinated, Sir Anduin Lothar took command of the kingdom's remnants. He gathered surviving soldiers and desperate civilians, then led them to the harbor as the city burned.\n\nLothar guided a massive fleet across the Great Sea to Lordaeron's northern shores. Near Southshore, King Terenas Menethil II granted sanctuary to the exiles, among them the young Prince Varian Wrynn. A generation after Stormwind's exiles found welcome, the Scourge plague and undead legions brought ruin to Lordaeron in the Third War. Prince Arthas Menethil slaughtered his own subjects as he swept across the realm, scattering survivors in terror. Lady Jaina Proudmoore led an expedition of refugees across the sea to Kalimdor, where they eventually established a settlement at Theramore.\n\nCountless others remained in the Eastern Kingdoms. The Scourge, the Forsaken, and monstrous horrors risen from the ruins hunted them.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_refugee-91094b2e75bcdd1be808/1-0000.mp3", duration = 93.2571429, start = 0},
+    {file = "Audio/Transport/full_topic_refugee-b8993f40203aba2ec4dc/1-0000.mp3", duration = 95.6081633, start = 0},
   },
 }
 P.transport["topic:riverpaw-pack"] = {
@@ -922,11 +922,11 @@ P.transport["topic:riverpaw-pack"] = {
   },
 }
 P.transport["topic:royal-apothecary-society"] = {
-  hash = "184513",
-  fullHash = "184513",
-  text = "Royal Apothecary Society. Beneath the Undercity, the Royal Apothecary Society works under Lady Sylvanas Windrunner. Its Forsaken researchers seek a New Plague to destroy the Scourge and avenge themselves on the living. They tell Horde allies they seek a cure for undeath, while agents gather venoms, slimes, and toxic reagents across Azeroth. After the Forsaken won their freedom, the Royal Apothecary Society became the scientific and alchemical arm of Lady Sylvanas Windrunner's kingdom. In the Apothecarium's vats and underground laboratories, researchers try to turn the force that damned them into a weapon. Their chief work is a New Plague meant to eradicate the Scourge and destroy the Lich King.\n\nHuman alchemists often pursue healing draughts or transmutation. The Society experiments with pathogens, caustic acids, and necromantic mixtures. Its alchemists also raise fallen warhorses as skeletal steeds and brew ever deadlier strains of toxic blight. The Apothecary Society sends its work far beyond the Undercity's canals. Field apothecaries serve at remote outposts across Lordaeron and Kalimdor. In Silverpine and Hillsbrad, Apothecaries Renferrel and Lydon gather local plants and distill venoms. In the arid Barrens, Apothecary Helbrim catalogs strange desert plants and creatures.\n\nApothecary Zamah works beneath Thunder Bluff in the Pools of Vision. The Society sends acolytes wherever natural toxins, shifting oozes, or virulent organisms can be found. They collect samples for the Apothecarium's cauldrons.",
+  hash = "e0e474",
+  fullHash = "e0e474",
+  text = "Royal Apothecary Society. Beneath the Undercity, the Royal Apothecary Society works under Lady Sylvanas Windrunner. Its Forsaken researchers seek a New Plague to destroy the Scourge and avenge themselves on the living. They tell Horde allies they seek a cure for undeath, while agents gather venoms, slimes, and toxic reagents across Azeroth. When the Forsaken won their freedom, the Society became the scientific and alchemical arm of their kingdom. In the Apothecarium's vats and underground laboratories, researchers try to turn the force that damned them into a weapon. Their chief work is a New Plague meant to eradicate the Scourge and destroy the Lich King.\n\nHuman alchemists often pursue healing draughts or transmutation. The Society experiments with pathogens, caustic acids, and necromantic mixtures. Its alchemists also raise fallen warhorses as skeletal steeds and brew ever deadlier strains of toxic blight. The Apothecary Society sends its work far beyond the Undercity's canals. Field apothecaries serve at remote outposts across Lordaeron and Kalimdor. In Silverpine and Hillsbrad, Apothecaries Renferrel and Lydon gather local plants and distill venoms. In the arid Barrens, Apothecary Helbrim catalogs strange desert plants and creatures.\n\nApothecary Zamah works beneath Thunder Bluff in the Pools of Vision. The Society sends acolytes wherever natural toxins, shifting oozes, or virulent organisms can be found. They collect samples for the Apothecarium's cauldrons.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_royal-apothecary-society-b980922393680ce62a77/1-0000.mp3", duration = 113.998367, start = 0},
+    {file = "Audio/Transport/full_topic_royal-apothecary-society-7d91955e18abaf18b54b/1-0000.mp3", duration = 113.841633, start = 0},
   },
 }
 P.transport["topic:ruins-of-gilneas"] = {
@@ -1022,7 +1022,7 @@ P.transport["topic:stormwind-guard"] = {
   fullHash = "1c1d08",
   text = "Stormwind Guard. Across Elwynn and Redridge, the Stormwind Guard struggles to hold its ground. Political gridlock and distant campaigns leave scattered marshals short of aid as gnolls, orcs, and bandits press the kingdom's borders. The Stormwind Guard patrols the roads and watchtowers that bind the kingdom together. Appointed marshals defend the outlying settlements: Marshal McBride in Northshire Valley, Marshal Dughan in Goldshire, and Marshal Marris in Lakeshire. They gather recruits and keep order. Between posts such as Westbrook Garrison, they ride brown horses prized for their stamina. Since the Third War, the Guard has kept Elwynn Forest safe and quiet. In recent years, though, crisis has come. King Varian Wrynn has vanished, and the kingdom's standing army is tied down abroad, leaving regional garrisons with little aid. At Westbrook Garrison, Deputy Rainer struggles to hold the western border against Riverpaw gnolls and Defias thieves. Local commanders now depend on visiting adventurers for crucial security work and bounties. The crown kept a tenuous military presence in the Redridge Mountains, even as Duskwood and Westfall were abandoned. The Guard's position there is desperate. Shadowhide gnolls and Blackrock orcs from the Burning Steppes overwhelmed the soldiers and drove them from Stonewatch Keep. In Lakeshire, blacksmith Verner Osgood uses iron to keep guards equipped. Exhausted sentries watch the road for the 2nd Battalion, which never arrives.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_stormwind-guard-7916db892fbf2bcf6c8b/1-0000.mp3", duration = 104.594286, start = 0},
+    {file = "Audio/Transport/full_topic_stormwind-guard-ecd6dc584c046224ae13/1-0000.mp3", duration = 106.34449, start = 0},
   },
 }
 P.transport["topic:tauren"] = {
@@ -1203,10 +1203,10 @@ P.transport["zone:deadmines"] = {
 }
 P.transport["zone:deadwind"] = {
   hash = "7990db",
-  fullHash = "7a4708",
-  text = "Deadwind Pass. A foul wind sweeps Deadwind Pass, where the road runs between Duskwood and the Swamp of Sorrows. Karazhan rises at the heart of the pass, its ruined tower still tainted by Medivh's death. Ogres and ghosts haunt the canyon, and no town offers shelter. Deadwind Pass lies between Duskwood and the Swamp of Sorrows. Its ravines cut through pale stone and petrified wood. Once counted as part of the Redridge Mountains, the pass is now a hollow scar. A foul wind tears through the gorge, and sudden lightning under a gray sky makes metal arms dangerous to carry.\n\nTotemic effigies hang from dead branches beside the main road, warning travelers to keep moving. No fertile soil or mineable veins offer reason to stay. No town or flight master can give aid. Karazhan dominates Deadwind Pass, built above a powerful meeting of ley lines. The tower was Guardian Medivh's stronghold, where he plotted to open the Dark Portal and bring ruin to Stormwind. During the First War, Lord Anduin Lothar and the young Khadgar led an expedition into the tower after Medivh's madness and possession came to light. They killed him there.\n\nHis death released fel taint across the pass and Duskwood. Karazhan remains an ominous ruin, and its unstable magic still leaks into the land. South of the main road, Deadwind ogres hold the territory around the Vice. Clad in foul rags and armed with jagged iron, they ambush anyone who ventures near the southern road. Reports say they serve a hidden master nearby.\n\nFarther south, Morgan's Plot holds the skeletal remains of a hamlet that once served the tower. Ruins above ground and twisting cellars echo with wailing phantoms and restless shades, the dead left by Karazhan's unleashed sorcery.",
+  fullHash = "b6968c",
+  text = "Deadwind Pass. A foul wind sweeps Deadwind Pass, where the road runs between Duskwood and the Swamp of Sorrows. Karazhan rises at the heart of the pass, its ruined tower still tainted by Medivh's death. Ogres and ghosts haunt the canyon, and no town offers shelter. Deadwind Pass is a lonely road that few travelers walk by choice. Its ravines cut through pale stone and petrified wood. Once counted as part of the Redridge Mountains, the pass is now a hollow scar. A foul wind tears through the gorge, and sudden lightning under a gray sky makes metal arms dangerous to carry.\n\nTotemic effigies hang from dead branches beside the main road, warning travelers to keep moving. No fertile soil or mineable veins offer reason to stay. No town or flight master can give aid. Karazhan dominates Deadwind Pass, built above a powerful meeting of ley lines. The tower was Guardian Medivh's stronghold, where he plotted to open the Dark Portal and bring ruin to Stormwind. During the First War, Lord Anduin Lothar and the young Khadgar led an expedition into the tower after Medivh's madness and possession came to light. They killed him there.\n\nHis death released fel taint across the pass and Duskwood. Karazhan remains an ominous ruin, and its unstable magic still leaks into the land. South of the main road, Deadwind ogres hold the territory around the Vice. Clad in foul rags and armed with jagged iron, they ambush anyone who ventures near the southern road. Reports say they serve a hidden master nearby.\n\nFarther south, Morgan's Plot holds the skeletal remains of a hamlet that once served the tower. Ruins above ground and twisting cellars echo with wailing phantoms and restless shades, the dead left by Karazhan's unleashed sorcery.",
   ["1"] = {
-    {file = "Audio/Transport/full_zone_deadwind-1145fade1c65fbd8a6ba/1-0000.mp3", duration = 121.835102, start = 0},
+    {file = "Audio/Transport/full_zone_deadwind-37cd1b00546254de3bcc/1-0000.mp3", duration = 122.88, start = 0},
   },
 }
 P.transport["zone:desolace"] = {
@@ -1262,7 +1262,7 @@ P.transport["zone:elwynn"] = {
   fullHash = "c188aa",
   text = "Elwynn Forest. Elwynn Forest is good green country, and Stormwind lives off its timber and gold, its fish and grain. It ought to be a peaceful place. But vermin, stray beasts and brigands roam the woods. So Northshire Abbey sends its recruits out to deal with them. The forest runs south from Stormwind's gates, all the way down to the Nazferiti River. It rains a good deal here, and the fields are the richer for it. Behind the fields grow thick hardwoods, and their timber goes to the capital. Carts roll up from Goldshire and the Eastvale Logging Camp, loaded with grain and livestock, lumber and raw copper. Elwynn breeds horses too, and knights and travelers all over the kingdom are glad to own a sturdy Evendale horse. But these are uneasy days. The Stormwind Army is busy far away, so the marshals and deputies must make do with recruits who have never been tested. Kobolds have overrun the Fargodeep and Jasperlode mines. Riverpaw gnolls prowl the southwestern borders, and murlocs have taken the shores of Stone Cairn Lake and Crystal Lake.\n\nEven the wolves are newcomers. They fled the corruption across the river in Duskwood, and came over into Elwynn.",
   ["1"] = {
-    {file = "Audio/Transport/full_zone_elwynn-d3d2687613dc7e91db3a/1-0000.mp3", duration = 75.8334694, start = 0},
+    {file = "Audio/Transport/full_zone_elwynn-9b9d5de9e9307fba5682/1-0000.mp3", duration = 85.0285714, start = 0},
   },
 }
 P.transport["zone:felwood"] = {
@@ -1275,10 +1275,10 @@ P.transport["zone:felwood"] = {
 }
 P.transport["zone:feralas"] = {
   hash = "f6fa49",
-  fullHash = "2250de",
-  text = "Feralas. In Feralas, rainforest endures between Desolace, Thousand Needles, and the Veiled Sea. Mountain walls shelter an ancient wilderness of overgrown Kaldorei ruins and primordial beasts. Highborne remnants, Gordunni ogres, and rival Alliance and Horde outposts contend for its reaches. You enter a rainforest still green while Desolace and Thousand Needles lie dry nearby. Mountain ranges keep the wastes at bay, sheltering ancient growth beneath warm, misty air and towering waterfalls. Much of Kalimdor looked this way before the Great Sundering. Over the ages, jungle growth swallowed the monuments of the Kaldorei who once ruled here, hiding forgotten temples and pavilions beneath moss and ferns. At Feralas's heart, Eldre'Thalas lies in ruins, now called Dire Maul. The Kaldorei built the city at their empire's height, but the Gordunni ogres have defiled its vast stone courtyards. The clan spreads through the valley, pillaging sacred sites, fouling pristine groves, and driving wildlife to defend its territory. Whispers speak of Highborne remnants and powers trapped for ten thousand years in Dire Maul's sealed chambers. Alliance and Horde expeditions have pushed into the jungle, where every crossing brings danger. At Feathermoon Stronghold on Sardor Isle, General Shandris Feathermoon leads Sentinels against the ogres and advancing naga. Farther east, Camp Mojache anchors the Horde against aggressive Woodpaw gnolls, hostile Grimtotem tauren, and relentless ogres. Neither faction controls Feralas's wild interior.",
+  fullHash = "85dfa5",
+  text = "Feralas. In Feralas, rainforest endures between Desolace, Thousand Needles, and the Veiled Sea. Mountain walls shelter an ancient wilderness of overgrown Kaldorei ruins and primordial beasts. Highborne remnants, Gordunni ogres, and rival Alliance and Horde outposts contend for its reaches. Dry wastes lie close by in Desolace and Thousand Needles, yet here you find green rainforest. Mountain ranges keep the wastes at bay, sheltering ancient growth beneath warm, misty air and towering waterfalls. Much of Kalimdor looked this way before the Great Sundering. Over the ages, jungle growth swallowed the monuments of the Kaldorei who once ruled here, hiding forgotten temples and pavilions beneath moss and ferns. At Feralas's heart, Eldre'Thalas lies in ruins, now called Dire Maul. The Kaldorei built the city at their empire's height, but the Gordunni ogres have defiled its vast stone courtyards. The clan spreads through the valley, pillaging sacred sites, fouling pristine groves, and driving wildlife to defend its territory. Whispers speak of Highborne remnants and powers trapped for ten thousand years in Dire Maul's sealed chambers. Alliance and Horde expeditions have pushed into the jungle, where every crossing brings danger. At Feathermoon Stronghold on Sardor Isle, General Shandris Feathermoon leads Sentinels against the ogres and advancing naga. Farther east, Camp Mojache anchors the Horde against aggressive Woodpaw gnolls, hostile Grimtotem tauren, and relentless ogres. Neither faction controls Feralas's wild interior.",
   ["1"] = {
-    {file = "Audio/Transport/full_zone_feralas-de670f579ea68a890ab9/1-0000.mp3", duration = 96.4440816, start = 0},
+    {file = "Audio/Transport/full_zone_feralas-60d9fe0c4190cc887dd9/1-0000.mp3", duration = 108.173061, start = 0},
   },
 }
 P.transport["zone:gnomeregan"] = {
@@ -1382,7 +1382,7 @@ P.transport["zone:riverglades"] = {
   fullHash = "c6b144",
   text = "Riverglades. In Riverglades, human loyalists and Horde outposts still contest a valley east of the Badlands and Burning Steppes. Stormwind once claimed the region, but the Old Horde overran it in the First War. The Redridge Mountains lie southwest, the Swamp of Sorrows south, and Tanaris across the sea. Before the First War, Riverglades belonged to the Kingdom of Stormwind. Then the Old Horde swept through. Orcs sacked Sunnyglade but spared its mage tower to study human sorcery. They enslaved the townsfolk who survived. Stormwind soldiers tried to free the captives and rebuild, but the kingdom judged the valley lost and sent its strength to defend the core homelands. For years, the crown gave Riverglades little formal support. Stormwind's leaders left Riverglades behind, yet its human defenders never fully surrendered their homeland. Knight Commander Demar Brant leads the remaining loyalists of the legendary brotherhood of the horse. They hold farholde keep against the wilderness and hostile invaders. Nearby, the modern Horde keeps a strong presence at outposts such as rog'mar and bolder'ok. The old struggle over the glades continues. Riverglades follows the coast of the Forbidding Sea, among mountains and winding waterways. You can cross west through Blackrock Pass to the Burning Steppes, or travel southwest through Redridge Pass to the Redridge Mountains. South lies the Swamp of Sorrows. To the northwest, trails pass Twilight's Shroud into the Badlands. At powderfuse port, you can take a boat across the sea to steamwheedle port in Tanaris.",
   ["1"] = {
-    {file = "Audio/Transport/full_zone_riverglades-a41e33965bb73fc49781/1-0000.mp3", duration = 113.240816, start = 0},
+    {file = "Audio/Transport/full_zone_riverglades-4a61a8b1f2ca4a534740/1-0000.mp3", duration = 114.390204, start = 0},
   },
 }
 P.transport["zone:ruinsoflordaeron"] = {
@@ -1483,10 +1483,10 @@ P.transport["zone:swampofsorrows"] = {
 }
 P.transport["zone:tanaris"] = {
   hash = "f09fd8",
-  fullHash = "9bf3c2",
-  text = "Tanaris. In Tanaris, goblins trade beneath a fierce sun as dangers stir in the sands. Gadgetzan welcomes both the Alliance and the Horde, while Sandfury trolls, silithid, and ancient powers hold the dunes beyond. Tanaris lies beneath a fierce sun, and sand covers much of the land. Within Zul'Farrak's walls, the Sandfury trolls guard their isolated home. Hyenas, basilisks, and scorpids roam the desert floor. Tunnels wind beneath the hot earth. Close to the goblins' island homeland of Kezan, Tanaris has become a trading ground for the Steamwheedle Cartel. From walled Gadgetzan to the docks of steamwheedle port, the goblins welcome coin from the Alliance and the Horde alike. Bruisers keep the peace, yet Southsea Freebooters still harass ships and dig sites along the coast. Tanaris holds powers older than mortal empires. In the east, the Caverns of Time belong to Nozdormu and the bronze dragonflight. Their drakes sometimes ride the desert thermals.\n\nFarther south, massive stone gates mark the titan complex of Uldum. Silithid swarms burrow outward from nests such as the Gaping Chasm and the Noxious Lair.",
+  fullHash = "c60fcb",
+  text = "Tanaris. In Tanaris, goblins trade beneath a fierce sun as dangers stir in the sands. Gadgetzan welcomes both the Alliance and the Horde, while Sandfury trolls, silithid, and ancient powers hold the dunes beyond. Beyond Gadgetzan, sand covers much of Tanaris under the fierce sun. Within Zul'Farrak's walls, the Sandfury trolls guard their isolated home. Hyenas, basilisks, and scorpids roam the desert floor. Tunnels wind beneath the hot earth. Close to the goblins' island homeland of Kezan, Tanaris has become a trading ground for the Steamwheedle Cartel. From walled Gadgetzan to the docks of steamwheedle port, the goblins welcome coin from the Alliance and the Horde alike. Bruisers keep the peace, yet Southsea Freebooters still harass ships and dig sites along the coast. Tanaris holds powers older than mortal empires. In the east, the Caverns of Time belong to Nozdormu and the bronze dragonflight. Their drakes sometimes ride the desert thermals.\n\nFarther south, massive stone gates mark the titan complex of Uldum. Silithid swarms burrow outward from nests such as the Gaping Chasm and the Noxious Lair.",
   ["1"] = {
-    {file = "Audio/Transport/full_zone_tanaris-47146424533965f90ccc/1-0000.mp3", duration = 72.4636735, start = 0},
+    {file = "Audio/Transport/full_zone_tanaris-fbb53f4720df267125b3/1-0000.mp3", duration = 81.6326531, start = 0},
   },
 }
 P.transport["zone:teldrassil"] = {

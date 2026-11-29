@@ -1,0 +1,78 @@
+{
+ "key": "quest:96255",
+ "type": "quest",
+ "name": "Amalgamated Marrow",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96255
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Felflick asks you to face an Awakened Fel Ash Slime stirring in a pile of bones. The strange encounter may hold a clue about the warlock bones mixed into it.",
+ "sections": [
+  {
+   "title": "The Bone Pile",
+   "body": "Green ooze seeps from beneath freshly added bones, and something stirs in the pile. Felflick sends you after an Awakened Fel Ash Slime, though the cause of its strange movement is not yet clear.",
+   "spoiler": 0
+  },
+  {
+   "title": "Felflick\u2019s Finding",
+   "body": "After you recount the encounter, Felflick wonders whether the slime gained awareness from the bones of warlocks it had consumed. He suspects their minds may have joined within it, and keeps the thought for later.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is moving in the bone pile?",
+   "aliases": [
+    "bone pile slime",
+    "what's wriggling"
+   ],
+   "answer": "An Awakened Fel Ash Slime stirs among the bones as green ooze seeps from the pile."
+  },
+  {
+   "q": "Who sends me after the slime?",
+   "aliases": [
+    "who is felflick",
+    "felflick slime"
+   ],
+   "answer": "Felflick asks you to face the Awakened Fel Ash Slime."
+  },
+  {
+   "q": "Why is the slime aware?",
+   "aliases": [
+    "slime awareness",
+    "why slime smart"
+   ],
+   "answer": "Felflick suspects that warlock bones added to the pile may have given the slime awareness."
+  },
+  {
+   "q": "What does Felflick think happened to the warlocks?",
+   "aliases": [
+    "warlock minds slime",
+    "what happened to the warlocks"
+   ],
+   "answer": "Felflick wonders whether the minds of the warlocks whose bones were added to the pile fused together within the slime."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amalgamated marrow",
+  "awakened fel ash slime",
+  "bone pile",
+  "felflick",
+  "green ooze",
+  "warlock bones"
+ ],
+ "related": [
+  "quest:97583",
+  "topic:warlock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Amalgamated Marrow"
+ ]
+}
