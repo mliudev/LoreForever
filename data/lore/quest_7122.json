@@ -1,0 +1,65 @@
+{
+ "key": "quest:7122",
+ "type": "quest",
+ "name": "Capture a Mine",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7122
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Durgen Stormpike asks you to capture a mine beyond Stormpike control in the Alterac Mountains. The mine\u2019s capture matters to the Stormpike.",
+ "sections": [
+  {
+   "title": "A Mine for Stormpike",
+   "body": "Sergeant Durgen Stormpike in the Alterac Mountains seeks your help with a mine the Stormpike do not control. You are asked to capture it, then return to the sergeant.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Sergeant Durgen Stormpike want?",
+   "aliases": [
+    "durgen stormpike mine",
+    "capture a mine",
+    "stormpike mine task"
+   ],
+   "answer": "Sergeant Durgen Stormpike asks you to capture a mine outside Stormpike control and return to him in the Alterac Mountains."
+  },
+  {
+   "q": "Where is Sergeant Durgen Stormpike?",
+   "aliases": [
+    "where's durgen",
+    "durgen location"
+   ],
+   "answer": "Sergeant Durgen Stormpike is in the Alterac Mountains."
+  },
+  {
+   "q": "Why capture a mine?",
+   "aliases": [
+    "why mine",
+    "mine capture reason"
+   ],
+   "answer": "The mine is not under Stormpike control, and Sergeant Durgen Stormpike asks you to capture it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac mountains",
+  "capture a mine",
+  "mine",
+  "sergeant durgen stormpike",
+  "stormpike"
+ ],
+ "related": [
+  "zone:alterac",
+  "quest:7124"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Capture a Mine"
+ ]
+}

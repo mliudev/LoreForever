@@ -29,9 +29,9 @@
     "npc:alanndarian-nightsong": {
       "1": [
         {
-          "duration": 49.55428571428572,
-          "file": "Audio/Transport/full_npc_alanndarian-nightsong-fd1ed9d2700dd9c812ef/1-0000.mp3",
-          "sha256": "f2953612d1dda7522dcdaab76078cb5a8f41591ee43530af7eccfbadb34bf9e5",
+          "duration": 50.02448979591837,
+          "file": "Audio/Transport/full_npc_alanndarian-nightsong-76cd2da1f269ee27ba45/1-0000.mp3",
+          "sha256": "ea5f63a6956322a8004192ead0bc1565567f93dd364fba2a27870a46d76ed874",
           "start": 0
         }
       ],
@@ -42,15 +42,15 @@
           "1"
         ]
       },
-      "fullHash": "e2aded",
-      "generation": "b2cc3a8d8b99b15a55be",
+      "fullHash": "ec0168",
+      "generation": "c6f1ea962b88fdd0f277",
       "hash": "e1fb77",
       "source": {
-        "duration": 49.580408,
+        "duration": 50.050612,
         "file": null,
-        "sha256": "fd1ed9d2700dd9c812ef9368d651caace468c8e5933ea018f4bbc356f147745d"
+        "sha256": "76cd2da1f269ee27ba4509d5b369abb644bead24566649ade7cbdaa13b69ea05"
       },
-      "text": "Alanndarian Nightsong. In Auberdine, Alanndarian Nightsong tends to Darkshore's sickened wildlife. She works with travelers to ease the afflictions spreading through the region, especially among its deer. From the coastal settlement of Auberdine, Alanndarian Nightsong watches over Darkshore's wildlife. Taints in the soil and water have left creatures of the ancient woods sick and strangely aggressive. She seeks ways to ease their suffering and restore their strength. Alanndarian Nightsong searches for what is making Darkshore's animals ill. She gathers plants and studies the region's water sources, then prepares salves and healing draughts. Travelers help her apply these cures to ailing creatures, hoping to stop the corruption from overtaking the wildlife."
+      "text": "Alanndarian Nightsong. In Auberdine, Alanndarian Nightsong tends to Darkshore's sickened wildlife. She works with travelers to ease the afflictions spreading through the region, especially among its deer. Something is wrong in the wilds of Darkshore, and Alanndarian Nightsong has taken note. Taints in the soil and water have left creatures of the ancient woods sick and strangely aggressive. She seeks ways to ease their suffering and restore their strength. Alanndarian Nightsong searches for what is making Darkshore's animals ill. She gathers plants and studies the region's water sources, then prepares salves and healing draughts. Travelers help her apply these cures to ailing creatures, hoping to stop the corruption from overtaking the wildlife."
     },
     "npc:althea-ebonlocke": {
       "1": [
@@ -159,9 +159,9 @@
     "npc:balthule-shadowstrike": {
       "1": [
         {
-          "duration": 37.87755102040816,
-          "file": "Audio/Transport/full_npc_balthule-shadowstrike-2816f22581e11ff77cf6/1-0000.mp3",
-          "sha256": "fdbd478691af1cb51d1d347285966612bae6720e9635c62c2c164018688d5c0c",
+          "duration": 40.202448979591836,
+          "file": "Audio/Transport/full_npc_balthule-shadowstrike-138fa9067d6ff523a17f/1-0000.mp3",
+          "sha256": "e3bdca4961bb1b50a3aa86272af157724d127fc953dd267698553737f4d2cfa7",
           "start": 0
         }
       ],
@@ -172,15 +172,15 @@
           "1"
         ]
       },
-      "fullHash": "0d5383",
-      "generation": "ca1ab8078304a5a98655",
-      "hash": "0d5383",
+      "fullHash": "f79bf5",
+      "generation": "35b6f63fd082d741a528",
+      "hash": "f79bf5",
       "source": {
-        "duration": 37.903673,
+        "duration": 40.228571,
         "file": null,
-        "sha256": "2816f22581e11ff77cf66690c40236baa3a095bf56fc37363f3805192bca8041"
+        "sha256": "138fa9067d6ff523a17f2bacd34d155b1a30aaf937f6091bb4380c706e1647e7"
       },
-      "text": "Balthule Shadowstrike. Near the Tower of Althalaxx, Balthule Shadowstrike keeps watch over northern Darkshore. He scouts for Delgren the Purifier, watching the dark practitioners in ancient elven ruins. West of the Tower of Althalaxx, Balthule Shadowstrike keeps watch alone. Restless spirits haunt northern Darkshore, and shadowed ruins fill its coast. Yet the tower poses a special danger. Under Delgren the Purifier’s direction, Balthule watches the dark casters who have entered the ancient Highborne ruins."
+      "text": "Balthule Shadowstrike. Near the Tower of Althalaxx, Balthule Shadowstrike keeps watch over northern Darkshore. He scouts for Delgren the Purifier, watching the dark practitioners in ancient elven ruins. Balthule Shadowstrike has no company at his post west of the Tower of Althalaxx. Restless spirits haunt northern Darkshore, and shadowed ruins fill its coast. Yet the tower poses a special danger. Under Delgren the Purifier’s direction, Balthule watches the dark casters who have entered the ancient Highborne ruins."
     },
     "npc:baros-alexston": {
       "1": [
@@ -627,9 +627,9 @@
     "npc:duthorian-rall": {
       "1": [
         {
-          "duration": 89.60000000000001,
-          "file": "Audio/Transport/full_npc_duthorian-rall-441bd031e88ff914e9af/1-0000.mp3",
-          "sha256": "1349d7d2b33d05b9cdc0e666e679106bc8e0ca0572dc3eb4421a0df0090f1186",
+          "duration": 91.40244897959184,
+          "file": "Audio/Transport/full_npc_duthorian-rall-01b48107b18b7683c8dc/1-0000.mp3",
+          "sha256": "8a455fe27df70b0677ed5d99462f5a05aae263c23ab876b747199393acd20cd4",
           "start": 0
         }
       ],
@@ -640,15 +640,15 @@
           "1"
         ]
       },
-      "fullHash": "d083e8",
-      "generation": "9c1f8bda0264a282d752",
+      "fullHash": "0cf8d2",
+      "generation": "1f30189948c3dba009bb",
       "hash": "3eadf2",
       "source": {
-        "duration": 89.626122,
+        "duration": 91.428571,
         "file": null,
-        "sha256": "441bd031e88ff914e9afd1c8a88431b1ce03bb20ec3dfc2b9c109ed7c4e4bdaf"
+        "sha256": "01b48107b18b7683c8dc06aef72bd950b4f8d49e6d2130153c97fc4cb433a5d6"
       },
-      "text": "Duthorian Rall. In Stormwind's Cathedral of Light, Duthorian Rall guides new holy warriors through their trials. A respected human knight of the Silver Hand, he is one of the Alliance's most influential paladins. He oversees their training and spiritual tests, teaching charity, valor, and devotion as they prepare to defend Azeroth from the Scourge and threats within the kingdom. In the Cathedral of Light, Duthorian Rall upholds the traditions of the Knights of the Silver Hand. The kingdom is unsettled by strife within its borders, and King Varian Wrynn is missing. Duthorian bears the duty of teaching discipline to new initiates. Respected paladins in the field send promising recruits to him: Brother Wilhelm in Goldshire and Brandur Ironhammer in Ironforge. There, the recruits begin their sacred trials. Duthorian teaches that martial power without a moral foundation is hollow. In the Tome of Divinity trials, he tests an initiate's empathy through acts of mercy and selfless service across Stormwind. Only then does he entrust candidates with deeper mysteries.\n\nNear Heroes' Vigil, he tests them with the Symbol of Life. Then he sends them to aid wounded allies and learn to channel the Light's power, restoring fallen comrades from death."
+      "text": "Duthorian Rall. In Stormwind's Cathedral of Light, Duthorian Rall guides new holy warriors through their trials. A respected human knight of the Silver Hand, he is one of the Alliance's most influential paladins. He oversees their training and spiritual tests, teaching charity, valor, and devotion as they prepare to defend Azeroth from the Scourge and threats within the kingdom. In Duthorian Rall, Stormwind has a keeper of the old traditions of the Knights of the Silver Hand. The kingdom is unsettled by strife within its borders, and King Varian Wrynn is missing. Duthorian bears the duty of teaching discipline to new initiates. Respected paladins in the field send promising recruits to him: Brother Wilhelm in Goldshire and Brandur Ironhammer in Ironforge. There, the recruits begin their sacred trials. Duthorian teaches that martial power without a moral foundation is hollow. In the Tome of Divinity trials, he tests an initiate's empathy through acts of mercy and selfless service across Stormwind. Only then does he entrust candidates with deeper mysteries.\n\nNear Heroes' Vigil, he tests them with the Symbol of Life. Then he sends them to aid wounded allies and learn to channel the Light's power, restoring fallen comrades from death."
     },
     "npc:elling-trias": {
       "1": [
@@ -757,9 +757,9 @@
     "npc:foreman-oslow": {
       "1": [
         {
-          "duration": 65.5934693877551,
-          "file": "Audio/Transport/full_npc_foreman-oslow-16b557b842364db26782/1-0000.mp3",
-          "sha256": "0382391fb22e6f93824462751fd1fc73041ae9ef944d28b3814be5b80c381cba",
+          "duration": 67.65714285714286,
+          "file": "Audio/Transport/full_npc_foreman-oslow-3a5c3e3898eab925e59c/1-0000.mp3",
+          "sha256": "df5127eb034c773c40740d7bc6cf4571de35ae7b43df8958efd1748e21c9fdca",
           "start": 0
         }
       ],
@@ -771,12 +771,12 @@
         ]
       },
       "fullHash": "68904f",
-      "generation": "6943478a7c47c78b263b",
+      "generation": "f6357c5f0505008a1d59",
       "hash": "82e2b8",
       "source": {
-        "duration": 65.619592,
+        "duration": 67.683265,
         "file": null,
-        "sha256": "16b557b842364db267822c3aca1837ac06d8193edeb6ce511b0f434a6aa32c53"
+        "sha256": "3a5c3e3898eab925e59c8dcfdd8fd9719749a8f936dac0de9a6ab2a8b67e1872"
       },
       "text": "Foreman Oslow. At Lakeshire, Foreman Oslow works to rebuild the Everstill Bridge, shattered by Blackrock orcs. Lost tools and stolen supplies have halted the repairs, leaving the town's trade route broken. Foreman Oslow works beside the broken Everstill Bridge, trying to reconnect Lakeshire. The span crosses Lake Everstill, joining western roads toward Elwynn to the eastern shore. Blackrock orcs descended from Stonewatch's crags and struck the crossing to cripple Lakeshire's trade and military movement. Now the town is split and exposed. Foreman Oslow has lost the tools and materials needed for repairs. Replacement tools came overland from Goldshire, then went aboard a lake ferry. Blackrock orc catapults struck the vessel, sending Oslow's heavy iron toolbox to Lake Everstill's muddy bed.\n\nGnolls in Redridge also seized a caravan carrying new materials from Stormwind. They took the iron pikes and rivets needed to raise the bridge's arches."
     },
@@ -1043,9 +1043,9 @@
     "npc:high-executor-darthalia": {
       "1": [
         {
-          "duration": 53.99510204081633,
-          "file": "Audio/Transport/full_npc_high-executor-darthalia-75b4e4e89e6acc45fe4c/1-0000.mp3",
-          "sha256": "899a12840d68a4c1c55255704c7f4cc09791de0375a870cc4b6950fb45d0329d",
+          "duration": 55.928163265306125,
+          "file": "Audio/Transport/full_npc_high-executor-darthalia-97c6a300e5729d75b741/1-0000.mp3",
+          "sha256": "8a5080937f112246a4d0621e613440581eb8ade0b850ebaf1aac7089d69431e7",
           "start": 0
         }
       ],
@@ -1056,15 +1056,15 @@
           "1"
         ]
       },
-      "fullHash": "356b19",
-      "generation": "177a3d0c2e4d382724a3",
+      "fullHash": "abfdd9",
+      "generation": "97fde2abca7e939f04f2",
       "hash": "bbc7c6",
       "source": {
-        "duration": 53.995102,
+        "duration": 55.954286,
         "file": null,
-        "sha256": "75b4e4e89e6acc45fe4ca96c79836798616195a29b301db990202d7605036a67"
+        "sha256": "97c6a300e5729d75b741c7043b7f430e93a14e5cacd6c26ca79fb908eea6b185"
       },
-      "text": "High Executor Darthalia. At Tarren Mill, High Executor Darthalia directs the Forsaken war in Hillsbrad. Under Lady Sylvanas Windrunner and Varimathras, she targets Southshore and the Syndicate. From Tarren Mill, High Executor Darthalia commands Forsaken forces. She works to contain the human forces in Southshore and hunt Syndicate brigands across the Hillsbrad Foothills. Every Forsaken offensive in southern Hillsbrad passes through her command. High Executor Darthalia follows orders from Lady Sylvanas Windrunner and Varimathras, the Undercity's leaders. She directs the war across Hillsbrad through scouting and strikes against human leaders. Bounties target outlaws who threaten Forsaken control of northern Lordaeron."
+      "text": "High Executor Darthalia. At Tarren Mill, High Executor Darthalia directs the Forsaken war in Hillsbrad. Under Lady Sylvanas Windrunner and Varimathras, she targets Southshore and the Syndicate. Two foes press the Forsaken of Tarren Mill, and Darthalia answers both. She works to contain the human forces in Southshore and hunt Syndicate brigands across the Hillsbrad Foothills. Every Forsaken offensive in southern Hillsbrad passes through her command. High Executor Darthalia follows orders from Lady Sylvanas Windrunner and Varimathras, the Undercity's leaders. She directs the war across Hillsbrad through scouting and strikes against human leaders. Bounties target outlaws who threaten Forsaken control of northern Lordaeron."
     },
     "npc:high-priestess-laurena": {
       "1": [
@@ -1095,9 +1095,9 @@
     "npc:illiyana": {
       "1": [
         {
-          "duration": 64.36571428571429,
-          "file": "Audio/Transport/full_npc_illiyana-a5b4e9b8a3de292a44cc/1-0000.mp3",
-          "sha256": "572c7b8e1ebaeadbf2d098c20f6400279e232e383e6c18eab4235e3471bb0352",
+          "duration": 59.794285714285714,
+          "file": "Audio/Transport/full_npc_illiyana-f362efb5c846258349b6/1-0000.mp3",
+          "sha256": "a9478442f9b620368eca4dbe1fde85db9ea863cb3b67432d2e538d86a458ae67",
           "start": 0
         }
       ],
@@ -1108,15 +1108,15 @@
           "1"
         ]
       },
-      "fullHash": "6f1dd7",
-      "generation": "bfea65fe729ad924a09c",
+      "fullHash": "44a553",
+      "generation": "6daebd575a660e14eef5",
       "hash": "fbcce9",
       "source": {
-        "duration": 64.391837,
+        "duration": 59.820408,
         "file": null,
-        "sha256": "a5b4e9b8a3de292a44cc2ac2b04913384bfe4e9693393d64af1cda50405b691e"
+        "sha256": "f362efb5c846258349b6024e44491a7cf724240ac15451d58e8fc927436f2e7f"
       },
-      "text": "Illiyana. Near the Shrine of Aessina, Illiyana patrols the woods of southwestern Ashenvale. This ancient dryad guards the woodland against corruption and calls on Alliance champions to drive back the satyrs. Illiyana, one of Cenarius's daughters, patrols the woods of southwestern Ashenvale. Dryads live in peace, yet defend wild lands fiercely. As corruption spreads through the woodland, she guards sacred relics and groves. She keeps watch over nature's primal sanctity. Satyrs threaten the glades and Illiyana's dryad sisters. Twisted by demonic corruption, these creatures seek to taint the woods. Illiyana calls on travelers to slay them and recover lost relics, including the Branch of Cenarius. So the woodland may remain free of demonic taint."
+      "text": "Illiyana. Near the Shrine of Aessina, Illiyana patrols the woods of southwestern Ashenvale. This ancient dryad guards the woodland against corruption and calls on Alliance champions to drive back the satyrs. Illiyana is one of Cenarius's daughters, a dryad of the southwestern Ashenvale woods. Dryads live in peace, yet defend wild lands fiercely. As corruption spreads through the woodland, she guards sacred relics and groves. She keeps watch over nature's primal sanctity. Satyrs threaten the glades and Illiyana's dryad sisters. Twisted by demonic corruption, these creatures seek to taint the woods. Illiyana calls on travelers to slay them and recover lost relics, including the Branch of Cenarius. So the woodland may remain free of demonic taint."
     },
     "npc:iverron": {
       "1": [
@@ -1173,9 +1173,9 @@
     "npc:je-neu-sancrea": {
       "1": [
         {
-          "duration": 45.374693877551024,
-          "file": "Audio/Transport/full_npc_je-neu-sancrea-ca444f85cdf0e3805e1d/1-0000.mp3",
-          "sha256": "52374fdfd43d2df64c81abfb20ebf04f11790c42a1bd4db417c1b79211c61f9a",
+          "duration": 46.57632653061225,
+          "file": "Audio/Transport/full_npc_je-neu-sancrea-9659f408b2c14a5f37a2/1-0000.mp3",
+          "sha256": "34f4135843552e413cec97d4d2fdd51db5503865d74e54f75468ed72d83366c5",
           "start": 0
         }
       ],
@@ -1186,15 +1186,15 @@
           "1"
         ]
       },
-      "fullHash": "000978",
-      "generation": "378414aa07820479d7ec",
-      "hash": "000978",
+      "fullHash": "9ce985",
+      "generation": "1b2627733d6785702d52",
+      "hash": "9ce985",
       "source": {
-        "duration": 45.400816,
+        "duration": 46.602449,
         "file": null,
-        "sha256": "ca444f85cdf0e3805e1d1140c92bac913ab6815b1b29720b5e61effc5ff0f41e"
+        "sha256": "9659f408b2c14a5f37a21853109c27d824259d6c13f63405e3ed62c3a3fcc5b3"
       },
-      "text": "Je'neu Sancrea. At Zoram'gar Outpost, Je'neu Sancrea watches the Ashenvale coast for signs of dark unrest. This Darkspear shaman sends Horde adventurers to seek corruption beneath the waves at Blackfathom Deeps. From Zoram'gar Outpost, Je'neu Sancrea keeps watch over the dangerous Zoram Strand. The Earthen Ring works to keep Kalimdor's elements in harmony, while he watches this coast. Dark tremors and unnatural tides stir near the ruined temple of Blackfathom Deeps. His shamanic duties bind him to the Earthen Ring, yet his Darkspear ties and loyalty to Thrall's Horde lead him to work only with Horde champions."
+      "text": "Je'neu Sancrea. At Zoram'gar Outpost, Je'neu Sancrea watches the Ashenvale coast for signs of dark unrest. This Darkspear shaman sends Horde adventurers to seek corruption beneath the waves at Blackfathom Deeps. Je'neu Sancrea has taken his post on the dangerous Zoram Strand. The Earthen Ring works to keep Kalimdor's elements in harmony, while he watches this coast. Dark tremors and unnatural tides stir near the ruined temple of Blackfathom Deeps. His shamanic duties bind him to the Earthen Ring, yet his Darkspear ties and loyalty to Thrall's Horde lead him to work only with Horde champions."
     },
     "npc:jern-hornhelm": {
       "1": [
@@ -1329,9 +1329,9 @@
     "npc:laurna-morninglight": {
       "1": [
         {
-          "duration": 56.13714285714286,
-          "file": "Audio/Transport/full_npc_laurna-morninglight-e833196cba46b41ac5d4/1-0000.mp3",
-          "sha256": "b01ce6b179c5ff1d22078921d118a48c067fd4d7d5f13962ebbc324530cc28e7",
+          "duration": 58.096326530612245,
+          "file": "Audio/Transport/full_npc_laurna-morninglight-de1d1c85d8c17e5f9f1c/1-0000.mp3",
+          "sha256": "cd1c057e94dfce06831d8344d90e3976a4a61b82993ed82aca45809fc100f239",
           "start": 0
         }
       ],
@@ -1342,15 +1342,15 @@
           "1"
         ]
       },
-      "fullHash": "1ff054",
-      "generation": "12da044e137bbaa91119",
+      "fullHash": "897a77",
+      "generation": "3aeb3747e91990486818",
       "hash": "10684d",
       "source": {
-        "duration": 56.163265,
+        "duration": 58.122449,
         "file": null,
-        "sha256": "e833196cba46b41ac5d40b19356eb9e264945c3e763edbe3d128597e7543492d"
+        "sha256": "de1d1c85d8c17e5f9f1cc20cfeff63621b9975b939469683e17517d3dbb264fa"
       },
-      "text": "Laurna Morninglight. In Dolanaar, Laurna Morninglight guides young priests as threats gather in Teldrassil. Devoted to the Sisterhood of Elune, she teaches acolytes from Shadowglen healing and the rites of Elune. In Dolanaar, Laurna Morninglight guides young priests from Shadowglen. As the new initiates travel farther into Teldrassil, she helps them deepen their bond with Elune. Her lessons join healing with defensive rites, skills needed as the wild grows more hostile. Among the kaldorei, priests follow Elune rather than the Holy Light revered by humans and dwarves. Laurna sends her students for sacred robes and to heal a wounded Sentinel. Through these rites, acolytes learn that the Mother Moon grants power to preserve and mend the kaldorei people."
+      "text": "Laurna Morninglight. In Dolanaar, Laurna Morninglight guides young priests as threats gather in Teldrassil. Devoted to the Sisterhood of Elune, she teaches acolytes from Shadowglen healing and the rites of Elune. Young priests from Shadowglen come to Laurna Morninglight to carry their training further. As the new initiates travel farther into Teldrassil, she helps them deepen their bond with Elune. Her lessons join healing with defensive rites, skills needed as the wild grows more hostile. Among the kaldorei, priests follow Elune rather than the Holy Light revered by humans and dwarves. Laurna sends her students for sacred robes and to heal a wounded Sentinel. Through these rites, acolytes learn that the Mother Moon grants power to preserve and mend the kaldorei people."
     },
     "npc:lieutenant-farren-orinelle": {
       "1": [
@@ -1563,9 +1563,9 @@
     "npc:marshal-dughan": {
       "1": [
         {
-          "duration": 59.1934693877551,
-          "file": "Audio/Transport/full_npc_marshal-dughan-73bea1c93ab1289d5d32/1-0000.mp3",
-          "sha256": "f25ffb56bbf5ea4b555189b99caba12210954da29c30a8333251697d5a93491f",
+          "duration": 69.04163265306123,
+          "file": "Audio/Transport/full_npc_marshal-dughan-6036ae7a8e7eba931a70/1-0000.mp3",
+          "sha256": "84b53b8986d9fda0de3f5c7ede7b7728f267fca78ae7e2ec81e035b3b70e1fc0",
           "start": 0
         }
       ],
@@ -1577,12 +1577,12 @@
         ]
       },
       "fullHash": "4bcf42",
-      "generation": "3abf8399a87aa1ddfc92",
+      "generation": "79d6501265de8d59e19a",
       "hash": "4f65b1",
       "source": {
-        "duration": 59.219592,
+        "duration": 69.067755,
         "file": null,
-        "sha256": "73bea1c93ab1289d5d32c852ea7299d607b04f75de091da8979765ddec33449d"
+        "sha256": "6036ae7a8e7eba931a7046f6474740408c1fb1f24572b06b0d6d71bebea83fe6"
       },
       "text": "Marshal Dughan. In Goldshire, Marshal Dughan holds the roads against threats from the mines and woods. He commands Stormwind's small army detachment, stretched thin by kobolds, gnolls, and bandits. To guard the town and nearby farms, he depends on independent adventurers. From Goldshire, Marshal Dughan directs Elwynn Forest's defense outside the Lion's Pride Inn. Stormwind's soldiers are tied up elsewhere as trouble grows in the woods. Kobolds crowd the mines, gnolls gather along the riverbanks, and highwaymen harass travelers on the King's Road. With too few footmen, Dughan sends new recruits to reinforce outposts and scout dangerous ground. Kobolds overrun Fargodeep and Jasperlode Mines, threatening Goldshire's mineral supply. West of town, Hogger's Riverpaw gnolls press against Westbrook Garrison. Eastward, Guard Thomas reports vicious murlocs killing patrols along the river. Dughan has too few soldiers to meet each threat, so he needs capable mercenaries to help contain them."
     },
@@ -1667,9 +1667,9 @@
     "npc:mathrengyl-bearwalker": {
       "1": [
         {
-          "duration": 115.06938775510204,
-          "file": "Audio/Transport/full_npc_mathrengyl-bearwalker-185306f66231d91dcfeb/1-0000.mp3",
-          "sha256": "a1fff35017b405cebbf78d8c9649cac42dcfd07f225f594e3793a3cb70ae06b4",
+          "duration": 118.70040816326531,
+          "file": "Audio/Transport/full_npc_mathrengyl-bearwalker-ee237d42ea91b53f3d4b/1-0000.mp3",
+          "sha256": "2c5bf0c12e60a49ba9a51ba5c2da9468ea15582f30ba44c37b344b9b230233ef",
           "start": 0
         }
       ],
@@ -1680,15 +1680,15 @@
           "1"
         ]
       },
-      "fullHash": "f6465b",
-      "generation": "b36aa0853b83489c36c0",
+      "fullHash": "dbced4",
+      "generation": "d2e5658dfad1d78dcf4c",
       "hash": "9779ca",
       "source": {
-        "duration": 115.09551,
+        "duration": 118.726531,
         "file": null,
-        "sha256": "185306f66231d91dcfeb43c301d09ee620930f14b9d09e2c696e5342185a7a08"
+        "sha256": "ee237d42ea91b53f3d4b4fcb8223235f1224c84b20c7e4a813da1d46848735dd"
       },
-      "text": "Mathrengyl Bearwalker. From Darnassus, Mathrengyl Bearwalker guides Alliance druids through spiritual trials and the art of shapeshifting. Once Fandral Staghelm's direct assistant, he now helps young druids serve across Kalimdor. In the Cenarion Enclave of Darnassus, Mathrengyl Bearwalker guides Alliance druids through their first rites. A respected elder of the Cenarion Circle, he sends initiates to commune with Moonglade and judges when they are ready to take animal forms. He remembers his own bewildering communion with the Great Bear Spirit. Before they enter the path of the Druid of the Claw, he asks each initiate to test their spirit against Lunaclaw, the sacred moonkin. For many years, Mathrengyl has served as Fandral Staghelm's second. He tends the Cenarion Circle's daily affairs and finds recruits for the Archdruid's plans. When Fandral sought great stores of morrowgrain, Mathrengyl arranged for returning adventurers to gather it. In private, he admitted unease about the plant's unnatural essence.\n\nMathrengyl also coordinates Alliance responses to calls from Moonglade and handles the Circle's delicate politics. Meanwhile, Fandral turns his attention to southern Kalimdor. Mathrengyl thinks more openly than Fandral Staghelm, whose pride and disdain for other races are well known. Relics from Mulgris Deepriver reached Darnassus after the druid died fighting the Scourge in the Western Plaguelands. Mathrengyl was moved to learn that the investigator was a tauren. The Cenarion Circle shares one mission, he reflected, and tauren may not have strayed as far from Cenarius's teachings as Fandral claims."
+      "text": "Mathrengyl Bearwalker. From Darnassus, Mathrengyl Bearwalker guides Alliance druids through spiritual trials and the art of shapeshifting. Once Fandral Staghelm's direct assistant, he now helps young druids serve across Kalimdor. Mathrengyl Bearwalker keeps his post in the Cenarion Enclave, where young druids begin their training. A respected elder of the Cenarion Circle, he sends initiates to commune with Moonglade and judges when they are ready to take animal forms. He remembers his own bewildering communion with the Great Bear Spirit. Before they enter the path of the Druid of the Claw, he asks each initiate to test their spirit against Lunaclaw, the sacred moonkin. For many years, Mathrengyl has served as Fandral Staghelm's second. He tends the Cenarion Circle's daily affairs and finds recruits for the Archdruid's plans. When Fandral sought great stores of morrowgrain, Mathrengyl arranged for returning adventurers to gather it. In private, he admitted unease about the plant's unnatural essence.\n\nMathrengyl also coordinates Alliance responses to calls from Moonglade and handles the Circle's delicate politics. Meanwhile, Fandral turns his attention to southern Kalimdor. Mathrengyl thinks more openly than Fandral Staghelm, whose pride and disdain for other races are well known. Relics from Mulgris Deepriver reached Darnassus after the druid died fighting the Scourge in the Western Plaguelands. Mathrengyl was moved to learn that the investigator was a tauren. The Cenarion Circle shares one mission, he reflected, and tauren may not have strayed as far from Cenarius's teachings as Fandral claims."
     },
     "npc:motega-firemane": {
       "1": [
@@ -1797,9 +1797,9 @@
     "npc:pelturas-whitemoon": {
       "1": [
         {
-          "duration": 41.06448979591837,
-          "file": "Audio/Transport/full_npc_pelturas-whitemoon-810c889e41c6afd685fc/1-0000.mp3",
-          "sha256": "57ec8643b211172eb3706ec0e93125574d8d12d015d02b867a9c50c81d639982",
+          "duration": 43.49387755102041,
+          "file": "Audio/Transport/full_npc_pelturas-whitemoon-fbaa824eafb38c6c9c63/1-0000.mp3",
+          "sha256": "c9cbd1eb8f84ca9c8221ff90f048c7cde66e48d133029f81c66c8f07312dd1b1",
           "start": 0
         }
       ],
@@ -1810,15 +1810,15 @@
           "1"
         ]
       },
-      "fullHash": "43b038",
-      "generation": "65d9fd534197abfb52b9",
-      "hash": "43b038",
+      "fullHash": "27de2d",
+      "generation": "61730cab9a7fc713a18e",
+      "hash": "27de2d",
       "source": {
-        "duration": 41.090612,
+        "duration": 43.52,
         "file": null,
-        "sha256": "810c889e41c6afd685fcebe660bacfe32194d33140b86420a44ed9dddaeab441"
+        "sha256": "fbaa824eafb38c6c9c63421a5ecdf02fd29819531b09bfee9012d55f6a7a0117"
       },
-      "text": "Pelturas Whitemoon. In Astranaar, Pelturas Whitemoon is fighting to save his gravely ill daughter, Relara. He seeks aid from herbalist Orendil Broadleaf and Alliance travelers, who search Ashenvale for sacred remedies. Pelturas Whitemoon lives in Astranaar with his young daughter, Relara. Father and daughter often gather moonstones at Fallen Sky Lake. Then Relara falls critically ill with a mysterious affliction, and Pelturas turns from their quiet days to the urgent work of saving her. Astranaar faces dangers on many fronts, but all his thoughts are on his daughter."
+      "text": "Pelturas Whitemoon. In Astranaar, Pelturas Whitemoon is fighting to save his gravely ill daughter, Relara. He seeks aid from herbalist Orendil Broadleaf and Alliance travelers, who search Ashenvale for sacred remedies. Young Relara and her father, Pelturas Whitemoon, make a quiet home in Astranaar. Father and daughter often gather moonstones at Fallen Sky Lake. Then Relara falls critically ill with a mysterious affliction, and Pelturas turns from their quiet days to the urgent work of saving her. Astranaar faces dangers on many fronts, but all his thoughts are on his daughter."
     },
     "npc:priestess-alathea": {
       "1": [
@@ -2031,9 +2031,9 @@
     "npc:sprite-jumpsprocket": {
       "1": [
         {
-          "duration": 74.21387755102042,
-          "file": "Audio/Transport/full_npc_sprite-jumpsprocket-4445ee79c397b57e8d33/1-0000.mp3",
-          "sha256": "aef4d3ecc97cfc2704234314cededfbe7ccad33cd0d2b077d79f661cc32c6840",
+          "duration": 69.25061224489797,
+          "file": "Audio/Transport/full_npc_sprite-jumpsprocket-afb6378cda88478c2c8d/1-0000.mp3",
+          "sha256": "b59870d6028ebdbeffd867d098ff82b0f3df3b6b071df47edec907f6457dcab5",
           "start": 0
         }
       ],
@@ -2044,15 +2044,15 @@
           "1"
         ]
       },
-      "fullHash": "db0599",
-      "generation": "f8a884a8aece789789e9",
+      "fullHash": "c710f3",
+      "generation": "f39f045c1dbb4e67a682",
       "hash": "e8f25f",
       "source": {
-        "duration": 74.213878,
+        "duration": 69.276735,
         "file": null,
-        "sha256": "4445ee79c397b57e8d338353d167ddc6f2baec889e301edee886a8327f500d13"
+        "sha256": "afb6378cda88478c2c8daa41b825ac00c10332af4bb666c94fd96939e1005f61"
       },
-      "text": "Sprite Jumpsprocket. In Stormwind's Dwarven District, Sprite Jumpsprocket works beside gnomish and dwarven artisans. Like many gnomes who sought refuge after Gnomeregan fell, she learns engineering among fellow tinkers. In Stormwind's Dwarven District, Sprite Jumpsprocket trains as an apprentice engineer. Gnomes and dwarves work side by side there, forging metal and shaping intricate devices. The capital gives apprentice tinkers room to learn from experienced masters. Their work keeps the Alliance's everyday mechanisms and marvels in good order. After Gnomeregan fell, displaced gnomes carried their skills in tinkering, chemistry, and mechanics across Alliance lands. In Stormwind, the Dwarven District offered them a welcome refuge, with blast furnaces and workbenches at hand. Sprite Jumpsprocket shares their resolve to master engineering despite the hardships her kin have faced."
+      "text": "Sprite Jumpsprocket. In Stormwind's Dwarven District, Sprite Jumpsprocket works beside gnomish and dwarven artisans. Like many gnomes who sought refuge after Gnomeregan fell, she learns engineering among fellow tinkers. Sprite Jumpsprocket is an apprentice engineer among the blast furnaces and workbenches of the Dwarven District. Gnomes and dwarves work side by side there, forging metal and shaping intricate devices. The capital gives apprentice tinkers room to learn from experienced masters. Their work keeps the Alliance's everyday mechanisms and marvels in good order. After Gnomeregan fell, displaced gnomes carried their skills in tinkering, chemistry, and mechanics across Alliance lands. In Stormwind, the Dwarven District offered them a welcome refuge, with blast furnaces and workbenches at hand. Sprite Jumpsprocket shares their resolve to master engineering despite the hardships her kin have faced."
     },
     "npc:sten-stoutarm": {
       "1": [
@@ -2213,9 +2213,9 @@
     "npc:thyn-tel-bladeweaver": {
       "1": [
         {
-          "duration": 43.284897959183674,
-          "file": "Audio/Transport/full_npc_thyn-tel-bladeweaver-a1d4651f5ca695d81333/1-0000.mp3",
-          "sha256": "6bd0768b0959685bbe1d4bbb7d1bb408ff5d519b17736ed519778583fc4e7c81",
+          "duration": 42.91918367346939,
+          "file": "Audio/Transport/full_npc_thyn-tel-bladeweaver-44880fab8ba8234a1e23/1-0000.mp3",
+          "sha256": "0847712d3586ccc635942d9cf11ecccdc4b24cd63460347b93aeaa526c364f7b",
           "start": 0
         }
       ],
@@ -2226,15 +2226,15 @@
           "1"
         ]
       },
-      "fullHash": "9b1e73",
-      "generation": "d9821a5fc4ff5a03fe52",
-      "hash": "9b1e73",
+      "fullHash": "eb3745",
+      "generation": "5fa729f2bc09bd8bca6b",
+      "hash": "eb3745",
       "source": {
-        "duration": 43.31102,
+        "duration": 42.945306,
         "file": null,
-        "sha256": "a1d4651f5ca695d81333d971dcd80687ed5ae0cdba611d888d4ecc5c025f8b19"
+        "sha256": "44880fab8ba8234a1e23e0dfa94724db858b2e99a2e5c27b6f4a4e2880492114"
       },
-      "text": "Thyn'tel Bladeweaver. On Darnassus's Warrior's Terrace, Thyn'tel Bladeweaver searches for the vanished Priestess Velinde Starsong. She sends trusted Alliance adventurers to seek clues to Velinde's whereabouts and the mystery of the Scythe of Elune. On Darnassus's Warrior's Terrace, Thyn'tel Bladeweaver keeps watch as a night elf sentinel. Priestess Velinde Starsong vanished without a word, and Thyn'tel will not let her trail go cold. She fears grave forces may be involved, so she sends trusted adventurers to search Velinde's belongings and learn where her journey led."
+      "text": "Thyn'tel Bladeweaver. On Darnassus's Warrior's Terrace, Thyn'tel Bladeweaver searches for the vanished Priestess Velinde Starsong. She sends trusted Alliance adventurers to seek clues to Velinde's whereabouts and the mystery of the Scythe of Elune. Thyn'tel Bladeweaver, a night elf sentinel, has taken up the case of a priestess from Ashenvale. Priestess Velinde Starsong vanished without a word, and Thyn'tel will not let her trail go cold. She fears grave forces may be involved, so she sends trusted adventurers to search Velinde's belongings and learn where her journey led."
     },
     "npc:tirion-fordring": {
       "1": [
@@ -2395,9 +2395,9 @@
     "npc:william-pestle": {
       "1": [
         {
-          "duration": 60.00326530612245,
-          "file": "Audio/Transport/full_npc_william-pestle-a92d893958d8cf7f978f/1-0000.mp3",
-          "sha256": "f2fc44dca44fc0fd6f06c8d9204bfac7ada8a505b89a0880dedc05a1ccbb0daa",
+          "duration": 62.53714285714286,
+          "file": "Audio/Transport/full_npc_william-pestle-38778b8414305036e16e/1-0000.mp3",
+          "sha256": "85d56a174d1e64770562f0abc803b1f3cf7c4833aa6c8ab4b4cd3e437ee3e523",
           "start": 0
         }
       ],
@@ -2409,12 +2409,12 @@
         ]
       },
       "fullHash": "d7f394",
-      "generation": "f0295164c50e1b1a7045",
+      "generation": "0b4a7330c40f5ee3743b",
       "hash": "78ce20",
       "source": {
-        "duration": 60.029388,
+        "duration": 62.563265,
         "file": null,
-        "sha256": "a92d893958d8cf7f978f956ad5a7358022b6168506d03b33e9ccca4e37c3c4da"
+        "sha256": "38778b8414305036e16e488f571499ada1f3110a73ea2acd99900aef7db3c1a5"
       },
       "text": "William Pestle. At the Lion's Pride Inn in Goldshire, William Pestle gathers supplies for Stormwind's apothecary. He and his brother Morgan run the shop in the Trade District. William hires travelers to find candles, kelp, and herbs. William works from the Lion's Pride Inn in Goldshire. His brother Morgan Pestle tends the counter at Pestle's Apothecary in Stormwind City's Trade District. In Elwynn Forest, William works with local gatherers to secure raw materials for the city's shops. He sends regular shipments to Stormwind, where citizens rely on restorative salves, draughts, and powders. Common garden herbs do not always meet William's needs. He hires newcomers to gather wax candles carried by Elwynn's kobolds and crystal kelp from the murlocs of Crystal Lake, just east of Goldshire. The ingredients may seem strange to those unfamiliar with alchemy. William believes they have potent virtues in a mixture."
     },
@@ -2525,9 +2525,9 @@
     "subzone:algaz-station": {
       "1": [
         {
-          "duration": 34.2465306122449,
-          "file": "Audio/Transport/full_subzone_algaz-station-97016f3187b01d123fd5/1-0000.mp3",
-          "sha256": "dba762f4cb873be9cde7cdf83a186a85cfa78a3ef72452044395148ebd6b7f1e",
+          "duration": 41.66530612244898,
+          "file": "Audio/Transport/full_subzone_algaz-station-da3ba22d1c96c2c0f0c2/1-0000.mp3",
+          "sha256": "dac97dece088f0c1039d3640865a276066ad47576da1ce68925c482a5d3097bf",
           "start": 0
         }
       ],
@@ -2538,15 +2538,15 @@
           "1"
         ]
       },
-      "fullHash": "4b2fd6",
-      "generation": "956d633882324c1df36b",
-      "hash": "4b2fd6",
+      "fullHash": "7a5e76",
+      "generation": "bdebab613143640bac1a",
+      "hash": "7a5e76",
       "source": {
-        "duration": 34.272653,
+        "duration": 41.691429,
         "file": null,
-        "sha256": "97016f3187b01d123fd58eb1d4450a0be87772c6e48b0fc7651143fd2fb026c8"
+        "sha256": "da3ba22d1c96c2c0f0c2b4990ee832c4fcc6fdaa5154c1da77eed8db44918764"
       },
-      "text": "Algaz Station. At Algaz Station, Mountaineers keep watch over the northern road from Loch Modan to the Wetlands. South of Dun Algaz, the outpost guards the mountain pass. Dwarven Mountaineers watch the road north from Loch Modan at Algaz Station. East of North Gate Pass and south of Dun Algaz, the post guards the route between Ironforge and the northern lowlands. Trade and troops travel through the mountain tunnels, though beasts and troggs threaten the hills. The Mountaineers keep the way open and give weary travelers a place to rest, make repairs, and find martial support before entering the pass."
+      "text": "Algaz Station. At Algaz Station, Mountaineers keep watch over the northern road from Loch Modan to the Wetlands. South of Dun Algaz, the outpost guards the mountain pass. The dwarven Mountaineers of this post stand ready for whatever comes down out of the hills. East of North Gate Pass and south of Dun Algaz, the post guards the route between Ironforge and the northern lowlands. Trade and troops travel through the mountain tunnels, though beasts and troggs threaten the hills. The Mountaineers keep the way open and give weary travelers a place to rest, make repairs, and find martial support before entering the pass."
     },
     "subzone:alther-s-mill": {
       "1": [
@@ -2967,9 +2967,9 @@
     "subzone:bloodtooth-camp": {
       "1": [
         {
-          "duration": 38.347755102040814,
-          "file": "Audio/Transport/full_subzone_bloodtooth-camp-7a088987c4fdc423c389/1-0000.mp3",
-          "sha256": "1200ebb8305c27102c47f7706451b07b4466d670ff7aafc9db49a9fdd92f9566",
+          "duration": 38.478367346938775,
+          "file": "Audio/Transport/full_subzone_bloodtooth-camp-4a39a6336e404192f9e9/1-0000.mp3",
+          "sha256": "a64ce22aba72b6a72d3cebe2d168e1d97b23d38603c0d12e8ad5f53f37bb53d6",
           "start": 0
         }
       ],
@@ -2980,15 +2980,15 @@
           "1"
         ]
       },
-      "fullHash": "55e097",
-      "generation": "deab9a5de5912a43572f",
-      "hash": "55e097",
+      "fullHash": "d3989a",
+      "generation": "feaa1593d2d89dae079c",
+      "hash": "d3989a",
       "source": {
-        "duration": 38.373878,
+        "duration": 38.50449,
         "file": null,
-        "sha256": "7a088987c4fdc423c3890e8ed3906d7646aa248889bd71d6b260020098fee444"
+        "sha256": "4a39a6336e404192f9e958bb35ae258a7dbff9305730afc293aa0495f745928e"
       },
-      "text": "Bloodtooth Camp. In central Ashenvale, Bloodtooth Camp lies west of the Falfarren River. Ran Bloodtooth leads the corrupted furbolgs, who attack anyone approaching. Alliance scouts seek to cleanse the surrounding woodlands. Bloodtooth Camp lies southwest of the southern Moonwell and west of the Falfarren River. The furbolgs were once bound to Kalimdor’s sacred wilderness, but lingering spiritual corruption has consumed their tribe. Ran Bloodtooth commands the crude settlement. His followers attack travelers and night elven protectors alike."
+      "text": "Bloodtooth Camp. In central Ashenvale, Bloodtooth Camp lies west of the Falfarren River. Ran Bloodtooth leads the corrupted furbolgs, who attack anyone approaching. Alliance scouts seek to cleanse the surrounding woodlands. Furbolgs of the Bloodtooth clan have raised a settlement southwest of the southern Moonwell. The furbolgs were once bound to Kalimdor’s sacred wilderness, but lingering spiritual corruption has consumed their tribe. Ran Bloodtooth commands the crude settlement. His followers attack travelers and night elven protectors alike."
     },
     "subzone:bough-shadow": {
       "1": [
@@ -3071,9 +3071,9 @@
     "subzone:brackwell-pumpkin-patch": {
       "1": [
         {
-          "duration": 43.25877551020408,
-          "file": "Audio/Transport/full_subzone_brackwell-pumpkin-patch-f7046a0864c8a38748ce/1-0000.mp3",
-          "sha256": "ad2f7535c2aea3bb327bac66e1687e8a2fabfaba710b09705dbee0ea49e19750",
+          "duration": 44.59102040816327,
+          "file": "Audio/Transport/full_subzone_brackwell-pumpkin-patch-d9424bc7c78e42c6163b/1-0000.mp3",
+          "sha256": "3b369890673bcd2c1f7bc5843f6a43ebf345e7dc77f6ede69878c3f68acc7401",
           "start": 0
         }
       ],
@@ -3085,12 +3085,12 @@
         ]
       },
       "fullHash": "91fd3a",
-      "generation": "bc26cd3d5e9e53988210",
+      "generation": "6bcb17c7f3fd23e9b659",
       "hash": "91fd3a",
       "source": {
-        "duration": 43.284898,
+        "duration": 44.59102,
         "file": null,
-        "sha256": "f7046a0864c8a38748ce8a0b2789be684e77305b77636d6d33a29446cf9896b9"
+        "sha256": "d9424bc7c78e42c6163be1c9132020966dec4be6345ae6d5a21665a730745e93"
       },
       "text": "Brackwell Pumpkin Patch. Defias brigands hold Brackwell Pumpkin Patch in southeastern Elwynn Forest. The farm belonged to the Brackwell family, but now conspirators meet in its cottage and fields, where stolen mine gold arrives. Southeast of the Stonefield homestead, Brackwell's fields lie untended. The family vanished as crime spread through the area, driven away or worse. The Defias Brotherhood now occupies the sturdy cottage and overgrown fields. Beyond the reach of Goldshire's patrols, brigands regroup here. Morgan the Collector and other prominent conspirators use the isolated farm to receive illicit gold from the forest's mines."
     },
@@ -3201,9 +3201,9 @@
     "subzone:canals-stormwind-city": {
       "1": [
         {
-          "duration": 55.27510204081633,
-          "file": "Audio/Transport/full_subzone_canals-stormwind-city-87f78056a2ed2ea58098/1-0000.mp3",
-          "sha256": "6927491f8817bc670bc0c5a2629a0d94f5e956f8123e1d07f399a90dbf1d6309",
+          "duration": 51.5134693877551,
+          "file": "Audio/Transport/full_subzone_canals-stormwind-city-df56297838797bc1b7b8/1-0000.mp3",
+          "sha256": "f1a9ada2bead4551177a0449c6c069bf02bb8d8b13f5cb56a5b2bd27bdccff87",
           "start": 0
         }
       ],
@@ -3215,12 +3215,12 @@
         ]
       },
       "fullHash": "f1d30a",
-      "generation": "bf1f30d8fff4f29ba4f7",
+      "generation": "f14340f5a9ba3f8d4613",
       "hash": "34363d",
       "source": {
-        "duration": 55.301224,
+        "duration": 51.539592,
         "file": null,
-        "sha256": "87f78056a2ed2ea58098c8acec937be712997ef21d9f56a0700c0002861daeba"
+        "sha256": "df56297838797bc1b7b8f43c6cb0476d6519c86ecefc877ecf7ee75123db1db0"
       },
       "text": "The Canals. Walkers and anglers share the paths beside Stormwind's Canals, winding between the city's districts. You can follow the Canals from the Trade District's markets to Old Town's aged alleys, the cathedral gardens, and the Dwarven District. Stone bridges and archways cross the water, while paths pass the Gallina Winery, tailor shops, and quiet homes. Merchants and fishermen use these waterways. Beneath the streets, the fortified Stockade entrance holds Stormwind's most dangerous criminals and rebels. The Horde sacked Stormwind during the First War, leaving the Canals in ruins. The waterways were restored as the capital rose again after the Second War. Now they are clean and repaired, though rumors speak of a massive albino crocolisk beneath the docks."
     },
@@ -3409,9 +3409,9 @@
     "subzone:cleft": {
       "1": [
         {
-          "duration": 24.293877551020408,
-          "file": "Audio/Transport/full_subzone_cleft-fa7cd8fd4b8405dbe4fd/1-0000.mp3",
-          "sha256": "3b77b0e4c0bb18d1fa116891159c8120cbd3d36eb29ec80ce5d9d59e88c637de",
+          "duration": 25.234285714285715,
+          "file": "Audio/Transport/full_subzone_cleft-1515cc4f66e6bcf0b4d0/1-0000.mp3",
+          "sha256": "fd76627d433fb65b11237277efdbc0646282221ead651702b6820aae653816e3",
           "start": 0
         }
       ],
@@ -3422,22 +3422,22 @@
           "1"
         ]
       },
-      "fullHash": "404e97",
-      "generation": "df67d1f65694865d1569",
-      "hash": "404e97",
+      "fullHash": "3b7f9d",
+      "generation": "f38fdcfd9ec6758403e8",
+      "hash": "3b7f9d",
       "source": {
-        "duration": 24.32,
+        "duration": 25.260408,
         "file": null,
-        "sha256": "fa7cd8fd4b8405dbe4fdcc36b1b09b83f48891b49e71d0dbe1251889e8ad8356"
+        "sha256": "1515cc4f66e6bcf0b4d0f06a5d930cab534b86b4438432e6d5b89957a10ed8b5"
       },
-      "text": "Cleft. Northwest of Dolanaar, Gnarlpine furbolgs ambush travelers in the Cleft. Off the road between Dolanaar and Darnassus, Gnarlpine furbolgs have made their den in the Cleft. Teldrassil’s spreading corruption has driven them mad, and they have fortified the hollow. From there, they threaten travelers on the main road and may cut Dolanaar off from Darnassus."
+      "text": "Cleft. Northwest of Dolanaar, Gnarlpine furbolgs ambush travelers in the Cleft. The Cleft is a hollow off the road between Dolanaar and Darnassus, and the furbolgs have made it their den. Teldrassil’s spreading corruption has driven them mad, and they have fortified the hollow. From there, they threaten travelers on the main road and may cut Dolanaar off from Darnassus."
     },
     "subzone:cliffspring-falls": {
       "1": [
         {
-          "duration": 50.59918367346939,
-          "file": "Audio/Transport/full_subzone_cliffspring-falls-fcedd009b8f36fd6ac35/1-0000.mp3",
-          "sha256": "37863bb3607fe2c9a615af7c4495ef0bec5f1a89920799299a306969297251c9",
+          "duration": 52.950204081632656,
+          "file": "Audio/Transport/full_subzone_cliffspring-falls-e7073330668da116edc4/1-0000.mp3",
+          "sha256": "bc895eaf7590466e4716bf4ca426f03569842a760cf2efb0a713acb760d64bb3",
           "start": 0
         }
       ],
@@ -3448,15 +3448,15 @@
           "1"
         ]
       },
-      "fullHash": "557b58",
-      "generation": "e76f2368f6261210a059",
-      "hash": "557b58",
+      "fullHash": "97de93",
+      "generation": "bd0e55ca4e97c2759d33",
+      "hash": "97de93",
       "source": {
-        "duration": 50.599184,
+        "duration": 52.976327,
         "file": null,
-        "sha256": "fcedd009b8f36fd6ac3511ccd0611803450a3b2b194c536d286936139e6dc399"
+        "sha256": "e7073330668da116edc49e40b1e23a543c72f58525ae6461deed9f1badcb1560"
       },
-      "text": "Cliffspring Falls. At Cliffspring Falls, water pours from Darkshore’s eastern cliffs into the forest below. The falls feed the Cliffspring River and once supplied nearby night elf settlements. Now a foul taint spreads through the river basin. Cliffspring Falls rises from caves high in Darkshore’s eastern bluffs and feeds the Cliffspring River. The river winds west through the woods before emptying into the sea. Its clear waters once gave nearby night elf settlements their purest drinking water.\n\nNow the water runs murky and foul, carrying sickness and decay through the river basin. Naturalists who investigate the falls find naga and cultists overrunning the caves. They plot in the shadows as demonic corruption from neighboring Felwood threatens to seep through the highland bedrock."
+      "text": "Cliffspring Falls. At Cliffspring Falls, water pours from Darkshore’s eastern cliffs into the forest below. The falls feed the Cliffspring River and once supplied nearby night elf settlements. Now a foul taint spreads through the river basin. Caves high in Darkshore’s eastern bluffs are where the Cliffspring River begins. The river winds west through the woods before emptying into the sea. Its clear waters once gave nearby night elf settlements their purest drinking water.\n\nNow the water runs murky and foul, carrying sickness and decay through the river basin. Naturalists who investigate the falls find naga and cultists overrunning the caves. They plot in the shadows as demonic corruption from neighboring Felwood threatens to seep through the highland bedrock."
     },
     "subzone:coldridge-pass": {
       "1": [
@@ -3591,9 +3591,9 @@
     "subzone:crystal-lake": {
       "1": [
         {
-          "duration": 30.380408163265308,
-          "file": "Audio/Transport/full_subzone_crystal-lake-97fe609c8494728b07f3/1-0000.mp3",
-          "sha256": "26dd367bca804d9258701a380641495bab62bd4a445a0ef5438ed06594075e86",
+          "duration": 31.55591836734694,
+          "file": "Audio/Transport/full_subzone_crystal-lake-7ca6c58e059f830d5a18/1-0000.mp3",
+          "sha256": "42e4f5d93806058a8abbcbd1720d59223b5084b5bf5a92fbc365aeecfa6b87ca",
           "start": 0
         }
       ],
@@ -3605,12 +3605,12 @@
         ]
       },
       "fullHash": "e82dbe",
-      "generation": "7448870f34659e05564f",
+      "generation": "b6ff8e3a7f576f877e54",
       "hash": "e82dbe",
       "source": {
-        "duration": 30.406531,
+        "duration": 31.582041,
         "file": null,
-        "sha256": "97fe609c8494728b07f322db203a832b478979a03645732cf6cfcfbbc4d76e30"
+        "sha256": "7ca6c58e059f830d5a18305c7e3e02e3126c16920a6144bc50558f7fcbad81de"
       },
       "text": "Crystal Lake. At Crystal Lake, murlocs claim the shore east of Goldshire. Their attacks endanger villagers and travelers passing by. East of Goldshire, Crystal Lake lies within walking distance of the Lion's Pride Inn. Freshwater murlocs claim its shore and shallow shoals, attacking anyone who comes too close. William Pestle, an alchemist at the inn, hires travelers to drive them back and gather the crystal kelp they carry for his experiments."
     },
@@ -3825,9 +3825,9 @@
     "subzone:deeprun-tram": {
       "1": [
         {
-          "duration": 50.782040816326536,
-          "file": "Audio/Transport/full_subzone_deeprun-tram-e6a0facbc3c19b7edaf5/1-0000.mp3",
-          "sha256": "02e15439351e129d987f21cffe4ef77713416c03f51ca9b278c347ff453f43c3",
+          "duration": 46.81142857142857,
+          "file": "Audio/Transport/full_subzone_deeprun-tram-089e1fba6f8ff9bcc084/1-0000.mp3",
+          "sha256": "4a042827524fbf1c49208829cb730041fd03c039ca65f6e1ee97b89ee6a94be2",
           "start": 0
         }
       ],
@@ -3839,21 +3839,21 @@
         ]
       },
       "fullHash": "a3b730",
-      "generation": "a01c7e5c20f314b9547a",
+      "generation": "ba0e31aa01e782079ffb",
       "hash": "a3b730",
       "source": {
-        "duration": 50.808163,
+        "duration": 46.837551,
         "file": null,
-        "sha256": "e6a0facbc3c19b7edaf57698984f29fa8da54b92c26840466f0f8347a93c69de"
+        "sha256": "089e1fba6f8ff9bcc08467172e9e38b85322ce28425d3176fc0b3d994b7cf8b4"
       },
       "text": "Deeprun Tram. Beneath the mountains, the Deeprun Tram carries travelers between Ironforge and Stormwind City. King Magni Bronzebeard commissioned it after the Second War, and its twin tracks carry citizens, soldiers, and goods between the Alliance capitals. After the Second War, King Magni Bronzebeard sought a faster way to send dwarven aid and supplies to Stormwind. Mountain passes made the journey slow, so he asked High Tinker Gelbin Mekkatorque to design an underground railway.\n\nGnomish engineers cut a route beneath a mountain and through a vast subterranean lake. Rats plagued the work, but the tram was finished. It carries thousands between Ironforge and Stormwind without charge."
     },
     "subzone:deepwater-tavern": {
       "1": [
         {
-          "duration": 41.95265306122449,
-          "file": "Audio/Transport/full_subzone_deepwater-tavern-9746111f87ca58af149d/1-0000.mp3",
-          "sha256": "b45cea843177149fd2c5a9f97f88c65db1b499d42bd09a4561c776290f56f992",
+          "duration": 46.654693877551026,
+          "file": "Audio/Transport/full_subzone_deepwater-tavern-ab254d3e21a3edc14597/1-0000.mp3",
+          "sha256": "9bf1380af2c6d8e31c76dc18b1c6c036a7274261b63070e1c06200bb02a94a84",
           "start": 0
         }
       ],
@@ -3864,15 +3864,15 @@
           "1"
         ]
       },
-      "fullHash": "d28b69",
-      "generation": "95a745c08c89d81a6198",
-      "hash": "d28b69",
+      "fullHash": "1a7d88",
+      "generation": "e3197f20da1239564983",
+      "hash": "1a7d88",
       "source": {
-        "duration": 41.978776,
+        "duration": 46.680816,
         "file": null,
-        "sha256": "9746111f87ca58af149d7f7ddc7d5937bada40e27611d835aae6039aa01b98b0"
+        "sha256": "ab254d3e21a3edc145970d3bc3aacd9cf491b1a48dd54a5f81910f9f97e766cd"
       },
-      "text": "Deepwater Tavern. At Menethil Harbor, the Deepwater Tavern gives travelers a place to rest and seek work. Sailors and adventurers meet there, and harbor rumors may end in a brawl. In Menethil Harbor, the Deepwater Tavern offers shelter from the marsh rain and rough roads. Sailors, dockworkers, merchants, and weary adventurers gather beneath its timber beams. They trade news, meet, warm themselves, and tend their wounds.\n\nLocal merchants and a first aid trainer help those bound for the marsh or setting out across the Great Sea. The tavern stays lively, and spilled ale can turn a dispute into a brawl. Tapoke 'Slim' Jahn is known to spark them."
+      "text": "Deepwater Tavern. At Menethil Harbor, the Deepwater Tavern gives travelers a place to rest and seek work. Sailors and adventurers meet there, and harbor rumors may end in a brawl. The Deepwater Tavern is the only major inn in the harbor, and the marsh rain drives travelers inside. Sailors, dockworkers, merchants, and weary adventurers gather beneath its timber beams. They trade news, meet, warm themselves, and tend their wounds.\n\nLocal merchants and a first aid trainer help those bound for the marsh or setting out across the Great Sea. The tavern stays lively, and spilled ale can turn a dispute into a brawl. Tapoke 'Slim' Jahn is known to spark them."
     },
     "subzone:defias-hideout": {
       "1": [
@@ -4085,9 +4085,9 @@
     "subzone:dun-garok": {
       "1": [
         {
-          "duration": 63.66040816326531,
-          "file": "Audio/Transport/full_subzone_dun-garok-ab6d5536c397a36a28f7/1-0000.mp3",
-          "sha256": "a07beb6ee8e60cd832f333b1139f1172d36b549d9a4f26856622ea0bc7673916",
+          "duration": 66.79510204081633,
+          "file": "Audio/Transport/full_subzone_dun-garok-38dd91c265fb69bc2300/1-0000.mp3",
+          "sha256": "6950a626cf4dbaff51dcb4180c67a04b1246d0c08c9a6818c910aed30df42b3b",
           "start": 0
         }
       ],
@@ -4098,15 +4098,15 @@
           "1"
         ]
       },
-      "fullHash": "30f809",
-      "generation": "3a292944c9b914c442e0",
+      "fullHash": "a46d32",
+      "generation": "8db07db5b6a737bc5488",
       "hash": "53341e",
       "source": {
-        "duration": 63.686531,
+        "duration": 66.821224,
         "file": null,
-        "sha256": "ab6d5536c397a36a28f70b56a28d7073f888cf44f0028805266396c592a6a64c"
+        "sha256": "38dd91c265fb69bc230045c8235c97fd3d19f24903adf7cffe34727002f55435"
       },
-      "text": "Dun Garok. Dun Garok holds the southeastern heights of the Hillsbrad Foothills. Captain Ironhill leads its dwarven garrison, defending Alliance interests and nearby operations at the Azurelode Mine. The Forsaken of Tarren Mill see the stronghold as a threat on their border. Dun Garok holds the crags in southeastern Hillsbrad. Captain Ironhill leads the Ironforge mountaineers and riflemen who defend the outpost. They guard human settlements and protect Alliance operations at the Azurelode Mine. Stone walls and deep entrenchments help the garrison withstand nearby threats. Dun Garok lies close to Tarren Mill, and the Forsaken see it as an intrusion on their southern border. Sylvanas Windrunner's forces resent the armed dwarves near their stronghold. They plot to enter the fortress, break its defenses, and kill Captain Ironhill's garrison to secure Forsaken control of Hillsbrad."
+      "text": "Dun Garok. Dun Garok holds the southeastern heights of the Hillsbrad Foothills. Captain Ironhill leads its dwarven garrison, defending Alliance interests and nearby operations at the Azurelode Mine. The Forsaken of Tarren Mill see the stronghold as a threat on their border. Dwarves from Ironforge have fortified Dun Garok, an outpost in the crags. Captain Ironhill leads the Ironforge mountaineers and riflemen who defend the outpost. They guard human settlements and protect Alliance operations at the Azurelode Mine. Stone walls and deep entrenchments help the garrison withstand nearby threats. Dun Garok lies close to Tarren Mill, and the Forsaken see it as an intrusion on their southern border. Sylvanas Windrunner's forces resent the armed dwarves near their stronghold. They plot to enter the fortress, break its defenses, and kill Captain Ironhill's garrison to secure Forsaken control of Hillsbrad."
     },
     "subzone:dun-modr": {
       "1": [
@@ -4345,9 +4345,9 @@
     "subzone:fargodeep-mine": {
       "1": [
         {
-          "duration": 54.51755102040816,
-          "file": "Audio/Transport/full_subzone_fargodeep-mine-617e4c66b1af598ab9d6/1-0000.mp3",
-          "sha256": "fe6dc28a7876f4a94b746b98a6d0ed53c13fdba313fcdd6a654ccdf335930fba",
+          "duration": 63.869387755102046,
+          "file": "Audio/Transport/full_subzone_fargodeep-mine-dee7f06490e92aaf5f90/1-0000.mp3",
+          "sha256": "46783080206e7b60848647ed33277bddc390073d45f66d41a054f929bce325dd",
           "start": 0
         }
       ],
@@ -4359,12 +4359,12 @@
         ]
       },
       "fullHash": "cc9f11",
-      "generation": "e19f4260766b675cfbab",
+      "generation": "94ea43fc4d2903b5f031",
       "hash": "c12ebb",
       "source": {
-        "duration": 54.543673,
+        "duration": 63.89551,
         "file": null,
-        "sha256": "617e4c66b1af598ab9d69454f8d6a15f1d724c4788e5cb80f20deeff3de413a3"
+        "sha256": "dee7f06490e92aaf5f906b4fe260eb071a2ecfbd0204265111e8440ed750cceb"
       },
       "text": "Fargodeep Mine. Kobolds now swarm through Fargodeep Mine, south of Goldshire in central Elwynn Forest. Its gold once filled Stormwind's treasury, but now kobolds make their home in its tunnels. Gold once flowed from Fargodeep Mine into Stormwind's treasury. As the Kingdom's military presence in Elwynn dwindled, the outlying mine grew vulnerable. Kobolds filled its dark tunnels and made a warren beneath the hills. Now Marshal Dughan and Goldshire's authorities fear the lost ore and the danger to nearby farms, including the Stonefield and Maclure holdings. Fargodeep Mine runs through several levels, with lower shafts reaching deep beneath the forest floor. Kobold laborers and vermin hurry along wooden scaffolds, guarding the wax and gold dust they have scavenged. Goldtooth, a cunning kobold leader, lurks in a den above the main tunnels. He hoards trinkets stolen from travelers and nearby residents."
     },
@@ -4397,9 +4397,9 @@
     "subzone:fel-rock": {
       "1": [
         {
-          "duration": 44.93061224489796,
-          "file": "Audio/Transport/full_subzone_fel-rock-fcca89d90f321911c377/1-0000.mp3",
-          "sha256": "e46f9d2870d18a7ae1e0a8c9b537af666822d8f5a940fcb0e42156bbf44b84b5",
+          "duration": 51.30448979591837,
+          "file": "Audio/Transport/full_subzone_fel-rock-e6d2f75546c85d600f1b/1-0000.mp3",
+          "sha256": "7326a7a56c5de561495bf9ff01b9918fca75e647f70dc7d64af17e9a6c62d63b",
           "start": 0
         }
       ],
@@ -4410,15 +4410,15 @@
           "1"
         ]
       },
-      "fullHash": "8f81a8",
-      "generation": "41bc5fffbb567fba9d6f",
+      "fullHash": "dfc459",
+      "generation": "7b1603c0fd5b03b90145",
       "hash": "2d904e",
       "source": {
-        "duration": 44.956735,
+        "duration": 51.330612,
         "file": null,
-        "sha256": "fcca89d90f321911c3779a13e2ca342ced9f2ae3458a7d83156862338f60534d"
+        "sha256": "e6d2f75546c85d600f1b00fb480d114c7f529d0253a78bcd7f17d542c7300784"
       },
-      "text": "Fel Rock. North of Dolanaar, corruption spreads through Fel Rock and threatens Teldrassil’s woods. Lord Melenas and his grells have made the once-tranquil cavern a danger. North of Dolanaar, Fel Rock lies among Teldrassil’s wooded hills. Once peaceful, the cavern is now choked by twisted roots and strange shadows. Wild grells and grellkin roam within. The taint reaches into the boughs of the world tree. Lord Melenas, a satyr, has made Fel Rock his stronghold. From the cavern, he spreads corruption while night elf sentinels keep watch. Druids in Dolanaar, among them Tallonkai Swiftroot, seek defenders to cleanse the cave and slay Melenas. They must stop the blight before it reaches farther into the surrounding woods."
+      "text": "Fel Rock. North of Dolanaar, corruption spreads through Fel Rock and threatens Teldrassil’s woods. Lord Melenas and his grells have made the once-tranquil cavern a danger. Fel Rock is a cavern sunk into the wooded hills of Teldrassil. Once peaceful, the cavern is now choked by twisted roots and strange shadows. Wild grells and grellkin roam within. The taint reaches into the boughs of the world tree. Lord Melenas, a satyr, has made Fel Rock his stronghold. From the cavern, he spreads corruption while night elf sentinels keep watch. Druids in Dolanaar, among them Tallonkai Swiftroot, seek defenders to cleanse the cave and slay Melenas. They must stop the blight before it reaches farther into the surrounding woods."
     },
     "subzone:felfire-hill": {
       "1": [
@@ -4683,9 +4683,9 @@
     "subzone:galardell-valley": {
       "1": [
         {
-          "duration": 34.16816326530613,
-          "file": "Audio/Transport/full_subzone_galardell-valley-b0662efb08e5fd9fc0c0/1-0000.mp3",
-          "sha256": "e38cb5a63e3098aeffca51fe9c62db968eb351ada6ffd10da9c9bcffb1852615",
+          "duration": 36.310204081632655,
+          "file": "Audio/Transport/full_subzone_galardell-valley-adaac325928fd48cb046/1-0000.mp3",
+          "sha256": "7be933628f993f7542912558ee1791d6e77f499ba0336297d856d94542eba677",
           "start": 0
         }
       ],
@@ -4696,15 +4696,15 @@
           "1"
         ]
       },
-      "fullHash": "edc173",
-      "generation": "8fc742b492af40510542",
-      "hash": "edc173",
+      "fullHash": "d987b8",
+      "generation": "46d6b16e6e7138b017e3",
+      "hash": "d987b8",
       "source": {
-        "duration": 34.194286,
+        "duration": 36.336327,
         "file": null,
-        "sha256": "b0662efb08e5fd9fc0c0e9472c3a0aaf4db1cdf25e8f969674edee0b41b43a1d"
+        "sha256": "adaac325928fd48cb0468923f39c41c79b9e78adba0c86747c7f1a49fa7cface"
       },
-      "text": "Galardell Valley. Gnolls prowl Galardell Valley beneath the Tower of Ilgalar in northeastern Redridge. The valley threatens the nearby settlements. Redridge gnolls prowl Galardell Valley, beyond the reach of Lakeshire's defenders. They roam the lowlands and camp along the canyon floor, under brutal pack leaders such as Lieutenant Fangore. Above the ravines rises the Tower of Ilgalar, stronghold of the renegade mage Morganth. Together, gnolls and tower make the valley a source of dread for nearby settlements."
+      "text": "Galardell Valley. Gnolls prowl Galardell Valley beneath the Tower of Ilgalar in northeastern Redridge. The valley threatens the nearby settlements. Galardell Valley lies beyond the reach of Lakeshire's defenders, and the gnolls have made it theirs. They roam the lowlands and camp along the canyon floor, under brutal pack leaders such as Lieutenant Fangore. Above the ravines rises the Tower of Ilgalar, stronghold of the renegade mage Morganth. Together, gnolls and tower make the valley a source of dread for nearby settlements."
     },
     "subzone:gates-of-ironforge": {
       "1": [
@@ -4839,9 +4839,9 @@
     "subzone:goldshire": {
       "1": [
         {
-          "duration": 64.54857142857144,
-          "file": "Audio/Transport/full_subzone_goldshire-a110a3a19be85b986175/1-0000.mp3",
-          "sha256": "5ff73d250c730c2fa41f1e64e479df79f7032a086bed91b5d9dc7f2449a958ab",
+          "duration": 69.98204081632653,
+          "file": "Audio/Transport/full_subzone_goldshire-943882bda106392e4008/1-0000.mp3",
+          "sha256": "7098e0a80ccd69de2fe95634b14429bce9411aaf3c701566887b31c1606a698f",
           "start": 0
         }
       ],
@@ -4853,12 +4853,12 @@
         ]
       },
       "fullHash": "8549d4",
-      "generation": "4dd7527d6eff066653f7",
+      "generation": "b49d42033cbe2e47f900",
       "hash": "d86afe",
       "source": {
-        "duration": 64.574694,
+        "duration": 70.008163,
         "file": null,
-        "sha256": "a110a3a19be85b986175b2a52f4a8e4a58657e93de1b709b0913ae7ea21436c6"
+        "sha256": "943882bda106392e4008e850666026a8ae1dfe6ce28d9c386a66965829eefdba"
       },
       "text": "Goldshire. Goldshire stands where Elwynn’s roads meet, between Stormwind City, Westfall, Redridge, and the southern frontier. Rebuilt after the First War, it offers travelers the Lion’s Pride Inn, while a hard-pressed Stormwind Guard defends the town. Goldshire holds the crossroads in rural Elwynn, where the king’s highways meet. Threats press closer as Stormwind’s forces thin and King Varian Wrynn remains mysteriously absent. Marshal Dughan must rely on passing adventurers instead of regular troops to guard the borders. Riverpaw gnolls push in from the west, while hostile murlocs claim the shores of Stone Cairn Lake and Crystal Lake. Their attacks have killed royal guards and brought danger close to town. Goldshire and Moonbrook were the last strongholds to fall in the First War. Warchief Blackhand cut King Llane Wrynn I off from his realm before sacking Stormwind Keep, and the Orcish Horde overwhelmed both towns. Goldshire was reduced to ash and lay barren until it was rebuilt after the Second War."
     },
@@ -4917,9 +4917,9 @@
     "subzone:great-lift": {
       "1": [
         {
-          "duration": 57.57387755102041,
-          "file": "Audio/Transport/full_subzone_great-lift-d8eef62c6fb9874e25fa/1-0000.mp3",
-          "sha256": "8945fd9c5ca9daa0be2400703454ee42ec24626fca38ee0bcbe5ed91368276db",
+          "duration": 58.88,
+          "file": "Audio/Transport/full_subzone_great-lift-24d31996da99a74e9029/1-0000.mp3",
+          "sha256": "b3218d71c6b467d024a9f32d6427c1f2c97ce77eb17e884ab2384ff52e15cb6a",
           "start": 0
         }
       ],
@@ -4930,15 +4930,15 @@
           "1"
         ]
       },
-      "fullHash": "294f73",
-      "generation": "198fff21d3f184ec44bd",
+      "fullHash": "ee4ad1",
+      "generation": "ffbf558d277045f90830",
       "hash": "0d098a",
       "source": {
-        "duration": 57.6,
+        "duration": 58.88,
         "file": null,
-        "sha256": "d8eef62c6fb9874e25fae027bdc1e953b14463dd5bd3e9c86487e3cb3bc0b0cb"
+        "sha256": "24d31996da99a74e9029dee2c633fcfd9e10747fc7bcaaa5e99cbd639b5c03db"
       },
-      "text": "Great Lift. At the Great Lift, travelers cross between the southern Barrens and Thousand Needles. Tauren platforms carry people and supplies between the rim and canyon floor, while quilboar threaten the southern road. At the rim between the southern Barrens and Thousand Needles, two wooden platforms hang over the canyon. Heavy timber, braided rope, and counterweighted pulleys carry caravans, couriers, and warriors across the sheer drop. Brave Moonhorn watches from the top platform, and Grish Longrunner keeps watch below. They guide travelers along the road and help cargo pass safely. The road to the Great Lift crosses hostile ground in the southern Barrens. Quilboar tribes have pushed south and now threaten the route between Thousand Needles and the northern trails. Travelers making the long journey must fend off razorfen raiders before they reach the wooden platforms."
+      "text": "Great Lift. At the Great Lift, travelers cross between the southern Barrens and Thousand Needles. Tauren platforms carry people and supplies between the rim and canyon floor, while quilboar threaten the southern road. Two wooden platforms hang over the canyon's sheer drop, built by the tauren to span the gap. Heavy timber, braided rope, and counterweighted pulleys carry caravans, couriers, and warriors across the sheer drop. Brave Moonhorn watches from the top platform, and Grish Longrunner keeps watch below. They guide travelers along the road and help cargo pass safely. The road to the Great Lift crosses hostile ground in the southern Barrens. Quilboar tribes have pushed south and now threaten the route between Thousand Needles and the northern trails. Travelers making the long journey must fend off razorfen raiders before they reach the wooden platforms."
     },
     "subzone:greatwood-vale": {
       "1": [
@@ -4969,9 +4969,9 @@
     "subzone:greenpaw-village": {
       "1": [
         {
-          "duration": 65.43673469387755,
-          "file": "Audio/Transport/full_subzone_greenpaw-village-f9bac0d4d162c13820ba/1-0000.mp3",
-          "sha256": "e54dbd21f26eaa3ff65e9669efa9f3bed1de2dd352d3fe2fda261d9abd0a05a6",
+          "duration": 62.0930612244898,
+          "file": "Audio/Transport/full_subzone_greenpaw-village-f298d38b337cf6e449d5/1-0000.mp3",
+          "sha256": "b83a704309c6ab01899c1a7dd4ec6e9dbc0f9651ddd38f7672f16f96e6eaf28d",
           "start": 0
         }
       ],
@@ -4982,15 +4982,15 @@
           "1"
         ]
       },
-      "fullHash": "aa4be0",
-      "generation": "4f4ed6b56d82ea297900",
+      "fullHash": "842f82",
+      "generation": "a4dcfe0f4a0f8364dc34",
       "hash": "dfe18e",
       "source": {
-        "duration": 65.462857,
+        "duration": 62.119184,
         "file": null,
-        "sha256": "f9bac0d4d162c13820ba5b7b65eec35503f60b1c16a8601576a3038c459b0b2d"
+        "sha256": "f298d38b337cf6e449d52ebd3c0842e02e95fba572ae5da875150df13cb49ff9"
       },
-      "text": "Greenpaw Village. Greenpaw Village lies between Raynewood Retreat and Silverwind Refuge, where the Foulweald furbolgs remain hostile. Chief Murgut and Shaman Oakpaw lead the corrupted tribe as Alliance and Horde forces clash with them in Ashenvale. South of Raynewood Retreat and northeast of Silverwind Refuge, Greenpaw Village holds the Foulweald furbolgs. Since the Third War, corruption in Ashenvale’s soil and spirits has tainted them. Chief Murgut leads the tribe, with Shaman Oakpaw as their corrupted spiritual guide. Travelers who enter their forest territory face attack. The Foulweald’s attacks bring fighting to every side of Greenpaw Village. Alliance sentinels and night elf druids seek to purge the furbolgs and protect nearby outposts and sacred moonwells. Horde forces advancing through Ashenvale clash with them too, as both factions press through the woodland."
+      "text": "Greenpaw Village. Greenpaw Village lies between Raynewood Retreat and Silverwind Refuge, where the Foulweald furbolgs remain hostile. Chief Murgut and Shaman Oakpaw lead the corrupted tribe as Alliance and Horde forces clash with them in Ashenvale. The Foulweald furbolgs of Greenpaw Village were not always so hostile. Since the Third War, corruption in Ashenvale’s soil and spirits has tainted them. Chief Murgut leads the tribe, with Shaman Oakpaw as their corrupted spiritual guide. Travelers who enter their forest territory face attack. The Foulweald’s attacks bring fighting to every side of Greenpaw Village. Alliance sentinels and night elf druids seek to purge the furbolgs and protect nearby outposts and sacred moonwells. Horde forces advancing through Ashenvale clash with them too, as both factions press through the woodland."
     },
     "subzone:grim-batol": {
       "1": [
@@ -5281,9 +5281,9 @@
     "subzone:heroes-vigil": {
       "1": [
         {
-          "duration": 68.88489795918368,
-          "file": "Audio/Transport/full_subzone_heroes-vigil-d736ffa0189187c58533/1-0000.mp3",
-          "sha256": "549969181f0b1feca6669251cd4b22ad23b944ae5a6af51b524f4637da9d6d58",
+          "duration": 64.70530612244899,
+          "file": "Audio/Transport/full_subzone_heroes-vigil-4b42bea9afc4fcf1df9a/1-0000.mp3",
+          "sha256": "e71b5634f86512f770c0d32776f662c64a5d5dafbdf09d8495014dd5144124ff",
           "start": 0
         }
       ],
@@ -5295,12 +5295,12 @@
         ]
       },
       "fullHash": "72724c",
-      "generation": "d6bb4d1f09d9f70b9798",
+      "generation": "a18c6fdf13cf7eb12beb",
       "hash": "e43720",
       "source": {
-        "duration": 68.91102,
+        "duration": 64.731429,
         "file": null,
-        "sha256": "d736ffa0189187c58533081098a5aab4fd7d81c9a5384bb437dfacb04545c92a"
+        "sha256": "4b42bea9afc4fcf1df9a482504bea659f2120b75db162bb98d66b9e036f9fb4c"
       },
       "text": "Heroes' Vigil. On Stone Cairn Lake's island, Heroes' Vigil lies neglected and overrun by renegade wizards. The Stone of Remembrance honors those who fell in the First War. Heroes' Vigil gathers around the Stone of Remembrance on an island in Stone Cairn Lake. Erected after the First War, its inscribed circle honors the soldiers and citizens slain when the Old Horde sacked Goldshire and the surrounding valleys. Once a sacred place of faith and sacrifice, the memorial has slipped from Stormwind's attention. Its grounds are overgrown, and no soldiers tend them. Without a kingdom garrison, outcasts have claimed the island. Rogue wizards control Stone Cairn Lake and the memorial grounds. They practice wild, undisciplined magic beyond the oversight of the Kirin Tor and the Academy of Arcane Sciences. Near the stones lies Henze Faulk's body among other tragic casualties. Travelers can only wonder whether the shrine will know peace again."
     },
@@ -5645,9 +5645,9 @@
     "subzone:jansen-stead": {
       "1": [
         {
-          "duration": 27.14122448979592,
-          "file": "Audio/Transport/full_subzone_jansen-stead-7d3f5316876d4b9fb1c1/1-0000.mp3",
-          "sha256": "dabb119eaea5611b62e5c3eba54cecde4159681178a57c38c73e9a8d65994cb4",
+          "duration": 32.80979591836735,
+          "file": "Audio/Transport/full_subzone_jansen-stead-d8e415612e7d71965d10/1-0000.mp3",
+          "sha256": "dc6c4a60e98db3184a25ef88c4018889c4a581460751cbb94895ac49106762d5",
           "start": 0
         }
       ],
@@ -5659,12 +5659,12 @@
         ]
       },
       "fullHash": "14baf8",
-      "generation": "8c9fdd4db048dcef8c66",
+      "generation": "9c0b65a52883d464db17",
       "hash": "14baf8",
       "source": {
-        "duration": 27.167347,
+        "duration": 32.835918,
         "file": null,
-        "sha256": "7d3f5316876d4b9fb1c114c809d1ff4304c0017297fad14a860b494f83d8313f"
+        "sha256": "d8e415612e7d71965d10100ca5929384eb778185637e301bda2dd5de91f71d9c"
       },
       "text": "Jansen Stead. Defias bandits and mechanical Harvest Watchers roam the fields of Jansen Stead, just west of Elwynn. Jansen Stead stands beside the road from Elwynn into Westfall. Once its farm fed the kingdom, but unrest has driven the family from the land. Now mechanical Harvest Watchers patrol the fields alongside brigands. The Watchers are tied to the Defias Brotherhood. Couriers and travelers between Goldshire and Sentinel Hill pass close by."
     },
@@ -5697,9 +5697,9 @@
     "subzone:jerod-s-landing": {
       "1": [
         {
-          "duration": 33.14938775510204,
-          "file": "Audio/Transport/full_subzone_jerod-s-landing-4756bfe0f6fcd99ef8e3/1-0000.mp3",
-          "sha256": "0380d35a012552ecb59870d723a1087d800dab4c39feaa9e5f25a5863481213f",
+          "duration": 34.2465306122449,
+          "file": "Audio/Transport/full_subzone_jerod-s-landing-fbfc4cd7bc97c6d0c568/1-0000.mp3",
+          "sha256": "0d59f79d7daeef8a60386dda3cf146c72733dd665387189bba63dda5ec16172d",
           "start": 0
         }
       ],
@@ -5710,15 +5710,15 @@
           "1"
         ]
       },
-      "fullHash": "1e0827",
-      "generation": "58f9b34df99f2e0d6388",
-      "hash": "1e0827",
+      "fullHash": "3381bd",
+      "generation": "86d0001807f3d645feae",
+      "hash": "3381bd",
       "source": {
-        "duration": 33.17551,
+        "duration": 34.272653,
         "file": null,
-        "sha256": "4756bfe0f6fcd99ef8e3a9b3f86c8e54e8060a1d68d8f3447b2fab2d1433ee9e"
+        "sha256": "fbfc4cd7bc97c6d0c5685320472971fa99362051803f2a9d14ca091c8708845c"
       },
-      "text": "Jerod's Landing. Defias smugglers hold Jerod's Landing beside the Nazferiti River in Elwynn Forest. Its dock gives them a hidden route for stolen goods across the kingdom's waterways. Defias outlaws control the dock at Jerod's Landing, where Elwynn Forest meets the Nazferiti River. Once an ordinary boat dock, it now receives goods plundered from the Redridge Mountains. A Defias dockmaster watches over the cargo as the outlaws move it downstream toward holdings such as Klaven's Tower in Westfall."
+      "text": "Jerod's Landing. Defias smugglers hold Jerod's Landing beside the Nazferiti River in Elwynn Forest. Its dock gives them a hidden route for stolen goods across the kingdom's waterways. On the river's western bank, Jerod's Landing looks across to the Redridge Mountains. Once an ordinary boat dock, it now receives goods plundered from the Redridge Mountains. A Defias dockmaster watches over the cargo as the outlaws move it downstream toward holdings such as Klaven's Tower in Westfall."
     },
     "subzone:kargathia-keep": {
       "1": [
@@ -5853,9 +5853,9 @@
     "subzone:lakeridge-highway": {
       "1": [
         {
-          "duration": 52.7934693877551,
-          "file": "Audio/Transport/full_subzone_lakeridge-highway-b23ac5b667ec89b7459a/1-0000.mp3",
-          "sha256": "d11aa2263435ef8b06d1e96878fa6578decd51bffa8af32cbfb141fc818f967b",
+          "duration": 59.08897959183674,
+          "file": "Audio/Transport/full_subzone_lakeridge-highway-30feed10a911d23c4361/1-0000.mp3",
+          "sha256": "e3aececc11f4663bc7a18f84c1b9f6f3b188b65ec22a0a94ec962a4e634a8527",
           "start": 0
         }
       ],
@@ -5866,15 +5866,15 @@
           "1"
         ]
       },
-      "fullHash": "4475fb",
-      "generation": "f07506751121ad6fb82b",
+      "fullHash": "ee842d",
+      "generation": "8de311efe262b7562190",
       "hash": "0354b7",
       "source": {
-        "duration": 52.819592,
+        "duration": 59.115102,
         "file": null,
-        "sha256": "b23ac5b667ec89b7459a452b920c25ecb0b40befd47747d7bd20ef91308c99a6"
+        "sha256": "30feed10a911d23c4361b7de7d9a5967285ffebb1131a88320ce4d47ad383299"
       },
-      "text": "Lakeridge Highway. Gnolls and Blackrock orcs make Lakeridge Highway perilous along Lake Everstill's southern shore. Before the First War, the road carried trade through Redridge; now ruin and danger bar the way. Before the First War, Lakeridge Highway carried goods and travelers through Redridge along Lake Everstill's southern shore. Travelers crossed between the valley settlements and the eastern heights under Stormwind's protection. Then the Horde marched through, and that safety was shattered. Eastern Redridge remains contested and desolate. After Blackrock orcs seized Stonewatch Keep, road repairs and patrols ceased. Lakeridge Highway crumbled into an overgrown track, where savage gnoll packs roam. Stormwind's forces are spread thin and cannot reinforce Lakeshire, so the highway remains officially unsafe. Travelers bound for the eastern ridges face gnoll ambushes along the way."
+      "text": "Lakeridge Highway. Gnolls and Blackrock orcs make Lakeridge Highway perilous along Lake Everstill's southern shore. Before the First War, the road carried trade through Redridge; now ruin and danger bar the way. Lakeridge Highway was a well-kept road that tied Redridge's heartland to its eastern outposts. Travelers crossed between the valley settlements and the eastern heights under Stormwind's protection. Then the Horde marched through, and that safety was shattered. Eastern Redridge remains contested and desolate. After Blackrock orcs seized Stonewatch Keep, road repairs and patrols ceased. Lakeridge Highway crumbled into an overgrown track, where savage gnoll packs roam. Stormwind's forces are spread thin and cannot reinforce Lakeshire, so the highway remains officially unsafe. Travelers bound for the eastern ridges face gnoll ambushes along the way."
     },
     "subzone:lakeshire": {
       "1": [
@@ -6009,9 +6009,9 @@
     "subzone:lion-s-pride-inn": {
       "1": [
         {
-          "duration": 31.503673469387756,
-          "file": "Audio/Transport/full_subzone_lion-s-pride-inn-2f3fa40bb38fbb6ccde9/1-0000.mp3",
-          "sha256": "c84e5dea4f1420391dfed2a7115784c0890672ef577d4f1a6a65d968dca5424c",
+          "duration": 42.57959183673469,
+          "file": "Audio/Transport/full_subzone_lion-s-pride-inn-4fe4716ca216f4baf386/1-0000.mp3",
+          "sha256": "a96b197994d2d076bc46141239e635506f2eeeec38cad1c2b9ceabcc8d84bfeb",
           "start": 0
         }
       ],
@@ -6023,12 +6023,12 @@
         ]
       },
       "fullHash": "b7aa6c",
-      "generation": "0db3153d7b6cf51b1181",
+      "generation": "167533cd302713ca8a5f",
       "hash": "b7aa6c",
       "source": {
-        "duration": 31.529796,
+        "duration": 42.605714,
         "file": null,
-        "sha256": "2f3fa40bb38fbb6ccde9e893d1a754ae2e1a4563783a55e64d363928f781a809"
+        "sha256": "4fe4716ca216f4baf386262f4495f0b701cb9b6aed545234ab0a8b81cda0dbe1"
       },
       "text": "Lion's Pride Inn. At the Lion's Pride Inn, travelers rest and find work just south of Stormwind. Innkeeper Farley welcomes them to Goldshire's gathering place in Elwynn Forest. Goldshire's crossroads bring travelers to the Lion's Pride Inn. Innkeeper Farley keeps the old motto: “Rest and relaxation for the tired and cold.” Hearths, strong drinks, and rooms welcome weary travelers from Northshire. The roads link Stormwind with Westfall, Redridge, and Duskwood, so town marshals, local crafters, and seasoned trainers gather here to share news and hire passing mercenaries."
     },
@@ -6659,9 +6659,9 @@
     "subzone:moonspray": {
       "1": [
         {
-          "duration": 26.226938775510206,
-          "file": "Audio/Transport/full_subzone_moonspray-7695b329791eaa4a69fa/1-0000.mp3",
-          "sha256": "6ee0600c9d152dfc0e5db85d7d76ae87ddbdf5cc18f920d3b725413ad4cf2f30",
+          "duration": 30.56326530612245,
+          "file": "Audio/Transport/full_subzone_moonspray-6f6eaf18007379d9352a/1-0000.mp3",
+          "sha256": "5f8846a57c312340e6f194f5089d5703a5d78691b29831d6f7bef41e3f4d8abf",
           "start": 0
         }
       ],
@@ -6672,15 +6672,15 @@
           "1"
         ]
       },
-      "fullHash": "8dd2d3",
-      "generation": "a6ffe61dce667c8751e2",
-      "hash": "8dd2d3",
+      "fullHash": "6511d9",
+      "generation": "a3528a6a0413242de634",
+      "hash": "6511d9",
       "source": {
-        "duration": 26.253061,
+        "duration": 30.589388,
         "file": null,
-        "sha256": "7695b329791eaa4a69fa19d0b5ba5bc9ea4ce7992dd81e8741e40cf60adedaf9"
+        "sha256": "6f6eaf18007379d9352a987b7ae0a53d4d3a1806a32cd3c114f0415744a6d64a"
       },
-      "text": "Moonspray. Moonspray carries travelers across the sea between Darkshore and Teldrassil. The Alliance ship sails between mainland Kalimdor and the great World Tree. Moonspray carries travelers between Auberdine and Rut'theran Village. Across the Veiled Sea, it bears adventurers, couriers, and provisions from Darkshore's coast to the night elf sanctuary at Teldrassil's crown."
+      "text": "Moonspray. Moonspray carries travelers across the sea between Darkshore and Teldrassil. The Alliance ship sails between mainland Kalimdor and the great World Tree. Auberdine and Rut'theran Village are bound together by the ship Moonspray. Across the Veiled Sea, it bears adventurers, couriers, and provisions from Darkshore's coast to the night elf sanctuary at Teldrassil's crown."
     },
     "subzone:moonwell-ashenvale": {
       "1": [
@@ -6919,9 +6919,9 @@
     "subzone:northshire-valley": {
       "1": [
         {
-          "duration": 78.13224489795918,
-          "file": "Audio/Transport/full_subzone_northshire-valley-c97f9754c68a30cc1520/1-0000.mp3",
-          "sha256": "dc7b95a9e591014334f8984882961bdb91938180f755b411ee9839dd3d0d6c8c",
+          "duration": 78.21061224489796,
+          "file": "Audio/Transport/full_subzone_northshire-valley-c0d024a918fabe49116c/1-0000.mp3",
+          "sha256": "94d8f2c6321916299c1325ab983ccea25c13de584833ae8e3d66b345b85e7446",
           "start": 0
         }
       ],
@@ -6933,12 +6933,12 @@
         ]
       },
       "fullHash": "1f0519",
-      "generation": "562f467e2cb692620087",
+      "generation": "7e02c3c1afd042b10a09",
       "hash": "9c92fc",
       "source": {
-        "duration": 78.158367,
+        "duration": 78.236735,
         "file": null,
-        "sha256": "c97f9754c68a30cc15205c312b5479e4e67c36816f94715933687c121566c4f0"
+        "sha256": "c0d024a918fabe49116cc39c4a244c1ed8f89eef6d9e87cb6337879a3f7f381c"
       },
       "text": "Northshire Valley. Northshire Valley, in the hills of northern Elwynn, is where Stormwind's newest defenders begin. Mountain ridges guard it on every side but one. At its heart stands the ancient abbey, with fertile vineyards and a rich mine close by. But bandits and kobolds trouble the valley now, and wolves prowl its quiet pastures. The only way out is the road south. It runs through a fortified gatehouse, on toward Goldshire and the rest of the forest. A clear river crosses the pastures and flows into Crystal Lake. In the abbey, recruits train under seasoned veterans and the Knights of the Silver Hand. With its vineyards and its mine, the valley has all it needs, far from the wars beyond its ridges. But even here, Stormwind's defenses are stretched thin. In the valley, Marshal McBride and his detachment of the Guard struggle to keep order. So the commanders here take on every able-bodied soul who reaches the gates. They need every one of them.\n\nWolves have come north out of darkened Duskwood. Kobolds have overrun the tunnels of Echo Ridge Mine. And masked thugs of the Defias Brotherhood harass the vineyards. They threaten even the abbey grounds."
     },
@@ -7205,9 +7205,9 @@
     "subzone:raven-hill-cemetery": {
       "1": [
         {
-          "duration": 43.72897959183673,
-          "file": "Audio/Transport/full_subzone_raven-hill-cemetery-3bad951c4c201a35c006/1-0000.mp3",
-          "sha256": "8d7c94821271306c449367be8c59dddce71242eaa41527437ac996838f8e0bde",
+          "duration": 46.654693877551026,
+          "file": "Audio/Transport/full_subzone_raven-hill-cemetery-2e5d943f262c30868f56/1-0000.mp3",
+          "sha256": "6316d55cc49e3812b63dd691dc698cc693be3baa9f596655a6e60d5558f89de3",
           "start": 0
         }
       ],
@@ -7218,15 +7218,15 @@
           "1"
         ]
       },
-      "fullHash": "d1ee23",
-      "generation": "469a160bba1662dbb9ca",
-      "hash": "d1ee23",
+      "fullHash": "2b368b",
+      "generation": "c4ce1c0f60b42314dcdc",
+      "hash": "2b368b",
       "source": {
-        "duration": 43.755102,
+        "duration": 46.680816,
         "file": null,
-        "sha256": "3bad951c4c201a35c0060e5deb711f9cde4e605fc5a2e623c6859746175ba65b"
+        "sha256": "2e5d943f262c30868f56a274ac27b9f55c64d882935eddb29c3143420328de66"
       },
-      "text": "Raven Hill Cemetery. In western Duskwood, the dead rise from their graves at Raven Hill Cemetery. The burial ground once served nearby hamlets, but undead, spiders, and grave robbers now roam among the tombs. Settlements around the Dawning Wood once buried their dead at Raven Hill Cemetery. Then dark sorceries fell upon the region, and the dead began clawing out of their plots. Skeletons, ghouls, and shambling horrors crowd the graveyard now. Rotting abominations and giant spiders prowl among the tombs, while desperate grave robbers plunder ancestral crypts beyond the reach of local authorities. Raven Hill remains one of Duskwood's most dangerous places."
+      "text": "Raven Hill Cemetery. In western Duskwood, the dead rise from their graves at Raven Hill Cemetery. The burial ground once served nearby hamlets, but undead, spiders, and grave robbers now roam among the tombs. Raven Hill was where the settlements of the Dawning Wood laid their dead. Then dark sorceries fell upon the region, and the dead began clawing out of their plots. Skeletons, ghouls, and shambling horrors crowd the graveyard now. Rotting abominations and giant spiders prowl among the tombs, while desperate grave robbers plunder ancestral crypts beyond the reach of local authorities. Raven Hill remains one of Duskwood's most dangerous places."
     },
     "subzone:ravenholdt-manor": {
       "1": [
@@ -7283,9 +7283,9 @@
     "subzone:remtravel-s-excavation": {
       "1": [
         {
-          "duration": 31.973877551020408,
-          "file": "Audio/Transport/full_subzone_remtravel-s-excavation-ffdfe0b3a0f84f3aed7c/1-0000.mp3",
-          "sha256": "ae585f90b6dde7ed616129df720297b7026e1f2a2ad39e35ffe32fc85f3720a0",
+          "duration": 32.313469387755106,
+          "file": "Audio/Transport/full_subzone_remtravel-s-excavation-246ec58ca9af2d212eb7/1-0000.mp3",
+          "sha256": "2ed244c043b6eef6979ce025d5e5eda3d2bd5cb3d8a5c4b2a259bf99ee4447cb",
           "start": 0
         }
       ],
@@ -7296,15 +7296,15 @@
           "1"
         ]
       },
-      "fullHash": "6e4c18",
-      "generation": "a383ac8c00cbe81316b0",
-      "hash": "6e4c18",
+      "fullHash": "f9eab1",
+      "generation": "0af6706cb7398e4260e3",
+      "hash": "f9eab1",
       "source": {
-        "duration": 32.0,
+        "duration": 32.313469,
         "file": null,
-        "sha256": "ffdfe0b3a0f84f3aed7c9222db5e6226a9024c7e6dd9d8ea70eb2cd188669b61"
+        "sha256": "246ec58ca9af2d212eb788127ee1d3a9d68618feeb14c4d77bb7d6fefbfa5f37"
       },
-      "text": "Remtravel's Excavation. Prospector Remtravel's dig in southern Darkshore has broken into ancient ruins. Prospector Remtravel came to southern Darkshore in search of relics from the distant past. He set up a large dig, far from Auberdine's safety. As his team cut through old layers of earth, they uncovered Gravelflint troggs and hulking stone golems. The creatures overran the quarry and scattered the miners. Now Remtravel scrambles to recover his most promising finds."
+      "text": "Remtravel's Excavation. Prospector Remtravel's dig in southern Darkshore has broken into ancient ruins. Prospector Remtravel came hunting for fossils and relics of the distant past. He set up a large dig, far from Auberdine's safety. As his team cut through old layers of earth, they uncovered Gravelflint troggs and hulking stone golems. The creatures overran the quarry and scattered the miners. Now Remtravel scrambles to recover his most promising finds."
     },
     "subzone:render-s-rock": {
       "1": [
@@ -7387,9 +7387,9 @@
     "subzone:ridgepoint-tower": {
       "1": [
         {
-          "duration": 51.670204081632654,
-          "file": "Audio/Transport/full_subzone_ridgepoint-tower-fc565293fc356a1e95a1/1-0000.mp3",
-          "sha256": "7a589c5760143b5b222669dbd2750f8ec2455c0baea01727e4463f0795839371",
+          "duration": 53.99510204081633,
+          "file": "Audio/Transport/full_subzone_ridgepoint-tower-634ec834a2c15e719277/1-0000.mp3",
+          "sha256": "4464ebb1c90bed3d44ceb23f1379c12a69fb7b2bad7fd2efc0d44f3a043d7f05",
           "start": 0
         }
       ],
@@ -7401,12 +7401,12 @@
         ]
       },
       "fullHash": "e1f046",
-      "generation": "d8825890827c421f67c4",
+      "generation": "ffc62f488622554138c3",
       "hash": "1922ec",
       "source": {
-        "duration": 51.696327,
+        "duration": 54.021224,
         "file": null,
-        "sha256": "fc565293fc356a1e95a15c498fb1322b540f5142d936c648e513c3ca41dbf619"
+        "sha256": "634ec834a2c15e719277b2cebed64dee2fd1fe8414c8dcfb3a91321300980a53"
       },
       "text": "Ridgepoint Tower. Stormwind guards watch eastern Elwynn from Ridgepoint Tower, where forest roads lead into neighboring wilderness. The garrison scans the valleys for threats to the kingdom’s farms and settlements. Ridgepoint Tower looks out from high ground at the eastern edge of Stormwind’s authority, with wild country beyond. Its guards watch the routes toward farms and settlements nearer Northshire and Goldshire. They remain alert for danger crossing the border. Threats press in from several directions. East lie the Redridge Mountains, where aggressive gnoll packs and blackrock orc raiders test human defenses. Across the southern river, undead horrors prowl Duskwood’s timberline. Nearby wilderness camps shelter rogue Defias Brotherhood bandits seeking gaps in the guard’s defenses."
     },
@@ -7517,9 +7517,9 @@
     "subzone:ruins-of-mathystra": {
       "1": [
         {
-          "duration": 71.31428571428572,
-          "file": "Audio/Transport/full_subzone_ruins-of-mathystra-18118ec2bed2c4c94651/1-0000.mp3",
-          "sha256": "4e7090c83208191e1daad612d6ab0496ad94c0ea5f66aa773adced6e57c81a9d",
+          "duration": 73.14285714285714,
+          "file": "Audio/Transport/full_subzone_ruins-of-mathystra-3fa60cbbfd41edf2aed0/1-0000.mp3",
+          "sha256": "f7565d24a6f3bab94dcd6acc9e842bc721d12de35ee7152fc98bfc6a3ec71dbb",
           "start": 0
         }
       ],
@@ -7530,15 +7530,15 @@
           "1"
         ]
       },
-      "fullHash": "e0ab9a",
-      "generation": "69a369239c2bc62f2a02",
+      "fullHash": "a087d8",
+      "generation": "09157c66cbd4500d7aca",
       "hash": "676f6d",
       "source": {
-        "duration": 71.314286,
+        "duration": 73.16898,
         "file": null,
-        "sha256": "18118ec2bed2c4c94651c914857fb4518865a92a1225f860419cff3768db7983"
+        "sha256": "3fa60cbbfd41edf2aed0f7ffee74c988301f37ebb4b5c4661e9156cc1fc275ac"
       },
-      "text": "Ruins of Mathystra. Stormscale naga hold Mathystra's broken halls on Darkshore's northern coast. Ghost Sabers haunt the ruins of this ancient night elven city, shattered in the Great Sundering ten thousand years ago. Mathystra once sheltered Highborne nobles on Darkshore's northern coast. When the Well of Eternity collapsed in the Great Sundering, great waves broke the city. They toppled its marble arches and swept much of its stonework into the sea. The surviving night elves left for smaller woodland villages farther south. Sunken courtyards and cracked foundations still face the battered coast. Stormscale naga guard Mathystra's broken halls and drive away travelers who venture north past the Tower of Althalaxx. Ancient Highborne relics lie half-buried among flagstones, sand, and seafoam. Young night elves sometimes brave the naga to recover remnants of their heritage. Meanwhile, spectral Ghost Sabers stalk the broken streets."
+      "text": "Ruins of Mathystra. Stormscale naga hold Mathystra's broken halls on Darkshore's northern coast. Ghost Sabers haunt the ruins of this ancient night elven city, shattered in the Great Sundering ten thousand years ago. Mathystra rose at the height of the Highborne empire and sheltered its nobles. When the Well of Eternity collapsed in the Great Sundering, great waves broke the city. They toppled its marble arches and swept much of its stonework into the sea. The surviving night elves left for smaller woodland villages farther south. Sunken courtyards and cracked foundations still face the battered coast. Stormscale naga guard Mathystra's broken halls and drive away travelers who venture north past the Tower of Althalaxx. Ancient Highborne relics lie half-buried among flagstones, sand, and seafoam. Young night elves sometimes brave the naga to recover remnants of their heritage. Meanwhile, spectral Ghost Sabers stalk the broken streets."
     },
     "subzone:ruins-of-ordil-aran": {
       "1": [
@@ -7569,9 +7569,9 @@
     "subzone:ruins-of-stardust": {
       "1": [
         {
-          "duration": 50.15510204081633,
-          "file": "Audio/Transport/full_subzone_ruins-of-stardust-75f1a60394aab188be78/1-0000.mp3",
-          "sha256": "783934ae431cdf5db2ed8cc8b84178c03de96cb7cf67e600817d6ff50db43cd0",
+          "duration": 59.66367346938776,
+          "file": "Audio/Transport/full_subzone_ruins-of-stardust-5542756a3616d5ab6c0c/1-0000.mp3",
+          "sha256": "1675372ad4157191454eb46840d1f1cf08cac1c3a068ce11f11f8177a0b6d605",
           "start": 0
         }
       ],
@@ -7582,15 +7582,15 @@
           "1"
         ]
       },
-      "fullHash": "2005c8",
-      "generation": "8a25abbdfe9c18044cbf",
+      "fullHash": "12d8da",
+      "generation": "43545bbd857dc9359289",
       "hash": "c2d7dd",
       "source": {
-        "duration": 50.181224,
+        "duration": 59.689796,
         "file": null,
-        "sha256": "75f1a60394aab188be78cc4e3f7d7414b519bef616783fddd40b95a87f0f3b80"
+        "sha256": "5542756a3616d5ab6c0c085f8bac4f9b59ea2e5f8dd5b2c5f7bb09a9389e8ad6"
       },
-      "text": "Ruins of Stardust. South of Astranaar, corruption from Felwood reaches the island sanctuary at the Ruins of Stardust. Bog beasts prowl its fallen stones, while healing shrubs still grow among them. South of Astranaar, you find the Ruins of Stardust on a lone island. The night elves once revered this holy place. Now demonic rot spreads south from Felwood, turning the water sickly yellow-green, as it does at nearby Iris Lake. The corruption has twisted local plant life into hostile bog beasts. They prowl the fallen stones, warped by the tainted water. Stardust shrubs still bloom among the ruins, untouched by corruption in the soil and along the shore. Their leaves and blossoms can cleanse and heal. Shamans, herbalists, and local night elf defenders seek them for remedies against Ashenvale's encroaching decay."
+      "text": "Ruins of Stardust. South of Astranaar, corruption from Felwood reaches the island sanctuary at the Ruins of Stardust. Bog beasts prowl its fallen stones, while healing shrubs still grow among them. You find the ruins on a lone island, where marble pillars still rise among the fallen stones. The night elves once revered this holy place. Now demonic rot spreads south from Felwood, turning the water sickly yellow-green, as it does at nearby Iris Lake. The corruption has twisted local plant life into hostile bog beasts. They prowl the fallen stones, warped by the tainted water. Stardust shrubs still bloom among the ruins, untouched by corruption in the soil and along the shore. Their leaves and blossoms can cleanse and heal. Shamans, herbalists, and local night elf defenders seek them for remedies against Ashenvale's encroaching decay."
     },
     "subzone:rut-theran-village": {
       "1": [
@@ -8297,9 +8297,9 @@
     "subzone:stonefield-farm": {
       "1": [
         {
-          "duration": 29.857959183673472,
-          "file": "Audio/Transport/full_subzone_stonefield-farm-4a6a4ca4ff2abbdcfca3/1-0000.mp3",
-          "sha256": "259e40d82053bab5a9a73cca387218310452e4babe279848934429229793c5c1",
+          "duration": 31.085714285714285,
+          "file": "Audio/Transport/full_subzone_stonefield-farm-99ba5f85bc9dbc928ed6/1-0000.mp3",
+          "sha256": "400d3fe2a362f06302e1ec6c86b64f719d19a6cde6b512a9ccd740c66f40520b",
           "start": 0
         }
       ],
@@ -8311,12 +8311,12 @@
         ]
       },
       "fullHash": "416b04",
-      "generation": "bc38305155599e6baabc",
+      "generation": "cc85dcf25981f8960b0b",
       "hash": "416b04",
       "source": {
-        "duration": 29.884082,
+        "duration": 31.111837,
         "file": null,
-        "sha256": "4a6a4ca4ff2abbdcfca3df08d979bfca0b332ff655ec06fc51658cb1b1b8bc9f"
+        "sha256": "99ba5f85bc9dbc928ed68746b91ca30032f0adee408da9cea70280392d6a959d"
       },
       "text": "Stonefield Farm. In southern Elwynn Forest, the Stonefield family works its fields while a long feud divides them from the Maclures. South of Goldshire, the Stonefields grow crops for the realm. For decades, they have quarreled with the nearby Maclure Vineyards. Each household accuses the other of theft and trespassing, and even small disputes keep tensions high. Gramma Stonefield, Ma Stonefield, and young Tommy Joe Stonefield make their home here."
     },
@@ -8921,9 +8921,9 @@
     "subzone:thistlefuzz-arcanery": {
       "1": [
         {
-          "duration": 53.81224489795918,
-          "file": "Audio/Transport/full_subzone_thistlefuzz-arcanery-2d0bbdb5660424b066e7/1-0000.mp3",
-          "sha256": "292978b95564b3914313b9a782c0bb3702cf66eb13198fd51202ea45b7c0b937",
+          "duration": 54.70040816326531,
+          "file": "Audio/Transport/full_subzone_thistlefuzz-arcanery-3d9caad2ff1b346016be/1-0000.mp3",
+          "sha256": "20c2ca3c8bff13b877b87f02ad08acdade9446af20a3afc79a8e7f231b238c25",
           "start": 0
         }
       ],
@@ -8934,22 +8934,22 @@
           "1"
         ]
       },
-      "fullHash": "ee19f7",
-      "generation": "ea2a11e3aa26af46d847",
-      "hash": "ee19f7",
+      "fullHash": "060474",
+      "generation": "ad7e773787cfb276f356",
+      "hash": "060474",
       "source": {
-        "duration": 53.838367,
+        "duration": 54.700408,
         "file": null,
-        "sha256": "2d0bbdb5660424b066e7f3236508a4e4463078370e846c3c80c64884a5481411"
+        "sha256": "3d9caad2ff1b346016bed6d18db2599ac1ebf16f305d92679d3f262fd557ed39"
       },
-      "text": "Thistlefuzz Arcanery. East of the Great Forge, Thistlefuzz Arcanery draws enchanters and scholars to a prominent gnome-run workshop and academy. Its chambers hum with arcane energy beside the fires of dwarven industry, offering a haven to those who weave magic into metal and parchment. East of the Great Forge, Thistlefuzz Arcanery offers a quieter craft beside the clanging anvils of dwarven smiths. Across its two levels, scholars, practitioners, and apprentices gather to study enchanting and the arcane arts. Dwarves reshape steel with muscle and fire, while the gnomes bind raw arcane energy into weapons, armor, and curious tools. For spellcasters making their way through the mountain stronghold, the Arcanery remains an essential sanctuary."
+      "text": "Thistlefuzz Arcanery. East of the Great Forge, Thistlefuzz Arcanery draws enchanters and scholars to a prominent gnome-run workshop and academy. Its chambers hum with arcane energy beside the fires of dwarven industry, offering a haven to those who weave magic into metal and parchment. Arcane apparatus and enchanting supplies are displayed around the doors of Thistlefuzz Arcanery. Across its two levels, scholars, practitioners, and apprentices gather to study enchanting and the arcane arts. Dwarves reshape steel with muscle and fire, while the gnomes bind raw arcane energy into weapons, armor, and curious tools. For spellcasters making their way through the mountain stronghold, the Arcanery remains an essential sanctuary."
     },
     "subzone:three-corners": {
       "1": [
         {
-          "duration": 33.332244897959185,
-          "file": "Audio/Transport/full_subzone_three-corners-9bdbb8a06039d6a6714c/1-0000.mp3",
-          "sha256": "cfe124c9d9a314bdef247f192f8e139ce9a448e850766be4ab597a904b1c31a4",
+          "duration": 39.627755102040815,
+          "file": "Audio/Transport/full_subzone_three-corners-70ae2bda45e12e0ae48e/1-0000.mp3",
+          "sha256": "f8bddcb36f210883f5cb9d9e0b5e2f4a92cb4142b4c7276563bf213ce795a2f5",
           "start": 0
         }
       ],
@@ -8961,12 +8961,12 @@
         ]
       },
       "fullHash": "3d62a3",
-      "generation": "187072e903f2ec845afe",
+      "generation": "c5af0cbfbba0c6a17b8a",
       "hash": "3d62a3",
       "source": {
-        "duration": 33.358367,
+        "duration": 39.627755,
         "file": null,
-        "sha256": "9bdbb8a06039d6a6714c88e72a9fb9a1a610c5587a2ce9d1982df6772add4bff"
+        "sha256": "70ae2bda45e12e0ae48e6816041757e7fd215ef8a710a1b09574125d41936cdd"
       },
       "text": "Three Corners. At Three Corners, guards watch the western edge of the Redridge Mountains. Roads run from there to Goldshire, Lakeshire, and Darkshire, while gnolls threaten travelers and supply wagons. Three roads meet here, linking the southern settlements of Stormwind. Goldshire lies west in Elwynn Forest, Lakeshire northeast in Redridge, and Darkshire south in Duskwood. Stormwind built Tower Watch at the junction, where guards and scouts work to keep the roads clear. Gnolls from Redridge threaten travelers and supply wagons moving between the regions."
     },
@@ -9519,9 +9519,9 @@
     "subzone:warsong-labor-camp": {
       "1": [
         {
-          "duration": 51.72244897959184,
-          "file": "Audio/Transport/full_subzone_warsong-labor-camp-93b645b9e7ebc22120f4/1-0000.mp3",
-          "sha256": "504d2a01eae8bda81414c2657ee5328a5e92a5da301950e2f932d7d1118329cc",
+          "duration": 62.4065306122449,
+          "file": "Audio/Transport/full_subzone_warsong-labor-camp-a07d62a39e99f43a1900/1-0000.mp3",
+          "sha256": "f7924e93a16ed6551a6824edb2682da32423af05f9b36493e9eff93a5d367060",
           "start": 0
         }
       ],
@@ -9533,12 +9533,12 @@
         ]
       },
       "fullHash": "a1ab0c",
-      "generation": "89e6fb228d8d9c76642b",
+      "generation": "d7f8b2d356aa2125a954",
       "hash": "c0acc1",
       "source": {
-        "duration": 51.748571,
+        "duration": 62.432653,
         "file": null,
-        "sha256": "93b645b9e7ebc22120f47125df1d82d4ac2ec3d5589bde0c5c0dc49cf4163fc9"
+        "sha256": "a07d62a39e99f43a19003771adcfcc24850676db9285f5d547e0a232841ad545"
       },
       "text": "Warsong Labor Camp. Warsong loggers cut Ashenvale timber at Warsong Labor Camp to supply the growing Horde. They work in the southeast, far from help and under threat from the forest's defenders. East of Fallen Sky Lake and southwest of the Dor'Danil Barrow Den, Warsong loggers cut Ashenvale's dense timber. Durotar's dry plains offer little wood for building cities such as Orgrimmar, so the Warsong clan has entered these contested woods. Far from other Horde settlements, loggers and orcish guards fell ancient trees while night elf scouts and Alliance warbands threaten the camp. Warsong Labor Camp lies far from the main road and fortified bases such as Splintertree Post. Alliance raiders strike its working peons and watchmen, knowing help may be slow to arrive. Night elves see each felled tree as a desecration. So the camp remains a point of conflict in the war."
     },
@@ -9649,9 +9649,9 @@
     "subzone:wellspring-river": {
       "1": [
         {
-          "duration": 36.96326530612245,
-          "file": "Audio/Transport/full_subzone_wellspring-river-a3345dd7bc9553dedc0b/1-0000.mp3",
-          "sha256": "c8c970f4a6edd57e39552416a602b426b2baada4114138b921c3a1cf6ce76727",
+          "duration": 40.07183673469388,
+          "file": "Audio/Transport/full_subzone_wellspring-river-4ab8563e03f71ed82404/1-0000.mp3",
+          "sha256": "120e0fd6a2188fc39b4b51456e7133eb6171043d9c1368083e9911cc38dae0a4",
           "start": 0
         }
       ],
@@ -9662,22 +9662,22 @@
           "1"
         ]
       },
-      "fullHash": "5bdf83",
-      "generation": "b1daa72796040542291d",
-      "hash": "5bdf83",
+      "fullHash": "54005e",
+      "generation": "27f54b2f21725b6c8e8f",
+      "hash": "54005e",
       "source": {
-        "duration": 36.989388,
+        "duration": 40.097959,
         "file": null,
-        "sha256": "a3345dd7bc9553dedc0bc4074a836db1e682271221e803826b4f0da9d889a1cb"
+        "sha256": "4ab8563e03f71ed8240473054fd4e59d82d8d4714dc8efd690203de27470b93b"
       },
-      "text": "Wellspring River. In Teldrassil, Wellspring River carries water north from Wellspring Lake and over the World Tree's edge to the sea. Timberlings along its banks have grown dangerous. Wellspring River runs north from Wellspring Lake through Teldrassil's forest. At the edge of the great tree, its waters plunge to the sea below.\n\nThe riverbanks have grown unsafe. Timberlings there have gone crazed, attacking travelers and druids who come near the water."
+      "text": "Wellspring River. In Teldrassil, Wellspring River carries water north from Wellspring Lake and over the World Tree's edge to the sea. Timberlings along its banks have grown dangerous. A spring deep within the World Tree feeds Wellspring Lake, and Wellspring River carries the water through Teldrassil's forest. At the edge of the great tree, its waters plunge to the sea below.\n\nThe riverbanks have grown unsafe. Timberlings there have gone crazed, attacking travelers and druids who come near the water."
     },
     "subzone:westbrook-garrison": {
       "1": [
         {
-          "duration": 76.09469387755102,
-          "file": "Audio/Transport/full_subzone_westbrook-garrison-dfe3da7f892d1c5b8b33/1-0000.mp3",
-          "sha256": "f3b599b680edde4e1704462c9f8e02b389fab293e8c1d052ea89b7872fd6b79a",
+          "duration": 71.73224489795919,
+          "file": "Audio/Transport/full_subzone_westbrook-garrison-e92a1b1eef73936f66dd/1-0000.mp3",
+          "sha256": "5e52e673f1e8f8fc03ebfa8763bce07ba53e960f14251f602fa43359bb0636c8",
           "start": 0
         }
       ],
@@ -9689,12 +9689,12 @@
         ]
       },
       "fullHash": "b12354",
-      "generation": "b54f2646d916d3bd518d",
+      "generation": "5ec680b9f3fab64e3c8e",
       "hash": "75d6dc",
       "source": {
-        "duration": 76.120816,
+        "duration": 71.758367,
         "file": null,
-        "sha256": "dfe3da7f892d1c5b8b336caed71f03d19516895efe87c0aaf00353c7602cf6fd"
+        "sha256": "e92a1b1eef73936f66dd966836c4b759361a295c8d2c256f4ca36095ac2f6dc5"
       },
       "text": "Westbrook Garrison. At Westbrook Garrison, Deputy Rainer's few guards watch Elwynn's western road. Gnolls and bandits threaten the border, and the outpost lacks the men and supplies to hold it alone. Westbrook Garrison watches the road where Elwynn Forest thins toward Westfall. Deputy Rainer and a handful of guards patrol the western roads, too few to cover them. Much of the Stormwind Army serves abroad, and indecision in the capital leaves the outpost without needed support.\n\nThieves grow bolder, and Riverpaw gnolls have overrun the southern woods. Marshal Dughan in Goldshire has sent no formal reinforcements, so the guards depend on travelers to help secure the highway. Riverpaw gnolls gather south of Forest's Edge, raiding supply lines and homesteads. The packs follow Hogger, a fearsome chieftain whose forces outnumber the garrison and overwhelm its guards with brute strength.\n\nA high bounty is posted across the outpost. It seeks fighters willing to enter the hills and bring down Hogger before the gnolls press farther east."
     },
@@ -9753,9 +9753,9 @@
     "subzone:whitereach-post": {
       "1": [
         {
-          "duration": 39.732244897959184,
-          "file": "Audio/Transport/full_subzone_whitereach-post-acab3c4dbf0fe128ea7e/1-0000.mp3",
-          "sha256": "e0bf498f3c55c0e9c508056f1b538d71c43889a44f3ee80bfc340cd453c55cf0",
+          "duration": 43.62448979591837,
+          "file": "Audio/Transport/full_subzone_whitereach-post-921a3149d366c5127bf5/1-0000.mp3",
+          "sha256": "8fca8537472472ca540058485961af550ef672287fa096e2d945153607b040bb",
           "start": 0
         }
       ],
@@ -9766,15 +9766,15 @@
           "1"
         ]
       },
-      "fullHash": "937fbd",
-      "generation": "005651c5db2143fd8fcf",
-      "hash": "937fbd",
+      "fullHash": "4fec24",
+      "generation": "8c345ae45c69c237bce8",
+      "hash": "4fec24",
       "source": {
-        "duration": 39.758367,
+        "duration": 43.650612,
         "file": null,
-        "sha256": "acab3c4dbf0fe128ea7ea612cbe65299a1b64e99be40640d71b4461231651808"
+        "sha256": "921a3149d366c5127bf5a836f97f59654659f227b007aa1fd2c139f7360c92cc"
       },
-      "text": "Whitereach Post. Horde travelers find rest at Whitereach Post beside the canyon path in Thousand Needles. Near Camp E'thok, the small camp overlooks the harsh road between Feralas and the salt flats beneath the sandstone pillars. Whitereach Post watches over the canyon road through Thousand Needles. Near Camp E'thok, this modest Horde foothold is one of several posts in the rugged wastes. Scouts monitor travel along the canyon floor between the mesas. Couriers and travelers crossing the contested wastes can stop here, though the post has fewer defenses than the great lift or the major tribal settlements."
+      "text": "Whitereach Post. Horde travelers find rest at Whitereach Post beside the canyon path in Thousand Needles. Near Camp E'thok, the small camp overlooks the harsh road between Feralas and the salt flats beneath the sandstone pillars. The canyon floor of Thousand Needles is rough going, and Whitereach Post watches over it. Near Camp E'thok, this modest Horde foothold is one of several posts in the rugged wastes. Scouts monitor travel along the canyon floor between the mesas. Couriers and travelers crossing the contested wastes can stop here, though the post has fewer defenses than the great lift or the major tribal settlements."
     },
     "subzone:wildbend-river": {
       "1": [
@@ -9983,14 +9983,6 @@
       1581,
       1834
     ],
-    "02e15439351e129d987f21cffe4ef77713416c03f51ca9b278c347ff453f43c3": [
-      291,
-      713,
-      1028,
-      1348,
-      1483,
-      1674
-    ],
     "0315f4da66b7dbe44484f72c7283c988ff8accc7068b7f8fce6aa10e8facb9c9": [
       149,
       314,
@@ -10021,24 +10013,6 @@
       631,
       785,
       974
-    ],
-    "0380d35a012552ecb59870d723a1087d800dab4c39feaa9e5f25a5863481213f": [
-      233,
-      434,
-      573,
-      707,
-      927
-    ],
-    "0382391fb22e6f93824462751fd1fc73041ae9ef944d28b3814be5b80c381cba": [
-      286,
-      536,
-      757,
-      984,
-      1401,
-      1582,
-      1788,
-      2101,
-      2333
     ],
     "04377b4211739188b673b8f23193377fff05550b49ca849d7809087d7a56c688": [
       182,
@@ -10095,6 +10069,13 @@
       1574,
       1807
     ],
+    "0847712d3586ccc635942d9cf11ecccdc4b24cd63460347b93aeaa526c364f7b": [
+      213,
+      431,
+      753,
+      1029,
+      1285
+    ],
     "098f5cd2c04fbbbfd0f17b9a301c1d12afe381878e887cb63ff680dbfcd7a6d4": [
       182,
       367,
@@ -10147,6 +10128,12 @@
       1628,
       1827,
       2006
+    ],
+    "0d59f79d7daeef8a60386dda3cf146c72733dd665387189bba63dda5ec16172d": [
+      294,
+      518,
+      730,
+      963
     ],
     "0da131db6e23453cd8b748ae9dda2a574f77bb5d57d90d7153838e484c564b70": [
       238,
@@ -10226,12 +10213,13 @@
       526,
       684
     ],
-    "1200ebb8305c27102c47f7706451b07b4466d670ff7aafc9db49a9fdd92f9566": [
-      238,
-      600,
-      742,
-      1004,
-      1166
+    "120e0fd6a2188fc39b4b51456e7133eb6171043d9c1368083e9911cc38dae0a4": [
+      139,
+      427,
+      586,
+      780,
+      970,
+      1178
     ],
     "1233fbce8ba93fdfa43ce66f116a245da6dc398a84620180fee882af025c64d5": [
       175,
@@ -10254,21 +10242,6 @@
       1137,
       1424,
       1728
-    ],
-    "1349d7d2b33d05b9cdc0e666e679106bc8e0ca0572dc3eb4421a0df0090f1186": [
-      294,
-      565,
-      1030,
-      1292,
-      1522,
-      1689,
-      1855,
-      2068,
-      2212,
-      2444,
-      2774,
-      2943,
-      3126
     ],
     "144f2675871c85ccfe1e4174ff496870524ea024b834829c8f7a2753bd6ce49c": [
       140,
@@ -10306,6 +10279,16 @@
       709,
       863,
       1022
+    ],
+    "1675372ad4157191454eb46840d1f1cf08cac1c3a068ce11f11f8177a0b6d605": [
+      148,
+      353,
+      590,
+      835,
+      1069,
+      1263,
+      1611,
+      1873
     ],
     "16fa3fda71f592d47b0c7c68c9bf397bfc7e0ec0a63ab10c2cfac086522d741c": [
       318,
@@ -10404,6 +10387,14 @@
       2601,
       2895
     ],
+    "20c2ca3c8bff13b877b87f02ad08acdade9446af20a3afc79a8e7f231b238c25": [
+      436,
+      811,
+      1097,
+      1432,
+      1567,
+      1822
+    ],
     "2319b5231db22aabcfcd0f2a14572821d1c93be1906d39fd4a76d4cb16685ce8": [
       361,
       715
@@ -10422,12 +10413,6 @@
       396,
       617,
       773
-    ],
-    "259e40d82053bab5a9a73cca387218310452e4babe279848934429229793c5c1": [
-      339,
-      511,
-      665,
-      925
     ],
     "263cb0e60ab586c44868bbbf9da135b80c183ee7222f2f17dea67bee23034ed4": [
       365,
@@ -10459,13 +10444,6 @@
       534,
       989,
       1154
-    ],
-    "26dd367bca804d9258701a380641495bab62bd4a445a0ef5438ed06594075e86": [
-      185,
-      344,
-      568,
-      711,
-      932
     ],
     "271560b8b43ed47bf334c6899160d0e2dd663538b76c6eaaebf84c422449261e": [
       137,
@@ -10517,15 +10495,6 @@
       1632,
       1916
     ],
-    "292978b95564b3914313b9a782c0bb3702cf66eb13198fd51202ea45b7c0b937": [
-      372,
-      591,
-      782,
-      1104,
-      1286,
-      1429,
-      1795
-    ],
     "2b3d06331406cd627a5f9fca644be286e0bf26f3e22a90f78960e7bab8b125c6": [
       284,
       461,
@@ -10566,6 +10535,26 @@
       2468,
       2771,
       3031
+    ],
+    "2c5bf0c12e60a49ba9a51ba5c2da9468ea15582f30ba44c37b344b9b230233ef": [
+      159,
+      423,
+      694,
+      982,
+      1334,
+      1523,
+      1898,
+      2111,
+      2355,
+      2645,
+      2846,
+      3056,
+      3370,
+      3520,
+      3675,
+      4000,
+      4169,
+      4319
     ],
     "2c68fb59668bc955bf17bc73402bc337604fd75a8bd5f978b9379fb7922d49be": [
       228,
@@ -10609,6 +10598,13 @@
       1257,
       1435,
       1625
+    ],
+    "2ed244c043b6eef6979ce025d5e5eda3d2bd5cb3d8a5c4b2a259bf99ee4447cb": [
+      326,
+      522,
+      664,
+      937,
+      1072
     ],
     "2fe551b13275d98f012548e76e0a10eb6a4316b2d579bf0991200ac5c7811fc9": [
       367,
@@ -10702,6 +10698,14 @@
       1980,
       2279
     ],
+    "34f4135843552e413cec97d4d2fdd51db5503865d74e54f75468ed72d83366c5": [
+      157,
+      378,
+      677,
+      887,
+      1044,
+      1375
+    ],
     "35130b284ed277004efb0a22d9f943d8f2793e1ce8fc1728d6a0d80b7e347755": [
       232,
       472,
@@ -10765,15 +10769,6 @@
       1856,
       2275
     ],
-    "37863bb3607fe2c9a615af7c4495ef0bec5f1a89920799299a306969297251c9": [
-      240,
-      576,
-      851,
-      1020,
-      1241,
-      1461,
-      1672
-    ],
     "379c1c0de729e23bea4f6e1b87203c7719af59d8ad8705b6e77f97e86debb990": [
       290,
       703,
@@ -10821,10 +10816,12 @@
       1215,
       1385
     ],
-    "3b77b0e4c0bb18d1fa116891159c8120cbd3d36eb29ec80ce5d9d59e88c637de": [
-      235,
-      485,
-      692
+    "3b369890673bcd2c1f7bc5843f6a43ebf345e7dc77f6ede69878c3f68acc7401": [
+      277,
+      597,
+      795,
+      1008,
+      1212
     ],
     "3bb8783a7de09a47515b1a9ba96bbeaa58387975fc6dd984ac4edf7d1aa7e604": [
       306,
@@ -10894,6 +10891,12 @@
       4235,
       4613
     ],
+    "400d3fe2a362f06302e1ec6c86b64f719d19a6cde6b512a9ccd740c66f40520b": [
+      403,
+      568,
+      721,
+      866
+    ],
     "40b95860abd97114c7d07cf409af3c5f8191cbc42b25b472dc8c82318a00fca8": [
       175,
       449,
@@ -10945,6 +10948,12 @@
       1705,
       2059
     ],
+    "42e4f5d93806058a8abbcbd1720d59223b5084b5bf5a92fbc365aeecfa6b87ca": [
+      229,
+      396,
+      620,
+      868
+    ],
     "42f3e9216668627612f12e4d44bcd88a260325a8a77a05eb948ff7ba5109d010": [
       278,
       677,
@@ -10956,6 +10965,14 @@
       2085,
       2284
     ],
+    "4464ebb1c90bed3d44ceb23f1379c12a69fb7b2bad7fd2efc0d44f3a043d7f05": [
+      224,
+      562,
+      754,
+      1201,
+      1599,
+      1798
+    ],
     "45cb015d2f70233e28f167fd8621ee96bf8b159d5796698130de4f7bf0dc275c": [
       214,
       529,
@@ -10963,6 +10980,17 @@
       939,
       1141,
       1479
+    ],
+    "46783080206e7b60848647ed33277bddc390073d45f66d41a054f929bce325dd": [
+      329,
+      573,
+      752,
+      988,
+      1148,
+      1534,
+      1808,
+      2081,
+      2284
     ],
     "46bf2f58554fb6ae5a3bfc908f394aa6d0ab98a187040fd68f3caed759a2df04": [
       206,
@@ -11041,6 +11069,13 @@
       2855,
       3147
     ],
+    "4a042827524fbf1c49208829cb730041fd03c039ca65f6e1ee97b89ee6a94be2": [
+      318,
+      674,
+      957,
+      1258,
+      1485
+    ],
     "4a30541fc3f2d3932804c1a07b74ddaacaf92deacc4f9394371b9eca2eb43fb9": [
       227,
       529,
@@ -11077,19 +11112,6 @@
       1150,
       1371
     ],
-    "4e7090c83208191e1daad612d6ab0496ad94c0ea5f66aa773adced6e57c81a9d": [
-      159,
-      334,
-      678,
-      891,
-      1032,
-      1329,
-      1525,
-      1748,
-      1901,
-      2090,
-      2342
-    ],
     "4f0b32e7ae42075d3eb879029ebac8cdbff584ae7f5d0a3d0451a69664f8bf3f": [
       234,
       458,
@@ -11099,22 +11121,6 @@
       1379,
       1641,
       1827
-    ],
-    "504d2a01eae8bda81414c2657ee5328a5e92a5da301950e2f932d7d1118329cc": [
-      228,
-      419,
-      575,
-      863,
-      1311,
-      1541,
-      1745
-    ],
-    "52374fdfd43d2df64c81abfb20ebf04f11790c42a1bd4db417c1b79211c61f9a": [
-      302,
-      604,
-      872,
-      1024,
-      1340
     ],
     "52a4ed8e9b522c1b4177d93c9da8f0a3e5e51454456db5352074abf5824091e4": [
       257,
@@ -11144,18 +11150,6 @@
       805,
       1138
     ],
-    "549969181f0b1feca6669251cd4b22ad23b944ae5a6af51b524f4637da9d6d58": [
-      307,
-      490,
-      727,
-      1141,
-      1393,
-      1554,
-      1737,
-      1923,
-      2254,
-      2465
-    ],
     "56a0a355cb2689fb8fc1b8c045c5fa661a4aa3e4fb7349f77a1803033a1de38b": [
       315,
       501,
@@ -11165,26 +11159,6 @@
       1501,
       1865,
       2003
-    ],
-    "572c7b8e1ebaeadbf2d098c20f6400279e232e383e6c18eab4235e3471bb0352": [
-      159,
-      339,
-      523,
-      707,
-      991,
-      1194,
-      1410,
-      1568,
-      1763,
-      1999,
-      2195
-    ],
-    "57ec8643b211172eb3706ec0e93125574d8d12d015d02b867a9c50c81d639982": [
-      276,
-      609,
-      798,
-      1150,
-      1344
     ],
     "581da4d82a8e6377828490d6f2c8fe68776edfd8c5cb3adaabfce7581d86feec": [
       197,
@@ -11248,6 +11222,17 @@
       2841,
       3245
     ],
+    "5e52e673f1e8f8fc03ebfa8763bce07ba53e960f14251f602fa43359bb0636c8": [
+      297,
+      563,
+      778,
+      1002,
+      1292,
+      1496,
+      1807,
+      2035,
+      2360
+    ],
     "5e79ffb0584b73a823882bd3e2787e6bda41e374bc78938dc73252ad208bbd87": [
       319,
       691,
@@ -11273,17 +11258,19 @@
       2310,
       2604
     ],
-    "5ff73d250c730c2fa41f1e64e479df79f7032a086bed91b5d9dc7f2449a958ab": [
-      306,
-      487,
-      624,
-      816,
-      1070,
-      1288,
-      1556,
-      1718,
-      1901,
-      2150
+    "5f8846a57c312340e6f194f5089d5703a5d78691b29831d6f7bef41e3f4d8abf": [
+      304,
+      529,
+      749
+    ],
+    "6316d55cc49e3812b63dd691dc698cc693be3baa9f596655a6e60d5558f89de3": [
+      153,
+      321,
+      663,
+      831,
+      1046,
+      1226,
+      1617
     ],
     "638a40e404a8b28125ee8a7bda696a94868ba8ee306dc9f14c2d0eb72abb5d7f": [
       248,
@@ -11387,14 +11374,16 @@
       373,
       567
     ],
-    "6927491f8817bc670bc0c5a2629a0d94f5e956f8123e1d07f399a90dbf1d6309": [
-      326,
-      460,
-      692,
-      1021,
-      1438,
-      1662,
-      1849
+    "6950a626cf4dbaff51dcb4180c67a04b1246d0c08c9a6818c910aed30df42b3b": [
+      264,
+      604,
+      818,
+      1056,
+      1287,
+      1498,
+      1720,
+      1996,
+      2197
     ],
     "6a6c29d78cd4481592c738681a5ce5799d1e66431d5abedba24109bfb7095b58": [
       261,
@@ -11410,18 +11399,6 @@
       228,
       437
     ],
-    "6bd0768b0959685bbe1d4bbb7d1bb408ff5d519b17736ed519778583fc4e7c81": [
-      197,
-      429,
-      750,
-      1051,
-      1312
-    ],
-    "6ee0600c9d152dfc0e5db85d7d76ae87ddbdf5cc18f920d3b725413ad4cf2f30": [
-      233,
-      432,
-      620
-    ],
     "6f2d6f2e300322148b8f3fb262bb146ff1191814ee8744eea5a32c7e4fed0594": [
       277,
       435,
@@ -11433,6 +11410,18 @@
       1745,
       1931,
       2109
+    ],
+    "7098e0a80ccd69de2fe95634b14429bce9411aaf3c701566887b31c1606a698f": [
+      173,
+      388,
+      578,
+      728,
+      934,
+      1210,
+      1440,
+      1902,
+      2088,
+      2463
     ],
     "72301238ddb999972956c1de7a1dc2e3e0fc986c923a1729a1ee8fff1ca356a6": [
       251,
@@ -11459,6 +11448,15 @@
       1402,
       1563,
       1711
+    ],
+    "7326a7a56c5de561495bf9ff01b9918fca75e647f70dc7d64af17e9a6c62d63b": [
+      286,
+      482,
+      651,
+      866,
+      1120,
+      1298,
+      1490
     ],
     "73503199cbc2eeeb0818efb2385f5a9d1bb4459c38b9835b01735151808210c8": [
       176,
@@ -11531,15 +11529,6 @@
       1865,
       2010
     ],
-    "783934ae431cdf5db2ed8cc8b84178c03de96cb7cf67e600817d6ff50db43cd0": [
-      245,
-      454,
-      613,
-      819,
-      997,
-      1304,
-      1547
-    ],
     "7867ce3da6f351d1fb517047a988d909a64a940caf2c666b9b610ba459464d95": [
       177,
       455,
@@ -11594,14 +11583,11 @@
       887,
       1128
     ],
-    "7a589c5760143b5b222669dbd2750f8ec2455c0baea01727e4463f0795839371": [
-      168,
-      308,
-      503,
-      696,
-      1136,
-      1530,
-      1711
+    "7be933628f993f7542912558ee1791d6e77f499ba0336297d856d94542eba677": [
+      432,
+      675,
+      940,
+      1180
     ],
     "7cd2c5bac8783ebd02e4b8c84c588a953d6a6b47c00f75ca508feda43e141151": [
       265,
@@ -11665,6 +11651,17 @@
       922,
       1262
     ],
+    "84b53b8986d9fda0de3f5c7ede7b7728f267fca78ae7e2ec81e035b3b70e1fc0": [
+      278,
+      534,
+      740,
+      1161,
+      1455,
+      1729,
+      1972,
+      2171,
+      2381
+    ],
     "84ef080ae2f4c84730c6bc4070241f73b115a47eacee52e37d84eaea61ff2251": [
       187,
       417,
@@ -11672,6 +11669,18 @@
       863,
       1158,
       1400
+    ],
+    "85d56a174d1e64770562f0abc803b1f3cf7c4833aa6c8ab4b4cd3e437ee3e523": [
+      178,
+      327,
+      466,
+      637,
+      790,
+      1040,
+      1292,
+      1584,
+      1730,
+      2105
     ],
     "8653185f157ee9f97984a4a1d00349f7badd464bcf7b52ed42c013d97a9d0298": [
       180,
@@ -11716,16 +11725,6 @@
       1783,
       2071
     ],
-    "8945fd9c5ca9daa0be2400703454ee42ec24626fca38ee0bcbe5ed91368276db": [
-      220,
-      523,
-      663,
-      1096,
-      1321,
-      1487,
-      1671,
-      1937
-    ],
     "894d11adfdf3b90dd6d7af337820886e745698ee36207b3fd6e6f6952007ef93": [
       258,
       446,
@@ -11734,15 +11733,6 @@
       1166,
       1342,
       1514
-    ],
-    "899a12840d68a4c1c55255704c7f4cc09791de0375a870cc4b6950fb45d0329d": [
-      157,
-      557,
-      778,
-      1075,
-      1290,
-      1553,
-      1856
     ],
     "89e796a8fdd4a46966bfe62c1db66ae11b59df2fce3ded4c7d025b58f52ae1fb": [
       215,
@@ -11767,6 +11757,31 @@
       1838,
       2090,
       2297
+    ],
+    "8a455fe27df70b0677ed5d99462f5a05aae263c23ab876b747199393acd20cd4": [
+      173,
+      342,
+      606,
+      1075,
+      1344,
+      1573,
+      1744,
+      1913,
+      2096,
+      2258,
+      2483,
+      2825,
+      2993,
+      3177
+    ],
+    "8a5080937f112246a4d0621e613440581eb8ade0b850ebaf1aac7089d69431e7": [
+      367,
+      630,
+      857,
+      1149,
+      1364,
+      1577,
+      1949
     ],
     "8b1d18d9441ea2d66eda65587bbeca221536dc4db7036485c5fba5ecec170656": [
       208,
@@ -11799,14 +11814,6 @@
       632,
       839
     ],
-    "8d7c94821271306c449367be8c59dddce71242eaa41527437ac996838f8e0bde": [
-      219,
-      545,
-      737,
-      954,
-      1122,
-      1504
-    ],
     "8f215b44aae157ea095ce1dd369a23c47193a910c15ef8f7b6c0d3376624132b": [
       166,
       310,
@@ -11814,6 +11821,14 @@
       651,
       816,
       1016
+    ],
+    "8fca8537472472ca540058485961af550ef672287fa096e2d945153607b040bb": [
+      302,
+      643,
+      880,
+      1116,
+      1287,
+      1468
     ],
     "8fdc5a10ec6bba5dbafed0c5ea22f2326b3cf8fb001aa09f6597de4e840fbc46": [
       194,
@@ -11880,6 +11895,19 @@
       279,
       462,
       766
+    ],
+    "94d8f2c6321916299c1325ab983ccea25c13de584833ae8e3d66b345b85e7446": [
+      222,
+      473,
+      694,
+      924,
+      1225,
+      1388,
+      1853,
+      2016,
+      2208,
+      2464,
+      2732
     ],
     "96767e11aa41c769cd0effad8978a6c76f45dd71d742419c00881e1efc296032": [
       150,
@@ -11979,6 +12007,14 @@
       2817,
       2954
     ],
+    "9bf1380af2c6d8e31c76dc18b1c6c036a7274261b63070e1c06200bb02a94a84": [
+      293,
+      502,
+      650,
+      1010,
+      1210,
+      1468
+    ],
     "9c2d43f87544dfb8970e764b99e3094eed84a130ebe4b7db0f3f8a34d0c92a87": [
       383,
       540,
@@ -12013,17 +12049,6 @@
       280,
       578
     ],
-    "a07beb6ee8e60cd832f333b1139f1172d36b549d9a4f26856622ea0bc7673916": [
-      207,
-      541,
-      744,
-      906,
-      1144,
-      1356,
-      1592,
-      1875,
-      2069
-    ],
     "a0c4c3acbb9594ab81f4f622526be9329cd47abb60832788ec412aac22cdc4b4": [
       252,
       628,
@@ -12045,25 +12070,6 @@
       2179,
       2572,
       2856
-    ],
-    "a1fff35017b405cebbf78d8c9649cac42dcfd07f225f594e3793a3cb70ae06b4": [
-      347,
-      625,
-      933,
-      1150,
-      1454,
-      1811,
-      2020,
-      2264,
-      2529,
-      2741,
-      3083,
-      3271,
-      3413,
-      3560,
-      3867,
-      4023,
-      4176
     ],
     "a21405c0467dbe46f09ba352c676fd5be8f098d0b7a8fd347b714c62b98bb523": [
       306,
@@ -12173,6 +12179,14 @@
       2412,
       2584
     ],
+    "a64ce22aba72b6a72d3cebe2d168e1d97b23d38603c0d12e8ad5f53f37bb53d6": [
+      139,
+      476,
+      635,
+      860,
+      1007,
+      1172
+    ],
     "a698bbe16d81767a7b350f1889f635e3679a1ec77de7d2374838a646e9eac515": [
       187,
       375,
@@ -12216,6 +12230,24 @@
       957,
       1103
     ],
+    "a9478442f9b620368eca4dbe1fde85db9ea863cb3b67432d2e538d86a458ae67": [
+      159,
+      320,
+      641,
+      903,
+      1096,
+      1313,
+      1460,
+      1648,
+      1868
+    ],
+    "a96b197994d2d076bc46141239e635506f2eeeec38cad1c2b9ceabcc8d84bfeb": [
+      312,
+      533,
+      704,
+      932,
+      1141
+    ],
     "aa9da990a68b0b685a37e89dc4576f5ac90832b56f8f0b79371f8cae7d71c444": [
       224,
       415,
@@ -12253,14 +12285,6 @@
       1093,
       1358
     ],
-    "ad2f7535c2aea3bb327bac66e1687e8a2fabfaba710b09705dbee0ea49e19750": [
-      216,
-      552,
-      755,
-      959,
-      1163,
-      1329
-    ],
     "ad3dbe371a32c17fd0ac9d6fc2130df1ea788ed2fb12cb13c220ce0da9a72b28": [
       207,
       453,
@@ -12294,13 +12318,6 @@
       1204,
       1520
     ],
-    "ae585f90b6dde7ed616129df720297b7026e1f2a2ad39e35ffe32fc85f3720a0": [
-      241,
-      461,
-      610,
-      895,
-      1050
-    ],
     "ae86e8ee8b9915cbeb7e54bd0d40fd8abf2c07f8c3f8450aac9dc48fbdcf6c5a": [
       178,
       565,
@@ -12329,18 +12346,6 @@
       2190,
       2370,
       2592
-    ],
-    "aef4d3ecc97cfc2704234314cededfbe7ccad33cd0d2b077d79f661cc32c6840": [
-      219,
-      426,
-      593,
-      736,
-      1016,
-      1327,
-      1540,
-      1810,
-      2207,
-      2528
     ],
     "af1d403bf46e3a23832bf4b1190f4df24a53a6360f0d7067f231ca3503564ab9": [
       237,
@@ -12390,16 +12395,6 @@
       1060,
       1255
     ],
-    "b01ce6b179c5ff1d22078921d118a48c067fd4d7d5f13962ebbc324530cc28e7": [
-      279,
-      582,
-      805,
-      946,
-      1198,
-      1353,
-      1646,
-      1855
-    ],
     "b10e146e16016c7f9970e4104c30601af5109288f2a5a8d0d7b5922ebebebc04": [
       242,
       590,
@@ -12423,6 +12418,16 @@
       1163,
       1534
     ],
+    "b3218d71c6b467d024a9f32d6427c1f2c97ce77eb17e884ab2384ff52e15cb6a": [
+      278,
+      587,
+      738,
+      1154,
+      1382,
+      1547,
+      1733,
+      1983
+    ],
     "b3afb89d9b3b2f59a0c53e534bbf31103125f17395afc242455daae4e63631fc": [
       186,
       425,
@@ -12432,14 +12437,6 @@
       1174,
       1330
     ],
-    "b45cea843177149fd2c5a9f97f88c65db1b499d42bd09a4561c776290f56f992": [
-      221,
-      417,
-      641,
-      882,
-      1068,
-      1315
-    ],
     "b57e9390221c2d6b3768418fd7810e6925d995749c5eb1fb97cdbdf31c1722aa": [
       217,
       402,
@@ -12447,6 +12444,17 @@
       1094,
       1239,
       1494
+    ],
+    "b59870d6028ebdbeffd867d098ff82b0f3df3b6b071df47edec907f6457dcab5": [
+      390,
+      556,
+      696,
+      1004,
+      1264,
+      1469,
+      1694,
+      1945,
+      2369
     ],
     "b5e122ca3b739fa629f88ff1e504d7112d7694abf9f394f57c04332917ea2312": [
       296,
@@ -12508,6 +12516,17 @@
       572,
       861,
       1142
+    ],
+    "b83a704309c6ab01899c1a7dd4ec6e9dbc0f9651ddd38f7672f16f96e6eaf28d": [
+      277,
+      411,
+      724,
+      931,
+      1167,
+      1398,
+      1551,
+      1750,
+      2090
     ],
     "b8a06f28081b40914efe77e67116de9685752308b4bc821a4cdee75b11625324": [
       298,
@@ -12591,6 +12610,16 @@
       1360,
       1540,
       1697
+    ],
+    "bc895eaf7590466e4716bf4ca426f03569842a760cf2efb0a713acb760d64bb3": [
+      341,
+      558,
+      695,
+      914,
+      1089,
+      1316,
+      1549,
+      1757
     ],
     "bcda635b2c1f46dfcbf757c3490dad23b7815b5de8cfece8bb809ff7e62a5894": [
       209,
@@ -12777,20 +12806,14 @@
       711,
       899
     ],
-    "c84e5dea4f1420391dfed2a7115784c0890672ef577d4f1a6a65d968dca5424c": [
-      181,
-      351,
-      489,
-      670,
-      835
-    ],
-    "c8c970f4a6edd57e39552416a602b426b2baada4114138b921c3a1cf6ce76727": [
-      144,
-      427,
-      582,
-      732,
-      898,
-      1148
+    "c9cbd1eb8f84ca9c8221ff90f048c7cde66e48d133029f81c66c8f07312dd1b1": [
+      151,
+      317,
+      689,
+      843,
+      1103,
+      1256,
+      1455
     ],
     "ca5816e982696fb7d1c343d5ce0f36d052ae9412f1f482e36a29c5d8844f97da": [
       269,
@@ -12855,6 +12878,15 @@
       859,
       1026
     ],
+    "cd1c057e94dfce06831d8344d90e3976a4a61b82993ed82aca45809fc100f239": [
+      359,
+      662,
+      911,
+      1046,
+      1444,
+      1727,
+      1945
+    ],
     "cd96343eee3d46401f289bb4706bc37aa1e1aaa4e094d1ec6a2aa7b3dccd4543": [
       295,
       560,
@@ -12870,13 +12902,6 @@
       1208,
       1386,
       1657
-    ],
-    "cfe124c9d9a314bdef247f192f8e139ce9a448e850766be4ab597a904b1c31a4": [
-      185,
-      476,
-      625,
-      895,
-      1090
     ],
     "d0b45c4ae2479e782629e975e91013db05cc75c53aeffbad71ec045f47dfe988": [
       206,
@@ -12902,17 +12927,6 @@
       1106,
       1363,
       1645
-    ],
-    "d11aa2263435ef8b06d1e96878fa6578decd51bffa8af32cbfb141fc818f967b": [
-      218,
-      456,
-      733,
-      937,
-      1076,
-      1218,
-      1420,
-      1614,
-      1861
     ],
     "d146574cec0c6d35e1585b125983f9c16b73428b021d912029a215f1db26f7cf": [
       268,
@@ -13053,10 +13067,12 @@
       1920,
       2140
     ],
-    "dabb119eaea5611b62e5c3eba54cecde4159681178a57c38c73e9a8d65994cb4": [
-      266,
-      414,
-      762
+    "dac97dece088f0c1039d3640865a276066ad47576da1ce68925c482a5d3097bf": [
+      317,
+      497,
+      703,
+      1002,
+      1223
     ],
     "db0883f9aea9ff74f13fe7aa6a1dd8424cf44d7d94379950d97c19875b911549": [
       251,
@@ -13075,13 +13091,6 @@
       988,
       1172
     ],
-    "dba762f4cb873be9cde7cdf83a186a85cfa78a3ef72452044395148ebd6b7f1e": [
-      225,
-      390,
-      559,
-      822,
-      1014
-    ],
     "dbc82f8380b2841fecbc227699f91483c26028882bf38910a4fb601464fad468": [
       246,
       509,
@@ -13093,18 +13102,11 @@
       2219,
       2367
     ],
-    "dc7b95a9e591014334f8984882961bdb91938180f755b411ee9839dd3d0d6c8c": [
-      264,
-      602,
-      856,
-      1039,
-      1330,
-      1550,
-      1816,
-      2188,
-      2376,
-      2586,
-      2728
+    "dc6c4a60e98db3184a25ef88c4018889c4a581460751cbb94895ac49106762d5": [
+      366,
+      544,
+      747,
+      929
     ],
     "dc8888713b9313b033b19bb677ad77b44895788bb58451c83548d3bdcce6bb11": [
       195,
@@ -13157,6 +13159,18 @@
       1282,
       1541
     ],
+    "df5127eb034c773c40740d7bc6cf4571de35ae7b43df8958efd1748e21c9fdca": [
+      338,
+      594,
+      736,
+      912,
+      1065,
+      1493,
+      1682,
+      1888,
+      2188,
+      2416
+    ],
     "e0653c2289bc0e310a63857c826e8d2696b5e9ee1d6dec2f0b22a3318984a122": [
       364,
       539,
@@ -13171,13 +13185,6 @@
       829,
       988,
       1142
-    ],
-    "e0bf498f3c55c0e9c508056f1b538d71c43889a44f3ee80bfc340cd453c55cf0": [
-      247,
-      576,
-      739,
-      986,
-      1149
     ],
     "e13b123aa2dd7df8d84568430e19f64c41883eaf2e818ee5aab4764942383c89": [
       258,
@@ -13221,11 +13228,23 @@
       2611,
       2882
     ],
-    "e38cb5a63e3098aeffca51fe9c62db968eb351ada6ffd10da9c9bcffb1852615": [
-      368,
-      592,
-      859,
-      1095
+    "e3aececc11f4663bc7a18f84c1b9f6f3b188b65ec22a0a94ec962a4e634a8527": [
+      341,
+      612,
+      840,
+      1058,
+      1200,
+      1346,
+      1573,
+      1789,
+      1960
+    ],
+    "e3bdca4961bb1b50a3aa86272af157724d127fc953dd267698553737f4d2cfa7": [
+      355,
+      627,
+      869,
+      1096,
+      1321
     ],
     "e3f7f7ebb018be5e02b2f11e99a9ea5940fc7ed4d577cb4e5ac2e4e9bd1bbbfc": [
       181,
@@ -13241,15 +13260,6 @@
       740,
       978
     ],
-    "e46f9d2870d18a7ae1e0a8c9b537af666822d8f5a940fcb0e42156bbf44b84b5": [
-      217,
-      406,
-      578,
-      771,
-      995,
-      1154,
-      1315
-    ],
     "e54a0fc5589b748d99d7d047ad7937b3303e34c8408c2a21ee438926dc519226": [
       250,
       431,
@@ -13258,17 +13268,6 @@
       1174,
       1375,
       1522
-    ],
-    "e54dbd21f26eaa3ff65e9669efa9f3bed1de2dd352d3fe2fda261d9abd0a05a6": [
-      281,
-      718,
-      910,
-      1127,
-      1288,
-      1532,
-      1691,
-      1894,
-      2230
     ],
     "e5609df9634d0345e7ba29f892e4a0d4fd72ae9796f528b243d6073528b4a20c": [
       267,
@@ -13286,6 +13285,19 @@
       679,
       863
     ],
+    "e71b5634f86512f770c0d32776f662c64a5d5dafbdf09d8495014dd5144124ff": [
+      160,
+      339,
+      511,
+      727,
+      1101,
+      1342,
+      1498,
+      1649,
+      1810,
+      2107,
+      2319
+    ],
     "e88a2ee6ba026333192aa8201b8202a08e1c2298e696c1cfd037a2590f6594cf": [
       199,
       442,
@@ -13298,6 +13310,15 @@
       599,
       835,
       1178
+    ],
+    "ea5f63a6956322a8004192ead0bc1565567f93dd364fba2a27870a46d76ed874": [
+      296,
+      537,
+      773,
+      1009,
+      1176,
+      1368,
+      1625
     ],
     "ead1602bc9d388482127b91da0e4cc4c9dca8e8594b5e680040b765611a9b825": [
       269,
@@ -13346,6 +13367,15 @@
       1558,
       1941
     ],
+    "f1a9ada2bead4551177a0449c6c069bf02bb8d8b13f5cb56a5b2bd27bdccff87": [
+      329,
+      654,
+      851,
+      1066,
+      1338,
+      1540,
+      1707
+    ],
     "f25866d6de7054ee5853c87f51aa9282c189db14ae100742935394eef96031ec": [
       263,
       533,
@@ -13356,49 +13386,6 @@
       1871,
       2126,
       2320
-    ],
-    "f25ffb56bbf5ea4b555189b99caba12210954da29c30a8333251697d5a93491f": [
-      195,
-      417,
-      611,
-      831,
-      983,
-      1237,
-      1479,
-      1690,
-      1862,
-      2043
-    ],
-    "f2953612d1dda7522dcdaab76078cb5a8f41591ee43530af7eccfbadb34bf9e5": [
-      476,
-      743,
-      1004,
-      1187,
-      1381,
-      1618
-    ],
-    "f2fc44dca44fc0fd6f06c8d9204bfac7ada8a505b89a0880dedc05a1ccbb0daa": [
-      268,
-      570,
-      716,
-      978,
-      1210,
-      1498,
-      1634,
-      2007
-    ],
-    "f3b599b680edde4e1704462c9f8e02b389fab293e8c1d052ea89b7872fd6b79a": [
-      248,
-      536,
-      763,
-      996,
-      1307,
-      1524,
-      1861,
-      2004,
-      2205,
-      2487,
-      2633
     ],
     "f5d93b8f14aa593389a451b899902839dee2da6f7a313559d0e0b2cd01624524": [
       315,
@@ -13434,6 +13421,29 @@
       836,
       1074,
       1451
+    ],
+    "f7565d24a6f3bab94dcd6acc9e842bc721d12de35ee7152fc98bfc6a3ec71dbb": [
+      339,
+      687,
+      904,
+      1045,
+      1335,
+      1542,
+      1749,
+      2126,
+      2379,
+      2593
+    ],
+    "f7924e93a16ed6551a6824edb2682da32423af05f9b36493e9eff93a5d367060": [
+      258,
+      571,
+      764,
+      911,
+      1115,
+      1258,
+      1632,
+      1887,
+      2126
     ],
     "f795a02fe7f26bc716111b3a5c17480f2c3997eabd5b0cd0acd2495ffa2008b7": [
       189,
@@ -13478,6 +13488,13 @@
       446,
       677,
       866
+    ],
+    "f8bddcb36f210883f5cb9d9e0b5e2f4a92cb4142b4c7276563bf213ce795a2f5": [
+      260,
+      574,
+      749,
+      964,
+      1294
     ],
     "f8dc010245dfc582d52ebbd09786f7bd10df22f42d9f7d5dc4e719bccc5307bc": [
       190,
@@ -13539,12 +13556,10 @@
       1079,
       1370
     ],
-    "fdbd478691af1cb51d1d347285966612bae6720e9635c62c2c164018688d5c0c": [
-      266,
-      550,
-      797,
-      1029,
-      1249
+    "fd76627d433fb65b11237277efdbc0646282221ead651702b6820aae653816e3": [
+      275,
+      547,
+      745
     ],
     "fdf62823b82790f9c761800d57826836bed1e613328292f01ae6bfb23e9efbd8": [
       211,
@@ -13553,16 +13568,6 @@
       1080,
       1395,
       1661
-    ],
-    "fe6dc28a7876f4a94b746b98a6d0ed53c13fdba313fcdd6a654ccdf335930fba": [
-      237,
-      445,
-      610,
-      807,
-      962,
-      1302,
-      1535,
-      1767
     ],
     "ff86b92ce20080db6d210166147012610d5fa915fcec7125abce37ffe924fa9a": [
       265,
@@ -13605,9 +13610,6 @@
       "1349": 2,
       "417": 1
     },
-    "02e15439351e129d987f21cffe4ef77713416c03f51ca9b278c347ff453f43c3": {
-      "713": 1
-    },
     "0315f4da66b7dbe44484f72c7283c988ff8accc7068b7f8fce6aa10e8facb9c9": {
       "1509": 2,
       "689": 1
@@ -13617,13 +13619,6 @@
     },
     "03565bddcb2de89c5ba0c1b8d0bc3091474ed823fffea544f72bdcfba3e7e49e": {
       "416": 1
-    },
-    "0380d35a012552ecb59870d723a1087d800dab4c39feaa9e5f25a5863481213f": {
-      "434": 1
-    },
-    "0382391fb22e6f93824462751fd1fc73041ae9ef944d28b3814be5b80c381cba": {
-      "1401": 2,
-      "536": 1
     },
     "04377b4211739188b673b8f23193377fff05550b49ca849d7809087d7a56c688": {
       "541": 1
@@ -13639,6 +13634,9 @@
     "070f9b4e01d26b325d199da22b4d0226cd7f999c832c80071173d9c2bcdcaa13": {
       "1213": 2,
       "380": 1
+    },
+    "0847712d3586ccc635942d9cf11ecccdc4b24cd63460347b93aeaa526c364f7b": {
+      "753": 1
     },
     "098f5cd2c04fbbbfd0f17b9a301c1d12afe381878e887cb63ff680dbfcd7a6d4": {
       "367": 1,
@@ -13659,6 +13657,9 @@
     "0cf14b6f5cbf190244a1b38157ee6cf15d739d0689032e1725cefa86d6b51747": {
       "1300": 2,
       "473": 1
+    },
+    "0d59f79d7daeef8a60386dda3cf146c72733dd665387189bba63dda5ec16172d": {
+      "518": 1
     },
     "0da131db6e23453cd8b748ae9dda2a574f77bb5d57d90d7153838e484c564b70": {
       "461": 1
@@ -13690,8 +13691,8 @@
     "10e22d0e650ba8160d9f9182d843e530dd566e4dcfdc3ad595d0046466d68b78": {
       "297": 1
     },
-    "1200ebb8305c27102c47f7706451b07b4466d670ff7aafc9db49a9fdd92f9566": {
-      "600": 1
+    "120e0fd6a2188fc39b4b51456e7133eb6171043d9c1368083e9911cc38dae0a4": {
+      "586": 1
     },
     "1233fbce8ba93fdfa43ce66f116a245da6dc398a84620180fee882af025c64d5": {
       "1637": 2,
@@ -13700,10 +13701,6 @@
     "1296392d4a45308f678d2ebcd37dd06513183420020b4b6066e57a96d2ced899": {
       "1424": 2,
       "489": 1
-    },
-    "1349d7d2b33d05b9cdc0e666e679106bc8e0ca0572dc3eb4421a0df0090f1186": {
-      "1030": 1,
-      "2212": 2
     },
     "144f2675871c85ccfe1e4174ff496870524ea024b834829c8f7a2753bd6ce49c": {
       "439": 1
@@ -13717,6 +13714,10 @@
     },
     "15d60e364ed792fc044fd34a6310cb4b07018b3ed1a36128577becb2618b9ee1": {
       "437": 1
+    },
+    "1675372ad4157191454eb46840d1f1cf08cac1c3a068ce11f11f8177a0b6d605": {
+      "1611": 2,
+      "590": 1
     },
     "16fa3fda71f592d47b0c7c68c9bf397bfc7e0ec0a63ab10c2cfac086522d741c": {
       "2485": 2,
@@ -13751,6 +13752,9 @@
       "1902": 2,
       "652": 1
     },
+    "20c2ca3c8bff13b877b87f02ad08acdade9446af20a3afc79a8e7f231b238c25": {
+      "811": 1
+    },
     "2319b5231db22aabcfcd0f2a14572821d1c93be1906d39fd4a76d4cb16685ce8": {
       "361": 1
     },
@@ -13760,9 +13764,6 @@
     },
     "24c839bb3e763273a4c34fac2b0e039d472f24d1102c585bce5ac9440155b04b": {
       "396": 1
-    },
-    "259e40d82053bab5a9a73cca387218310452e4babe279848934429229793c5c1": {
-      "339": 1
     },
     "263cb0e60ab586c44868bbbf9da135b80c183ee7222f2f17dea67bee23034ed4": {
       "1591": 3,
@@ -13777,9 +13778,6 @@
     "26d1775eff87b67f1b752fc4ba212110441e1ba6dd770628211f1508a3a6cf59": {
       "296": 1,
       "989": 2
-    },
-    "26dd367bca804d9258701a380641495bab62bd4a445a0ef5438ed06594075e86": {
-      "344": 1
     },
     "271560b8b43ed47bf334c6899160d0e2dd663538b76c6eaaebf84c422449261e": {
       "1766": 2,
@@ -13798,9 +13796,6 @@
       "1448": 2,
       "460": 1
     },
-    "292978b95564b3914313b9a782c0bb3702cf66eb13198fd51202ea45b7c0b937": {
-      "782": 1
-    },
     "2b3d06331406cd627a5f9fca644be286e0bf26f3e22a90f78960e7bab8b125c6": {
       "893": 1
     },
@@ -13815,6 +13810,11 @@
       "2256": 2,
       "534": 1
     },
+    "2c5bf0c12e60a49ba9a51ba5c2da9468ea15582f30ba44c37b344b9b230233ef": {
+      "1898": 2,
+      "3370": 3,
+      "694": 1
+    },
     "2c68fb59668bc955bf17bc73402bc337604fd75a8bd5f978b9379fb7922d49be": {
       "798": 1
     },
@@ -13828,6 +13828,9 @@
     "2deb62f2701c6801c02b081fc9d9aca56f23eff8a6e178f3a2a904e614aa6b49": {
       "1257": 2,
       "486": 1
+    },
+    "2ed244c043b6eef6979ce025d5e5eda3d2bd5cb3d8a5c4b2a259bf99ee4447cb": {
+      "326": 1
     },
     "2fe551b13275d98f012548e76e0a10eb6a4316b2d579bf0991200ac5c7811fc9": {
       "536": 1
@@ -13860,6 +13863,9 @@
       "1475": 2,
       "537": 1
     },
+    "34f4135843552e413cec97d4d2fdd51db5503865d74e54f75468ed72d83366c5": {
+      "677": 1
+    },
     "35130b284ed277004efb0a22d9f943d8f2793e1ce8fc1728d6a0d80b7e347755": {
       "1527": 2,
       "472": 1
@@ -13883,9 +13889,6 @@
       "1543": 2,
       "487": 1
     },
-    "37863bb3607fe2c9a615af7c4495ef0bec5f1a89920799299a306969297251c9": {
-      "576": 1
-    },
     "379c1c0de729e23bea4f6e1b87203c7719af59d8ad8705b6e77f97e86debb990": {
       "703": 1
     },
@@ -13903,8 +13906,8 @@
     "3a1df4f9572d00f1cba77bda57733019d4cd875b6d81c199e4c7b888b5aedd91": {
       "633": 1
     },
-    "3b77b0e4c0bb18d1fa116891159c8120cbd3d36eb29ec80ce5d9d59e88c637de": {
-      "235": 1
+    "3b369890673bcd2c1f7bc5843f6a43ebf345e7dc77f6ede69878c3f68acc7401": {
+      "597": 1
     },
     "3bb8783a7de09a47515b1a9ba96bbeaa58387975fc6dd984ac4edf7d1aa7e604": {
       "1882": 2,
@@ -13926,6 +13929,9 @@
       "3602": 3,
       "715": 1
     },
+    "400d3fe2a362f06302e1ec6c86b64f719d19a6cde6b512a9ccd740c66f40520b": {
+      "403": 1
+    },
     "40b95860abd97114c7d07cf409af3c5f8191cbc42b25b472dc8c82318a00fca8": {
       "1600": 2,
       "633": 1
@@ -13945,12 +13951,23 @@
       "1403": 2,
       "530": 1
     },
+    "42e4f5d93806058a8abbcbd1720d59223b5084b5bf5a92fbc365aeecfa6b87ca": {
+      "396": 1
+    },
     "42f3e9216668627612f12e4d44bcd88a260325a8a77a05eb948ff7ba5109d010": {
       "1749": 2,
       "677": 1
     },
+    "4464ebb1c90bed3d44ceb23f1379c12a69fb7b2bad7fd2efc0d44f3a043d7f05": {
+      "1201": 2,
+      "562": 1
+    },
     "45cb015d2f70233e28f167fd8621ee96bf8b159d5796698130de4f7bf0dc275c": {
       "529": 1
+    },
+    "46783080206e7b60848647ed33277bddc390073d45f66d41a054f929bce325dd": {
+      "1534": 2,
+      "573": 1
     },
     "46bf2f58554fb6ae5a3bfc908f394aa6d0ab98a187040fd68f3caed759a2df04": {
       "574": 1
@@ -13979,6 +13996,9 @@
       "2040": 2,
       "718": 1
     },
+    "4a042827524fbf1c49208829cb730041fd03c039ca65f6e1ee97b89ee6a94be2": {
+      "674": 1
+    },
     "4a30541fc3f2d3932804c1a07b74ddaacaf92deacc4f9394371b9eca2eb43fb9": {
       "1382": 2,
       "529": 1
@@ -13996,19 +14016,8 @@
       "1150": 2,
       "507": 1
     },
-    "4e7090c83208191e1daad612d6ab0496ad94c0ea5f66aa773adced6e57c81a9d": {
-      "1748": 2,
-      "678": 1
-    },
     "4f0b32e7ae42075d3eb879029ebac8cdbff584ae7f5d0a3d0451a69664f8bf3f": {
       "458": 1
-    },
-    "504d2a01eae8bda81414c2657ee5328a5e92a5da301950e2f932d7d1118329cc": {
-      "1311": 2,
-      "419": 1
-    },
-    "52374fdfd43d2df64c81abfb20ebf04f11790c42a1bd4db417c1b79211c61f9a": {
-      "604": 1
     },
     "52a4ed8e9b522c1b4177d93c9da8f0a3e5e51454456db5352074abf5824091e4": {
       "1105": 2,
@@ -14021,20 +14030,9 @@
     "544700876a726cfc8e42d7b1cc8f2b87f91f1bd5d6ab88816921701b55511e31": {
       "468": 1
     },
-    "549969181f0b1feca6669251cd4b22ad23b944ae5a6af51b524f4637da9d6d58": {
-      "1554": 2,
-      "490": 1
-    },
     "56a0a355cb2689fb8fc1b8c045c5fa661a4aa3e4fb7349f77a1803033a1de38b": {
       "1501": 2,
       "501": 1
-    },
-    "572c7b8e1ebaeadbf2d098c20f6400279e232e383e6c18eab4235e3471bb0352": {
-      "1568": 2,
-      "707": 1
-    },
-    "57ec8643b211172eb3706ec0e93125574d8d12d015d02b867a9c50c81d639982": {
-      "609": 1
     },
     "581da4d82a8e6377828490d6f2c8fe68776edfd8c5cb3adaabfce7581d86feec": {
       "452": 1
@@ -14055,6 +14053,10 @@
       "2000": 2,
       "674": 1
     },
+    "5e52e673f1e8f8fc03ebfa8763bce07ba53e960f14251f602fa43359bb0636c8": {
+      "1807": 2,
+      "563": 1
+    },
     "5e79ffb0584b73a823882bd3e2787e6bda41e374bc78938dc73252ad208bbd87": {
       "1984": 2,
       "691": 1
@@ -14063,9 +14065,11 @@
       "1845": 2,
       "596": 1
     },
-    "5ff73d250c730c2fa41f1e64e479df79f7032a086bed91b5d9dc7f2449a958ab": {
-      "1718": 2,
-      "624": 1
+    "5f8846a57c312340e6f194f5089d5703a5d78691b29831d6f7bef41e3f4d8abf": {
+      "529": 1
+    },
+    "6316d55cc49e3812b63dd691dc698cc693be3baa9f596655a6e60d5558f89de3": {
+      "663": 1
     },
     "638a40e404a8b28125ee8a7bda696a94868ba8ee306dc9f14c2d0eb72abb5d7f": {
       "1566": 2,
@@ -14105,9 +14109,9 @@
     "68d55bf83d6a3d3ca1bd9a03bee61e41cba450ad9f57c181a26e43f014aa272b": {
       "220": 1
     },
-    "6927491f8817bc670bc0c5a2629a0d94f5e956f8123e1d07f399a90dbf1d6309": {
-      "1438": 2,
-      "326": 1
+    "6950a626cf4dbaff51dcb4180c67a04b1246d0c08c9a6818c910aed30df42b3b": {
+      "1720": 2,
+      "818": 1
     },
     "6a6c29d78cd4481592c738681a5ce5799d1e66431d5abedba24109bfb7095b58": {
       "1403": 2,
@@ -14116,15 +14120,13 @@
     "6ab8a3570f0a9489679818a2631942320cf98e44f5c43955ad3eb837d318557e": {
       "228": 1
     },
-    "6bd0768b0959685bbe1d4bbb7d1bb408ff5d519b17736ed519778583fc4e7c81": {
-      "750": 1
-    },
-    "6ee0600c9d152dfc0e5db85d7d76ae87ddbdf5cc18f920d3b725413ad4cf2f30": {
-      "432": 1
-    },
     "6f2d6f2e300322148b8f3fb262bb146ff1191814ee8744eea5a32c7e4fed0594": {
       "1436": 2,
       "660": 1
+    },
+    "7098e0a80ccd69de2fe95634b14429bce9411aaf3c701566887b31c1606a698f": {
+      "1902": 2,
+      "728": 1
     },
     "72301238ddb999972956c1de7a1dc2e3e0fc986c923a1729a1ee8fff1ca356a6": {
       "1242": 2,
@@ -14136,6 +14138,10 @@
     "730f190159818edd644cbb47bacbf6c91e4c0ab9b1394663cbea864599ae425b": {
       "1402": 2,
       "505": 1
+    },
+    "7326a7a56c5de561495bf9ff01b9918fca75e647f70dc7d64af17e9a6c62d63b": {
+      "1120": 2,
+      "482": 1
     },
     "73503199cbc2eeeb0818efb2385f5a9d1bb4459c38b9835b01735151808210c8": {
       "1574": 2,
@@ -14163,10 +14169,6 @@
       "1576": 2,
       "607": 1
     },
-    "783934ae431cdf5db2ed8cc8b84178c03de96cb7cf67e600817d6ff50db43cd0": {
-      "1304": 2,
-      "454": 1
-    },
     "7867ce3da6f351d1fb517047a988d909a64a940caf2c666b9b610ba459464d95": {
       "1080": 1,
       "2534": 2,
@@ -14184,9 +14186,8 @@
       "316": 1,
       "887": 2
     },
-    "7a589c5760143b5b222669dbd2750f8ec2455c0baea01727e4463f0795839371": {
-      "1136": 2,
-      "503": 1
+    "7be933628f993f7542912558ee1791d6e77f499ba0336297d856d94542eba677": {
+      "432": 1
     },
     "7cd2c5bac8783ebd02e4b8c84c588a953d6a6b47c00f75ca508feda43e141151": {
       "663": 1
@@ -14212,9 +14213,17 @@
     "818450068faf2c567fc97f7c04c296ad45ef060c9e0465482e6be0dc03464621": {
       "495": 1
     },
+    "84b53b8986d9fda0de3f5c7ede7b7728f267fca78ae7e2ec81e035b3b70e1fc0": {
+      "1729": 2,
+      "740": 1
+    },
     "84ef080ae2f4c84730c6bc4070241f73b115a47eacee52e37d84eaea61ff2251": {
       "1158": 2,
       "417": 1
+    },
+    "85d56a174d1e64770562f0abc803b1f3cf7c4833aa6c8ab4b4cd3e437ee3e523": {
+      "1584": 2,
+      "637": 1
     },
     "8653185f157ee9f97984a4a1d00349f7badd464bcf7b52ed42c013d97a9d0298": {
       "1724": 2,
@@ -14233,16 +14242,8 @@
       "1551": 2,
       "542": 1
     },
-    "8945fd9c5ca9daa0be2400703454ee42ec24626fca38ee0bcbe5ed91368276db": {
-      "1487": 2,
-      "523": 1
-    },
     "894d11adfdf3b90dd6d7af337820886e745698ee36207b3fd6e6f6952007ef93": {
       "446": 1
-    },
-    "899a12840d68a4c1c55255704c7f4cc09791de0375a870cc4b6950fb45d0329d": {
-      "1290": 2,
-      "557": 1
     },
     "89e796a8fdd4a46966bfe62c1db66ae11b59df2fce3ded4c7d025b58f52ae1fb": {
       "2020": 2,
@@ -14251,6 +14252,14 @@
     "8a3ff225e663b1263c3a86e5e047c4d3bf01e26434c6d200633b4d14e8897980": {
       "1540": 2,
       "591": 1
+    },
+    "8a455fe27df70b0677ed5d99462f5a05aae263c23ab876b747199393acd20cd4": {
+      "1075": 1,
+      "2258": 2
+    },
+    "8a5080937f112246a4d0621e613440581eb8ade0b850ebaf1aac7089d69431e7": {
+      "1364": 2,
+      "630": 1
     },
     "8b1d18d9441ea2d66eda65587bbeca221536dc4db7036485c5fba5ecec170656": {
       "1173": 2,
@@ -14266,11 +14275,11 @@
     "8d341c2481c6908e542aa32bddf978a6c56b6b925cc2deaaa884a84d714cd998": {
       "254": 1
     },
-    "8d7c94821271306c449367be8c59dddce71242eaa41527437ac996838f8e0bde": {
-      "545": 1
-    },
     "8f215b44aae157ea095ce1dd369a23c47193a910c15ef8f7b6c0d3376624132b": {
       "816": 1
+    },
+    "8fca8537472472ca540058485961af550ef672287fa096e2d945153607b040bb": {
+      "643": 1
     },
     "8fdc5a10ec6bba5dbafed0c5ea22f2326b3cf8fb001aa09f6597de4e840fbc46": {
       "1548": 2,
@@ -14297,6 +14306,10 @@
     },
     "930eea82296328eacc75457c3cf6938a59b8f00f6854f0b8b9a690993a9b4196": {
       "279": 1
+    },
+    "94d8f2c6321916299c1325ab983ccea25c13de584833ae8e3d66b345b85e7446": {
+      "1853": 2,
+      "924": 1
     },
     "96767e11aa41c769cd0effad8978a6c76f45dd71d742419c00881e1efc296032": {
       "572": 1
@@ -14335,6 +14348,9 @@
       "2147": 2,
       "534": 1
     },
+    "9bf1380af2c6d8e31c76dc18b1c6c036a7274261b63070e1c06200bb02a94a84": {
+      "502": 1
+    },
     "9c2d43f87544dfb8970e764b99e3094eed84a130ebe4b7db0f3f8a34d0c92a87": {
       "383": 1
     },
@@ -14349,21 +14365,12 @@
     "9f581819c4746c63768b1683a5e6bfb60aad508880cddcb4c5eb084dac974345": {
       "280": 1
     },
-    "a07beb6ee8e60cd832f333b1139f1172d36b549d9a4f26856622ea0bc7673916": {
-      "1592": 2,
-      "744": 1
-    },
     "a0c4c3acbb9594ab81f4f622526be9329cd47abb60832788ec412aac22cdc4b4": {
       "628": 1
     },
     "a1211abd71c71f1e9e1eda01ea3300eeada6a3b607bef2b2636e4df1320e5e8d": {
       "1803": 2,
       "709": 1
-    },
-    "a1fff35017b405cebbf78d8c9649cac42dcfd07f225f594e3793a3cb70ae06b4": {
-      "1811": 2,
-      "3271": 3,
-      "625": 1
     },
     "a21405c0467dbe46f09ba352c676fd5be8f098d0b7a8fd347b714c62b98bb523": {
       "510": 1
@@ -14401,6 +14408,9 @@
       "1818": 2,
       "502": 1
     },
+    "a64ce22aba72b6a72d3cebe2d168e1d97b23d38603c0d12e8ad5f53f37bb53d6": {
+      "635": 1
+    },
     "a698bbe16d81767a7b350f1889f635e3679a1ec77de7d2374838a646e9eac515": {
       "1596": 2,
       "689": 1
@@ -14416,6 +14426,13 @@
     "a93fef45be350b450d524560438aae5e2cfe05baae62642950c4ce07c6f009c6": {
       "388": 1
     },
+    "a9478442f9b620368eca4dbe1fde85db9ea863cb3b67432d2e538d86a458ae67": {
+      "1460": 2,
+      "641": 1
+    },
+    "a96b197994d2d076bc46141239e635506f2eeeec38cad1c2b9ceabcc8d84bfeb": {
+      "533": 1
+    },
     "aa9da990a68b0b685a37e89dc4576f5ac90832b56f8f0b79371f8cae7d71c444": {
       "2373": 2,
       "962": 1
@@ -14426,9 +14443,6 @@
     },
     "ab51f5a9abc2747010cf42f1b023d37252d526a5dc7b189a5dae7aea2a755898": {
       "598": 1
-    },
-    "ad2f7535c2aea3bb327bac66e1687e8a2fabfaba710b09705dbee0ea49e19750": {
-      "552": 1
     },
     "ad3dbe371a32c17fd0ac9d6fc2130df1ea788ed2fb12cb13c220ce0da9a72b28": {
       "1464": 2,
@@ -14441,9 +14455,6 @@
     "ae0a3865bfcf622e3ed564461950297817b113f2d46be34cc00191f255f35949": {
       "446": 1
     },
-    "ae585f90b6dde7ed616129df720297b7026e1f2a2ad39e35ffe32fc85f3720a0": {
-      "241": 1
-    },
     "ae86e8ee8b9915cbeb7e54bd0d40fd8abf2c07f8c3f8450aac9dc48fbdcf6c5a": {
       "1447": 2,
       "565": 1
@@ -14454,10 +14465,6 @@
     "aea88b67912e791de4cfe1029b855d8d863dcf017f3e3d57c9401a6e37156513": {
       "1828": 2,
       "528": 1
-    },
-    "aef4d3ecc97cfc2704234314cededfbe7ccad33cd0d2b077d79f661cc32c6840": {
-      "1810": 2,
-      "736": 1
     },
     "af1d403bf46e3a23832bf4b1190f4df24a53a6360f0d7067f231ca3503564ab9": {
       "594": 1
@@ -14477,9 +14484,6 @@
     "b00dbac378bc7d308aba66628feffffca3a376211af832aa4cddb02afba7f97e": {
       "752": 1
     },
-    "b01ce6b179c5ff1d22078921d118a48c067fd4d7d5f13962ebbc324530cc28e7": {
-      "1353": 2
-    },
     "b10e146e16016c7f9970e4104c30601af5109288f2a5a8d0d7b5922ebebebc04": {
       "590": 1
     },
@@ -14490,16 +14494,21 @@
     "b2f71ddc387953e26dec7d3168cc580a742f3bd390332d4289f6861d58d108b1": {
       "487": 1
     },
+    "b3218d71c6b467d024a9f32d6427c1f2c97ce77eb17e884ab2384ff52e15cb6a": {
+      "1547": 2,
+      "587": 1
+    },
     "b3afb89d9b3b2f59a0c53e534bbf31103125f17395afc242455daae4e63631fc": {
       "1174": 2,
       "425": 1
     },
-    "b45cea843177149fd2c5a9f97f88c65db1b499d42bd09a4561c776290f56f992": {
-      "417": 1
-    },
     "b57e9390221c2d6b3768418fd7810e6925d995749c5eb1fb97cdbdf31c1722aa": {
       "1094": 2,
       "402": 1
+    },
+    "b59870d6028ebdbeffd867d098ff82b0f3df3b6b071df47edec907f6457dcab5": {
+      "1694": 2,
+      "696": 1
     },
     "b5e122ca3b739fa629f88ff1e504d7112d7694abf9f394f57c04332917ea2312": {
       "1713": 2,
@@ -14524,6 +14533,10 @@
     },
     "b7fea00c9263c400653f3d304a66d2999fe1d48155728c7ffab11bf6af812184": {
       "572": 1
+    },
+    "b83a704309c6ab01899c1a7dd4ec6e9dbc0f9651ddd38f7672f16f96e6eaf28d": {
+      "1551": 2,
+      "724": 1
     },
     "b8a06f28081b40914efe77e67116de9685752308b4bc821a4cdee75b11625324": {
       "1574": 2,
@@ -14551,6 +14564,9 @@
     "bc1bb48f136abb903462f504f0f298b8f2811dc724c5256d316c8e8142896049": {
       "1540": 2,
       "627": 1
+    },
+    "bc895eaf7590466e4716bf4ca426f03569842a760cf2efb0a713acb760d64bb3": {
+      "695": 1
     },
     "bcda635b2c1f46dfcbf757c3490dad23b7815b5de8cfece8bb809ff7e62a5894": {
       "1176": 2,
@@ -14626,11 +14642,8 @@
     "c84847e35f90ad8cdd96b4c1fb3fde636b52e5f9940b3c849ad5184913359a49": {
       "443": 1
     },
-    "c84e5dea4f1420391dfed2a7115784c0890672ef577d4f1a6a65d968dca5424c": {
-      "351": 1
-    },
-    "c8c970f4a6edd57e39552416a602b426b2baada4114138b921c3a1cf6ce76727": {
-      "582": 1
+    "c9cbd1eb8f84ca9c8221ff90f048c7cde66e48d133029f81c66c8f07312dd1b1": {
+      "689": 1
     },
     "ca5816e982696fb7d1c343d5ce0f36d052ae9412f1f482e36a29c5d8844f97da": {
       "502": 1
@@ -14655,15 +14668,16 @@
     "ccd9732c4d083d88e370a626b8ae6415f7ca1746e21232325f5141a881de6850": {
       "488": 1
     },
+    "cd1c057e94dfce06831d8344d90e3976a4a61b82993ed82aca45809fc100f239": {
+      "1444": 2,
+      "662": 1
+    },
     "cd96343eee3d46401f289bb4706bc37aa1e1aaa4e094d1ec6a2aa7b3dccd4543": {
       "560": 1
     },
     "ce509504a7674943b3f6477c96779b93e21a6f179f18321dd9985bc9dfd8ba08": {
       "1386": 2,
       "503": 1
-    },
-    "cfe124c9d9a314bdef247f192f8e139ce9a448e850766be4ab597a904b1c31a4": {
-      "476": 1
     },
     "d0b45c4ae2479e782629e975e91013db05cc75c53aeffbad71ec045f47dfe988": {
       "1396": 2,
@@ -14675,10 +14689,6 @@
     "d1070867f3147118e363dbb723385667f6f9a76bf3c60601e5272c468f505bb9": {
       "1363": 2,
       "501": 1
-    },
-    "d11aa2263435ef8b06d1e96878fa6578decd51bffa8af32cbfb141fc818f967b": {
-      "1218": 2,
-      "456": 1
     },
     "d146574cec0c6d35e1585b125983f9c16b73428b021d912029a215f1db26f7cf": {
       "268": 1
@@ -14735,8 +14745,8 @@
       "1632": 2,
       "566": 1
     },
-    "dabb119eaea5611b62e5c3eba54cecde4159681178a57c38c73e9a8d65994cb4": {
-      "266": 1
+    "dac97dece088f0c1039d3640865a276066ad47576da1ce68925c482a5d3097bf": {
+      "497": 1
     },
     "db0883f9aea9ff74f13fe7aa6a1dd8424cf44d7d94379950d97c19875b911549": {
       "1468": 2,
@@ -14745,16 +14755,12 @@
     "db336e60f77493470f7fb1f38e9d8f7b09cda07b169552d944cd275b86bba850": {
       "470": 1
     },
-    "dba762f4cb873be9cde7cdf83a186a85cfa78a3ef72452044395148ebd6b7f1e": {
-      "390": 1
-    },
     "dbc82f8380b2841fecbc227699f91483c26028882bf38910a4fb601464fad468": {
       "1572": 2,
       "509": 1
     },
-    "dc7b95a9e591014334f8984882961bdb91938180f755b411ee9839dd3d0d6c8c": {
-      "1816": 2,
-      "856": 1
+    "dc6c4a60e98db3184a25ef88c4018889c4a581460751cbb94895ac49106762d5": {
+      "366": 1
     },
     "dc8888713b9313b033b19bb677ad77b44895788bb58451c83548d3bdcce6bb11": {
       "1236": 2,
@@ -14774,14 +14780,15 @@
     "defb9439ebaa004681c853c2bbd963216bd0103ba32b0eb6bda44650adc736d1": {
       "752": 1
     },
+    "df5127eb034c773c40740d7bc6cf4571de35ae7b43df8958efd1748e21c9fdca": {
+      "1493": 2,
+      "594": 1
+    },
     "e0653c2289bc0e310a63857c826e8d2696b5e9ee1d6dec2f0b22a3318984a122": {
       "364": 1
     },
     "e0b3eada8c45368995555751609d6af230ea564d6a12f71a746a6a090e0c5785": {
       "392": 1
-    },
-    "e0bf498f3c55c0e9c508056f1b538d71c43889a44f3ee80bfc340cd453c55cf0": {
-      "576": 1
     },
     "e13b123aa2dd7df8d84568430e19f64c41883eaf2e818ee5aab4764942383c89": {
       "405": 1
@@ -14797,8 +14804,12 @@
       "1915": 2,
       "638": 1
     },
-    "e38cb5a63e3098aeffca51fe9c62db968eb351ada6ffd10da9c9bcffb1852615": {
-      "368": 1
+    "e3aececc11f4663bc7a18f84c1b9f6f3b188b65ec22a0a94ec962a4e634a8527": {
+      "1346": 2,
+      "612": 1
+    },
+    "e3bdca4961bb1b50a3aa86272af157724d127fc953dd267698553737f4d2cfa7": {
+      "627": 1
     },
     "e3f7f7ebb018be5e02b2f11e99a9ea5940fc7ed4d577cb4e5ac2e4e9bd1bbbfc": {
       "1103": 2,
@@ -14807,17 +14818,9 @@
     "e457b4576cb64f5271acac7f25cec645ab1ccda399c28fd32e1e137c76c69147": {
       "369": 1
     },
-    "e46f9d2870d18a7ae1e0a8c9b537af666822d8f5a940fcb0e42156bbf44b84b5": {
-      "406": 1,
-      "995": 2
-    },
     "e54a0fc5589b748d99d7d047ad7937b3303e34c8408c2a21ee438926dc519226": {
       "1174": 2,
       "431": 1
-    },
-    "e54dbd21f26eaa3ff65e9669efa9f3bed1de2dd352d3fe2fda261d9abd0a05a6": {
-      "1691": 2,
-      "718": 1
     },
     "e5609df9634d0345e7ba29f892e4a0d4fd72ae9796f528b243d6073528b4a20c": {
       "1281": 2,
@@ -14826,11 +14829,19 @@
     "e5ce4cfffda24c5e26c6f00c0ce3274c1727ecf6f97cdada89d3aab71aa193c4": {
       "216": 1
     },
+    "e71b5634f86512f770c0d32776f662c64a5d5dafbdf09d8495014dd5144124ff": {
+      "1498": 2,
+      "511": 1
+    },
     "e88a2ee6ba026333192aa8201b8202a08e1c2298e696c1cfd037a2590f6594cf": {
       "442": 1
     },
     "e908c4236377964d04518a766bf5aad0e9eb0ed919193ff10762efa3968fa58e": {
       "599": 1
+    },
+    "ea5f63a6956322a8004192ead0bc1565567f93dd364fba2a27870a46d76ed874": {
+      "1176": 2,
+      "537": 1
     },
     "ead1602bc9d388482127b91da0e4cc4c9dca8e8594b5e680040b765611a9b825": {
       "2178": 2,
@@ -14848,25 +14859,13 @@
       "1381": 2,
       "584": 1
     },
+    "f1a9ada2bead4551177a0449c6c069bf02bb8d8b13f5cb56a5b2bd27bdccff87": {
+      "1338": 2,
+      "329": 1
+    },
     "f25866d6de7054ee5853c87f51aa9282c189db14ae100742935394eef96031ec": {
       "1610": 2,
       "533": 1
-    },
-    "f25ffb56bbf5ea4b555189b99caba12210954da29c30a8333251697d5a93491f": {
-      "1479": 2,
-      "611": 1
-    },
-    "f2953612d1dda7522dcdaab76078cb5a8f41591ee43530af7eccfbadb34bf9e5": {
-      "1187": 2,
-      "476": 1
-    },
-    "f2fc44dca44fc0fd6f06c8d9204bfac7ada8a505b89a0880dedc05a1ccbb0daa": {
-      "1498": 2,
-      "570": 1
-    },
-    "f3b599b680edde4e1704462c9f8e02b389fab293e8c1d052ea89b7872fd6b79a": {
-      "1861": 2,
-      "536": 1
     },
     "f5d93b8f14aa593389a451b899902839dee2da6f7a313559d0e0b2cd01624524": {
       "315": 1
@@ -14884,6 +14883,14 @@
     "f6be2da1774621ac1519fce1c29a24d695b29a7fa9ac940c2055fbb761fd02c3": {
       "658": 1
     },
+    "f7565d24a6f3bab94dcd6acc9e842bc721d12de35ee7152fc98bfc6a3ec71dbb": {
+      "1749": 2,
+      "687": 1
+    },
+    "f7924e93a16ed6551a6824edb2682da32423af05f9b36493e9eff93a5d367060": {
+      "1632": 2,
+      "571": 1
+    },
     "f795a02fe7f26bc716111b3a5c17480f2c3997eabd5b0cd0acd2495ffa2008b7": {
       "1041": 1,
       "3144": 2
@@ -14897,6 +14904,9 @@
     },
     "f89a74b7dac1fd5d6c23ebff01968cda687403ebfd83b7afe9a4e47eb0006645": {
       "446": 1
+    },
+    "f8bddcb36f210883f5cb9d9e0b5e2f4a92cb4142b4c7276563bf213ce795a2f5": {
+      "574": 1
     },
     "f8dc010245dfc582d52ebbd09786f7bd10df22f42d9f7d5dc4e719bccc5307bc": {
       "1365": 2,
@@ -14920,15 +14930,11 @@
     "fce4b796ea449151bf0610ee62f0e629d46433789095be30b370ffc913a39868": {
       "414": 1
     },
-    "fdbd478691af1cb51d1d347285966612bae6720e9635c62c2c164018688d5c0c": {
-      "550": 1
+    "fd76627d433fb65b11237277efdbc0646282221ead651702b6820aae653816e3": {
+      "275": 1
     },
     "fdf62823b82790f9c761800d57826836bed1e613328292f01ae6bfb23e9efbd8": {
       "694": 1
-    },
-    "fe6dc28a7876f4a94b746b98a6d0ed53c13fdba313fcdd6a654ccdf335930fba": {
-      "1302": 2,
-      "445": 1
     },
     "ff86b92ce20080db6d210166147012610d5fa915fcec7125abce37ffe924fa9a": {
       "471": 1

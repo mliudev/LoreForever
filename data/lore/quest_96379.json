@@ -1,0 +1,79 @@
+{
+ "key": "quest:96379",
+ "type": "quest",
+ "name": "State Secrets",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96379
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You bring documents recovered from Westfall to a goblin who deals in asset recovery. He offers to take the papers off your hands while insisting they are worthless.",
+ "sections": [
+  {
+   "title": "The Documents",
+   "body": "A goblin who deals in asset recovery wants to inspect the documents you recovered from Westfall. You ask what they mean and what he might pay for them. As he opens the box, his reaction suggests the papers catch his interest.",
+   "spoiler": 0
+  },
+  {
+   "title": "His Offer",
+   "body": "Rix looks over the papers and then calls them worthless. He offers you something for your effort and says he will dispose of the documents, while warning you against haggling.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Rix?",
+   "aliases": [
+    "rix goblin",
+    "asset recovery goblin"
+   ],
+   "answer": "Rix is a goblin who deals in asset recovery and examines documents you recovered from Westfall."
+  },
+  {
+   "q": "What documents do I bring Rix?",
+   "aliases": [
+    "westfall papers",
+    "document box"
+   ],
+   "answer": "You bring Rix the documents in a box that you recovered from Westfall."
+  },
+  {
+   "q": "What does Rix offer?",
+   "aliases": [
+    "rix payment",
+    "what will he pay"
+   ],
+   "answer": "Rix offers you something for your effort and says he will take the documents for disposal."
+  },
+  {
+   "q": "Does Rix think the papers are valuable?",
+   "aliases": [
+    "are papers valuable",
+    "rix likes documents"
+   ],
+   "answer": "Rix first reacts with strong interest, then claims the documents are trash."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "asset recovery",
+  "document box",
+  "documents",
+  "goblin",
+  "rix",
+  "state secrets",
+  "westfall"
+ ],
+ "related": [
+  "zone:westfall",
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: State Secrets"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+ "key": "quest:4292",
+ "type": "quest",
+ "name": "The Bait for Lar'korwi",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4292
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Torwa Pathfinder asks you to use his pouch to summon Lar'korwi in Un'Goro Crater. Bring Lar'korwi's Head back to Torwa near the crater entrance.",
+ "sections": [
+  {
+   "title": "Torwa's Request",
+   "body": "Torwa Pathfinder waits near the entrance to Un'Goro Crater with a pouch meant to draw Lar'korwi out. Use what it holds to summon Lar'korwi, then bring the creature down. Torwa asks you to return with its head.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help?",
+   "aliases": [
+    "who wants this",
+    "who gave this quest"
+   ],
+   "answer": "Torwa Pathfinder asks you to summon Lar'korwi with the contents of his pouch and return with Lar'korwi's Head."
+  },
+  {
+   "q": "What is Torwa asking me to do?",
+   "aliases": [
+    "what do i do",
+    "lar'korwi quest"
+   ],
+   "answer": "Use the contents of Torwa's Pouch to summon and defeat Lar'korwi, then bring Lar'korwi's Head to Torwa."
+  },
+  {
+   "q": "Where do I bring Lar'korwi's Head?",
+   "aliases": [
+    "where to take head",
+    "torwa location"
+   ],
+   "answer": "Bring Lar'korwi's Head to Torwa Pathfinder near the entrance to Un'Goro Crater."
+  },
+  {
+   "q": "What is in Torwa's Pouch?",
+   "aliases": [
+    "pouch contents",
+    "what's in the pouch"
+   ],
+   "answer": "The request refers to the contents of Torwa's Pouch, but does not name them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "lar'korwi",
+  "lar'korwi's head",
+  "summon lar'korwi",
+  "torwa pathfinder",
+  "torwa's pouch",
+  "un'goro crater"
+ ],
+ "related": [
+  "npc:torwa-pathfinder",
+  "zone:ungoro"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Bait for Lar'korwi"
+ ]
+}

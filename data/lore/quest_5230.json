@@ -1,0 +1,69 @@
+{
+ "key": "quest:5230",
+ "type": "quest",
+ "name": "Return to the Bulwark",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5230
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Shadow Priestess Vandis waits at the Bulwark in the Western Plaguelands for a filled Felstone Field bottle.",
+ "sections": [
+  {
+   "title": "A Bottle for Vandis",
+   "body": "At the Bulwark in the Western Plaguelands, Shadow Priestess Vandis is waiting for you. Bring her the filled bottle from Felstone Field.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for the bottle?",
+   "aliases": [
+    "who wants the bottle",
+    "Vandis bottle",
+    "bottle for who"
+   ],
+   "answer": "Shadow Priestess Vandis is waiting for it at the Bulwark."
+  },
+  {
+   "q": "Where do I bring the filled bottle?",
+   "aliases": [
+    "where bring bottle",
+    "Bulwark bottle",
+    "where is Vandis"
+   ],
+   "answer": "Bring it to Shadow Priestess Vandis at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "What bottle does Vandis need?",
+   "aliases": [
+    "which bottle",
+    "Felstone bottle",
+    "filled bottle"
+   ],
+   "answer": "She is waiting for the filled Felstone Field bottle."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bulwark",
+  "felstone field",
+  "filled bottle",
+  "return to the bulwark",
+  "shadow priestess vandis",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:bulwark",
+  "zone:westernplaguelands",
+  "subzone:felstone-field"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to the Bulwark"
+ ]
+}

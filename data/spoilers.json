@@ -203,7 +203,7 @@
    "3": 1,
    "5": 1
   },
-  "summary": "A bundle of Atal\u2019ai artifacts is carried from the Pool of Tears to an exiled priest in the Hinterlands, where its purpose can be learned."
+  "summary": "A bundle of Atal’ai artifacts is carried from the Pool of Tears to an exiled priest in the Hinterlands, where its purpose can be learned."
  },
  "item:bundle-of-crocolisk-skins": {},
  "item:bundle-of-hides": {},
@@ -248,7 +248,7 @@
    "3": 1,
    "4": 1
   },
-  "summary": "The Chains of Hematus are bindings found in Lethlor Ravine. Garek or Gorn seeks them alongside Blacklash\u2019s bindings in the Badlands."
+  "summary": "The Chains of Hematus are bindings found in Lethlor Ravine. Garek or Gorn seeks them alongside Blacklash’s bindings in the Badlands."
  },
  "item:charred-horn": {},
  "item:chest-of-containment-coffers": {},
@@ -692,7 +692,7 @@
   "faq": {
    "4": 1
   },
-  "summary": "Baron Vardus\u2019s severed head is proof of Southshore\u2019s hunt for the former Alterac noble. Magistrate Maleb seeks justice for the brutality visited upon the town."
+  "summary": "Baron Vardus’s severed head is proof of Southshore’s hunt for the former Alterac noble. Magistrate Maleb seeks justice for the brutality visited upon the town."
  },
  "item:head-of-bazil-thredd": {},
  "item:head-of-deepfury": {},
@@ -851,7 +851,7 @@
    "2": 1,
    "3": 1
   },
-  "summary": "Along the Southfury River, Kron\u2019s amulet recalls a young orc hunter who went missing."
+  "summary": "Along the Southfury River, Kron’s amulet recalls a young orc hunter who went missing."
  },
  "item:kurzen-s-head": {
   "faq": {
@@ -1157,7 +1157,7 @@
  "item:quinn-s-potion": {},
  "item:rackmore-s-golden-key": {},
  "item:rackmore-s-silver-key": {
-  "summary": "Rackmore\u2019s Silver Key is lost among the makrura of Desolace. It is sought by those looking for Rackmore\u2019s hidden treasure."
+  "summary": "Rackmore’s Silver Key is lost among the makrura of Desolace. It is sought by those looking for Rackmore’s hidden treasure."
  },
  "item:rage-scar-yeti-hide": {},
  "item:ran-bloodtooth-s-skull": {},
@@ -1418,14 +1418,14 @@
    "2": 1,
    "5": 1
   },
-  "summary": "Slagtree\u2019s Lost Tools are a stolen set of smithing tools sought by Smith Slagtree in Revantusk Village. He asks you to search for them after Vilebranch trolls invade the village."
+  "summary": "Slagtree’s Lost Tools are a stolen set of smithing tools sought by Smith Slagtree in Revantusk Village. He asks you to search for them after Vilebranch trolls invade the village."
  },
  "item:sleepers-key": {},
  "item:small-brass-key": {
   "faq": {
    "4": 1
   },
-  "summary": "The Small Brass Key is hidden in a ledger book at Kurzen\u2019s Compound. It may fit a strongbox in the Stockpile."
+  "summary": "The Small Brass Key is hidden in a ledger book at Kurzen’s Compound. It may fit a strongbox in the Stockpile."
  },
  "item:small-stone-shard": {},
  "item:smithing-tuyere": {},
@@ -1486,7 +1486,7 @@
    "4": 1,
    "5": 1
   },
-  "summary": "Stoley\u2019s Bottle holds Steamwheedle bilge rum, sent to Booty Bay for Sea Wolf MacKinley. MacKinley is meant to taste the rum and judge its harshness."
+  "summary": "Stoley’s Bottle holds Steamwheedle bilge rum, sent to Booty Bay for Sea Wolf MacKinley. MacKinley is meant to taste the rum and judge its harshness."
  },
  "item:stoley-s-shipment": {},
  "item:stone-circle": {},
@@ -1596,7 +1596,7 @@
   "faq": {
    "4": 1
   },
-  "summary": "At Bal\u2019lal Ruins, the tablet called Moon Over the Vale bears the First Troll Legend. Brother Nimetz seeks its markings for his studies of the troll legends."
+  "summary": "At Bal’lal Ruins, the tablet called Moon Over the Vale bears the First Troll Legend. Brother Nimetz seeks its markings for his studies of the troll legends."
  },
  "item:the-fourth-troll-legend": {},
  "item:the-general-s-response": {},
@@ -1751,7 +1751,7 @@
   "faq": {
    "5": 1
   },
-  "summary": "Warchief\u2019s Orders are a dispatch carried by a Horde force bound for the Blasted Lands. You can find them in Stagalbog Cave after murlocs ambush the force."
+  "summary": "Warchief’s Orders are a dispatch carried by a Horde force bound for the Blasted Lands. You can find them in Stagalbog Cave after murlocs ambush the force."
  },
  "item:warsong-axe-shipment": {},
  "item:warsong-oil": {},
@@ -2714,7 +2714,7 @@
   "remove_keywords": [
    "katrana prestor"
   ],
-  "summary": "In Dustwallow Marsh, Onyxia tends her brood and schemes to bring the mortal realms under black dragonflight rule. She is Deathwing\u2019s daughter, while her brother Nefarian gathers armies in Blackrock Spire."
+  "summary": "In Dustwallow Marsh, Onyxia tends her brood and schemes to bring the mortal realms under black dragonflight rule. She is Deathwing’s daughter, while her brother Nefarian gathers armies in Blackrock Spire."
  },
  "npc:orendil-broadleaf": {},
  "npc:orenthil-whisperwind": {},
@@ -8681,5 +8681,69 @@
   }
  },
  "zone:winterspring": {},
- "zone:zephras": {}
+ "zone:zephras": {},
+ "quest:8471": {
+  "faq": {
+   "1": 1,
+   "2": 1,
+   "3": 1
+  }
+ },
+ "quest:91770": {
+  "faq": {
+   "5": 1
+  }
+ },
+ "quest:91923": {
+  "faq": {
+   "5": 1
+  }
+ },
+ "quest:92008": {
+  "faq": {
+   "4": 1
+  }
+ },
+ "quest:92612": {
+  "faq": {
+   "4": 1,
+   "5": 1
+  }
+ },
+ "quest:93971": {
+  "faq": {
+   "2": 1,
+   "4": 1,
+   "5": 1
+  }
+ },
+ "quest:94479": {
+  "faq": {
+   "3": 1,
+   "4": 1,
+   "5": 1
+  }
+ },
+ "quest:94782": {
+  "faq": {
+   "4": 1,
+   "5": 1
+  }
+ },
+ "quest:95316": {
+  "faq": {
+   "5": 1
+  }
+ },
+ "quest:95317": {
+  "faq": {
+   "5": 1
+  }
+ },
+ "quest:95320": {
+  "faq": {
+   "3": 1,
+   "4": 1
+  }
+ }
 }

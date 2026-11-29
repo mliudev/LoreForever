@@ -2,28 +2,28 @@
   "_readme": "Which zip on the public repo's \"audio\" release holds each voice pack's recordings, which aren't in its git history (LOR-133). scripts/release.sh writes it with each release (scripts/audio_assets.py manifest); the release workflow puts the recordings back from it (fetch). Don't edit it by hand.",
   "packs": {
     "LoreForever_Voice_Default": {
-      "asset": "LoreForever_Voice_Default-df627757a31bbc49.zip",
-      "fingerprint": "df627757a31bbc49dd3baffdad65d833692dc334e6bf032149a66dcc23d9f303",
+      "asset": "LoreForever_Voice_Default-20c0438270535102.zip",
+      "fingerprint": "20c043827053510201f90ddf94759290e67de05c4a2467c5e5bf8c6410717be2",
       "files": 299,
-      "bytes": 136891318
+      "bytes": 136935205
     },
     "LoreForever_Voice_Default_Alliance": {
-      "asset": "LoreForever_Voice_Default_Alliance-b285635bc47aab07.zip",
-      "fingerprint": "b285635bc47aab07f8617ea6996a8db96629aaca9f0f46ecbcba6a4ac5aece25",
+      "asset": "LoreForever_Voice_Default_Alliance-44fd67bc00bee38d.zip",
+      "fingerprint": "44fd67bc00bee38d3a33bc8687ca2605271665a086b5e3235bc40b6aa18e21f2",
       "files": 591,
-      "bytes": 179050993
+      "bytes": 179208983
     },
     "LoreForever_Voice_Default_Horde": {
-      "asset": "LoreForever_Voice_Default_Horde-a55425caf30bbd21.zip",
-      "fingerprint": "a55425caf30bbd21e4dc9cbcd9aafa3fed96aeda7f096403da1088a9b5af5260",
-      "files": 412,
-      "bytes": 124937141
+      "asset": "LoreForever_Voice_Default_Horde-0017aca20f6330c1.zip",
+      "fingerprint": "0017aca20f6330c1b8162de26b373803b392dca24cc2246c484ebf98141abb91",
+      "files": 473,
+      "bytes": 146123643
     },
     "LoreForever_Voice_QuestGivers_Start": {
-      "asset": "LoreForever_Voice_QuestGivers_Start-3b66fd27ba9ec300.zip",
-      "fingerprint": "3b66fd27ba9ec3006ce01ada60c5ae607e169fb629626c37c19ac837728b40c7",
+      "asset": "LoreForever_Voice_QuestGivers_Start-ee5db41cbf67c29d.zip",
+      "fingerprint": "ee5db41cbf67c29d2f1914de150dbb6ab40ff3c1599276c232409d3363c6b317",
       "files": 710,
-      "bytes": 82262004
+      "bytes": 82388646
     }
   }
 }

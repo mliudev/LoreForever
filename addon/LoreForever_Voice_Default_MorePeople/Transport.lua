@@ -2,11 +2,11 @@ local P = LoreForeverPacks.Begin("LoreForever_Voice_Default_MorePeople")
 P.transportVersion = 1
 P.transport = {}
 P.transport["npc:aelthalyste"] = {
-  hash = "23c529",
-  fullHash = "23c529",
-  text = "Aelthalyste. In the Undercity's War Quarter, Aelthalyste teaches Forsaken priests the power of Shadow. She guides their discipline and sends troll acolytes to their own elders in Orgrimmar. Aelthalyste trains Forsaken priests in the power of Shadow. Many priests across Azeroth revere the Holy Light, but her students have turned from it. She rose as an incorporeal banshee and shares the spectral agony and relentless resolve of Sylvanas Windrunner's followers. From her chamber in the Undercity's War Quarter, she calls aspiring priests from distant outposts to master their darker arts. She teaches them to wield suffering as a weapon. Aelthalyste respects the spiritual traditions of other Horde practitioners. She sends troll initiates away from her shadow teachings and across the sea to Ur'kyo in Orgrimmar, where they can learn Darkspear spiritualism. Her deference lets Horde spellcasters grow within their own traditions and strengthens ties between Kalimdor and Lordaeron.",
+  hash = "414540",
+  fullHash = "414540",
+  text = "Aelthalyste. In the Undercity's War Quarter, Aelthalyste teaches Forsaken priests the power of Shadow. She guides their discipline and sends troll acolytes to their own elders in Orgrimmar. The Forsaken priesthood counts Aelthalyste among its leading teachers. Many priests across Azeroth revere the Holy Light, but her students have turned from it. She rose as an incorporeal banshee and shares the spectral agony and relentless resolve of Sylvanas Windrunner's followers. From her chamber in the Undercity's War Quarter, she calls aspiring priests from distant outposts to master their darker arts. She teaches them to wield suffering as a weapon. Aelthalyste respects the spiritual traditions of other Horde practitioners. She sends troll initiates away from her shadow teachings and across the sea to Ur'kyo in Orgrimmar, where they can learn Darkspear spiritualism. Her deference lets Horde spellcasters grow within their own traditions and strengthens ties between Kalimdor and Lordaeron.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_aelthalyste-be21b86172bf53255df0/1-0000.mp3", duration = 65.9591837, start = 0},
+    {file = "Audio/Transport/full_npc_aelthalyste-a239b1e333d875cff19e/1-0000.mp3", duration = 64.2612245, start = 0},
   },
 }
 P.transport["npc:ahanu"] = {
@@ -34,11 +34,11 @@ P.transport["npc:altsoba-ragetotem"] = {
   },
 }
 P.transport["npc:alyissia"] = {
-  hash = "717de2",
-  fullHash = "717de2",
-  text = "Alyissia. In Aldrassil, Alyissia teaches young night elves to fight with strength and discipline. Her lessons prepare warriors to defend the young world tree. Inside Aldrassil, Alyissia trains young night elves to fight with steel and shield. They learn a path apart from nature magic and the priesthood. Kaldorei forces are known for Sentinels and stealthy archers, yet danger across Kalimdor also calls for warriors who can hold the front line. Wild creatures and corrupted grells press into Shadowglen, where Alyissia teaches battle fury, stances, and endurance.",
+  hash = "b926d0",
+  fullHash = "b926d0",
+  text = "Alyissia. In Aldrassil, Alyissia teaches young night elves to fight with strength and discipline. Her lessons prepare warriors to defend the young world tree. Young night elves who choose the way of steel and shield come to Alyissia. They learn a path apart from nature magic and the priesthood. Kaldorei forces are known for Sentinels and stealthy archers, yet danger across Kalimdor also calls for warriors who can hold the front line. Wild creatures and corrupted grells press into Shadowglen, where Alyissia teaches battle fury, stances, and endurance.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_alyissia-b30ce3b2f64a55b8a6c8/1-0000.mp3", duration = 40.96, start = 0},
+    {file = "Audio/Transport/full_npc_alyissia-f4e291fbfd097e6e1f4f/1-0000.mp3", duration = 41.7436735, start = 0},
   },
 }
 P.transport["npc:amber-kearnen"] = {
@@ -74,11 +74,11 @@ P.transport["npc:apothecary-helbrim"] = {
   },
 }
 P.transport["npc:apothecary-zinge"] = {
-  hash = "d0d2c5",
-  fullHash = "d0d2c5",
-  text = "Apothecary Zinge. Beneath the ruins of Lordaeron, Apothecary Zinge studies specimens for the Forsaken. Her work also sends research shipments across Horde lands. In the Apothecarium beneath the Undercity, Apothecary Zinge serves the Forsaken. She works under Master Apothecary Faranell, searching for chemical and biological compounds that can advance their aims. Her research links her to field researchers and scouts far beyond Tirisfal Glades, even at distant outposts in Kalimdor. Apothecary Zinge relies on couriers and adventurers to carry test materials across the sea. She regularly writes to Apothecary Helbrim at the Crossroads in the Barrens. Her shipments include toxic wolf heart samples from Silverpine Forest, so he can study how Lordaeron's toxins affect Kalimdor's beasts.",
+  hash = "e2780e",
+  fullHash = "e2780e",
+  text = "Apothecary Zinge. Beneath the ruins of Lordaeron, Apothecary Zinge studies specimens for the Forsaken. Her work also sends research shipments across Horde lands. Apothecary Zinge is one of the Forsaken alchemists of the Apothecarium. She works under Master Apothecary Faranell, searching for chemical and biological compounds that can advance their aims. Her research links her to field researchers and scouts far beyond Tirisfal Glades, even at distant outposts in Kalimdor. Apothecary Zinge relies on couriers and adventurers to carry test materials across the sea. She regularly writes to Apothecary Helbrim at the Crossroads in the Barrens. Her shipments include toxic wolf heart samples from Silverpine Forest, so he can study how Lordaeron's toxins affect Kalimdor's beasts.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_apothecary-zinge-0381481f61f3ddd49623/1-0000.mp3", duration = 51.1216327, start = 0},
+    {file = "Audio/Transport/full_npc_apothecary-zinge-78bd63c7cae7d6116a98/1-0000.mp3", duration = 51.722449, start = 0},
   },
 }
 P.transport["npc:archaeologist-flagongut"] = {
@@ -98,11 +98,11 @@ P.transport["npc:archaeologist-hollee"] = {
   },
 }
 P.transport["npc:archbishop-benedictus"] = {
-  hash = "a2b748",
-  fullHash = "a2b748",
-  text = "Archbishop Benedictus. In Stormwind City, Archbishop Benedictus leads the Church of the Holy Light from the Cathedral of Light. He guides the faithful and the Alliance through uncertain times. Archbishop Benedictus leads the Church of the Holy Light after the death of his mentor, Archbishop Alonsus Faol. He saw the First and Second Wars devastate the kingdoms and helped oversee the building of the Cathedral of Light in Stormwind City. There he vowed to uphold the virtues of the faith.\n\nAfter Lordaeron fell and the Scourge rose during the Third War, the human kingdoms looked to Benedictus for spiritual guidance. From the Cathedral, he counsels the royal court and trains newly initiated priests. He also directs holy crusades against the undead and demonic forces threatening Azeroth. Across the Alliance, people regard Archbishop Benedictus as a gentle, wise, and benevolent patriarch. He offers hope to the public and rallies heroes against dark threats, including Amnennar the Coldbringer in Kalimdor. He also helps purify cursed relics brought by faithful adventurers.",
+  hash = "d26977",
+  fullHash = "d26977",
+  text = "Archbishop Benedictus. In Stormwind City, Archbishop Benedictus leads the Church of the Holy Light from the Cathedral of Light. He guides the faithful and the Alliance through uncertain times. After the death of his mentor Archbishop Alonsus Faol, Archbishop Benedictus took up the Church's leadership. He saw the First and Second Wars devastate the kingdoms and helped oversee the building of the Cathedral of Light in Stormwind City. There he vowed to uphold the virtues of the faith.\n\nAfter Lordaeron fell and the Scourge rose during the Third War, the human kingdoms looked to Benedictus for spiritual guidance. From the Cathedral, he counsels the royal court and trains newly initiated priests. He also directs holy crusades against the undead and demonic forces threatening Azeroth. Across the Alliance, people regard Archbishop Benedictus as a gentle, wise, and benevolent patriarch. He offers hope to the public and rallies heroes against dark threats, including Amnennar the Coldbringer in Kalimdor. He also helps purify cursed relics brought by faithful adventurers.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_archbishop-benedictus-823a3bfa2eefb1c0dd4f/1-0000.mp3", duration = 78.8897959, start = 0},
+    {file = "Audio/Transport/full_npc_archbishop-benedictus-f0849383a66268f82a99/1-0000.mp3", duration = 73.4302041, start = 0},
   },
 }
 P.transport["npc:archmage-ansirem-runeweaver"] = {
@@ -146,35 +146,35 @@ P.transport["npc:argos-nightwhisper"] = {
   },
 }
 P.transport["npc:ashlan-stonesmirk"] = {
-  hash = "207367",
-  fullHash = "207367",
-  text = "Ashlan Stonesmirk. At Dun Modr, Ashlan Stonesmirk watches the border with the regiment guarding the Thandol Span. This dwarven explosives expert stays alert for dangers to Ironforge. In the northern Wetlands, Ashlan Stonesmirk serves with the regiment guarding the Thandol Span at Dun Modr. His knowledge of explosives makes him a useful contact when suspicious materials threaten dwarven defenses.",
+  hash = "8bd33d",
+  fullHash = "8bd33d",
+  text = "Ashlan Stonesmirk. At Dun Modr, Ashlan Stonesmirk watches the border with the regiment guarding the Thandol Span. This dwarven explosives expert stays alert for dangers to Ironforge. Among the soldiers of the northern Wetlands, Ashlan Stonesmirk has a rare talent. His knowledge of explosives makes him a useful contact when suspicious materials threaten dwarven defenses.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_ashlan-stonesmirk-cf3109942cb8e03e0d81/1-0000.mp3", duration = 26.8538776, start = 0},
+    {file = "Audio/Transport/full_npc_ashlan-stonesmirk-575e645ce3f32416365b/1-0000.mp3", duration = 27.4285714, start = 0},
   },
 }
 P.transport["npc:austil-de-mon"] = {
-  hash = "105598",
-  fullHash = "105598",
-  text = "Austil de Mon. In Brill, Austil de Mon teaches newly risen Forsaken to fight for the Dark Lady. He trains warriors at Gallows' End Tavern. In Brill, Austil de Mon trains Forsaken warriors at Gallows' End Tavern. Those leaving Deathknell find him among their first instructors. The living once drank and rested in the inn. Now Austil teaches the newly liberated undead martial discipline and combat against the foes surrounding the kingdom.",
+  hash = "275f40",
+  fullHash = "275f40",
+  text = "Austil de Mon. In Brill, Austil de Mon teaches newly risen Forsaken to fight for the Dark Lady. He trains warriors at Gallows' End Tavern. Austil de Mon's lessons are stances and fighting techniques that strengthen the Forsaken military. Those leaving Deathknell find him among their first instructors. The living once drank and rested in the inn. Now Austil teaches the newly liberated undead martial discipline and combat against the foes surrounding the kingdom.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_austil-de-mon-11e5286511565e258d6e/1-0000.mp3", duration = 29.3355102, start = 0},
+    {file = "Audio/Transport/full_npc_austil-de-mon-104b12b081dd8ca5e8b3/1-0000.mp3", duration = 31.4253061, start = 0},
   },
 }
 P.transport["npc:ayanna-everstride"] = {
-  hash = "95c3e1",
-  fullHash = "95c3e1",
-  text = "Ayanna Everstride. In Aldrassil, Ayanna Everstride guides young kaldorei in the hunter’s way. She teaches marksmanship, tracking, and survival beneath the World Tree. In Shadowglen, Ayanna Everstride trains newly awakened kaldorei hunters within Aldrassil. To the night elves, hunters guard the sacred forests. Their work reaches beyond trapping or shooting from afar. Ayanna teaches young hunters early martial skills, ranged combat, and ways to survive Teldrassil’s perilous woods.",
+  hash = "e45cda",
+  fullHash = "e45cda",
+  text = "Ayanna Everstride. In Aldrassil, Ayanna Everstride guides young kaldorei in the hunter’s way. She teaches marksmanship, tracking, and survival beneath the World Tree. Newly awakened kaldorei hunters in Shadowglen begin their craft with Ayanna Everstride. To the night elves, hunters guard the sacred forests. Their work reaches beyond trapping or shooting from afar. Ayanna teaches young hunters early martial skills, ranged combat, and ways to survive Teldrassil’s perilous woods.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_ayanna-everstride-59d1776ea6212709afca/1-0000.mp3", duration = 31.7387755, start = 0},
+    {file = "Audio/Transport/full_npc_ayanna-everstride-c06cee14c6167eaa3b12/1-0000.mp3", duration = 32.1567347, start = 0},
   },
 }
 P.transport["npc:ayessa-dawnsinger"] = {
-  hash = "316fba",
-  fullHash = "316fba",
-  text = "Ayessa Dawnsinger. In Valanaar on Zephras Isle, Ayessa Dawnsinger guides the Horde aligned Skyborne. She leads the Windshapers through their trials and politics. From Valanaar on Zephras Isle, Ayessa Dawnsinger leads the Windshapers, the Skyborne aligned with the Horde. She directs their efforts across the island as they face outside threats and divisions among themselves. She guides them through alliances in Kalimdor and beyond, with their survival at stake.",
+  hash = "073282",
+  fullHash = "073282",
+  text = "Ayessa Dawnsinger. In Valanaar on Zephras Isle, Ayessa Dawnsinger guides the Horde aligned Skyborne. She leads the Windshapers through their trials and politics. On Zephras Isle, the Windshapers answer to Ayessa Dawnsinger. She directs their efforts across the island as they face outside threats and divisions among themselves. She guides them through alliances in Kalimdor and beyond, with their survival at stake.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_ayessa-dawnsinger-7d61767ebdc7c34d0234/1-0000.mp3", duration = 30.5632653, start = 0},
+    {file = "Audio/Transport/full_npc_ayessa-dawnsinger-61277c38879cfa24f14c/1-0000.mp3", duration = 29.0220408, start = 0},
   },
 }
 P.transport["npc:azar-stronghammer"] = {
@@ -242,11 +242,11 @@ P.transport["npc:baron-revilgaz"] = {
   },
 }
 P.transport["npc:bartleby"] = {
-  hash = "227b93",
-  fullHash = "227b93",
-  text = "Bartleby. At the Pig and Whistle Tavern, Bartleby drinks and picks fights in Stormwind's Old Town. His stubborn grip on his ale makes him a test for aspiring warriors, who must face him in a tavern brawl. Bartleby spends his days at the Pig and Whistle Tavern in Stormwind's Old Town. Its crowd runs rougher than the taprooms of Cathedral Square. He clings to his favorite mug, drinks cheap ale, nurses grievances, and picks fights with anyone who disturbs him. Stormwind's warrior trainers make a practical test of Bartleby. Harry Burlguard sends fledgling fighters to find him and take his mug. They trade bare-knuckle blows with the intoxicated brawler, proving they have the grit to face an unruly opponent at close quarters.",
+  hash = "7ec5cd",
+  fullHash = "7ec5cd",
+  text = "Bartleby. At the Pig and Whistle Tavern, Bartleby drinks and picks fights in Stormwind's Old Town. His stubborn grip on his ale makes him a test for aspiring warriors, who must face him in a tavern brawl. All of Bartleby's days pass at the Pig and Whistle. Its crowd runs rougher than the taprooms of Cathedral Square. He clings to his favorite mug, drinks cheap ale, nurses grievances, and picks fights with anyone who disturbs him. Stormwind's warrior trainers make a practical test of Bartleby. Harry Burlguard sends fledgling fighters to find him and take his mug. They trade bare-knuckle blows with the intoxicated brawler, proving they have the grit to face an unruly opponent at close quarters.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_bartleby-48f9ce331edf4540a7e1/1-0000.mp3", duration = 46.1844898, start = 0},
+    {file = "Audio/Transport/full_npc_bartleby-06d473e5968d37c7941d/1-0000.mp3", duration = 44.9828571, start = 0},
   },
 }
 P.transport["npc:bashana-runetotem"] = {
@@ -258,11 +258,11 @@ P.transport["npc:bashana-runetotem"] = {
   },
 }
 P.transport["npc:bath-rah-the-windwatcher"] = {
-  hash = "b5084b",
-  fullHash = "b5084b",
-  text = "Bath'rah the Windwatcher. Near Chillwind Point, Bath'rah the Windwatcher studies the northern winds in the Alterac Mountains. Far from his tropical homeland, the jungle troll shaman seeks champions strong enough to shape the tempest into weapons. Bath'rah the Windwatcher keeps to the cold ruins of the Alterac Mountains. Jungle trolls usually dwell among warm forests and coasts, far from these peaks. A seasoned shaman and craftsman, he listens to the wind and communes with nature spirits. He means to bind violent storms into weapons for those strong enough to wield them.",
+  hash = "ad9f42",
+  fullHash = "ad9f42",
+  text = "Bath'rah the Windwatcher. Near Chillwind Point, Bath'rah the Windwatcher studies the northern winds in the Alterac Mountains. Far from his tropical homeland, the jungle troll shaman seeks champions strong enough to shape the tempest into weapons. Bath'rah lives as a hermit among cold ruins, apart from the politics of any faction. Jungle trolls usually dwell among warm forests and coasts, far from these peaks. A seasoned shaman and craftsman, he listens to the wind and communes with nature spirits. He means to bind violent storms into weapons for those strong enough to wield them.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_bath-rah-the-windwatcher-70082f233fe1b81f4c2b/1-0000.mp3", duration = 40.3853061, start = 0},
+    {file = "Audio/Transport/full_npc_bath-rah-the-windwatcher-7feee1788b36e3db3ebf/1-0000.mp3", duration = 43.3110204, start = 0},
   },
 }
 P.transport["npc:beldin-steelgrill"] = {
@@ -322,11 +322,11 @@ P.transport["npc:bloodmage-lynnore"] = {
   },
 }
 P.transport["npc:bluff-runner-windstrider"] = {
-  hash = "59dba0",
-  fullHash = "59dba0",
-  text = "Bluff Runner Windstrider. On Thunder Bluff's mesas, Bluff Runner Windstrider carries urgent messages across the city. He points Horde travelers toward far-off frontiers, including Ashenvale, Feralas, and the Plaguelands. Bluff Runner Windstrider carries messages across Thunder Bluff's high plateaus. His swift runs keep the city's leaders and visitors informed. He jogs along rope bridges and pathways, calling out news and bearing dispatches. When distant outposts need reinforcements, Windstrider calls on passing champions to carry word and answer the call to arms. Bluff Runner Windstrider sends messages far beyond Mulgore. He directs travelers north to join Senani Thunderheart's great hunt at Splintertree Post in Ashenvale. He points seasoned scouts south toward Camp Mojache in Feralas and bears grave warnings of the ongoing undead menace in the Western Plaguelands. His dispatches bind Mulgore's tribal heart to the Horde's wider conflicts.",
+  hash = "ef069e",
+  fullHash = "ef069e",
+  text = "Bluff Runner Windstrider. On Thunder Bluff's mesas, Bluff Runner Windstrider carries urgent messages across the city. He points Horde travelers toward far-off frontiers, including Ashenvale, Feralas, and the Plaguelands. Across the high plateaus of Thunder Bluff, news moves at the pace of Windstrider's feet. His swift runs keep the city's leaders and visitors informed. He jogs along rope bridges and pathways, calling out news and bearing dispatches. When distant outposts need reinforcements, Windstrider calls on passing champions to carry word and answer the call to arms. Bluff Runner Windstrider sends messages far beyond Mulgore. He directs travelers north to join Senani Thunderheart's great hunt at Splintertree Post in Ashenvale. He points seasoned scouts south toward Camp Mojache in Feralas and bears grave warnings of the ongoing undead menace in the Western Plaguelands. His dispatches bind Mulgore's tribal heart to the Horde's wider conflicts.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_bluff-runner-windstrider-d9096278113dee1d552f/1-0000.mp3", duration = 63.6081633, start = 0},
+    {file = "Audio/Transport/full_npc_bluff-runner-windstrider-af230c20b72d5bd44c9a/1-0000.mp3", duration = 65.9591837, start = 0},
   },
 }
 P.transport["npc:braelyn-firehand"] = {
@@ -394,11 +394,11 @@ P.transport["npc:brewmeister-bilger"] = {
   },
 }
 P.transport["npc:brock-stoneseeker"] = {
-  hash = "bc4b75",
-  fullHash = "bc4b75",
-  text = "Brock Stoneseeker. In Thelsamar, Brock Stoneseeker teaches mining to novice prospectors. At his School of Mining and Surveying, he trains them to find and extract ores and minerals. In Thelsamar, Brock Stoneseeker teaches miners at his School of Mining and Surveying. Loch Modan's hills hold rich mineral veins, and miners need a sure hand with a pickaxe and a keen eye for rock. Brock teaches them to find ore, extract raw metals, and survey underground deposits. His lessons help Alliance tradesfolk supply Ironforge's smithies.",
+  hash = "002334",
+  fullHash = "002334",
+  text = "Brock Stoneseeker. In Thelsamar, Brock Stoneseeker teaches mining to novice prospectors. At his School of Mining and Surveying, he trains them to find and extract ores and minerals. Anyone in Thelsamar who wants to work the rock learns it from Brock Stoneseeker. Loch Modan's hills hold rich mineral veins, and miners need a sure hand with a pickaxe and a keen eye for rock. Brock teaches them to find ore, extract raw metals, and survey underground deposits. His lessons help Alliance tradesfolk supply Ironforge's smithies.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_brock-stoneseeker-bbd587ea8640c75bbc46/1-0000.mp3", duration = 34.2726531, start = 0},
+    {file = "Audio/Transport/full_npc_brock-stoneseeker-7e22cf805396123d55dc/1-0000.mp3", duration = 34.7428571, start = 0},
   },
 }
 P.transport["npc:bromos-grummner"] = {
@@ -446,7 +446,7 @@ P.transport["npc:brother-wilhelm"] = {
   fullHash = "17651c",
   text = "Brother Wilhelm. Behind Goldshire's smithy, Brother Wilhelm guides young paladins into the wider forest. They come from Northshire Abbey to take their first steps in Elwynn. Brother Wilhelm trains new paladins behind Goldshire's smithy. Northshire Valley shelters those who begin their path in the Light, but many seek his guidance once they enter the wider forest. He teaches them their sacred duties as they leave the abbey. Then they take up the work of protecting the realm. Brother Wilhelm guides aspiring paladins toward the Tome of Divinity. Its rite teaches initiates the weight of sacrifice and the power of divine redemption. Through the trials, they test their devotion and learn to wield the Light. They can resurrect fallen comrades and uphold justice across the Kingdom of Stormwind.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_brother-wilhelm-302364fe26e59a33de3d/1-0000.mp3", duration = 48.6661224, start = 0},
+    {file = "Audio/Transport/full_npc_brother-wilhelm-0052ac862397a6a33824/1-0000.mp3", duration = 50.1028571, start = 0},
   },
 }
 P.transport["npc:cain-firesong"] = {
@@ -482,11 +482,11 @@ P.transport["npc:captain-rugelfuss"] = {
   },
 }
 P.transport["npc:captain-shatterskull"] = {
-  hash = "de5083",
-  fullHash = "de5083",
-  text = "Captain Shatterskull. At Mor'shan Base Camp, Captain Shatterskull directs the Horde's defense of its northern border. A seasoned orc commander, he organizes the fight against night elf forces near Warsong Gulch. At Mor'shan Base Camp, Captain Shatterskull guards the Horde's foothold on the edge of Ashenvale. He works with fellow officers such as Kadrak against night elf sentinels and Silverwing forces seeking to reclaim the borderlands. The struggle over Ashenvale's timber and ancient lands keeps the Barrens frontier under constant threat.",
+  hash = "206104",
+  fullHash = "206104",
+  text = "Captain Shatterskull. At Mor'shan Base Camp, Captain Shatterskull directs the Horde's defense of its northern border. A seasoned orc commander, he organizes the fight against night elf forces near Warsong Gulch. The Horde has a foothold on the edge of Ashenvale, and Captain Shatterskull is its keeper. He works with fellow officers such as Kadrak against night elf sentinels and Silverwing forces seeking to reclaim the borderlands. The struggle over Ashenvale's timber and ancient lands keeps the Barrens frontier under constant threat.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_captain-shatterskull-f76078fd83b8f645ee5a/1-0000.mp3", duration = 34.324898, start = 0},
+    {file = "Audio/Transport/full_npc_captain-shatterskull-aadf52ef2d915718f99f/1-0000.mp3", duration = 35.2914286, start = 0},
   },
 }
 P.transport["npc:captain-thalo-thas-brightsun"] = {
@@ -498,19 +498,19 @@ P.transport["npc:captain-thalo-thas-brightsun"] = {
   },
 }
 P.transport["npc:captured-mountaineer"] = {
-  hash = "8e6bb5",
-  fullHash = "8e6bb5",
-  text = "Captured Mountaineer. Beneath Brill, a captured Ironforge Mountaineer is held below the Gallows' End Tavern. The Forsaken keep him bound for the Royal Apothecary Society's experiments. An Ironforge Mountaineer is held beneath the Gallows' End Tavern in Brill, far from Khaz Modan. Patrons drink above while the Royal Apothecary Society tests its concoctions on him. Apothecary Johaan and his peers measure their developing plague against living Alliance captives. They study how swiftly and painfully the toxins kill.",
+  hash = "3290ff",
+  fullHash = "3290ff",
+  text = "Captured Mountaineer. Beneath Brill, a captured Ironforge Mountaineer is held below the Gallows' End Tavern. The Forsaken keep him bound for the Royal Apothecary Society's experiments. The mountaineer is held a very long way from Khaz Modan. Patrons drink above while the Royal Apothecary Society tests its concoctions on him. Apothecary Johaan and his peers measure their developing plague against living Alliance captives. They study how swiftly and painfully the toxins kill.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_captured-mountaineer-47b730fccea222d745dd/1-0000.mp3", duration = 31.6342857, start = 0},
+    {file = "Audio/Transport/full_npc_captured-mountaineer-c2c70a1515fc43eaf745/1-0000.mp3", duration = 31.6604082, start = 0},
   },
 }
 P.transport["npc:captured-scarlet-zealot"] = {
-  hash = "d52e7c",
-  fullHash = "d52e7c",
-  text = "Captured Scarlet Zealot. Beneath Gallows' End Tavern in Brill, a Scarlet Zealot is held captive. Forsaken apothecaries use him to test concoctions for the Royal Apothecary Society. Beneath Gallows' End Tavern, a Scarlet Crusade zealot sits chained and defiant. He keeps his faith and calls the undead around him abominations. He calls on the Light to shield him from his captors.\n\nThe Forsaken hold him for Apothecary Johaan. As a living human, he is valuable to the apothecary, who tests the lethality of experimental plagues and toxins under development.",
+  hash = "a6280f",
+  fullHash = "a6280f",
+  text = "Captured Scarlet Zealot. Beneath Gallows' End Tavern in Brill, a Scarlet Zealot is held captive. Forsaken apothecaries use him to test concoctions for the Royal Apothecary Society. Though he sits chained, the Scarlet Crusade zealot is far from broken. He keeps his faith and calls the undead around him abominations. He calls on the Light to shield him from his captors.\n\nThe Forsaken hold him for Apothecary Johaan. As a living human, he is valuable to the apothecary, who tests the lethality of experimental plagues and toxins under development.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_captured-scarlet-zealot-c603e90850c12cb703bf/1-0000.mp3", duration = 39.3926531, start = 0},
+    {file = "Audio/Transport/full_npc_captured-scarlet-zealot-dc39c52915628e911336/1-0000.mp3", duration = 37.12, start = 0},
   },
 }
 P.transport["npc:caretaker-folsom"] = {
@@ -578,11 +578,11 @@ P.transport["npc:chief-archaeologist-greywhisker"] = {
   },
 }
 P.transport["npc:christoph-jeffcoat"] = {
-  hash = "fc7d01",
-  fullHash = "fc7d01",
-  text = "Christoph Jeffcoat. At Tarren Mill, Christoph Jeffcoat supplies the Forsaken with goods for trade and travel. His wares serve crafters and travelers in Hillsbrad Foothills, where the Alliance and the Syndicate contest the land. At Tarren Mill, Christoph Jeffcoat supplies the Forsaken stronghold with what its people need. He sells reagents, tools, threads, and spices to soldiers and traveling artisans. Among his goods are spices for turtle bisque, rare schematics, and alchemical vials. Horde forces crossing southern Lordaeron rely on such supplies as they face Southshore and the region's dangers.",
+  hash = "d2f56c",
+  fullHash = "d2f56c",
+  text = "Christoph Jeffcoat. At Tarren Mill, Christoph Jeffcoat supplies the Forsaken with goods for trade and travel. His wares serve crafters and travelers in Hillsbrad Foothills, where the Alliance and the Syndicate contest the land. Christoph Jeffcoat keeps shop in the main Forsaken and Horde stronghold of northern Hillsbrad Foothills. He sells reagents, tools, threads, and spices to soldiers and traveling artisans. Among his goods are spices for turtle bisque, rare schematics, and alchemical vials. Horde forces crossing southern Lordaeron rely on such supplies as they face Southshore and the region's dangers.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_christoph-jeffcoat-5799dfb56f2e29a02c01/1-0000.mp3", duration = 32.4702041, start = 0},
+    {file = "Audio/Transport/full_npc_christoph-jeffcoat-e4d4211dd92e2454ab60/1-0000.mp3", duration = 39.3665306, start = 0},
   },
 }
 P.transport["npc:chronormu"] = {
@@ -610,11 +610,11 @@ P.transport["npc:colonel-kurzen"] = {
   },
 }
 P.transport["npc:commander-mar-alith"] = {
-  hash = "0590fb",
-  fullHash = "0590fb",
-  text = "Commander Mar'alith. At Cenarion Hold, Commander Mar'alith holds the line against the dangers of Silithus. He leads the fight against silithid swarms and Twilight's Hammer cultists, while grief over his missing wife weighs on him. At Cenarion Hold, Commander Mar'alith guards the Cenarion Circle's desert stronghold. The druids study Silithus's ancient ecological and cosmic anomalies, while he directs the work of war. His forces strike at the silithid hives of Hive'Ashi, Hive'Zora, and Hive'Regal. They keep the incursions from overwhelming the expedition's central foothold. Commander Mar'alith's stern bearing cannot hide his grief. His beloved wife, Natalia Mar'alith, went into the shifting sands on an assignment for the Circle and did not return. He holds to his duty to the Cenarion expedition, though he longs for news of what happened to her in the wastes.",
+  hash = "944dbf",
+  fullHash = "944dbf",
+  text = "Commander Mar'alith. At Cenarion Hold, Commander Mar'alith holds the line against the dangers of Silithus. He leads the fight against silithid swarms and Twilight's Hammer cultists, while grief over his missing wife weighs on him. Commander Mar'alith leads the soldiers of the Cenarion Circle from their desert stronghold. The druids study Silithus's ancient ecological and cosmic anomalies, while he directs the work of war. His forces strike at the silithid hives of Hive'Ashi, Hive'Zora, and Hive'Regal. They keep the incursions from overwhelming the expedition's central foothold. Commander Mar'alith's stern bearing cannot hide his grief. His beloved wife, Natalia Mar'alith, went into the shifting sands on an assignment for the Circle and did not return. He holds to his duty to the Cenarion expedition, though he longs for news of what happened to her in the wastes.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_commander-mar-alith-08017a911c14148a12b8/1-0000.mp3", duration = 65.044898, start = 0},
+    {file = "Audio/Transport/full_npc_commander-mar-alith-b41bda1c75bb56ecfa6e/1-0000.mp3", duration = 60.3167347, start = 0},
   },
 }
 P.transport["npc:councilman-millstipe"] = {
@@ -794,11 +794,11 @@ P.transport["npc:deathstalker-faerleia"] = {
   },
 }
 P.transport["npc:deathstalker-lesh"] = {
-  hash = "6d62ce",
-  fullHash = "6d62ce",
-  text = "Deathstalker Lesh. At Southpoint Tower, Deathstalker Lesh studies the human farms in Hillsbrad Foothills. She serves High Executor Darthalia and judges when the Forsaken should strike. From Southpoint Tower, Deathstalker Lesh watches the human farmers and town militia in nearby Hillsbrad Fields. The tower stands on the southern road through the Hillsbrad Foothills. Lesh belongs to the Deathstalkers, the Forsaken's covert network of scouts, spies, and assassins.\n\nShe tracks enemy movements and numbers for High Executor Darthalia in Tarren Mill. When the moment is right, Lesh sends Darthalia a coded message: “The raven's cry from the west doth beckon.” Those words signal that Hillsbrad is ripe for the Forsaken's attack.",
+  hash = "b7b401",
+  fullHash = "b7b401",
+  text = "Deathstalker Lesh. At Southpoint Tower, Deathstalker Lesh studies the human farms in Hillsbrad Foothills. She serves High Executor Darthalia and judges when the Forsaken should strike. Lesh counts both the farmers and the town militia of Hillsbrad Fields from her tower. The tower stands on the southern road through the Hillsbrad Foothills. Lesh belongs to the Deathstalkers, the Forsaken's covert network of scouts, spies, and assassins.\n\nShe tracks enemy movements and numbers for High Executor Darthalia in Tarren Mill. When the moment is right, Lesh sends Darthalia a coded message: “The raven's cry from the west doth beckon.” Those words signal that Hillsbrad is ripe for the Forsaken's attack.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_deathstalker-lesh-ce8326e8d7319e606a97/1-0000.mp3", duration = 51.3567347, start = 0},
+    {file = "Audio/Transport/full_npc_deathstalker-lesh-7862bb33f12c9d9f424b/1-0000.mp3", duration = 50.2334694, start = 0},
   },
 }
 P.transport["npc:deathstalker-rane-yorick"] = {
@@ -850,11 +850,11 @@ P.transport["npc:deputy-feldon"] = {
   },
 }
 P.transport["npc:deputy-rainer"] = {
-  hash = "693a00",
-  fullHash = "693a00",
-  text = "Deputy Rainer. At Westbrook Garrison, Deputy Rainer holds Elwynn's western border against threats from Westfall. The Stormwind Army officer coordinates the local defense, though reinforcements have not arrived. Westbrook Garrison guards Elwynn Forest's western edge, where the road crosses into Westfall. Political paralysis in Stormwind City leaves much of the army abroad or caught in bureaucracy, and border posts like this one lack troops. Deputy Rainer organizes the defense outside the tower with the few forces at hand.\n\nRiverpaw gnolls and wandering thieves threaten the local roads. Rainer depends on passing travelers and mercenary adventurers to keep the forest trails secure. Deputy Rainer watches for the Riverpaw pack and warns travelers about Hogger, the infamous gnoll chieftain. He also carries word of the troubled lands beyond the river. The chaos at Elwynn's border begins in Westfall's lawless farmlands, so he sends capable volunteers across the border to Gryan Stoutmantle and the struggling People's Militia.",
+  hash = "ea9430",
+  fullHash = "ea9430",
+  text = "Deputy Rainer. At Westbrook Garrison, Deputy Rainer holds Elwynn's western border against threats from Westfall. The Stormwind Army officer coordinates the local defense, though reinforcements have not arrived. Few soldiers guard the road where Elwynn Forest crosses into Westfall. Political paralysis in Stormwind City leaves much of the army abroad or caught in bureaucracy, and border posts like this one lack troops. Deputy Rainer organizes the defense outside the tower with the few forces at hand.\n\nRiverpaw gnolls and wandering thieves threaten the local roads. Rainer depends on passing travelers and mercenary adventurers to keep the forest trails secure. Deputy Rainer watches for the Riverpaw pack and warns travelers about Hogger, the infamous gnoll chieftain. He also carries word of the troubled lands beyond the river. The chaos at Elwynn's border begins in Westfall's lawless farmlands, so he sends capable volunteers across the border to Gryan Stoutmantle and the struggling People's Militia.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_deputy-rainer-4371ef3edf2cee7c283b/1-0000.mp3", duration = 65.3583673, start = 0},
+    {file = "Audio/Transport/full_npc_deputy-rainer-e787d952055fe632405e/1-0000.mp3", duration = 66.0636735, start = 0},
   },
 }
 P.transport["npc:dirge-quikcleave"] = {
@@ -874,19 +874,19 @@ P.transport["npc:doan-karhan"] = {
   },
 }
 P.transport["npc:doctor-gregory-victor"] = {
-  hash = "0b1ba4",
-  fullHash = "0b1ba4",
-  text = "Doctor Gregory Victor. At Hammerfall, Doctor Gregory Victor tends the Horde’s wounded and trains medics for the fighting in the Arathi Highlands. Renowned as its premier trauma physician, he teaches advanced triage and battlefield first aid. Doctor Gregory Victor treats the Horde’s wounded at Hammerfall, in the contested Arathi Highlands. Though many distrust Forsaken apothecaries, he uses surgery instead of blighted alchemy on soldiers hurt by Syndicate brigands, Boulderfist ogres, and Alliance forces. Hammerfall is the Horde’s main proving ground for field medics, and Victor demands speed and care when the most critical patients are under pressure.",
+  hash = "22a6d7",
+  fullHash = "22a6d7",
+  text = "Doctor Gregory Victor. At Hammerfall, Doctor Gregory Victor tends the Horde’s wounded and trains medics for the fighting in the Arathi Highlands. Renowned as its premier trauma physician, he teaches advanced triage and battlefield first aid. Doctor Gregory Victor is a Forsaken physician, and the highlands around him are contested ground. Though many distrust Forsaken apothecaries, he uses surgery instead of blighted alchemy on soldiers hurt by Syndicate brigands, Boulderfist ogres, and Alliance forces. Hammerfall is the Horde’s main proving ground for field medics, and Victor demands speed and care when the most critical patients are under pressure.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_doctor-gregory-victor-55700fd836c47e65fe57/1-0000.mp3", duration = 48.7706122, start = 0},
+    {file = "Audio/Transport/full_npc_doctor-gregory-victor-5abcab1b9e10483ab7d9/1-0000.mp3", duration = 43.1804082, start = 0},
   },
 }
 P.transport["npc:doctor-gustaf-vanhowzen"] = {
-  hash = "985fe5",
-  fullHash = "985fe5",
-  text = "Doctor Gustaf VanHowzen. At Foothold Citadel, Doctor Gustaf VanHowzen directs Theramore’s medical care. He trains healers and tests seasoned medics in field triage and bandage work. On Foothold Citadel’s ground floor, Doctor Gustaf VanHowzen tends the forces of Lady Jaina Proudmoore and trains Theramore’s frontline healers. Dustwallow Marsh makes their work harsh, so VanHowzen demands skill under pressure. Experienced medics face his demanding triage test and must judge which wounds need care first.",
+  hash = "453c7a",
+  fullHash = "453c7a",
+  text = "Doctor Gustaf VanHowzen. At Foothold Citadel, Doctor Gustaf VanHowzen directs Theramore’s medical care. He trains healers and tests seasoned medics in field triage and bandage work. Lady Jaina Proudmoore’s forces are tended on the citadel’s ground floor, and VanHowzen trains the healers there. Dustwallow Marsh makes their work harsh, so VanHowzen demands skill under pressure. Experienced medics face his demanding triage test and must judge which wounds need care first.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_doctor-gustaf-vanhowzen-fd775b921654ad9e7ae3/1-0000.mp3", duration = 32.6791837, start = 0},
+    {file = "Audio/Transport/full_npc_doctor-gustaf-vanhowzen-87bd58380019d7209015/1-0000.mp3", duration = 33.7502041, start = 0},
   },
 }
 P.transport["npc:donova-snowden"] = {
@@ -898,19 +898,19 @@ P.transport["npc:donova-snowden"] = {
   },
 }
 P.transport["npc:donyal-tovald"] = {
-  hash = "91907d",
-  fullHash = "91907d",
-  text = "Donyal Tovald. In Stormwind Keep, Donyal Tovald tends the Royal Library’s historical works. Young King Anduin Wrynn sponsors his work to preserve and copy books for wider public use. Donyal Tovald tends the Royal Library in Stormwind Keep. Its historical accounts, scrolls, and scholarly volumes chiefly serve the nobility and royal court. Young King Anduin Wrynn has sponsored an effort to share that knowledge with ordinary citizens. So Tovald preserves and copies the texts, keeping the Alliance’s lessons and triumphs recorded amid the kingdom’s political troubles.",
+  hash = "0f94ab",
+  fullHash = "0f94ab",
+  text = "Donyal Tovald. In Stormwind Keep, Donyal Tovald tends the Royal Library’s historical works. Young King Anduin Wrynn sponsors his work to preserve and copy books for wider public use. The Royal Library is Stormwind's storehouse of written history, and Tovald is its keeper. Its historical accounts, scrolls, and scholarly volumes chiefly serve the nobility and royal court. Young King Anduin Wrynn has sponsored an effort to share that knowledge with ordinary citizens. So Tovald preserves and copies the texts, keeping the Alliance’s lessons and triumphs recorded amid the kingdom’s political troubles.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_donyal-tovald-e903f65b960e5f01aef9/1-0000.mp3", duration = 39.6538776, start = 0},
+    {file = "Audio/Transport/full_npc_donyal-tovald-88c66637963fc94a8113/1-0000.mp3", duration = 40.1502041, start = 0},
   },
 }
 P.transport["npc:doomsayer-wiserunner"] = {
-  hash = "a73532",
-  fullHash = "a73532",
-  text = "Seer Wiserunner. At his cave northwest of Bloodhoof Village, Seer Wiserunner guides young tauren through sacred rites. The respected elder helps them seek spiritual wisdom in Mulgore. Seer Wiserunner guides young tauren through their ancestral rites. After their first trials of strength and vision, they seek his counsel. He interprets visions of the Earth Mother and teaches them to honor their forebears. His wisdom helps bind Mulgore’s scattered nomadic tribes into one community.",
+  hash = "a7844b",
+  fullHash = "a7844b",
+  text = "Seer Wiserunner. At his cave northwest of Bloodhoof Village, Seer Wiserunner guides young tauren through sacred rites. The respected elder helps them seek spiritual wisdom in Mulgore. Seer Wiserunner weighs whether young tauren are ready to serve their tribe and the Earth Mother. After their first trials of strength and vision, they seek his counsel. He interprets visions of the Earth Mother and teaches them to honor their forebears. His wisdom helps bind Mulgore’s scattered nomadic tribes into one community.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_doomsayer-wiserunner-a21bb5b35e93f54ef6e6/1-0000.mp3", duration = 34.7428571, start = 0},
+    {file = "Audio/Transport/full_npc_doomsayer-wiserunner-9dd303d6ef0b2b652ffb/1-0000.mp3", duration = 35.5265306, start = 0},
   },
 }
 P.transport["npc:doras"] = {
@@ -1018,11 +1018,11 @@ P.transport["npc:elder-goldwell"] = {
   },
 }
 P.transport["npc:elder-graveborn"] = {
-  hash = "6f94ea",
-  fullHash = "6f94ea",
-  text = "Elder Graveborn. Near Brill, Elder Graveborn welcomes travelers for the Lunar Festival. This ancestral spirit honors them and directs pilgrims to other elders across northern Lordaeron. During the Lunar Festival, Elder Graveborn greets travelers just southeast of Brill. The spectral elder stands in the haunted woods of Tirisfal Glades, with the Forsaken town nearby. Though the kingdom is troubled, Graveborn offers pilgrims peaceful greetings and ancestral wisdom. He also directs them to spirits in the Undercity, the Sepulcher, and across the Plaguelands.",
+  hash = "a29337",
+  fullHash = "a29337",
+  text = "Elder Graveborn. Near Brill, Elder Graveborn welcomes travelers for the Lunar Festival. This ancestral spirit honors them and directs pilgrims to other elders across northern Lordaeron. Elder Graveborn keeps his festival watch just southeast of Brill. The spectral elder stands in the haunted woods of Tirisfal Glades, with the Forsaken town nearby. Though the kingdom is troubled, Graveborn offers pilgrims peaceful greetings and ancestral wisdom. He also directs them to spirits in the Undercity, the Sepulcher, and across the Plaguelands.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_elder-graveborn-bd9141ffdcf4237932e4/1-0000.mp3", duration = 45.322449, start = 0},
+    {file = "Audio/Transport/full_npc_elder-graveborn-edc86ca428f5b031d6a2/1-0000.mp3", duration = 42.004898, start = 0},
   },
 }
 P.transport["npc:elder-morningdew"] = {
@@ -1034,11 +1034,11 @@ P.transport["npc:elder-morningdew"] = {
   },
 }
 P.transport["npc:elder-obsidian"] = {
-  hash = "3ab6f7",
-  fullHash = "3ab6f7",
-  text = "Elder Obsidian. At the Sepulcher in Silverpine Forest, Elder Obsidian greets travelers during the Lunar Festival. The ancient earthen spirit offers wisdom and blessings among graves claimed by the Forsaken. Elder Obsidian welcomes travelers to the Sepulcher during the Lunar Festival. His earthen spirit brings Azeroth's ancient heritage to Silverpine Forest. The Forsaken hold the nearby crypts, and feral worgen menace the forest. Yet he greets wayfarers of every allegiance in peace, offering a Coin of Ancestry and ancient blessings to those who seek his wisdom.",
+  hash = "039f2d",
+  fullHash = "039f2d",
+  text = "Elder Obsidian. At the Sepulcher in Silverpine Forest, Elder Obsidian greets travelers during the Lunar Festival. The ancient earthen spirit offers wisdom and blessings among graves claimed by the Forsaken. During the Lunar Festival, ancient elder spirits appear across Azeroth, and Elder Obsidian is one of them. His earthen spirit brings Azeroth's ancient heritage to Silverpine Forest. The Forsaken hold the nearby crypts, and feral worgen menace the forest. Yet he greets wayfarers of every allegiance in peace, offering a Coin of Ancestry and ancient blessings to those who seek his wisdom.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_elder-obsidian-c682513a734a1747a367/1-0000.mp3", duration = 45.4269388, start = 0},
+    {file = "Audio/Transport/full_npc_elder-obsidian-7544a53ceb714a7d9754/1-0000.mp3", duration = 45.6620408, start = 0},
   },
 }
 P.transport["npc:elder-runetotem"] = {
@@ -1074,11 +1074,11 @@ P.transport["npc:eleanor-shackleton"] = {
   },
 }
 P.transport["npc:elu"] = {
-  hash = "a1c4c8",
-  fullHash = "a1c4c8",
-  text = "Elu. At Freewind Post, Elu tends the mounts and waits to begin wind rider training. He hopes to fly and asks Horde travelers to bring back wild wyvern eggs from nearby roosts. At Freewind Post, Elu cares for the aerial mounts and dreams of flying. The young tauren hopes to join the master wind riders who patrol Kalimdor’s mesas. Before training begins, he must prove himself by bringing fresh wyvern stock to the roost. So he sends capable travelers to Highperch for intact eggs from the fierce wild wyverns nesting there.",
+  hash = "eb9b93",
+  fullHash = "eb9b93",
+  text = "Elu. At Freewind Post, Elu tends the mounts and waits to begin wind rider training. He hopes to fly and asks Horde travelers to bring back wild wyvern eggs from nearby roosts. Elu is a tauren apprentice, not yet counted among the wind riders. The young tauren hopes to join the master wind riders who patrol Kalimdor’s mesas. Before training begins, he must prove himself by bringing fresh wyvern stock to the roost. So he sends capable travelers to Highperch for intact eggs from the fierce wild wyverns nesting there.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_elu-06c4ebb187871d32871e/1-0000.mp3", duration = 33.3583673, start = 0},
+    {file = "Audio/Transport/full_npc_elu-ddd00852026ef21eafdc/1-0000.mp3", duration = 34.0636735, start = 0},
   },
 }
 P.transport["npc:eva-sarkhoff"] = {
@@ -1146,11 +1146,11 @@ P.transport["npc:feero-ironhand"] = {
   },
 }
 P.transport["npc:fel-zerul"] = {
-  hash = "bea260",
-  fullHash = "bea260",
-  text = "Fel'zerul. At Stonard, Fel'zerul watches the sunken Temple of Atal'Hakkar for danger. Thrall has sent him to learn what stirs there. From Stonard, Fel'zerul watches the corruption around the Pool of Tears and the submerged Temple of Atal'Hakkar. Thrall's Horde is wary of dark arts, yet the Warchief knows their students can help uncover the dangers they hold. So Fel'zerul directs adventurers to recover artifacts and investigate the exiled Atal'ai trolls. He seeks to learn what evil stirs beneath the waters before it threatens the Horde's southern outpost.",
+  hash = "201e96",
+  fullHash = "201e96",
+  text = "Fel'zerul. At Stonard, Fel'zerul watches the sunken Temple of Atal'Hakkar for danger. Thrall has sent him to learn what stirs there. Fel'zerul is an orc warlock, and the corruption around the Pool of Tears is his study. Thrall's Horde is wary of dark arts, yet the Warchief knows their students can help uncover the dangers they hold. So Fel'zerul directs adventurers to recover artifacts and investigate the exiled Atal'ai trolls. He seeks to learn what evil stirs beneath the waters before it threatens the Horde's southern outpost.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_fel-zerul-7a03eba56361d9bf2b7c/1-0000.mp3", duration = 37.4334694, start = 0},
+    {file = "Audio/Transport/full_npc_fel-zerul-f946077c52ed333a8d0d/1-0000.mp3", duration = 36.3363265, start = 0},
   },
 }
 P.transport["npc:felgur-twocuts"] = {
@@ -1170,19 +1170,19 @@ P.transport["npc:felix-whindlebolt"] = {
   },
 }
 P.transport["npc:field-marshal-snowfall"] = {
-  hash = "e45298",
-  fullHash = "e45298",
-  text = "Field Marshal Snowfall. In Ironforge's Military Ward, Field Marshal Snowfall directs the Alliance's preparations against the silithid threat in Silithus. The dwarven officer oversees the supplies gathered for the coming war and rewards those who aid the realm. From Ironforge's Military Ward, Field Marshal Snowfall directs the Alliance's war preparations. He sees the coming conflict as more than a border skirmish. It is a fight against an ancient enemy hostile to all creations of the Titans. Volunteers gather bandages, metal bars, leathers, herbs, and rations in great numbers. Snowfall oversees these stores so Alliance forces can be armed, armored, and fed when the march south to Silithus begins. Blacksmiths, gatherers, cooks, and soldiers across Alliance lands all have a part in preparing for war. Snowfall tracks their effort, accepts commendation signets, and offers supply requisitions to volunteers. Once both factions have gathered the required supplies, the stores are packed and hauled south to Cenarion Hold. From there, the grand assault will target the qiraji swarms and the Old God behind the Scarab Wall.",
+  hash = "bbf0a2",
+  fullHash = "bbf0a2",
+  text = "Field Marshal Snowfall. In Ironforge's Military Ward, Field Marshal Snowfall directs the Alliance's preparations against the silithid threat in Silithus. The dwarven officer oversees the supplies gathered for the coming war and rewards those who aid the realm. For Field Marshal Snowfall, the war ahead is no distant matter. He sees the coming conflict as more than a border skirmish. It is a fight against an ancient enemy hostile to all creations of the Titans. Volunteers gather bandages, metal bars, leathers, herbs, and rations in great numbers. Snowfall oversees these stores so Alliance forces can be armed, armored, and fed when the march south to Silithus begins. Blacksmiths, gatherers, cooks, and soldiers across Alliance lands all have a part in preparing for war. Snowfall tracks their effort, accepts commendation signets, and offers supply requisitions to volunteers. Once both factions have gathered the required supplies, the stores are packed and hauled south to Cenarion Hold. From there, the grand assault will target the qiraji swarms and the Old God behind the Scarab Wall.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_field-marshal-snowfall-3e0354e6c2498eaa933b/1-0000.mp3", duration = 73.3518367, start = 0},
+    {file = "Audio/Transport/full_npc_field-marshal-snowfall-ba7bb3bd8cce7acdfc9e/1-0000.mp3", duration = 74.0310204, start = 0},
   },
 }
 P.transport["npc:field-marshal-stonebridge"] = {
-  hash = "bd2f21",
-  fullHash = "bd2f21",
-  text = "Field Marshal Stonebridge. At Stormwind's gates, Field Marshal Stonebridge helps guard the capital with General Marcus Jonathan. She also receives reports and trophies after great victories. At Stormwind's main gates, Field Marshal Stonebridge watches the eastern archway into the Valley of Heroes. A senior Grand Alliance officer, she works closely with General Marcus Jonathan. Defenders, travelers, and returning champions pass beneath her post. If danger breaks through the outer defenses, she is ready to organize the garrison. Field Marshal Stonebridge receives reports and spoils from campaigns against great threats to the kingdom. Senior commanders rely on officers like her to confirm important intelligence and mark victories in the field. Among them are victories over warlords and monsters in the crags of Blackrock Mountain.",
+  hash = "794f13",
+  fullHash = "794f13",
+  text = "Field Marshal Stonebridge. At Stormwind's gates, Field Marshal Stonebridge helps guard the capital with General Marcus Jonathan. She also receives reports and trophies after great victories. Stonebridge keeps her post beneath the eastern archway into the Valley of Heroes. A senior Grand Alliance officer, she works closely with General Marcus Jonathan. Defenders, travelers, and returning champions pass beneath her post. If danger breaks through the outer defenses, she is ready to organize the garrison. Field Marshal Stonebridge receives reports and spoils from campaigns against great threats to the kingdom. Senior commanders rely on officers like her to confirm important intelligence and mark victories in the field. Among them are victories over warlords and monsters in the crags of Blackrock Mountain.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_field-marshal-stonebridge-cee8b51f7c6f47e11599/1-0000.mp3", duration = 61.2832653, start = 0},
+    {file = "Audio/Transport/full_npc_field-marshal-stonebridge-3bac72f8d3268be1f5c5/1-0000.mp3", duration = 53.5510204, start = 0},
   },
 }
 P.transport["npc:fizzle-brassbolts"] = {
@@ -1218,11 +1218,11 @@ P.transport["npc:foreman-stonebrow"] = {
   },
 }
 P.transport["npc:foreman-thazz-ril"] = {
-  hash = "fb89ba",
-  fullHash = "fb89ba",
-  text = "Foreman Thazz'ril. In the Valley of Trials, Foreman Thazz'ril keeps the peons at work. Crews gather what the encampment and young warriors need, but sleepers and nearby cultists test his patience. In the Valley of Trials, Foreman Thazz'ril directs peons as they chop lumber and gather materials for the encampment and young warriors. Durotar's harsh red rock demands steady labor, but the peons often nap beneath the desert sun. So Thazz'ril sends newly arrived recruits to rouse them with his blackjack and keep construction moving. Thazz'ril was scouting the Burning Blade Coven for mineral resources when dark cultists drove him to flee. In his haste, he left behind his treasured enchanted pick. Warlocks and their demonic minions now gather in the cave. Too cautious to retrieve it himself, Thazz'ril depends on young Horde aspirants to venture into the depths and bring it back.",
+  hash = "de331e",
+  fullHash = "de331e",
+  text = "Foreman Thazz'ril. In the Valley of Trials, Foreman Thazz'ril keeps the peons at work. Crews gather what the encampment and young warriors need, but sleepers and nearby cultists test his patience. Foreman Thazz'ril is a civilian overseer rather than a soldier, and construction is his charge. Durotar's harsh red rock demands steady labor, but the peons often nap beneath the desert sun. So Thazz'ril sends newly arrived recruits to rouse them with his blackjack and keep construction moving. Thazz'ril was scouting the Burning Blade Coven for mineral resources when dark cultists drove him to flee. In his haste, he left behind his treasured enchanted pick. Warlocks and their demonic minions now gather in the cave. Too cautious to retrieve it himself, Thazz'ril depends on young Horde aspirants to venture into the depths and bring it back.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_foreman-thazz-ril-50a5220da4181fe4d3ce/1-0000.mp3", duration = 54.4391837, start = 0},
+    {file = "Audio/Transport/full_npc_foreman-thazz-ril-f3bad4ed2ee5af7f68ec/1-0000.mp3", duration = 53.7338776, start = 0},
   },
 }
 P.transport["npc:foreman-thistlenettle"] = {
@@ -1234,27 +1234,27 @@ P.transport["npc:foreman-thistlenettle"] = {
   },
 }
 P.transport["npc:frahun-shadewhisper"] = {
-  hash = "98ec2f",
-  fullHash = "98ec2f",
-  text = "Frahun Shadewhisper. At Aldrassil in Shadowglen, Frahun Shadewhisper trains new scouts and rogues. He teaches stealth, agility, and covert strikes. Erion Shadewhisper trains rogues in Darnassus, and shares his family name. At Aldrassil in Teldrassil, Frahun Shadewhisper teaches new rogues concealment and bladecraft. Night elf society honors priests, sentinels, and druids, yet scouts and infiltrators also help guard the World Tree's boughs. Recruits bring Frahun an encrypted sigil. He weighs their promise and guides their first steps in the craft.",
+  hash = "0ef47e",
+  fullHash = "0ef47e",
+  text = "Frahun Shadewhisper. At Aldrassil in Shadowglen, Frahun Shadewhisper trains new scouts and rogues. He teaches stealth, agility, and covert strikes. Erion Shadewhisper trains rogues in Darnassus, and shares his family name. The rogue's craft is a quiet calling among the night elves of Teldrassil, and Frahun Shadewhisper keeps it alive. Night elf society honors priests, sentinels, and druids, yet scouts and infiltrators also help guard the World Tree's boughs. Recruits bring Frahun an encrypted sigil. He weighs their promise and guides their first steps in the craft.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_frahun-shadewhisper-d1924f9b1e8c65830d42/1-0000.mp3", duration = 36.5714286, start = 0},
+    {file = "Audio/Transport/full_npc_frahun-shadewhisper-738bb56c178643b8b3b5/1-0000.mp3", duration = 40.0195918, start = 0},
   },
 }
 P.transport["npc:furl-scornbrow"] = {
-  hash = "293a05",
-  fullHash = "293a05",
-  text = "Furl Scornbrow. Northwest of Razor Hill, Furl Scornbrow keeps watch over Durotar. Too old for the front lines, he makes sturdy packs for young travelers. From a wooden tower northwest of Razor Hill, Furl Scornbrow watches Durotar’s central plains. In the tense days after Orgrimmar was founded, sentries like him sounded their horns against hostile quilboar, centaur, and Kul Tiras interlopers. Since then, Durotar has grown more stable, and Razor Hill has secured its borders. Emergencies come less often, leaving Furl long, quiet hours at his post. Furl says his old bones and fading strength keep him from fighting. Yet an orc does not easily surrender their purpose. He puts his hands to work making canvas sacks and packs for fresh recruits who carry supplies. In exchange for coarse thread and practical materials, he equips green adventurers setting out to prove their worth to the Horde.",
+  hash = "8d1e82",
+  fullHash = "8d1e82",
+  text = "Furl Scornbrow. Northwest of Razor Hill, Furl Scornbrow keeps watch over Durotar. Too old for the front lines, he makes sturdy packs for young travelers. Furl Scornbrow’s wooden tower looks out over the central plains of Durotar. In the tense days after Orgrimmar was founded, sentries like him sounded their horns against hostile quilboar, centaur, and Kul Tiras interlopers. Since then, Durotar has grown more stable, and Razor Hill has secured its borders. Emergencies come less often, leaving Furl long, quiet hours at his post. Furl says his old bones and fading strength keep him from fighting. Yet an orc does not easily surrender their purpose. He puts his hands to work making canvas sacks and packs for fresh recruits who carry supplies. In exchange for coarse thread and practical materials, he equips green adventurers setting out to prove their worth to the Horde.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_furl-scornbrow-b099df4108bcecb8ac64/1-0000.mp3", duration = 59.6636735, start = 0},
+    {file = "Audio/Transport/full_npc_furl-scornbrow-d0b1939e20989e3746ce/1-0000.mp3", duration = 57.5216327, start = 0},
   },
 }
 P.transport["npc:gaerolas-talvethren"] = {
-  hash = "5f26fd",
-  fullHash = "5f26fd",
-  text = "Gaerolas Talvethren. At Starbreeze Village, Gaerolas Talvethren keeps watch over the Sleeping druids as corruption spreads through Teldrassil. He seeks aid against aggressive furbolgs. At Starbreeze Village, Gaerolas Talvethren watches over the Sleeping druids. They slumber in communion with the Emerald Dream. Now unnatural corruption spreads through the forest, and his watch grows uneasy as Teldrassil is unsettled. Gaerolas calls on travelers to drive back the Gnarlpine furbolgs. Their minds have turned to madness and savagery. He hopes to uncover the taint spreading from their shamans and the roots of their distress. What sanctity remains in eastern Teldrassil is at stake.",
+  hash = "666d10",
+  fullHash = "666d10",
+  text = "Gaerolas Talvethren. At Starbreeze Village, Gaerolas Talvethren keeps watch over the Sleeping druids as corruption spreads through Teldrassil. He seeks aid against aggressive furbolgs. The Sleeping druids are vulnerable in body, and Gaerolas Talvethren is their guard. They slumber in communion with the Emerald Dream. Now unnatural corruption spreads through the forest, and his watch grows uneasy as Teldrassil is unsettled. Gaerolas calls on travelers to drive back the Gnarlpine furbolgs. Their minds have turned to madness and savagery. He hopes to uncover the taint spreading from their shamans and the roots of their distress. What sanctity remains in eastern Teldrassil is at stake.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_gaerolas-talvethren-463f15f9ea4c08ff37d2/1-0000.mp3", duration = 42.7102041, start = 0},
+    {file = "Audio/Transport/full_npc_gaerolas-talvethren-eb0e1b707f5c5d940044/1-0000.mp3", duration = 43.9379592, start = 0},
   },
 }
 P.transport["npc:galgar"] = {
@@ -1274,11 +1274,11 @@ P.transport["npc:gar-thok"] = {
   },
 }
 P.transport["npc:gart-mistrunner"] = {
-  hash = "85dafd",
-  fullHash = "85dafd",
-  text = "Gart Mistrunner. At Camp Narache, Gart Mistrunner teaches new tauren their first rites of nature magic on the Red Cloud Mesa. At Camp Narache, Gart Mistrunner guides the Shu'halo as they return to their ancient druidic path. New tauren druids come to him when they take their first steps on the Red Cloud Mesa, often carrying a note that commends them to his care. Gart teaches them to commune with the natural world. Through that bond, they draw on nature's healing power and Mu'sha's lunar light to mend allies and strike at threats to the land.",
+  hash = "684a91",
+  fullHash = "684a91",
+  text = "Gart Mistrunner. At Camp Narache, Gart Mistrunner teaches new tauren their first rites of nature magic on the Red Cloud Mesa. The Shu'halo are returning to their ancient druidic path, and Gart Mistrunner guides them along it. New tauren druids come to him when they take their first steps on the Red Cloud Mesa, often carrying a note that commends them to his care. Gart teaches them to commune with the natural world. Through that bond, they draw on nature's healing power and Mu'sha's lunar light to mend allies and strike at threats to the land.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_gart-mistrunner-5ff5f311917277bda015/1-0000.mp3", duration = 33.2016327, start = 0},
+    {file = "Audio/Transport/full_npc_gart-mistrunner-d893015d4cfda4ea65ad/1-0000.mp3", duration = 33.6195918, start = 0},
   },
 }
 P.transport["npc:gath-ilzogg"] = {
@@ -1318,7 +1318,7 @@ P.transport["npc:gerard-tiller"] = {
   fullHash = "e2f0f9",
   text = "Gerard Tiller. At the Maclure Vineyards, Gerard Tiller tends the grounds and longs for spring water. Bring him a skin of it, and he offers shiny red apples. Gerard Tiller works outside the barn at the Maclure Vineyards, south of Goldshire. The vineyard is known for its grapes, and keeping the harvest going takes hard labor. His chores leave him thirsty, so he welcomes travelers who bring a skin of fresh spring water. In return, he gives them shiny red apples gathered from local orchards.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_gerard-tiller-e58b7d26d18496602c9a/1-0000.mp3", duration = 30.2497959, start = 0},
+    {file = "Audio/Transport/full_npc_gerard-tiller-2c3733f2e94ff9fda86b/1-0000.mp3", duration = 30.6155102, start = 0},
   },
 }
 P.transport["npc:gerrig-bonegrip"] = {
@@ -1398,7 +1398,7 @@ P.transport["npc:gramma-stonefield"] = {
   fullHash = "06e80e",
   text = "Gramma Stonefield. At the Stonefield farm in Elwynn, Gramma Stonefield works quietly to ease a family feud. For decades, the Stonefields and Maclures have bickered across the road. Gramma Stonefield, the oldest living member of her clan, sees their rivalry as senseless and harmful. So when her grandson Tommy Joe Stonefield falls in love with Maybell Maclure, she chooses compassion over clan loyalty. She turns to her old friend William Pestle in Goldshire and quietly plans ways for the sweethearts to meet in secret despite the hostility between their farms.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_gramma-stonefield-5f6ab25b45a3a7586f61/1-0000.mp3", duration = 34.7428571, start = 0},
+    {file = "Audio/Transport/full_npc_gramma-stonefield-7c9972e1dc8934076df2/1-0000.mp3", duration = 36.7020408, start = 0},
   },
 }
 P.transport["npc:grand-mason-marblesten"] = {
@@ -1458,19 +1458,19 @@ P.transport["npc:grimbooze-thunderbrew"] = {
   },
 }
 P.transport["npc:grish-longrunner"] = {
-  hash = "4182f1",
-  fullHash = "4182f1",
-  text = "Grish Longrunner. At the Great Lift, Grish Longrunner watches the road between the southern Barrens and Thousand Needles. The tauren scout carries Horde messages and tracks movement across the crossing. Grish Longrunner keeps watch beside the Great Lift in the southern Barrens. Its platform links the dry southern Barrens with the canyons of Thousand Needles. Quilboar packs roam nearby, and rival groups threaten the crossing. Grish watches travelers and keeps the Horde informed, so reinforcements can be sent where they are needed.",
+  hash = "c79d8b",
+  fullHash = "c79d8b",
+  text = "Grish Longrunner. At the Great Lift, Grish Longrunner watches the road between the southern Barrens and Thousand Needles. The tauren scout carries Horde messages and tracks movement across the crossing. Grish Longrunner stands at the rim of the Great Lift, where the land falls away. Its platform links the dry southern Barrens with the canyons of Thousand Needles. Quilboar packs roam nearby, and rival groups threaten the crossing. Grish watches travelers and keeps the Horde informed, so reinforcements can be sent where they are needed.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_grish-longrunner-ae761fdf123815cd8980/1-0000.mp3", duration = 31.3730612, start = 0},
+    {file = "Audio/Transport/full_npc_grish-longrunner-c894c9305e5b2110b15c/1-0000.mp3", duration = 33.0971429, start = 0},
   },
 }
 P.transport["npc:grub"] = {
-  hash = "98296e",
-  fullHash = "98296e",
-  text = "Grub. East of the Crossroads, Grub feeds travelers from a hut shared with a cook and a baker. He teaches them to make stew from the Barrens' dig rats. East of the Crossroads, Grub shares a hut with Duhng, his cook, and Tarban Hearthgrain, a baker. He puts the Barrens' dig rats to use instead of letting them go to waste. Travelers can learn his recipe for simmering the rodents into stew.",
+  hash = "ad8e54",
+  fullHash = "ad8e54",
+  text = "Grub. East of the Crossroads, Grub feeds travelers from a hut shared with a cook and a baker. He teaches them to make stew from the Barrens' dig rats. Grub runs a small eatery with his cook Duhng and a baker named Tarban Hearthgrain. He puts the Barrens' dig rats to use instead of letting them go to waste. Travelers can learn his recipe for simmering the rodents into stew.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_grub-fab7d57dd03cbf2fe1a8/1-0000.mp3", duration = 25.4955102, start = 0},
+    {file = "Audio/Transport/full_npc_grub-06e4392d225724639cea/1-0000.mp3", duration = 25.2604082, start = 0},
   },
 }
 P.transport["npc:grull-hawkwind"] = {
@@ -1490,11 +1490,11 @@ P.transport["npc:grunt-dogran"] = {
   },
 }
 P.transport["npc:grunt-logmar"] = {
-  hash = "717699",
-  fullHash = "717699",
-  text = "Grunt Logmar. At Camp Taurajo, Grunt Logmar watches the Horde's southern Barrens frontier. He tracks nearby threats and seeks aid for scouts who have gone missing. At Camp Taurajo, Grunt Logmar guards the Horde's southern frontier in the Barrens. The camp lies among the tauren, near hostile quilboar grounds and mountain passes into Stonetalon and Mulgore. Logmar watches these dangers and gathers reports from scouts. When local hostiles ambush or capture his comrades, he calls on capable Horde travelers to find and aid them.",
+  hash = "f5375f",
+  fullHash = "f5375f",
+  text = "Grunt Logmar. At Camp Taurajo, Grunt Logmar watches the Horde's southern Barrens frontier. He tracks nearby threats and seeks aid for scouts who have gone missing. Camp Taurajo has danger on more than one side, and Grunt Logmar must watch them all. The camp lies among the tauren, near hostile quilboar grounds and mountain passes into Stonetalon and Mulgore. Logmar watches these dangers and gathers reports from scouts. When local hostiles ambush or capture his comrades, he calls on capable Horde travelers to find and aid them.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_grunt-logmar-5c3547fcc50f450dc1e1/1-0000.mp3", duration = 33.5673469, start = 0},
+    {file = "Audio/Transport/full_npc_grunt-logmar-47df8aaf9c90bea46640/1-0000.mp3", duration = 35.2130612, start = 0},
   },
 }
 P.transport["npc:grunth"] = {
@@ -1546,19 +1546,19 @@ P.transport["npc:hagar-lightninghoof"] = {
   },
 }
 P.transport["npc:halaan-hawk-eye"] = {
-  hash = "edaee3",
-  fullHash = "edaee3",
-  text = "Halaan Hawk-Eye. From Thendal Village, Halaan Hawk-Eye watches Zephras Isle’s anchor pylons. Though he lacks many Skyborne gifts, his keen natural vision helps him warn visitors as the pylons’ magic falters. From the tower above Thendal Village, Halaan Hawk-Eye keeps watch. Many Skyborne can draw on the ley lines beneath Zephras Isle or see between worlds with mystical skysight. Halaan has neither gift. So he trusts his sharp natural senses, scanning the horizon for the island’s anchor pylons and calling attention to their increasingly volatile, inconsistent arcane energies.",
+  hash = "55c9e2",
+  fullHash = "55c9e2",
+  text = "Halaan Hawk-Eye. From Thendal Village, Halaan Hawk-Eye watches Zephras Isle’s anchor pylons. Though he lacks many Skyborne gifts, his keen natural vision helps him warn visitors as the pylons’ magic falters. Halaan Hawk-Eye is one of the Skyborne, and he keeps watch from a wooden tower. Many Skyborne can draw on the ley lines beneath Zephras Isle or see between worlds with mystical skysight. Halaan has neither gift. So he trusts his sharp natural senses, scanning the horizon for the island’s anchor pylons and calling attention to their increasingly volatile, inconsistent arcane energies.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_halaan-hawk-eye-f2e903ba25b1193a2a86/1-0000.mp3", duration = 38.7918367, start = 0},
+    {file = "Audio/Transport/full_npc_halaan-hawk-eye-97f883dedc3daf3d2e78/1-0000.mp3", duration = 41.9526531, start = 0},
   },
 }
 P.transport["npc:hana-zua"] = {
-  hash = "bccd6f",
-  fullHash = "bccd6f",
-  text = "Hana'zua. In the Valley of Trials, Hana'zua waits wounded on the canyon ridges for help from young Horde initiates. Above the Valley of Trials, Hana'zua lies wounded on the ridges. The Darkspear scout met Sarkoth, a vicious scorpid that stalks the cliffs. Its venomous sting nearly killed him. Unable to move or return to camp, he waits in the dust for passing recruits. He needs them to kill Sarkoth and carry word of his plight to the Den.",
+  hash = "4995b8",
+  fullHash = "4995b8",
+  text = "Hana'zua. In the Valley of Trials, Hana'zua waits wounded on the canyon ridges for help from young Horde initiates. Hana'zua went out to scout the ridges above the Valley of Trials and has not returned. The Darkspear scout met Sarkoth, a vicious scorpid that stalks the cliffs. Its venomous sting nearly killed him. Unable to move or return to camp, he waits in the dust for passing recruits. He needs them to kill Sarkoth and carry word of his plight to the Den.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_hana-zua-79223ce79bf469520c15/1-0000.mp3", duration = 29.0220408, start = 0},
+    {file = "Audio/Transport/full_npc_hana-zua-1b5b9701a3d8919538bd/1-0000.mp3", duration = 30.1714286, start = 0},
   },
 }
 P.transport["npc:hands-springsprocket"] = {
@@ -1570,19 +1570,19 @@ P.transport["npc:hands-springsprocket"] = {
   },
 }
 P.transport["npc:hansel-heavyhands"] = {
-  hash = "bcdb10",
-  fullHash = "bcdb10",
-  text = "Hansel Heavyhands. At Thorium Point, Hansel Heavyhands is given dangerous work below the outpost. The huge Dark Iron dwarf passes those jobs to travelers and offers a string of complaints. At Thorium Point, Hansel Heavyhands towers over the other Dark Iron dwarves. His broad frame is nearly as tall and wide as an orc's. He seems made for the front line, yet avoids needless exertion. Instead, he stays in the Thorium Brotherhood's camp above the volcanic ash. Taskmaster Scrange and Master Smith Burninate send Hansel after dangerous beasts in the slag pits. When told to clear Incendosaurs from the Cauldron, he pleads sore feet. Ordered to kill Greater Lava Spiders in the searing wastes, he claims the volcanic ridge is so cold that he has caught a miserable chill. Travelers willing to brave the magma flows can take the work instead.",
+  hash = "0d84d2",
+  fullHash = "0d84d2",
+  text = "Hansel Heavyhands. At Thorium Point, Hansel Heavyhands is given dangerous work below the outpost. The huge Dark Iron dwarf passes those jobs to travelers and offers a string of complaints. Hansel Heavyhands is built on a scale that sets him apart from the rest of the Thorium Brotherhood. His broad frame is nearly as tall and wide as an orc's. He seems made for the front line, yet avoids needless exertion. Instead, he stays in the Thorium Brotherhood's camp above the volcanic ash. Taskmaster Scrange and Master Smith Burninate send Hansel after dangerous beasts in the slag pits. When told to clear Incendosaurs from the Cauldron, he pleads sore feet. Ordered to kill Greater Lava Spiders in the searing wastes, he claims the volcanic ridge is so cold that he has caught a miserable chill. Travelers willing to brave the magma flows can take the work instead.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_hansel-heavyhands-d80f7a3caeae48b6a85a/1-0000.mp3", duration = 53.4726531, start = 0},
+    {file = "Audio/Transport/full_npc_hansel-heavyhands-c3792e3efcb61890e724/1-0000.mp3", duration = 56.4506122, start = 0},
   },
 }
 P.transport["npc:harb-clawhoof"] = {
-  hash = "21f1b6",
-  fullHash = "21f1b6",
-  text = "Harb Clawhoof. Near Bloodhoof Village, Harb Clawhoof cares for the kodos that carry tauren across the plains. He entrusts them to worthy tauren riders and champions trusted by Thunder Bluff. Near Bloodhoof Village, Harb Clawhoof tends the kodos. Great beasts, they carry heavy loads over long distances and serve tauren travel and work across the plains. Harb cares for each one and trains it. Then he pairs it with a rider respected by the tauren people. Tauren earn the trust needed to ride Harb’s kodos, while outsiders face closer scrutiny. Their size and temperament make kodos hard for the unfamiliar to guide. So non-tauren allies must prove their loyalty and earn exalted standing with Thunder Bluff before riding one of Harb’s mounts.",
+  hash = "906678",
+  fullHash = "906678",
+  text = "Harb Clawhoof. Near Bloodhoof Village, Harb Clawhoof cares for the kodos that carry tauren across the plains. He entrusts them to worthy tauren riders and champions trusted by Thunder Bluff. Harb Clawhoof keeps the kodos in a corral at the edge of Bloodhoof Village. Great beasts, they carry heavy loads over long distances and serve tauren travel and work across the plains. Harb cares for each one and trains it. Then he pairs it with a rider respected by the tauren people. Tauren earn the trust needed to ride Harb’s kodos, while outsiders face closer scrutiny. Their size and temperament make kodos hard for the unfamiliar to guide. So non-tauren allies must prove their loyalty and earn exalted standing with Thunder Bluff before riding one of Harb’s mounts.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_harb-clawhoof-2373c9f85da028956ed1/1-0000.mp3", duration = 48.2742857, start = 0},
+    {file = "Audio/Transport/full_npc_harb-clawhoof-5d43fd4306ad5ae09d64/1-0000.mp3", duration = 49.9983673, start = 0},
   },
 }
 P.transport["npc:harken-windtotem"] = {
@@ -1666,11 +1666,11 @@ P.transport["npc:hogger"] = {
   },
 }
 P.transport["npc:holt-thunderhorn"] = {
-  hash = "3cb1df",
-  fullHash = "3cb1df",
-  text = "Holt Thunderhorn. On Hunter Rise in Thunder Bluff, Holt Thunderhorn trains hunters to serve the Horde. He teaches tracking and survival, and sends hunters toward specialized trials across Mulgore and beyond. On Hunter Rise, Holt Thunderhorn trains hunters for the Horde. From the rise above Mulgore's plains, he teaches ranged combat, tracking, and survival. Like other elders of his craft, he guides young tauren from roaming hunters toward disciplined defenders of their new capital.",
+  hash = "918bd0",
+  fullHash = "918bd0",
+  text = "Holt Thunderhorn. On Hunter Rise in Thunder Bluff, Holt Thunderhorn trains hunters to serve the Horde. He teaches tracking and survival, and sends hunters toward specialized trials across Mulgore and beyond. Tauren society leans on its hunters, and on Hunter Rise they learn from Holt Thunderhorn. From the rise above Mulgore's plains, he teaches ranged combat, tracking, and survival. Like other elders of his craft, he guides young tauren from roaming hunters toward disciplined defenders of their new capital.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_holt-thunderhorn-0688b3c5a070f8b1cc46/1-0000.mp3", duration = 32.7836735, start = 0},
+    {file = "Audio/Transport/full_npc_holt-thunderhorn-0fde7a5c52c8872728d6/1-0000.mp3", duration = 35.6571429, start = 0},
   },
 }
 P.transport["npc:huldar"] = {
@@ -1682,11 +1682,11 @@ P.transport["npc:huldar"] = {
   },
 }
 P.transport["npc:illiyana-moonblaze"] = {
-  hash = "55d2f7",
-  fullHash = "55d2f7",
-  text = "Illiyana Moonblaze. At Silverwing Grove, Illiyana Moonblaze supplies Alliance champions bound for the fight against the Warsong Outriders. She works beside the Silverwing Sentinels in Ashenvale. At Silverwing Grove, Illiyana Moonblaze keeps the Silverwing Sentinels supplied. Her post lies near the path into Warsong Gulch. From there, she outfits defenders holding Ashenvale's southern woods against the Warsong clan. Illiyana equips Alliance volunteers preparing to fight the Warsong clan in Warsong Gulch. As champions earn favor with the Silverwing Sentinels, she provides custom rations, specialized draughts, and fine weapons for woodland skirmishes. Weary fighters return from the front for repairs to their weapons and armor, keeping the Sentinels ready for war.",
+  hash = "10a60f",
+  fullHash = "10a60f",
+  text = "Illiyana Moonblaze. At Silverwing Grove, Illiyana Moonblaze supplies Alliance champions bound for the fight against the Warsong Outriders. She works beside the Silverwing Sentinels in Ashenvale. Illiyana Moonblaze is the supply officer, and the Sentinels lean on her for what they need. Her post lies near the path into Warsong Gulch. From there, she outfits defenders holding Ashenvale's southern woods against the Warsong clan. Illiyana equips Alliance volunteers preparing to fight the Warsong clan in Warsong Gulch. As champions earn favor with the Silverwing Sentinels, she provides custom rations, specialized draughts, and fine weapons for woodland skirmishes. Weary fighters return from the front for repairs to their weapons and armor, keeping the Sentinels ready for war.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_illiyana-moonblaze-5b4297d0b92810227ef0/1-0000.mp3", duration = 51.5657143, start = 0},
+    {file = "Audio/Transport/full_npc_illiyana-moonblaze-a1ac048605c7ecb54a52/1-0000.mp3", duration = 53.3159184, start = 0},
   },
 }
 P.transport["npc:ilthalaine"] = {
@@ -1698,11 +1698,11 @@ P.transport["npc:ilthalaine"] = {
   },
 }
 P.transport["npc:innkeeper-allison"] = {
-  hash = "bb8724",
-  fullHash = "bb8724",
-  text = "Innkeeper Allison. At the Gilded Rose, Innkeeper Allison welcomes travelers and merchants in Stormwind's Trade District. The inn stands between the bank and auction house, offering hearthstone bindings, drinks, and shelter. Innkeeper Allison welcomes travelers at the Gilded Rose in Stormwind. Between the Trade District auction house and the city's main vaults, its ground floor draws peddlers, mercenaries, and visiting diplomats. She keeps order behind the counter and offers lodging and hearthstone services.\n\nAllison also joins local holiday festivities. At times, she coordinates small errands for traveling heroes who seek rest in the capital.",
+  hash = "181d86",
+  fullHash = "181d86",
+  text = "Innkeeper Allison. At the Gilded Rose, Innkeeper Allison welcomes travelers and merchants in Stormwind's Trade District. The inn stands between the bank and auction house, offering hearthstone bindings, drinks, and shelter. All sorts of travelers pass through the Gilded Rose, the inn that Allison keeps. Between the Trade District auction house and the city's main vaults, its ground floor draws peddlers, mercenaries, and visiting diplomats. She keeps order behind the counter and offers lodging and hearthstone services.\n\nAllison also joins local holiday festivities. At times, she coordinates small errands for traveling heroes who seek rest in the capital.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_innkeeper-allison-38ac0292fea050d03840/1-0000.mp3", duration = 43.284898, start = 0},
+    {file = "Audio/Transport/full_npc_innkeeper-allison-faf7b58de197074081ad/1-0000.mp3", duration = 46.1583673, start = 0},
   },
 }
 P.transport["npc:innkeeper-farley"] = {
@@ -1710,7 +1710,7 @@ P.transport["npc:innkeeper-farley"] = {
   fullHash = "ec8b15",
   text = "Innkeeper Farley. At the Lion's Pride Inn in Goldshire, Innkeeper Farley offers travelers meals, beds, and hearthstones. Well liked and watchful, he keeps misplaced mail and listens to the troubles of the road. Travelers bound for Stormwind, Westfall, and Duskwood find Innkeeper Farley at the Lion's Pride Inn counter in Goldshire. He offers meals, ale, cheese, and a bed, and sets hearthstones for those who need one. Farley welcomes all who pass through this busy waystation and keeps order at the inn.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_innkeeper-farley-b53372ddd7ab551506af/1-0000.mp3", duration = 28.9697959, start = 0},
+    {file = "Audio/Transport/full_npc_innkeeper-farley-c2a183be8cb1f403e644/1-0000.mp3", duration = 33.9330612, start = 0},
   },
 }
 P.transport["npc:innkeeper-firebrew"] = {
@@ -1754,11 +1754,11 @@ P.transport["npc:innkeeper-norman"] = {
   },
 }
 P.transport["npc:innkeeper-pala"] = {
-  hash = "73a69f",
-  fullHash = "73a69f",
-  text = "Innkeeper Pala. On Thunder Bluff’s lower rise, Innkeeper Pala welcomes travelers to the Cat and the Shaman. She offers a place to rest, cold drinks, and a hearthstone binding for journeys across Mulgore and beyond. At the Cat and the Shaman on Thunder Bluff’s lower rise, Innkeeper Pala keeps the hearth. Travelers come from the central lifts or the plains of Mulgore. In the common room, weary warriors, wandering druids, and the Horde’s visiting allies find shelter, a warm drink, and a familiar place to rest.",
+  hash = "c02af8",
+  fullHash = "c02af8",
+  text = "Innkeeper Pala. On Thunder Bluff’s lower rise, Innkeeper Pala welcomes travelers to the Cat and the Shaman. She offers a place to rest, cold drinks, and a hearthstone binding for journeys across Mulgore and beyond. Horde travelers passing through the lower tier gather at Pala's hearth. Travelers come from the central lifts or the plains of Mulgore. In the common room, weary warriors, wandering druids, and the Horde’s visiting allies find shelter, a warm drink, and a familiar place to rest.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_innkeeper-pala-44ce47c9ce77ca742836/1-0000.mp3", duration = 34.6644898, start = 0},
+    {file = "Audio/Transport/full_npc_innkeeper-pala-1715cca9818e00ec81bf/1-0000.mp3", duration = 33.9330612, start = 0},
   },
 }
 P.transport["npc:jahan-hawkwing"] = {
@@ -1778,11 +1778,11 @@ P.transport["npc:james-halloran"] = {
   },
 }
 P.transport["npc:jannok-breezesong"] = {
-  hash = "ad5130",
-  fullHash = "ad5130",
-  text = "Jannok Breezesong. In Dolanaar, Jannok Breezesong guides young night elf rogues beneath the World Tree’s boughs. He teaches stealth, cunning, and bladecraft to those setting out on their path. Beneath Dolanaar’s boughs, Jannok Breezesong trains novice night elf rogues. They work quietly beyond the ranks of Teldrassil’s sentinels and druids. His lessons teach them to stalk through shadows, strike from behind, and survive unseen among the boughs. When their first lessons are done, Jannok sends them to more experienced trainers in Darnassus.",
+  hash = "302cb6",
+  fullHash = "302cb6",
+  text = "Jannok Breezesong. In Dolanaar, Jannok Breezesong guides young night elf rogues beneath the World Tree’s boughs. He teaches stealth, cunning, and bladecraft to those setting out on their path. Jannok Breezesong is only the first teacher of the novice rogues who come to Dolanaar. They work quietly beyond the ranks of Teldrassil’s sentinels and druids. His lessons teach them to stalk through shadows, strike from behind, and survive unseen among the boughs. When their first lessons are done, Jannok sends them to more experienced trainers in Darnassus.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_jannok-breezesong-f90bae167acb8dec12a9/1-0000.mp3", duration = 39.7583673, start = 0},
+    {file = "Audio/Transport/full_npc_jannok-breezesong-2a54b675c814b8b488e5/1-0000.mp3", duration = 42.24, start = 0},
   },
 }
 P.transport["npc:jasper-fel"] = {
@@ -1850,11 +1850,11 @@ P.transport["npc:josef-gregorian"] = {
   },
 }
 P.transport["npc:kaal-soulreaper"] = {
-  hash = "53ac91",
-  fullHash = "53ac91",
-  text = "Kaal Soulreaper. In the Undercity, Kaal Soulreaper trains orc warlocks and keeps ties with dark practitioners across the Horde. Among the Forsaken, he guides students to mentors in distant lands. Kaal Soulreaper teaches in the Undercity's Magic Quarter, where Horde warlocks seek his knowledge of demons and curses. Thrall's Horde keeps close watch on fel magic in Orgrimmar, so Lordaeron's underground sanctums give practitioners like Kaal room to work.\n\nHe also connects those who seek greater power with mentors across the sea. One of them is Menara Voidrender in the Barrens.",
+  hash = "115d99",
+  fullHash = "115d99",
+  text = "Kaal Soulreaper. In the Undercity, orc warlock Kaal Soulreaper trains apprentices and keeps ties with dark practitioners across the Horde. Among the Forsaken, he guides students to mentors in distant lands. Kaal Soulreaper teaches in the Undercity's Magic Quarter, where Horde warlocks seek his knowledge of demons and curses. Thrall's Horde keeps close watch on fel magic in Orgrimmar, so Lordaeron's underground sanctums give practitioners like Kaal room to work.\n\nHe also connects those who seek greater power with mentors across the sea. One of them is Menara Voidrender in the Barrens.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_kaal-soulreaper-99dbbab168f41d45a2a2/1-0000.mp3", duration = 39.9673469, start = 0},
+    {file = "Audio/Transport/full_npc_kaal-soulreaper-55ec946efc2f53fed544/1-0000.mp3", duration = 41.5608163, start = 0},
   },
 }
 P.transport["npc:kali-remik"] = {
@@ -1898,11 +1898,11 @@ P.transport["npc:karang-amakkar"] = {
   },
 }
 P.transport["npc:kargal-battlescar"] = {
-  hash = "45a5f2",
-  fullHash = "45a5f2",
-  text = "Kargal Battlescar. At the Far Watch Post, Kargal Battlescar watches the eastern edge of the Barrens. He guards the crossing from Durotar, judges incoming recruits, and sends capable fighters west to strengthen Horde defenses. From the Far Watch Post, Kargal Battlescar watches the road into the Barrens. Travelers and new adventurers cross the bridge over the Southfury River, leaving the Valley of Trials behind. The Barrens is dangerous and contested.\n\nAggressive wildlife, centaur raiders, and quilboar tribes threaten the frontier. Kargal inspects those who pass and gathers willing recruits for the Horde. He sends them west to the Crossroads, where they can aid local commanders in securing the frontier.",
+  hash = "c811f4",
+  fullHash = "c811f4",
+  text = "Kargal Battlescar. At the Far Watch Post, Kargal Battlescar watches the eastern edge of the Barrens. He guards the crossing from Durotar, judges incoming recruits, and sends capable fighters west to strengthen Horde defenses. Few newcomers to the Barrens pass Kargal Battlescar unnoticed. Travelers and new adventurers cross the bridge over the Southfury River, leaving the Valley of Trials behind. The Barrens is dangerous and contested.\n\nAggressive wildlife, centaur raiders, and quilboar tribes threaten the frontier. Kargal inspects those who pass and gathers willing recruits for the Horde. He sends them west to the Crossroads, where they can aid local commanders in securing the frontier.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_kargal-battlescar-a50560d03a94b16ee7a6/1-0000.mp3", duration = 48.1436735, start = 0},
+    {file = "Audio/Transport/full_npc_kargal-battlescar-6b7f889b9a2d03fbde14/1-0000.mp3", duration = 49.6065306, start = 0},
   },
 }
 P.transport["npc:karos-razok"] = {
@@ -1922,11 +1922,11 @@ P.transport["npc:katie-hunter"] = {
   },
 }
 P.transport["npc:kaymard-copperpinch"] = {
-  hash = "e65af2",
-  fullHash = "e65af2",
-  text = "Kaymard Copperpinch. In Orgrimmar, Kaymard Copperpinch brings Smokywood Pastures' Winter Veil trade to the Valley of Strength. Travelers find festive wares there and can help with holiday troubles. Each Feast of Winter Veil, Kaymard Copperpinch brings Smokywood Pastures to the Valley of Strength. Great-father Winter receives visitors nearby while Kaymard sells fine treats, festive wrapping paper, and other holiday goods. For a goblin, no grand festival is complete without a lively exchange of coin. During the festival, Kaymard also handles troubles that threaten Smokywood Pastures. Holiday confections go missing, and Metzen the Reindeer disappears. Kaymard calls on Horde adventurers to solve these problems and keep Winter Veil running smoothly.",
+  hash = "8712d6",
+  fullHash = "8712d6",
+  text = "Kaymard Copperpinch. In Orgrimmar, Kaymard Copperpinch brings Smokywood Pastures' Winter Veil trade to the Valley of Strength. Travelers find festive wares there and can help with holiday troubles. Smokywood Pastures supplies treats for the Feast of Winter Veil across Azeroth, and Kaymard Copperpinch is its face in Orgrimmar. Great-father Winter receives visitors nearby while Kaymard sells fine treats, festive wrapping paper, and other holiday goods. For a goblin, no grand festival is complete without a lively exchange of coin. During the festival, Kaymard also handles troubles that threaten Smokywood Pastures. Holiday confections go missing, and Metzen the Reindeer disappears. Kaymard calls on Horde adventurers to solve these problems and keep Winter Veil running smoothly.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_kaymard-copperpinch-7e0fcac936548daf3534/1-0000.mp3", duration = 48.1959184, start = 0},
+    {file = "Audio/Transport/full_npc_kaymard-copperpinch-9c79461a28b1038240e8/1-0000.mp3", duration = 52.0359184, start = 0},
   },
 }
 P.transport["npc:keeper-albagorm"] = {
@@ -1946,11 +1946,11 @@ P.transport["npc:keeper-bel-dugur"] = {
   },
 }
 P.transport["npc:keeper-bel-varil"] = {
-  hash = "bc9f80",
-  fullHash = "bc9f80",
-  text = "Keeper Bel'varil. At Tarren Mill, Keeper Bel'varil studies magic and alchemy for the Forsaken. With Wordeen Voidglare, he searches Hillsbrad Foothills for relics and binding materials. Tarren Mill is besieged, and Keeper Bel'varil supports the Forsaken there with magic and alchemy. The royal apothecaries and soldiers focus on the Alliance garrison at Southshore, down the road. So Bel'varil turns to practical sorcery, sending travelers to recover stone tokens and binding bracers from nearby elemental and enchanted threats.",
+  hash = "6619d3",
+  fullHash = "6619d3",
+  text = "Keeper Bel'varil. At Tarren Mill, Keeper Bel'varil studies magic and alchemy for the Forsaken. With Wordeen Voidglare, he searches Hillsbrad Foothills for relics and binding materials. Tarren Mill is besieged, so the Forsaken there need more than soldiers to hold it. The royal apothecaries and soldiers focus on the Alliance garrison at Southshore, down the road. So Bel'varil turns to practical sorcery, sending travelers to recover stone tokens and binding bracers from nearby elemental and enchanted threats.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_keeper-bel-varil-3c907ebff24ecd3bb4ac/1-0000.mp3", duration = 37.6946939, start = 0},
+    {file = "Audio/Transport/full_npc_keeper-bel-varil-78e0a2b7d51a5d53e11e/1-0000.mp3", duration = 34.9257143, start = 0},
   },
 }
 P.transport["npc:keldran"] = {
@@ -1990,7 +1990,7 @@ P.transport["npc:keryn-sylvius"] = {
   fullHash = "036e92",
   text = "Keryn Sylvius. On the second floor of Goldshire’s Lion’s Pride Inn, Keryn Sylvius trains young rogues. In the reading room, she teaches stealth and bladecraft and quietly guides promising operatives toward Stormwind’s intelligence service. Keryn Sylvius keeps to the reading room above the Lion’s Pride Inn. Below, travelers and town guards fill the common room. Upstairs, she listens to the steady flow of gossip from the road. She mentors rogues learning their trade in Elwynn Forest.\n\nWhen promising operatives outgrow petty theft and roadside skulduggery, Sylvius quietly sends them to Stormwind City. There, they can seek out SI:7.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_keryn-sylvius-0da44eb2b608da28257b/1-0000.mp3", duration = 45.4530612, start = 0},
+    {file = "Audio/Transport/full_npc_keryn-sylvius-8ec628dfa10fb3a162cd/1-0000.mp3", duration = 44.277551, start = 0},
   },
 }
 P.transport["npc:khelden-bremen"] = {
@@ -2002,11 +2002,11 @@ P.transport["npc:khelden-bremen"] = {
   },
 }
 P.transport["npc:kil-hala"] = {
-  hash = "296329",
-  fullHash = "296329",
-  text = "Kil'hala. At the Crossroads in the Barrens, Kil'hala teaches Horde tailors the work of cloth. Young Horde mages also bring him locks of hair from Ashenvale's laughing sisters, and he weaves them into nether-lace robes. At the Crossroads, Kil'hala teaches tailors from among the Horde recruits and travelers. He shows them how to work common spun bolts and make garments for life on the dry plains. At Deino's request, he also weaves nether-lace robes for young mages who bring him hair from the laughing sisters, the dryads of Ashenvale's forests.",
+  hash = "30cc82",
+  fullHash = "30cc82",
+  text = "Kil'hala. At the Crossroads in the Barrens, Kil'hala teaches Horde tailors the work of cloth. Young Horde mages also bring him locks of hair from Ashenvale's laughing sisters, and he weaves them into nether-lace robes. Kil'hala is a Darkspear troll, and tailors from among the Horde recruits and travelers learn from him. He shows them how to work common spun bolts and make garments for life on the dry plains. At Deino's request, he also weaves nether-lace robes for young mages who bring him hair from the laughing sisters, the dryads of Ashenvale's forests.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_kil-hala-991e8e6e73d3e4824f0c/1-0000.mp3", duration = 34.0897959, start = 0},
+    {file = "Audio/Transport/full_npc_kil-hala-40523775674aea290908/1-0000.mp3", duration = 35.5265306, start = 0},
   },
 }
 P.transport["npc:kin-weelay"] = {
@@ -2042,19 +2042,19 @@ P.transport["npc:klannoc-macleod"] = {
   },
 }
 P.transport["npc:kor-ghan"] = {
-  hash = "e3fc25",
-  fullHash = "e3fc25",
-  text = "Kor'ghan. In Orgrimmar’s Cleft of Shadow, Kor'ghan tends remedies and toxins. The Darkspear troll stands outside Rekkul's Poisons and asks for help making antidotes against Durotar’s venomous predators. Outside Rekkul's Poisons in Orgrimmar’s Cleft of Shadow, Kor'ghan tends remedies and toxins. He sends travelers from the capital into Durotar’s red canyons to gather venom from scorpids. Those venomous creatures provide what he needs to prepare antidotes for the dangers of the wild.",
+  hash = "18cc95",
+  fullHash = "18cc95",
+  text = "Kor'ghan. In Orgrimmar’s Cleft of Shadow, Kor'ghan tends remedies and toxins. The Darkspear troll stands outside Rekkul's Poisons and asks for help making antidotes against Durotar’s venomous predators. Kor'ghan mixes his remedies in Orgrimmar, but what he needs lives outside the city. He sends travelers from the capital into Durotar’s red canyons to gather venom from scorpids. Those venomous creatures provide what he needs to prepare antidotes for the dangers of the wild.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_kor-ghan-7e25e4f2dd01617c21fa/1-0000.mp3", duration = 31.6865306, start = 0},
+    {file = "Audio/Transport/full_npc_kor-ghan-5adb55d43f9e7035c516/1-0000.mp3", duration = 30.9812245, start = 0},
   },
 }
 P.transport["npc:korran"] = {
-  hash = "15811e",
-  fullHash = "15811e",
-  text = "Korran. At the Crossroads, Korran watches the Barrens for dangers to the Horde. The Darkspear troll reports to Belgrom Rockmaul in Orgrimmar and studies silithid spreading across the scrublands. At the Crossroads, Korran watches beyond the quilboar and centaur clans for threats to the Horde. Belgrom Rockmaul in Orgrimmar stationed the troll scout here to observe changes in the land. Korran gathers intelligence for the Horde's leaders. Korran now focuses on the Field of Giants in the southern Barrens. Strange, aggressive insectoid creatures called silithid have begun burrowing into the earth. To learn where the swarm came from and what danger it poses to the young Horde, Korran asks passing adventurers to dig up intact eggs with his claw tool.",
+  hash = "a84e94",
+  fullHash = "a84e94",
+  text = "Korran. At the Crossroads, Korran watches the Barrens for dangers to the Horde. The Darkspear troll reports to Belgrom Rockmaul in Orgrimmar and studies silithid spreading across the scrublands. Korran keeps his eyes on more than the quilboar and centaur clans. Belgrom Rockmaul in Orgrimmar stationed the troll scout here to observe changes in the land. Korran gathers intelligence for the Horde's leaders. Korran now focuses on the Field of Giants in the southern Barrens. Strange, aggressive insectoid creatures called silithid have begun burrowing into the earth. To learn where the swarm came from and what danger it poses to the young Horde, Korran asks passing adventurers to dig up intact eggs with his claw tool.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_korran-91fa70569be13fc2ea9b/1-0000.mp3", duration = 48.0653061, start = 0},
+    {file = "Audio/Transport/full_npc_korran-e2bc5b19373c736ea3bd/1-0000.mp3", duration = 46.7853061, start = 0},
   },
 }
 P.transport["npc:kravel-koalbeard"] = {
@@ -2082,11 +2082,11 @@ P.transport["npc:krolg"] = {
   },
 }
 P.transport["npc:krom-stoutarm"] = {
-  hash = "658fe2",
-  fullHash = "658fe2",
-  text = "Krom Stoutarm. In Ironforge, Krom Stoutarm turns to the darker arts in the Hall of Explorers. A dwarven scholar and warlock, he studies arcane texts and demonic rites in the library. He guides Alliance warlocks seeking esoteric knowledge across Kalimdor and the Eastern Kingdoms. Krom Stoutarm pursues occult lore in the Hall of Explorers. While dwarven archaeologists there study titan artifacts with picks and shovels, Krom turns to massive tomes and the rites for binding demons. His work gives a warlock’s craft a place in Ironforge’s mountain halls, though many distrust those arts. Alliance warlocks seeking to bind powerful demons such as the felhunter turn to Krom Stoutarm. He knows of occult volumes scattered across distant lands. He sends summoners to recover torn pages and fragments of the infamous Tome of the Cabal, including from the centaur of Thousand Needles.",
+  hash = "52986f",
+  fullHash = "52986f",
+  text = "Krom Stoutarm. In Ironforge, Krom Stoutarm turns to the darker arts in the Hall of Explorers. A dwarven scholar and warlock, he studies arcane texts and demonic rites in the library. He guides Alliance warlocks seeking esoteric knowledge across Kalimdor and the Eastern Kingdoms. Not every scholar in the Hall of Explorers is content with the dig, and Krom Stoutarm is the proof. While dwarven archaeologists there study titan artifacts with picks and shovels, Krom turns to massive tomes and the rites for binding demons. His work gives a warlock’s craft a place in Ironforge’s mountain halls, though many distrust those arts. Alliance warlocks seeking to bind powerful demons such as the felhunter turn to Krom Stoutarm. He knows of occult volumes scattered across distant lands. He sends summoners to recover torn pages and fragments of the infamous Tome of the Cabal, including from the centaur of Thousand Needles.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_krom-stoutarm-a484ed5993de0f4b7497/1-0000.mp3", duration = 60.16, start = 0},
+    {file = "Audio/Transport/full_npc_krom-stoutarm-296ca4abe581820337c8/1-0000.mp3", duration = 62.8767347, start = 0},
   },
 }
 P.transport["npc:krusk"] = {
@@ -2114,11 +2114,11 @@ P.transport["npc:kzan-thornslash"] = {
   },
 }
 P.transport["npc:laird"] = {
-  hash = "9bc3c2",
-  fullHash = "9bc3c2",
-  text = "Laird. At Auberdine's inn, Laird sells fish and cooking supplies to travelers along Darkshore's coast. Inside Auberdine's inn, Laird sells fish and supplies. Sailors, locals, and travelers come to him as Darkshore's waters churn with dangers greater than those along Teldrassil's sheltered shores. Yet anglers willing to cast from the misty beaches can earn a handsome profit from the local catch. Laird keeps in touch with fishing operations across the channel in Teldrassil. His fellow fisher Nessa Shadowsong sends shipments from Rut'theran Village, linking it with the mainland port and keeping coastal trade moving.",
+  hash = "2c78ff",
+  fullHash = "2c78ff",
+  text = "Laird. At Auberdine's inn, Laird sells fish and cooking supplies to travelers along Darkshore's coast. Auberdine is a port town, and Laird deals in what the sea provides. Sailors, locals, and travelers come to him as Darkshore's waters churn with dangers greater than those along Teldrassil's sheltered shores. Yet anglers willing to cast from the misty beaches can earn a handsome profit from the local catch. Laird keeps in touch with fishing operations across the channel in Teldrassil. His fellow fisher Nessa Shadowsong sends shipments from Rut'theran Village, linking it with the mainland port and keeping coastal trade moving.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_laird-940f2f82ae47794b99e4/1-0000.mp3", duration = 39.444898, start = 0},
+    {file = "Audio/Transport/full_npc_laird-7b612897b65ab5d3755c/1-0000.mp3", duration = 40.202449, start = 0},
   },
 }
 P.transport["npc:lakota-windsong"] = {
@@ -2130,11 +2130,11 @@ P.transport["npc:lakota-windsong"] = {
   },
 }
 P.transport["npc:lanka-farshot"] = {
-  hash = "ddd509",
-  fullHash = "ddd509",
-  text = "Lanka Farshot. At Camp Narache, Lanka Farshot guides young tauren into the hunter’s path. He teaches tracking, marksmanship, and survival on Mulgore’s plains. At Camp Narache, Lanka Farshot welcomes new tauren called to the hunter’s path. Fresh recruits arrive with an etched note that sends them to seek his counsel. He teaches ranged combat and how to track prey. He also teaches respect for the wild beasts roaming Mulgore’s grassy plains, preparing each young hunter to scout and provide for the tribe.",
+  hash = "da77d9",
+  fullHash = "da77d9",
+  text = "Lanka Farshot. At Camp Narache, Lanka Farshot guides young tauren into the hunter’s path. He teaches tracking, marksmanship, and survival on Mulgore’s plains. The hunter's craft among the tauren begins with Lanka Farshot. Fresh recruits arrive with an etched note that sends them to seek his counsel. He teaches ranged combat and how to track prey. He also teaches respect for the wild beasts roaming Mulgore’s grassy plains, preparing each young hunter to scout and provide for the tribe.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lanka-farshot-4e95124c2359bc4f69b7/1-0000.mp3", duration = 32.4963265, start = 0},
+    {file = "Audio/Transport/full_npc_lanka-farshot-75cc406d9774638fa7d4/1-0000.mp3", duration = 31.5036735, start = 0},
   },
 }
 P.transport["npc:lar-prowltusk"] = {
@@ -2154,11 +2154,11 @@ P.transport["npc:laris-geardawdle"] = {
   },
 }
 P.transport["npc:lars"] = {
-  hash = "f38e34",
-  fullHash = "f38e34",
-  text = "Lars. At a small camp on the northern edge of the Hushed Bank, Lars and Sven Yorgen struggle to survive Duskwood. Beasts, undead, and worgen roam the surrounding woods. Lars keeps to a small camp on the northern edge of the Hushed Bank, far from the uncertain safety of Darkshire. Duskwood is dangerous, with ferocious beasts, undead, and worgen in the woods. He stays close to Sven Yorgen and tries to endure the forest. Starving dire wolves prowl near Lars and Sven's camp. Lars cannot keep watch or drive them off alone, so he relies on travelers to thin their packs before the predators overrun the camp.",
+  hash = "f626da",
+  fullHash = "f626da",
+  text = "Lars. At a small camp on the northern edge of the Hushed Bank, Lars and Sven Yorgen struggle to survive Duskwood. Beasts, undead, and worgen roam the surrounding woods. Even Darkshire's safety is uncertain, and Lars has made his camp far beyond it. Duskwood is dangerous, with ferocious beasts, undead, and worgen in the woods. He stays close to Sven Yorgen and tries to endure the forest. Starving dire wolves prowl near Lars and Sven's camp. Lars cannot keep watch or drive them off alone, so he relies on travelers to thin their packs before the predators overrun the camp.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lars-4b571bee0e48517ce580/1-0000.mp3", duration = 40.5420408, start = 0},
+    {file = "Audio/Transport/full_npc_lars-a20c2772ecb3a447457e/1-0000.mp3", duration = 40.7771429, start = 0},
   },
 }
 P.transport["npc:lelanai"] = {
@@ -2242,11 +2242,11 @@ P.transport["npc:lord-arkkoroc"] = {
   },
 }
 P.transport["npc:lord-baurles-k-wishock"] = {
-  hash = "e2a7c7",
-  fullHash = "e2a7c7",
-  text = "Lord Baurles K. Wishock. In Stormwind Keep, Lord Baurles K. Wishock moves among petitioners and dignitaries. His unpaid tavern tabs and taste for strong drink have brought him close to darker dealings in the city. Lord Baurles K. Wishock belongs to the influential House of Nobles and moves among petitioners and dignitaries in Stormwind Keep. Yet he often drinks in Mage Quarter dive bars, especially the Slaughtered Lamb, and leaves large bills unpaid. There he hears of a warlock coven practicing dark arts in cellars beneath the floorboards. Wishock seeks to close the tavern and asks fellow nobles for a formal inquiry. Uncovering demonic cabals in Stormwind rarely goes unpunished.",
+  hash = "2a0bcd",
+  fullHash = "2a0bcd",
+  text = "Lord Baurles K. Wishock. In Stormwind Keep, Lord Baurles K. Wishock moves among petitioners and dignitaries. His unpaid tavern tabs and taste for strong drink have brought him close to darker dealings in the city. Wishock belongs to the influential House of Nobles. Yet he often drinks in Mage Quarter dive bars, especially the Slaughtered Lamb, and leaves large bills unpaid. There he hears of a warlock coven practicing dark arts in cellars beneath the floorboards. Wishock seeks to close the tavern and asks fellow nobles for a formal inquiry. Uncovering demonic cabals in Stormwind rarely goes unpunished.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lord-baurles-k-wishock-17ea52e48f98bc18be06/1-0000.mp3", duration = 48.3004082, start = 0},
+    {file = "Audio/Transport/full_npc_lord-baurles-k-wishock-bca1cc8a756aa2a02852/1-0000.mp3", duration = 41.7436735, start = 0},
   },
 }
 P.transport["npc:lord-grayson-shadowbreaker"] = {
@@ -2274,19 +2274,19 @@ P.transport["npc:lord-maxwell-tyrosus"] = {
   },
 }
 P.transport["npc:lord-shalzaru"] = {
-  hash = "1b1b9b",
-  fullHash = "1b1b9b",
-  text = "Lord Shalzaru. On the Isle of Dread, Lord Shalzaru rules the Hatecrest naga by cruelty. His followers dig through ruined elven settlements, and the ancient relic he uncovered now draws mainland investigators. Along Feralas’s southern coast, Lord Shalzaru commands the Hatecrest naga. From his cavern lair on the Isle of Dread, he rules by force and cruelty. His followers search Kalimdor’s ancient ruins for forgotten treasures and powerful relics left by the Sundering. South of the main ruins on the Isle of Dread, Lord Shalzaru uncovered a strange ancient relic. Its purpose and power remain unknown, yet it is now held by a powerful naga warlord. Mainland operatives seek champions to enter his lair, end his command, and secure the relic before the Hatecrest turn it to darker ends.",
+  hash = "9b6373",
+  fullHash = "9b6373",
+  text = "Lord Shalzaru. On the Isle of Dread, Lord Shalzaru rules the Hatecrest naga by cruelty. His followers dig through ruined elven settlements, and the ancient relic he uncovered now draws mainland investigators. Feralas’s southern coast is troubled by the Hatecrest naga, and Lord Shalzaru is their master. From his cavern lair on the Isle of Dread, he rules by force and cruelty. His followers search Kalimdor’s ancient ruins for forgotten treasures and powerful relics left by the Sundering. South of the main ruins on the Isle of Dread, Lord Shalzaru uncovered a strange ancient relic. Its purpose and power remain unknown, yet it is now held by a powerful naga warlord. Mainland operatives seek champions to enter his lair, end his command, and secure the relic before the Hatecrest turn it to darker ends.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lord-shalzaru-83d3820f15858521be36/1-0000.mp3", duration = 55.9281633, start = 0},
+    {file = "Audio/Transport/full_npc_lord-shalzaru-33d90cf1799e05139dfb/1-0000.mp3", duration = 56.6595918, start = 0},
   },
 }
 P.transport["npc:lorekeeper-raintotem"] = {
-  hash = "22823f",
-  fullHash = "22823f",
-  text = "Lorekeeper Raintotem. South of Red Rocks, Lorekeeper Raintotem tends Mulgore’s sacred burial grounds. He asks travelers to drive off Bristleback quilboar disturbing them. Near Red Rocks in Mulgore, Lorekeeper Raintotem tends his people’s sacred burial grounds. Bristleback Interlopers disturb the resting place. He asks travelers to drive them away so the ancestors may rest in peace. At Red Rocks, Lorekeeper Raintotem watches over the burial sites. Bristleback quilboar disturb the resting places of tauren chieftains and shamans. Raintotem calls on travelers to restore quiet and dignity to the grounds and their dead.",
+  hash = "281ee8",
+  fullHash = "281ee8",
+  text = "Lorekeeper Raintotem. South of Red Rocks, Lorekeeper Raintotem tends Mulgore’s sacred burial grounds. He asks travelers to drive off Bristleback quilboar disturbing them. Lorekeeper Raintotem keeps the quiet place where tauren chieftains and shamans lie at rest. Bristleback Interlopers disturb the resting place. He asks travelers to drive them away so the ancestors may rest in peace. At Red Rocks, Lorekeeper Raintotem watches over the burial sites. Bristleback quilboar disturb the resting places of tauren chieftains and shamans. Raintotem calls on travelers to restore quiet and dignity to the grounds and their dead.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lorekeeper-raintotem-2d67242bcf2997b18316/1-0000.mp3", duration = 40.2285714, start = 0},
+    {file = "Audio/Transport/full_npc_lorekeeper-raintotem-59b45792b93f925abaa2/1-0000.mp3", duration = 41.7436735, start = 0},
   },
 }
 P.transport["npc:loslor-rudge"] = {
@@ -2318,7 +2318,7 @@ P.transport["npc:lyria-du-lac"] = {
   fullHash = "d8c7bf",
   text = "Lyria Du Lac. In Goldshire, Lyria Du Lac trains young warriors behind the village smithy. She guides them as they master their stances and arms. Behind Goldshire's forge, Lyria Du Lac trains warriors fresh from Northshire Abbey. She judges when they are ready and teaches them specialized combat techniques. Those who take up shield and blade for Stormwind must face the dangers of Elwynn Forest.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lyria-du-lac-5463bad04cc5a041c93c/1-0000.mp3", duration = 21.7861224, start = 0},
+    {file = "Audio/Transport/full_npc_lyria-du-lac-bc41ec6eb480ae94bfbf/1-0000.mp3", duration = 26.357551, start = 0},
   },
 }
 P.transport["npc:ma-stonefield"] = {
@@ -2474,11 +2474,11 @@ P.transport["npc:marukai"] = {
   },
 }
 P.transport["npc:master-apothecary-lydon"] = {
-  hash = "e08514",
-  fullHash = "e08514",
-  text = "Apothecary Lydon. In Tarren Mill, Apothecary Lydon studies poisons for the Royal Apothecary Society. Bored and sunk in gloom, he takes pleasure in lethal brews and the suffering they cause. His research seeks to secure Hillsbrad for the Forsaken and advance Sylvanas's New Plague. In Tarren Mill's chapel, now a laboratory, Apothecary Lydon does the cold work of the Royal Apothecary Society. The flowers and crisp air of Hillsbrad Foothills deepen his melancholy. Deathcraft alone lifts his gloom. Left to himself, he poisons, dissects, and reanimates his pet frog, Umpi, again and again as he waits for new reagents.",
+  hash = "fe9220",
+  fullHash = "fe9220",
+  text = "Apothecary Lydon. In Tarren Mill, Apothecary Lydon studies poisons for the Royal Apothecary Society. Bored and sunk in gloom, he takes pleasure in lethal brews and the suffering they cause. His research seeks to secure Hillsbrad for the Forsaken and advance Sylvanas's New Plague. Apothecary Lydon works in Tarren Mill's chapel, a laboratory now. The flowers and crisp air of Hillsbrad Foothills deepen his melancholy. Deathcraft alone lifts his gloom. Left to himself, he poisons, dissects, and reanimates his pet frog, Umpi, again and again as he waits for new reagents.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_master-apothecary-lydon-8512a366a5977fa701fb/1-0000.mp3", duration = 47.8302041, start = 0},
+    {file = "Audio/Transport/full_npc_master-apothecary-lydon-f3e2ddcc1d6c4d3fbe37/1-0000.mp3", duration = 42.9453061, start = 0},
   },
 }
 P.transport["npc:master-vornal"] = {
@@ -2522,11 +2522,11 @@ P.transport["npc:maur-raincaller"] = {
   },
 }
 P.transport["npc:maurin-bonesplitter"] = {
-  hash = "bd7b9f",
-  fullHash = "bd7b9f",
-  text = "Maurin Bonesplitter. At Ghost Walker Post, Maurin Bonesplitter watches the Burning Blade in Desolace. Keldran sent the Forsaken scholar to watch the cult's demonic activity. Maurin draws on ancient lore to undermine the cult and scorns its members as fools blind to the dark powers directing them. At Ghost Walker Post, Maurin Bonesplitter is one of the few undead among the tauren and Horde residents. He is a learned spellcaster rather than a soldier, with deep knowledge of forbidden histories and occult forces. His learning and sharp mind caught Keldran's attention. So Keldran sent Maurin to Desolace to watch the growing demonic presence and direct focused attacks against it. Across Desolace, Maurin reserves much of his scorn for the Burning Blade. He despises their reckless ambition and mocks them for mistaking borrowed power for their own. To him, they are thralls blind to the demonic masters who bind them. Maurin uses scrying spells and ritual knowledge to enlist Horde adventurers in disrupting the cult's summonings and weakening its operations across the barren landscape.",
+  hash = "0a40bd",
+  fullHash = "0a40bd",
+  text = "Maurin Bonesplitter. At Ghost Walker Post, Maurin Bonesplitter watches the Burning Blade in Desolace. Keldran sent the Forsaken scholar to watch the cult's demonic activity. Maurin draws on ancient lore to undermine the cult and scorns its members as fools blind to the dark powers directing them. Few undead live among the tauren and Horde residents of Ghost Walker Post, and Maurin Bonesplitter is one of them. He is a learned spellcaster rather than a soldier, with deep knowledge of forbidden histories and occult forces. His learning and sharp mind caught Keldran's attention. So Keldran sent Maurin to Desolace to watch the growing demonic presence and direct focused attacks against it. Across Desolace, Maurin reserves much of his scorn for the Burning Blade. He despises their reckless ambition and mocks them for mistaking borrowed power for their own. To him, they are thralls blind to the demonic masters who bind them. Maurin uses scrying spells and ritual knowledge to enlist Horde adventurers in disrupting the cult's summonings and weakening its operations across the barren landscape.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_maurin-bonesplitter-9e8e96e961b477d252b0/1-0000.mp3", duration = 78.1583673, start = 0},
+    {file = "Audio/Transport/full_npc_maurin-bonesplitter-810896685b47272a2bb3/1-0000.mp3", duration = 72.1763265, start = 0},
   },
 }
 P.transport["npc:maxan-anvol"] = {
@@ -2546,19 +2546,19 @@ P.transport["npc:maybell-maclure"] = {
   },
 }
 P.transport["npc:melithar-staghelm"] = {
-  hash = "ead5ef",
-  fullHash = "ead5ef",
-  text = "Melithar Staghelm. Outside Aldrassil in Shadowglen, Melithar Staghelm guides young night elves. He sends them to learn why Tarindrella has returned to the glade. His name recalls Archdruid Fandral Staghelm, though their connection remains unknown. Outside Aldrassil, Melithar Staghelm guides night elves taking their first steps into the world. A druid who listens to the forest spirits, he has learned that Tarindrella, a woodland protector, has returned to Shadowglen after years away. Sensing trouble, Melithar sends newcomers southwest of Aldrassil to find her and learn why she has come back to the grove. Archdruid Fandral Staghelm leads the Cenarion Circle in Darnassus after Malfurion Stormrage disappeared into the Emerald Dream. That makes Melithar's shared name draw notice. Yet Melithar says nothing of his lineage and claims no grand heritage. Whether he belongs to the Archdruid's family or shares an ancient Kaldorei name remains unknown. For now, he tends to his humble duties at Aldrassil's roots.",
+  hash = "91244e",
+  fullHash = "91244e",
+  text = "Melithar Staghelm. Outside Aldrassil in Shadowglen, Melithar Staghelm guides young night elves. He sends them to learn why Tarindrella has returned to the glade. His name recalls Archdruid Fandral Staghelm, though their connection remains unknown. Melithar Staghelm has troubling news for every newcomer who comes his way. A druid who listens to the forest spirits, he has learned that Tarindrella, a woodland protector, has returned to Shadowglen after years away. Sensing trouble, Melithar sends newcomers southwest of Aldrassil to find her and learn why she has come back to the grove. Archdruid Fandral Staghelm leads the Cenarion Circle in Darnassus after Malfurion Stormrage disappeared into the Emerald Dream. That makes Melithar's shared name draw notice. Yet Melithar says nothing of his lineage and claims no grand heritage. Whether he belongs to the Archdruid's family or shares an ancient Kaldorei name remains unknown. For now, he tends to his humble duties at Aldrassil's roots.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_melithar-staghelm-9a40c5e0d8ad946ad51b/1-0000.mp3", duration = 65.4367347, start = 0},
+    {file = "Audio/Transport/full_npc_melithar-staghelm-31418470559ce9258ecb/1-0000.mp3", duration = 67.0040816, start = 0},
   },
 }
 P.transport["npc:merissa-stilwell"] = {
-  hash = "61d1d8",
-  fullHash = "61d1d8",
-  text = "Merissa Stilwell. At Northshire Abbey, Merissa Stilwell greets newcomers to Northshire Valley. The young human offers a cheerful welcome and a helping hand to those training nearby. From Northshire Abbey, Merissa Stilwell welcomes fresh recruits arriving in Northshire Valley. She offers simple hospitality and practical advice on resting and finding the way. Her surname is shared by craftsmen and homesteaders across the kingdom, including the blacksmith Jordan Stilwell and the Westfall defender Daphne Stilwell. Amid the kingdom's rising tensions, Merissa remains a peaceful local presence.",
+  hash = "eaac24",
+  fullHash = "eaac24",
+  text = "Merissa Stilwell. At Northshire Abbey, Merissa Stilwell greets newcomers to Northshire Valley. The young human offers a cheerful welcome and a helping hand to those training nearby. Merissa Stilwell has no orders for the fresh recruits arriving in the valley, only a kind welcome. She offers simple hospitality and practical advice on resting and finding the way. Her surname is shared by craftsmen and homesteaders across the kingdom, including the blacksmith Jordan Stilwell and the Westfall defender Daphne Stilwell. Amid the kingdom's rising tensions, Merissa remains a peaceful local presence.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_merissa-stilwell-f402215463f535991f81/1-0000.mp3", duration = 37.2244898, start = 0},
+    {file = "Audio/Transport/full_npc_merissa-stilwell-f5b31ac36a63fb5b8bd6/1-0000.mp3", duration = 36.6497959, start = 0},
   },
 }
 P.transport["npc:merrin-rockweaver"] = {
@@ -2602,11 +2602,11 @@ P.transport["npc:minor-manifestation-of-earth"] = {
   },
 }
 P.transport["npc:minor-manifestation-of-water"] = {
-  hash = "27189f",
-  fullHash = "27189f",
-  text = "Minor Manifestation of Water. Along North Tide's Run, the Minor Manifestation of Water waits for shamans on Silverpine Forest's coast. First, its corrupted counterpart must be defeated before the peaceful spirit will speak. West of the Sepulcher, the Minor Manifestation of Water waits along North Tide's Run. For a shaman in training, meeting the spirit is an essential rite. Water elementals embody life, renewal, and fluidity, yet a malevolent blight can corrupt them. An initiate must face and defeat a corrupted manifestation before the pure spirit reveals itself. Once the corruption is cleansed, the spirit guides shamans on their sacred journey to fashion a Water Totem.",
+  hash = "6d2ae4",
+  fullHash = "6d2ae4",
+  text = "Minor Manifestation of Water. Along North Tide's Run, the Minor Manifestation of Water waits for shamans on Silverpine Forest's coast. First, its corrupted counterpart must be defeated before the peaceful spirit will speak. Just west of the Sepulcher, a peaceful spirit of water dwells. For a shaman in training, meeting the spirit is an essential rite. Water elementals embody life, renewal, and fluidity, yet a malevolent blight can corrupt them. An initiate must face and defeat a corrupted manifestation before the pure spirit reveals itself. Once the corruption is cleansed, the spirit guides shamans on their sacred journey to fashion a Water Totem.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_minor-manifestation-of-water-81c70934197b8037a106/1-0000.mp3", duration = 57.3126531, start = 0},
+    {file = "Audio/Transport/full_npc_minor-manifestation-of-water-d4c3024043353d8677da/1-0000.mp3", duration = 49.3453061, start = 0},
   },
 }
 P.transport["npc:misha"] = {
@@ -2662,7 +2662,7 @@ P.transport["npc:morgan-pestle"] = {
   fullHash = "6ca7c4",
   text = "Morgan Pestle. At Pestle's Apothecary in Stormwind, Morgan Pestle handles the capital's supplies and alchemical research. He works with his brother William Pestle in Goldshire. Morgan Pestle sells alchemical goods, reagents, and remedies from Pestle's Apothecary in Stormwind's Trade District. His brother William keeps a workshop at the Lion's Pride Inn in Goldshire, while Morgan tends their family trade in the capital. Supplies come from the rural heartlands, including candles William sends north.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_morgan-pestle-82679d24bf2677100447/1-0000.mp3", duration = 33.28, start = 0},
+    {file = "Audio/Transport/full_npc_morgan-pestle-0d268cf05f205936d100/1-0000.mp3", duration = 33.044898, start = 0},
   },
 }
 P.transport["npc:morgan-the-collector"] = {
@@ -2670,7 +2670,7 @@ P.transport["npc:morgan-the-collector"] = {
   fullHash = "f0588f",
   text = "Morgan the Collector. At the Brackwell Pumpkin Patch, Morgan the Collector directs Defias extortion and gathers stolen goods across Elwynn Forest. From the farmhouse, he coordinates the theft while Goldshire's guard watches nearby. Morgan the Collector takes gold from Elwynn Forest's mines for the Defias Brotherhood. Common bandits harass travelers on the roads, but Morgan directs organized shakedowns. He gathers stolen coin and supplies for the Brotherhood's wider network. His headquarters is the farmhouse at the Brackwell Pumpkin Patch, where loyal enforcers including Surena Caledon and Erlan Drudgemoor surround him.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_morgan-the-collector-b5eda5fa0e84c746d3e0/1-0000.mp3", duration = 38.164898, start = 0},
+    {file = "Audio/Transport/full_npc_morgan-the-collector-c070639c2cb3a19eb95a/1-0000.mp3", duration = 40.0718367, start = 0},
   },
 }
 P.transport["npc:mountaineer-barleybrew"] = {
@@ -2706,11 +2706,11 @@ P.transport["npc:mountaineer-thalos"] = {
   },
 }
 P.transport["npc:mupsi-shacklefridd"] = {
-  hash = "ab488e",
-  fullHash = "ab488e",
-  text = "Mupsi Shacklefridd. Outside Ratchet in the Barrens, Mupsi Shacklefridd helps travelers mend their ties with the Steamwheedle Cartel. Along the coastal road outside Ratchet, Mupsi Shacklefridd helps travelers regain favor with the Steamwheedle Cartel. Steamwheedle guards patrol the edge of the port town as merchants come and go. If the goblins have turned against you, Mupsi offers a way back into their good graces, provided you bring the supplies and labor they demand.",
+  hash = "07c6db",
+  fullHash = "07c6db",
+  text = "Mupsi Shacklefridd. Outside Ratchet in the Barrens, Mupsi Shacklefridd helps travelers mend their ties with the Steamwheedle Cartel. Mupsi Shacklefridd is a goblin herself, stationed along the coastal road. Steamwheedle guards patrol the edge of the port town as merchants come and go. If the goblins have turned against you, Mupsi offers a way back into their good graces, provided you bring the supplies and labor they demand.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_mupsi-shacklefridd-3c9284cea2437ae33498/1-0000.mp3", duration = 28.0293878, start = 0},
+    {file = "Audio/Transport/full_npc_mupsi-shacklefridd-5aa9c1ec78109fa48e7f/1-0000.mp3", duration = 27.2718367, start = 0},
   },
 }
 P.transport["npc:mux-manascrambler"] = {
@@ -2786,11 +2786,11 @@ P.transport["npc:nida"] = {
   },
 }
 P.transport["npc:nikova-raskol"] = {
-  hash = "71108d",
-  fullHash = "71108d",
-  text = "Nikova Raskol. In Old Town, Nikova Raskol seeks justice for her murdered grandson. The elderly Stormwind townswoman turns to adventurers as the Defias Brotherhood rioters remain locked in the Stockade. Nikova Raskol walks Old Town with grief for her beloved grandson, Mac. Defias Brotherhood brigands slew him. The kingdom faces treason on a grand scale, yet Nikova bears the private cost of the Brotherhood's lawless rampage. Many criminals who wreaked havoc were captured and locked in the Stockade. Now a violent inmate rebellion has seized the prison, and the guards have failed to restore order. Nikova turns to adventurers heading inside. She asks them to bring back red Defias bandanas as proof that her grandson's killers have faced retribution.",
+  hash = "45647c",
+  fullHash = "45647c",
+  text = "Nikova Raskol. In Old Town, Nikova Raskol seeks justice for her murdered grandson. The elderly Stormwind townswoman turns to adventurers as the Defias Brotherhood rioters remain locked in the Stockade. Nikova Raskol's beloved grandson, Mac, was only fourteen. Defias Brotherhood brigands slew him. The kingdom faces treason on a grand scale, yet Nikova bears the private cost of the Brotherhood's lawless rampage. Many criminals who wreaked havoc were captured and locked in the Stockade. Now a violent inmate rebellion has seized the prison, and the guards have failed to restore order. Nikova turns to adventurers heading inside. She asks them to bring back red Defias bandanas as proof that her grandson's killers have faced retribution.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_nikova-raskol-fdd3eeaa4b4759b9fde1/1-0000.mp3", duration = 55.5363265, start = 0},
+    {file = "Audio/Transport/full_npc_nikova-raskol-58acb22c399ca5f543bc/1-0000.mp3", duration = 51.8008163, start = 0},
   },
 }
 P.transport["npc:nissa-firestone"] = {
@@ -2818,11 +2818,11 @@ P.transport["npc:nori-pridedrift"] = {
   },
 }
 P.transport["npc:novice-elreth"] = {
-  hash = "8a77a6",
-  fullHash = "8a77a6",
-  text = "Novice Elreth. At Deathknell's chapel, Novice Elreth guides the newly risen Forsaken. She sends them against the mindless Scourge near the graves and helps them face the sorrow left by the plague. Within Deathknell's desecrated chapel, Novice Elreth guides the newly risen undead. They struggle to understand their horrific awakening, while the Forsaken must organize quickly to secure their territory. Elreth sends them south to gather paws from wolves and wings from bats. She also directs them toward Lordaeron's tragic aftermath, including the sorrow of her friend Marla Fipps. Marla's husband Samuel killed her after joining the mindless Scourge.",
+  hash = "d4646b",
+  fullHash = "d4646b",
+  text = "Novice Elreth. At Deathknell's chapel, Novice Elreth guides the newly risen Forsaken. She sends them against the mindless Scourge near the graves and helps them face the sorrow left by the plague. Novice Elreth is there when the newly made Forsaken awaken in Deathknell's desecrated chapel. They struggle to understand their horrific awakening, while the Forsaken must organize quickly to secure their territory. Elreth sends them south to gather paws from wolves and wings from bats. She also directs them toward Lordaeron's tragic aftermath, including the sorrow of her friend Marla Fipps. Marla's husband Samuel killed her after joining the mindless Scourge.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_novice-elreth-70fa0fb909b04aed4319/1-0000.mp3", duration = 45.4530612, start = 0},
+    {file = "Audio/Transport/full_npc_novice-elreth-99b9f2840c88117abbf0/1-0000.mp3", duration = 42.9191837, start = 0},
   },
 }
 P.transport["npc:oben-rageclaw"] = {
@@ -2858,11 +2858,11 @@ P.transport["npc:old-murk-eye"] = {
   },
 }
 P.transport["npc:orendil-broadleaf"] = {
-  hash = "6a1b0c",
-  fullHash = "6a1b0c",
-  text = "Orendil Broadleaf. At Maestra's Post in western Ashenvale, Orendil Broadleaf tends to the sick. His knowledge of forest plants helps him make remedies for young lives in the troubled woodlands. At Maestra's Post on Ashenvale's western border, Orendil Broadleaf tends to the sick. He knows the local herbs and how to use them in healing remedies. Travelers passing through gather rare plants and other natural ingredients for him. As tension and conflict press closer to the forest, Orendil keeps his attention on protecting his kin and easing their ailments.",
+  hash = "179655",
+  fullHash = "179655",
+  text = "Orendil Broadleaf. At Maestra's Post in western Ashenvale, Orendil Broadleaf tends to the sick. His knowledge of forest plants helps him make remedies for young lives in the troubled woodlands. Orendil Broadleaf is a night elf healer, and his post lies near the border with Darkshore. He knows the local herbs and how to use them in healing remedies. Travelers passing through gather rare plants and other natural ingredients for him. As tension and conflict press closer to the forest, Orendil keeps his attention on protecting his kin and easing their ailments.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_orendil-broadleaf-b00d8936d3e65cd38efd/1-0000.mp3", duration = 33.9853061, start = 0},
+    {file = "Audio/Transport/full_npc_orendil-broadleaf-1ecade4c7fc6c8503e53/1-0000.mp3", duration = 34.2726531, start = 0},
   },
 }
 P.transport["npc:orenthil-whisperwind"] = {
@@ -3022,7 +3022,7 @@ P.transport["npc:priestess-josetta"] = {
   fullHash = "68ab7f",
   text = "Priestess Josetta. In Goldshire, Priestess Josetta guides young priests beyond their first trials at Northshire. She teaches them faith, devotion, and service to others. From an upstairs room in the Lion's Pride Inn, Priestess Josetta tends to the people of Elwynn Forest. Travelers, guards, and local workers come within her reach there. She gives spiritual care among ordinary folk, serving the Holy Light wherever people need comfort. After their first studies at Northshire Abbey, young priests come to Priestess Josetta for guidance. She sends them into the countryside to aid wounded guards and comfort those who suffer. Their work teaches them that priesthood asks for more than prayers learned by heart. They must put the Light to work and help mend a broken world. Priestess Josetta regrets that she did not travel farther when she was young. She chose familiar ground over the wider roads of Azeroth. Though content with her sacred service in Goldshire, she urges young disciples to be bolder and carry their faith to distant frontiers.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_priestess-josetta-f853092bfed9df20b30d/1-0000.mp3", duration = 64.3918367, start = 0},
+    {file = "Audio/Transport/full_npc_priestess-josetta-234b89b9b145832b2646/1-0000.mp3", duration = 65.6979592, start = 0},
   },
 }
 P.transport["npc:prospector-ironband"] = {
@@ -3042,11 +3042,11 @@ P.transport["npc:prospector-remtravel"] = {
   },
 }
 P.transport["npc:prospector-ryedol"] = {
-  hash = "4c13c1",
-  fullHash = "4c13c1",
-  text = "Prospector Ryedol. South of Hammertoe's Digsite, Prospector Ryedol watches over the Explorers' League's work in the Badlands. He searches for dwarven relics and keeps hope alive amid troggs and beasts. From a hill south of Hammertoe's Digsite, Prospector Ryedol directs the Explorers' League's work. The dry valley holds ancient titan secrets and traces of dwarven heritage, yet troggs, coyotes, and drakes threaten the expeditions. Dark Iron dwarves have stolen dwarven gear, so Ryedol sends out efforts to recover it. The League has lost much in these wastes, and he searches ruined outposts for signs of hope.",
+  hash = "57b6b8",
+  fullHash = "57b6b8",
+  text = "Prospector Ryedol. South of Hammertoe's Digsite, Prospector Ryedol watches over the Explorers' League's work in the Badlands. He searches for dwarven relics and keeps hope alive amid troggs and beasts. The Explorers' League has sent its expeditions into the Badlands, and Prospector Ryedol directs them from a hill. The dry valley holds ancient titan secrets and traces of dwarven heritage, yet troggs, coyotes, and drakes threaten the expeditions. Dark Iron dwarves have stolen dwarven gear, so Ryedol sends out efforts to recover it. The League has lost much in these wastes, and he searches ruined outposts for signs of hope.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_prospector-ryedol-36fe07d2acb3efceed3f/1-0000.mp3", duration = 35.1085714, start = 0},
+    {file = "Audio/Transport/full_npc_prospector-ryedol-8ef9955d408444d032fc/1-0000.mp3", duration = 40.6987755, start = 0},
   },
 }
 P.transport["npc:prospector-stormpike"] = {
@@ -3122,11 +3122,11 @@ P.transport["npc:ranger-glynda-nal-shea"] = {
   },
 }
 P.transport["npc:rau-cliffrunner"] = {
-  hash = "f441a6",
-  fullHash = "f441a6",
-  text = "Rau Cliffrunner. At Freewind Post, Rau Cliffrunner keeps watch over Thousand Needles and studies the Galak centaur. He works with allies in Thunder Bluff to guard his people from threats across the canyon. From Freewind Post, Rau Cliffrunner watches the broad reaches of Thousand Needles. Predators, quilboar, and hostile centaur clans surround the tauren outpost. Rau helps organize the post and investigates dangers before they can threaten the mesa settlements.",
+  hash = "b21849",
+  fullHash = "b21849",
+  text = "Rau Cliffrunner. At Freewind Post, Rau Cliffrunner keeps watch over Thousand Needles and studies the Galak centaur. He works with allies in Thunder Bluff to guard his people from threats across the canyon. Rau Cliffrunner is a tauren warrior of Thunder Bluff, posted on the mesa at Freewind Post. Predators, quilboar, and hostile centaur clans surround the tauren outpost. Rau helps organize the post and investigates dangers before they can threaten the mesa settlements.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_rau-cliffrunner-912356559d007ba5c539/1-0000.mp3", duration = 30.3542857, start = 0},
+    {file = "Audio/Transport/full_npc_rau-cliffrunner-d4f2365ed753cf88bb7b/1-0000.mp3", duration = 33.5412245, start = 0},
   },
 }
 P.transport["npc:razzle-sprysprocket"] = {
@@ -3146,11 +3146,11 @@ P.transport["npc:red-jack-flint"] = {
   },
 }
 P.transport["npc:rema-schneider"] = {
-  hash = "e8e419",
-  fullHash = "e8e419",
-  text = "Rema Schneider. In Stormwind City, Rema Schneider keeps trade moving from the Canal Tailor and Fit Shop. A human citizen, she often helps local shopkeepers and artisans with deliveries. Rema Schneider manages daily trade from the Canal Tailor and Fit Shop. The shop lies just west of the stone bridge into Cathedral Square, beside Stormwind's canals. Cloth and finished garments pass between local craftsmen, and Rema depends on couriers to carry supplies from one workshop to another.",
+  hash = "d751de",
+  fullHash = "d751de",
+  text = "Rema Schneider. In Stormwind City, Rema Schneider keeps trade moving from the Canal Tailor and Fit Shop. A human citizen, she often helps local shopkeepers and artisans with deliveries. Local craftsmen send their business through the tailor shop that Rema Schneider runs. The shop lies just west of the stone bridge into Cathedral Square, beside Stormwind's canals. Cloth and finished garments pass between local craftsmen, and Rema depends on couriers to carry supplies from one workshop to another.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_rema-schneider-ee871dd6b4d19f0ab410/1-0000.mp3", duration = 30.9289796, start = 0},
+    {file = "Audio/Transport/full_npc_rema-schneider-eb312a2872b8827591b8/1-0000.mp3", duration = 32.3918367, start = 0},
   },
 }
 P.transport["npc:remulos"] = {
@@ -3166,7 +3166,7 @@ P.transport["npc:remy-two-times"] = {
   fullHash = "c19b04",
   text = "Remy \"Two Times\". In Goldshire, Remy \"Two Times\" trades goods and buys raw materials. He came from the Redridge Mountains, and earned his name by repeating the ends of his sentences twice. Travelers passing through Goldshire can strike a deal with Remy \"Two Times\". He seeks profit in troubled Elwynn Forest, and his trade puts coin in their hands. His unusual way of speaking may amuse them. Trade in Elwynn suffers as kobolds overrun the local gold mines and aggressive murlocs infest the riverbanks. Remy pays travelers for pouches of gold dust gathered from kobolds in the mines. Near Crystal Lake, he watches for suspicious murloc movements.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_remy-two-times-c36cdee6ba62316365cc/1-0000.mp3", duration = 42.4228571, start = 0},
+    {file = "Audio/Transport/full_npc_remy-two-times-f9286eb6905c3b110d34/1-0000.mp3", duration = 43.4155102, start = 0},
   },
 }
 P.transport["npc:renato-gallina"] = {
@@ -3202,11 +3202,11 @@ P.transport["npc:rezlak"] = {
   },
 }
 P.transport["npc:rhinag"] = {
-  hash = "be9528",
-  fullHash = "be9528",
-  text = "Rhinag. Near Durotar’s northwestern border, Rhinag waits among the rocks, weakened by scorpids’ venom. The Darkspear troll needs a remedy from a passing traveler before the poison takes its toll. Among the rocks near Durotar’s northwestern border, Rhinag lies weak after a Venomtail Scorpid stung him. The poison has left the Darkspear troll isolated. He needs a venomtail antidote, and his survival depends on whether a passing traveler can find one in time.",
+  hash = "4bd8a1",
+  fullHash = "4bd8a1",
+  text = "Rhinag. Near Durotar’s northwestern border, Rhinag waits among the rocks, weakened by scorpids’ venom. The Darkspear troll needs a remedy from a passing traveler before the poison takes its toll. A Venomtail Scorpid stung Rhinag, and the venom has brought him low. The poison has left the Darkspear troll isolated. He needs a venomtail antidote, and his survival depends on whether a passing traveler can find one in time.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_rhinag-ee501c90efd4aaaaa8c5/1-0000.mp3", duration = 30.8767347, start = 0},
+    {file = "Audio/Transport/full_npc_rhinag-426750e40958cccf1aca/1-0000.mp3", duration = 27.5591837, start = 0},
   },
 }
 P.transport["npc:ringo"] = {
@@ -3218,11 +3218,11 @@ P.transport["npc:ringo"] = {
   },
 }
 P.transport["npc:rivern-frostwind"] = {
-  hash = "e9f43e",
-  fullHash = "e9f43e",
-  text = "Rivern Frostwind. At Frostsaber Rock, Rivern Frostwind trains riders and guards Winterspring's frostsabers. His frost tiger Glacier is at his side, and only the most dedicated Alliance champions earn the honor of riding one. From icy Frostsaber Rock, Rivern Frostwind oversees the breeding and care of Winterspring frostsabers. Unlike the nightsabers of Teldrassil and Ashenvale, these cats are bred to endure northern Kalimdor's bitter cold.\n\nRivern entrusts a saber only to those who prove their commitment to protecting the beasts. They must gather fresh meat from the tundra, clear out Winterfall furbolgs, and drive back rampaging frost giants before he deems them worthy.",
+  hash = "31835d",
+  fullHash = "31835d",
+  text = "Rivern Frostwind. At Frostsaber Rock, Rivern Frostwind trains riders and guards Winterspring's frostsabers. His frost tiger Glacier is at his side, and only the most dedicated Alliance champions earn the honor of riding one. The frostsabers of Winterspring are bred and tended under the eye of Rivern Frostwind. Unlike the nightsabers of Teldrassil and Ashenvale, these cats are bred to endure northern Kalimdor's bitter cold.\n\nRivern entrusts a saber only to those who prove their commitment to protecting the beasts. They must gather fresh meat from the tundra, clear out Winterfall furbolgs, and drive back rampaging frost giants before he deems them worthy.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_rivern-frostwind-4b8fbf6d9fc9661a1d81/1-0000.mp3", duration = 46.3412245, start = 0},
+    {file = "Audio/Transport/full_npc_rivern-frostwind-d03b0a067d7446ee443a/1-0000.mp3", duration = 46.5763265, start = 0},
   },
 }
 P.transport["npc:roetten-stonehammer"] = {
@@ -3346,11 +3346,11 @@ P.transport["npc:scout-thaelrid"] = {
   },
 }
 P.transport["npc:searn-firewarder"] = {
-  hash = "ce0ad2",
-  fullHash = "ce0ad2",
-  text = "Searn Firewarder. In Grommash Hold, Searn Firewarder guides Horde shamans toward the elements. Inside Grommash Hold, Searn Firewarder guides shamans who seek the elements. Many Darkspear trolls commune with spirits through witch doctors and voodoo rites. Searn points initiates toward distant mentors and the rites of the Call of Fire, Call of Water, and Call of Air. Through them, shamans learn to commune with the elemental spirits of fire, water, and air. Searn stands among the Horde's high command in Orgrimmar.",
+  hash = "912a44",
+  fullHash = "912a44",
+  text = "Searn Firewarder. In Grommash Hold, Searn Firewarder guides Horde shamans toward the elements. Spiritual journeys begin for many young shamans of the Horde with Searn Firewarder. Many Darkspear trolls commune with spirits through witch doctors and voodoo rites. Searn points initiates toward distant mentors and the rites of the Call of Fire, Call of Water, and Call of Air. Through them, shamans learn to commune with the elemental spirits of fire, water, and air. Searn stands among the Horde's high command in Orgrimmar.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_searn-firewarder-9ce3afdbd11545aa09b6/1-0000.mp3", duration = 34.2987755, start = 0},
+    {file = "Audio/Transport/full_npc_searn-firewarder-c075dd5a7bcda90934b1/1-0000.mp3", duration = 35.5265306, start = 0},
   },
 }
 P.transport["npc:seer-graytongue"] = {
@@ -3370,11 +3370,11 @@ P.transport["npc:seer-ravenfeather"] = {
   },
 }
 P.transport["npc:seereth-stonebreak"] = {
-  hash = "9bc5b5",
-  fullHash = "9bc5b5",
-  text = "Seereth Stonebreak. Near Greatwood Vale, Seereth Stonebreak watches the land's troubles. The orc shaman camps on the border of the Stonetalon Mountains and the Barrens, guiding travelers through threats to the wilds and the Horde's presence. From her camp near Greatwood Vale, Seereth Stonebreak watches over Horde lands. She is an orc shaman who follows the elements' harmony and guards the Horde's territories. When the land's spirits cried out against goblin plunder, the Horde sent her to Stonetalon. Now she watches the landscape and guides travelers through dangers on the wild frontier. Across the Stonetalon range, ruthless goblin ventures and mechanical shredders cut through ancient woodlands. Their work has badly shaken the mountains' spiritual balance. Seereth sends Horde envoys to confront the invaders and seek counsel from elder lorekeepers. She hopes their efforts will ease the land's distress.",
+  hash = "5d142a",
+  fullHash = "5d142a",
+  text = "Seereth Stonebreak. Near Greatwood Vale, Seereth Stonebreak watches the land's troubles. The orc shaman camps on the border of the Stonetalon Mountains and the Barrens, guiding travelers through threats to the wilds and the Horde's presence. Horde lands in the wilds have a watcher in Seereth Stonebreak. She is an orc shaman who follows the elements' harmony and guards the Horde's territories. When the land's spirits cried out against goblin plunder, the Horde sent her to Stonetalon. Now she watches the landscape and guides travelers through dangers on the wild frontier. Across the Stonetalon range, ruthless goblin ventures and mechanical shredders cut through ancient woodlands. Their work has badly shaken the mountains' spiritual balance. Seereth sends Horde envoys to confront the invaders and seek counsel from elder lorekeepers. She hopes their efforts will ease the land's distress.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_seereth-stonebreak-3db61e7b1c497c02d137/1-0000.mp3", duration = 54.3346939, start = 0},
+    {file = "Audio/Transport/full_npc_seereth-stonebreak-1e03695ea0717746fd33/1-0000.mp3", duration = 55.9281633, start = 0},
   },
 }
 P.transport["npc:senator-mehr-stonehallow"] = {
@@ -3442,11 +3442,11 @@ P.transport["npc:sentinel-selarin"] = {
   },
 }
 P.transport["npc:sentinel-thenysil"] = {
-  hash = "785f64",
-  fullHash = "785f64",
-  text = "Sentinel Thenysil. In Astranaar, Sentinel Thenysil watches Ashenvale and the road south into Stonetalon. She tracks military movements and keeps scouts in neighboring lands, especially where allied forces move south. At her post in Astranaar, Sentinel Thenysil helps guard Ashenvale as hostility grows. Night elf lands across the region face steady encroachment, so the outposts must keep in touch. Much of the garrison defends the forest road. Thenysil sends Alliance volunteers beyond Ashenvale to aid distant allies. Sentinel Thenysil shares a close friendship and military bond with Kaela Shadowspear, an operative sent into the Stonetalon Mountains. When Thenysil learns Kaela was sent with an eccentric gnome mage, she takes the strange pairing as a sign of serious trouble in the peaks. Concerned for her comrade, she sends capable travelers south to support them and asks for a report on the mission.",
+  hash = "cc1eba",
+  fullHash = "cc1eba",
+  text = "Sentinel Thenysil. In Astranaar, Sentinel Thenysil watches Ashenvale and the road south into Stonetalon. She tracks military movements and keeps scouts in neighboring lands, especially where allied forces move south. Hostility is growing in Ashenvale, and Sentinel Thenysil helps guard against it. Night elf lands across the region face steady encroachment, so the outposts must keep in touch. Much of the garrison defends the forest road. Thenysil sends Alliance volunteers beyond Ashenvale to aid distant allies. Sentinel Thenysil shares a close friendship and military bond with Kaela Shadowspear, an operative sent into the Stonetalon Mountains. When Thenysil learns Kaela was sent with an eccentric gnome mage, she takes the strange pairing as a sign of serious trouble in the peaks. Concerned for her comrade, she sends capable travelers south to support them and asks for a report on the mission.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_sentinel-thenysil-1cca68944b42edf62c7e/1-0000.mp3", duration = 68.1273469, start = 0},
+    {file = "Audio/Transport/full_npc_sentinel-thenysil-42446f70801357841bb2/1-0000.mp3", duration = 62.0408163, start = 0},
   },
 }
 P.transport["npc:sentinel-tysha-moonblade"] = {
@@ -3466,19 +3466,19 @@ P.transport["npc:sentinel-velene-starstrike"] = {
   },
 }
 P.transport["npc:serge-hinott"] = {
-  hash = "00d55e",
-  fullHash = "00d55e",
-  text = "Serge Hinott. In Tarren Mill, Serge Hinott brews mixtures for the Forsaken war effort. He works beside Apothecary Lydon, preparing concoctions, antidotes, and reagents for the Royal Apothecary Society. In Tarren Mill, Serge Hinott brews remedies and other mixtures for the Forsaken. He works beside Apothecary Lydon, whose duties include chemical development and plague research against nearby human settlements such as Southshore. Hinott specializes in brewing restorative salves and antidotes for field agents and scouts facing poison or other toxic mishaps.",
+  hash = "06ba25",
+  fullHash = "06ba25",
+  text = "Serge Hinott. In Tarren Mill, Serge Hinott brews mixtures for the Forsaken war effort. He works beside Apothecary Lydon, preparing concoctions, antidotes, and reagents for the Royal Apothecary Society. Serge Hinott does his brewing outdoors in Tarren Mill, among the alchemical equipment. He works beside Apothecary Lydon, whose duties include chemical development and plague research against nearby human settlements such as Southshore. Hinott specializes in brewing restorative salves and antidotes for field agents and scouts facing poison or other toxic mishaps.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_serge-hinott-fa3e9e5bc3905735709a/1-0000.mp3", duration = 40.9077551, start = 0},
+    {file = "Audio/Transport/full_npc_serge-hinott-bbc930dae3df958997ac/1-0000.mp3", duration = 39.9934694, start = 0},
   },
 }
 P.transport["npc:shanda"] = {
-  hash = "b65e9f",
-  fullHash = "b65e9f",
-  text = "Shanda. In Aldrassil, Shanda guides young night elf priests in the ways of Elune. She serves the Sisterhood of Elune in Shadowglen, teaching prayers, wards, and rites as her students prepare to defend Teldrassil. From Aldrassil, Shanda guides young night elves devoted to Elune. Druids tend Teldrassil's roots and boughs, while priestesses keep the Kaldorei close to the White Lady. Shanda teaches new initiates to call on lunar grace for healing and protective wards. She prepares them to face the corruption creeping into the World Tree's boughs. Young priests who awaken to their calling in Shadowglen come to Shanda to prove their devotion and learn their first prayers. Through rites such as In Favor of Elune, she tests their resolve and gives them blessed regalia. She also teaches basic incantations. Her students learn to tend the wounded with a gentle hand and stand firm against the shadows.",
+  hash = "c8eed0",
+  fullHash = "c8eed0",
+  text = "Shanda. In Aldrassil, Shanda guides young night elf priests in the ways of Elune. She serves the Sisterhood of Elune in Shadowglen, teaching prayers, wards, and rites as her students prepare to defend Teldrassil. Young night elves devoted to Elune can serve her in more than one way. Druids tend Teldrassil's roots and boughs, while priestesses keep the Kaldorei close to the White Lady. Shanda teaches new initiates to call on lunar grace for healing and protective wards. She prepares them to face the corruption creeping into the World Tree's boughs. Young priests who awaken to their calling in Shadowglen come to Shanda to prove their devotion and learn their first prayers. Through rites such as In Favor of Elune, she tests their resolve and gives them blessed regalia. She also teaches basic incantations. Her students learn to tend the wounded with a gentle hand and stand firm against the shadows.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_shanda-077a52ed6cc97aa757fe/1-0000.mp3", duration = 60.8914286, start = 0},
+    {file = "Audio/Transport/full_npc_shanda-adea1ff276bf37d0e23e/1-0000.mp3", duration = 61.6489796, start = 0},
   },
 }
 P.transport["npc:shandris-feathermoon"] = {
@@ -3490,11 +3490,11 @@ P.transport["npc:shandris-feathermoon"] = {
   },
 }
 P.transport["npc:shari-stilwell"] = {
-  hash = "88c026",
-  fullHash = "88c026",
-  text = "Shari Stilwell. In Brill, Shari Stilwell teaches Forsaken to bear the Light and follow the paladin's path. She is stationed in Tirisfal Glades, where the undead learn holy and martial discipline despite the pain. In Brill, Shari Stilwell trains Forsaken who seek the path of holy warriors. The Light brings the undead excruciating pain, yet she teaches those willing to endure it. She helps newcomers find their footing in Tirisfal Glades through early training and the changes of Forsaken life. Those she guides seek a place in the Forsaken kingdom. Shari shares her family name with Daphne, Merissa, and Jordan Stilwell, a renowned smith among the living in the southern kingdoms. The Scourge's devastation leaves it unknown whether the fall of Lordaeron tore Shari from these kin or whether their bond is distant.",
+  hash = "3e5cdc",
+  fullHash = "3e5cdc",
+  text = "Shari Stilwell. In Brill, Shari Stilwell teaches Forsaken to bear the Light and follow the paladin's path. She is stationed in Tirisfal Glades, where the undead learn holy and martial discipline despite the pain. Strange as it sounds, Shari Stilwell trains holy warriors among the Forsaken. The Light brings the undead excruciating pain, yet she teaches those willing to endure it. She helps newcomers find their footing in Tirisfal Glades through early training and the changes of Forsaken life. Those she guides seek a place in the Forsaken kingdom. Shari shares her family name with Daphne, Merissa, and Jordan Stilwell, a renowned smith among the living in the southern kingdoms. The Scourge's devastation leaves it unknown whether the fall of Lordaeron tore Shari from these kin or whether their bond is distant.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_shari-stilwell-56bcc3d3cf10e897b224/1-0000.mp3", duration = 60.2383673, start = 0},
+    {file = "Audio/Transport/full_npc_shari-stilwell-b8e7e9f81078d8c0ec51/1-0000.mp3", duration = 55.0138776, start = 0},
   },
 }
 P.transport["npc:shelene-rhobart"] = {
@@ -3506,19 +3506,19 @@ P.transport["npc:shelene-rhobart"] = {
   },
 }
 P.transport["npc:shindrell-swiftfire"] = {
-  hash = "6c1069",
-  fullHash = "6c1069",
-  text = "Shindrell Swiftfire. From Astranaar, Shindrell Swiftfire watches the threats beyond Ashenvale. The night elf sentinel and scout directs Alliance adventurers toward dangers on the coast and in nearby mountain passes, helping defend the town and the western reaches of Kalimdor. From Astranaar’s winding walkways, Shindrell Swiftfire watches beyond Ashenvale’s forest. Sentinels face Horde logging incursions from the east and south, while Shindrell keeps watch farther afield.\n\nTravelers arrive from Darkshore or set out for Stonetalon’s jagged ridges. Shindrell helps keep Astranaar defended against danger from the flank. On Ashenvale’s northwestern shore, the troubled Zoram Strand draws Shindrell’s attention. Hostile naga have risen from the ocean depths, threatening Kaldorei settlements. Their arrival is a grave mystery.\n\nShindrell sends seasoned fighters to investigate the shore and coordinate with scouts nearby. They seek to contain the serpentine invaders before the naga gain a lasting foothold on ancient night elf lands.",
+  hash = "baef53",
+  fullHash = "baef53",
+  text = "Shindrell Swiftfire. From Astranaar, Shindrell Swiftfire watches the threats beyond Ashenvale. The night elf sentinel and scout directs Alliance adventurers toward dangers on the coast and in nearby mountain passes, helping defend the town and the western reaches of Kalimdor. No watcher on Astranaar's winding walkways sees farther than Shindrell Swiftfire. Sentinels face Horde logging incursions from the east and south, while Shindrell keeps watch farther afield.\n\nTravelers arrive from Darkshore or set out for Stonetalon’s jagged ridges. Shindrell helps keep Astranaar defended against danger from the flank. On Ashenvale’s northwestern shore, the troubled Zoram Strand draws Shindrell’s attention. Hostile naga have risen from the ocean depths, threatening Kaldorei settlements. Their arrival is a grave mystery.\n\nShindrell sends seasoned fighters to investigate the shore and coordinate with scouts nearby. They seek to contain the serpentine invaders before the naga gain a lasting foothold on ancient night elf lands.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_shindrell-swiftfire-9f2fb19e484aaa6f55d2/1-0000.mp3", duration = 70.9746939, start = 0},
+    {file = "Audio/Transport/full_npc_shindrell-swiftfire-f5b7c9568f45e635ecb9/1-0000.mp3", duration = 71.2359184, start = 0},
   },
 }
 P.transport["npc:shoni-the-shilent"] = {
-  hash = "333e8a",
-  fullHash = "333e8a",
-  text = "Shoni the Shilent. In Stormwind’s Dwarven District, Shoni the Shilent directs a crew bound for the tunnels beneath Westfall. She seeks power for the machines that could open a path back into Gnomeregan. From Stormwind’s Dwarven District, Shoni the Shilent directs a gnomish assault crew. Troggs hold Gnomeregan, and she means to retake the city. So she sends operatives into the tunnels beneath Westfall for the parts her crew needs. Shoni’s plan rests on the gnomes’ gyrodrillmatic excavationators. These heavy machines must break through Gnomeregan’s underground borders and open a way for an assault. But they lack power. Shoni seeks the intact Gnoam Sprecklesprocket from a working goblin shredder deep in the Deadmines. She also sends adventurers into Gnomeregan to dismantle robots for spare parts to repair her fleet.",
+  hash = "2f6308",
+  fullHash = "2f6308",
+  text = "Shoni the Shilent. In Stormwind’s Dwarven District, Shoni the Shilent directs a crew bound for the tunnels beneath Westfall. She seeks power for the machines that could open a path back into Gnomeregan. Shoni the Shilent leads a gnomish assault crew with one goal in mind. Troggs hold Gnomeregan, and she means to retake the city. So she sends operatives into the tunnels beneath Westfall for the parts her crew needs. Shoni’s plan rests on the gnomes’ gyrodrillmatic excavationators. These heavy machines must break through Gnomeregan’s underground borders and open a way for an assault. But they lack power. Shoni seeks the intact Gnoam Sprecklesprocket from a working goblin shredder deep in the Deadmines. She also sends adventurers into Gnomeregan to dismantle robots for spare parts to repair her fleet.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_shoni-the-shilent-82749b78dd4414964308/1-0000.mp3", duration = 59.6114286, start = 0},
+    {file = "Audio/Transport/full_npc_shoni-the-shilent-304d939666978c845e49/1-0000.mp3", duration = 55.7714286, start = 0},
   },
 }
 P.transport["npc:sicco-thermaplugg"] = {
@@ -3538,19 +3538,19 @@ P.transport["npc:sida"] = {
   },
 }
 P.transport["npc:sirra-von-indi"] = {
-  hash = "881297",
-  fullHash = "881297",
-  text = "Sirra Von'Indi. In Darkshire, Sirra Von'Indi studies the records that preserve Duskwood's history. The town's historian knows ancient languages and helps explain mysterious documents and the region's past. In Darkshire Town Hall, Sirra Von'Indi keeps the settlement's archives. While the town guard faces threats in the woods, he studies old texts and preserves the history of Grand Hamlet from before shadow fell across the region.",
+  hash = "6d9f23",
+  fullHash = "6d9f23",
+  text = "Sirra Von'Indi. In Darkshire, Sirra Von'Indi studies the records that preserve Duskwood's history. The town's historian knows ancient languages and helps explain mysterious documents and the region's past. In Darkshire Town Hall, the settlement's archives are Sirra Von'Indi's to keep. While the town guard faces threats in the woods, he studies old texts and preserves the history of Grand Hamlet from before shadow fell across the region.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_sirra-von-indi-cf333430a3e574d5778d/1-0000.mp3", duration = 28.4995918, start = 0},
+    {file = "Audio/Transport/full_npc_sirra-von-indi-fee5fc76af0412c750b6/1-0000.mp3", duration = 30.7722449, start = 0},
   },
 }
 P.transport["npc:sister-aquinne"] = {
-  hash = "8ee188",
-  fullHash = "8ee188",
-  text = "Sister Aquinne. In Darnassus, Sister Aquinne studies beneath the Priesthood of Elune at the Temple of the Moon. She serves in the Temple Gardens as a novice acolyte. Sister Aquinne studies with the Priesthood of Elune in the night elf capital. She learns in the Temple Gardens beneath the Temple of the Moon, guided by the High Priestess and elder sisters. When a once-great creature of the forest needed help, Aquinne sent willing travelers to Priestess A'moora inside the temple to learn what must be done.",
+  hash = "b66215",
+  fullHash = "b66215",
+  text = "Sister Aquinne. In Darnassus, Sister Aquinne studies beneath the Priesthood of Elune at the Temple of the Moon. She serves in the Temple Gardens as a novice acolyte. In the night elf capital, the Priesthood of Elune counts Sister Aquinne among its newest sisters. She learns in the Temple Gardens beneath the Temple of the Moon, guided by the High Priestess and elder sisters. When a once-great creature of the forest needed help, Aquinne sent willing travelers to Priestess A'moora inside the temple to learn what must be done.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_sister-aquinne-42db907138cb836d9f37/1-0000.mp3", duration = 36.8065306, start = 0},
+    {file = "Audio/Transport/full_npc_sister-aquinne-2334f89664a58aa4f892/1-0000.mp3", duration = 34.6122449, start = 0},
   },
 }
 P.transport["npc:skorn-whitecloud"] = {
@@ -3574,7 +3574,7 @@ P.transport["npc:smith-argus"] = {
   fullHash = "dff9cc",
   text = "Smith Argus. At Goldshire's forge, Smith Argus keeps travelers and local smiths supplied. He repairs gear, trains new smiths, and sends horseshoes to Redridge while coordinating with Stormwind craftsmen. Near the Lion's Pride Inn in Goldshire, Smith Argus works the forge. Gnolls, kobolds, and Defias bandits threaten the area, so he keeps the local militia and passing adventurers equipped. He mends armor and makes sturdy tools. As a blacksmithing trainer, he teaches new smiths to work copper and bronze. Goldshire's central position makes Smith Argus a link in Stormwind's regional supply. Craftsmen in nearby settlements come to him for specialized gear and raw materials. Farrier Verner Osgood in Redridge depends on Argus for horseshoes for pack animals and cavalry. Metalworkers in Stormwind's Dwarven District also arrange deliveries through him.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_smith-argus-d7182fb8a44a851723df/1-0000.mp3", duration = 56.4244898, start = 0},
+    {file = "Audio/Transport/full_npc_smith-argus-8f351822f4ea977891cf/1-0000.mp3", duration = 56.1632653, start = 0},
   },
 }
 P.transport["npc:solm-hargrin"] = {
@@ -3590,7 +3590,7 @@ P.transport["npc:sprite-darter"] = {
   fullHash = "a3b179",
   text = "Sprite Darter. Among Feralas's ancient trees, Sprite Darters flit while the Grimtotem seek to capture them. These rare faerie dragons are revered for their spiritual and magical qualities. Sprite Darters glide through Feralas's ancient forests on iridescent wings. Shy and peaceful, these elusive woodland beasts draw the attention of those who study Kalimdor's wild places for their natural power and resistance to magic. The Grimtotem tauren of Feralas have begun rounding up and caging many Sprite Darters, though no one knows why. Kindal Moonweaver, a concerned night elf, seeks allies to break the cages and free the trapped hatchlings before the Grimtotem bend them to their will. Sprite Darters also interest those who study primal power. At Camp Mojache, Witch Doctor Uzer'i, a troll spiritualist, studies the natural energies and muisek within them. He seeks their essence to understand the unique magic thriving throughout Feralas.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_sprite-darter-2226abba4ba22f9e3e4f/1-0000.mp3", duration = 74.1877551, start = 0},
+    {file = "Audio/Transport/full_npc_sprite-darter-58e25b20193c797bb076/1-0000.mp3", duration = 62.5632653, start = 0},
   },
 }
 P.transport["npc:stitches"] = {
@@ -3658,11 +3658,11 @@ P.transport["npc:taiga-wisemane"] = {
   },
 }
 P.transport["npc:takar-the-seer"] = {
-  hash = "3f0e29",
-  fullHash = "3f0e29",
-  text = "Takar the Seer. East of Camp Taurajo, Takar the Seer keeps to his lone camp in the Barrens. Though Horde lands surround him, he remains loyal to the Alliance and shares occult knowledge with certain travelers. East of Camp Taurajo, Takar the Seer lives alone beneath a simple tent. Tauren braves and orc patrols watch the Barrens around his camp, yet leave his remote clearing undisturbed. He distrusts curious Horde visitors but rarely starts a fight. Instead, he watches the horizon and keeps to himself, far from Stormwind's politics. A few visitors travel beyond Takar's camp to seek his knowledge. Alliance warlocks from the Eastern Kingdoms come for his cryptic counsel as they try to bind dangerous beings from beyond this world. His knowledge of hidden forces and the craft of souls draws these practitioners to his remote, perilous camp.",
+  hash = "11c31f",
+  fullHash = "11c31f",
+  text = "Takar the Seer. East of Camp Taurajo, Takar the Seer keeps to his lone camp in the Barrens. Though Horde lands surround him, he remains loyal to the Alliance and shares occult knowledge with certain travelers. A simple tent is all the shelter Takar the Seer has, and he shares it with no one. Tauren braves and orc patrols watch the Barrens around his camp, yet leave his remote clearing undisturbed. He distrusts curious Horde visitors but rarely starts a fight. Instead, he watches the horizon and keeps to himself, far from Stormwind's politics. A few visitors travel beyond Takar's camp to seek his knowledge. Alliance warlocks from the Eastern Kingdoms come for his cryptic counsel as they try to bind dangerous beings from beyond this world. His knowledge of hidden forces and the craft of souls draws these practitioners to his remote, perilous camp.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_takar-the-seer-b72599bedb74b83adf6d/1-0000.mp3", duration = 54.804898, start = 0},
+    {file = "Audio/Transport/full_npc_takar-the-seer-c2ec9a91eda6d49e18bb/1-0000.mp3", duration = 55.8497959, start = 0},
   },
 }
 P.transport["npc:takata-steelblade"] = {
@@ -3674,11 +3674,11 @@ P.transport["npc:takata-steelblade"] = {
   },
 }
 P.transport["npc:tal"] = {
-  hash = "15abaf",
-  fullHash = "15abaf",
-  text = "Tal. At Thunder Bluff, Tal tends the Horde’s chief wind rider roost above the plains of Mulgore. He sends seasoned wyverns carrying travelers across Kalimdor. On Thunder Bluff’s central mesa, Tal tends the wind rider roost that links the tauren capital with the rest of the Horde. He cares for the loyal wyverns and keeps them healthy and well-fed for long journeys across Kalimdor.\n\nFrom the roost, Tal sends messengers to Camp Taurajo and scouts across the Barrens to Orgrimmar. These flights keep the towering mesa city in touch with its allies.",
+  hash = "e12930",
+  fullHash = "e12930",
+  text = "Tal. At Thunder Bluff, Tal tends the Horde’s chief wind rider roost above the plains of Mulgore. He sends seasoned wyverns carrying travelers across Kalimdor. Tal's roost on the central mesa is how the tauren capital reaches the rest of the Horde. He cares for the loyal wyverns and keeps them healthy and well-fed for long journeys across Kalimdor.\n\nFrom the roost, Tal sends messengers to Camp Taurajo and scouts across the Barrens to Orgrimmar. These flights keep the towering mesa city in touch with its allies.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_tal-509423c7cb2d355674b1/1-0000.mp3", duration = 35.9183673, start = 0},
+    {file = "Audio/Transport/full_npc_tal-9ae2434d8ad430a2fde0/1-0000.mp3", duration = 34.0636735, start = 0},
   },
 }
 P.transport["npc:talen"] = {
@@ -3714,11 +3714,11 @@ P.transport["npc:tammra-windfield"] = {
   },
 }
 P.transport["npc:tannok-frosthammer"] = {
-  hash = "403d53",
-  fullHash = "403d53",
-  text = "Tannok Frosthammer. At Thunderbrew Distillery near Kharanos, Tannok Frosthammer waits for supplies from Coldridge Valley. Trogg attacks have closed the roads to Anvilmar. At Thunderbrew Distillery in Kharanos, Tannok Frosthammer watches for deliveries and listens for news. Troggs have poured through Coldridge Pass, closing the usual route from Coldridge Valley and cutting off regular word from Anvilmar. Hands Springsprocket, a gnome tinkerer, carries supplies and news through the dangerous, snowy pass. Tannok shares the worry of many Bronzebeards as subterranean troggs creep closer to their doorsteps.",
+  hash = "f7bafe",
+  fullHash = "f7bafe",
+  text = "Tannok Frosthammer. At Thunderbrew Distillery near Kharanos, Tannok Frosthammer waits for supplies from Coldridge Valley. Trogg attacks have closed the roads to Anvilmar. Little news and fewer deliveries have reached Tannok Frosthammer lately. Troggs have poured through Coldridge Pass, closing the usual route from Coldridge Valley and cutting off regular word from Anvilmar. Hands Springsprocket, a gnome tinkerer, carries supplies and news through the dangerous, snowy pass. Tannok shares the worry of many Bronzebeards as subterranean troggs creep closer to their doorsteps.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_tannok-frosthammer-3b387025a570922a4c55/1-0000.mp3", duration = 36.3885714, start = 0},
+    {file = "Audio/Transport/full_npc_tannok-frosthammer-75877fc68b803758d94f/1-0000.mp3", duration = 37.7469388, start = 0},
   },
 }
 P.transport["npc:tarindrella"] = {
@@ -3770,11 +3770,11 @@ P.transport["npc:thadius-grimshade"] = {
   },
 }
 P.transport["npc:thalia-amberhide"] = {
-  hash = "b79479",
-  fullHash = "b79479",
-  text = "Thalia Amberhide. At Freewind Post, Thalia Amberhide waits for Lakota Windsong to return safely. Her friend was taken by the Grimtotem clan in Thousand Needles. At Freewind Post, Thalia Amberhide waits for word of Lakota Windsong. Arnak Grimtotem and his kin captured her close companion. Thalia needs passing Horde travelers to search the canyon depths, free Lakota, and guide her back up the lifts to the mesa settlement.",
+  hash = "7a05f7",
+  fullHash = "7a05f7",
+  text = "Thalia Amberhide. At Freewind Post, Thalia Amberhide waits for Lakota Windsong to return safely. Her friend was taken by the Grimtotem clan in Thousand Needles. Thalia Amberhide keeps watch on the high mesa, where wooden elevators lift travelers from the canyon floor. Arnak Grimtotem and his kin captured her close companion. Thalia needs passing Horde travelers to search the canyon depths, free Lakota, and guide her back up the lifts to the mesa settlement.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_thalia-amberhide-a974efb4055e334eae02/1-0000.mp3", duration = 27.1934694, start = 0},
+    {file = "Audio/Transport/full_npc_thalia-amberhide-a45c459995fa8841aeef/1-0000.mp3", duration = 30.955102, start = 0},
   },
 }
 P.transport["npc:tharek-blackstone"] = {
@@ -3898,11 +3898,11 @@ P.transport["npc:torwa-pathfinder"] = {
   },
 }
 P.transport["npc:treshala-fallowbrook"] = {
-  hash = "3f3d9f",
-  fullHash = "3f3d9f",
-  text = "Treshala Fallowbrook. In Darnassus, Treshala Fallowbrook waits at home for word of her husband. Heralath Fallowbrook has gone far away, into Razorfen Kraul in the Barrens. On the second floor of a Tradesmen's Terrace workshop, Treshala Fallowbrook waits for word from her husband. Heralath journeyed to Razorfen Kraul in the Barrens, where thorny growth surrounds the quilboar warrens. Their marriage is marked by a pendant of bonding, which Heralath carried with him.",
+  hash = "5fe1f4",
+  fullHash = "5fe1f4",
+  text = "Treshala Fallowbrook. In Darnassus, Treshala Fallowbrook waits at home for word of her husband. Heralath Fallowbrook has gone far away, into Razorfen Kraul in the Barrens. Upstairs in a Tradesmen's Terrace workshop, Treshala knows where her husband went, not how he fares. Heralath journeyed to Razorfen Kraul in the Barrens, where thorny growth surrounds the quilboar warrens. Their marriage is marked by a pendant of bonding, which Heralath carried with him.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_treshala-fallowbrook-bd7e7e46718afe9577b7/1-0000.mp3", duration = 28.9959184, start = 0},
+    {file = "Audio/Transport/full_npc_treshala-fallowbrook-37ada0b8f624ed78fa35/1-0000.mp3", duration = 30.1191837, start = 0},
   },
 }
 P.transport["npc:tsunaman"] = {
@@ -3922,11 +3922,11 @@ P.transport["npc:tyrion"] = {
   },
 }
 P.transport["npc:ukor"] = {
-  hash = "a9dd34",
-  fullHash = "a9dd34",
-  text = "Ukor. Outside the Valley of Trials, Ukor rests after carrying food south from Razor Hill. The grounds had enough provisions already, but he hopes his people can still use them. Ukor rests by the eastern road outside the Valley of Trials, tired after carrying food south from Razor Hill. Orc peons spend their days cutting lumber or hauling rocks for harsh taskmasters. Ukor chose to bring provisions to the recruits on his own initiative.\n\nHe crossed Durotar’s red plains, where scorpids and boars prowl, only to find the training grounds already well stocked. His bundle was not needed. Now he asks passing young adventurers to carry it north to Innkeeper Grosk.",
+  hash = "8838e3",
+  fullHash = "8838e3",
+  text = "Ukor. Outside the Valley of Trials, Ukor rests after carrying food south from Razor Hill. The grounds had enough provisions already, but he hopes his people can still use them. Ukor is an earnest peon who rests by the eastern road, worn out from the walk. Orc peons spend their days cutting lumber or hauling rocks for harsh taskmasters. Ukor chose to bring provisions to the recruits on his own initiative.\n\nHe crossed Durotar’s red plains, where scorpids and boars prowl, only to find the training grounds already well stocked. His bundle was not needed. Now he asks passing young adventurers to carry it north to Innkeeper Grosk.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_ukor-874adf367837c54ffb98/1-0000.mp3", duration = 43.6244898, start = 0},
+    {file = "Audio/Transport/full_npc_ukor-54e89514544ab697a345/1-0000.mp3", duration = 43.8595918, start = 0},
   },
 }
 P.transport["npc:ula-elek"] = {
@@ -3938,11 +3938,11 @@ P.transport["npc:ula-elek"] = {
   },
 }
 P.transport["npc:umpi"] = {
-  hash = "3929e6",
-  fullHash = "3929e6",
-  text = "Umpi. In Tarren Mill, Umpi suffers through Apothecary Lydon's experiments. The frog is kept in the Royal Apothecary Society's workshop for tests of toxins and plague brews. In Tarren Mill, Umpi is a frog who bears the cost of Apothecary Lydon's experiments. He tests his formulas on living flesh, giving Umpi lethal brews such as the Elixir of Suffering and the Elixir of Agony. The poisons kill her. Then Lydon re-animates her for another dose in service of the Royal Apothecary Society.",
+  hash = "b7c8f9",
+  fullHash = "b7c8f9",
+  text = "Umpi. In Tarren Mill, Umpi suffers through Apothecary Lydon's experiments. The frog is kept in the Royal Apothecary Society's workshop for tests of toxins and plague brews. Apothecary Lydon's work in Tarren Mill depends on a frog named Umpi. He tests his formulas on living flesh, giving Umpi lethal brews such as the Elixir of Suffering and the Elixir of Agony. The poisons kill her. Then Lydon re-animates her for another dose in service of the Royal Apothecary Society.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_umpi-6e9c3ccf7f44dd76632a/1-0000.mp3", duration = 36.0228571, start = 0},
+    {file = "Audio/Transport/full_npc_umpi-7fc2313461d1c4af8c6c/1-0000.mp3", duration = 32.8097959, start = 0},
   },
 }
 P.transport["npc:undertaker-mordo"] = {
@@ -3954,19 +3954,19 @@ P.transport["npc:undertaker-mordo"] = {
   },
 }
 P.transport["npc:ur-kyo"] = {
-  hash = "fa81a7",
-  fullHash = "fa81a7",
-  text = "Ur'kyo. In Orgrimmar's Valley of Spirits, Ur'kyo guides priests in shadow and light. The Darkspear look to him as their spiritual leader and greatest priest, and he teaches their traditions in the Horde capital. From Orgrimmar's Valley of Spirits, Ur'kyo guides Darkspear mystics and visiting priests. The Darkspear fled the Echo Isles and made a home in Durotar beside Thrall's Horde. Their sacred traditions still hold the tribe together, so Ur'kyo keeps the old practices alive through his teaching. Priests who come to Ur'kyo find a patient teacher of faith and old rites. He teaches the Hex of Weakness and the defensive ward called Shadowguard. Horde priests also seek his counsel on the coalition's many spiritual ways, from troll voodoo and ancestral customs to foreign disciplines.",
+  hash = "184727",
+  fullHash = "184727",
+  text = "Ur'kyo. In Orgrimmar's Valley of Spirits, Ur'kyo guides priests in shadow and light. The Darkspear look to him as their spiritual leader and greatest priest, and he teaches their traditions in the Horde capital. Mystics of the Darkspear and priests from across the Horde come to Ur'kyo to learn. The Darkspear fled the Echo Isles and made a home in Durotar beside Thrall's Horde. Their sacred traditions still hold the tribe together, so Ur'kyo keeps the old practices alive through his teaching. Priests who come to Ur'kyo find a patient teacher of faith and old rites. He teaches the Hex of Weakness and the defensive ward called Shadowguard. Horde priests also seek his counsel on the coalition's many spiritual ways, from troll voodoo and ancestral customs to foreign disciplines.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_ur-kyo-880a892310829a52f19f/1-0000.mp3", duration = 53.6293878, start = 0},
+    {file = "Audio/Transport/full_npc_ur-kyo-b546dd7f6d2df25db11c/1-0000.mp3", duration = 54.9616327, start = 0},
   },
 }
 P.transport["npc:uzzek"] = {
-  hash = "f52e52",
-  fullHash = "f52e52",
-  text = "Uzzek. Southwest of Far Watch Post, Uzzek trains warriors crossing the eastern Barrens. The battle-hardened orc survived many skirmishes across Kalimdor and now tests promising Horde fighters. Southwest of Far Watch Post, Uzzek trains young warriors near the eastern edge of the Barrens. He endured brutal combat in the recent wars. Now he tests those learning to defend themselves against the savage wildlife and raiders troubling the crossing.",
+  hash = "549f5a",
+  fullHash = "549f5a",
+  text = "Uzzek. Southwest of Far Watch Post, Uzzek trains warriors crossing the eastern Barrens. The battle-hardened orc survived many skirmishes across Kalimdor and now tests promising Horde fighters. Uzzek keeps watch over the road from Durotar at the eastern edge of the Barrens. He endured brutal combat in the recent wars. Now he tests those learning to defend themselves against the savage wildlife and raiders troubling the crossing.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_uzzek-48457b8949ea13cfd0fd/1-0000.mp3", duration = 30.8244898, start = 0},
+    {file = "Audio/Transport/full_npc_uzzek-5a20388f2bc60be14483/1-0000.mp3", duration = 30.4326531, start = 0},
   },
 }
 P.transport["npc:valstag-ironjaw"] = {
@@ -4002,11 +4002,11 @@ P.transport["npc:velarok"] = {
   },
 }
 P.transport["npc:velora-nitely"] = {
-  hash = "b238f3",
-  fullHash = "b238f3",
-  text = "Velora Nitely. In the Undercity's Trade Quarter, Velora Nitely forges armor for the Forsaken and the Horde. Once among Lordaeron's finest armorsmiths, she now makes dry jokes that rarely land. Near the anvils in the Undercity's Trade Quarter, Velora Nitely makes armor for the Horde. Before the Third War devastated the north, Lordaeron celebrated her as an exceptional armorsmith. Undeath took her life and warmth, but left her skill untouched.\n\nVelora works with Horde crafters across continents, including Thun'grim Firegaze in the Barrens. She reinforces heavy battle plate and forges the formidable Brutal Legguards from hardened materials such as Dragonmaw shinbones. At the forge, Velora Nitely keeps trying to make jokes, though they rarely land. Many of her somber Forsaken kin brood over their cursed fate, but she still makes room for levity. Death seems to have ruined her timing. Her quips sound flat, morbid, and thoroughly unfunny to the living and the dead alike, yet she keeps cracking them.",
+  hash = "051d86",
+  fullHash = "051d86",
+  text = "Velora Nitely. In the Undercity's Trade Quarter, Velora Nitely forges armor for the Forsaken and the Horde. Once among Lordaeron's finest armorsmiths, she now makes dry jokes that rarely land. Velora Nitely works the anvils of the Trade Quarter, and warriors of the Horde wear what she makes. Before the Third War devastated the north, Lordaeron celebrated her as an exceptional armorsmith. Undeath took her life and warmth, but left her skill untouched.\n\nVelora works with Horde crafters across continents, including Thun'grim Firegaze in the Barrens. She reinforces heavy battle plate and forges the formidable Brutal Legguards from hardened materials such as Dragonmaw shinbones. At the forge, Velora Nitely keeps trying to make jokes, though they rarely land. Many of her somber Forsaken kin brood over their cursed fate, but she still makes room for levity. Death seems to have ruined her timing. Her quips sound flat, morbid, and thoroughly unfunny to the living and the dead alike, yet she keeps cracking them.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_velora-nitely-2bcaed6004c4baa3e0ed/1-0000.mp3", duration = 77.2702041, start = 0},
+    {file = "Audio/Transport/full_npc_velora-nitely-12f8acba8d8864059173/1-0000.mp3", duration = 71.5755102, start = 0},
   },
 }
 P.transport["npc:ventaari-brightwish"] = {
@@ -4066,11 +4066,11 @@ P.transport["npc:volcor"] = {
   },
 }
 P.transport["npc:vorn-skyseer"] = {
-  hash = "5bea8d",
-  fullHash = "5bea8d",
-  text = "Vorn Skyseer. At Camp Narache, Vorn Skyseer welcomes young tauren as they begin their journeys. He lives among the tents on Red Cloud Mesa and helps newcomers settle into camp life. At Camp Narache, Vorn Skyseer greets young tauren as they begin their rites of passage. They are preparing to leave Red Cloud Mesa for the wider valleys of Mulgore, and his kind welcome helps them settle into camp life. Vorn Skyseer leaves the camp's defense to its braves. He watches over the plains of his homeland, living quietly and without hurry.",
+  hash = "977b73",
+  fullHash = "977b73",
+  text = "Vorn Skyseer. At Camp Narache, Vorn Skyseer welcomes young tauren as they begin their journeys. He lives among the tents on Red Cloud Mesa and helps newcomers settle into camp life. Vorn Skyseer is an elder resident, and young braves meet him as their rites begin. They are preparing to leave Red Cloud Mesa for the wider valleys of Mulgore, and his kind welcome helps them settle into camp life. Vorn Skyseer leaves the camp's defense to its braves. He watches over the plains of his homeland, living quietly and without hurry.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_vorn-skyseer-fab1db79fde188ab17b4/1-0000.mp3", duration = 34.7167347, start = 0},
+    {file = "Audio/Transport/full_npc_vorn-skyseer-5144fee6f8aa0be4bd92/1-0000.mp3", duration = 35.2130612, start = 0},
   },
 }
 P.transport["npc:warcaller-gorlach"] = {
@@ -4078,7 +4078,7 @@ P.transport["npc:warcaller-gorlach"] = {
   fullHash = "fc7178",
   text = "Warcaller Gorlach. Across Orgrimmar, Warcaller Gorlach calls Horde champions to distant battlefronts. He rallies travelers and seasoned warriors to answer commands at outposts across Kalimdor and beyond. Warcaller Gorlach walks Orgrimmar's thoroughfares with the Horde's calls for expansion and defense. Among the city's people, he seeks volunteers ready to test their mettle. He sends some to contested Ashenvale. Others he directs to Camp Mojache in Feralas, where scouts face the wilderness. He calls warriors to campaigns in the distant Plaguelands as threats rise abroad.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_warcaller-gorlach-44e036d7ef929cb1e81c/1-0000.mp3", duration = 39.4187755, start = 0},
+    {file = "Audio/Transport/full_npc_warcaller-gorlach-456823762f64c8879b31/1-0000.mp3", duration = 37.7991837, start = 0},
   },
 }
 P.transport["npc:warlord-goretooth"] = {
@@ -4162,11 +4162,11 @@ P.transport["npc:williden-marshal"] = {
   },
 }
 P.transport["npc:winna-hazzard"] = {
-  hash = "eec306",
-  fullHash = "eec306",
-  text = "Winna Hazzard. At Bloodvenom Post, Winna Hazzard studies the blight spreading through Felwood's living things. The Forsaken researcher watches local wildlife and experiments on corrupted creatures, often laughing beside her feline companion. At Bloodvenom Post, Winna Hazzard studies Felwood's unnatural decay. The Forsaken researcher watches local wildlife and tests tainted water and venomous samples. Her jovial, manic manner can mask callous motives. With liquids drawn from the land, she corrupts the small kitten at her side.",
+  hash = "37c916",
+  fullHash = "37c916",
+  text = "Winna Hazzard. At Bloodvenom Post, Winna Hazzard studies the blight spreading through Felwood's living things. The Forsaken researcher watches local wildlife and experiments on corrupted creatures, often laughing beside her feline companion. Winna Hazzard looks at Felwood's unnatural decay and sees something to understand and harness. The Forsaken researcher watches local wildlife and tests tainted water and venomous samples. Her jovial, manic manner can mask callous motives. With liquids drawn from the land, she corrupts the small kitten at her side.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_winna-hazzard-112785405e8475b337ac/1-0000.mp3", duration = 34.7428571, start = 0},
+    {file = "Audio/Transport/full_npc_winna-hazzard-50ba40a6666808400343/1-0000.mp3", duration = 36.7542857, start = 0},
   },
 }
 P.transport["npc:winstone-wolfe"] = {
@@ -4190,7 +4190,7 @@ P.transport["npc:witch-doctor-uzer-i"] = {
   fullHash = "02e0f9",
   text = "Witch Doctor Uzer'i. At Camp Mojache, Witch Doctor Uzer'i seeks to bind the spirits of powerful natural creatures into weapons for the Horde. He calls those lingering spirits muisek and studies magic the night elves have used for millennia. Witch Doctor Uzer'i studies Feralas's natural magic through the old rites of troll spiritualism. Night elves have drawn on forest beast spirits for millennia, and Uzer'i believes the Horde should claim that power. He calls a creature's lingering spirit muisek. His vessels shrink fallen beings and trap their spirits before they escape, so he can store and study their essence. Capturing muisek is only the beginning of Uzer'i's ambition. He gathers sinew, enchanted minerals, and petrified splintered logs from the creatures whose spirits he traps. Then he joins those materials with bound muisek. Through his rites, he binds ancient forest spirits into weapons for the Horde. Uzer'i also follows rumors of hidden places of power across Azeroth, including the ancient, submerged Sunken Temple.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_witch-doctor-uzer-i-4b1adbb7393d1dce96ed/1-0000.mp3", duration = 76.6171429, start = 0},
+    {file = "Audio/Transport/full_npc_witch-doctor-uzer-i-ca5e10fa76b1cea4a49e/1-0000.mp3", duration = 67.604898, start = 0},
   },
 }
 P.transport["npc:wizlo-bearingshiner"] = {
@@ -4210,11 +4210,11 @@ P.transport["npc:wizzle-brassbolts"] = {
   },
 }
 P.transport["npc:wizzlecrank-s-shredder"] = {
-  hash = "24d2f8",
-  fullHash = "24d2f8",
-  text = "Wizzlecrank's Shredder. In Sludge Fen, Pilot Wizzlecrank waits inside the stolen machine, trapped among Venture Company operators. Without its key, the shredder cannot move, and its engine must be started before he can try to escape. Deep in Sludge Fen, Pilot Wizzlecrank waits inside a motionless shredder. Hostile Venture Company mercenaries surround the machine in the polluted basin. He climbed aboard to steal it, then learned a key was needed to unlock its movement column.\n\nWhen another operator asked if all was well, Wizzlecrank panicked and blamed a mechanical problem. Now he remains sealed inside, with guards and overseers nearby. He hopes someone will fetch the key before the Venture Company grows suspicious.",
+  hash = "da7600",
+  fullHash = "da7600",
+  text = "Wizzlecrank's Shredder. In Sludge Fen, Pilot Wizzlecrank waits inside the stolen machine, trapped among Venture Company operators. Without its key, the shredder cannot move, and its engine must be started before he can try to escape. On ground the Venture Company holds, a goblin pilot named Wizzlecrank is stuck in a shredder. Hostile Venture Company mercenaries surround the machine in the polluted basin. He climbed aboard to steal it, then learned a key was needed to unlock its movement column.\n\nWhen another operator asked if all was well, Wizzlecrank panicked and blamed a mechanical problem. Now he remains sealed inside, with guards and overseers nearby. He hopes someone will fetch the key before the Venture Company grows suspicious.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_wizzlecrank-s-shredder-4419072d4678df509689/1-0000.mp3", duration = 50.4685714, start = 0},
+    {file = "Audio/Transport/full_npc_wizzlecrank-s-shredder-743b0e9f6e18e1e25d7a/1-0000.mp3", duration = 47.0465306, start = 0},
   },
 }
 P.transport["npc:wrenix-the-wretched"] = {
@@ -4234,11 +4234,11 @@ P.transport["npc:wynne-larson"] = {
   },
 }
 P.transport["npc:xavathras"] = {
-  hash = "4aee12",
-  fullHash = "4aee12",
-  text = "Xavathras. Among the ruins at Constellas, Xavathras directs the Jadefire satyrs' work. He serves Xavaric and corrupts an ancient moonwell in Felwood. At the Ruins of Constellas in Felwood, Xavathras commands the Jadefire satyrs. Their tents stand among old elven stonework, beside a moonwell he seeks to defile for Xavaric, another satyr. Xavathras poisons its pure waters with demonic energy, deepening the corruption gripping the forest. Night elves such as Eridan Bluewind seek his death, for his work threatens any effort to restore the woodland.",
+  hash = "7d5223",
+  fullHash = "7d5223",
+  text = "Xavathras. Among the ruins at Constellas, Xavathras directs the Jadefire satyrs' work. He serves Xavaric and corrupts an ancient moonwell in Felwood. Xavathras holds sway over the Jadefire satyrs on ground that belonged to the night elves long ago. Their tents stand among old elven stonework, beside a moonwell he seeks to defile for Xavaric, another satyr. Xavathras poisons its pure waters with demonic energy, deepening the corruption gripping the forest. Night elves such as Eridan Bluewind seek his death, for his work threatens any effort to restore the woodland.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_xavathras-d41ca22dbd5262c06907/1-0000.mp3", duration = 45.4791837, start = 0},
+    {file = "Audio/Transport/full_npc_xavathras-eb4b8d284f00ef4c52fd/1-0000.mp3", duration = 44.6432653, start = 0},
   },
 }
 P.transport["npc:yeh-kinya"] = {
@@ -4258,19 +4258,19 @@ P.transport["npc:yvette-farthing"] = {
   },
 }
 P.transport["npc:zaldimar-wefhellt"] = {
-  hash = "661223",
-  fullHash = "661223",
-  text = "Zaldimar Wefhellt. Upstairs at the Lion's Pride Inn, Zaldimar Wefhellt guides young mages through their first spells. When they outgrow his lessons, he sends them to Stormwind City for further training. Upstairs at the Lion's Pride Inn, Zaldimar Wefhellt teaches novice mages the first arts of arcane, fire, and frost. Once an apprentice outgrows those lessons, he sends them north to Stormwind's Mage Quarter. There, Jennea Cannon can teach them more.",
+  hash = "a1ddcd",
+  fullHash = "a1ddcd",
+  text = "Zaldimar Wefhellt. Upstairs at the Lion's Pride Inn, Zaldimar Wefhellt guides young mages through their first spells. When they outgrow his lessons, he sends them to Stormwind City for further training. Zaldimar's lessons begin with the arts of arcane, fire, and frost. Once an apprentice outgrows those lessons, he sends them north to Stormwind's Mage Quarter. There, Jennea Cannon can teach them more.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_zaldimar-wefhellt-e436282319b81cc22cfe/1-0000.mp3", duration = 25.2604082, start = 0},
+    {file = "Audio/Transport/full_npc_zaldimar-wefhellt-f40322bb9de368269361/1-0000.mp3", duration = 27.8465306, start = 0},
   },
 }
 P.transport["npc:zamja"] = {
-  hash = "0db05f",
-  fullHash = "0db05f",
-  text = "Zamja. In Orgrimmar’s Drag, Zamja teaches Horde travelers to cook. The Darkspear troll shows cooks how to make meals from Kalimdor’s beasts. Zamja cuts meat and teaches Horde travelers to cook in the Drag. In Durotar and the Barrens, cooking turns raw game into rations for the rugged road. Cooks who have mastered the basic recipes can seek further training in Gadgetzan, to the south.",
+  hash = "08cd8b",
+  fullHash = "08cd8b",
+  text = "Zamja. In Orgrimmar’s Drag, Zamja teaches Horde travelers to cook. The Darkspear troll shows cooks how to make meals from Kalimdor’s beasts. Zamja cuts meat as she teaches, and her pupils watch raw game become a meal. In Durotar and the Barrens, cooking turns raw game into rations for the rugged road. Cooks who have mastered the basic recipes can seek further training in Gadgetzan, to the south.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_zamja-7a2f8f1e7242c4603888/1-0000.mp3", duration = 26.7755102, start = 0},
+    {file = "Audio/Transport/full_npc_zamja-a67fe9e254f0e55ebe0f/1-0000.mp3", duration = 29.2832653, start = 0},
   },
 }
 P.transport["npc:zangen-stonehoof"] = {
@@ -4282,11 +4282,11 @@ P.transport["npc:zangen-stonehoof"] = {
   },
 }
 P.transport["npc:zankaja"] = {
-  hash = "db5748",
-  fullHash = "db5748",
-  text = "Zankaja. In Orgrimmar, young Zankaja waits anxiously for word of her mate, Dogran. He serves at the Crossroads, along the dangerous frontier of the Barrens. In Orgrimmar, Zankaja waits for news of Dogran, her mate. After earning a promotion, he went south to strengthen the Crossroads outpost in the Barrens. The assignment honors a warrior, but the frontier is harsh. Quilboar, centaur, and aggressive beasts threaten those who serve there. When Dogran failed to send word or return as expected, Zankaja began asking travelers to seek news of him.",
+  hash = "6cbf27",
+  fullHash = "6cbf27",
+  text = "Zankaja. In Orgrimmar, young Zankaja waits anxiously for word of her mate, Dogran. He serves at the Crossroads, along the dangerous frontier of the Barrens. Zankaja's mate Dogran is an orc warrior, and a capable one. After earning a promotion, he went south to strengthen the Crossroads outpost in the Barrens. The assignment honors a warrior, but the frontier is harsh. Quilboar, centaur, and aggressive beasts threaten those who serve there. When Dogran failed to send word or return as expected, Zankaja began asking travelers to seek news of him.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_zankaja-9302ddcdd9788b8de12a/1-0000.mp3", duration = 36.3363265, start = 0},
+    {file = "Audio/Transport/full_npc_zankaja-3cb6704efb59132bbdc9/1-0000.mp3", duration = 36.884898, start = 0},
   },
 }
 P.transport["npc:zardeth-of-the-black-claw"] = {
@@ -4298,11 +4298,11 @@ P.transport["npc:zardeth-of-the-black-claw"] = {
   },
 }
 P.transport["npc:zargh"] = {
-  hash = "9c768e",
-  fullHash = "9c768e",
-  text = "Zargh. At the Crossroads, Zargh provisions travelers bound for the Barrens wilds and sends choice cuts to Orgrimmar. At the Crossroads, Zargh sells cured meat, shank, and game from the surrounding plains. Travelers setting out into the wilderness can stock up at his shop. He also sends choice cuts across Durotar to Innkeeper Gryshka in the Valley of Strength in Orgrimmar.",
+  hash = "acae66",
+  fullHash = "acae66",
+  text = "Zargh. At the Crossroads, Zargh provisions travelers bound for the Barrens wilds and sends choice cuts to Orgrimmar. The plains around the Crossroads fill Zargh's shop with cured meat, shank, and game. Travelers setting out into the wilderness can stock up at his shop. He also sends choice cuts across Durotar to Innkeeper Gryshka in the Valley of Strength in Orgrimmar.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_zargh-8d485187b111029cf0cb/1-0000.mp3", duration = 21.2636735, start = 0},
+    {file = "Audio/Transport/full_npc_zargh-a6b214c3e879c50f191e/1-0000.mp3", duration = 24.9991837, start = 0},
   },
 }
 P.transport["npc:zarlman-two-moons"] = {
@@ -4314,11 +4314,11 @@ P.transport["npc:zarlman-two-moons"] = {
   },
 }
 P.transport["npc:zarrin"] = {
-  hash = "49a868",
-  fullHash = "49a868",
-  text = "Zarrin. Behind Dolanaar's inn, Zarrin teaches young night elves and visitors to cook with Teldrassil's native plants and animals. He tends an open hearth where they learn to prepare meals. Behind Dolanaar's inn, Zarrin tends an open cooking fire and teaches Kaldorei cooking. Teldrassil's native plants and animals feed those who live here. Zarrin shows visitors how to forage and prepare meals at home.",
+  hash = "3f6f8c",
+  fullHash = "3f6f8c",
+  text = "Zarrin. Behind Dolanaar's inn, Zarrin teaches young night elves and visitors to cook with Teldrassil's native plants and animals. He tends an open hearth where they learn to prepare meals. In an open yard across from the road, Zarrin starts beginners on Kaldorei cooking. Teldrassil's native plants and animals feed those who live here. Zarrin shows visitors how to forage and prepare meals at home.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_zarrin-90ce05e80b87985f24ab/1-0000.mp3", duration = 26.4097959, start = 0},
+    {file = "Audio/Transport/full_npc_zarrin-caaff06ccfbfdd08a6ab/1-0000.mp3", duration = 26.9061224, start = 0},
   },
 }
 P.transport["npc:zenn-foulhoof"] = {
@@ -4346,11 +4346,11 @@ P.transport["npc:zjolnir"] = {
   },
 }
 P.transport["npc:zor-lonetree"] = {
-  hash = "9824fe",
-  fullHash = "9824fe",
-  text = "Zor Lonetree. At Grommash Hold, Zor Lonetree weighs the Horde’s concerns beyond Durotar. His grasp of Alliance politics helps the court judge affairs across Kalimdor. From Grommash Hold, Zor Lonetree watches beyond Durotar. He advises the Horde’s high leadership and understands human and Alliance politics with unusual care. When foreign curiosities reach Orgrimmar, he studies them. When trouble stirs among the land’s spirits, he directs travelers toward it.\n\nHis work keeps the warchief’s court informed on political and spiritual matters. Zor Lonetree has examined noble jewelry recovered from human settlements. He has also followed disturbances among the spirits of the Stonetalon Mountains.",
+  hash = "ac0c01",
+  fullHash = "ac0c01",
+  text = "Zor Lonetree. At Grommash Hold, Zor Lonetree weighs the Horde’s concerns beyond Durotar. His grasp of Alliance politics helps the court judge affairs across Kalimdor. Zor Lonetree's duties reach well beyond Orgrimmar itself. He advises the Horde’s high leadership and understands human and Alliance politics with unusual care. When foreign curiosities reach Orgrimmar, he studies them. When trouble stirs among the land’s spirits, he directs travelers toward it.\n\nHis work keeps the warchief’s court informed on political and spiritual matters. Zor Lonetree has examined noble jewelry recovered from human settlements. He has also followed disturbances among the spirits of the Stonetalon Mountains.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_zor-lonetree-c10ba35fcab2e59308f1/1-0000.mp3", duration = 54.0473469, start = 0},
+    {file = "Audio/Transport/full_npc_zor-lonetree-e0ab239cf2d8d56a9ef5/1-0000.mp3", duration = 48.875102, start = 0},
   },
 }
 P.transport["npc:zureetha-fargaze"] = {
@@ -4362,11 +4362,11 @@ P.transport["npc:zureetha-fargaze"] = {
   },
 }
 P.transport["topic:agamaggan"] = {
-  hash = "0f8ef7",
-  fullHash = "0f8ef7",
-  text = "Agamaggan. In the War of the Ancients, Agamaggan gave his life against the Burning Legion. His blood and fallen body gave rise to the Razorfen, now home to the quilboar. Ten thousand years ago, Agamaggan joined the fight against the Burning Legion. The mighty demigod charged with terrifying force, yet fell in the War of the Ancients. His sacrifice helped save Azeroth from ruin. Agamaggan fell in the southern Barrens, and his body changed the land. His blood soaked the soil, and thorny vines rose from the dry earth to form the Razorfen. The quilboar hold this ground sacred. They see Razorfen Kraul as his resting body and Razorfen Downs as his gaping skull.\n\nAcross the Barrens, crystallized Blood Shards are believed to be remnants of his spilled blood. Quilboar geomancers and shamans draw power from the lingering primal energy within them. The quilboar revere Agamaggan as their divine forefather. To them, the surrounding brambles are the living armor their creator left to shelter them from hostile neighbors. They believe his spirit watches over them, lending vigor to their warriors and earth magic to their geomancers.\n\nThey defend the thorns against tauren, orcs, and centaur. They believe it is their sacred duty to guard the fallen body of the boar god who birthed them.",
+  hash = "8d0b09",
+  fullHash = "8d0b09",
+  text = "Agamaggan. In the War of the Ancients, Agamaggan gave his life against the Burning Legion. His blood and fallen body gave rise to the Razorfen, now home to the quilboar. Ten thousand years ago, Agamaggan was a colossal boar of the wild and one of the Ancient Guardians. The mighty demigod charged with terrifying force, yet fell in the War of the Ancients. His sacrifice helped save Azeroth from ruin. Agamaggan fell in the southern Barrens, and his body changed the land. His blood soaked the soil, and thorny vines rose from the dry earth to form the Razorfen. The quilboar hold this ground sacred. They see Razorfen Kraul as his resting body and Razorfen Downs as his gaping skull.\n\nAcross the Barrens, crystallized Blood Shards are believed to be remnants of his spilled blood. Quilboar geomancers and shamans draw power from the lingering primal energy within them. The quilboar revere Agamaggan as their divine forefather. To them, the surrounding brambles are the living armor their creator left to shelter them from hostile neighbors. They believe his spirit watches over them, lending vigor to their warriors and earth magic to their geomancers.\n\nThey defend the thorns against tauren, orcs, and centaur. They believe it is their sacred duty to guard the fallen body of the boar god who birthed them.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_agamaggan-ca20b0cd8daef7154509/1-0000.mp3", duration = 99.2653061, start = 0},
+    {file = "Audio/Transport/full_topic_agamaggan-4079f06597146a718bd5/1-0000.mp3", duration = 102.791837, start = 0},
   },
 }
 P.transport["topic:alliance"] = {
@@ -4470,7 +4470,7 @@ P.transport["topic:hunter"] = {
   fullHash = "7dbe05",
   text = "Hunter. Across Azeroth, hunters follow wild trails with loyal beasts at their sides. Bows, rifles, and crossbows let them strike from afar, while traps and primal aspects help control a fight. They track quarry through forests and over snowbound peaks, relying on their wits and bond with nature. Hunters make their lives among Azeroth’s wild places. They study how beasts move, hunt, and defend themselves, earning respect instead of breaking spirits. With patience, they can tame dangerous creatures, from prowling cats to mountain bears and sharp-eyed raptors. These animals become steadfast allies, ready to defend their companions to the death. Hunters fight from a distance with bows, heavy crossbows, and rifles. Their volleys can pierce heavy armor before an attacker draws near. Keen senses lead them along faint footsteps, scents, and other signs left by their quarry. When enemies close in, frost and flame traps, disorienting ambushes, and quick evasive movements keep foes at bay. The hunter’s path takes many forms across Azeroth. Night elf Sentinels use bows and shadowcraft beneath Ashenvale’s canopy, moving in quiet accord with the wilderness. Dwarven riflemen brave Dun Morogh’s freezing crags with hardy bears and master the craft of gunpowder. Across Kalimdor, Tauren and Orc trackers follow ancient nomadic customs. They pursue prey with sacred respect and call on bestial spirits to guide their shots.\n\nIn Elwynn Forest, young humans learn from seasoned trackers such as the dwarf Tordrin Sternblade in Northshire Valley and Josephine Carson in Goldshire. The Skyborne learn to track and tame the beasts of Zephras Isle.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_hunter-d5b740811b536b3ee8dc/1-0000.mp3", duration = 107.885714, start = 0},
+    {file = "Audio/Transport/full_topic_hunter-204a11bd117d5f73ad31/1-0000.mp3", duration = 114.259592, start = 0},
   },
 }
 P.transport["topic:leper-gnome"] = {
@@ -4490,11 +4490,11 @@ P.transport["topic:lich-king"] = {
   },
 }
 P.transport["topic:light"] = {
-  hash = "ae00b9",
-  fullHash = "ae00b9",
-  text = "Light. Across creation, Light flows through living things, and its power is called upon in Azeroth as Holy magic. Faith and will can turn it to healing, shelter, or a strike against darkness. Across creation, Light flows as living energy. In Azeroth, it takes the form of Holy magic, moving through living souls and binding mortal hearts. Mortals may picture it as a conscious protector. Yet Light answers the absolute conviction of the soul that calls upon it. Channeling Light calls for self-abnegation, disciplined meditation, and unshakable will. Priests of the Church of the Holy Light and holy paladins train for years to become clear vessels for its radiance. Through devotion, Light can mend wounds with restorative warmth and shelter the innocent with brilliant wards. It can also strike demons and the risen undead with searing fire. Humans and dwarves revere Light through formal scripture, while other peoples follow their own spiritual traditions. Night elves devote themselves to Elune and channel sacred moonlight, weaving holy magic to cleanse and protect. Tauren honor the sun deity An'she through their own spiritual traditions.",
+  hash = "6eb1e9",
+  fullHash = "6eb1e9",
+  text = "Light. Across creation, Light flows through living things, and its power is called upon in Azeroth as Holy magic. Faith and will can turn it to healing, shelter, or a strike against darkness. Light is no god but a primal force of life and positive energy. In Azeroth, it takes the form of Holy magic, moving through living souls and binding mortal hearts. Mortals may picture it as a conscious protector. Yet Light answers the absolute conviction of the soul that calls upon it. Channeling Light calls for self-abnegation, disciplined meditation, and unshakable will. Priests of the Church of the Holy Light and holy paladins train for years to become clear vessels for its radiance. Through devotion, Light can mend wounds with restorative warmth and shelter the innocent with brilliant wards. It can also strike demons and the risen undead with searing fire. Humans and dwarves revere Light through formal scripture, while other peoples follow their own spiritual traditions. Night elves devote themselves to Elune and channel sacred moonlight, weaving holy magic to cleanse and protect. Tauren honor the sun deity An'she through their own spiritual traditions.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_light-024abd495cf1c9cca265/1-0000.mp3", duration = 88.3722449, start = 0},
+    {file = "Audio/Transport/full_topic_light-757075ac4b1ec7d9c0ec/1-0000.mp3", duration = 90.9844898, start = 0},
   },
 }
 P.transport["topic:llane-wrynn-i"] = {
@@ -4662,6 +4662,6 @@ P.transport["topic:world-of-warcraft-forever"] = {
   fullHash = "40a090",
   text = "World of Warcraft: Forever. World of Warcraft: Forever takes place in the year after the Third War. Thrall's Horde has settled Durotar, and a regent rules Stormwind for its boy-king. The Forsaken hold the Undercity. The world reaches from the Skyborne of Zephras Isle to the contested Riverglades and Shen'dralas, sacred Mount Hyjal and the city of Dalaran rising from its ruins in the Alterac Mountains. The Burning Legion has been driven back at Mount Hyjal, yet the world bears the hurt it left behind. Thrall's Horde of orcs, trolls and tauren has made its home in Durotar and Mulgore. The Forsaken under Sylvanas Windrunner have joined the Horde from the ruins of Lordaeron.\n\nIn Stormwind, Highlord Bolvar Fordragon rules as regent for the boy-king Anduin Wrynn while King Varian is missing. The dwarves of Ironforge, the exiled gnomes and the night elves of Teldrassil stand with the Alliance. The Scourge still holds the Plaguelands. The Skyborne, or shen'dorei, descend from night elves who rebelled against Prince Tortheldrin of Eldre'Thalas. Wind spirits carried their island, Zephras Isle, into Skywall, the Elemental Plane of Air, and the Skyborne escaped with it. Ages there made them high elves, and more are now born blue-skinned.\n\nThe spirits vanished centuries ago, and Zephras Isle is slowly breaking apart. The Skyborne look back toward Azeroth. Their airships reach the Alterac Mountains near Dalaran and Mulgore's Skywatcher Plateau. They fight for both the Alliance and the Horde. Zephras Isle floats in Skywall as the Skyborne's homeland. East of the Burning Steppes, the Riverglades is an old Stormwind frontier lost in the First War. Loyalists at Farholde Keep hold out against the wilds, Horde outposts and the Twilight's Hammer at Sunnyglade.\n\nShen'dralas is a rugged borderland between Desolace, Feralas and Mulgore, contested by centaur, quilboar and outcasts. Mount Hyjal, sacred to the night elves, still bears the scars of Archimonde's defeat. In the Alterac Mountains, the Kirin Tor have lowered Dalaran's shield and are rebuilding their city. Off Kalimdor's coast, the Horde and the Alliance battle over the Darkspear Islands. Danger waits beneath cities and in the world's far corners. There is the Hall of Thanes deep under Ironforge and the haunted Ruins of Lordaeron above the Undercity. An excavation site lies in the Wetlands, alongside the City of Dalaran itself.\n\nFarther afield are the Drowned City in Stranglethorn Vale, Krol'dok Stronghold in the Riverglades, Alcaz Prison in Dustwallow Marsh, Blackmaw Hold in Azshara and the Shaper's Terrace in Un'Goro Crater. On Mount Hyjal, the Barrow Deeps and Hyjal Summit test the mightiest war bands. Warriors come from every race. Paladins are human, dwarf or Forsaken, while shaman are orc, tauren, troll, dwarf or Horde Skyborne. Priests are human, dwarf, gnome, night elf, troll or Forsaken. Mages are human, gnome, orc, troll, Forsaken or Alliance Skyborne.\n\nWarlocks are human, gnome, orc, troll or Forsaken. Hunters are human, dwarf, night elf, orc, tauren, troll or Skyborne. Rogues come from every race but the tauren. Druids are night elf, tauren or Skyborne.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_world-of-warcraft-forever-c211ba6aa1904b1d6cc7/1-0000.mp3", duration = 226.690612, start = 0},
+    {file = "Audio/Transport/full_topic_world-of-warcraft-forever-09b357c5322ed6a0e8cc/1-0000.mp3", duration = 235.206531, start = 0},
   },
 }

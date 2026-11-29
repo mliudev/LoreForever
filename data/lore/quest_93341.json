@@ -1,0 +1,104 @@
+{
+ "key": "quest:93341",
+ "type": "quest",
+ "name": "Forlorn Gardens",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93341
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mithera asks you to investigate the Forlorn Gardens near Shen'dralas. The caretaker fears something has happened to the garden she prepared for the day she could no longer tend it.",
+ "sections": [
+  {
+   "title": "Mithera\u2019s Concern",
+   "body": "Mithera\u2019s garden lies near Shen'dralas, and she asks you to learn what has happened there. As its caretaker, she enchanted a necklace from her daughter to turn young saplings into treants who could guard the garden. She left it on a pedestal in a small shrine, trusting them to watch over the place.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Empty Shrine",
+   "body": "After hearing your account, Mithera learns that the pedestal is empty and her necklace is missing. She grieves for the garden and says quilboar and centaur have ravaged the surrounding lands. Though she fears the necklace\u2019s magic may be gone, she still hopes to recover it and asks for your help.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mithera?",
+   "aliases": [
+    "mithera",
+    "garden caretaker",
+    "who asks about the garden"
+   ],
+   "answer": "Mithera is the caretaker of the Forlorn Gardens near Shen'dralas."
+  },
+  {
+   "q": "What happened to the Forlorn Gardens?",
+   "aliases": [
+    "forlorn gardens what happened",
+    "garden damage",
+    "what's wrong there"
+   ],
+   "answer": "Mithera says quilboar and centaur have ravaged the lands around her garden."
+  },
+  {
+   "q": "Why did Mithera enchant the necklace?",
+   "aliases": [
+    "necklace purpose",
+    "why treants",
+    "saplings necklace"
+   ],
+   "answer": "Mithera enchanted her daughter\u2019s necklace so it could turn young saplings into treants to watch over the garden when she could no longer care for it."
+  },
+  {
+   "q": "Where did Mithera leave the necklace?",
+   "aliases": [
+    "necklace location",
+    "where pedestal",
+    "shrine necklace"
+   ],
+   "answer": "She placed the enchanted necklace on a pedestal inside a small shrine."
+  },
+  {
+   "q": "What does Mithera ask you to do?",
+   "aliases": [
+    "forlorn gardens quest",
+    "what does mithera want",
+    "help mithera"
+   ],
+   "answer": "Mithera asks you to investigate the Forlorn Gardens near Shen'dralas, then return to her at the nearby temple."
+  },
+  {
+   "q": "Why does Mithera want the necklace back?",
+   "aliases": [
+    "missing necklace why",
+    "mithera wants necklace",
+    "necklace magic gone"
+   ],
+   "answer": "Mithera hopes to recover the necklace even if its magic is gone."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "centaur",
+  "forlorn gardens",
+  "mithera",
+  "necklace",
+  "quilboar",
+  "saplings",
+  "shen'dralas",
+  "shrine",
+  "treants"
+ ],
+ "related": [
+  "zone:shendralas",
+  "topic:quilboar",
+  "topic:centaur"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Forlorn Gardens"
+ ]
+}

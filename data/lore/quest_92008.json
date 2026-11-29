@@ -20,7 +20,7 @@
   },
   {
    "title": "Nami's Question",
-   "body": "Nami has Kaylaena's order ready and wonders what the gnome is making. Kaylaena is trying to create a trinket to protect herself from rogues in duels.",
+   "body": "Nami has Kaylaena's order ready and wonders what the tinker is building now. She asks whether Kaylaena is still trying to craft a trinket to fend off rogues in duels.",
    "spoiler": 1
   }
  ],
@@ -87,8 +87,7 @@
   "trinket"
  ],
  "related": [
-  "subzone:everlook",
-  "topic:rogue"
+  "subzone:everlook"
  ],
  "style": 2,
  "attribution": [

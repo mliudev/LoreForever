@@ -178,11 +178,11 @@ P.transport["quest:1485"] = {
   },
 }
 P.transport["quest:1498"] = {
-  hash = "d3a6c2",
-  fullHash = "d3a6c2",
-  text = "Path of Defense. At the Far Watch Post, Uzzek teaches young Horde warriors to defend those who cannot defend themselves. He sends them to Thunder Ridge to test their endurance against its electric beasts. At the Far Watch Post, Uzzek teaches young warriors that the Horde has a duty to defend. The post lies on the border between the Barrens and Durotar. He says a warrior’s highest calling is to stand between danger and those unable to defend themselves. They take the blows so the Horde can endure. Uzzek sends the novices to Thunder Ridge, north across the Southfury River in Durotar, to test their stamina and resolve. Thunder lizards and lightning hides roam the canyon. The initiates must endure the beasts’ jolts and gather their singed scales. That trial shows they have the fortitude to hold the front line.",
+  hash = "61e7e2",
+  fullHash = "61e7e2",
+  text = "Path of Defense. At the Far Watch Post, Uzzek teaches young Horde warriors to defend those who cannot defend themselves. He sends them to Thunder Ridge to test their endurance against its electric beasts. Veteran Uzzek wants every young warrior at the Far Watch Post to understand what the Horde asks of them. The post lies on the border between the Barrens and Durotar. He says a warrior’s highest calling is to stand between danger and those unable to defend themselves. They take the blows so the Horde can endure. Uzzek sends the novices to Thunder Ridge, north across the Southfury River in Durotar, to test their stamina and resolve. Thunder lizards and lightning hides roam the canyon. The initiates must endure the beasts’ jolts and gather their singed scales. That trial shows they have the fortitude to hold the front line.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1498-ee86ebc3ce984f6c1fa7/1-0000.mp3", duration = 58.0179592, start = 0},
+    {file = "Audio/Transport/full_quest_1498-77f2fedf89529fc013ea/1-0000.mp3", duration = 56.1371429, start = 0},
   },
 }
 P.transport["quest:1499"] = {
@@ -418,11 +418,11 @@ P.transport["quest:1686"] = {
   },
 }
 P.transport["quest:1688"] = {
-  hash = "5f3bc0",
-  fullHash = "5f3bc0",
-  text = "Surena Caledon. Beneath the Slaughtered Lamb in Stormwind, Gakin seeks his former pupil and the bloodstone choker she carries. He sends a new apprentice after Surena Caledon, who betrayed him and joined the Defias Brotherhood. Beneath the Slaughtered Lamb in Stormwind's Mage Quarter, Gakin the Darkbinder teaches novices the forbidden arts of fel summoning. Once, he took Surena Caledon as his pupil. He admired her natural magical talent and her beauty. But Surena left her studies and Gakin's favor, then fled Stormwind with her lover, Erlan Drudgemoor, to join the Defias Brotherhood.",
+  hash = "b87837",
+  fullHash = "b87837",
+  text = "Surena Caledon. Beneath the Slaughtered Lamb in Stormwind, Gakin seeks his former pupil and the bloodstone choker she carries. He sends a new apprentice after Surena Caledon, who betrayed him and joined the Defias Brotherhood. Fel summoning is a forbidden art, and Gakin the Darkbinder teaches it to novices in the Mage Quarter. Once, he took Surena Caledon as his pupil. He admired her natural magical talent and her beauty. But Surena left her studies and Gakin's favor, then fled Stormwind with her lover, Erlan Drudgemoor, to join the Defias Brotherhood.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1688-0c6bc63a6a9482bc7d54/1-0000.mp3", duration = 44.4604082, start = 0},
+    {file = "Audio/Transport/full_quest_1688-7a7a22efdff2c355c62d/1-0000.mp3", duration = 39.5493878, start = 0},
   },
 }
 P.transport["quest:1689"] = {
@@ -586,11 +586,11 @@ P.transport["quest:1884"] = {
   },
 }
 P.transport["quest:1885"] = {
-  hash = "1c3981",
-  fullHash = "1c3981",
-  text = "Mennet Carkad. In the Undercity, Marion Call sends you to report to Mennet Carkad. Deep in the Rogues' Quarter, he tests promising operatives for the Deathstalkers. Marion Call brings you a summons from Mennet Carkad. In the Undercity, higher leaders notice covert operatives, and Marion carries word when a scout or assassin is called to report. The Forsaken's intelligence arm is feared for its deadly work. Ignoring its orders is no real choice. Mennet Carkad waits in the Rogues' Quarter, where he watches recruits and judges their readiness. Those who answer his call face tests for entry into the Deathstalkers, the Forsaken's feared arm of espionage and assassination. To serve the Dark Lady from the shadows, obedience comes first.",
+  hash = "3b20fd",
+  fullHash = "3b20fd",
+  text = "Mennet Carkad. In the Undercity, Marion Call sends you to report to Mennet Carkad. Deep in the Rogues' Quarter, he tests promising operatives for the Deathstalkers. Your name has reached the ears of Mennet Carkad. In the Undercity, higher leaders notice covert operatives, and Marion carries word when a scout or assassin is called to report. The Forsaken's intelligence arm is feared for its deadly work. Ignoring its orders is no real choice. Mennet Carkad waits in the Rogues' Quarter, where he watches recruits and judges their readiness. Those who answer his call face tests for entry into the Deathstalkers, the Forsaken's feared arm of espionage and assassination. To serve the Dark Lady from the shadows, obedience comes first.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1885-ee86d331ae63a2890e1e/1-0000.mp3", duration = 53.4987755, start = 0},
+    {file = "Audio/Transport/full_quest_1885-ecd0c553439bb5ff61df/1-0000.mp3", duration = 51.1738776, start = 0},
   },
 }
 P.transport["quest:1947"] = {
@@ -610,11 +610,11 @@ P.transport["quest:21"] = {
   },
 }
 P.transport["quest:2158"] = {
-  hash = "b82c4b",
-  fullHash = "b82c4b",
-  text = "Rest and Relaxation. From Northshire, new Alliance adventurers follow the road south to Goldshire for rest and welcome. At the Lion's Pride Inn, Innkeeper Farley offers food, drink, and a place by the hearth. Weary travelers leave Northshire and follow the road south to Goldshire. It leads straight to the Lion's Pride Inn, where Innkeeper Farley welcomes those setting out into Elwynn Forest. For new adventurers, the inn is the first major outpost beyond the Abbey, with shelter and hot meals. Innkeeper Farley welcomes those who are tired and cold. Mention your referral, and you can settle by the open fire for a warm meal, sturdy ale, and a rest before continuing through Elwynn.",
+  hash = "bcd877",
+  fullHash = "bcd877",
+  text = "Rest and Relaxation. From Northshire, new Alliance adventurers follow the road south to Goldshire for rest and welcome. At the Lion's Pride Inn, Innkeeper Farley offers food, drink, and a place by the hearth. The road south from Northshire Abbey runs through hard and dangerous country. It leads straight to the Lion's Pride Inn, where Innkeeper Farley welcomes those setting out into Elwynn Forest. For new adventurers, the inn is the first major outpost beyond the Abbey, with shelter and hot meals. Innkeeper Farley welcomes those who are tired and cold. Mention your referral, and you can settle by the open fire for a warm meal, sturdy ale, and a rest before continuing through Elwynn.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2158-a90627b4132b29285522/1-0000.mp3", duration = 43.5983673, start = 0},
+    {file = "Audio/Transport/full_quest_2158-6912a6f9e7f8c7a0c184/1-0000.mp3", duration = 44.9044898, start = 0},
   },
 }
 P.transport["quest:2159"] = {
@@ -666,11 +666,11 @@ P.transport["quest:2206"] = {
   },
 }
 P.transport["quest:2242"] = {
-  hash = "f2f1fa",
-  fullHash = "f2f1fa",
-  text = "Destiny Calls. Near the Oracle Glade, Syurna asks you to learn what Sethir the Ancient knows of Teldrassil's corruption. The satyr has turned away force and diplomacy alike. Teldrassil's growing sickness troubles the night elf leaders in Darnassus. Syurna, the rogue trainer, needs someone quiet, since armed patrols have died trying to reach Sethir the Ancient. The satyr roosts on a remote bough near the Oracle Glade. He has turned away force and diplomacy alike. To learn what he knows, you must enter his lair and take his personal possessions.",
+  hash = "2a5cbe",
+  fullHash = "2a5cbe",
+  text = "Destiny Calls. Syurna asks you to learn what Sethir the Ancient knows of Teldrassil's corruption. The satyr near the Oracle Glade has turned away force and diplomacy alike. Teldrassil's growing sickness troubles the night elf leaders in Darnassus. Syurna, the rogue trainer, needs someone quiet, since armed patrols have died trying to reach Sethir the Ancient. The satyr roosts on a remote bough near the Oracle Glade. Neither force nor diplomacy has moved him. To learn what he knows, you must enter his lair and take his personal possessions.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2242-8d30f2f8b34087f522f0/1-0000.mp3", duration = 41.0644898, start = 0},
+    {file = "Audio/Transport/full_quest_2242-a2aa869ea3b578296192/1-0000.mp3", duration = 42.6057143, start = 0},
   },
 }
 P.transport["quest:233"] = {
@@ -962,11 +962,11 @@ P.transport["quest:3097"] = {
   },
 }
 P.transport["quest:3098"] = {
-  hash = "d7b5f6",
-  fullHash = "d7b5f6",
-  text = "Glyphic Scroll. In Deathknell, Isabella calls newly awakened Forsaken mages to the ruined church. Her sealed scroll bids them to hone their volatile arcane powers. Isabella calls newly awakened Forsaken mages to the ruined church in Deathknell. Nearby, you show an affinity for arcane magic while fighting the mindless Scourge. Then a scroll bearing her arcane sigil bids you to report to her. Isabella trains local mages and knows untrained magic can endanger the Forsaken as much as their enemies. In Deathknell’s ruined chapel, Isabella teaches new Forsaken mages that undeath has not ended the dangers of arcane magic. Their bodies have lost life’s frailties, yet magic remains volatile and corrupting. Mastering the arcane takes more than study. It can help the Forsaken survive, seek vengeance, reclaim their destiny, and destroy those who threaten their fragile return to Lordaeron.",
+  hash = "1066ff",
+  fullHash = "1066ff",
+  text = "Glyphic Scroll. In Deathknell, Isabella calls newly awakened Forsaken mages to the ruined church. Her sealed scroll bids them to hone their volatile arcane powers. Isabella teaches mages in the ruined church at the center of Deathknell. Nearby, you show an affinity for arcane magic while fighting the mindless Scourge. Then a scroll bearing her arcane sigil bids you to report to her. Isabella trains local mages and knows untrained magic can endanger the Forsaken as much as their enemies. In Deathknell’s ruined chapel, Isabella teaches new Forsaken mages that undeath has not ended the dangers of arcane magic. Their bodies have lost life’s frailties, yet magic remains volatile and corrupting. Mastering the arcane takes more than study. It can help the Forsaken survive, seek vengeance, reclaim their destiny, and destroy those who threaten their fragile return to Lordaeron.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3098-c055d50b6dfb46b1cb9c/1-0000.mp3", duration = 69.0416327, start = 0},
+    {file = "Audio/Transport/full_quest_3098-4b4b46f8fe3158cef492/1-0000.mp3", duration = 67.7093878, start = 0},
   },
 }
 P.transport["quest:3099"] = {
@@ -994,11 +994,11 @@ P.transport["quest:3100"] = {
   },
 }
 P.transport["quest:3101"] = {
-  hash = "f6f015",
-  fullHash = "f6f015",
-  text = "Consecrated Letter. At Northshire Abbey, the Consecrated Letter calls new initiates of the Holy Light to training. It sends each bearer to a class trainer and reminds them that their conduct reflects their faith. In Northshire Valley, the Consecrated Letter begins an initiate’s journey in the Holy Light. It calls those newly arrived to find their trainer at Northshire Abbey. There, they can formalize their instruction and take up their duties in the Kingdom of Stormwind. The letter reminds each initiate of the weight of their calling. Those who channel the Holy Light shine before all, symbols of hope to allies and clear targets to adversaries. Their trainer teaches that such power demands discipline. Others will judge the faith by their conduct. The letter begins a lasting bond between student and mentor. As the initiate tests their mettle against threats around Northshire, they are expected to return often to the abbey grounds. There, their trainer guides them toward deeper understanding of combat and divine grace.",
+  hash = "1cf87f",
+  fullHash = "1cf87f",
+  text = "Consecrated Letter. At Northshire Abbey, the Consecrated Letter calls new initiates of the Holy Light to training. It sends each bearer to a class trainer and reminds them that their conduct reflects their faith. A letter reaches every newcomer to Northshire Valley who has taken up the Holy Light. It calls those newly arrived to find their trainer at Northshire Abbey. There, they can formalize their instruction and take up their duties in the Kingdom of Stormwind. The letter reminds each initiate of the weight of their calling. Those who channel the Holy Light shine before all, symbols of hope to allies and clear targets to adversaries. Their trainer teaches that such power demands discipline. Others will judge the faith by their conduct. The letter begins a lasting bond between student and mentor. As the initiate tests their mettle against threats around Northshire, they are expected to return often to the abbey grounds. There, their trainer guides them toward deeper understanding of combat and divine grace.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3101-eeb7551336f2fd3da4d4/1-0000.mp3", duration = 75.0236735, start = 0},
+    {file = "Audio/Transport/full_quest_3101-cea2ac3c0d98e1de5545/1-0000.mp3", duration = 69.6685714, start = 0},
   },
 }
 P.transport["quest:3102"] = {
@@ -1146,11 +1146,11 @@ P.transport["quest:3119"] = {
   },
 }
 P.transport["quest:3120"] = {
-  hash = "101d7c",
-  fullHash = "101d7c",
-  text = "Verdant Sigil. In Shadowglen, newly awakened night elf druids receive a summons to begin their training. Conservator Ilthalaine gives them the Verdant Sigil for Mardant Strongoak inside Aldrassil, where their study of nature and the Emerald Dream begins. When a young night elf shows promise in keeping Shadowglen's balance, the order calls for a formal introduction. A runner brings the Verdant Sigil to Conservator Ilthalaine. She entrusts it to the initiate, showing that the circle in Aldrassil has taken notice and inviting the young druid to begin formal training. Present the sigil to Mardant Strongoak inside Aldrassil, and the initiate is welcomed into the fold. Deeper communion with the Emerald Dream and mastery of animal forms lie ahead. For now, Mardant becomes their first guide, teaching them to read nature's spirits and channel the raw power of the woods.",
+  hash = "8c403c",
+  fullHash = "8c403c",
+  text = "Verdant Sigil. In Shadowglen, newly awakened night elf druids receive a summons to begin their training. Conservator Ilthalaine gives them the Verdant Sigil for Mardant Strongoak inside Aldrassil, where their study of nature and the Emerald Dream begins. When a young night elf shows promise in keeping Shadowglen's balance, the order calls for a formal introduction. A runner brings the Verdant Sigil to Conservator Ilthalaine. He entrusts it to the initiate, showing that the circle in Aldrassil has taken notice and inviting the young druid to begin formal training. Present the sigil to Mardant Strongoak inside Aldrassil, and the initiate is welcomed into the fold. Deeper communion with the Emerald Dream and mastery of animal forms lie ahead. For now, Mardant becomes their first guide, teaching them to read nature's spirits and channel the raw power of the woods.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3120-22718a0647d9253a3cb2/1-0000.mp3", duration = 71.0269388, start = 0},
+    {file = "Audio/Transport/full_quest_3120-76ee051f1eba96d70268/1-0000.mp3", duration = 64.8881633, start = 0},
   },
 }
 P.transport["quest:313"] = {
@@ -1322,11 +1322,11 @@ P.transport["quest:358"] = {
   },
 }
 P.transport["quest:359"] = {
-  hash = "14ef0f",
-  fullHash = "14ef0f",
-  text = "Forsaken Duties. Magistrate Sevren needs word from Tirisfal Glades' eastern border. He fears Scourge may slip past The Bulwark and threaten nearby settlements. Magistrate Sevren watches over Brill and the countryside, keeping wary eyes on Tirisfal Glades' eastern border. The Scourge swarm across the Western Plaguelands, so sentries must report what they see. Sevren sends you south along the main road, then east, to bring back Deathguard Linnea's assessment. Deathguard Linnea watches the frontier from an outpost beside the eastern road. Her report confirms Sevren's fears. The Bulwark holds the main Scourge host, but small groups sometimes slip past its defenses. Those strays gather around nearby Balnir Farmstead, threatening Tirisfal Glades.",
+  hash = "eace24",
+  fullHash = "eace24",
+  text = "Forsaken Duties. Magistrate Sevren needs word from Tirisfal Glades' eastern border. He fears Scourge may slip past The Bulwark and threaten nearby settlements. Brill and the countryside around it are in Magistrate Sevren's keeping. The Scourge swarm across the Western Plaguelands, so sentries must report what they see. Sevren sends you south along the main road, then east, to bring back Deathguard Linnea's assessment. Deathguard Linnea watches the frontier from an outpost beside the eastern road. Her report confirms Sevren's fears. The Bulwark holds the main Scourge host, but small groups sometimes slip past its defenses. Those strays gather around nearby Balnir Farmstead, threatening Tirisfal Glades.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_359-91143add1775a23c2828/1-0000.mp3", duration = 50.3902041, start = 0},
+    {file = "Audio/Transport/full_quest_359-9c35044c0b867da6ffa4/1-0000.mp3", duration = 50.5991837, start = 0},
   },
 }
 P.transport["quest:36"] = {
@@ -1610,11 +1610,11 @@ P.transport["quest:407"] = {
   },
 }
 P.transport["quest:410"] = {
-  hash = "20677a",
-  fullHash = "20677a",
-  text = "The Dormant Shade. At Gunther's Retreat in Brightwater Lake, a dark rite calls to Lillith Nefara. Set a mystic candle on the old blood-soaked table to summon the Scourge agent and prove to Gunther Arcanus that you oppose the Lich King. On Gunther's Retreat, an island in Brightwater Lake, a battered dinner table lies stained with blood. It is no abandoned piece of furniture. Dark conjuring gathers around the rough slab, where dried gore marks the place of death and magic.",
+  hash = "d3a11e",
+  fullHash = "d3a11e",
+  text = "The Dormant Shade. At Gunther's Retreat in Brightwater Lake, a dark rite calls to Lillith Nefara. Set a mystic candle on the old blood-soaked table to summon the Scourge agent and prove to Gunther Arcanus that you oppose the Lich King. A battered dinner table stained with blood stands on the island of Gunther's Retreat. It is no abandoned piece of furniture. Dark conjuring gathers around the rough slab, where dried gore marks the place of death and magic.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_410-f238e5696bc022fb2f5b/1-0000.mp3", duration = 35.7355102, start = 0},
+    {file = "Audio/Transport/full_quest_410-b57456beb2c7828f2bac/1-0000.mp3", duration = 35.6310204, start = 0},
   },
 }
 P.transport["quest:412"] = {
@@ -1722,11 +1722,11 @@ P.transport["quest:445"] = {
   },
 }
 P.transport["quest:4495"] = {
-  hash = "7bec66",
-  fullHash = "7bec66",
-  text = "A Good Friend. At Aldrassil, Dirania Silvershine grows anxious when Iverron misses his daily visit. She asks travelers to search the hills near Shadowthread Cave, north of Shadowglen. Beneath Aldrassil, Dirania Silvershine waits for Iverron, her friend who visits every day. Hours pass, and he does not come. So she asks travelers bound for Shadowglen to look for him. Iverron often wanders the hills in northern Shadowglen, close to the webwood spiders of Shadowthread Cave. The spiders make those slopes dangerous for travelers. Search west of the cave entrance, where Iverron is hiding and needs help.",
+  hash = "aa44af",
+  fullHash = "aa44af",
+  text = "A Good Friend. At Aldrassil, Dirania Silvershine grows anxious when Iverron misses his daily visit. She asks travelers to search the hills near Shadowthread Cave, north of Shadowglen. Every day at the same hour, a friend named Iverron calls on Dirania Silvershine. Hours pass, and he does not come. So she asks travelers bound for Shadowglen to look for him. Iverron often wanders the hills in northern Shadowglen, close to the webwood spiders of Shadowthread Cave. The spiders make those slopes dangerous for travelers. Search west of the cave entrance, where Iverron is hiding and needs help.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4495-25e5a36b80bf5d7eb2a4/1-0000.mp3", duration = 39.3665306, start = 0},
+    {file = "Audio/Transport/full_quest_4495-0032f54bb50c78932a54/1-0000.mp3", duration = 40.3853061, start = 0},
   },
 }
 P.transport["quest:45"] = {
@@ -1866,11 +1866,11 @@ P.transport["quest:54"] = {
   },
 }
 P.transport["quest:5481"] = {
-  hash = "e0ceff",
-  fullHash = "e0ceff",
-  text = "Gordo's Task. Along the road to Brill, Gordo gathers plants for the Royal Apothecary Society. His clumsy hands make the work too fine, so he asks travelers to gather Gloom Weed for Junior Apothecary Holland. Between Deathknell and Brill, Gordo trudges through the countryside on the Royal Apothecary Society's behalf. Abominations can fight with brute strength and carry heavy loads, but their huge, stitched hands struggle with delicate work. Sent to gather ingredients in the meadows, Gordo crushes more stems than he plucks. So he turns to passersby, bullying or bribing them to do the careful work for him.",
+  hash = "2be111",
+  fullHash = "2be111",
+  text = "Gordo's Task. Along the road to Brill, Gordo gathers plants for the Royal Apothecary Society. His clumsy hands make the work too fine, so he asks travelers to gather Gloom Weed for Junior Apothecary Holland. Gordo is an abomination, and his work takes him between Deathknell and Brill. Abominations can fight with brute strength and carry heavy loads, but their huge, stitched hands struggle with delicate work. Sent to gather ingredients in the meadows, Gordo crushes more stems than he plucks. So he turns to passersby, bullying or bribing them to do the careful work for him.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5481-f3c61be9f091c82862cb/1-0000.mp3", duration = 38.0865306, start = 0},
+    {file = "Audio/Transport/full_quest_5481-ffaf250ed46434595371/1-0000.mp3", duration = 38.5044898, start = 0},
   },
 }
 P.transport["quest:5482"] = {
@@ -2066,11 +2066,11 @@ P.transport["quest:5648"] = {
   },
 }
 P.transport["quest:5649"] = {
-  hash = "3cd0ef",
-  fullHash = "3cd0ef",
-  text = "In Favor of Spirituality. In the Valley of Trials, young Darkspear priests begin their lives beyond the training grounds. Under Ken'jai's direction, they travel to Tai'jin in Razor Hill and meet Durotar's wider challenges. Their path holds both ancestral troll ways and service in the Horde. Darkspear acolytes leave the Valley of Trials after learning their basic rites from Ken'jai. The road from those secluded grounds leads to Razor Hill, a crossroads settlement in Durotar. There, a young priest steps beyond survival drills and begins to shoulder the spiritual and cultural duties of the tribe. Ken'jai speaks plainly about the Darkspear's place in Thrall's Horde. The trolls value the orcs' loyalty and lessons of honor, though some ancestral traditions sit uneasily among their allies. So Darkspear spiritual leaders teach their pupils to preserve their heritage quietly while serving the Horde.\n\nAt Razor Hill, Tai'jin welcomes the acolytes. He guides them toward self-sufficiency and strength within the community.",
+  hash = "1717ca",
+  fullHash = "1717ca",
+  text = "In Favor of Spirituality. In the Valley of Trials, young Darkspear priests begin their lives beyond the training grounds. Under Ken'jai's direction, they travel to Tai'jin in Razor Hill and meet Durotar's wider challenges. Their path holds both ancestral troll ways and service in the Horde. Darkspear acolytes leave the Valley of Trials after learning their basic rites from Ken'jai. The road from those secluded grounds leads to Razor Hill, a crossroads settlement in Durotar. There, a young priest steps beyond survival drills and begins to shoulder the spiritual and cultural duties of the tribe. Ken'jai speaks plainly about the Darkspear's place in Thrall's Horde. The trolls value the orcs' loyalty and lessons of honor, though some ancestral traditions sit uneasily among their allies. So Darkspear spiritual leaders teach their pupils to preserve their heritage quietly while serving the Horde.\n\nAt Razor Hill, Tai'jin welcomes the acolytes. She guides them toward self-sufficiency and strength within the community.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5649-807b7dd59b24e34710b7/1-0000.mp3", duration = 64.3134694, start = 0},
+    {file = "Audio/Transport/full_quest_5649-a753b1bf8f79391905c5/1-0000.mp3", duration = 65.4106122, start = 0},
   },
 }
 P.transport["quest:5650"] = {
@@ -2458,11 +2458,11 @@ P.transport["quest:6341"] = {
   },
 }
 P.transport["quest:6342"] = {
-  hash = "50c1c2",
-  fullHash = "50c1c2",
-  text = "Flight to Auberdine. You carry unusual fish specimens from Teldrassil to Auberdine for Laird. Vesprystus sends you from Rut'theran Village by hippogryph. From Rut'theran Village, you fly by hippogryph toward Darkshore with fish specimens for Nessa Shadowsong. The village is a sanctuary at the edge of the wider world for young adventurers leaving Teldrassil. A ferry also crosses the strait between the island and mainland Kalimdor, while night elves travel by bonded hippogryph. At Auberdine's docks, Laird examines Nessa's findings. The scales are as large as fists, and the jawbone is nearly twice the size of mainland specimens. Waters around the base of the World Tree seem to yield altered or abnormally large life. The strange catches may be tied to Teldrassil's potent, restless nature.",
+  hash = "2cbfd2",
+  fullHash = "2cbfd2",
+  text = "Flight to Auberdine. You carry unusual fish specimens from Teldrassil to Auberdine for Laird. Vesprystus sends you from Rut'theran Village by hippogryph. From Rut'theran Village, you fly by hippogryph toward Darkshore with Nessa Shadowsong's fish specimens for Laird. The village is a sanctuary at the edge of the wider world for young adventurers leaving Teldrassil. A ferry also crosses the strait between the island and mainland Kalimdor, while night elves travel by bonded hippogryph. At Auberdine's docks, Laird examines Nessa's findings. The scales are as large as fists, and the jawbone is nearly twice the size of mainland specimens. Waters around the base of the World Tree seem to yield altered or abnormally large life. The strange catches may be tied to Teldrassil's potent, restless nature.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6342-1013e224f54ed5ca1943/1-0000.mp3", duration = 58.0179592, start = 0},
+    {file = "Audio/Transport/full_quest_6342-1fe03ed2031610f1af34/1-0000.mp3", duration = 60.6302041, start = 0},
   },
 }
 P.transport["quest:6343"] = {
@@ -2474,11 +2474,11 @@ P.transport["quest:6343"] = {
   },
 }
 P.transport["quest:6344"] = {
-  hash = "409a5e",
-  fullHash = "409a5e",
-  text = "Nessa Shadowsong. Below the World Tree in Darnassus, Mydrannul sends a courier to meet Nessa Shadowsong. The delivery runs from Rut'theran Village to Darkshore, linking the city in the canopy with the shore. In Darnassus, Mydrannul watches over travelers looking for work and purpose. Fishing merchant Nessa Shadowsong needs a package carried across the sea to Darkshore, so Mydrannul sends capable couriers toward the coast. Many young night elves begin their journeys among Teldrassil's boughs. This delivery takes them beyond the tree. From the Temple Gardens, the western portal in Darnassus leads down through the World Tree to Rut'theran Village. At the ocean-level roots, fishing docks and hippogryph perches connect Teldrassil with the rest of Kalimdor. Nessa Shadowsong tends her trade there and prepares shipments for Auberdine.",
+  hash = "176fb4",
+  fullHash = "176fb4",
+  text = "Nessa Shadowsong. In Darnassus, Mydrannul sends a courier to meet Nessa Shadowsong below the World Tree. The delivery runs from Rut'theran Village to Darkshore, linking the city in the canopy with the shore. In Darnassus, Mydrannul watches over travelers looking for work and purpose. Fishing merchant Nessa Shadowsong needs a package carried across the sea to Darkshore, so Mydrannul sends capable couriers toward the coast. Many young night elves begin their journeys among Teldrassil's boughs. This delivery takes them beyond the tree. From the Temple Gardens, the western portal in Darnassus leads down through the World Tree to Rut'theran Village. At the ocean-level roots, fishing docks and hippogryph perches connect Teldrassil with the rest of Kalimdor. Nessa Shadowsong tends her trade there and prepares shipments for Auberdine.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6344-b42f54e89c2deb761b5d/1-0000.mp3", duration = 57.2865306, start = 0},
+    {file = "Audio/Transport/full_quest_6344-f58dc752eea8b03bafc4/1-0000.mp3", duration = 58.122449, start = 0},
   },
 }
 P.transport["quest:6361"] = {
@@ -2674,11 +2674,11 @@ P.transport["quest:749"] = {
   },
 }
 P.transport["quest:750"] = {
-  hash = "5d8fc5",
-  fullHash = "5d8fc5",
-  text = "The Hunt Continues. Grull Hawkwind sends young hunters into the southern hills of Red Cloud Mesa for mountain cougar pelts. The hides will clothe the tribe's children and help mend its tents. At Camp Narache, Grull Hawkwind sends young hunters south into the hills of Red Cloud Mesa to hunt mountain cougars. This is no search for trophies. The hunt teaches young hunters to provide for their community. Camp Narache needs the pelts to make clothing for the tribe's children and mend worn hide tents. When you bring them back, the elders will be grateful for your contribution. Grull promises to tell his father, Chief Hawkwind, what you have done.",
+  hash = "a430c6",
+  fullHash = "a430c6",
+  text = "The Hunt Continues. Grull Hawkwind sends young hunters into the southern hills of Red Cloud Mesa for mountain cougar pelts. The hides will clothe the tribe's children and help mend its tents. Grull Hawkwind has another hunt for the young hunters of Camp Narache. This is no search for trophies. The hunt teaches young hunters to provide for their community. Camp Narache needs the pelts to make clothing for the tribe's children and mend worn hide tents. When you bring them back, the elders will be grateful for your contribution. Grull promises to tell his father, Chief Hawkwind, what you have done.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_750-2e78b999599cf2521c77/1-0000.mp3", duration = 36.4146939, start = 0},
+    {file = "Audio/Transport/full_quest_750-0000de5299c822f21124/1-0000.mp3", duration = 37.8253061, start = 0},
   },
 }
 P.transport["quest:751"] = {
@@ -2714,11 +2714,11 @@ P.transport["quest:754"] = {
   },
 }
 P.transport["quest:755"] = {
-  hash = "935bfa",
-  fullHash = "935bfa",
-  text = "Rites of the Earthmother. On Red Cloud Mesa, young tauren begin their spiritual journey under Chief Hawkwind's care. He sends them south of Camp Narache to Seer Graytongue, who guides their first steps toward the trials. On Red Cloud Mesa, Chief Hawkwind sends young tauren to Seer Graytongue in the hills south of Camp Narache. The seer guides the youth as their spiritual path begins. This journey carries them beyond everyday camp life and toward the duties their tribal customs demand. The Earthmother shapes tauren beliefs about creation and daily life. Her rites test maturity, resilience, and spiritual depth. Seer Graytongue warns those who reach his sanctuary that the trials call for full devotion to the traditions of the mesa.",
+  hash = "d2499c",
+  fullHash = "d2499c",
+  text = "Rites of the Earthmother. On Red Cloud Mesa, young tauren begin their spiritual journey under Chief Hawkwind's care. He sends them south of Camp Narache to Seer Graytongue, who guides their first steps toward the trials. Seer Graytongue keeps his sanctuary in the hills, and the young tauren of the mesa must seek him out. The seer guides the youth as their spiritual path begins. This journey carries them beyond everyday camp life and toward the duties their tribal customs demand. The Earthmother shapes tauren beliefs about creation and daily life. Her rites test maturity, resilience, and spiritual depth. Seer Graytongue warns those who reach his sanctuary that the trials call for full devotion to the traditions of the mesa.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_755-c0790156e133f06c8ab1/1-0000.mp3", duration = 46.1322449, start = 0},
+    {file = "Audio/Transport/full_quest_755-1ffec63129ad31079485/1-0000.mp3", duration = 47.2555102, start = 0},
   },
 }
 P.transport["quest:756"] = {
@@ -2898,11 +2898,11 @@ P.transport["quest:78127"] = {
   },
 }
 P.transport["quest:78142"] = {
-  hash = "ec0606",
-  fullHash = "ec0606",
-  text = "Bewitchments and Glamours. In Ironforge, the library is seeking magical works for its shelves. You can help its keepers widen their knowledge by bringing in books that may benefit the collection. Bring magical works to the library in Ironforge, where each addition can broaden what its keepers know.",
+  hash = "230181",
+  fullHash = "230181",
+  text = "Bewitchments and Glamours. A library is seeking magical works for its shelves. You can help its keepers widen their knowledge by bringing in books that may benefit the collection. Bring magical works to the library, where each addition can broaden what its keepers know.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_78142-19fec3d93a2b5d798c6a/1-0000.mp3", duration = 18.964898, start = 0},
+    {file = "Audio/Transport/full_quest_78142-649e92444cdfec7a35f8/1-0000.mp3", duration = 18.442449, start = 0},
   },
 }
 P.transport["quest:78146"] = {
@@ -3274,11 +3274,11 @@ P.transport["quest:88"] = {
   },
 }
 P.transport["quest:8827"] = {
-  hash = "cc244f",
-  fullHash = "cc244f",
-  text = "Winter's Presents. In Ironforge, revelers gather for the Feast of Winter Veil. They direct travelers to Greatfather Winter beside the Smokywood Pastures stalls, where gifts wait beneath the holiday tree. Winter settles over Khaz Modan, and Ironforge fills with cheer for the Feast of Winter Veil. Revelers and holiday enthusiasts point passersby toward the decorated tree near the Smokywood Pastures vendors. Smokywood Pastures, a goblin enterprise, shares the season with Greatfather Winter. He greets visitors as goblin merchants remind gift recipients that festive treats and seasonal wares make gifts for friends and family.",
+  hash = "ecd65f",
+  fullHash = "ecd65f",
+  text = "Winter's Presents. In Ironforge, revelers gather for the Feast of Winter Veil. They direct travelers to Greatfather Winter beside the Smokywood Pastures stalls, where gifts wait beneath the holiday tree. Winter has settled over Khaz Modan, and Ironforge welcomes passing travelers with holiday cheer. Revelers and holiday enthusiasts point passersby toward the decorated tree near the Smokywood Pastures vendors. Smokywood Pastures, a goblin enterprise, shares the season with Greatfather Winter. He greets visitors as goblin merchants remind gift recipients that festive treats and seasonal wares make gifts for friends and family.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8827-8780e1cfbac39162ae4b/1-0000.mp3", duration = 42.6057143, start = 0},
+    {file = "Audio/Transport/full_quest_8827-0a488570982e241e1d52/1-0000.mp3", duration = 44.3559184, start = 0},
   },
 }
 P.transport["quest:8828"] = {
@@ -3334,7 +3334,7 @@ P.transport["quest:91294"] = {
   fullHash = "0b4e28",
   text = "Touring the Grounds. Breton asks you to walk Bandarion Keep after the murloc attacks come under control. Meeting Danitha Morr is your first step toward settling among the residents. Breton asks you to meet Bandarion Keep’s residents and look around the stronghold. Once you have finished, Danitha Morr can help you settle in. The keep is still small, but its people call it home. Danitha Morr introduces herself as the closest thing Bandarion Keep has to a commander. She welcomes those seeking fellowship with people still loyal to the Light. The keep needs help before it can be fully established.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_91294-17cd67f80409f5fdd9dd/1-0000.mp3", duration = 37.0416327, start = 0},
+    {file = "Audio/Transport/full_quest_91294-9a3f825f12bc30e921f2/1-0000.mp3", duration = 37.1722449, start = 0},
   },
 }
 P.transport["quest:91316"] = {
@@ -3354,11 +3354,11 @@ P.transport["quest:91317"] = {
   },
 }
 P.transport["quest:916"] = {
-  hash = "879825",
-  fullHash = "879825",
-  text = "Webwood Venom. In Shadowglen, Gilshalan Windwalker studies the giant webwood spiders of Shadowthread Cave. He asks young night elves for venom sacs to learn how Teldrassil's growth has affected the forest's wildlife. Gilshalan Windwalker has come to Shadowglen to study the webwood spiders in Shadowthread Cave. They are far larger and more aggressive than their cousins elsewhere. He suspects Teldrassil's immense magical energies are changing the local wildlife. So he asks for venom sacs to compare with those of ordinary spiders and learn what has changed. Webwood spiders live in and around Shadowthread Cave, where they threaten young night elves in the glen. Gathering their venom can help thin their numbers. It also gives Darnassian researchers evidence of Teldrassil's effect on the wild.",
+  hash = "e720bb",
+  fullHash = "e720bb",
+  text = "Webwood Venom. In Shadowglen, Gilshalan Windwalker studies the giant webwood spiders of Shadowthread Cave. He asks young night elves for venom sacs to learn how Teldrassil's growth has affected the forest's wildlife. The webwood spiders of Shadowthread Cave give Gilshalan Windwalker much to puzzle over. They are far larger and more aggressive than their cousins elsewhere. He suspects Teldrassil's immense magical energies are changing the local wildlife. So he asks for venom sacs to compare with those of ordinary spiders and learn what has changed. Webwood spiders live in and around Shadowthread Cave, where they threaten young night elves in the glen. Gathering their venom can help thin their numbers. It also gives Darnassian researchers evidence of Teldrassil's effect on the wild.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_916-8d70f7c666ffabe4ef7c/1-0000.mp3", duration = 58.8277551, start = 0},
+    {file = "Audio/Transport/full_quest_916-70ad7ed6c4ef948cb53b/1-0000.mp3", duration = 58.8277551, start = 0},
   },
 }
 P.transport["quest:917"] = {
@@ -3490,19 +3490,19 @@ P.transport["quest:91758"] = {
   },
 }
 P.transport["quest:91772"] = {
-  hash = "f0be77",
-  fullHash = "f0be77",
-  text = "Shhh! We're Hunting Kobolds. Kobolds are moving from Northshire Valley toward Elwynn Forest. You follow their trail with a tracking kit and report what you find to Marshal Dughan in Goldshire. Kobolds have spread beyond Northshire Valley and the abbey grounds. With a tracking kit, you follow their trail to learn where they gather. Your report will help Goldshire prepare for threats across Elwynn Forest.",
+  hash = "e36e6d",
+  fullHash = "e36e6d",
+  text = "Shhh! We're Hunting Kobolds. Kobolds are moving from Northshire Valley toward Elwynn Forest. You follow their trail with a tracking kit and report what you find to Marshal Dughan in Goldshire. Marshal McBride grows concerned as kobolds spread beyond the abbey grounds. With a tracking kit, you follow their trail to learn where they gather. Your report will help Goldshire prepare for threats across Elwynn Forest.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_91772-bf527ac0b1338661347c/1-0000.mp3", duration = 23.6930612, start = 0},
+    {file = "Audio/Transport/full_quest_91772-5c311330bf2d471257fb/1-0000.mp3", duration = 26.8016327, start = 0},
   },
 }
 P.transport["quest:91775"] = {
-  hash = "32fcae",
-  fullHash = "32fcae",
-  text = "Book Return. In Elwynn, Marshal Dughan sends you to Fargodeep Mine for Brother Paxton’s lost books. One volume, “Fun with Elementals,” could place dangerous instructions in kobold hands. Marshal Dughan sends you into Fargodeep Mine for books belonging to Brother Paxton of Northshire Abbey. Kobolds have overrun the mine, and Paxton fears they might read “Fun with Elementals.” Its simple instructions could teach them to summon an elemental in the tunnels. Fargodeep Mine once brought gold to the kingdom of Stormwind. Now kobolds overrun its lower levels, while Elwynn’s defenders are stretched thin. The damp, dangerous caverns threaten the books. You carry the recovered volumes in a protective book bag, keeping Paxton’s records safe and arcane lessons beyond the kobolds’ reach.",
+  hash = "2838fd",
+  fullHash = "2838fd",
+  text = "Book Return. In Elwynn, Marshal Dughan sends you to Fargodeep Mine for Brother Paxton’s lost books. One volume, “Fun with Elementals,” could place dangerous instructions in kobold hands. Brother Paxton of Northshire Abbey prizes his books, and some are lost in the mine. Kobolds have overrun the mine, and Paxton fears they might read “Fun with Elementals.” Its simple instructions could teach them to summon an elemental in the tunnels. Fargodeep Mine once brought gold to the kingdom of Stormwind. Now kobolds overrun its lower levels, while Elwynn’s defenders are stretched thin. The damp, dangerous caverns threaten the books. You carry the recovered volumes in a protective book bag, keeping Paxton’s records safe and arcane lessons beyond the kobolds’ reach.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_91775-87aec1b305b1a411d361/1-0000.mp3", duration = 51.5395918, start = 0},
+    {file = "Audio/Transport/full_quest_91775-36adc7ad5f47576cccfc/1-0000.mp3", duration = 50.7559184, start = 0},
   },
 }
 P.transport["quest:91777"] = {
@@ -3706,11 +3706,11 @@ P.transport["quest:92469"] = {
   },
 }
 P.transport["quest:92470"] = {
-  hash = "c49d67",
-  fullHash = "c49d67",
-  text = "Foul Matriarch. In the caves south of Thendal Village, Aetheen of the Gales tests new initiates against the ursera. They must thin the packs and slay their den mother, Urs'anah, to prove they can face greater perils across Zephras Isle. Around Thendal Village, Aetheen of the Gales watches newcomers find their footing. When an initiate shows early skill, Aetheen sends them into the southern caves for a dangerous rite of passage. There, they thin the local ursera packs and face the broodmother who threatens the village's edge. Local rangers know the ursera are fierce, but Urs'anah is the greatest threat to the haven. Deep in Thendal Cave, the formidable matriarch directs her scavengers and guards her lair. Her severed head proves an adventurer can face ferocious beasts and is ready to venture beyond the starting grove.",
+  hash = "472b8a",
+  fullHash = "472b8a",
+  text = "Foul Matriarch. In the caves south of Thendal Village, Aetheen of the Gales tests new initiates against the ursera. They must thin the packs and slay their den mother, Urs'anah, to prove they can face greater perils across Zephras Isle. Around Thendal Village, newcomers find their footing under the watchful eye of Aetheen of the Gales. When an initiate shows early skill, Aetheen sends them into the southern caves for a dangerous rite of passage. There, they thin the local ursera packs and face the broodmother who threatens the village's edge. Local rangers know the ursera are fierce, but Urs'anah is the greatest threat to the haven. Deep in Thendal Cave, the formidable matriarch directs her scavengers and guards her lair. Her severed head proves an adventurer can face ferocious beasts and is ready to venture beyond the starting grove.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92470-044ccb5cac54de73ccf7/1-0000.mp3", duration = 60.6040816, start = 0},
+    {file = "Audio/Transport/full_quest_92470-d0dc990c03245309efd8/1-0000.mp3", duration = 56.6334694, start = 0},
   },
 }
 P.transport["quest:92471"] = {
@@ -3738,11 +3738,11 @@ P.transport["quest:92473"] = {
   },
 }
 P.transport["quest:92474"] = {
-  hash = "eddb4e",
-  fullHash = "eddb4e",
-  text = "Falling With Style. At Thendal Village, Myriaal Mistwake sends young Skyborne from a watchtower to test their falling skill. They glide down to Rorian the Dayseeker below. High above Thendal Village on Zephras Isle, Myriaal Mistwake invites young Skyborne to test their heritage with a daring leap. She urges newcomers to step from the watchtower ledge and trust their gift for slowing a fall. The practice is playful, yet it prepares them to walk on air when danger comes beyond the grove. Myriaal delights in sudden descents that startle onlookers, while Rorian the Dayseeker favors caution. As novices glide down to land before him, he warns that careless use of their magic may leave travelers helpless in danger. Still, he accepts that controlled practice within the village has its place.",
+  hash = "d64ff0",
+  fullHash = "d64ff0",
+  text = "Falling With Style. At Thendal Village, Myriaal Mistwake sends young Skyborne from a watchtower to test their falling skill. They glide down to Rorian the Dayseeker below. On Zephras Isle, a Skyborne's heritage is meant to be tested, and Myriaal Mistwake has just the place. She urges newcomers to step from the watchtower ledge and trust their gift for slowing a fall. The practice is playful, yet it prepares them to walk on air when danger comes beyond the grove. Myriaal delights in sudden descents that startle onlookers, while Rorian the Dayseeker favors caution. As novices glide down to land before him, he warns that careless use of their magic may leave travelers helpless in danger. Still, he accepts that controlled practice within the village has its place.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92474-c0dde62cf0acf1c89a1f/1-0000.mp3", duration = 49.1363265, start = 0},
+    {file = "Audio/Transport/full_quest_92474-b26a0f86486ca61b0bad/1-0000.mp3", duration = 50.3118367, start = 0},
   },
 }
 P.transport["quest:92479"] = {
@@ -3970,11 +3970,11 @@ P.transport["quest:92679"] = {
   },
 }
 P.transport["quest:92682"] = {
-  hash = "b69fea",
-  fullHash = "b69fea",
-  text = "Make Yourself Useful. At Windfield Orchard, Ferauu's bandits are taking stormapples before their share is due. Some hungry outlaws have broken ranks to pick the trees early. Drive them off, and the orchard keeper will respect you. Windfield Orchard gives Ferauu's bandits a regular share of its fruit harvest. Ferauu leads the crew, but some outlaws cannot wait for his scheduled visit. They slip into the orchard early to pick stormapples for themselves. The orchard caretaker puts ambitious newcomers to work before Ferauu arrives. The keeper asks you to secure the ripe stormapples and drive off hungry bandits trespassing among the trees. They have gone behind Ferauu's back to take his share. The keeper says Ferauu would likely execute them for it.",
+  hash = "4edb39",
+  fullHash = "4edb39",
+  text = "Make Yourself Useful. At Windfield Orchard, Ferauu's bandits are taking stormapples before their share is due. Some hungry outlaws have broken ranks to pick the trees early. Drive them off, and the orchard keeper will respect you. The orchard buys its peace with a regular share of the harvest, paid to Ferauu's bandits. Ferauu leads the crew, but some outlaws cannot wait for his scheduled visit. They slip into the orchard early to pick stormapples for themselves. The orchard caretaker puts ambitious newcomers to work before Ferauu arrives. The keeper asks you to secure the ripe stormapples and drive off hungry bandits trespassing among the trees. They have gone behind Ferauu's back to take his share. The keeper says Ferauu would likely execute them for it.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92682-add02dc130df984653f1/1-0000.mp3", duration = 46.2889796, start = 0},
+    {file = "Audio/Transport/full_quest_92682-f191ba6c758078769631/1-0000.mp3", duration = 48.5616327, start = 0},
   },
 }
 P.transport["quest:92683"] = {
@@ -3994,19 +3994,19 @@ P.transport["quest:92684"] = {
   },
 }
 P.transport["quest:92685"] = {
-  hash = "87647b",
-  fullHash = "87647b",
-  text = "The Hills Have Eyes. Aamelia faces a bandit assault in the Gustberry Lowlands, and Ferauu’s raid draws near. She sends travelers to strike a camp in the northern hills before the bandits gather. Aamelia faces an approaching attack in the Gustberry Lowlands. Ferauu leads the outlaws threatening her farm. She asks you to strike their camp in the hills to the north. Thin the highwaymen’s ranks before they gather, and Aamelia hopes to weaken their attack and gain time before they arrive.",
+  hash = "af8c6a",
+  fullHash = "af8c6a",
+  text = "The Hills Have Eyes. Aamelia faces a bandit assault in the Gustberry Lowlands, and Ferauu’s raid draws near. She sends travelers to strike a camp in the northern hills before the bandits gather. Weeks of waiting have left Aamelia dreading the day the bandits finally come. Ferauu leads the outlaws threatening her farm. She asks you to strike their camp in the hills to the north. Thin the highwaymen’s ranks before they gather, and Aamelia hopes to weaken their attack and gain time before they arrive.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92685-9d0dd769df628ad31d40/1-0000.mp3", duration = 31.0073469, start = 0},
+    {file = "Audio/Transport/full_quest_92685-92675b74ce8790dd49b9/1-0000.mp3", duration = 33.8808163, start = 0},
   },
 }
 P.transport["quest:92693"] = {
-  hash = "5d4d38",
-  fullHash = "5d4d38",
-  text = "Standing Our Ground. Aamelia Windfield gives you one last chance to retreat to Valanaar before the bandits close in. You have helped the local defenders prepare, yet the coming fight still seems doomed. Aamelia Windfield gives you one last chance to return safely to Valanaar. You have helped the local defenders prepare for the bandits, but the fight ahead looks grim. Will you stand with them, or leave before the clash?",
+  hash = "0ac515",
+  fullHash = "0ac515",
+  text = "Standing Our Ground. Aamelia Windfield gives you one last chance to retreat to Valanaar before the bandits close in. You have helped the local defenders prepare, yet the coming fight still seems doomed. Aamelia Windfield stands with the defenders against a bandit leader. You have helped the local defenders prepare for the bandits, but the fight ahead looks grim. Will you stand with them, or leave before the clash?",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_92693-cb265b25f095f214de3e/1-0000.mp3", duration = 37.3289796, start = 0},
+    {file = "Audio/Transport/full_quest_92693-ba63d084df1ad3bc78fa/1-0000.mp3", duration = 28.2122449, start = 0},
   },
 }
 P.transport["quest:92698"] = {
@@ -4194,27 +4194,27 @@ P.transport["quest:93552"] = {
   },
 }
 P.transport["quest:93735"] = {
-  hash = "7df5a6",
-  fullHash = "7df5a6",
-  text = "The Broken Construct. In Valanaar, a damaged construct threatens one of the island’s last working relics. Riaani Nightwind has gone to the city’s western edge to examine it. The old machines carry a history reaching back to the spirits of the wind. Long ago, the spirits of the wind gave the island’s people magical instruments, devices, and animated constructs. Across generations, the Windshapers cared for these gifts. Then the spirits departed, and their patronage ended. Most creations fell into disrepair. Only a handful still work. One of Valanaar’s last working constructs has been damaged. Its loss would further diminish the island’s dwindling heritage. Artisan Riaani Nightwind was sent to the city’s western edge to examine the machine and try to repair it. These ancient devices are fragile, and she needs aid.",
+  hash = "be9bf5",
+  fullHash = "be9bf5",
+  text = "The Broken Construct. In Valanaar, a damaged construct threatens one of the island’s last working relics. Riaani Nightwind has gone to the city’s western edge to examine it. The old machines carry a history reaching back to the spirits of the wind. Long ago, the spirits of the wind gave the island’s people magical instruments, devices, and animated constructs. Across generations, the Windshapers cared for these gifts. Then the spirits departed, and their patronage ended. Most creations fell into disrepair. Only a handful still work. One of Valanaar’s last working constructs has been damaged. Its loss would further diminish the island’s dwindling heritage. Artisan Riaani Nightwind was sent to the city’s western edge to examine the machine and try to repair it. These ancient devices are fragile, and he needs aid.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_93735-0991b441dd460003fabe/1-0000.mp3", duration = 70.0865306, start = 0},
+    {file = "Audio/Transport/full_quest_93735-dbad8cb2648209016b3d/1-0000.mp3", duration = 63.477551, start = 0},
   },
 }
 P.transport["quest:93736"] = {
-  hash = "76432e",
-  fullHash = "76432e",
-  text = "Unwelcome Spirits. The Windshapers seek the spirits of the wind, gone from their reach. Now hollows appear in Shadowgale Forest, and the order gathers their essences to learn what drove the true spirits away. The Windshapers have lost communion with the spirits of the wind. They seek to learn why the spirits left and what might bring them back. Their departure has left a void in the local elemental atmosphere. After the wind spirits departed, strange sprites called hollows appeared in Shadowgale Forest to the north. The Windshapers had not known of them before the spirits vanished. The hollows seem tied to the spirits’ absence, and their essences may help reveal what they are.",
+  hash = "68c7b7",
+  fullHash = "68c7b7",
+  text = "Unwelcome Spirits. The Windshapers seek the spirits of the wind, gone from their reach. Now hollows appear in Shadowgale Forest, and the order gathers their essences to learn what drove the true spirits away. The wind spirits no longer answer when the Windshapers call, and the order is troubled. They seek to learn why the spirits left and what might bring them back. Their departure has left a void in the local elemental atmosphere. After the wind spirits departed, strange sprites called hollows appeared in Shadowgale Forest to the north. The Windshapers had not known of them before the spirits vanished. The hollows seem tied to the spirits’ absence, and their essences may help reveal what they are.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_93736-fefe8fdb07367b074049/1-0000.mp3", duration = 41.5085714, start = 0},
+    {file = "Audio/Transport/full_quest_93736-81dfdab477e1b8bf5e75/1-0000.mp3", duration = 44.5387755, start = 0},
   },
 }
 P.transport["quest:93737"] = {
-  hash = "1db9e5",
-  fullHash = "1db9e5",
-  text = "The Broken Construct. Ayessa has sent you to help Riaani Nightwind with a disabled construct. Hear his plans and learn what he needs done to set the machine right. Ayessa sends you to help Riaani Nightwind with a damaged construct. He is deep among its inner parts, searching for the cause of the trouble. Surprised by your arrival, Riaani doubts an untrained traveler can manage delicate mechanical work. Once he climbs out, he agrees to explain what needs doing. A construct depends on precise assembly and careful calibration. When it breaks down, its engineer faces serious work. Riaani Nightwind is shoulder-deep in mechanical parts and needs another pair of hands to gather materials or test the machine in the field. Listen to his briefing to learn how you can help bring the inert construct back to working order.",
+  hash = "f6a15d",
+  fullHash = "f6a15d",
+  text = "The Broken Construct. Ayessa has sent you to help Riaani Nightwind with a disabled construct. Hear his plans and learn what he needs done to set the machine right. Riaani Nightwind is a tinkerer, and the construct before him has stopped working. He is deep among its inner parts, searching for the cause of the trouble. Surprised by your arrival, Riaani doubts an untrained traveler can manage delicate mechanical work. Once he climbs out, he agrees to explain what needs doing. A construct depends on precise assembly and careful calibration. When it breaks down, its engineer faces serious work. Riaani Nightwind is shoulder-deep in mechanical parts and needs another pair of hands to gather materials or test the machine in the field. Listen to his briefing to learn how you can help bring the inert construct back to working order.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_93737-f22f7b5d2ad13659944c/1-0000.mp3", duration = 49.3714286, start = 0},
+    {file = "Audio/Transport/full_quest_93737-88dcbfa5eb708f8f4235/1-0000.mp3", duration = 51.5657143, start = 0},
   },
 }
 P.transport["quest:93738"] = {
@@ -4234,11 +4234,11 @@ P.transport["quest:93739"] = {
   },
 }
 P.transport["quest:93740"] = {
-  hash = "76a86a",
-  fullHash = "76a86a",
-  text = "Blood for Blood. Several Windshaper novices lie dead in the Highlands, and the Windshapers suspect the Al'Aketh. Ayessa sends you north to the Gustberry Lowlands to answer the killings and bring back the fallen cultists' windstone prayer charms. Several Windshaper novices have been found slain in the Highlands. Proof is scarce, yet the Windshapers suspect the Al'Aketh cultists. Their zealotry makes them the chief suspects. The Windshapers' creed demands an eye for an eye, so they will not let the killings go unanswered. Ayessa calls for you to strike at any Al'Aketh you find north in the Gustberry Lowlands. She asks you to bring back the windstone prayer charms carried by the fallen cultists, as proof of their deaths. The Windshapers see this strike as an answer to the cultists' long fanaticism.",
+  hash = "24ce51",
+  fullHash = "24ce51",
+  text = "Blood for Blood. Several Windshaper novices lie dead in the Highlands, and the Windshapers suspect the Al'Aketh. Ayessa sends you north to the Gustberry Lowlands to answer the killings and bring back the fallen cultists' windstone prayer charms. The killers of the Windshaper novices left nothing behind to name them. Proof is scarce, yet the Windshapers suspect the Al'Aketh cultists. Their zealotry makes them the chief suspects. The Windshapers' creed demands an eye for an eye, so they will not let the killings go unanswered. Ayessa calls for you to strike at any Al'Aketh you find north in the Gustberry Lowlands. She asks you to bring back the windstone prayer charms carried by the fallen cultists, as proof of their deaths. The Windshapers see this strike as an answer to the cultists' long fanaticism.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_93740-59965a93718d268d30bd/1-0000.mp3", duration = 51.6702041, start = 0},
+    {file = "Audio/Transport/full_quest_93740-06e346f2aff7180328d8/1-0000.mp3", duration = 54.6742857, start = 0},
   },
 }
 P.transport["quest:93746"] = {
@@ -4290,11 +4290,11 @@ P.transport["quest:93927"] = {
   },
 }
 P.transport["quest:93948"] = {
-  hash = "d4b1ff",
-  fullHash = "d4b1ff",
-  text = "Deliver the Signet. A traveler carries the recovered Shadowsong Family Signet to High Elder Talaanis Shadowsong in Valanaar. Its return confirms his nephew's death on Zephras Isle, and Talaanis points the traveler toward the local peacekeepers. A traveler carries the Shadowsong Family Signet to Valanaar, recovered from an isolated tower. The grim token is meant for Talaanis Shadowsong, the High Elder of Zephras Isle. His people love him, though hardship weighs on the settlement. The ring confirms his nephew has perished, and Talaanis receives the heirloom with condolences. In Valanaar, High Elder Talaanis thanks the traveler for returning the signet, though grief shadows him. He recognizes the traveler's skill and points them to Captain Valennia Stormfist, who leads the Valanaar peacekeepers. The settlement faces strained circumstances and mounting pressures. Its protectors welcome capable hands.",
+  hash = "d95eff",
+  fullHash = "d95eff",
+  text = "Deliver the Signet. A traveler carries the recovered Shadowsong Family Signet to High Elder Talaanis Shadowsong in Valanaar. Its return confirms his nephew's death on Zephras Isle, and Talaanis points the traveler toward the local peacekeepers. Found in an isolated tower, the Shadowsong signet is a heavy thing to carry to Valanaar. The grim token is meant for Talaanis Shadowsong, the High Elder of Zephras Isle. His people love him, though hardship weighs on the settlement. The ring confirms his nephew has perished, and Talaanis receives the heirloom with condolences. In Valanaar, High Elder Talaanis thanks the traveler for returning the signet, though grief shadows him. He recognizes the traveler's skill and points them to Captain Valennia Stormfist, who leads the Valanaar peacekeepers. The settlement faces strained circumstances and mounting pressures. Its protectors welcome capable hands.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_93948-d5f80f28a8ab80dd8138/1-0000.mp3", duration = 66.4555102, start = 0},
+    {file = "Audio/Transport/full_quest_93948-8f6dfed678776cd1a0b4/1-0000.mp3", duration = 60.16, start = 0},
   },
 }
 P.transport["quest:93949"] = {
@@ -4410,11 +4410,11 @@ P.transport["quest:94375"] = {
   },
 }
 P.transport["quest:94411"] = {
-  hash = "3b04eb",
-  fullHash = "3b04eb",
-  text = "Meddlesome Mages. In the Shen'dar Highlands, High Order apprentices gather at sacred stones and meddle with magic. Their spells threaten the fragile forces that hold the island together. North of the village, High Order apprentices gather around ancient standing stones. Repeated warnings have not turned them from the sacred sites. They press on with their arcane studies, while local leaders hesitate to shed the blood of their shen'dorei kin. So they call for outside help to drive the apprentices away before lasting harm is done. Delicate mystical forces bind the island's land together and keep it safe. The defenders fear the High Order gives little thought to the danger in its spellcraft. One careless spell could break those bindings. Then ruin would come to everyone who lives there.",
+  hash = "2460cb",
+  fullHash = "2460cb",
+  text = "Meddlesome Mages. In the Shen'dar Highlands, High Order apprentices gather at sacred stones and meddle with magic. Their spells threaten the fragile forces that hold the island together. North of the village, the ancient standing stones are no place for the High Order's apprentices. Repeated warnings have not turned them from the sacred sites. They press on with their arcane studies, while local leaders hesitate to shed the blood of their shen'dorei kin. So they call for outside help to drive the apprentices away before lasting harm is done. Delicate mystical forces bind the island's land together and keep it safe. The defenders fear the High Order gives little thought to the danger in its spellcraft. One careless spell could break those bindings. Then ruin would come to everyone who lives there.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_94411-6dbc962c09084c731ef4/1-0000.mp3", duration = 57.3387755, start = 0},
+    {file = "Audio/Transport/full_quest_94411-6272310daad0eefa4805/1-0000.mp3", duration = 59.8987755, start = 0},
   },
 }
 P.transport["quest:94413"] = {
@@ -4462,7 +4462,7 @@ P.transport["quest:94436"] = {
   fullHash = "f924f3",
   text = "A Lesson in Divinity. In A Lesson in Divinity, Danitha Morr asks you to show what a priest can do with the Symbol of Life. Deathguard Billmuth at Bandarion Keep has come seeking aid for a friend. Billmuth says the priests turned him away, and his friend may have no one else to turn to. He is not proud to ask you, but he needs aid for the Forsaken. The Symbol of Life is meant to show your ability to channel the Light. Handling it may cause discomfort. Its power can still be your ally and guide, even to the Forsaken, whose creation is tied to a force opposed to the Light.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_94436-4afd06154254fdad920e/1-0000.mp3", duration = 42.6318367, start = 0},
+    {file = "Audio/Transport/full_quest_94436-183a48bc6b5615a98eb0/1-0000.mp3", duration = 37.9297959, start = 0},
   },
 }
 P.transport["quest:94438"] = {
@@ -4478,7 +4478,7 @@ P.transport["quest:94440"] = {
   fullHash = "116238",
   text = "A Lesson in Divinity. Deathguard Billmuth needs you to recover Scarlet Crusade attack plans from Venomweb Vale. The Deathguard expects an assault and hopes the plans will help prepare an ambush. Scarlet Crusaders carry deployment orders in their satchels, and the Deathguard expects an attack. Bring a copy of the plans to Deathguard Billmuth at Bandarion Keep. Then the Deathguard can prepare an ambush.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_94440-1c4e2431e54945f076fa/1-0000.mp3", duration = 26.8016327, start = 0},
+    {file = "Audio/Transport/full_quest_94440-47faeccb9a6cbb810d92/1-0000.mp3", duration = 26.3314286, start = 0},
   },
 }
 P.transport["quest:94441"] = {
@@ -4486,7 +4486,7 @@ P.transport["quest:94441"] = {
   fullHash = "245369",
   text = "A Lesson in Divinity. A fellow Forsaken asks you to thank Danitha Morr for the paladins’ service at Bandarion Keep. Your work has earned the Deathguard’s gratitude and brings a gift of redemption. A fellow Forsaken asks you to carry their thanks to Danitha Morr at Bandarion Keep. The rest of the Deathguard will hear of the service you and the other paladins performed. They are proud to count you among the Forsaken and trust the Dark Lady watches over you.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_94441-8b108347cc4c819efda9/1-0000.mp3", duration = 31.5036735, start = 0},
+    {file = "Audio/Transport/full_quest_94441-c34ce311c8ecad3c7b71/1-0000.mp3", duration = 28.9959184, start = 0},
   },
 }
 P.transport["quest:94449"] = {
@@ -4642,11 +4642,11 @@ P.transport["quest:95212"] = {
   },
 }
 P.transport["quest:95213"] = {
-  hash = "c49a3e",
-  fullHash = "c49a3e",
-  text = "Stolen Blasting Powder. Near Gol'Bolar Quarry, an empty keg of hazardous blasting powder has turned up among troggs. Its return to Quarrymaster Thesten reveals a breach in the quarry's security and explosive stores. At Gol'Bolar Quarry, a warning stamped on an empty keg shows that hazardous blasting powder has slipped out of authorized hands. The explosives are reserved for controlled quarrying, with the quarrymaster's direct approval. The keg was found among hostile troggs, and that points to a threat beyond ordinary trouble for the miners.",
+  hash = "596f7d",
+  fullHash = "596f7d",
+  text = "Stolen Blasting Powder. Near Gol'Bolar Quarry, an empty keg of hazardous blasting powder has turned up among troggs. Its return to Quarrymaster Thesten reveals a breach in the quarry's security and explosive stores. A warning is stamped on the empty keg, and its powder was never meant to leave authorized hands. The explosives are reserved for controlled quarrying, with the quarrymaster's direct approval. The keg was found among hostile troggs, and that points to a threat beyond ordinary trouble for the miners.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_95213-47bb26aeb2f860a1478b/1-0000.mp3", duration = 34.9518367, start = 0},
+    {file = "Audio/Transport/full_quest_95213-4252ac8afc596bba90a2/1-0000.mp3", duration = 32.5746939, start = 0},
   },
 }
 P.transport["quest:95214"] = {
@@ -4674,11 +4674,11 @@ P.transport["quest:95314"] = {
   },
 }
 P.transport["quest:95328"] = {
-  hash = "261939",
-  fullHash = "261939",
-  text = "Whispering Horror Residue. Beneath the Whispering Forest, Whispering Horror Residue is carried to Undercity for study. Father Lankester awaits it in the War Quarter. Beneath the Whispering Forest, you recover a strange beast’s twitching remains. The unsettling material is carried to Undercity, where researchers may study it. In Undercity’s War Quarter, Father Lankester receives the remains. He says the Whispering Forest has long been touched by the void. Its physical traces may help him study the mysteries of shadow.",
+  hash = "ed8239",
+  fullHash = "ed8239",
+  text = "Whispering Horror Residue. Beneath the Whispering Forest, Whispering Horror Residue is carried to Undercity for study. Father Lankester awaits it in the War Quarter. The twitching remains of a strange beast are what you recover. The unsettling material is carried to Undercity, where researchers may study it. In Undercity’s War Quarter, Father Lankester receives the remains. He says the Whispering Forest has long been touched by the void. Its physical traces may help him study the mysteries of shadow.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_95328-1fc0fa3a015d6bf85a67/1-0000.mp3", duration = 37.6163265, start = 0},
+    {file = "Audio/Transport/full_quest_95328-310e4eb1a3ee2a1fe3b8/1-0000.mp3", duration = 33.1493878, start = 0},
   },
 }
 P.transport["quest:95507"] = {
@@ -4698,11 +4698,11 @@ P.transport["quest:95508"] = {
   },
 }
 P.transport["quest:95646"] = {
-  hash = "4d5ff2",
-  fullHash = "4d5ff2",
-  text = "Horrors in the Highland. Rethiel the Greenwarden senses corruption flowing through a mountain gully into the Wetlands' freshwater. He sends you to the highland excavation sites for a Highland Horror's root core, then warns that digging stirs an ancient energy and endangers the whole region. Rethiel the Greenwarden senses the land changing deep in the Wetlands. Through a mountain gully, foul taint reaches the highlands and infects their freshwater creatures. Lowland life has been shaped by brackish water, but these creatures have never known the sea's protective salt. Rethiel fears they cannot withstand the spreading evil. He asks you to climb to the excavation sites, slay a Highland Horror, and bring back its root core.",
+  hash = "8ec530",
+  fullHash = "8ec530",
+  text = "Horrors in the Highland. Rethiel the Greenwarden senses corruption flowing through a mountain gully into the Wetlands' freshwater. He sends you to the highland excavation sites for a Highland Horror's root core, then warns that digging stirs an ancient energy and endangers the whole region. The highlands of the Wetlands are changing, and their ancient protector Rethiel feels it. Through a mountain gully, foul taint reaches the highlands and infects their freshwater creatures. Lowland life has been shaped by brackish water, but these creatures have never known the sea's protective salt. Rethiel fears they cannot withstand the spreading evil. He asks you to climb to the excavation sites, slay a Highland Horror, and bring back its root core.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_95646-2635a0e66e113e3d2038/1-0000.mp3", duration = 50.2334694, start = 0},
+    {file = "Audio/Transport/full_quest_95646-9291f5e5a04c3b1ac7b0/1-0000.mp3", duration = 51.8791837, start = 0},
   },
 }
 P.transport["quest:95647"] = {
@@ -4746,11 +4746,11 @@ P.transport["quest:95803"] = {
   },
 }
 P.transport["quest:95805"] = {
-  hash = "5e430e",
-  fullHash = "5e430e",
-  text = "Grace of An'she and Mu'sha. On Red Cloud Mesa, An'she and Mu'sha receive honor as the Earthmother's eyes. You carry smoldering incense to a shrine in the southeastern hills, where its smoke rises toward the sun and moon that bring warmth, life, and direction to the plains. Tauren honor An'she and Mu'sha as the sun and moon, the Earthmother's twin eyes. Elemental spirits dwell in Azeroth's stones, winds, and waters, while the celestial twins watch from the heights of heaven. As they cross the sky, they mark day and night and bring warmth, guidance, and hope to living creatures. For tauren, honoring them is a spiritual duty. Balance calls for reverence toward the land beneath your feet and the light above. Carry smoldering incense into the southeastern hills overlooking Red Cloud Mesa, just south of the prickly quilboar grounds. Make the journey with speed and care. Keep the embers dry and reach the shrine before they burn to cold ash. At the elevated shrine, cast them into the sacred fire. Their fragrant smoke carries your respect skyward, toward the sun and moon.",
+  hash = "2cc496",
+  fullHash = "2cc496",
+  text = "Grace of An'she and Mu'sha. On Red Cloud Mesa, An'she and Mu'sha receive honor as the Earthmother's eyes. You carry smoldering incense to a shrine in the southeastern hills, where its smoke rises toward the sun and moon that bring warmth, life, and direction to the plains. Tauren place the sun and moon apart from all the other spirits of the world. Elemental spirits dwell in Azeroth's stones, winds, and waters, while the celestial twins watch from the heights of heaven. As they cross the sky, they mark day and night and bring warmth, guidance, and hope to living creatures. For tauren, honoring them is a spiritual duty. Balance calls for reverence toward the land beneath your feet and the light above. Carry smoldering incense into the southeastern hills overlooking Red Cloud Mesa, just south of the prickly quilboar grounds. Make the journey with speed and care. Keep the embers dry and reach the shrine before they burn to cold ash. At the elevated shrine, cast them into the sacred fire. Their fragrant smoke carries your respect skyward, toward the sun and moon.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_95805-043959c73da528be95db/1-0000.mp3", duration = 79.7779592, start = 0},
+    {file = "Audio/Transport/full_quest_95805-90ab48399ac37ebf1318/1-0000.mp3", duration = 79.6995918, start = 0},
   },
 }
 P.transport["quest:95998"] = {
@@ -5010,11 +5010,11 @@ P.transport["quest:96658"] = {
   },
 }
 P.transport["quest:96659"] = {
-  hash = "b5bc5c",
-  fullHash = "b5bc5c",
-  text = "The Adventurer. From Red Cloud Mesa, Chief Hawkwind sends young travelers with supplies for Kaga Wildhoof near Bloodhoof Village. She aided him long ago, and he means to repay her kindness. Chief Hawkwind asks you to carry provisions to Kaga Wildhoof near Bloodhoof Village. Long ago, she helped him when he was in need, and he remembers her kindness. Now she has made camp outside the village. So Hawkwind entrusts young travelers leaving the mesa with supplies for his old benefactor. The trail runs from Red Cloud Mesa toward Bloodhoof Village, across the plains of Mulgore. With Hawkwind's bundle, you travel beyond Camp Narache, where young tauren have trained. The path leads into the wider lands of the United Tauren Tribes.",
+  hash = "05f3fe",
+  fullHash = "05f3fe",
+  text = "The Adventurer. From Red Cloud Mesa, Chief Hawkwind sends young travelers with supplies for Kaga Wildhoof near Bloodhoof Village. She aided him long ago, and he means to repay her kindness. Kaga Wildhoof is a name Chief Hawkwind has never forgotten. Long ago, she helped him when he was in need, and he remembers her kindness. Now she has made camp outside the village. So Hawkwind entrusts young travelers leaving the mesa with supplies for his old benefactor. The trail runs from Red Cloud Mesa toward Bloodhoof Village, across the plains of Mulgore. With Hawkwind's bundle, you travel beyond Camp Narache, where young tauren have trained. The path leads into the wider lands of the United Tauren Tribes.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_96659-8ad7e656e7e522106f11/1-0000.mp3", duration = 50.0244898, start = 0},
+    {file = "Audio/Transport/full_quest_96659-49f4b9dd46d938af12b6/1-0000.mp3", duration = 48.9273469, start = 0},
   },
 }
 P.transport["quest:96661"] = {
@@ -5098,11 +5098,11 @@ P.transport["quest:97223"] = {
   },
 }
 P.transport["quest:97225"] = {
-  hash = "bf895e",
-  fullHash = "bf895e",
-  text = "Forgotten Loa Idols. The Darkspear seek the Forgotten Loa Idols so their sacred rites can continue. The relics preserve the tribe’s bond with its patron spirits. The Darkspear honor the loa through sacred rites. These primal animal spirits and wild gods belong to the trolls’ ancestral heritage. The lost idols are needed for ceremonies in their honor. Without them, spiritual leaders cannot perform the rites that keep the tribe in harmony with its divine guardians. The Darkspear approach the loa with respect and humble reverence. Other hostile troll factions across Azeroth practice blood sacrifice or try to command spirits by force. Losing their patrons’ favor would be a grave catastrophe for the Darkspear. So restoring the idols is vital to preserving the tribe.",
+  hash = "4a6319",
+  fullHash = "4a6319",
+  text = "Forgotten Loa Idols. The Darkspear seek the Forgotten Loa Idols so their sacred rites can continue. The relics preserve the tribe’s bond with its patron spirits. To the Darkspear trolls, the loa are divine guardians, worthy of deep reverence. These primal animal spirits and wild gods belong to the trolls’ ancestral heritage. The lost idols are needed for ceremonies in their honor. Without them, spiritual leaders cannot perform the rites that keep the tribe in harmony with its divine guardians. The Darkspear approach the loa with respect and humble reverence. Other hostile troll factions across Azeroth practice blood sacrifice or try to command spirits by force. Losing their patrons’ favor would be a grave catastrophe for the Darkspear. So restoring the idols is vital to preserving the tribe.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_97225-fc8ba50d039973a2b3aa/1-0000.mp3", duration = 53.4726531, start = 0},
+    {file = "Audio/Transport/full_quest_97225-e41d246ec94858bbb1a1/1-0000.mp3", duration = 56.2677551, start = 0},
   },
 }
 P.transport["quest:97236"] = {
@@ -5122,19 +5122,19 @@ P.transport["quest:97243"] = {
   },
 }
 P.transport["quest:97244"] = {
-  hash = "0425ab",
-  fullHash = "0425ab",
-  text = "Call of Fire. The Windshapers send you after a traitor who chose power over his order. Skypriest Faladiel has fled to the Gustberry Lowlands, and they need his heart for a ritual. The Windshapers send you after Skypriest Faladiel, once one of their own. He left the order to join the Al'Aketh and traded his calling as a flame-caller for power. He betrayed his former brothers and sisters, and their blood stains his hands. Now the Windshapers send you to carry out their judgment. Faladiel hides at a farm in the Gustberry Lowlands, northeast past Valanaar and just south of the Shrine of Akir. The Windshapers seek more than vengeance. They need his heart for an upcoming ritual. They believe a betrayer's heart will lend their sacred flames unmatched intensity.",
+  hash = "9de8b2",
+  fullHash = "9de8b2",
+  text = "Call of Fire. The Windshapers send you after a traitor who chose power over his order. Skypriest Faladiel has fled to the Gustberry Lowlands, and they need his heart for a ritual. Skypriest Faladiel once stood among the Windshapers, devoted to the flame. He left the order to join the Al'Aketh and traded his calling as a flame-caller for power. He betrayed his former brothers and sisters, and their blood stains his hands. Now the Windshapers send you to carry out their judgment. Faladiel hides at a farm in the Gustberry Lowlands, northeast past Valanaar and just south of the Shrine of Akir. The Windshapers seek more than vengeance. They need his heart for an upcoming ritual. They believe a betrayer's heart will lend their sacred flames unmatched intensity.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_97244-b64db1354cbd6afd3253/1-0000.mp3", duration = 50.8081633, start = 0},
+    {file = "Audio/Transport/full_quest_97244-f28b858a14988d8c20c1/1-0000.mp3", duration = 52.48, start = 0},
   },
 }
 P.transport["quest:97245"] = {
-  hash = "b67e20",
-  fullHash = "b67e20",
-  text = "Call of Fire. In the Shen'dar Highlands, Olariaan Swiftburn sends you to face Kuramaa, an ancient forest sprite. Flame can pierce its defenses, and its wooden mask is needed in the Gustberry Lowlands to kindle an eternal flame and commune with fire spirits. People in the Shen'dar Highlands speak of Kuramaa, an ancient forest sprite that dwells in a twisted tree stump. The stump stands atop a hill near the regional Anchor Pylon. Strike the bark with a bare fist, and Kuramaa comes forth to meet you in combat. Kuramaa's natural wards turn aside most arcane and divine magic. Only searing flame pierces its ancient bark and brings it low. Defeat the sprite, and its wooden mask is yours, an artifact of great power. Yet Kuramaa is eternal. When called again, it reforms.",
+  hash = "cccc6d",
+  fullHash = "cccc6d",
+  text = "Call of Fire. In the Shen'dar Highlands, Olariaan Swiftburn sends you to face Kuramaa, an ancient forest sprite. Flame can pierce its defenses, and its wooden mask is needed in the Gustberry Lowlands to kindle an eternal flame and commune with fire spirits. Highlands folk say Kuramaa dwells inside a twisted tree stump. The stump stands atop a hill near the regional Anchor Pylon. Strike the bark with a bare fist, and Kuramaa comes forth to meet you in combat. Kuramaa's natural wards turn aside most arcane and divine magic. Only searing flame pierces its ancient bark and brings it low. Defeat the sprite, and its wooden mask is yours, an artifact of great power. Yet Kuramaa is eternal. When called again, it reforms.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_97245-6aa8f8a28ca94342e81f/1-0000.mp3", duration = 61.9363265, start = 0},
+    {file = "Audio/Transport/full_quest_97245-ec282433a3f09f1d1e95/1-0000.mp3", duration = 60.917551, start = 0},
   },
 }
 P.transport["quest:97257"] = {
@@ -5154,11 +5154,11 @@ P.transport["quest:97263"] = {
   },
 }
 P.transport["quest:97277"] = {
-  hash = "c860b4",
-  fullHash = "c860b4",
-  text = "Grund and Gozwin. At their camp in the northwestern hills, Grund and Gozwin face a snow leopard’s attack. Grund drives it off with his shotgun, but Gozwin loses his Mechanic's Log in the scramble. You camp with Grund and Gozwin in the snowy hills for the evening. As Grund turns to prepare a boar over the fire, a snow leopard springs from the brush and seizes Gozwin in its jaws. Grund snatches up his shotgun and fires over the beast’s head. Startled, the leopard lets Gozwin go and flees into the cold crags. Gozwin escapes with deep scratches, but the attack scatters the camp. In the scramble, he loses his prized Mechanic's Log, which holds schematics for his mecha-walker. The battered gnome fears someone may find his engineering secrets. He cannot rest until you search the hills northwest of camp for the log and the prowling leopard.",
+  hash = "9eb510",
+  fullHash = "9eb510",
+  text = "Grund and Gozwin. At their camp in the northwestern hills, Grund and Gozwin face a snow leopard’s attack. Grund drives it off with his shotgun, but Gozwin loses his Mechanic's Log in the scramble. Grund and Gozwin camp in the snowy hills for the evening. As Grund turns to prepare a boar over the fire, a snow leopard springs from the brush and seizes Gozwin in its jaws. Grund snatches up his shotgun and fires over the beast’s head. Startled, the leopard lets Gozwin go and flees into the cold crags. Gozwin escapes with deep scratches, but the attack scatters the camp. In the scramble, he loses his prized Mechanic's Log, which holds schematics for his mecha-walker. The battered gnome fears someone may find his engineering secrets. He cannot rest until you head northwest into the hills to recover the log and slay the prowling leopard.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_97277-d37c021d2ff71eae3287/1-0000.mp3", duration = 52.8457143, start = 0},
+    {file = "Audio/Transport/full_quest_97277-4be1f86e402ff0e92bf3/1-0000.mp3", duration = 54.1518367, start = 0},
   },
 }
 P.transport["quest:97279"] = {
@@ -5202,11 +5202,11 @@ P.transport["quest:97901"] = {
   },
 }
 P.transport["quest:97903"] = {
-  hash = "728f95",
-  fullHash = "728f95",
-  text = "Camping 101: First Aid. At Rawrk's camp in Razor Hill, capable travelers learn to make a First Aid Kit for the wilderness. The lesson covers where to camp and why a fire matters. Rawrk in Razor Hill teaches capable travelers to make a First Aid Kit. With one, you can tend wounds far from an apothecary or infirmary, where help may be hard to find. Rawrk warns you against pitching a tent in the middle of Razor Hill or another settlement. Find an open place in the wild instead. A camp also needs a fire to see you through the night. Learn basic firemaking from a cooking instructor before you set out.",
+  hash = "6cd901",
+  fullHash = "6cd901",
+  text = "Camping 101: First Aid. At Rawrk's camp in Razor Hill, capable travelers learn to make a First Aid Kit for the wilderness. The lesson covers where to camp and why a fire matters. Rawrk would not send a traveler into the wild without a First Aid Kit. With one, you can tend wounds far from an apothecary or infirmary, where help may be hard to find. Rawrk warns you against pitching a tent in the middle of Razor Hill or another settlement. Find an open place in the wild instead. A camp also needs a fire to see you through the night. Learn basic firemaking from a cooking instructor before you set out.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_97903-8ec89ac3fecc04036e17/1-0000.mp3", duration = 38.2693878, start = 0},
+    {file = "Audio/Transport/full_quest_97903-be16e9cc52c861451e7b/1-0000.mp3", duration = 40.0457143, start = 0},
   },
 }
 P.transport["quest:97904"] = {
@@ -5802,19 +5802,19 @@ P.transport["quest:99050"] = {
   },
 }
 P.transport["quest:99053"] = {
-  hash = "5227e9",
-  fullHash = "5227e9",
-  text = "Escaping Ban'ethil. Beneath Teldrassil, Sentinel Lynessa Duskblossom is trapped in Ban'ethil Barrow Den. Gnarlpine furbolg seized her while she carried a message to the slumbering druids. She needs to reach the surface so Dolanaar can hear she is safe. Sentinel Lynessa Duskblossom entered Ban'ethil Barrow Den on the Oracle Tree's orders. She carried a message to the druids resting there. But aggressive Gnarlpine furbolg had overrun the tunnels and ambushed her before she could retreat. They took her prisoner, and Lynessa feared the tribe would kill her. Now you can fight your way with her back to the surface. For the kaldorei Sentinels, the gloom of a barrow den is hard to endure. It leaves them far from Elune's starlight and Teldrassil's open air. After her rescue, Lynessa makes her way back toward civilization, while word of her survival reaches Dolanaar. Sentinel Kyra Starsong, Lynessa's friend, receives the news with relief. Those who help Lynessa defend the kaldorei people earn Kyra's thanks.",
+  hash = "fc5467",
+  fullHash = "fc5467",
+  text = "Escaping Ban'ethil. Beneath Teldrassil, Sentinel Lynessa Duskblossom is trapped in Ban'ethil Barrow Den. Gnarlpine furbolg seized her while she carried a message to the slumbering druids. She needs to reach the surface so Dolanaar can hear she is safe. On the Oracle Tree's command, Lynessa descended into the den. She carried a message to the druids resting there. But aggressive Gnarlpine furbolg had overrun the tunnels and ambushed her before she could retreat. They took her prisoner, and Lynessa feared the tribe would kill her. Now you can fight your way with her back to the surface. For the kaldorei Sentinels, the gloom of a barrow den is hard to endure. It leaves them far from Elune's starlight and Teldrassil's open air. After her rescue, Lynessa makes her way back toward civilization, while word of her survival reaches Dolanaar. Sentinel Kyra Starsong, Lynessa's friend, receives the news with relief. Those who help Lynessa defend the kaldorei people earn Kyra's thanks.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_99053-ebf59aba6343b2bfff4e/1-0000.mp3", duration = 71.5755102, start = 0},
+    {file = "Audio/Transport/full_quest_99053-b4173e1169a6ca596bc5/1-0000.mp3", duration = 66.7689796, start = 0},
   },
 }
 P.transport["quest:99073"] = {
-  hash = "889824",
-  fullHash = "889824",
-  text = "Easing Suffering. Near the Oracle Tree, Sentinel Eralya Leafshadow lies stricken by a spreading rot. You carry Lashwater Salve to ease her pain and calm her failing breath. Sentinel Eralya Leafshadow lies on the road to the Oracle Tree, stricken by a rot spreading fast. To ease her agony, you bring her freshly made Lashwater Salve before the affliction takes firmer hold.",
+  hash = "3d6d78",
+  fullHash = "3d6d78",
+  text = "Easing Suffering. Near the Oracle Tree, Sentinel Eralya Leafshadow lies stricken by a spreading rot. You carry Lashwater Salve to ease her pain and calm her failing breath. Eralya's body festers with a fast rot that grows worse with each passing moment. To ease her agony, you bring her freshly made Lashwater Salve before the affliction takes firmer hold.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_99073-2955a479175f29a981f8/1-0000.mp3", duration = 26.5665306, start = 0},
+    {file = "Audio/Transport/full_quest_99073-20f73b5439f4d14c77bc/1-0000.mp3", duration = 27.6114286, start = 0},
   },
 }
 P.transport["quest:99079"] = {
@@ -5942,7 +5942,7 @@ P.transport["quest:99144"] = {
   fullHash = "90af6d",
   text = "Seeking Refuge. At Crusader's Outpost, Bareth Dawnstone waits far from the meeting in Brill he was sent to reach. His safe return matters to the young order at Bandarion Keep, where followers of the Holy Light face prejudice from local zealots. Bareth Dawnstone left Bandarion Keep to speak with Shari Stilwell in Brill. Zealous warriors seized him at Crusader's Outpost before he could reach her. They despise him for being undead, yet Bareth remains devoted to the Light. He seeks a way out of their hands and a chance to deliver his message. At Crusader's Outpost, zealots wield the Holy Light with rigid conviction and vengeance. They see Bareth's existence as an offense. He meditates on the Light as a source of protection and inner purity. His captors' cruelty grieves him, for it twists the sacred teachings he cherishes. In Brill, Shari Stilwell learns that Bareth has escaped and is safe. Their monastic order is still taking root on the bluffs northwest of Solliden Farmstead. Losing a promising practitioner like Bareth would have hurt the young fellowship. Its doors are open to travelers seeking sincere guidance in the Light.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_99144-ecd448551e1a83740bc5/1-0000.mp3", duration = 82.3902041, start = 0},
+    {file = "Audio/Transport/full_quest_99144-c19947615c28a86c683a/1-0000.mp3", duration = 72.4636735, start = 0},
   },
 }
 P.transport["quest:99152"] = {
@@ -5950,7 +5950,7 @@ P.transport["quest:99152"] = {
   fullHash = "445d76",
   text = "As Above, So Below. At Bandarion Keep, Hilda the Breaker sends you to investigate the hidden Scourge beneath Shadowvale. Bones still humming with reanimation magic may reveal how the undead gathered beneath the town unseen. Hilda the Breaker prepares defenders at Bandarion Keep for the dangers around them. To the southwest, Shadowvale faces regular unrest from the Tarnished, a hostile faction. Yet beneath the town, the Scourge gathers strength in hidden cellars. If left unchecked, it may erupt in a sudden assault on the keep.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_99152-1be5343ca8910f3e2572/1-0000.mp3", duration = 38.635102, start = 0},
+    {file = "Audio/Transport/full_quest_99152-525d498a8866af66c7ff/1-0000.mp3", duration = 36.1534694, start = 0},
   },
 }
 P.transport["quest:99153"] = {
@@ -6034,11 +6034,11 @@ P.transport["quest:99411"] = {
   },
 }
 P.transport["quest:997"] = {
-  hash = "e429fa",
-  fullHash = "e429fa",
-  text = "Denalan's Earth. In Dolanaar, Syral Bladeleaf seeks a courier for rare earth bound south to Denalan at Lake Al'Ameth. The night elf researcher studies Teldrassil's young plants. In Dolanaar, Syral Bladeleaf has a shipment of rare earth for Denalan. The soil came from Darnassus to aid his botanical studies, but delays held it back. Now Syral seeks a courier to carry it south along the forest trail to Denalan's campsite by Lake Al'Ameth. At a station on Lake Al'Ameth's eastern shore, Denalan works alone and watches Teldrassil's young ecosystem take root. The tree grew quickly after the Battle of Mount Hyjal, and its plants behave in unexpected ways.\n\nDenalan tests the vitality and behavior of timberlings and native plants with unique soil mixtures and specimens. The rare earth shipment will support those experiments.",
+  hash = "2e5489",
+  fullHash = "2e5489",
+  text = "Denalan's Earth. In Dolanaar, Syral Bladeleaf seeks a courier for rare earth bound south to Denalan at Lake Al'Ameth. The night elf researcher studies Teldrassil's young plants. The rare earth meant for Denalan has come as far as Dolanaar and no farther. The soil came from Darnassus to aid his botanical studies, but delays held it back. Now Syral seeks a courier to carry it south along the forest trail to Denalan's campsite by Lake Al'Ameth. At a station on Lake Al'Ameth's eastern shore, Denalan works alone and watches Teldrassil's young ecosystem take root. The tree grew quickly after the Battle of Mount Hyjal, and its plants behave in unexpected ways.\n\nDenalan tests the vitality and behavior of timberlings and native plants with unique soil mixtures and specimens. The rare earth shipment will support those experiments.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_997-3eedd7ea533f63a803f3/1-0000.mp3", duration = 65.1755102, start = 0},
+    {file = "Audio/Transport/full_quest_997-4824cd17b581128f8f29/1-0000.mp3", duration = 67.9967347, start = 0},
   },
 }
 P.transport["quest:cutting-teeth"] = {

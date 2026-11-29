@@ -278,16 +278,18 @@ end
 -- The quest window's row: its right end and middle, from the top right corner. The dark band runs from 25 to 62 down,
 -- so its middle keeps the row clear of the top bar and the parchment (Mike's note, 11/5).
 local QUEST_END, QUEST_MID = -28, -44
-local LOG_END = -11                     -- the log's bar: our row ends as far in as Back starts (LEFT 11, 4)
+local LOG_END, LOG_MID = -11, 4       -- the log's bar: our row ends as far in as Back starts (LEFT 11, 4)
 
 -- Other add-ons' buttons in that row (AstroCat's reports: Spoken's Contribute, 10/2; Chronicle's Listen, 10/12). Add-ons
 -- that voice quests put their own controls on the same windows, often in the same band, some a moment after the page
 -- opens. Nothing of theirs is read but where their buttons are: anything to click that's shown on the window (or
 -- anchored to it) and isn't ours, and that crosses our row's height. Our row then ends at the rightmost stretch of the
 -- band that's clear of all of them (the usual place while nothing's there); on the quest window, if no stretch is long
--- enough, it goes above the window's top right corner. Either way it stays off the quest's text (LOR-284). On the quest
--- window a place the player picked wins over all of this: Shift-drag the Lore button (a Shift-click is still the
--- playlist), saved for the account in settings.questButtonPos; Options › Reset quest button forgets it.
+-- enough, it goes above the window's top right corner; on the map's quest details, if the whole row doesn't fit in any
+-- clear stretch, Lore alone goes to the rightmost clear stretch (hiding play/Contribute while that lasts), or stays at
+-- the bar's right end if not even Lore alone fits. Either way it stays off the quest's text (LOR-284). On both windows
+-- a place the player picked wins over all of this: Shift-drag the Lore button (a Shift-click is still the playlist),
+-- saved for the account in settings.questButtonPos and settings.logButtonPos; Options › Reset quest button forgets both.
 local QUEST_LEFT = 72      -- the quest window's band starts past the portrait's ring (5 to 69 in)
 local QUEST_ABOVE = 16     -- with no room in the band: the row's middle, up from the window's top edge
 local ROW_GAP = 4          -- between our buttons, and between ours and another add-on's
@@ -524,27 +526,75 @@ function Hooks.AtQuestRow(b)
   b:SetPoint("RIGHT", QuestFrame, "TOPRIGHT", row.x, row.y)
 end
 
--- The map's quest log: the same, along the bar Back is on (Back itself is in the way at its left end). With no room
--- there, the row stays at the bar's right end: the map's title bar above it draws over anything of ours.
-function Hooks.PlaceLogRow(look)
-  local bar, details = logBar()
-  if not bar then return end
-  local lore, play = Hooks.questLogButton, Hooks.questLogPlay
-  local width = rowWidth(lore, play, contribute("log"))
-  local shown, quest = lore and lore:IsShown() or false, lore and lore.quest
-  local old = Hooks.logRow
-  if not look and old and old.width == width and old.lore == shown and old.quest == quest then return end
-  local x = LOG_END
-  local mid = bar.GetCenter and select(2, bar:GetCenter())
-  if type(mid) == "number" and width > 0 then
-    x = clearEnd(details, bar, LOG_END, mid + 4, 0, width, look == "keep" and old and old.x or nil) or LOG_END
+local function logMetrics(bar, details)
+  local scale = bar.GetEffectiveScale and bar:GetEffectiveScale()
+  scale = (type(scale) == "number" and scale > 0) and scale or 1
+  local bl, bb, br, bt = rectIn(bar, scale)
+  local dl, db, dr = rectIn(details, scale)
+  local mid = (bb and bt) and ((bb + bt) / 2) or (bar.GetCenter and select(2, bar:GetCenter()))
+  if not br then
+    local w = tonumber(details:GetWidth()) or tonumber(bar:GetWidth()) or 308
+    local h = tonumber(details:GetHeight()) or 502
+    br = tonumber(bar.GetRight and bar:GetRight()) or tonumber(bar:GetWidth()) or 307
+    dl = tonumber(details.GetLeft and details:GetLeft()) or 0
+    dr = tonumber(details.GetRight and details:GetRight()) or (dl + w)
+    db = tonumber(details.GetBottom and details:GetBottom()) or 0
+    mid = tonumber(mid) or (h - (tonumber(bar:GetHeight()) or 52) / 2)
+  else
+    dl = dl or bl
+    dr = dr or br
+    db = db or (bt - (tonumber(details:GetHeight()) or 502))
   end
-  Hooks.logRow = { x = x, width = width, lore = shown, quest = quest }
-  if old and old.x == x and old.lore == shown then return end
+  return scale, br, dl, db, dr, mid
+end
+
+local function clampLogPos(x, y, bw, width, bar, details)
+  local _, br, dl, db, dr, mid = logMetrics(bar, details)
+  local minY = db + ROW_H / 2 - mid
+  y = math.max(minY, math.min(LOG_MID, y))
+  local rowW = math.max(bw, width or 0)
+  local minX = math.min(dr - br, dl + rowW - br)
+  x = math.max(minX, math.min(dr - br, x))
+  return { x = x, y = y, how = "saved" }
+end
+
+local function savedLogRow(width, bar, details, lore)
+  local p = S().logButtonPos
+  if type(p) ~= "table" or type(p.x) ~= "number" or type(p.y) ~= "number" then return nil end
+  local bw = tonumber(lore and lore:GetWidth()) or 60
+  return clampLogPos(p.x, p.y, bw, width, bar, details)
+end
+
+local function logButtonStates(old)
+  local lore, play, contrib = Hooks.questLogButton, Hooks.questLogPlay, contribute("log")
+  local tight = old and old.tight
+  local loreOn = lore and lore:IsShown() or false
+  local playOn = play and (play.wanted ~= nil and play.wanted or (not tight and play:IsShown())) or false
+  local contribOn = contrib and (contrib.line ~= nil or (not tight and contrib:IsShown())) or false
+  local w = 0
+  local function add(b, on)
+    if b and on then w = w + (tonumber(b:GetWidth()) or 0) + (w > 0 and ROW_GAP or 0) end
+  end
+  add(lore, loreOn); add(play, playOn); add(contrib, contribOn)
+  return lore, play, contrib, loreOn, playOn, contribOn, w
+end
+
+local function syncLogVisibility(row, play, playOn, contrib, contribOn)
+  local tight, sole = row and row.tight, row and row.sole
+  if play then play:SetShown(playOn and not (tight and sole ~= play)) end
+  if contrib then contrib:SetShown(contribOn and not (tight and sole ~= contrib)) end
+end
+
+local function anchorLogRow()
+  local lore, play = Hooks.questLogButton, Hooks.questLogPlay
   if lore then Hooks.AtLogRow(lore) end
   if play then
     play:ClearAllPoints()
-    if lore and lore:IsShown() then play:SetPoint("RIGHT", lore, "LEFT", -ROW_GAP, 0) else Hooks.AtLogRow(play) end
+    if lore and lore:IsShown() then
+      play:SetPoint("RIGHT", lore, "LEFT", -ROW_GAP, 0)
+    else
+      Hooks.AtLogRow(play)
+    end
   end
   local c = contribute("log")
   if c then
@@ -553,11 +603,59 @@ function Hooks.PlaceLogRow(look)
   end
 end
 
+-- The map's quest details row, in order: (1) the player's Shift-dragged place, (2) the right end of Back's bar,
+-- (3) rightmost clear stretch on the bar, (4) Lore alone (or sole play/Contribute when no lore) in the rightmost clear
+-- stretch while hiding play and Contribute, (5) the bar's right end when not even Lore alone fits.
+function Hooks.PlaceLogRow(look)
+  local bar, details = logBar()
+  if not bar or Hooks.dragging then return end
+  local old = Hooks.logRow
+  local lore, play, contrib, loreOn, playOn, contribOn, width = logButtonStates(old)
+  local quest = lore and lore.quest
+  if not look and old and old.width == width and old.lore == loreOn and old.quest == quest then
+    syncLogVisibility(old, play, playOn, contrib, contribOn)
+    return
+  end
+  local row = savedLogRow(width, bar, details, lore)
+  if not row then
+    local scale = bar.GetEffectiveScale and bar:GetEffectiveScale()
+    scale = (type(scale) == "number" and scale > 0) and scale or 1
+    local mid = bar.GetCenter and select(2, bar:GetCenter())
+    local bl = rectIn(bar, scale)
+    if type(mid) == "number" and bl and width > 0 then
+      local keep = look == "keep" and old and (old.how == "usual" or old.how == "clear") and old.x or nil
+      local x = clearEnd(details, bar, LOG_END, mid + LOG_MID, 0, width, keep)
+      if x then
+        row = { x = x, y = LOG_MID, how = x == LOG_END and "usual" or "clear" }
+      else
+        local sole = (loreOn and lore) or (playOn and play) or (contribOn and contrib)
+        local soleW = sole and (tonumber(sole:GetWidth()) or 0) or 0
+        local keepSole = look == "keep" and old and old.tight and old.x or nil
+        local sx = soleW > 0 and soleW < width and clearEnd(details, bar, LOG_END, mid + LOG_MID, 0, soleW, keepSole) or nil
+        if sx then
+          row = { x = sx, y = LOG_MID, how = "sole", tight = true, sole = sole }
+        else
+          row = { x = LOG_END, y = LOG_MID, how = "edge" }
+        end
+      end
+    else
+      row = { x = LOG_END, y = LOG_MID, how = "usual" }
+    end
+  end
+  row.width, row.lore, row.quest = width, loreOn, quest
+  Hooks.logRow = row
+  syncLogVisibility(row, play, playOn, contrib, contribOn)
+  if old and old.x == row.x and old.y == row.y and (old.tight or false) == (row.tight or false)
+    and old.lore == loreOn and old.width == width then return end
+  anchorLogRow()
+end
+
 function Hooks.AtLogRow(b)
   local bar, details = logBar()
   b:ClearAllPoints()
   if bar then
-    b:SetPoint("RIGHT", bar, "RIGHT", Hooks.logRow and Hooks.logRow.x or LOG_END, 4)
+    local row = Hooks.logRow or { x = LOG_END, y = LOG_MID }
+    b:SetPoint("RIGHT", bar, "RIGHT", row.x, row.y or LOG_MID)
   elseif type(details) == "table" then
     b:SetPoint("TOPRIGHT", details, "TOPRIGHT", LOG_END, -12)
   elseif _G.QuestLogFrame then
@@ -570,10 +668,10 @@ local function questKeyFor(id, title)
   return (id and idx.quest[id]) or (title and idx.questTitle[ns.Engine.lower(title)])
 end
 
--- The cursor in QuestFrame's units.
-local function cursorOnQuestFrame()
+-- The cursor in `frame`'s units.
+local function cursorOn(frame)
   local x, y = GetCursorPosition()
-  local s = QuestFrame:GetEffectiveScale()
+  local s = frame:GetEffectiveScale()
   s = (type(s) == "number" and s > 0) and s or 1
   return (tonumber(x) or 0) / s, (tonumber(y) or 0) / s
 end
@@ -583,7 +681,7 @@ end
 function Hooks.DragQuestRow(b)
   local grab = b and b.grab
   if not (grab and _G.QuestFrame) then return end
-  local cx, cy = cursorOnQuestFrame()
+  local cx, cy = cursorOn(QuestFrame)
   local w, h = tonumber(QuestFrame:GetWidth()) or 0, tonumber(QuestFrame:GetHeight()) or 0
   local bw = tonumber(b:GetWidth()) or 60
   local x = cx - grab[1] - (tonumber(QuestFrame:GetRight()) or 0)
@@ -595,32 +693,71 @@ function Hooks.DragQuestRow(b)
   anchorQuestRow()
 end
 
--- Shift-drag moves the quest window's Lore button along the window (a plain drag does nothing, so a click that slips
--- isn't a move; Shift-click is still the playlist). Where it's let go is saved for the account.
-local function movable(b)
+-- While the map quest details' Lore button is Shift-dragged: the row follows the cursor, kept on the details panel
+-- from the bar down, never above the bar and never off the panel.
+function Hooks.DragLogRow(b)
+  local grab = b and b.grab
+  local bar, details = logBar()
+  if not (grab and bar and details) then return end
+  local cx, cy = cursorOn(bar)
+  local _, br, _, _, _, mid = logMetrics(bar, details)
+  local bw = tonumber(b:GetWidth()) or 60
+  local x = cx - grab[1] - br
+  local y = cy - grab[2] - mid
+  local _, play, contrib, loreOn, playOn, contribOn, width = logButtonStates(Hooks.logRow)
+  local row = clampLogPos(x, y, bw, width, bar, details)
+  row.width, row.lore, row.quest = width, loreOn, b.quest
+  Hooks.logRow = row
+  syncLogVisibility(row, play, playOn, contrib, contribOn)
+  anchorLogRow()
+end
+
+local function dragTarget(b, isLog)
+  if isLog then
+    local bar, details = logBar()
+    if not (bar and details) then return nil end
+    local _, br, _, _, _, mid = logMetrics(bar, details)
+    local row = Hooks.logRow or { x = LOG_END, y = LOG_MID }
+    return bar, br + row.x, mid + (row.y or LOG_MID), Hooks.DragLogRow
+  end
+  if not _G.QuestFrame then return nil end
+  local row = Hooks.questRow or { x = QUEST_END, y = QUEST_MID }
+  return QuestFrame, (tonumber(QuestFrame:GetRight()) or 0) + row.x,
+    (tonumber(QuestFrame:GetTop()) or 0) + row.y, Hooks.DragQuestRow
+end
+
+-- Shift-drag moves the Lore button along the window (a plain drag does nothing, so a click that slips isn't a move;
+-- Shift-click is still the playlist). Where it's let go is saved for the account.
+local function movable(b, isLog)
   b:RegisterForDrag("LeftButton")
   b:SetScript("OnDragStart", function(self)
-    if not (IsShiftKeyDown and IsShiftKeyDown() and _G.QuestFrame and GetCursorPosition) then return end
-    local cx, cy = cursorOnQuestFrame()
-    local row = Hooks.questRow or { x = QUEST_END, y = QUEST_MID }
-    -- Where the cursor holds the button: from the row's anchor, its right end's middle.
-    self.grab = { cx - ((tonumber(QuestFrame:GetRight()) or 0) + row.x),
-      cy - ((tonumber(QuestFrame:GetTop()) or 0) + row.y) }
+    if not (IsShiftKeyDown and IsShiftKeyDown() and GetCursorPosition) then return end
+    local frame, ax, ay, dragFn = dragTarget(self, isLog)
+    if not frame then return end
+    local cx, cy = cursorOn(frame)
+    -- Where the cursor holds the button: from the Lore button's right-center anchor.
+    self.grab = { cx - ax, cy - ay }
     Hooks.dragging = true
     if self.LockHighlight then self:LockHighlight() end
     GameTooltip:Hide()
-    self:SetScript("OnUpdate", Hooks.DragQuestRow)
+    self:SetScript("OnUpdate", dragFn)
   end)
   local function stop(self)
     self:SetScript("OnUpdate", nil)
     if not self.grab then return end
-    Hooks.DragQuestRow(self)
+    local dragFn = isLog and Hooks.DragLogRow or Hooks.DragQuestRow
+    dragFn(self)
     self.grab, Hooks.dragging = nil, nil
     self.dragged = true   -- the mouse coming up after a drag isn't a click
     if self.UnlockHighlight then self:UnlockHighlight() end
-    local row = Hooks.questRow
     local function round(v) return math.floor(v * 10 + 0.5) / 10 end
-    if row then S().questButtonPos = { x = round(row.x), y = round(row.y) } end
+    if isLog then
+      local row = Hooks.logRow
+      if row then S().logButtonPos = { x = round(row.x), y = round(row.y) } end
+    else
+      local row = Hooks.questRow
+      if row then S().questButtonPos = { x = round(row.x), y = round(row.y) } end
+    end
   end
   b:SetScript("OnDragStop", stop)
   if b.HookScript then
@@ -629,12 +766,16 @@ local function movable(b)
   end
 end
 
--- Options › Reset quest button: the quest window's Lore button back to its own place, clear of other add-ons' buttons.
+-- Options › Reset quest button: both the quest window's and the map's quest details' Lore buttons back to their own
+-- places, clear of other add-ons' buttons.
 function Hooks.ResetQuestButton()
   S().questButtonPos = nil
+  S().logButtonPos = nil
   Hooks.questRow = nil
+  Hooks.logRow = nil
   if Hooks.questDialogButton then Hooks.PlaceQuestRow(true) end
-  say(L["the quest window's Lore button is back in its place, clear of other add-ons' buttons."])
+  if Hooks.questLogButton then Hooks.PlaceLogRow(true) end
+  say(L["the Lore buttons on quests are back in their places, clear of other add-ons' buttons."])
 end
 
 -- The level the game gives quest `id`: from the quest log when it's in it (what the player sees), else the client's own
@@ -709,7 +850,7 @@ local function loreButton(parent, name, drag)
       end
     end
   end)
-  if drag then movable(b) end
+  if drag then movable(b, drag == "log") end
   b:Hide()
   return b
 end
@@ -937,7 +1078,7 @@ function Hooks.QuestFrames()
   -- The quest log: modern map-side details panel, or the classic standalone log.
   local details = _G.QuestMapFrame and QuestMapFrame.DetailsFrame
   if details and not Hooks.questLogButton then
-    Hooks.questLogButton = loreButton(details, "LoreForeverQuestLogButton")
+    Hooks.questLogButton = loreButton(details, "LoreForeverQuestLogButton", "log")
     Hooks.AtLogRow(Hooks.questLogButton)
     Hooks.questLogButton.via = "questlog"
     Hooks.questLogPlay = Hooks.Mine(questPlayPill(details, true))
@@ -1100,7 +1241,9 @@ function Hooks.UpdateQuestLogPlayButton()
   if parent and parent:IsShown() then
     local words = lore and ns.UI.QuestLogWords(lore.quest)
     setQuestPill(b, lore, Hooks.QuestLogPageState(), "detail", words and "detail" or nil, words)
+    b.wanted = b:IsShown()
   else
+    b.wanted = false
     b:Hide()
   end
   if logBar() then return Hooks.PlaceLogRow() end
@@ -1124,6 +1267,7 @@ function Hooks.UpdateQuestLogButton(questID)
   b.key = questKeyFor(questID)
   b.quest = buttonQuest(b, questID)
   b:SetShown(b.key ~= nil)
+  if b.quest ~= was then Hooks.logRow = nil end
   Hooks.UpdateQuestLogPlayButton()
   -- Another quest: look at the bar again a moment later too (it's looked at now as the row changes).
   if b.quest ~= was and Hooks.lookAgainLog then Hooks.lookAgainLog() end

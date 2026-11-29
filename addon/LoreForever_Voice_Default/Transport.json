@@ -263,9 +263,9 @@
     "npc:bruegal-ironknuckle": {
       "1": [
         {
-          "duration": 64.83591836734693,
-          "file": "Audio/Transport/full_npc_bruegal-ironknuckle-fce56a3188520162a72d/1-0000.mp3",
-          "sha256": "f80b4dc35c81dcb24834b91a471f763b8cb49526e19771e5b116403375a4e272",
+          "duration": 59.08897959183674,
+          "file": "Audio/Transport/full_npc_bruegal-ironknuckle-da3ea681518f428d53e4/1-0000.mp3",
+          "sha256": "e4abd2afb1fb4379dfeecfaae7fd68515aa25e6a8733283681e8e96a01e6989c",
           "start": 0
         }
       ],
@@ -276,15 +276,15 @@
           "1"
         ]
       },
-      "fullHash": "d9e771",
-      "generation": "a535587f94869e3d7e9f",
+      "fullHash": "78ec36",
+      "generation": "6e1892631fe1fa7a9445",
       "hash": "300765",
       "source": {
-        "duration": 64.862041,
+        "duration": 59.115102,
         "file": null,
-        "sha256": "fce56a3188520162a72d35aaca60965b122d6d1ac26346e398292298d8554b0b"
+        "sha256": "da3ea681518f428d53e40d86aabd36a0449898589828fe27f0b568e3ba8e4594"
       },
-      "text": "Bruegal Ironknuckle. In the Stormwind Stockade, Bruegal Ironknuckle prowls the halls during an open revolt. The dangerous dwarf is a powerful brawler, and anyone trying to restore order may face his fists. Bruegal Ironknuckle prowls the Stormwind Stockade during its open revolt. The dwarf is known for his brutal strength in a brawl. Many of the city's most volatile cutthroats have seized the underground cellblocks, and Bruegal is among them. He leaves his cell and roams the halls, ready to bash anyone trying to quell the uprising. Bruegal Ironknuckle is among the rogues and outlaws held deep beneath Stormwind. The Defias Brotherhood and its ringleaders direct much of the revolt, while inmates like Bruegal show that the prison holds criminals from across the eastern realms. No record here tells what crimes brought him there. His fierce resilience makes him elusive and one of the deadliest lone inmates in the corridors."
+      "text": "Bruegal Ironknuckle. In the Stormwind Stockade, Bruegal Ironknuckle prowls the halls during an open revolt. The dangerous dwarf is a powerful brawler, and anyone trying to restore order may face his fists. Few inmates of the Stockade are as feared as Bruegal Ironknuckle. The dwarf is known for his brutal strength in a brawl. Many of the city's most volatile cutthroats have seized the underground cellblocks, and Bruegal is among them. He leaves his cell and roams the halls, ready to bash anyone trying to quell the uprising. Bruegal Ironknuckle is among the rogues and outlaws held deep beneath Stormwind. The Defias Brotherhood and its ringleaders direct much of the revolt, while inmates like Bruegal show that the prison holds criminals from across the eastern realms. No record here tells what crimes brought him there. His fierce resilience makes him elusive and one of the deadliest lone inmates in the corridors."
     },
     "npc:captain-greenskin": {
       "1": [
@@ -393,9 +393,9 @@
     "npc:dark-iron-ambassador": {
       "1": [
         {
-          "duration": 23.27510204081633,
-          "file": "Audio/Transport/full_npc_dark-iron-ambassador-92233f5b6b6a7f3d2e36/1-0000.mp3",
-          "sha256": "d490bf156594e555a453c027fbacd4103d876c9ca3c8b01ecf159e506cea2da3",
+          "duration": 23.06612244897959,
+          "file": "Audio/Transport/full_npc_dark-iron-ambassador-7ac77e1b2b11a31d0064/1-0000.mp3",
+          "sha256": "2a5dea68cbfd1b795de1252aeb0815bf83ee63d4cac74ed9d9805852bb511538",
           "start": 0
         }
       ],
@@ -406,15 +406,15 @@
           "1"
         ]
       },
-      "fullHash": "e11f56",
-      "generation": "fffd59184d459a150b67",
-      "hash": "e11f56",
+      "fullHash": "9e254a",
+      "generation": "b7bd5b78e5b4fe8df3c5",
+      "hash": "9e254a",
       "source": {
-        "duration": 23.301224,
+        "duration": 23.092245,
         "file": null,
-        "sha256": "92233f5b6b6a7f3d2e368a3eda5bf75b75fd25ec78378701d77a6877156aee66"
+        "sha256": "7ac77e1b2b11a31d00649882c0f997f10370a95701e72cce5fbfd52f9ec8fcd1"
       },
-      "text": "Dark Iron Ambassador. Deep in Gnomeregan, the Dark Iron Ambassador moves among the ruined halls as an envoy of his clan. Why the clan has come to the fallen gnome capital remains unclear. In Gnomeregan’s irradiated halls, the Dark Iron Ambassador speaks for his clan. The purpose of his mission is unknown."
+      "text": "Dark Iron Ambassador. Deep in Gnomeregan, the Dark Iron Ambassador moves among the ruined halls as an envoy of his clan. Why the clan has come to the fallen gnome capital remains unclear. Few travelers ever meet the Dark Iron Ambassador in Gnomeregan's irradiated halls. The purpose of his mission is unknown."
     },
     "npc:dextren-ward": {
       "1": [
@@ -575,9 +575,9 @@
     "npc:gilnid": {
       "1": [
         {
-          "duration": 44.14693877551021,
-          "file": "Audio/Transport/full_npc_gilnid-312de844d04d0032aff9/1-0000.mp3",
-          "sha256": "58cbb4771fc1530729d98146d1c3d145d435812bd25446abaebee8ca2f82eaee",
+          "duration": 44.93061224489796,
+          "file": "Audio/Transport/full_npc_gilnid-4df232d21c8a5d5589f9/1-0000.mp3",
+          "sha256": "061688d42d322ef23ca11e5f6f67ba16fcff755c0612acadf12bfc7e2abab25d",
           "start": 0
         }
       ],
@@ -588,15 +588,15 @@
           "1"
         ]
       },
-      "fullHash": "9b4adb",
-      "generation": "923ec94891d44bc4f440",
-      "hash": "9b4adb",
+      "fullHash": "31ee7c",
+      "generation": "13376f75f216b359c09f",
+      "hash": "31ee7c",
       "source": {
-        "duration": 44.146939,
+        "duration": 44.956735,
         "file": null,
-        "sha256": "312de844d04d0032aff92709b3f3645dc7a44218058385a2bde9098c85aa91b1"
+        "sha256": "4df232d21c8a5d5589f98d65447458ccdb49c713fdb178c5de24b7f18ff77c33"
       },
-      "text": "Gilnid. Deep in the Deadmines, Gilnid directs the Defias Brotherhood's goblin forges. Known as the Smelter, he oversees the work that turns raw ore into refined metal and munitions for Edwin VanCleef's hidden ironclad juggernaut. His foundry produces the heavy cannons the Brotherhood needs to strike Stormwind. Deep in the Deadmines, the Defias Brotherhood relies on the foundry for weapons of war. Gilnid, VanCleef's head smelter, commands goblin laborers, tinkers, and smiths there. Taller than most of his kin, he drives them through smoke and slag, barking orders and allowing no breaks. Their work turns raw iron ore into heavy plating and deadly ordnance."
+      "text": "Gilnid. Deep in the Deadmines, Gilnid directs the Defias Brotherhood's goblin forges. Known as the Smelter, he oversees the work that turns raw ore into refined metal and munitions for Edwin VanCleef's hidden ironclad juggernaut. His foundry produces the heavy cannons the Brotherhood needs to strike Stormwind. The foundry stands in the way to the hidden docks deeper inside the mines. Gilnid, VanCleef's head smelter, commands goblin laborers, tinkers, and smiths there. Taller than most of his kin, he drives them through smoke and slag, barking orders and allowing no breaks. Their work turns raw iron ore into heavy plating and deadly ordnance."
     },
     "npc:hamhock": {
       "1": [
@@ -705,9 +705,9 @@
     "npc:interrogator-vishas": {
       "1": [
         {
-          "duration": 50.91265306122449,
-          "file": "Audio/Transport/full_npc_interrogator-vishas-d7e6c0255597ba542e20/1-0000.mp3",
-          "sha256": "1b3cce51d8f671807c9986bf91c40b0628fde94fca5867dec3d343d4a27f67c6",
+          "duration": 45.55755102040816,
+          "file": "Audio/Transport/full_npc_interrogator-vishas-af80f136a9f9104d3fe5/1-0000.mp3",
+          "sha256": "1a4df7f4e86fe4356f27156617e8f1ae4860f6560d19bbe06ce9825faecb2d0f",
           "start": 0
         }
       ],
@@ -718,15 +718,15 @@
           "1"
         ]
       },
-      "fullHash": "18ace5",
-      "generation": "28a24122e00873071838",
-      "hash": "18ace5",
+      "fullHash": "b298e6",
+      "generation": "c1761c492a94bf5c0e2b",
+      "hash": "b298e6",
       "source": {
-        "duration": 50.938776,
+        "duration": 45.583673,
         "file": null,
-        "sha256": "d7e6c0255597ba542e20a4f255240ee8eeadb8c41835100d0a316fdb9cfd3e2a"
+        "sha256": "af80f136a9f9104d3fe5ad299d8760e59e1a3c81bdbc6e470b3ca8cdd6d42a05"
       },
-      "text": "Interrogator Vishas. Deep in the Scarlet Monastery, Interrogator Vishas has captives at his mercy. The Scarlet Crusade’s master of torment takes pleasure in breaking prisoners and testing mortal flesh. In the Scarlet Monastery’s crypts and burial grounds, Interrogator Vishas tends the Crusade’s captives. Outside, zealots march in gleaming armor beneath banners of purity. Inside, Vishas reveals the cruelty behind their righteous fury.\n\nInterrogation serves the Crusade’s need for intelligence, and Vishas prizes it as a craft. He revels in the agony of Forsaken captives, captured Scourge, and living travelers branded heretics."
+      "text": "Interrogator Vishas. Deep in the Scarlet Monastery, Interrogator Vishas has captives at his mercy. The Scarlet Crusade’s master of torment takes pleasure in breaking prisoners and testing mortal flesh. The crypts and burial grounds of the Scarlet Monastery are where the Crusade keeps its captives. Outside, zealots march in gleaming armor beneath banners of purity. Inside, Vishas reveals the cruelty behind their righteous fury.\n\nInterrogation serves the Crusade’s need for intelligence, and Vishas prizes it as a craft. He revels in the agony of Forsaken captives, captured Scourge, and living travelers branded heretics."
     },
     "npc:jergosh-the-invoker": {
       "1": [
@@ -835,9 +835,9 @@
     "npc:lord-cobrahn": {
       "1": [
         {
-          "duration": 73.53469387755102,
-          "file": "Audio/Transport/full_npc_lord-cobrahn-e3d71ff1515941b79780/1-0000.mp3",
-          "sha256": "4127f62638100ab5e5d5a10ebf2c2123bb0b1570bb32c86db41f81d909bf9d54",
+          "duration": 76.09469387755102,
+          "file": "Audio/Transport/full_npc_lord-cobrahn-82d57bc8f0ec5f0f3c82/1-0000.mp3",
+          "sha256": "cda8dd94b64ac8b4a96d1f1ee4e01290f18af7ce8e8451b65d6152aba498385d",
           "start": 0
         }
       ],
@@ -848,22 +848,22 @@
           "1"
         ]
       },
-      "fullHash": "f8a065",
-      "generation": "45e42bf2ac4329df336b",
+      "fullHash": "1ffd63",
+      "generation": "1328fdbd19820ac95a99",
       "hash": "b6cfd1",
       "source": {
-        "duration": 73.560816,
+        "duration": 76.120816,
         "file": null,
-        "sha256": "e3d71ff1515941b79780b720b288b44c0810e7affa1728721d996d90ebc86e04"
+        "sha256": "82d57bc8f0ec5f0f3c8255e0d353e9409f7f0131635c124ad9d9beec3e13aa90"
       },
-      "text": "Lord Cobrahn. Deep in the Wailing Caverns, Lord Cobrahn commands the corrupted Druids of the Fang. He was a night elf druid in Naralex's order, until the nightmare in the cavern springs claimed him. Now he guards the twisted labyrinth in a deadly serpent guise. Lord Cobrahn once served Naralex in his druid order. When Naralex entered the Wailing Caverns beneath the Barrens, he hoped to draw upon the underground springs and restore life to the arid wastes. Cobrahn went with him. But Naralex's communion with the Emerald Dream decayed into a twisting nightmare, and Cobrahn's mind shattered with those of his brothers. The nightmare warped Cobrahn's shapeshifting into a predatory reptilian form unlike the totemic beasts of Cenarion tradition. In battle, he takes the guise of a deadly serpent. Venomous deviate pythons flank him, and a vicious claw marks his right hand. Cobrahn rules his part of the grottos and violently purges anyone who tries to break the nightmare's hold on the caverns."
+      "text": "Lord Cobrahn. Deep in the Wailing Caverns, Lord Cobrahn is one of the four leaders of the corrupted Druids of the Fang. He was a night elf druid in Naralex's order, until the nightmare in the cavern springs claimed him. Now he guards the twisted labyrinth in a deadly serpent guise. Lord Cobrahn once served Naralex in his druid order. When Naralex entered the Wailing Caverns beneath the Barrens, he hoped to draw upon the underground springs and restore life to the arid wastes. Cobrahn went with him. But Naralex's communion with the Emerald Dream decayed into a twisting nightmare, and Cobrahn's mind shattered with those of his brothers. The nightmare warped Cobrahn's shapeshifting into a predatory reptilian form unlike the totemic beasts of Cenarion tradition. In battle, he takes the guise of a deadly serpent. Venomous deviate pythons flank him, and a vicious claw marks his right hand. Cobrahn rules his part of the grottos and violently purges anyone who tries to break the nightmare's hold on the caverns."
     },
     "npc:lord-pythas": {
       "1": [
         {
-          "duration": 62.56326530612245,
-          "file": "Audio/Transport/full_npc_lord-pythas-7ac10c0ec205ee14077a/1-0000.mp3",
-          "sha256": "230dc5f90867e4d8348ce4ade97b5c1b794f11fc4e11bf058e641ce6049b3b9b",
+          "duration": 65.9330612244898,
+          "file": "Audio/Transport/full_npc_lord-pythas-b16a2d11e712ad8e5583/1-0000.mp3",
+          "sha256": "d68cf8fbc6996795b8974015ff40aec3eee74ebdafa8e854dd59739d9dfeb844",
           "start": 0
         }
       ],
@@ -874,22 +874,22 @@
           "1"
         ]
       },
-      "fullHash": "87d92e",
-      "generation": "6a5ba700c170272858b2",
+      "fullHash": "0da61b",
+      "generation": "17597195486ee9457a42",
       "hash": "274a76",
       "source": {
-        "duration": 62.589388,
+        "duration": 65.959184,
         "file": null,
-        "sha256": "7ac10c0ec205ee14077a77253d78baa61d3a857548ae073cb17764e475f770ea"
+        "sha256": "b16a2d11e712ad8e5583d7e1e0fd896ae89e46aeab0fefdaffac5efc45d68b44"
       },
-      "text": "Lord Pythas. Deep in the Wailing Caverns, Lord Pythas guards Naralex's slumber. Once a night elf warrior in Naralex's personal guard, he now leads the corrupted Druids of the Fang. His skill in battle and serpent magic bar the way to his master. Pythas joined Naralex's personal guard when the druid's expedition entered the Barrens' dry wastes. A seasoned night elf warrior, he studied druidism to help Naralex restore life to the arid realm. Yet discipline and valor could not shield him from the corruption hidden in the caverns' depths. Dark nightmares seized Naralex's connection to the Emerald Dream. Pythas and his fellow acolytes fell under their sway. He forsook his old loyalty and became a leader of the Druids of the Fang.\n\nSome serpent lords favor spells or beast forms. Pythas wields nature magic alongside deadly combat skill. Now he prowls the winding caverns and guards the nightmare's hold on the spring."
+      "text": "Lord Pythas. Deep in the Wailing Caverns, Lord Pythas guards Naralex's slumber. Once a night elf warrior in Naralex's personal guard, he is now one of the four leaders of the corrupted Druids of the Fang. His skill in battle and serpent magic bar the way to his master. Pythas joined Naralex's personal guard when the druid's expedition entered the Barrens' dry wastes. A seasoned night elf warrior, he studied druidism to help Naralex restore life to the arid realm. Yet discipline and valor could not shield him from the corruption hidden in the caverns' depths. Dark nightmares seized Naralex's connection to the Emerald Dream. Pythas and his fellow acolytes fell under their sway. He forsook his old loyalty and became a leader of the Druids of the Fang.\n\nSome serpent lords favor spells or beast forms. Pythas wields nature magic alongside deadly combat skill. Now he prowls the winding caverns and guards the nightmare's hold on the spring."
     },
     "npc:lord-serpentis": {
       "1": [
         {
-          "duration": 73.84816326530613,
-          "file": "Audio/Transport/full_npc_lord-serpentis-dd01aeb9bfd3fad52e7f/1-0000.mp3",
-          "sha256": "c361fbb98dc182a592e6864e39592247fb9d32bb94e1d55f7fd14b7f759f207f",
+          "duration": 68.10122448979592,
+          "file": "Audio/Transport/full_npc_lord-serpentis-6dbb4c243406d7519bea/1-0000.mp3",
+          "sha256": "8520d41c5148b5f6c91ba95d6ac35e25c2db73e8c3ed3c745d7c0f8f0735802e",
           "start": 0
         }
       ],
@@ -900,15 +900,15 @@
           "1"
         ]
       },
-      "fullHash": "3c4abc",
-      "generation": "6bad23fd94d324316a98",
+      "fullHash": "88499c",
+      "generation": "66006c6cf833a7090f3e",
       "hash": "36c6db",
       "source": {
-        "duration": 73.874286,
+        "duration": 68.127347,
         "file": null,
-        "sha256": "dd01aeb9bfd3fad52e7fe68ff8daae1c8d5953cc80bdad5a7aea33a9b0202647"
+        "sha256": "6dbb4c243406d7519beaaa706170df19f90b4cb70d5f14b12ac80385a0d504c5"
       },
-      "text": "Lord Serpentis. Deep in the Wailing Caverns, Lord Serpentis leads the Druids of the Fang. Once a mighty druid in Naralex's order, he fell to madness when Naralex's dream soured in the cavern springs. Now he helps command the serpent-worshipping sect near the corrupted Naralex, who lies slumbering. Before the cavern springs darkened, Serpentis held great power and prestige as a druid. He belonged to the noble order led by Naralex. Together, they hoped to heal the Barrens with the springs and the Emerald Dream. But Naralex's vision became a corrupting nightmare, and its rising madness took hold of Serpentis and the other druids. Naralex's twisted dreams spread corruption through his followers. Serpentis and the others became the Druids of the Fang, abandoning Cenarion balance and the totem animals of old. Now they seek to remake the Barrens in the image of their twisted dreams instead of healing it. Serpentis shares leadership with Lady Anacondra, Lord Cobrahn and Lord Pythas."
+      "text": "Lord Serpentis. Deep in the Wailing Caverns, Lord Serpentis is one of the four leaders of the Druids of the Fang. Once a mighty druid in Naralex's order, he fell to madness when Naralex's dream soured in the cavern springs. Now he helps command the serpent-worshipping sect near the corrupted Naralex, who lies slumbering. Before the cavern springs darkened, Serpentis held great power and prestige as a druid. He belonged to the noble order led by Naralex. Together, they hoped to heal the Barrens with the springs and the Emerald Dream. But Naralex's vision became a corrupting nightmare, and its rising madness took hold of Serpentis and the other druids. Naralex's twisted dreams spread corruption through his followers. Serpentis and the others became the Druids of the Fang, abandoning Cenarion balance and the totem animals of old. Now they seek to remake the Barrens in the image of their twisted dreams instead of healing it. Serpentis shares leadership with Lady Anacondra, Lord Cobrahn and Lord Pythas."
     },
     "npc:lorgus-jett": {
       "1": [
@@ -965,9 +965,9 @@
     "npc:mr-smite": {
       "1": [
         {
-          "duration": 68.2057142857143,
-          "file": "Audio/Transport/full_npc_mr-smite-79ddbf52841a33c379e8/1-0000.mp3",
-          "sha256": "b5edee4cd70ef8d60bc7ba3f67617f44939e8508efc9b0c7ac72938583b3a166",
+          "duration": 74.24000000000001,
+          "file": "Audio/Transport/full_npc_mr-smite-48e93c3b5a878ef85548/1-0000.mp3",
+          "sha256": "4fccabee2807d48156adf8288d6bca9f7d8165b935eeca7e3090e8e2959a7413",
           "start": 0
         }
       ],
@@ -978,15 +978,15 @@
           "1"
         ]
       },
-      "fullHash": "d08b82",
-      "generation": "03923766ecbc0d0600b4",
+      "fullHash": "569866",
+      "generation": "1a029713918093b7bb98",
       "hash": "7b17d5",
       "source": {
-        "duration": 68.231837,
+        "duration": 74.266122,
         "file": null,
-        "sha256": "79ddbf52841a33c379e85cf791740388e564ec2ef5fdd27ad8ad60c54fbd71aa"
+        "sha256": "48e93c3b5a878ef8554855afc4cd0f48131aa57e5b9e2f88cd7f2f51b1160a9e"
       },
-      "text": "Mr. Smite. At Ironclad Cove, Mr. Smite guards the Defias ship and its crew. The tauren serves Captain Greenskin as first mate and watches the docks where Edwin VanCleef's dreadnaught is being fitted out. Intruders meet his great strength and a changing array of weapons. At Ironclad Cove, Mr. Smite keeps order on the docks as first mate to the goblin Captain Greenskin. Most of the Defias Brotherhood are disaffected humans and goblin tinkerers, but Smite is a battle-hardened tauren from far beyond Kalimdor's plains. He commands a rowdy pirate crew as they fit out Edwin VanCleef's secret dreadnaught. No one may disrupt their work. Mr. Smite is a showman and a versatile weaponmaster, not just a fighter of brute force. He toys with challengers and draws out the fight, leaving them a false hope of victory. When pressed, he stamps the ground hard enough to stun his foes, then searches a nearby chest for another weapon. First comes a quick dueling blade, then twin cleaving reavers, and at last a huge two-handed warhammer."
+      "text": "Mr. Smite. At Ironclad Cove, Mr. Smite guards the Defias ship and its crew. The tauren serves Captain Greenskin as first mate and watches the docks where Edwin VanCleef's dreadnaught is being fitted out. Intruders meet his great strength and a changing array of weapons. Ironclad Cove is the last cavern of the Deadmines, and the Defias ship lies at anchor there. Smite keeps order on the docks as first mate to the goblin Captain Greenskin. Most of the Defias Brotherhood are disaffected humans and goblin tinkerers, but Smite is a battle-hardened tauren from far beyond Kalimdor's plains. He commands a rowdy pirate crew as they fit out Edwin VanCleef's secret dreadnaught. No one may disrupt their work. Mr. Smite is a showman and a versatile weaponmaster, not just a fighter of brute force. He toys with challengers and draws out the fight, leaving them a false hope of victory. When pressed, he stamps the ground hard enough to stun his foes, then searches a nearby chest for another weapon. First comes a quick dueling blade, then twin cleaving reavers, and at last a huge two-handed warhammer."
     },
     "npc:mutanus-the-devourer": {
       "1": [
@@ -1147,9 +1147,9 @@
     "npc:scarlet-commander-mograine": {
       "1": [
         {
-          "duration": 37.4334693877551,
-          "file": "Audio/Transport/full_npc_scarlet-commander-mograine-c8449cf15694f774877f/1-0000.mp3",
-          "sha256": "e1505a3e5c80327f11016184b88d7d271760de50394a1615aae92614185bb8b5",
+          "duration": 36.545306122448984,
+          "file": "Audio/Transport/full_npc_scarlet-commander-mograine-36bd7ef5307c98644b56/1-0000.mp3",
+          "sha256": "42d58a2184af530d070c13c9cb150461c496bc2e10f2d49df8d19165e0c87f07",
           "start": 0
         }
       ],
@@ -1160,15 +1160,15 @@
           "1"
         ]
       },
-      "fullHash": "b6dd99",
-      "generation": "6dc893d52b5570e45d35",
-      "hash": "b6dd99",
+      "fullHash": "78cb07",
+      "generation": "bdd4c0e97501b82d2d73",
+      "hash": "78cb07",
       "source": {
-        "duration": 37.433469,
+        "duration": 36.545306,
         "file": null,
-        "sha256": "c8449cf15694f774877feadbc0d4b0a1c398937f59c0df734d0a80ef1a3c6fed"
+        "sha256": "36bd7ef5307c98644b56a2cdf8b1ade31e113ef10eca016338a2a1654c3a820d"
       },
-      "text": "Scarlet Commander Mograine. Within the Scarlet Monastery, Scarlet Commander Mograine guards the Cathedral with the Scarlet Crusade. A zealous paladin, he faces efforts by the Horde and Alliance to disrupt the Crusade's threat to Tirisfal Glades and the lands around it. At the heart of the Scarlet Monastery, Scarlet Commander Mograine leads the Scarlet Crusade garrison in the Crusader's Chapel. A devoted paladin, he strikes with holy power and shields himself. Those the Crusade judges corrupted or unclean meet his stunning blows."
+      "text": "Scarlet Commander Mograine. Within the Scarlet Monastery, Scarlet Commander Mograine guards the Cathedral with the Scarlet Crusade. A zealous paladin, he faces efforts by the Horde and Alliance to disrupt the Crusade's threat to Tirisfal Glades and the lands around it. Scarlet Commander Mograine holds the Crusader's Chapel, and the garrison there answers to him. A devoted paladin, he strikes with holy power and shields himself. Those the Crusade judges corrupted or unclean meet his stunning blows."
     },
     "npc:sneed": {
       "1": [
@@ -1199,9 +1199,9 @@
     "npc:sneed-s-shredder": {
       "1": [
         {
-          "duration": 42.86693877551021,
-          "file": "Audio/Transport/full_npc_sneed-s-shredder-1670929d9667ac4f17a1/1-0000.mp3",
-          "sha256": "cc97c0fb283eb440375dc888e4133bb111bc34be7b2dfcb0baaf2cd2ca8050f4",
+          "duration": 43.990204081632655,
+          "file": "Audio/Transport/full_npc_sneed-s-shredder-465e1bf63a2fcceab382/1-0000.mp3",
+          "sha256": "109398d4b459acb8d40e491b61798fc9c5014ca089548fa2da528579bc2969f1",
           "start": 0
         }
       ],
@@ -1212,22 +1212,22 @@
           "1"
         ]
       },
-      "fullHash": "c9d866",
-      "generation": "68efd2374457269ead6c",
+      "fullHash": "aae490",
+      "generation": "a600de5c7de4dad484ba",
       "hash": "a850c3",
       "source": {
-        "duration": 42.893061,
+        "duration": 44.016327,
         "file": null,
-        "sha256": "1670929d9667ac4f17a17e3648b6179e19babd052d309f70f674c50783e7bf4d"
+        "sha256": "465e1bf63a2fcceab3826f725dba65e9447d1ad3554b90ee08aff3abca9e80c5"
       },
-      "text": "Sneed's Shredder. Deep in the Deadmines, Sneed pilots a lumber machine for Edwin VanCleef's shipwrights. Its blades cut timber and meet intruders with armored force. In the Deadmines foundry, goblin shredders cut timber for Edwin VanCleef's hidden juggernaut. They also turn their armored force against intruders. Sneed oversees the lumber works and pilots this modified machine himself. Its oversized buzzsaw is a weapon of defense. Sneed rides above the spinning blades in an open cockpit, behind heavy iron plating. The shredder's clatter can scatter his foes. When the machine breaks down in a burst of sparks, Sneed leaps from the wreckage and fights on."
+      "text": "Sneed's Shredder. Deep in the Deadmines, Sneed pilots a lumber machine for Edwin VanCleef's shipwrights. Its blades cut timber and meet intruders with armored force. Goblin shredders in the foundry cut the timber that Edwin VanCleef's hidden juggernaut needs. They also turn their armored force against intruders. Sneed oversees the lumber works and pilots this modified machine himself. Its oversized buzzsaw is a weapon of defense. Sneed rides above the spinning blades in an open cockpit, behind heavy iron plating. The shredder's clatter can scatter his foes. When the machine breaks down in a burst of sparks, Sneed leaps from the wreckage and fights on."
     },
     "npc:taragaman-the-hungerer": {
       "1": [
         {
-          "duration": 32.67918367346939,
-          "file": "Audio/Transport/full_npc_taragaman-the-hungerer-f273c202dec43e1e8d4b/1-0000.mp3",
-          "sha256": "ce2bc2719a77f600a77532434133a988b82b3e26f76629fb688c5481ef25e5ae",
+          "duration": 33.30612244897959,
+          "file": "Audio/Transport/full_npc_taragaman-the-hungerer-2ad126f5b34673f6320f/1-0000.mp3",
+          "sha256": "429704b7dbd633df36dda330ab7502380f6397f61d20cd6e298e812f315456cf",
           "start": 0
         }
       ],
@@ -1238,15 +1238,15 @@
           "1"
         ]
       },
-      "fullHash": "36ed05",
-      "generation": "2118e12111a5e89f42c2",
-      "hash": "36ed05",
+      "fullHash": "fce8c5",
+      "generation": "a2e8a5b6f6e3b4c371ef",
+      "hash": "fce8c5",
       "source": {
-        "duration": 32.705306,
+        "duration": 33.332245,
         "file": null,
-        "sha256": "f273c202dec43e1e8d4b9834e2ff614d7b6abe9cf0f2bd470f7234d99675f162"
+        "sha256": "2ad126f5b34673f6320fd942a995f965854b6adb819b8cd9ba2caa3884ef5f52"
       },
-      "text": "Taragaman the Hungerer. Beneath Orgrimmar, Taragaman the Hungerer prowls Ragefire Chasm and threatens the city above. The Horde seeks his death to end the demonic taint below its capital. Taragaman the Hungerer prowls among Ragefire Chasm's magma pools, threatening Orgrimmar. Scouts and young warriors sent into the dark caverns see the demonic felguard as the Searing Blade cult's leader. With infernal strength, he bends the weak-willed and corrupts the passages beneath Thrall's fortress."
+      "text": "Taragaman the Hungerer. Beneath Orgrimmar, Taragaman the Hungerer prowls Ragefire Chasm and threatens the city above. The Horde seeks his death to end the demonic taint below its capital. Magma pools mark the ground Taragaman has made his own. Scouts and young warriors sent into the dark caverns see the demonic felguard as the Searing Blade cult's leader. With infernal strength, he bends the weak-willed and corrupts the passages beneath Thrall's fortress."
     },
     "npc:targorr-the-dread": {
       "1": [
@@ -1459,9 +1459,9 @@
     "subzone:sen-jin-village": {
       "1": [
         {
-          "duration": 85.31591836734694,
-          "file": "Audio/Transport/full_subzone_sen-jin-village-aa54de3d75d5b3bd14fa/1-0000.mp3",
-          "sha256": "6fcec65620c421b0bc4f15d1f6719a9e0e0fcb86660eb00e4d8f6482bb1f4bfc",
+          "duration": 81.00571428571429,
+          "file": "Audio/Transport/full_subzone_sen-jin-village-645783aac764e2f43782/1-0000.mp3",
+          "sha256": "d02d54fd04bb0037049429b3447010b8ad75f83b5e068ee0b3cd5264590755de",
           "start": 0
         }
       ],
@@ -1473,12 +1473,12 @@
         ]
       },
       "fullHash": "f2cc0f",
-      "generation": "f719fe35220b6ba5de0c",
+      "generation": "4cc3b64177f79a237021",
       "hash": "940fe4",
       "source": {
-        "duration": 85.342041,
+        "duration": 81.031837,
         "file": null,
-        "sha256": "aa54de3d75d5b3bd14fa3c7de0058bc12db0a71fc3ebeb379bc4f676ffca482f"
+        "sha256": "645783aac764e2f43782408fef56f056992f9ad235232129181a073f5f14a72e"
       },
       "text": "Sen'jin Village. Sen'jin Village shelters the Darkspear on Durotar's southern shore. Vol'jin led them there after Zalazane seized the Echo Isles, and gave the refuge his fallen father's name. Across the shallows, their lost home waits. The Darkspear survivors have made their refuge on Durotar's shore. After Zalazane betrayed the tribe and seized the Echo Isles, Chieftain Vol'jin led them across the strait to the mainland. They raised crude huts beneath coastal cliffs, with the water and their lost home in view.\n\nThe village bears the name of Sen'jin, Vol'jin's father. Murlocs captured and sacrificed him during the Third War. Though the Darkspear are closely allied with Thrall's Horde, exile remains their burden. The lost isles lie just across the shallows. Preparation and defense shape life in Sen'jin Village. Quilboar raids, aggressive sea beasts, and Zalazane's hexes from across the sea threaten the villagers. Herbal remedies and potent alchemical spirits help sustain them.\n\nVol'jin coordinates the tribe's wider defense from the Horde capital. Meanwhile, local shamans, hunters, and scouts gather recruits arriving from the Valley of Trials. The Darkspear seek resources, guard Durotar's southern flank, and plan Zalazane's downfall."
     },
@@ -1927,9 +1927,9 @@
     "topic:dark-iron-dwarf": {
       "1": [
         {
-          "duration": 115.40897959183674,
-          "file": "Audio/Transport/full_topic_dark-iron-dwarf-3eb8c81cd825d1729a89/1-0000.mp3",
-          "sha256": "32cb6750972d67dfea4597e9295f1a5d3006bb52110f28f2fc546e3707131272",
+          "duration": 105.01224489795919,
+          "file": "Audio/Transport/full_topic_dark-iron-dwarf-cbb3bd4b448a769c0c96/1-0000.mp3",
+          "sha256": "13a803f59c872fe3aadd1c4a66f4eccf514bfbb305e50affe01b535c33dec0a5",
           "start": 0
         }
       ],
@@ -1940,15 +1940,15 @@
           "1"
         ]
       },
-      "fullHash": "b158a4",
-      "generation": "c8dd95fb50fa5248370c",
-      "hash": "b158a4",
+      "fullHash": "fefd70",
+      "generation": "d650387d5905292bb758",
+      "hash": "fefd70",
       "source": {
-        "duration": 115.435102,
+        "duration": 105.038367,
         "file": null,
-        "sha256": "3eb8c81cd825d1729a891445e92bcd2dc9f491d5c689ad0d103590badcfd7c00"
+        "sha256": "cbb3bd4b448a769c0c9693869af60b8bceb300d7fe2d8384eba5a02d6bb870fc"
       },
-      "text": "Dark Iron dwarf. Beneath Blackrock Mountain, Dark Iron dwarves live under Ragnaros's rule. Banished from Ironforge after the War of the Three Hammers, they have built a society shaped by fire and tyranny. Dark Iron dwarves have dark gray or soot-black skin and eyes like glowing embers. Their Bronzebeard and Wildhammer cousins look different. Their people split during the War of the Three Hammers, when Sorcerer-thane Thaurissan tried to conquer Ironforge. Defeated, he led them south into the Redridge Mountains.\n\nThere, he sought dark powers to avenge his losses and released Ragnaros the Firelord from the Elemental Plane. The summoning shattered the surrounding peaks into the volcanic waste of Blackrock Mountain. It bound the Dark Iron to fiery servitude. Life in Shadowforge, deep beneath the mountain, is brutal. The Dark Irons were once ambitious and cunning, but generations beneath Ragnaros's oppressive aura have warped much of their culture. Cruelty, paranoia, and tyranny now shape it.\n\nDark Iron law gives one sentence for infractions: trial by combat in the Ring of the Law. Poisoning and political intrigue run so deep that Dark Iron travelers bring their own rations rather than trust food from strangers. Not all Dark Iron dwarves serve Emperor Dagran Thaurissan and the cult of Ragnaros. Dissident factions have broken away to follow their own ends. The best known is the Thorium Brotherhood, a guild of master smiths based at Thorium Point in Searing Gorge. They left the main clan and hire outsiders to fight their former masters.\n\nOther Dark Irons work as mercenaries, spies, or trade engineers alongside neutral groups such as the Venture Company."
+      "text": "Dark Iron dwarf. Beneath Blackrock Mountain, Dark Iron dwarves live under a fiery master's rule. Banished from Ironforge after the War of the Three Hammers, they have built a society shaped by fire and tyranny. Dark Iron dwarves have dark gray or soot-black skin and eyes like glowing embers. Their Bronzebeard and Wildhammer cousins look different. Their people split during the War of the Three Hammers, when their sorcerer-thane tried to conquer Ironforge. Defeated, he led them south into the Redridge Mountains.\n\nThere, he sought dark powers to avenge his losses. What he called up shattered the surrounding peaks into the volcanic waste of Blackrock Mountain. It bound the Dark Iron to fiery servitude. Life in Shadowforge, deep beneath the mountain, is brutal. The Dark Irons were once ambitious and cunning, but generations beneath their master's oppressive aura have warped much of their culture. Cruelty, paranoia, and tyranny now shape it.\n\nDark Iron law gives one sentence for infractions: trial by combat in the Ring of the Law. Poisoning and political intrigue run so deep that Dark Iron travelers bring their own rations rather than trust food from strangers. Not all Dark Iron dwarves serve their emperor and his fiery master. Dissident factions have broken away to follow their own ends, and some hire outsiders to fight their former masters.\n\nOther Dark Irons work as mercenaries, spies, or trade engineers alongside neutral groups such as the Venture Company."
     },
     "topic:dark-riders": {
       "1": [
@@ -2187,9 +2187,9 @@
     "topic:gnoll": {
       "1": [
         {
-          "duration": 49.86775510204082,
-          "file": "Audio/Transport/full_topic_gnoll-2bb82a20c4f90b418d31/1-0000.mp3",
-          "sha256": "4d35b2f22029169e169d7ec5bc76f1e43ca2c85912c8c2a2d94af4e51e45c648",
+          "duration": 60.13387755102041,
+          "file": "Audio/Transport/full_topic_gnoll-3c276402e97329d3a230/1-0000.mp3",
+          "sha256": "eabb31434bc4fc8863619a2fb47fb2e8b9a2700dd3e5e7d894acaa6a8820af71",
           "start": 0
         }
       ],
@@ -2201,12 +2201,12 @@
         ]
       },
       "fullHash": "20694a",
-      "generation": "be4133e466f813284a77",
+      "generation": "215eec688b25c696ab69",
       "hash": "20694a",
       "source": {
-        "duration": 49.893878,
+        "duration": 60.16,
         "file": null,
-        "sha256": "2bb82a20c4f90b418d3106e161e5f24721615a1794db1f5bce6800cd6219914b"
+        "sha256": "3c276402e97329d3a230fe7c25d5828fa60959d34844a319a1a9f4bed3c79b6e"
       },
       "text": "Gnoll. Across the Eastern Kingdoms and Kalimdor, gnoll packs prey on settlements and travelers. Hyena-like scavengers, they are known for vicious infighting, brutal strength, and animal cunning. Their warlords lead raids, butcher wildlife, and threaten frontier hamlets and trade roads. Gnolls roam the wilds on two legs or all fours. Slightly shorter than an average human, these hyena-kin have thick pelts, spiky teeth, and a barking laugh. They lope swiftly through brush and track prey by scent.\n\nAmong gnolls, raw strength rules. Fractious packs follow the strongest and cruelest alpha. They yield only when a superior force batters them into submission. United gnolls once brought open war to the kingdom of Stormwind. Stormwind's armies defeated them, and the kingdom knew lasting peace until the orcs came through the Dark Portal."
     },
@@ -2265,9 +2265,9 @@
     "topic:grimtotem-tribe": {
       "1": [
         {
-          "duration": 94.61551020408163,
-          "file": "Audio/Transport/full_topic_grimtotem-tribe-fba2d1cf0b4c5560e78f/1-0000.mp3",
-          "sha256": "402c8b023080a22997eab0546c9d3e631fa805f7e495209844dcdd655dba36d7",
+          "duration": 95.60816326530613,
+          "file": "Audio/Transport/full_topic_grimtotem-tribe-c96e01c48b9eb607760d/1-0000.mp3",
+          "sha256": "476d3cfbff51bb4d51e6ca870987df3da43d9751498848af4e16b11f9c96658c",
           "start": 0
         }
       ],
@@ -2279,12 +2279,12 @@
         ]
       },
       "fullHash": "4792be",
-      "generation": "19aa2c468875e573a9f7",
+      "generation": "9a9803b3793f95595d9d",
       "hash": "4792be",
       "source": {
-        "duration": 94.641633,
+        "duration": 95.634286,
         "file": null,
-        "sha256": "fba2d1cf0b4c5560e78f6d66f17acab0b1480910ccb1f1ea2d345173610e027c"
+        "sha256": "c96e01c48b9eb607760dfbf07a15246fe4ca8801cdf0fc2eb0fe56d6aac6a8da"
       },
       "text": "Grimtotem tribe. Across Kalimdor, the Grimtotem tribe raids settlements and keeps apart from Thrall's Horde. Dark hides and fierce warpaint mark them, and they seek to drive foreign races from Kalimdor and reclaim ancestral lands by any means. Their matriarch, Elder Crone Magatha Grimtotem, resides atop Thunder Bluff while her kin raid across the continent. Grimtotem warriors train for ruthless combat rather than the patient harmony of the Great Hunt. They believe Kalimdor belongs only to the tauren. Their peaceful cousins honor the Earth Mother with reverence, but the Grimtotem disdain the other races settled on their ancient lands.\n\nCairne Bloodhoof welcomed them into Thunder Bluff, hoping to unite all tauren. Yet the Grimtotem remain the only major tribe never to formally join Thrall's Horde. They keep apart and pursue a violent cause. Beyond Thunder Bluff's watch, Grimtotem hostility turns to violence. In Stonetalon Mountains, they butcher local settlements and threaten Horde supply outposts. Across the mesas of Thousand Needles, they gather around Darkcloud Pinnacle, menace Freewind Post, and plot to seize the canyon.\n\nFeralas is no safer. They attack Horde travelers, Alliance caravans, and fellow tauren without hesitation. Horde garrisons at Sun Rock Retreat and Camp Mojache regularly post bounties and send warriors to cut down these violent outcasts."
     },
@@ -2395,9 +2395,9 @@
     "topic:juggernaught": {
       "1": [
         {
-          "duration": 41.6130612244898,
-          "file": "Audio/Transport/full_topic_juggernaught-2a6e1fd49b95f5c49117/1-0000.mp3",
-          "sha256": "16e77998696c862f95b19b563ad4773d655687a5454d7305362f58937622f496",
+          "duration": 42.031020408163265,
+          "file": "Audio/Transport/full_topic_juggernaught-c12b17836e8530566ca2/1-0000.mp3",
+          "sha256": "947f44a0ed3c6274eafac7abc7a9aeb07cda9e32e1f9a9eff8e5e91eda571b9e",
           "start": 0
         }
       ],
@@ -2408,15 +2408,15 @@
           "1"
         ]
       },
-      "fullHash": "6cb03a",
-      "generation": "43c2bf805f3e1778df62",
-      "hash": "6cb03a",
+      "fullHash": "37bbee",
+      "generation": "71923c34b0e2415cd2a4",
+      "hash": "37bbee",
       "source": {
-        "duration": 41.639184,
+        "duration": 42.057143,
         "file": null,
-        "sha256": "2a6e1fd49b95f5c491178e02930386b0d23ec2284eaeedfdc0b0e7b7d3b4d9d4"
+        "sha256": "c12b17836e8530566ca2251e425b057917e320a8177bb7e6b7524b81db7ff548"
       },
-      "text": "Juggernaught. During the Second War, ogres forged the Horde's answer to the Alliance fleet: the juggernaught. Its iron hull and heavy guns made it a floating fortress built to batter ships and coastal strongholds. During the Second War, the Horde needed ships to cross the Great Sea and meet the Alliance fleet. Orcs had little seafaring tradition, so they turned to ogre ingenuity. The ogre juggernaught became the backbone of the Horde armada. Slower and less nimble than troll destroyers, these great ships bore heavy plating and broadside guns. Their volleys broke Alliance hulls and reduced shore fortifications to rubble."
+      "text": "Juggernaught. During the Second War, ogres forged the Horde's answer to the Alliance fleet: the juggernaught. Its iron hull and heavy guns made it a floating fortress built to batter ships and coastal strongholds. The Horde could not cross the Great Sea to meet the enemy fleet without ships of its own. Orcs had little seafaring tradition, so they turned to ogre ingenuity. The ogre juggernaught became the backbone of the Horde armada. Slower and less nimble than troll destroyers, these great ships bore heavy plating and broadside guns. Their volleys broke Alliance hulls and reduced shore fortifications to rubble."
     },
     "topic:knights-of-the-silver-hand": {
       "1": [
@@ -2941,9 +2941,9 @@
     "topic:refugee": {
       "1": [
         {
-          "duration": 85.34204081632653,
-          "file": "Audio/Transport/full_topic_refugee-1ba3c6e1bfae071cea9f/1-0000.mp3",
-          "sha256": "4166b3d9a810c80da467aaccd8771734e621e8bf6afeb1370b1e8aa6f50670e8",
+          "duration": 87.92816326530613,
+          "file": "Audio/Transport/full_topic_refugee-50b9f67b7edafd58453b/1-0000.mp3",
+          "sha256": "abf8dd8be4248c5b7fc881ea2da396746a9f81583f74862295d6b2d414c4f4a2",
           "start": 0
         }
       ],
@@ -2955,12 +2955,12 @@
         ]
       },
       "fullHash": "729392",
-      "generation": "c15f50135a4bca3c8c74",
+      "generation": "700aa76228c41b7f50b9",
       "hash": "729392",
       "source": {
-        "duration": 85.342041,
+        "duration": 87.954286,
         "file": null,
-        "sha256": "1ba3c6e1bfae071cea9ffd01a65d10bfabe863b99984b4a1e5569854cb933990"
+        "sha256": "50b9f67b7edafd58453bf88de8e847225a31237f328e5b3a2d4c791c1994e360"
       },
       "text": "Refugee. Across Azeroth, Refugees flee as invasion and betrayal bring war to their homes. From Stormwind's fall in the First War to Lordaeron's ruin in the Third, civilians lose their homes and face plague and worse. The Orcish Horde swept through Stormwind in the First War, burning Goldshire, Moonbrook, and Grand Hamlet. After King Llane Wrynn was assassinated, Sir Anduin Lothar took command of the kingdom's remnants. He gathered surviving soldiers and desperate civilians, then led them to the harbor as the city burned.\n\nLothar guided a massive fleet across the Great Sea to Lordaeron's northern shores. Near Southshore, King Terenas Menethil II granted sanctuary to the exiles, among them the young Prince Varian Wrynn. A generation after Stormwind's exiles found welcome, the Scourge plague and undead legions brought ruin to Lordaeron in the Third War. Prince Arthas Menethil slaughtered his own subjects as he swept across the realm, scattering survivors in terror. Lady Jaina Proudmoore led an expedition of refugees across the sea to Kalimdor, where they eventually established a settlement at Theramore.\n\nCountless others remained in the Eastern Kingdoms. The Scourge, the Forsaken, and monstrous horrors risen from the ruins hunted them."
     },
@@ -2993,9 +2993,9 @@
     "topic:royal-apothecary-society": {
       "1": [
         {
-          "duration": 108.30367346938776,
-          "file": "Audio/Transport/full_topic_royal-apothecary-society-42419892cbe57e9abc3e/1-0000.mp3",
-          "sha256": "f9853d02a3a4794d82756c3a867319a0962fc382b7c13606caf924d92b9418c3",
+          "duration": 105.14285714285715,
+          "file": "Audio/Transport/full_topic_royal-apothecary-society-a93b78fe357da48946e3/1-0000.mp3",
+          "sha256": "7a9e92ec403939d9c955663b3dd67c2fd641e2dd6634d61a89112e21e2954ce7",
           "start": 0
         }
       ],
@@ -3006,15 +3006,15 @@
           "1"
         ]
       },
-      "fullHash": "184513",
-      "generation": "04d25cc06ca898153a21",
-      "hash": "184513",
+      "fullHash": "e0e474",
+      "generation": "ebc2c9f4f921a8b25ec7",
+      "hash": "e0e474",
       "source": {
-        "duration": 108.329796,
+        "duration": 105.16898,
         "file": null,
-        "sha256": "42419892cbe57e9abc3ebc77eae47f246b669da51dd33c61bc435d100fd26afc"
+        "sha256": "a93b78fe357da48946e314c7d3596743bd7de317cf573787dfc3aff71e84b103"
       },
-      "text": "Royal Apothecary Society. Beneath the Undercity, the Royal Apothecary Society works under Lady Sylvanas Windrunner. Its Forsaken researchers seek a New Plague to destroy the Scourge and avenge themselves on the living. They tell Horde allies they seek a cure for undeath, while agents gather venoms, slimes, and toxic reagents across Azeroth. After the Forsaken won their freedom, the Royal Apothecary Society became the scientific and alchemical arm of Lady Sylvanas Windrunner's kingdom. In the Apothecarium's vats and underground laboratories, researchers try to turn the force that damned them into a weapon. Their chief work is a New Plague meant to eradicate the Scourge and destroy the Lich King.\n\nHuman alchemists often pursue healing draughts or transmutation. The Society experiments with pathogens, caustic acids, and necromantic mixtures. Its alchemists also raise fallen warhorses as skeletal steeds and brew ever deadlier strains of toxic blight. The Apothecary Society sends its work far beyond the Undercity's canals. Field apothecaries serve at remote outposts across Lordaeron and Kalimdor. In Silverpine and Hillsbrad, Apothecaries Renferrel and Lydon gather local plants and distill venoms. In the arid Barrens, Apothecary Helbrim catalogs strange desert plants and creatures.\n\nApothecary Zamah works beneath Thunder Bluff in the Pools of Vision. The Society sends acolytes wherever natural toxins, shifting oozes, or virulent organisms can be found. They collect samples for the Apothecarium's cauldrons."
+      "text": "Royal Apothecary Society. Beneath the Undercity, the Royal Apothecary Society works under Lady Sylvanas Windrunner. Its Forsaken researchers seek a New Plague to destroy the Scourge and avenge themselves on the living. They tell Horde allies they seek a cure for undeath, while agents gather venoms, slimes, and toxic reagents across Azeroth. When the Forsaken won their freedom, the Society became the scientific and alchemical arm of their kingdom. In the Apothecarium's vats and underground laboratories, researchers try to turn the force that damned them into a weapon. Their chief work is a New Plague meant to eradicate the Scourge and destroy the Lich King.\n\nHuman alchemists often pursue healing draughts or transmutation. The Society experiments with pathogens, caustic acids, and necromantic mixtures. Its alchemists also raise fallen warhorses as skeletal steeds and brew ever deadlier strains of toxic blight. The Apothecary Society sends its work far beyond the Undercity's canals. Field apothecaries serve at remote outposts across Lordaeron and Kalimdor. In Silverpine and Hillsbrad, Apothecaries Renferrel and Lydon gather local plants and distill venoms. In the arid Barrens, Apothecary Helbrim catalogs strange desert plants and creatures.\n\nApothecary Zamah works beneath Thunder Bluff in the Pools of Vision. The Society sends acolytes wherever natural toxins, shifting oozes, or virulent organisms can be found. They collect samples for the Apothecarium's cauldrons."
     },
     "topic:ruins-of-gilneas": {
       "1": [
@@ -3305,9 +3305,9 @@
     "topic:stormwind-guard": {
       "1": [
         {
-          "duration": 96.26122448979592,
-          "file": "Audio/Transport/full_topic_stormwind-guard-36b542e2803bcaefaca8/1-0000.mp3",
-          "sha256": "ab065b6d6cf3934d1735e744385cfdd00a9ebe4c269105f0b964b7be2ffa0428",
+          "duration": 98.40326530612245,
+          "file": "Audio/Transport/full_topic_stormwind-guard-00e0a6a03bd34133a570/1-0000.mp3",
+          "sha256": "afbc6e7e10ae3beacecb5e100b14005839ad49960638f76559d93bd27983e633",
           "start": 0
         }
       ],
@@ -3319,12 +3319,12 @@
         ]
       },
       "fullHash": "1c1d08",
-      "generation": "d984bb166afba65d15c4",
+      "generation": "fba7e3f9022d74f5f7d7",
       "hash": "1c1d08",
       "source": {
-        "duration": 96.287347,
+        "duration": 98.429388,
         "file": null,
-        "sha256": "36b542e2803bcaefaca8a6a8f7a785a01e11b70fe25ca67660cadffe4d959baf"
+        "sha256": "00e0a6a03bd34133a57003ceaac39a3ec898b5f819e8400c3b3f832dad1f6a61"
       },
       "text": "Stormwind Guard. Across Elwynn and Redridge, the Stormwind Guard struggles to hold its ground. Political gridlock and distant campaigns leave scattered marshals short of aid as gnolls, orcs, and bandits press the kingdom's borders. The Stormwind Guard patrols the roads and watchtowers that bind the kingdom together. Appointed marshals defend the outlying settlements: Marshal McBride in Northshire Valley, Marshal Dughan in Goldshire, and Marshal Marris in Lakeshire. They gather recruits and keep order. Between posts such as Westbrook Garrison, they ride brown horses prized for their stamina. Since the Third War, the Guard has kept Elwynn Forest safe and quiet. In recent years, though, crisis has come. King Varian Wrynn has vanished, and the kingdom's standing army is tied down abroad, leaving regional garrisons with little aid. At Westbrook Garrison, Deputy Rainer struggles to hold the western border against Riverpaw gnolls and Defias thieves. Local commanders now depend on visiting adventurers for crucial security work and bounties. The crown kept a tenuous military presence in the Redridge Mountains, even as Duskwood and Westfall were abandoned. The Guard's position there is desperate. Shadowhide gnolls and Blackrock orcs from the Burning Steppes overwhelmed the soldiers and drove them from Stonewatch Keep. In Lakeshire, blacksmith Verner Osgood uses iron to keep guards equipped. Exhausted sentries watch the road for the 2nd Battalion, which never arrives."
     },
@@ -3903,9 +3903,9 @@
     "zone:deadwind": {
       "1": [
         {
-          "duration": 114.8865306122449,
-          "file": "Audio/Transport/full_zone_deadwind-8d99524be2591141825a/1-0000.mp3",
-          "sha256": "a4cf900b18e9ee41b155b72ca974c4e4c933983c7af5d58c6deaf08dcaa254d1",
+          "duration": 116.89795918367348,
+          "file": "Audio/Transport/full_zone_deadwind-49d48618984f57071dbf/1-0000.mp3",
+          "sha256": "25049214d809b284a2b4a2019978a6937d33f37fd07d0ddb1e0b26faee154e4b",
           "start": 0
         }
       ],
@@ -3916,15 +3916,15 @@
           "1"
         ]
       },
-      "fullHash": "7a4708",
-      "generation": "c1b578f66d85683099f3",
+      "fullHash": "b6968c",
+      "generation": "2a498080afe3b469e464",
       "hash": "7990db",
       "source": {
-        "duration": 114.912653,
+        "duration": 116.924082,
         "file": null,
-        "sha256": "8d99524be2591141825a759ba681f6b1c8c81330301bbdc83e3628db5db769bf"
+        "sha256": "49d48618984f57071dbfc27060bb0a00a765fe6a61d5904fb5d8bef2040d6c3b"
       },
-      "text": "Deadwind Pass. A foul wind sweeps Deadwind Pass, where the road runs between Duskwood and the Swamp of Sorrows. Karazhan rises at the heart of the pass, its ruined tower still tainted by Medivh's death. Ogres and ghosts haunt the canyon, and no town offers shelter. Deadwind Pass lies between Duskwood and the Swamp of Sorrows. Its ravines cut through pale stone and petrified wood. Once counted as part of the Redridge Mountains, the pass is now a hollow scar. A foul wind tears through the gorge, and sudden lightning under a gray sky makes metal arms dangerous to carry.\n\nTotemic effigies hang from dead branches beside the main road, warning travelers to keep moving. No fertile soil or mineable veins offer reason to stay. No town or flight master can give aid. Karazhan dominates Deadwind Pass, built above a powerful meeting of ley lines. The tower was Guardian Medivh's stronghold, where he plotted to open the Dark Portal and bring ruin to Stormwind. During the First War, Lord Anduin Lothar and the young Khadgar led an expedition into the tower after Medivh's madness and possession came to light. They killed him there.\n\nHis death released fel taint across the pass and Duskwood. Karazhan remains an ominous ruin, and its unstable magic still leaks into the land. South of the main road, Deadwind ogres hold the territory around the Vice. Clad in foul rags and armed with jagged iron, they ambush anyone who ventures near the southern road. Reports say they serve a hidden master nearby.\n\nFarther south, Morgan's Plot holds the skeletal remains of a hamlet that once served the tower. Ruins above ground and twisting cellars echo with wailing phantoms and restless shades, the dead left by Karazhan's unleashed sorcery."
+      "text": "Deadwind Pass. A foul wind sweeps Deadwind Pass, where the road runs between Duskwood and the Swamp of Sorrows. Karazhan rises at the heart of the pass, its ruined tower still tainted by Medivh's death. Ogres and ghosts haunt the canyon, and no town offers shelter. Deadwind Pass is a lonely road that few travelers walk by choice. Its ravines cut through pale stone and petrified wood. Once counted as part of the Redridge Mountains, the pass is now a hollow scar. A foul wind tears through the gorge, and sudden lightning under a gray sky makes metal arms dangerous to carry.\n\nTotemic effigies hang from dead branches beside the main road, warning travelers to keep moving. No fertile soil or mineable veins offer reason to stay. No town or flight master can give aid. Karazhan dominates Deadwind Pass, built above a powerful meeting of ley lines. The tower was Guardian Medivh's stronghold, where he plotted to open the Dark Portal and bring ruin to Stormwind. During the First War, Lord Anduin Lothar and the young Khadgar led an expedition into the tower after Medivh's madness and possession came to light. They killed him there.\n\nHis death released fel taint across the pass and Duskwood. Karazhan remains an ominous ruin, and its unstable magic still leaks into the land. South of the main road, Deadwind ogres hold the territory around the Vice. Clad in foul rags and armed with jagged iron, they ambush anyone who ventures near the southern road. Reports say they serve a hidden master nearby.\n\nFarther south, Morgan's Plot holds the skeletal remains of a hamlet that once served the tower. Ruins above ground and twisting cellars echo with wailing phantoms and restless shades, the dead left by Karazhan's unleashed sorcery."
     },
     "zone:desolace": {
       "1": [
@@ -4085,9 +4085,9 @@
     "zone:elwynn": {
       "1": [
         {
-          "duration": 71.44489795918368,
-          "file": "Audio/Transport/full_zone_elwynn-f1d2421e6d3e33ab9be3/1-0000.mp3",
-          "sha256": "5c8524601ded4cb3be3495ae9a4320dc498d5648104d231d05db06caacda2adb",
+          "duration": 77.7926530612245,
+          "file": "Audio/Transport/full_zone_elwynn-0e0a2b4640a4e5b66dbc/1-0000.mp3",
+          "sha256": "5b018f5d46cca0024a3afac239197d4800a1d821cbd4ec5438add68911b5472c",
           "start": 0
         }
       ],
@@ -4099,12 +4099,12 @@
         ]
       },
       "fullHash": "c188aa",
-      "generation": "1f8572a54fde9f1049c9",
+      "generation": "f2e3f4b87b8fbe318b1e",
       "hash": "9881e6",
       "source": {
-        "duration": 71.47102,
+        "duration": 77.818776,
         "file": null,
-        "sha256": "f1d2421e6d3e33ab9be39db3b9bc3263293801c5a25126bffbbf91604f3efd55"
+        "sha256": "0e0a2b4640a4e5b66dbca4956c72023a337a15adb2ac3a215ab2364ed4b3bdd9"
       },
       "text": "Elwynn Forest. Elwynn Forest is good green country, and Stormwind lives off its timber and gold, its fish and grain. It ought to be a peaceful place. But vermin, stray beasts and brigands roam the woods. So Northshire Abbey sends its recruits out to deal with them. The forest runs south from Stormwind's gates, all the way down to the Nazferiti River. It rains a good deal here, and the fields are the richer for it. Behind the fields grow thick hardwoods, and their timber goes to the capital. Carts roll up from Goldshire and the Eastvale Logging Camp, loaded with grain and livestock, lumber and raw copper. Elwynn breeds horses too, and knights and travelers all over the kingdom are glad to own a sturdy Evendale horse. But these are uneasy days. The Stormwind Army is busy far away, so the marshals and deputies must make do with recruits who have never been tested. Kobolds have overrun the Fargodeep and Jasperlode mines. Riverpaw gnolls prowl the southwestern borders, and murlocs have taken the shores of Stone Cairn Lake and Crystal Lake.\n\nEven the wolves are newcomers. They fled the corruption across the river in Duskwood, and came over into Elwynn."
     },
@@ -4137,9 +4137,9 @@
     "zone:feralas": {
       "1": [
         {
-          "duration": 100.85877551020408,
-          "file": "Audio/Transport/full_zone_feralas-4b68e5654963cb6750d3/1-0000.mp3",
-          "sha256": "05a48da0ac998a4284db00a9f2c596fbf130d840d7028a61085371b3a9353a1c",
+          "duration": 99.94448979591837,
+          "file": "Audio/Transport/full_zone_feralas-878296366d2721bae792/1-0000.mp3",
+          "sha256": "712b159b605148f9cd79bcf3373518e52503b08f8f442c3848da7bfb0974bbb1",
           "start": 0
         }
       ],
@@ -4150,15 +4150,15 @@
           "1"
         ]
       },
-      "fullHash": "2250de",
-      "generation": "9a923b29f84d063cfdbb",
+      "fullHash": "85dfa5",
+      "generation": "513f0a4afda369f29961",
       "hash": "f6fa49",
       "source": {
-        "duration": 100.884898,
+        "duration": 99.970612,
         "file": null,
-        "sha256": "4b68e5654963cb6750d3f04fe970cb48ee93712bbe1847ef1eac01be6e2853a9"
+        "sha256": "878296366d2721bae79248e39fcddd8349180b41b6be374759ec5e5e5e1726b7"
       },
-      "text": "Feralas. In Feralas, rainforest endures between Desolace, Thousand Needles, and the Veiled Sea. Mountain walls shelter an ancient wilderness of overgrown Kaldorei ruins and primordial beasts. Highborne remnants, Gordunni ogres, and rival Alliance and Horde outposts contend for its reaches. You enter a rainforest still green while Desolace and Thousand Needles lie dry nearby. Mountain ranges keep the wastes at bay, sheltering ancient growth beneath warm, misty air and towering waterfalls. Much of Kalimdor looked this way before the Great Sundering. Over the ages, jungle growth swallowed the monuments of the Kaldorei who once ruled here, hiding forgotten temples and pavilions beneath moss and ferns. At Feralas's heart, Eldre'Thalas lies in ruins, now called Dire Maul. The Kaldorei built the city at their empire's height, but the Gordunni ogres have defiled its vast stone courtyards. The clan spreads through the valley, pillaging sacred sites, fouling pristine groves, and driving wildlife to defend its territory. Whispers speak of Highborne remnants and powers trapped for ten thousand years in Dire Maul's sealed chambers. Alliance and Horde expeditions have pushed into the jungle, where every crossing brings danger. At Feathermoon Stronghold on Sardor Isle, General Shandris Feathermoon leads Sentinels against the ogres and advancing naga. Farther east, Camp Mojache anchors the Horde against aggressive Woodpaw gnolls, hostile Grimtotem tauren, and relentless ogres. Neither faction controls Feralas's wild interior."
+      "text": "Feralas. In Feralas, rainforest endures between Desolace, Thousand Needles, and the Veiled Sea. Mountain walls shelter an ancient wilderness of overgrown Kaldorei ruins and primordial beasts. Highborne remnants, Gordunni ogres, and rival Alliance and Horde outposts contend for its reaches. Dry wastes lie close by in Desolace and Thousand Needles, yet here you find green rainforest. Mountain ranges keep the wastes at bay, sheltering ancient growth beneath warm, misty air and towering waterfalls. Much of Kalimdor looked this way before the Great Sundering. Over the ages, jungle growth swallowed the monuments of the Kaldorei who once ruled here, hiding forgotten temples and pavilions beneath moss and ferns. At Feralas's heart, Eldre'Thalas lies in ruins, now called Dire Maul. The Kaldorei built the city at their empire's height, but the Gordunni ogres have defiled its vast stone courtyards. The clan spreads through the valley, pillaging sacred sites, fouling pristine groves, and driving wildlife to defend its territory. Whispers speak of Highborne remnants and powers trapped for ten thousand years in Dire Maul's sealed chambers. Alliance and Horde expeditions have pushed into the jungle, where every crossing brings danger. At Feathermoon Stronghold on Sardor Isle, General Shandris Feathermoon leads Sentinels against the ogres and advancing naga. Farther east, Camp Mojache anchors the Horde against aggressive Woodpaw gnolls, hostile Grimtotem tauren, and relentless ogres. Neither faction controls Feralas's wild interior."
     },
     "zone:gnomeregan": {
       "1": [
@@ -4319,9 +4319,9 @@
     "zone:moonglade": {
       "1": [
         {
-          "duration": 71.75836734693878,
-          "file": "Audio/Transport/full_zone_moonglade-eeaed9fb56a9b2849b79/1-0000.mp3",
-          "sha256": "60cfbf32642c9ba8837eaf88a6a48acbb336932fc25c358078954de3d9a5791d",
+          "duration": 73.84816326530613,
+          "file": "Audio/Transport/full_zone_moonglade-0e8124fe29cf5f4591ef/1-0000.mp3",
+          "sha256": "161d989c73ed3cf031d195852cb9db5694cdb0abcd3a5749ae13e36baa0409c6",
           "start": 0
         }
       ],
@@ -4333,12 +4333,12 @@
         ]
       },
       "fullHash": "59b97c",
-      "generation": "cbdf3bcc0d4702d9c0bc",
+      "generation": "36728fba7a08d3b7d910",
       "hash": "def14d",
       "source": {
-        "duration": 71.78449,
+        "duration": 73.848163,
         "file": null,
-        "sha256": "eeaed9fb56a9b2849b79cd05e93c0f100f954c65793cf8749dd5d7a4f053a261"
+        "sha256": "0e8124fe29cf5f4591efb54f01e2e2b601b02f88a8cef39d183a5d6512d90af8"
       },
       "text": "Moonglade. In Moonglade, druids of the Cenarion Circle gather beneath an endless twilight. The valley in northern Kalimdor shelters night elf and tauren druids, while travelers on foot brave Timbermaw Hold to reach it. Moonglade lies among the mountains north of Felwood and Winterspring. Beneath Elune's moon, twilight lingers over Lake Elune'ara, at the heart of a valley sacred since kaldorei civilization began. The Burning Legion left the glade untouched in both its ancient invasions and the recent Third War, held back by Cenarius and his offspring. Keeper Remulos watches over Moonglade now, guarding nature's balance in a refuge where factional conflict has no place. Malfurion Stormrage founded the Cenarion Circle millennia ago, and Moonglade remains its headquarters. In lakeside Nighthaven, druids learn from ancient traditions. After the Third War, the Circle welcomed tauren into its ranks, following Archdruid Hamuul Runetotem's teachings. Here, Alliance and Horde loyalties are set aside. Armed sentries keep the peace, and members who turn to violence face swift justice."
     },
@@ -4475,9 +4475,9 @@
     "zone:riverglades": {
       "1": [
         {
-          "duration": 101.90367346938775,
-          "file": "Audio/Transport/full_zone_riverglades-4f3c6cde9322a191eeb0/1-0000.mp3",
-          "sha256": "7dc75a4e158626dbb544325d4f3beffc8fa2fd7fbceb9d7518e3358cca51d8cc",
+          "duration": 103.7061224489796,
+          "file": "Audio/Transport/full_zone_riverglades-1e084c3186dac83c02a9/1-0000.mp3",
+          "sha256": "9e2775b9148c828117bc277f8457858161bdcdf4cc222db139dff56bab79a029",
           "start": 0
         }
       ],
@@ -4489,12 +4489,12 @@
         ]
       },
       "fullHash": "c6b144",
-      "generation": "9432408b75551ec13bd8",
+      "generation": "8b951accd3932b838fa8",
       "hash": "202c0d",
       "source": {
-        "duration": 101.929796,
+        "duration": 103.706122,
         "file": null,
-        "sha256": "4f3c6cde9322a191eeb022593be8b51401062bcc9aa62403cb4f09ac829f14b5"
+        "sha256": "1e084c3186dac83c02a9b20e82e0d656a7d159c14fc4e5628363ccec25bfcd47"
       },
       "text": "Riverglades. In Riverglades, human loyalists and Horde outposts still contest a valley east of the Badlands and Burning Steppes. Stormwind once claimed the region, but the Old Horde overran it in the First War. The Redridge Mountains lie southwest, the Swamp of Sorrows south, and Tanaris across the sea. Before the First War, Riverglades belonged to the Kingdom of Stormwind. Then the Old Horde swept through. Orcs sacked Sunnyglade but spared its mage tower to study human sorcery. They enslaved the townsfolk who survived. Stormwind soldiers tried to free the captives and rebuild, but the kingdom judged the valley lost and sent its strength to defend the core homelands. For years, the crown gave Riverglades little formal support. Stormwind's leaders left Riverglades behind, yet its human defenders never fully surrendered their homeland. Knight Commander Demar Brant leads the remaining loyalists of the legendary brotherhood of the horse. They hold farholde keep against the wilderness and hostile invaders. Nearby, the modern Horde keeps a strong presence at outposts such as rog'mar and bolder'ok. The old struggle over the glades continues. Riverglades follows the coast of the Forbidding Sea, among mountains and winding waterways. You can cross west through Blackrock Pass to the Burning Steppes, or travel southwest through Redridge Pass to the Redridge Mountains. South lies the Swamp of Sorrows. To the northwest, trails pass Twilight's Shroud into the Badlands. At powderfuse port, you can take a boat across the sea to steamwheedle port in Tanaris."
     },
@@ -4813,9 +4813,9 @@
     "zone:tanaris": {
       "1": [
         {
-          "duration": 76.19918367346939,
-          "file": "Audio/Transport/full_zone_tanaris-e8150515d4b26938566d/1-0000.mp3",
-          "sha256": "1f1679103ad289f5c60e4a85a106dacfed569ebd4e436b8e7ddb8d4f1fd3a780",
+          "duration": 77.08734693877551,
+          "file": "Audio/Transport/full_zone_tanaris-8f462e16661fce7a1933/1-0000.mp3",
+          "sha256": "9f7bf420fffbab655c6a59a46de0d7ea090ce54dcbc1f01d94a8388fc4551da4",
           "start": 0
         }
       ],
@@ -4826,15 +4826,15 @@
           "1"
         ]
       },
-      "fullHash": "9bf3c2",
-      "generation": "95d7cf69c3896865a7f8",
+      "fullHash": "c60fcb",
+      "generation": "e1981344562a5a55e48a",
       "hash": "f09fd8",
       "source": {
-        "duration": 76.225306,
+        "duration": 77.113469,
         "file": null,
-        "sha256": "e8150515d4b26938566da9b6254a9e8615c71e4ad13608c8e088ce9a07524cac"
+        "sha256": "8f462e16661fce7a193370bf2b3498cdb24abf138e695a5e825ec5af99d5e241"
       },
-      "text": "Tanaris. In Tanaris, goblins trade beneath a fierce sun as dangers stir in the sands. Gadgetzan welcomes both the Alliance and the Horde, while Sandfury trolls, silithid, and ancient powers hold the dunes beyond. Tanaris lies beneath a fierce sun, and sand covers much of the land. Within Zul'Farrak's walls, the Sandfury trolls guard their isolated home. Hyenas, basilisks, and scorpids roam the desert floor. Tunnels wind beneath the hot earth. Close to the goblins' island homeland of Kezan, Tanaris has become a trading ground for the Steamwheedle Cartel. From walled Gadgetzan to the docks of steamwheedle port, the goblins welcome coin from the Alliance and the Horde alike. Bruisers keep the peace, yet Southsea Freebooters still harass ships and dig sites along the coast. Tanaris holds powers older than mortal empires. In the east, the Caverns of Time belong to Nozdormu and the bronze dragonflight. Their drakes sometimes ride the desert thermals.\n\nFarther south, massive stone gates mark the titan complex of Uldum. Silithid swarms burrow outward from nests such as the Gaping Chasm and the Noxious Lair."
+      "text": "Tanaris. In Tanaris, goblins trade beneath a fierce sun as dangers stir in the sands. Gadgetzan welcomes both the Alliance and the Horde, while Sandfury trolls, silithid, and ancient powers hold the dunes beyond. Beyond Gadgetzan, sand covers much of Tanaris under the fierce sun. Within Zul'Farrak's walls, the Sandfury trolls guard their isolated home. Hyenas, basilisks, and scorpids roam the desert floor. Tunnels wind beneath the hot earth. Close to the goblins' island homeland of Kezan, Tanaris has become a trading ground for the Steamwheedle Cartel. From walled Gadgetzan to the docks of steamwheedle port, the goblins welcome coin from the Alliance and the Horde alike. Bruisers keep the peace, yet Southsea Freebooters still harass ships and dig sites along the coast. Tanaris holds powers older than mortal empires. In the east, the Caverns of Time belong to Nozdormu and the bronze dragonflight. Their drakes sometimes ride the desert thermals.\n\nFarther south, massive stone gates mark the titan complex of Uldum. Silithid swarms burrow outward from nests such as the Gaping Chasm and the Noxious Lair."
     },
     "zone:teldrassil": {
       "1": [
@@ -5196,20 +5196,12 @@
       3083,
       3235
     ],
-    "05a48da0ac998a4284db00a9f2c596fbf130d840d7028a61085371b3a9353a1c": [
-      263,
-      523,
-      816,
-      1043,
-      1327,
-      1672,
-      1841,
-      2048,
-      2299,
-      2621,
-      2887,
-      3106,
-      3392
+    "061688d42d322ef23ca11e5f6f67ba16fcff755c0612acadf12bfc7e2abab25d": [
+      642,
+      855,
+      1030,
+      1284,
+      1543
     ],
     "06eefb879a3da98199cec9aef1b697d799cde5df798b44db76f29ee598d593bf": [
       257,
@@ -5303,6 +5295,34 @@
       2348,
       2543
     ],
+    "109398d4b459acb8d40e491b61798fc9c5014ca089548fa2da528579bc2969f1": [
+      284,
+      448,
+      673,
+      985,
+      1125,
+      1264,
+      1450
+    ],
+    "13a803f59c872fe3aadd1c4a66f4eccf514bfbb305e50affe01b535c33dec0a5": [
+      443,
+      594,
+      812,
+      946,
+      1198,
+      1358,
+      1518,
+      1760,
+      1902,
+      2080,
+      2416,
+      2583,
+      2729,
+      3196,
+      3384,
+      3532,
+      3689
+    ],
     "14be1438f7b158d498b8148c4143d9baadca9263088afb213a01114089792a5e": [
       213,
       405,
@@ -5318,6 +5338,17 @@
       2845,
       2979
     ],
+    "161d989c73ed3cf031d195852cb9db5694cdb0abcd3a5749ae13e36baa0409c6": [
+      272,
+      441,
+      604,
+      772,
+      1098,
+      1759,
+      2031,
+      2200,
+      2491
+    ],
     "16a737a50a9b9b70650e5b7d6e0cebdcf42c45146057331fb462cb98d4419e1b": [
       182,
       520,
@@ -5332,14 +5363,6 @@
       2460,
       2662,
       2806
-    ],
-    "16e77998696c862f95b19b563ad4773d655687a5454d7305362f58937622f496": [
-      208,
-      561,
-      802,
-      993,
-      1140,
-      1393
     ],
     "175c47534aac38153a98a151e8611e764b538d11937b009ce716adb76feca31a": [
       207,
@@ -5384,14 +5407,15 @@
       3253,
       3426
     ],
-    "1b3cce51d8f671807c9986bf91c40b0628fde94fca5867dec3d343d4a27f67c6": [
-      262,
-      564,
-      724,
-      885,
-      1104,
-      1327,
-      1499
+    "1a4df7f4e86fe4356f27156617e8f1ae4860f6560d19bbe06ce9825faecb2d0f": [
+      173,
+      308,
+      582,
+      825,
+      1017,
+      1217,
+      1365,
+      1579
     ],
     "1c06031572997e1c93eff33220eea16fb043f0d5c8c8c87e781f1eab9deed29a": [
       231,
@@ -5513,30 +5537,6 @@
       3006,
       3240
     ],
-    "1f1679103ad289f5c60e4a85a106dacfed569ebd4e436b8e7ddb8d4f1fd3a780": [
-      232,
-      564,
-      739,
-      939,
-      1200,
-      1477,
-      1750,
-      2006,
-      2485,
-      2667
-    ],
-    "230dc5f90867e4d8348ce4ade97b5c1b794f11fc4e11bf058e641ce6049b3b9b": [
-      198,
-      346,
-      646,
-      900,
-      1157,
-      1376,
-      1549,
-      1868,
-      2019,
-      2183
-    ],
     "234e6e140d77dd4fee5979d8bb2a4f0475e67370c932aa86756467fb026fece8": [
       190,
       487,
@@ -5554,6 +5554,26 @@
       3058,
       3360,
       3533
+    ],
+    "25049214d809b284a2b4a2019978a6937d33f37fd07d0ddb1e0b26faee154e4b": [
+      310,
+      542,
+      727,
+      884,
+      1028,
+      1219,
+      1506,
+      1756,
+      2040,
+      2517,
+      2747,
+      2939,
+      3093,
+      3324,
+      3501,
+      3739,
+      3875,
+      4110
     ],
     "26b953e7404ba0a021cbe25a1b8fca9a6cb85ae98febb630f7e31eee6a7b2160": [
       238,
@@ -5594,6 +5614,10 @@
       1836,
       2030,
       2207
+    ],
+    "2a5dea68cbfd1b795de1252aeb0815bf83ee63d4cac74ed9d9805852bb511538": [
+      341,
+      536
     ],
     "2c12dd51655ad32aad0317a28adb60cb43c5ebae1c3b9cd39ab1b36481c56738": [
       224,
@@ -5646,27 +5670,6 @@
       2626,
       2848,
       3097
-    ],
-    "32cb6750972d67dfea4597e9295f1a5d3006bb52110f28f2fc546e3707131272": [
-      217,
-      356,
-      507,
-      652,
-      873,
-      1071,
-      1313,
-      1611,
-      1820,
-      1967,
-      2144,
-      2461,
-      2620,
-      2772,
-      3233,
-      3449,
-      3598,
-      3878,
-      4081
     ],
     "33356755c81ece7a8c2b9ce9fccbfd5c29f10ae08cc17723b3ad989390678af0": [
       218,
@@ -5856,50 +5859,6 @@
       4127,
       4299
     ],
-    "402c8b023080a22997eab0546c9d3e631fa805f7e495209844dcdd655dba36d7": [
-      240,
-      589,
-      910,
-      1138,
-      1401,
-      1586,
-      1788,
-      2014,
-      2164,
-      2368,
-      2605,
-      2791,
-      2951,
-      3114,
-      3276
-    ],
-    "4127f62638100ab5e5d5a10ebf2c2123bb0b1570bb32c86db41f81d909bf9d54": [
-      269,
-      542,
-      753,
-      927,
-      1319,
-      1619,
-      1779,
-      2125,
-      2483
-    ],
-    "4166b3d9a810c80da467aaccd8771734e621e8bf6afeb1370b1e8aa6f50670e8": [
-      253,
-      439,
-      601,
-      746,
-      906,
-      1131,
-      1389,
-      1620,
-      1961,
-      2102,
-      2298,
-      2487,
-      2765,
-      2903
-    ],
     "4241b48a430e621a08d925087155c7ab3ac43199a28c2bd964a8c03a963a1a3a": [
       231,
       593,
@@ -5914,6 +5873,21 @@
       2617,
       2758,
       3127
+    ],
+    "429704b7dbd633df36dda330ab7502380f6397f61d20cd6e298e812f315456cf": [
+      150,
+      358,
+      562,
+      722,
+      859,
+      1016
+    ],
+    "42d58a2184af530d070c13c9cb150461c496bc2e10f2d49df8d19165e0c87f07": [
+      209,
+      393,
+      750,
+      897,
+      1055
     ],
     "43d4adcaf43bf550fc5ceaf5118f61eee11076c9f89956b4f69ab1e99e422218": [
       220,
@@ -6003,6 +5977,20 @@
       3467,
       3648,
       3807
+    ],
+    "476d3cfbff51bb4d51e6ca870987df3da43d9751498848af4e16b11f9c96658c": [
+      301,
+      650,
+      967,
+      1212,
+      1477,
+      1660,
+      1853,
+      2230,
+      2666,
+      2850,
+      3011,
+      3315
     ],
     "482c41a39beb2929a9be9ef5ec60ccf4bdaa1e11194d752f9650d203271b13ca": [
       258,
@@ -6126,16 +6114,6 @@
       516,
       916
     ],
-    "4d35b2f22029169e169d7ec5bc76f1e43ca2c85912c8c2a2d94af4e51e45c648": [
-      199,
-      414,
-      636,
-      1008,
-      1143,
-      1360,
-      1508,
-      1659
-    ],
     "4eaf3a13b413671f24822e8fca7b1111c44c6e70a03134821f7a7923798d1f2e": [
       280,
       687,
@@ -6164,6 +6142,19 @@
       2151,
       2527,
       3121
+    ],
+    "4fccabee2807d48156adf8288d6bca9f7d8165b935eeca7e3090e8e2959a7413": [
+      135,
+      559,
+      731,
+      963,
+      1145,
+      1323,
+      1516,
+      1824,
+      1974,
+      2277,
+      2442
     ],
     "5175a4927de3adf27ee1567a2f230868f6be6acabaf31dfbd000d8c5d00476b8": [
       284,
@@ -6265,13 +6256,17 @@
       1748,
       1986
     ],
-    "58cbb4771fc1530729d98146d1c3d145d435812bd25446abaebee8ca2f82eaee": [
-      222,
-      609,
-      812,
-      1024,
-      1252,
-      1508
+    "5b018f5d46cca0024a3afac239197d4800a1d821cbd4ec5438add68911b5472c": [
+      337,
+      578,
+      734,
+      1095,
+      1281,
+      1570,
+      1858,
+      2230,
+      2378,
+      2686
     ],
     "5bff123339cd20e22ef467811d2e589c6202931f1d87ca7cf68eec3618cea4c6": [
       228,
@@ -6281,21 +6276,6 @@
       1177,
       1384,
       1655
-    ],
-    "5c8524601ded4cb3be3495ae9a4320dc498d5648104d231d05db06caacda2adb": [
-      260,
-      482,
-      639,
-      841,
-      989,
-      1153,
-      1298,
-      1449,
-      1726,
-      1896,
-      2066,
-      2204,
-      2484
     ],
     "5f8deed5d40d63ee89f061522e413c5adb7019d8e1b242f67c3aef670ea1645c": [
       216,
@@ -6334,19 +6314,6 @@
       2230,
       2508,
       2863
-    ],
-    "60cfbf32642c9ba8837eaf88a6a48acbb336932fc25c358078954de3d9a5791d": [
-      233,
-      416,
-      571,
-      741,
-      1066,
-      1505,
-      1699,
-      1965,
-      2127,
-      2283,
-      2540
     ],
     "60f5ebfa1fe4339ef40b0e1f4e47b4a1f6d093b8047fd81043798a7460a2a886": [
       226,
@@ -6504,22 +6471,21 @@
       3326,
       3559
     ],
-    "6fcec65620c421b0bc4f15d1f6719a9e0e0fcb86660eb00e4d8f6482bb1f4bfc": [
-      189,
-      459,
-      600,
-      773,
+    "712b159b605148f9cd79bcf3373518e52503b08f8f442c3848da7bfb0974bbb1": [
+      282,
+      502,
+      771,
       919,
-      1058,
-      1298,
-      1459,
-      1615,
-      1961,
-      2109,
-      2380,
-      2558,
-      2733,
-      2987
+      1105,
+      1292,
+      1612,
+      1780,
+      1981,
+      2245,
+      2580,
+      2851,
+      3070,
+      3362
     ],
     "71beef1b0a132cca7568f65c431a8d8d75032bef10380d7611f272e61062b6fc": [
       219,
@@ -6637,6 +6603,23 @@
       4322,
       4583
     ],
+    "7a9e92ec403939d9c955663b3dd67c2fd641e2dd6634d61a89112e21e2954ce7": [
+      165,
+      354,
+      612,
+      988,
+      1246,
+      1550,
+      1805,
+      1971,
+      2202,
+      2519,
+      2709,
+      2904,
+      3164,
+      3407,
+      3591
+    ],
     "7ab51d5844b660c84511a103d8eeede615b7938df4f85c0481a6da3000dfa79b": [
       364,
       624,
@@ -6694,24 +6677,6 @@
       3607,
       3811,
       3999
-    ],
-    "7dc75a4e158626dbb544325d4f3beffc8fa2fd7fbceb9d7518e3358cca51d8cc": [
-      314,
-      516,
-      788,
-      1048,
-      1488,
-      1692,
-      1858,
-      2128,
-      2356,
-      2524,
-      2877,
-      3093,
-      3244,
-      3397,
-      3551,
-      3736
     ],
     "800118e5fb85149e8e0bb4fd0da7316db5f33dc13113a39c5a0f88920ac88180": [
       181,
@@ -6794,6 +6759,17 @@
       2863,
       3020
     ],
+    "8520d41c5148b5f6c91ba95d6ac35e25c2db73e8c3ed3c745d7c0f8f0735802e": [
+      305,
+      607,
+      868,
+      1097,
+      1409,
+      1710,
+      1870,
+      2159,
+      2372
+    ],
     "854f2bce3a6e4c38cdf16d9f080532e6c923b22f8e878161e518d9d02045af3c": [
       241,
       550,
@@ -6865,6 +6841,14 @@
       4991,
       5240,
       5557
+    ],
+    "947f44a0ed3c6274eafac7abc7a9aeb07cda9e32e1f9a9eff8e5e91eda571b9e": [
+      264,
+      595,
+      797,
+      993,
+      1138,
+      1408
     ],
     "96f9458339241af6931bbd097e25ab2497f3358752d85b98041d859da8a7fc05": [
       212,
@@ -6977,6 +6961,35 @@
       3906,
       4306
     ],
+    "9e2775b9148c828117bc277f8457858161bdcdf4cc222db139dff56bab79a029": [
+      352,
+      559,
+      830,
+      1011,
+      1292,
+      1727,
+      1893,
+      2149,
+      2379,
+      2550,
+      2917,
+      3440,
+      3685
+    ],
+    "9f7bf420fffbab655c6a59a46de0d7ea090ce54dcbc1f01d94a8388fc4551da4": [
+      268,
+      600,
+      785,
+      988,
+      1250,
+      1508,
+      1791,
+      2051,
+      2221,
+      2380,
+      2517,
+      2710
+    ],
     "a1319ea3c02106f7771cbab14587f6ce22e10972029b612001bf9ea1871ec831": [
       316,
       667,
@@ -7026,26 +7039,6 @@
       5823,
       6069
     ],
-    "a4cf900b18e9ee41b155b72ca974c4e4c933983c7af5d58c6deaf08dcaa254d1": [
-      273,
-      508,
-      685,
-      834,
-      974,
-      1159,
-      1447,
-      1604,
-      1972,
-      2182,
-      2462,
-      2691,
-      2876,
-      3024,
-      3260,
-      3448,
-      3678,
-      4051
-    ],
     "a5719d8d5fb0eb55db871561be62deab5356a614dceef7efd1d981face015d4b": [
       253,
       390,
@@ -7071,20 +7064,20 @@
       1928,
       2096
     ],
-    "ab065b6d6cf3934d1735e744385cfdd00a9ebe4c269105f0b964b7be2ffa0428": [
-      216,
-      585,
-      788,
-      1014,
-      1177,
-      1514,
-      1701,
-      2115,
-      2392,
-      2621,
-      2886,
-      3277,
-      3478
+    "abf8dd8be4248c5b7fc881ea2da396746a9f81583f74862295d6b2d414c4f4a2": [
+      304,
+      498,
+      676,
+      815,
+      968,
+      1226,
+      1484,
+      1711,
+      2080,
+      2228,
+      2419,
+      2679,
+      3007
     ],
     "ae1224e38a4159ebbc9d5bc4c5d262b2134459cd5230004fc8fc3204b96cdf6a": [
       237,
@@ -7093,6 +7086,23 @@
       1034,
       1313,
       1496
+    ],
+    "afbc6e7e10ae3beacecb5e100b14005839ad49960638f76559d93bd27983e633": [
+      154,
+      390,
+      531,
+      687,
+      887,
+      1104,
+      1263,
+      1589,
+      1780,
+      2179,
+      2462,
+      2691,
+      2963,
+      3351,
+      3559
     ],
     "b4bd994462a5ae3b06684679178acf326fe01e02e7201c1ccc7151e583c7eefb": [
       255,
@@ -7128,18 +7138,6 @@
       4760,
       5225,
       5514
-    ],
-    "b5edee4cd70ef8d60bc7ba3f67617f44939e8508efc9b0c7ac72938583b3a166": [
-      211,
-      506,
-      687,
-      940,
-      1120,
-      1318,
-      1629,
-      1770,
-      2062,
-      2223
     ],
     "b710cdcd373a0f8bc56bab70b926c164e7867c3c33a122fd97f86cd2d090a440": [
       235,
@@ -7342,20 +7340,6 @@
       3547,
       3740
     ],
-    "c361fbb98dc182a592e6864e39592247fb9d32bb94e1d55f7fd14b7f759f207f": [
-      223,
-      542,
-      828,
-      1087,
-      1234,
-      1440,
-      1587,
-      1791,
-      1986,
-      2134,
-      2305,
-      2501
-    ],
     "c4be6f2e4767b4485b007dd5b61776385b580d60d0c790b560a5a72e3bd9b9e0": [
       203,
       393,
@@ -7462,25 +7446,25 @@
       858,
       1056
     ],
-    "cc97c0fb283eb440375dc888e4133bb111bc34be7b2dfcb0baaf2cd2ca8050f4": [
-      220,
-      386,
-      619,
-      935,
-      1072,
-      1292
+    "cda8dd94b64ac8b4a96d1f1ee4e01290f18af7ce8e8451b65d6152aba498385d": [
+      182,
+      384,
+      625,
+      839,
+      1006,
+      1153,
+      1379,
+      1568,
+      1835,
+      2200,
+      2355,
+      2592
     ],
     "cdd38d2a103b1cc61df401aa4644706a627f0a607c6ec542cd6361ef7c80184e": [
       211,
       467,
       645,
       912
-    ],
-    "ce2bc2719a77f600a77532434133a988b82b3e26f76629fb688c5481ef25e5ae": [
-      278,
-      473,
-      725,
-      1001
     ],
     "cf7543a9ba36de8e5f8d1907a5a05512e005010d064c5b2ab83ca836947244f3": [
       233,
@@ -7501,6 +7485,21 @@
       4687,
       4882,
       5290
+    ],
+    "d02d54fd04bb0037049429b3447010b8ad75f83b5e068ee0b3cd5264590755de": [
+      233,
+      607,
+      764,
+      908,
+      1255,
+      1391,
+      1539,
+      1876,
+      2015,
+      2283,
+      2450,
+      2611,
+      2846
     ],
     "d102b1e63d901cca2e470c361cd6d93e35882564209a585ef129b7e4f4ed4341": [
       196,
@@ -7557,10 +7556,6 @@
       2082,
       2331
     ],
-    "d490bf156594e555a453c027fbacd4103d876c9ca3c8b01ecf159e506cea2da3": [
-      314,
-      531
-    ],
     "d4d5edd54b61b777195bf88a813ab396c3cf5fd2a00153c1f30845c71bab0938": [
       236,
       483,
@@ -7589,6 +7584,18 @@
       1034,
       1181,
       1316
+    ],
+    "d68cf8fbc6996795b8974015ff40aec3eee74ebdafa8e854dd59739d9dfeb844": [
+      147,
+      726,
+      985,
+      1250,
+      1468,
+      1653,
+      1791,
+      2000,
+      2152,
+      2307
     ],
     "d6d13416ced7853ab138efbe82bbe98f8c250ad38e66760cffd4fdf674fde13e": [
       277,
@@ -7729,12 +7736,6 @@
       3659,
       4026
     ],
-    "e1505a3e5c80327f11016184b88d7d271760de50394a1615aae92614185bb8b5": [
-      289,
-      688,
-      1027,
-      1223
-    ],
     "e2d6047f5be57537123e9fe69805e284474d722662bad9922c55f088826bd8a6": [
       213,
       471,
@@ -7765,6 +7766,17 @@
       2463,
       2818,
       3211
+    ],
+    "e4abd2afb1fb4379dfeecfaae7fd68515aa25e6a8733283681e8e96a01e6989c": [
+      166,
+      319,
+      578,
+      744,
+      1129,
+      1363,
+      1551,
+      1707,
+      1907
     ],
     "e5b663e50ca2daff1443d4a3dd921ae4164a33acd15bba767435730462964cf7": [
       208,
@@ -7899,6 +7911,17 @@
       2386,
       2665
     ],
+    "eabb31434bc4fc8863619a2fb47fb2e8b9a2700dd3e5e7d894acaa6a8820af71": [
+      294,
+      526,
+      791,
+      946,
+      1235,
+      1401,
+      1671,
+      1848,
+      2019
+    ],
     "ed1816a1056db0e01da8efb265110d882fc1adcbe0471d8ad62e3cf663b9fd71": [
       276,
       552,
@@ -7975,34 +7998,6 @@
       1069,
       1355,
       1515
-    ],
-    "f80b4dc35c81dcb24834b91a471f763b8cb49526e19771e5b116403375a4e272": [
-      271,
-      558,
-      773,
-      927,
-      1196,
-      1449,
-      1667,
-      1838,
-      2079,
-      2224
-    ],
-    "f9853d02a3a4794d82756c3a867319a0962fc382b7c13606caf924d92b9418c3": [
-      246,
-      516,
-      873,
-      1259,
-      1575,
-      1819,
-      1999,
-      2243,
-      2566,
-      2764,
-      2965,
-      3263,
-      3504,
-      3696
     ],
     "faba45a090296f64161935a020e79afd34bae9994264e681a436e0efb71057b3": [
       293,
@@ -8111,10 +8106,8 @@
       "2636": 3,
       "574": 1
     },
-    "05a48da0ac998a4284db00a9f2c596fbf130d840d7028a61085371b3a9353a1c": {
-      "1841": 2,
-      "2887": 3,
-      "816": 1
+    "061688d42d322ef23ca11e5f6f67ba16fcff755c0612acadf12bfc7e2abab25d": {
+      "855": 1
     },
     "06eefb879a3da98199cec9aef1b697d799cde5df798b44db76f29ee598d593bf": {
       "2317": 2,
@@ -8142,17 +8135,27 @@
       "1636": 2,
       "637": 1
     },
+    "109398d4b459acb8d40e491b61798fc9c5014ca089548fa2da528579bc2969f1": {
+      "1125": 2,
+      "448": 1
+    },
+    "13a803f59c872fe3aadd1c4a66f4eccf514bfbb305e50affe01b535c33dec0a5": {
+      "1902": 2,
+      "3196": 3,
+      "594": 1
+    },
     "14be1438f7b158d498b8148c4143d9baadca9263088afb213a01114089792a5e": {
       "1530": 2,
       "1963": 3,
       "405": 1
     },
+    "161d989c73ed3cf031d195852cb9db5694cdb0abcd3a5749ae13e36baa0409c6": {
+      "1759": 2,
+      "604": 1
+    },
     "16a737a50a9b9b70650e5b7d6e0cebdcf42c45146057331fb462cb98d4419e1b": {
       "1817": 2,
       "520": 1
-    },
-    "16e77998696c862f95b19b563ad4773d655687a5454d7305362f58937622f496": {
-      "561": 1
     },
     "175c47534aac38153a98a151e8611e764b538d11937b009ce716adb76feca31a": {
       "1721": 2,
@@ -8167,8 +8170,8 @@
       "2801": 3,
       "578": 1
     },
-    "1b3cce51d8f671807c9986bf91c40b0628fde94fca5867dec3d343d4a27f67c6": {
-      "564": 1
+    "1a4df7f4e86fe4356f27156617e8f1ae4860f6560d19bbe06ce9825faecb2d0f": {
+      "582": 1
     },
     "1c06031572997e1c93eff33220eea16fb043f0d5c8c8c87e781f1eab9deed29a": {
       "1671": 2,
@@ -8201,19 +8204,15 @@
       "2283": 2,
       "901": 1
     },
-    "1f1679103ad289f5c60e4a85a106dacfed569ebd4e436b8e7ddb8d4f1fd3a780": {
-      "1200": 2,
-      "2006": 3,
-      "564": 1
-    },
-    "230dc5f90867e4d8348ce4ade97b5c1b794f11fc4e11bf058e641ce6049b3b9b": {
-      "1376": 2,
-      "646": 1
-    },
     "234e6e140d77dd4fee5979d8bb2a4f0475e67370c932aa86756467fb026fece8": {
       "1982": 2,
       "3058": 3,
       "835": 1
+    },
+    "25049214d809b284a2b4a2019978a6937d33f37fd07d0ddb1e0b26faee154e4b": {
+      "2040": 2,
+      "3324": 3,
+      "727": 1
     },
     "26b953e7404ba0a021cbe25a1b8fca9a6cb85ae98febb630f7e31eee6a7b2160": {
       "2209": 2,
@@ -8226,6 +8225,9 @@
     "29d8eff570dea0d8974296061e4ad5639de83221f0a2f9a23ea78bdb809ff0e1": {
       "1561": 3,
       "614": 1
+    },
+    "2a5dea68cbfd1b795de1252aeb0815bf83ee63d4cac74ed9d9805852bb511538": {
+      "536": 1
     },
     "2c12dd51655ad32aad0317a28adb60cb43c5ebae1c3b9cd39ab1b36481c56738": {
       "1584": 2,
@@ -8240,11 +8242,6 @@
     "2f258f5035dbc71acfecb74a24dbb391c978238ce2eba0438c02a4e345bd0904": {
       "1449": 2,
       "639": 1
-    },
-    "32cb6750972d67dfea4597e9295f1a5d3006bb52110f28f2fc546e3707131272": {
-      "1967": 2,
-      "3233": 3,
-      "507": 1
     },
     "33356755c81ece7a8c2b9ce9fccbfd5c29f10ae08cc17723b3ad989390678af0": {
       "2732": 2,
@@ -8294,22 +8291,16 @@
       "3173": 3,
       "486": 1
     },
-    "402c8b023080a22997eab0546c9d3e631fa805f7e495209844dcdd655dba36d7": {
-      "2164": 2,
-      "910": 1
-    },
-    "4127f62638100ab5e5d5a10ebf2c2123bb0b1570bb32c86db41f81d909bf9d54": {
-      "1779": 2,
-      "753": 1
-    },
-    "4166b3d9a810c80da467aaccd8771734e621e8bf6afeb1370b1e8aa6f50670e8": {
-      "1961": 2,
-      "601": 1
-    },
     "4241b48a430e621a08d925087155c7ab3ac43199a28c2bd964a8c03a963a1a3a": {
       "1673": 2,
       "2399": 3,
       "593": 1
+    },
+    "429704b7dbd633df36dda330ab7502380f6397f61d20cd6e298e812f315456cf": {
+      "562": 1
+    },
+    "42d58a2184af530d070c13c9cb150461c496bc2e10f2d49df8d19165e0c87f07": {
+      "750": 1
     },
     "43d4adcaf43bf550fc5ceaf5118f61eee11076c9f89956b4f69ab1e99e422218": {
       "2039": 2,
@@ -8331,6 +8322,10 @@
       "2264": 2,
       "3273": 3,
       "743": 1
+    },
+    "476d3cfbff51bb4d51e6ca870987df3da43d9751498848af4e16b11f9c96658c": {
+      "2230": 2,
+      "967": 1
     },
     "482c41a39beb2929a9be9ef5ec60ccf4bdaa1e11194d752f9650d203271b13ca": {
       "2278": 2,
@@ -8370,10 +8365,6 @@
     "4b5914894dbb192b61a7cbd9bc0a28e419ae2c57ca510becd41b3084a93586d0": {
       "368": 1
     },
-    "4d35b2f22029169e169d7ec5bc76f1e43ca2c85912c8c2a2d94af4e51e45c648": {
-      "1508": 2,
-      "636": 1
-    },
     "4eaf3a13b413671f24822e8fca7b1111c44c6e70a03134821f7a7923798d1f2e": {
       "1878": 2,
       "2926": 3,
@@ -8383,6 +8374,10 @@
       "1485": 2,
       "2527": 3,
       "520": 1
+    },
+    "4fccabee2807d48156adf8288d6bca9f7d8165b935eeca7e3090e8e2959a7413": {
+      "1824": 2,
+      "731": 1
     },
     "5175a4927de3adf27ee1567a2f230868f6be6acabaf31dfbd000d8c5d00476b8": {
       "1978": 2,
@@ -8411,16 +8406,13 @@
       "1563": 2,
       "845": 1
     },
-    "58cbb4771fc1530729d98146d1c3d145d435812bd25446abaebee8ca2f82eaee": {
-      "812": 1
+    "5b018f5d46cca0024a3afac239197d4800a1d821cbd4ec5438add68911b5472c": {
+      "1858": 2,
+      "734": 1
     },
     "5bff123339cd20e22ef467811d2e589c6202931f1d87ca7cf68eec3618cea4c6": {
       "1177": 2,
       "595": 1
-    },
-    "5c8524601ded4cb3be3495ae9a4320dc498d5648104d231d05db06caacda2adb": {
-      "1726": 2,
-      "639": 1
     },
     "5f8deed5d40d63ee89f061522e413c5adb7019d8e1b242f67c3aef670ea1645c": {
       "2352": 2,
@@ -8433,10 +8425,6 @@
       "1789": 2,
       "2863": 3,
       "679": 1
-    },
-    "60cfbf32642c9ba8837eaf88a6a48acbb336932fc25c358078954de3d9a5791d": {
-      "1699": 2,
-      "571": 1
     },
     "60f5ebfa1fe4339ef40b0e1f4e47b4a1f6d093b8047fd81043798a7460a2a886": {
       "1551": 2,
@@ -8487,9 +8475,10 @@
       "2570": 3,
       "561": 1
     },
-    "6fcec65620c421b0bc4f15d1f6719a9e0e0fcb86660eb00e4d8f6482bb1f4bfc": {
-      "1961": 2,
-      "600": 1
+    "712b159b605148f9cd79bcf3373518e52503b08f8f442c3848da7bfb0974bbb1": {
+      "1780": 2,
+      "2851": 3,
+      "771": 1
     },
     "71beef1b0a132cca7568f65c431a8d8d75032bef10380d7611f272e61062b6fc": {
       "1098": 2,
@@ -8526,6 +8515,10 @@
       "3611": 3,
       "882": 1
     },
+    "7a9e92ec403939d9c955663b3dd67c2fd641e2dd6634d61a89112e21e2954ce7": {
+      "2519": 3,
+      "988": 1
+    },
     "7ab51d5844b660c84511a103d8eeede615b7938df4f85c0481a6da3000dfa79b": {
       "624": 1
     },
@@ -8542,11 +8535,6 @@
     "7cf7a0b74f74d72a7bcb82e9d155211817eb898d2b2f282383418c7dffa4939b": {
       "2789": 3,
       "747": 1
-    },
-    "7dc75a4e158626dbb544325d4f3beffc8fa2fd7fbceb9d7518e3358cca51d8cc": {
-      "1858": 2,
-      "2877": 3,
-      "788": 1
     },
     "800118e5fb85149e8e0bb4fd0da7316db5f33dc13113a39c5a0f88920ac88180": {
       "1862": 2,
@@ -8568,6 +8556,10 @@
     },
     "8449760105c555d6f7a9f9ce97bab2da8d5e351caa2f65f62c79c80a5ad58072": {
       "1938": 2,
+      "868": 1
+    },
+    "8520d41c5148b5f6c91ba95d6ac35e25c2db73e8c3ed3c745d7c0f8f0735802e": {
+      "1710": 2,
       "868": 1
     },
     "854f2bce3a6e4c38cdf16d9f080532e6c923b22f8e878161e518d9d02045af3c": {
@@ -8592,6 +8584,9 @@
       "3396": 3,
       "4786": 4,
       "713": 1
+    },
+    "947f44a0ed3c6274eafac7abc7a9aeb07cda9e32e1f9a9eff8e5e91eda571b9e": {
+      "595": 1
     },
     "96f9458339241af6931bbd097e25ab2497f3358752d85b98041d859da8a7fc05": {
       "2101": 2,
@@ -8620,6 +8615,16 @@
       "3113": 3,
       "516": 1
     },
+    "9e2775b9148c828117bc277f8457858161bdcdf4cc222db139dff56bab79a029": {
+      "1893": 2,
+      "2917": 3,
+      "830": 1
+    },
+    "9f7bf420fffbab655c6a59a46de0d7ea090ce54dcbc1f01d94a8388fc4551da4": {
+      "1250": 2,
+      "2051": 3,
+      "600": 1
+    },
     "a1319ea3c02106f7771cbab14587f6ce22e10972029b612001bf9ea1871ec831": {
       "667": 1
     },
@@ -8635,11 +8640,6 @@
       "2752": 2,
       "4676": 3
     },
-    "a4cf900b18e9ee41b155b72ca974c4e4c933983c7af5d58c6deaf08dcaa254d1": {
-      "1972": 2,
-      "3260": 3,
-      "685": 1
-    },
     "a5719d8d5fb0eb55db871561be62deab5356a614dceef7efd1d981face015d4b": {
       "1471": 2,
       "2469": 3,
@@ -8649,14 +8649,18 @@
       "1599": 2,
       "752": 1
     },
-    "ab065b6d6cf3934d1735e744385cfdd00a9ebe4c269105f0b964b7be2ffa0428": {
-      "1514": 2,
-      "2621": 4,
-      "585": 1
+    "abf8dd8be4248c5b7fc881ea2da396746a9f81583f74862295d6b2d414c4f4a2": {
+      "2080": 2,
+      "676": 1
     },
     "ae1224e38a4159ebbc9d5bc4c5d262b2134459cd5230004fc8fc3204b96cdf6a": {
       "1034": 2,
       "237": 1
+    },
+    "afbc6e7e10ae3beacecb5e100b14005839ad49960638f76559d93bd27983e633": {
+      "1589": 2,
+      "2691": 4,
+      "687": 1
     },
     "b4bd994462a5ae3b06684679178acf326fe01e02e7201c1ccc7151e583c7eefb": {
       "1584": 2,
@@ -8667,10 +8671,6 @@
       "3297": 3,
       "4313": 4,
       "839": 1
-    },
-    "b5edee4cd70ef8d60bc7ba3f67617f44939e8508efc9b0c7ac72938583b3a166": {
-      "1629": 2,
-      "687": 1
     },
     "b710cdcd373a0f8bc56bab70b926c164e7867c3c33a122fd97f86cd2d090a440": {
       "1758": 2,
@@ -8728,10 +8728,6 @@
       "3036": 3,
       "878": 1
     },
-    "c361fbb98dc182a592e6864e39592247fb9d32bb94e1d55f7fd14b7f759f207f": {
-      "1791": 2,
-      "828": 1
-    },
     "c4be6f2e4767b4485b007dd5b61776385b580d60d0c790b560a5a72e3bd9b9e0": {
       "1246": 2,
       "393": 1
@@ -8766,20 +8762,21 @@
       "301": 1,
       "858": 2
     },
-    "cc97c0fb283eb440375dc888e4133bb111bc34be7b2dfcb0baaf2cd2ca8050f4": {
-      "1072": 2,
-      "386": 1
+    "cda8dd94b64ac8b4a96d1f1ee4e01290f18af7ce8e8451b65d6152aba498385d": {
+      "1835": 2,
+      "839": 1
     },
     "cdd38d2a103b1cc61df401aa4644706a627f0a607c6ec542cd6361ef7c80184e": {
       "467": 1
-    },
-    "ce2bc2719a77f600a77532434133a988b82b3e26f76629fb688c5481ef25e5ae": {
-      "473": 1
     },
     "cf7543a9ba36de8e5f8d1907a5a05512e005010d064c5b2ab83ca836947244f3": {
       "1231": 1,
       "2500": 2,
       "3793": 3
+    },
+    "d02d54fd04bb0037049429b3447010b8ad75f83b5e068ee0b3cd5264590755de": {
+      "1876": 2,
+      "607": 1
     },
     "d102b1e63d901cca2e470c361cd6d93e35882564209a585ef129b7e4f4ed4341": {
       "1505": 2,
@@ -8798,9 +8795,6 @@
       "1571": 2,
       "517": 1
     },
-    "d490bf156594e555a453c027fbacd4103d876c9ca3c8b01ecf159e506cea2da3": {
-      "531": 1
-    },
     "d4d5edd54b61b777195bf88a813ab396c3cf5fd2a00153c1f30845c71bab0938": {
       "2014": 2,
       "3372": 3,
@@ -8809,6 +8803,10 @@
     "d5935a94a16949b08138bf03646ed927e92b1e57a4b9d67b13c2b997cdd9b80a": {
       "1034": 2,
       "382": 1
+    },
+    "d68cf8fbc6996795b8974015ff40aec3eee74ebdafa8e854dd59739d9dfeb844": {
+      "1468": 2,
+      "726": 1
     },
     "d6d13416ced7853ab138efbe82bbe98f8c250ad38e66760cffd4fdf674fde13e": {
       "558": 1
@@ -8850,9 +8848,6 @@
       "3263": 3,
       "693": 1
     },
-    "e1505a3e5c80327f11016184b88d7d271760de50394a1615aae92614185bb8b5": {
-      "688": 1
-    },
     "e2d6047f5be57537123e9fe69805e284474d722662bad9922c55f088826bd8a6": {
       "2069": 3,
       "3155": 4,
@@ -8862,6 +8857,10 @@
       "1472": 2,
       "2463": 3,
       "555": 1
+    },
+    "e4abd2afb1fb4379dfeecfaae7fd68515aa25e6a8733283681e8e96a01e6989c": {
+      "1363": 2,
+      "578": 1
     },
     "e5b663e50ca2daff1443d4a3dd921ae4164a33acd15bba767435730462964cf7": {
       "2063": 2,
@@ -8896,6 +8895,10 @@
       "1767": 2,
       "481": 1
     },
+    "eabb31434bc4fc8863619a2fb47fb2e8b9a2700dd3e5e7d894acaa6a8820af71": {
+      "1848": 2,
+      "791": 1
+    },
     "ed1816a1056db0e01da8efb265110d882fc1adcbe0471d8ad62e3cf663b9fd71": {
       "957": 1
     },
@@ -8920,14 +8923,6 @@
     "f3fbcbd9a0d6858ed9f365d901a8f72d241d2541d32540725711aca008334022": {
       "1069": 2,
       "380": 1
-    },
-    "f80b4dc35c81dcb24834b91a471f763b8cb49526e19771e5b116403375a4e272": {
-      "1449": 2,
-      "558": 1
-    },
-    "f9853d02a3a4794d82756c3a867319a0962fc382b7c13606caf924d92b9418c3": {
-      "2566": 3,
-      "873": 1
     },
     "faba45a090296f64161935a020e79afd34bae9994264e681a436e0efb71057b3": {
       "2593": 3,

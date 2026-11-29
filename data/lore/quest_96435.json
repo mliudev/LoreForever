@@ -1,0 +1,77 @@
+{
+ "key": "quest:96435",
+ "type": "quest",
+ "name": "A Fitting End",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96435
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Felflick wants the Ashen Reign leaders' remains taken to a bone pile near the slime pools. He means the pile to mark the warlocks as failures.",
+ "sections": [
+  {
+   "title": "A Grim Request",
+   "body": "Felflick, watching over the bloody bones, wants you to carry them west along the road. The bone pile near the slime pools is where he says the warlocks' failed experiments are left. He wants the Ashen Reign leaders' remains placed there as a public disgrace.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Felflick?",
+   "aliases": [
+    "felflick",
+    "who is felflick"
+   ],
+   "answer": "Felflick is the one asking you to take the Ashen Reign leaders' bones to the pile near the slime pools."
+  },
+  {
+   "q": "What does Felflick want done with the bones?",
+   "aliases": [
+    "bone pile task",
+    "where put the warlock bones"
+   ],
+   "answer": "Felflick wants you to put the Ashen Reign leaders' remains on the bone pile near the slime pools."
+  },
+  {
+   "q": "Why does Felflick want the bones there?",
+   "aliases": [
+    "why the pile",
+    "felflick's reason"
+   ],
+   "answer": "Felflick wants the world to know the Ashen Reign leaders were failures."
+  },
+  {
+   "q": "What is the bone pile used for?",
+   "aliases": [
+    "failed experiments pile",
+    "what's on the bone pile"
+   ],
+   "answer": "Felflick says the pile is where the warlocks' failed experiments go."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Warlock",
+   "text": "Felflick calls for the Ashen Reign warlocks' remains to be placed where their failed experiments are left."
+  }
+ ],
+ "keywords": [
+  "ashen reign",
+  "bone pile",
+  "failed experiments",
+  "felflick",
+  "slime pools",
+  "warlock bones"
+ ],
+ "related": [
+  "topic:warlock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Fitting End"
+ ]
+}

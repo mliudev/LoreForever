@@ -961,6 +961,24 @@ end
 
 -- The companion's data -----------------------------------------------------------------------------------------------
 
+-- Look up this character in a table Willo wrote (chars, historyChars[install], prepQuests, planQuests, prepEnds,
+-- skyBosses, prepCarry). On Forever's first session before a /reload save exists on disk, Willo only knows the
+-- character as Name-? (or Name-?#id for GUID-suffixed twins), so fall back to that key when Name-Forever is absent.
+function Journey.WilloChar(tbl)
+  if type(tbl) ~= "table" then return nil end
+  local key, name, realm = Journey.CharKey()
+  if type(key) ~= "string" then return nil end
+  if tbl[key] ~= nil then return tbl[key] end
+  if realm == "Forever" and type(name) == "string" then
+    local suffix = key:match("^.-%-Forever(#.+)$")
+    return tbl[name .. "-?" .. (suffix or "")]
+  elseif realm == nil then
+    local n, suffix = key:match("^(.-)%-Forever(#.+)$")
+    if not n then n = key:match("^(.-)%-Forever$") end
+    if n and n ~= "" then return tbl[n .. "-?" .. (suffix or "")] end
+  end
+end
+
 -- What the companion wrote for this character: { pictures = { {t, file, w, h, cap}, ... } (Pictures, below), pins =
 -- { {n, note, z, s, x, y, d}, ... } (Journey.Pins) }, or nil.
 function Journey.Data()
@@ -970,10 +988,10 @@ function Journey.Data()
   local installs = data.historyChars
   if type(archive) == "table" and type(archive.install) == "string" and type(installs) == "table" then
     local chars = installs[archive.install]
-    local mine = type(chars) == "table" and chars[(Journey.CharKey())]
+    local mine = Journey.WilloChar(chars)
     return type(mine) == "table" and mine or nil
   end
-  local mine = type(data.chars) == "table" and data.chars[(Journey.CharKey())]
+  local mine = Journey.WilloChar(data.chars)
   return type(mine) == "table" and mine or nil
 end
 
@@ -2977,11 +2995,12 @@ local function onBookPage()
     end
   end
   if not keeping() then return end
+  if ns.Capture and ns.Capture.ReadableText and not ns.Capture.ReadableText(text) then return end
   if ns.HistoryArchive then ns.HistoryArchive.Text("book", book.key, page, text) end
   if not (books[book.key] and books[book.key][page]) and not room() then return end
   books[book.key] = books[book.key] or {}
   books[book.key][page] = text
-  if ns.Capture then pcall(ns.Capture.NoteBook, book.key, page) end
+  if ns.Capture then pcall(ns.Capture.NoteBook, book.key, page, text) end
 end
 
 -- A boss you just beat: a chat link to its story, once a session (Options > Dungeon primer prompt). Groups ask "what's

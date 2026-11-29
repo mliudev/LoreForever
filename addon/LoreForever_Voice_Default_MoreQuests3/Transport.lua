@@ -154,11 +154,11 @@ P.transport["quest:1120"] = {
   },
 }
 P.transport["quest:1121"] = {
-  hash = "837967",
-  fullHash = "837967",
-  text = "Get the Goblins Drunk. At the Mirage Raceway, Kravel Koalbeard asks you to test Fool's Stout on a pit crew. Choose the goblins and carry the stout to the nearby Goblin Pit Boss before it goes bad. Kravel Koalbeard gives you Fool's Stout to test on one of the pit crews. If you choose the goblins, take it to the nearby Goblin Pit Boss at the Mirage Raceway. That choice tips the races toward the gnomes. The stout will go bad eventually, so Kravel warns you not to dawdle.",
+  hash = "d5b363",
+  fullHash = "d5b363",
+  text = "Get the Goblins Drunk. At the Mirage Raceway, Kravel Koalbeard asks you to test Fool's Stout on a pit crew. Choose the goblins and carry the stout to the nearby Goblin Pit Boss before it goes bad. Kravel Koalbeard leaves it to you which pit crew drinks the stout, the goblins or the gnomes. If you choose the goblins, take it to the nearby Goblin Pit Boss at the Mirage Raceway. That choice tips the races toward the gnomes. The stout will go bad eventually, so Kravel warns you not to dawdle.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1121-fe0e9cf659303f1f5e1f/1-0000.mp3", duration = 29.675102, start = 0},
+    {file = "Audio/Transport/full_quest_1121-ff6d4a00eda9db0aee04/1-0000.mp3", duration = 32.2612245, start = 0},
   },
 }
 P.transport["quest:1122"] = {
@@ -442,19 +442,19 @@ P.transport["quest:1218"] = {
   },
 }
 P.transport["quest:1219"] = {
-  hash = "e0c3e0",
-  fullHash = "e0c3e0",
-  text = "The Orc Report. In Dustwallow Marsh, you find a severed orc hand gripping a bone tube. Inside lies a dirt-stained parchment in Orcish, meant for a Theramore Lieutenant. In the loose dirt, you find a severed orc hand gripping a tube carved from bone. Inside is a dirt-stained parchment written in Orcish. It seems significant, and a Theramore Lieutenant is the one to show it to.",
+  hash = "96a7c1",
+  fullHash = "96a7c1",
+  text = "The Orc Report. In Dustwallow Marsh, you find a severed orc hand gripping a bone tube. Inside lies a dirt-stained parchment in Orcish, meant for a Theramore Lieutenant. A severed orc hand grips a tube carved from bone, and the tube is not empty. Inside is a dirt-stained parchment written in Orcish. It seems significant, and a Theramore Lieutenant is the one to show it to.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1219-682193f7eaea0a9e142e/1-0000.mp3", duration = 25.7044898, start = 0},
+    {file = "Audio/Transport/full_quest_1219-30767e19adeb47d0bed8/1-0000.mp3", duration = 28.0816327, start = 0},
   },
 }
 P.transport["quest:1220"] = {
-  hash = "3f5080",
-  fullHash = "3f5080",
-  text = "Captain Vimes. Near Theramore, Lieutenant Aden sends you to Captain Garran Vimes with an orc report and word of Horde spies. Lieutenant Aden sends you to Captain Garran Vimes with the orc report you found. Vimes reads orcish better than most, so Aden wants him to know that Horde spies are close to Theramore. You’ll find Vimes at the barracks on the northeastern side of Theramore Isle.",
+  hash = "688b4f",
+  fullHash = "688b4f",
+  text = "Captain Vimes. Near Theramore, Lieutenant Aden sends you to Captain Garran Vimes with an orc report and word of Horde spies. Lieutenant Aden wants a better reader of orcish to look at the report you found. Vimes reads orcish better than most, so Aden wants him to know that Horde spies are close to Theramore. You’ll find Vimes at the barracks on the northeastern side of Theramore Isle.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1220-2f7dcdb05d0b4b736212/1-0000.mp3", duration = 25.835102, start = 0},
+    {file = "Audio/Transport/full_quest_1220-2642e1b456ed451bb0c0/1-0000.mp3", duration = 26.88, start = 0},
   },
 }
 P.transport["quest:1222"] = {
@@ -546,19 +546,19 @@ P.transport["quest:1258"] = {
   },
 }
 P.transport["quest:1259"] = {
-  hash = "afc216",
-  fullHash = "afc216",
-  text = "Lieutenant Paval Reethe. In Theramore, Captain Garran Vimes asks you to learn who Lieutenant Paval Reethe is. Captain Garran Vimes does not recognize Lieutenant Paval Reethe's name. So he sends you to Adjutant Tesoran in Theramore, who keeps the guard's records of its people and equipment. Vimes expects those records to reveal who Reethe is.",
+  hash = "78b637",
+  fullHash = "78b637",
+  text = "Lieutenant Paval Reethe. In Theramore, Captain Garran Vimes asks you to learn who Lieutenant Paval Reethe is. The name of Lieutenant Paval Reethe means nothing to Captain Garran Vimes. So he sends you to Adjutant Tesoran in Theramore, who keeps the guard's records of its people and equipment. Vimes expects those records to reveal who Reethe is.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1259-f5d065c9254bb55474f1/1-0000.mp3", duration = 22.5697959, start = 0},
+    {file = "Audio/Transport/full_quest_1259-29bc505a3d89b0ef766d/1-0000.mp3", duration = 26.9061224, start = 0},
   },
 }
 P.transport["quest:1260"] = {
-  hash = "c22913",
-  fullHash = "c22913",
-  text = "Morgan Stern. In Theramore, Angus Stern waits for word from Morgan Stern, who is gathering recipes for a new menu. Angus Stern wants customers at the Blue Recluse to taste rural dishes in the bayou style. He sent his nephew Morgan to Theramore, the city beside Dustwallow Marsh, to gather recipes from the locals. The journey is too long for Angus, so he asks you, a young traveler, to speak with Morgan.",
+  hash = "0920e2",
+  fullHash = "0920e2",
+  text = "Morgan Stern. At the Blue Recluse in Stormwind, Angus Stern waits for word from Morgan Stern in Theramore, who is gathering recipes for a new menu. Angus Stern wants customers at the Blue Recluse to taste rural dishes in the bayou style. He sent his nephew Morgan to Theramore, the city beside Dustwallow Marsh, to gather recipes from the locals. The journey is too long for Angus, so he asks you, a young traveler, to speak with Morgan.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1260-eb47755bff6f6e0e022f/1-0000.mp3", duration = 26.6187755, start = 0},
+    {file = "Audio/Transport/full_quest_1260-b89b021b0673b467ce88/1-0000.mp3", duration = 28.7346939, start = 0},
   },
 }
 P.transport["quest:1261"] = {
@@ -586,11 +586,11 @@ P.transport["quest:1264"] = {
   },
 }
 P.transport["quest:1268"] = {
-  hash = "6444da",
-  fullHash = "6444da",
-  text = "Suspicious Hoofprints. At the Shady Rest Inn, hoofprints lead into the marsh. Its bare frame still smokes, and the tracks fade across the soft ground. Krog at Brackenwall Village should hear of them. The Shady Rest Inn is a smoking frame, with hoofprints stretching away into the marsh. Some impressions show clearly, while others are nearly lost in the soft ground. You carry word of the tracks to Krog at Brackenwall Village.",
+  hash = "b3d4b1",
+  fullHash = "b3d4b1",
+  text = "Suspicious Hoofprints. At the Shady Rest Inn, hoofprints lead into the marsh. Its bare frame still smokes, and the tracks fade across the soft ground. Krog at Brackenwall Village should hear of them. Hoofprints in the mud lead away from the smoking frame of the Shady Rest Inn. Some impressions show clearly, while others are nearly lost in the soft ground. You carry word of the tracks to Krog at Brackenwall Village.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1268-b900907253ab57da399d/1-0000.mp3", duration = 26.6187755, start = 0},
+    {file = "Audio/Transport/full_quest_1268-f909970ebbf2fd4f7970/1-0000.mp3", duration = 27.1934694, start = 0},
   },
 }
 P.transport["quest:1269"] = {
@@ -618,19 +618,19 @@ P.transport["quest:1271"] = {
   },
 }
 P.transport["quest:1273"] = {
-  hash = "1a3a21",
-  fullHash = "1a3a21",
-  text = "Questioning Reethe. Ogron has found Reethe at last and asks you to help question him. He says Reethe hid well for a human, though the days in the swamp may have driven him mad. Afterward, you return to Krog at Brackenwall Village. Ogron has found Reethe after a long search. By Ogron's reckoning, Reethe hid well for a human. Yet Ogron fears the days in the swamp may have left Reethe mad, and wants you beside him for answers. Once you have spoken with Reethe, you return to Krog at Brackenwall Village.",
+  hash = "0fa946",
+  fullHash = "0fa946",
+  text = "Questioning Reethe. Ogron has found Reethe at last and asks you to help question him. He says Reethe hid well for a human, though the days in the swamp may have driven him mad. Afterward, you return to Krog at Brackenwall Village. The swamp hid Reethe from Ogron for a long time, but not forever. By Ogron's reckoning, Reethe hid well for a human. Yet Ogron fears the days in the swamp may have left Reethe mad, and wants you beside him for answers. Once you have spoken with Reethe, you return to Krog at Brackenwall Village.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1273-d5929f14331652020fe1/1-0000.mp3", duration = 32.6269388, start = 0},
+    {file = "Audio/Transport/full_quest_1273-e599ab68214f0ef6496b/1-0000.mp3", duration = 37.1722449, start = 0},
   },
 }
 P.transport["quest:1276"] = {
-  hash = "254617",
-  fullHash = "254617",
-  text = "The Black Shield. In Thunder Bluff, Krog brings a blackened iron shield to a smith for answers. Reethe gave him nothing useful, leaving Mosarn as his only lead. Krog remembers Mosarn as a highly regarded blacksmith in Thunder Bluff. The Earthen Ring once thanked Krog with armor Mosarn had crafted, and Krog speaks well of that work. He believes Mosarn made the shield too and may know more. It is a slim lead. Reethe yielded nothing useful, so Krog brings the blackened iron shield to Mosarn in Thunder Bluff.",
+  hash = "cc62d6",
+  fullHash = "cc62d6",
+  text = "The Black Shield. In Brackenwall Village, Krog sends you with a blackened iron shield to a smith in Thunder Bluff. Reethe gave him nothing useful, leaving Mosarn as his only lead. Krog remembers Mosarn as a highly regarded blacksmith in Thunder Bluff. The Earthen Ring once thanked Krog with armor Mosarn had crafted, and Krog speaks well of that work. He believes Mosarn made the shield too and may know more. It is a slim lead. Reethe yielded nothing useful, so Krog brings the blackened iron shield to Mosarn in Thunder Bluff.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1276-c94423f4ee826f771f1e/1-0000.mp3", duration = 35.8922449, start = 0},
+    {file = "Audio/Transport/full_quest_1276-f7e6b45deb8a41b74718/1-0000.mp3", duration = 37.2767347, start = 0},
   },
 }
 P.transport["quest:1282"] = {
@@ -658,11 +658,11 @@ P.transport["quest:1285"] = {
   },
 }
 P.transport["quest:1286"] = {
-  hash = "fc5667",
-  fullHash = "fc5667",
-  text = "The Deserters. At Lost Point, Captain Garran Vimes questions deserters who took Theramore’s abandoned tower. Captain Garran Vimes struggles to hold the marsh, yet his people keep several watchtowers standing. Scouts have found deserters in an abandoned tower at Lost Point, southeast of the inn. A man named Jacken leads them. Vimes asks you to learn what Jacken knows about Reethe, though the man may not give up the information easily.",
+  hash = "7540ed",
+  fullHash = "7540ed",
+  text = "The Deserters. Captain Garran Vimes sends you to Lost Point to question the deserters who took Theramore’s abandoned tower. Captain Garran Vimes struggles to hold the marsh, yet his people keep several watchtowers standing. Scouts have found deserters in an abandoned tower at Lost Point, southeast of the inn. A man named Jacken leads them. Vimes asks you to learn what Jacken knows about Reethe, though the man may not give up the information easily.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1286-c2e99825aee256aae547/1-0000.mp3", duration = 31.5820408, start = 0},
+    {file = "Audio/Transport/full_quest_1286-91c9f9d58c73dc650de8/1-0000.mp3", duration = 30.2759184, start = 0},
   },
 }
 P.transport["quest:1287"] = {
@@ -714,11 +714,11 @@ P.transport["quest:1320"] = {
   },
 }
 P.transport["quest:1321"] = {
-  hash = "9b3c36",
-  fullHash = "9b3c36",
-  text = "The Black Shield. Krog sends you to Brackenwall Village to ask Do'gol about the Blackened Iron Shield. Krog finds nothing unusual about the Blackened Iron Shield. Still, he thinks Do'gol, the blacksmith in Brackenwall Village, may see something more. He urges you not to expect much.",
+  hash = "de1578",
+  fullHash = "de1578",
+  text = "The Black Shield. Krog sends you to Brackenwall Village to ask Do'gol about the Blackened Iron Shield. Krog has examined the Blackened Iron Shield and can find nothing unusual about it. Still, he thinks Do'gol, the blacksmith in Brackenwall Village, may see something more. He urges you not to expect much.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1321-6a6b64f0a4cc9fa3706f/1-0000.mp3", duration = 17.5281633, start = 0},
+    {file = "Audio/Transport/full_quest_1321-91b4422b0456e5c1c67c/1-0000.mp3", duration = 20.7934694, start = 0},
   },
 }
 P.transport["quest:1322"] = {
@@ -762,19 +762,19 @@ P.transport["quest:1365"] = {
   },
 }
 P.transport["quest:1367"] = {
-  hash = "12c752",
-  fullHash = "12c752",
-  text = "Magram Alliance. In Desolace, Gurda Wildmane urges you to turn the centaur clans' hatred against them. Befriend one clan to learn how all can be beaten. If you side with the Magram, slay the Gelkis, then speak with Warug at the edge of Magram Village in southeast Desolace. Gurda Wildmane urges you to turn the centaur clans' hatred against them. Choose one clan as an ally and learn from it how all can be beaten. If you side with the Magram, slaying their foes, the Gelkis, earns their respect. Warug, the Magram spokesman, waits on the outskirts of Magram Village in southeast Desolace once you have earned enough respect. Before then, he has nothing to say to you. The Magram have no words for the weak. They kill them instead. To prove your strength, Warug sends you to face many Gelkis.",
+  hash = "4771eb",
+  fullHash = "4771eb",
+  text = "Magram Alliance. In Desolace, Gurda Wildmane urges you to turn the centaur clans' hatred against them. Befriend one clan to learn how all can be beaten. If you side with the Magram, slay the Gelkis, then speak with Warug at the edge of Magram Village in southeast Desolace. Among Desolace's centaur clans, the Magram and the Gelkis are bitter foes. Choose one clan as an ally and learn from it how all can be beaten. If you side with the Magram, slaying their foes, the Gelkis, earns their respect. Warug, the Magram spokesman, waits on the outskirts of Magram Village in southeast Desolace once you have earned enough respect. Before then, he has nothing to say to you. The Magram have no words for the weak. They kill them instead. To prove your strength, Warug sends you to face many Gelkis.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1367-be915fc6f41fa793231a/1-0000.mp3", duration = 55.6930612, start = 0},
+    {file = "Audio/Transport/full_quest_1367-76a44110354740fa26d3/1-0000.mp3", duration = 58.0179592, start = 0},
   },
 }
 P.transport["quest:1368"] = {
-  hash = "947886",
-  fullHash = "947886",
-  text = "Gelkis Alliance. In southwest Desolace, Gurda Wildmane turns the centaur clans' hatred toward their defeat. Befriend one clan to learn how the others may be beaten. The Gelkis demand that you kill their hated enemies, the Magram, before you meet Uthek the Wise at Gelkis Village. Gurda Wildmane means to turn the centaur clans' hatred against them. Befriend one clan, and what you learn may show how to defeat them all. Choose the Gelkis. To earn their respect, kill the Magram, the clan they hate most. Once the Gelkis respect you, meet Uthek the Wise, their shaman, on the outskirts of Gelkis Village in southwest Desolace. Until then, you are not welcome there. Uthek says you tread on Gelkis earth. Prove your friendship by killing Magram centaur, then return when their blood has soaked the ground.",
+  hash = "f16443",
+  fullHash = "f16443",
+  text = "Gelkis Alliance. In Desolace, Gurda Wildmane turns the centaur clans' hatred toward their defeat. Befriend one clan to learn how the others may be beaten. The Gelkis demand that you kill their hated enemies, the Magram, before you meet Uthek the Wise at Gelkis Village. Gurda Wildmane sees an opening in the bitter feuds among the centaur clans. Befriend one clan, and what you learn may show how to defeat them all. Choose the Gelkis. To earn their respect, kill the Magram, the clan they hate most. Once the Gelkis respect you, meet Uthek the Wise, their shaman, on the outskirts of Gelkis Village in southwest Desolace. Until then, you are not welcome there. Uthek says you tread on Gelkis earth. Prove your friendship by killing Magram centaur, then return when their blood has soaked the ground.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1368-74ccd4e4f7512e220b34/1-0000.mp3", duration = 55.4840816, start = 0},
+    {file = "Audio/Transport/full_quest_1368-29845254b54bbe6017ff/1-0000.mp3", duration = 57.6783673, start = 0},
   },
 }
 P.transport["quest:1369"] = {
@@ -802,19 +802,19 @@ P.transport["quest:1371"] = {
   },
 }
 P.transport["quest:1373"] = {
-  hash = "b3b3b4",
-  fullHash = "b3b3b4",
-  text = "Ongeku. Uthek sends you from Desolace to find a shard of draenethyst. The earth has whispered of the red crystal to him, and Ongeku holds a shard in the Swamp of Sorrows. After Stealing Supplies, Uthek the Wise sends you far from Desolace for a red crystal called draenethyst. He says the earth shares its secrets with those who listen. The crystal has only recently come to this land, carried from a place of flying mountains ruled by demons.\n\nUthek says a shard will make the magic strong. Ongeku, the lost one, holds one in the Swamp of Sorrows in the Eastern Kingdoms. When you return, Uthek will seek proof that the Gelkis can still call you friend.",
+  hash = "c93de9",
+  fullHash = "c93de9",
+  text = "Ongeku. Uthek sends you from Desolace to find a shard of draenethyst. The earth has whispered of the red crystal to her, and Ongeku holds a shard in the Swamp of Sorrows. With Stealing Supplies behind you, Uthek the Wise has a red crystal on her mind. She says the earth shares its secrets with those who listen. The crystal has only recently come to this land, carried from a place of flying mountains ruled by demons.\n\nUthek says a shard will make the magic strong. Ongeku, the lost one, holds one in the Swamp of Sorrows in the Eastern Kingdoms. When you return, Uthek will seek proof that the Gelkis can still call you friend.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1373-21497b174394c4daff41/1-0000.mp3", duration = 47.8302041, start = 0},
+    {file = "Audio/Transport/full_quest_1373-1782801b24a59eedb6ec/1-0000.mp3", duration = 49.4236735, start = 0},
   },
 }
 P.transport["quest:1374"] = {
-  hash = "dba7f3",
-  fullHash = "dba7f3",
-  text = "Khan Jehn. At Gelkis Village, Uthek the Wise says Khan Jehn must fall as the Magram grow weak. He asks you to bring the Khan's head back. At Gelkis Village, Uthek the Wise listens to what the earth tells him. The Magram are growing weak, and their Khan, Jehn, is the one to strike down. Uthek asks you to bring back the Magram Khan's head. He expects you to return as a friend of the Gelkis.",
+  hash = "3a6ec5",
+  fullHash = "3a6ec5",
+  text = "Khan Jehn. At Gelkis Village, Uthek the Wise says Khan Jehn must fall as the Magram grow weak. She asks you to bring the Khan's head back. The earth speaks to Uthek the Wise, and she listens closely. The Magram are growing weak, and their Khan, Jehn, is the one to strike down. Uthek asks you to bring back the Magram Khan's head. She expects you to return as a friend of the Gelkis.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1374-266f122aaf5b8cfbbb76/1-0000.mp3", duration = 27.8726531, start = 0},
+    {file = "Audio/Transport/full_quest_1374-8f080fd49a5bedb017e4/1-0000.mp3", duration = 28.3167347, start = 0},
   },
 }
 P.transport["quest:1375"] = {
@@ -826,11 +826,11 @@ P.transport["quest:1375"] = {
   },
 }
 P.transport["quest:1380"] = {
-  hash = "5e18ea",
-  fullHash = "5e18ea",
-  text = "Khan Hratha. At Gelkis Village, Uthek the Wise sends you against the Maraudine after your help against the Magram. Their leader, Khan Hratha, carries a piece of a key Uthek wants returned to him. The Gelkis need your help against the Maraudine, Uthek the Wise tells you. Their War Horn stands on a tall bluff in the Valley of Spears. Sound it, and Khan Hratha will answer. But first, you need a warhorn mouthpiece. Only trusted Maraudine centaur carry one, and they are rare. More centaur arrive when the horn sounds. Hratha comes last. Khan Hratha holds a piece of a key. Uthek wants you to bring it to Gelkis Village.",
+  hash = "8c9fd2",
+  fullHash = "8c9fd2",
+  text = "Khan Hratha. At Gelkis Village, Uthek the Wise sends you against the Maraudine after your help against the Magram. Their leader, Khan Hratha, carries a piece of a key Uthek wants returned to her. The Gelkis need your help against the Maraudine, Uthek the Wise tells you. Their War Horn stands on a tall bluff in the Valley of Spears. Sound it, and Khan Hratha will answer. But first, you need a warhorn mouthpiece. Only trusted Maraudine centaur carry one, and they are rare. More centaur arrive when the horn sounds. Hratha comes last. Khan Hratha holds a piece of a key. Uthek wants you to bring it to Gelkis Village.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1380-7a2fd44993477f6c0f67/1-0000.mp3", duration = 44.3820408, start = 0},
+    {file = "Audio/Transport/full_quest_1380-9ce8255a6ea5c6f919b1/1-0000.mp3", duration = 44.8261224, start = 0},
   },
 }
 P.transport["quest:1381"] = {
@@ -842,19 +842,19 @@ P.transport["quest:1381"] = {
   },
 }
 P.transport["quest:1382"] = {
-  hash = "0b74cc",
-  fullHash = "0b74cc",
-  text = "Strange Alliance. Captain Pentigast seeks an alliance with the Gelkis in Desolace. They are at war with the Magram, and he sends you southwest to Uthek the Wise. Captain Pentigast sees a chance in the centaur clans’ quarrels. Joined together, they could not be stopped. He hopes their division will serve the Alliance. The Gelkis and Magram are locked in a brutal war, so striking at the Magram might persuade the Gelkis to join the Alliance. Uthek the Wise is where the Gelkis camps begin in southwestern Desolace. Pentigast hopes she can help secure an alliance. At first, she sends you away. She tells you to return after killing many Magram.",
+  hash = "a3abf8",
+  fullHash = "a3abf8",
+  text = "Strange Alliance. Captain Pentigast seeks an alliance with the Gelkis in Desolace. They are at war with the Magram, and he sends you southwest to Uthek the Wise. The centaur clans of Desolace tear at one another, and Captain Pentigast takes note. Joined together, they could not be stopped. He hopes their division will serve the Alliance. The Gelkis and Magram are locked in a brutal war, so striking at the Magram might persuade the Gelkis to join the Alliance. Uthek the Wise is where the Gelkis camps begin in southwestern Desolace. Pentigast hopes she can help secure an alliance. At first, she sends you away. She tells you to return after killing many Magram.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1382-6eb364e610c5801d0a75/1-0000.mp3", duration = 44.042449, start = 0},
+    {file = "Audio/Transport/full_quest_1382-4f0fb77eefec505a3f62/1-0000.mp3", duration = 46.3934694, start = 0},
   },
 }
 P.transport["quest:1384"] = {
-  hash = "27b251",
-  fullHash = "27b251",
-  text = "Raid on the Kolkar. In Desolace, Uthek the Wise sends you northeast against the Kolkar centaurs. After Strange Alliance, he wants ten of their charms brought back. Uthek scorns the Kolkar centaurs for trusting in their magic. To him, they know nothing of such things. So you head northeast, kill Kolkar, and take their charms. Uthek wants ten Crude Charms to cast into the fire and laugh as they burn.",
+  hash = "2e7245",
+  fullHash = "2e7245",
+  text = "Raid on the Kolkar. In Desolace, Uthek the Wise sends you northeast against the Kolkar centaurs. After Strange Alliance, she wants ten of their charms brought back. Uthek scorns the Kolkar centaurs for trusting in their magic. To her, they know nothing of such things. So you head northeast, kill Kolkar, and take their charms. Uthek wants ten Crude Charms to cast into the fire and laugh as they burn.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1384-e94fa57b1dbeef09efd7/1-0000.mp3", duration = 25.3910204, start = 0},
+    {file = "Audio/Transport/full_quest_1384-652be940041ee6d571ef/1-0000.mp3", duration = 30.3542857, start = 0},
   },
 }
 P.transport["quest:1385"] = {
@@ -874,11 +874,11 @@ P.transport["quest:1386"] = {
   },
 }
 P.transport["quest:1389"] = {
-  hash = "09214b",
-  fullHash = "09214b",
-  text = "Draenethyst Crystals. At the Harborage, Magtoor asks you to recover six draenethyst crystals stolen from the Fallow Sanctuary. Sacred to his people, the crystals are bound to their fear of losing their way. The lost ones of the Fallow Sanctuary resemble Magtoor's people. The journey to Azeroth drove them mad. Once brethren, they now dwell in the Sanctuary to the east, where they seize or kill anyone who strays close. They have also stolen draenethyst crystals, sacred to Magtoor's people. Magtoor's people lack the strength to enter the Fallow Sanctuary and reclaim the draenethyst among its huts and campfires. Without the crystals, they fear they too may lose their way. So Magtoor asks you to bring back six.",
+  hash = "18287b",
+  fullHash = "18287b",
+  text = "Draenethyst Crystals. At the Harborage, Magtoor asks you to recover six draenethyst crystals stolen by the lost ones of the Fallow Sanctuary. Sacred to his people, the crystals are tied to their fear of losing their way. The lost ones of the Fallow Sanctuary resemble Magtoor's people. The journey to Azeroth drove them mad. Once brethren, they now dwell in the Sanctuary to the east, where they seize or kill anyone who strays close. They have also stolen draenethyst crystals, sacred to Magtoor's people. Magtoor's people lack the strength to enter the Fallow Sanctuary and reclaim the draenethyst among its huts and campfires. Without the crystals, they fear they too may lose their way. So Magtoor asks you to bring back six.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1389-c9e3c3a2d16b3a2eb34b/1-0000.mp3", duration = 59.1934694, start = 0},
+    {file = "Audio/Transport/full_quest_1389-59a6b175dfaa37ad0891/1-0000.mp3", duration = 58.5404082, start = 0},
   },
 }
 P.transport["quest:1392"] = {
@@ -938,11 +938,11 @@ P.transport["quest:1419"] = {
   },
 }
 P.transport["quest:1420"] = {
-  hash = "dc0230",
-  fullHash = "dc0230",
-  text = "Report to Helgrum. At Kargath, Neeka Bloodscar gives you a fresh report for Helgrum the Swift in Stonard. You have just spoken with her there. Neeka Bloodscar gives you a fresh report for Helgrum in Stonard. She warns that anyone who calls themselves an outrunner must keep the way and avoid falling to an enemy.",
+  hash = "788121",
+  fullHash = "788121",
+  text = "Report to Helgrum. At Kargath, Neeka Bloodscar gives you a fresh report for Helgrum the Swift in Stonard. You have just spoken with her there. Helgrum in Stonard will want to read what Neeka Bloodscar has written. She warns that anyone who calls themselves an outrunner must keep the way and avoid falling to an enemy.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1420-57b99c17997170e9e39d/1-0000.mp3", duration = 19.6963265, start = 0},
+    {file = "Audio/Transport/full_quest_1420-9ae713545fe4be3de74f/1-0000.mp3", duration = 20.8195918, start = 0},
   },
 }
 P.transport["quest:1421"] = {
@@ -954,11 +954,11 @@ P.transport["quest:1421"] = {
   },
 }
 P.transport["quest:1422"] = {
-  hash = "c8bf8d",
-  fullHash = "c8bf8d",
-  text = "Threat From the Sea. Tok'Kar works on your weapon while Katar reports the beach patrols could use help. Tok'Kar works on your weapon and sends you to Katar. Katar says the beach patrols could use help. Some louses at camp drink, but Tok'Kar would rather you keep your wits sharp and your weapons ready than join them.",
+  hash = "731c04",
+  fullHash = "731c04",
+  text = "Threat From the Sea. Tok'Kar works on your weapon while Katar reports the beach patrols could use help. Your weapon is in Tok'Kar's hands for now, so the camp has other work for you. Katar says the beach patrols could use help. Some louses at camp drink, but Tok'Kar would rather you keep your wits sharp and your weapons ready than join them.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1422-e57fd263427b41f8dc44/1-0000.mp3", duration = 19.6963265, start = 0},
+    {file = "Audio/Transport/full_quest_1422-1853533fda3b341ca75c/1-0000.mp3", duration = 21.3681633, start = 0},
   },
 }
 P.transport["quest:1423"] = {
@@ -994,19 +994,19 @@ P.transport["quest:1426"] = {
   },
 }
 P.transport["quest:1427"] = {
-  hash = "077bda",
-  fullHash = "077bda",
-  text = "Threat From the Sea. Katar sends you back to Tok'Kar before you rest. He believes Tok'Kar finished a few weapons while you were away, and one will be offered to you for your help. Before you rest, Katar sends you back to Tok'Kar. He believes Tok'Kar finished a few weapons while you were away. Tok'Kar will offer you one for your help. Katar says you could test its strength against the murlocs when ready, which would please him further.",
+  hash = "1454e4",
+  fullHash = "1454e4",
+  text = "Threat From the Sea. Katar sends you back to Tok'Kar before you rest. He believes Tok'Kar finished a few weapons while you were away, and one will be offered to you for your help. Katar has one more call for you in the Swamp of Sorrows. He believes Tok'Kar finished a few weapons while you were away. Tok'Kar will offer you one for your help. Katar says you could test its strength against the murlocs when ready, which would please him further.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1427-4b9be81824bd525a2f3e/1-0000.mp3", duration = 28.8653061, start = 0},
+    {file = "Audio/Transport/full_quest_1427-d18bb88e107bffcf6760/1-0000.mp3", duration = 26.7755102, start = 0},
   },
 }
 P.transport["quest:1428"] = {
-  hash = "4386e6",
-  fullHash = "4386e6",
-  text = "Continued Threat. Along the Swamp of Sorrows beach, Katar sees your hatred of the fish men growing like her own. Katar sends you farther along the beach to hunt marsh inkspewers, marsh flesheaters and marsh oracles. Return when you have had enough of the fight. She will take no pleasure until the sea and all her children are silenced, with the repulsive fish men foremost in her thoughts.",
+  hash = "82c32e",
+  fullHash = "82c32e",
+  text = "Continued Threat. Along the Swamp of Sorrows beach, Katar sees your hatred of the fish men growing like his own. Katar sends you farther along the beach to hunt marsh inkspewers, marsh flesheaters and marsh oracles. Return when you have had enough of the fight. He will take no pleasure until the sea and all her children are silenced, with the repulsive fish men foremost in her thoughts.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1428-8903def9df333e033342/1-0000.mp3", duration = 22.8310204, start = 0},
+    {file = "Audio/Transport/full_quest_1428-ec16e450a4d99d51ba74/1-0000.mp3", duration = 24.7118367, start = 0},
   },
 }
 P.transport["quest:1429"] = {
@@ -1034,11 +1034,11 @@ P.transport["quest:1437"] = {
   },
 }
 P.transport["quest:1438"] = {
-  hash = "30211d",
-  fullHash = "30211d",
-  text = "Vahlarriel's Search. At the fortress, Vahlarriel Demonslayer sends you to find Dalinda and Tyranis Malem. Their search begins there as Vahlarriel alerts superiors in Darnassus. They put Dalinda’s safe return first and question Tyranis’s motives. Vahlarriel Demonslayer asks you to seek Dalinda and Tyranis at the fortress and bring back what you learn. Vahlarriel will contact superiors in Darnassus at once. In private, they share their concern about why Tyranis came to Desolace. Above all, they want Dalinda brought home safe. Tyranis’s return can wait until they know more about him.",
+  hash = "59e1f8",
+  fullHash = "59e1f8",
+  text = "Vahlarriel's Search. At the fortress, Vahlarriel Demonslayer sends you to find Dalinda and Tyranis Malem. Their search begins there as Vahlarriel alerts superiors in Darnassus. They put Dalinda’s safe return first and question Tyranis’s motives. Vahlarriel wants to hear everything you learn once you return. Vahlarriel will contact superiors in Darnassus at once. In private, they share their concern about why Tyranis came to Desolace. Above all, they want Dalinda brought home safe. Tyranis’s return can wait until they know more about him.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1438-0c800f2839d2fc7d8e99/1-0000.mp3", duration = 40.2285714, start = 0},
+    {file = "Audio/Transport/full_quest_1438-507a1f03db2941ce56fb/1-0000.mp3", duration = 39.2097959, start = 0},
   },
 }
 P.transport["quest:1439"] = {
@@ -1106,19 +1106,19 @@ P.transport["quest:1455"] = {
   },
 }
 P.transport["quest:1456"] = {
-  hash = "3be068",
-  fullHash = "3be068",
-  text = "The Karnitol Shipwreck. Near Ranazjar Isle, Kreldig Ungor still hopes Karnitol's belongings can be found. The Slitherblade naga live among night elf ruins beneath the sea, where Kreldig thinks the satchel is most likely to be. Kreldig Ungor says there is still hope of finding Karnitol's belongings. Farther north along the coast, sunken night elf ruins lie on the ocean floor near Ranazjar Isle. The Slitherblade naga live there, and Kreldig believes it is the likeliest place to find Karnitol's satchel. He gives you a Recovery Diver's Potion. Kreldig believes the scouting party that traveled so far south must have been strong. He would search the mightier naga first: the tidehunters and sea witches.",
+  hash = "175e48",
+  fullHash = "175e48",
+  text = "The Karnitol Shipwreck. Near Ranazjar Isle, Kreldig Ungor still hopes Karnitol's belongings can be found. The Slitherblade naga live among night elf ruins beneath the sea, where Kreldig thinks the satchel is most likely to be. Kreldig Ungor has another place in mind for you to search. Farther north along the coast, sunken night elf ruins lie on the ocean floor near Ranazjar Isle. The Slitherblade naga live there, and Kreldig believes it is the likeliest place to find Karnitol's satchel. He gives you a Recovery Diver's Potion. Kreldig believes the scouting party that traveled so far south must have been strong. He would search the mightier naga first: the tidehunters and sea witches.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1456-4de7828d3be637bc2cb7/1-0000.mp3", duration = 47.124898, start = 0},
+    {file = "Audio/Transport/full_quest_1456-b10f6249b59b9419527f/1-0000.mp3", duration = 47.9608163, start = 0},
   },
 }
 P.transport["quest:1457"] = {
-  hash = "f41c46",
-  fullHash = "f41c46",
-  text = "The Karnitol Shipwreck. Karnitol's satchel waits in Ironforge for Roetten Stonehammer, who will pay you to carry it there. Kreldig Ungor sends you to take Karnitol's things to Roetten Stonehammer in Ironforge. Roetten will pay you for the work. With a laugh, Kreldig says Roetten may be so pleased that he asks you to join the Reclaimers full time. Travel carefully and without delay. Karnitol has little patience, though he is generous.",
+  hash = "72aa2e",
+  fullHash = "72aa2e",
+  text = "The Karnitol Shipwreck. In Ironforge, Roetten Stonehammer will pay you to bring him Karnitol's satchel. Kreldig Ungor sends you to take Karnitol's things to Roetten Stonehammer in Ironforge. Roetten will pay you for the work. With a laugh, Kreldig says Roetten may be so pleased that he asks you to join the Reclaimers full time. Travel carefully and without delay. Karnitol has little patience, though he is generous.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1457-7930fc2b3f631e046288/1-0000.mp3", duration = 29.4922449, start = 0},
+    {file = "Audio/Transport/full_quest_1457-04f5c69a226c3bc2c784/1-0000.mp3", duration = 29.7273469, start = 0},
   },
 }
 P.transport["quest:1458"] = {
@@ -1130,19 +1130,19 @@ P.transport["quest:1458"] = {
   },
 }
 P.transport["quest:1459"] = {
-  hash = "095ff3",
-  fullHash = "095ff3",
-  text = "Reagents for Reclaimers Inc.. In Desolace, Leftwitch's list sends Kreldig Ungor after scorpashi venom and aged kodo hides. He barely knows the land and cannot point you toward either creature. Kreldig Ungor reaches the next items on Leftwitch's list. She asks for seven vials of venom from any scorpashi and three hides from aged kodo. Dying and ancient kodo will not do. The instructions are plain, though Kreldig muses that mages ask for odd things. Kreldig cannot tell you where the kodo or scorpashi roam. He barely knows Desolace and has had no time to explore it.",
+  hash = "f75f5a",
+  fullHash = "f75f5a",
+  text = "Reagents for Reclaimers Inc.. In Desolace, Leftwitch's list sends Kreldig Ungor after scorpashi venom and aged kodo hides. He barely knows the land and cannot point you toward either creature. Kreldig Ungor reaches the next items on Leftwitch's list. Leftwitch asks for seven vials of venom from any scorpashi and three hides from aged kodo. Dying and ancient kodo will not do. The instructions are plain, though Kreldig muses that mages ask for odd things. Kreldig cannot tell you where the kodo or scorpashi roam. He barely knows Desolace and has had no time to explore it.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1459-3e7bf42fe2e4c5b851c9/1-0000.mp3", duration = 37.4334694, start = 0},
+    {file = "Audio/Transport/full_quest_1459-2bf10db0ec47f97fac38/1-0000.mp3", duration = 39.7583673, start = 0},
   },
 }
 P.transport["quest:1465"] = {
-  hash = "e3544e",
-  fullHash = "e3544e",
-  text = "Vahlarriel's Search. In Desolace, Vahlarriel's Search follows a trail south from the Malems' wagon. A pendant lies there, and smoke rises from a large fort in the distance. At Nijel's Point, Vahlarriel Demonslayer needs the pendant and word that the Malems may still be alive. You find a pendant in the Malems' wagon and footprints leading south. Smoke rises from a large fort in the distance. A tended fire feeds it, rather than burning buildings. If the Malems are alive, the tracks suggest they were taken toward the fort. At Nijel's Point, Vahlarriel Demonslayer needs to see the Malem Pendant. Tell her about the footprints leading south.",
+  hash = "05b768",
+  fullHash = "05b768",
+  text = "Vahlarriel's Search. In Desolace, Vahlarriel's Search follows a trail south from the Malems' wagon. A pendant lies there, and smoke rises from a large fort in the distance. At Nijel's Point, Vahlarriel Demonslayer needs the pendant and word that the Malems may still be alive. You find a pendant in the Malems' wagon and footprints leading south. Smoke rises from a large fort in the distance. A tended fire feeds it, rather than burning buildings. If the Malems are alive, the tracks suggest they were taken toward the fort. At Nijel's Point, Vahlarriel Demonslayer needs to see the Malem Pendant. Tell Vahlarriel about the footprints leading south.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1465-1c12ef44aafc255be6ec/1-0000.mp3", duration = 44.7477551, start = 0},
+    {file = "Audio/Transport/full_quest_1465-f0d3bcd607edd2df0b8e/1-0000.mp3", duration = 45.5836735, start = 0},
   },
 }
 P.transport["quest:1466"] = {
@@ -1186,19 +1186,19 @@ P.transport["quest:1481"] = {
   },
 }
 P.transport["quest:1482"] = {
-  hash = "ae4fd7",
-  fullHash = "ae4fd7",
-  text = "The Corrupter. Maurin Bonesplitter seeks an oracle crystal to find the demon lord Azrethoc. Northwest along the coast, the Slitherblade naga dwell in a vast coral reef, and they will take your intrusion badly. Maurin Bonesplitter needs an oracle crystal to find the demon lord Azrethoc. The skin you brought him bore Azrethoc's signature. Naga craft these crystals for their oracles, who dwell in a vast coral reef northwest along the coast. The Slitherblade naga live there near the shore. They are deadly and will take your intrusion badly, so Maurin urges you to move carefully and quickly. Maurin says finding and destroying Lord Azrethoc would earn you both much favor with the Warchief. Working together and moving swiftly serves each of your aims.",
+  hash = "68c696",
+  fullHash = "68c696",
+  text = "The Corrupter. Maurin Bonesplitter seeks an oracle crystal to find the demon lord Azrethoc. Northwest along the coast, the Slitherblade naga dwell in a vast coral reef, and they will take your intrusion badly. The demon lord Azrethoc has a hunter in Maurin Bonesplitter, and the hunt goes on. The skin you brought him bore Azrethoc's signature. Naga craft these crystals for their oracles, who dwell in a vast coral reef northwest along the coast. The Slitherblade naga live there near the shore. They are deadly and will take your intrusion badly, so Maurin urges you to move carefully and quickly. Maurin says finding and destroying Lord Azrethoc would earn you both much favor with the Warchief. Working together and moving swiftly serves each of your aims.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1482-20e334faef9fa92667e2/1-0000.mp3", duration = 50.3902041, start = 0},
+    {file = "Audio/Transport/full_quest_1482-ace1679af9a47b45b2d3/1-0000.mp3", duration = 53.9689796, start = 0},
   },
 }
 P.transport["quest:1484"] = {
-  hash = "ac3d0e",
-  fullHash = "ac3d0e",
-  text = "The Corrupter. Near Maurin Bonesplitter, the demon lord has proved more dangerous than he expected. Maurin believes Takata Steelblade doubts his skill, and that withholding what happened would dishonor Takata. So he sends you to speak with the swordsman nearby. The demon lord has proved more dangerous than Maurin Bonesplitter expected. Maurin believes Takata Steelblade doubts he can handle the creature, and keeping Takata uninformed would insult the swordsman's honor.\n\nMaurin asks you to speak with Takata and offer to slay the demon, if Takata allows it. He cautions you not to press too hard, for he thinks Takata should believe the idea is his own. Takata Steelblade is nearby, across the path from Maurin. He stands on a cliff overlooking the Kodo Graveyard.",
+  hash = "13af5e",
+  fullHash = "13af5e",
+  text = "The Corrupter. Near Maurin Bonesplitter, the demon lord has proved more dangerous than he expected. Maurin believes Takata Steelblade doubts his skill, and that withholding what happened would dishonor Takata. So he sends you to speak with the swordsman nearby. In Desolace, near the Kodo Graveyard, a demon lord has put Maurin Bonesplitter on his guard. Maurin believes Takata Steelblade doubts he can handle the creature, and keeping Takata uninformed would insult the swordsman's honor.\n\nMaurin asks you to speak with Takata and offer to slay the demon, if Takata allows it. He cautions you not to press too hard, for he thinks Takata should believe the idea is his own. Takata Steelblade is nearby, across the path from Maurin. He stands on a cliff overlooking the Kodo Graveyard.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1484-4cfd45b7e6f6aacb1ba6/1-0000.mp3", duration = 57.1820408, start = 0},
+    {file = "Audio/Transport/full_quest_1484-b70e5ae1469543391f47/1-0000.mp3", duration = 55.04, start = 0},
   },
 }
 P.transport["quest:1488"] = {
@@ -1242,11 +1242,11 @@ P.transport["quest:1691"] = {
   },
 }
 P.transport["quest:1707"] = {
-  hash = "671821",
-  fullHash = "671821",
-  text = "Water Pouch Bounty. In Gadgetzan, Spigot Operator Luglunket asks you to recover the Wastewander water pouches stolen by the nomads. Bring them back from anywhere in the desert, and the Gadgetzan Water Company offers an official care package for every five. Spigot Operator Luglunket wants you to bring back the Wastewander water pouches you find in the desert. The nomads stole Gadgetzan's water, so every pouch helps the town reclaim what is its own. For every five pouches returned, the Gadgetzan Water Company offers an official care package.",
+  hash = "3bc487",
+  fullHash = "3bc487",
+  text = "Water Pouch Bounty. In Gadgetzan, Spigot Operator Luglunket asks you to recover the Wastewander water pouches stolen by the nomads. Bring them back from anywhere in the desert, and the Gadgetzan Water Company offers an official care package for every five. Water is Spigot Operator Luglunket's charge in Gadgetzan, and some of it has gone missing. The nomads stole Gadgetzan's water, so every pouch helps the town reclaim what is its own. For every five pouches returned, the Gadgetzan Water Company offers an official care package.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1707-73f8327575ffbfc2a08b/1-0000.mp3", duration = 38.2171429, start = 0},
+    {file = "Audio/Transport/full_quest_1707-3a921fb33919f3b4bee6/1-0000.mp3", duration = 34.4293878, start = 0},
   },
 }
 P.transport["quest:1712"] = {
@@ -1266,11 +1266,11 @@ P.transport["quest:1713"] = {
   },
 }
 P.transport["quest:1714"] = {
-  hash = "1136c4",
-  fullHash = "1136c4",
-  text = "Essence of the Exile. At the cauldron, Essence of the Exile draws travelers with its beckoning vapors. Charms set off a violent reaction that reveals molten rock. A bubbling cauldron sends out vapors that draw travelers to its churning depths. Specific enchanted charms stir an intense reaction within the vessel. The charms sink slowly through the liquid. Then a large bubble rises and bursts, revealing a churning lump of molten rock forged from the combined materials.",
+  hash = "457fba",
+  fullHash = "457fba",
+  text = "Essence of the Exile. At the cauldron, Essence of the Exile draws travelers with its beckoning vapors. Charms set off a violent reaction that reveals molten rock. Nobody comes to the bubbling cauldron empty-handed. Specific enchanted charms stir an intense reaction within the vessel. The charms sink slowly through the liquid. Then a large bubble rises and bursts, revealing a churning lump of molten rock forged from the combined materials.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1714-40ab6c92b41b690dcdef/1-0000.mp3", duration = 30.5632653, start = 0},
+    {file = "Audio/Transport/full_quest_1714-c86db04e056efd159d30/1-0000.mp3", duration = 30.7983673, start = 0},
   },
 }
 P.transport["quest:1792"] = {
@@ -1290,11 +1290,11 @@ P.transport["quest:186"] = {
   },
 }
 P.transport["quest:187"] = {
-  hash = "4abb4e",
-  fullHash = "4abb4e",
-  text = "Tiger Mastery. At Nesingwary's Expedition, Ajeck Rouack sends you after ten elder Stranglethorn tigers. Their deaths will prove your skill before the final test. Ajeck Rouack sends you into the wilds to hunt ten elder Stranglethorn tigers. He says they are the hardest cats to track and the fiercest to overcome. Their deaths prepare you for a final trial. After it, he promises to proclaim you a master tiger hunter before Master Nesingwary.",
+  hash = "6e281d",
+  fullHash = "6e281d",
+  text = "Tiger Mastery. At Nesingwary's Expedition, Ajeck Rouack sends you after ten elder Stranglethorn tigers. Their deaths will prove your skill before the final test. Ajeck's earlier tests are behind you, and next come the elder tigers of the Stranglethorn wilds. She says they are the hardest cats to track and the fiercest to overcome. Their deaths prepare you for a final trial. After it, she promises to proclaim you a master tiger hunter before Master Nesingwary.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_187-34d3e0b2491eee5c0a7a/1-0000.mp3", duration = 28.1077551, start = 0},
+    {file = "Audio/Transport/full_quest_187-a535635fab968460584a/1-0000.mp3", duration = 32, start = 0},
   },
 }
 P.transport["quest:1878"] = {
@@ -1306,11 +1306,11 @@ P.transport["quest:1878"] = {
   },
 }
 P.transport["quest:188"] = {
-  hash = "f38c27",
-  fullHash = "f38c27",
-  text = "Tiger Mastery. At Nesingwary's Expedition, Ajeck Rouack sends you after a tiger his hunters have tracked for weeks. Sin'Dall waits in northern Stranglethorn Vale, and her paw will prove the hunt is done. At Nesingwary's Expedition, Ajeck Rouack sends you on one last hunt after your earlier trials against Stranglethorn's tigers. His hunters have tracked Sin'Dall through the jungle for weeks. Find the elusive tiger, kill her, and bring back her paw as proof.",
+  hash = "d2dba2",
+  fullHash = "d2dba2",
+  text = "Tiger Mastery. At Nesingwary's Expedition, Ajeck Rouack sends you after a tiger her hunters have tracked for weeks. Sin'Dall waits in northern Stranglethorn Vale, and her paw will prove the hunt is done. You have already faced Stranglethorn's tigers, and Ajeck Rouack has one hunt left. Her hunters have tracked Sin'Dall through the jungle for weeks. Find the elusive tiger, kill her, and bring back her paw as proof.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_188-7a330ce8ab9685e328a6/1-0000.mp3", duration = 40.4897959, start = 0},
+    {file = "Audio/Transport/full_quest_188-a235b2498e08fe7b8959/1-0000.mp3", duration = 30.0669388, start = 0},
   },
 }
 P.transport["quest:189"] = {
@@ -1338,27 +1338,27 @@ P.transport["quest:192"] = {
   },
 }
 P.transport["quest:193"] = {
-  hash = "1d5a09",
-  fullHash = "1d5a09",
-  text = "Panther Mastery. At Nesingwary's Expedition, Sir S. J. Erlgadin sets one final trial for you. You have hunted panthers before, but the expedition's party has failed to find Bhag'thera. Bring back the predator's fang to prove your skill as a master of the hunt. At Nesingwary's Expedition, Sir S. J. Erlgadin sets one last test for you. Bhag'thera still prowls Stranglethorn Vale, beyond the expedition's party's reach. Track down the great panther and bring back its fang as proof of your skill.",
+  hash = "92759b",
+  fullHash = "92759b",
+  text = "Panther Mastery. At Nesingwary's Expedition, Sir S. J. Erlgadin sets one final trial for you. You have hunted panthers before, but the expedition's party has failed to find Bhag'thera. Bring back the predator's fang to prove your skill as a master of the hunt. Erlgadin has saved the great panther of the jungle for last. Bhag'thera still prowls Stranglethorn Vale, beyond the expedition's party's reach. Track down the great panther and bring back its fang as proof of your skill.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_193-0add843558feb1e97b1f/1-0000.mp3", duration = 46.4979592, start = 0},
+    {file = "Audio/Transport/full_quest_193-116c299a038a02f996ed/1-0000.mp3", duration = 34.1159184, start = 0},
   },
 }
 P.transport["quest:194"] = {
-  hash = "021d3d",
-  fullHash = "021d3d",
-  text = "Raptor Mastery. At his northern Stranglethorn camp, Hemet Nesingwary tests your hunting skill. He asks you to find and slay ten Stranglethorn Raptors. After Welcome to the Jungle, Hemet Nesingwary tests your skill at tracking and hunting in the jungle. He gives you no map or directions. Finding the Stranglethorn Raptors is part of the trial, and you need to bring down ten of the fierce beasts.",
+  hash = "e6cc53",
+  fullHash = "e6cc53",
+  text = "Raptor Mastery. At his northern Stranglethorn camp, Hemet Nesingwary tests your hunting skill. He asks you to find and slay ten Stranglethorn Raptors. Welcome to the Jungle is behind you, and Hemet Nesingwary now wants to see you track a beast. He gives you no map or directions. Finding the Stranglethorn Raptors is part of the trial, and you need to bring down ten of the fierce beasts.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_194-22f0447d5e216f55bdb9/1-0000.mp3", duration = 25.1036735, start = 0},
+    {file = "Audio/Transport/full_quest_194-d002ff792dadf2103d1f/1-0000.mp3", duration = 25.835102, start = 0},
   },
 }
 P.transport["quest:195"] = {
-  hash = "bee2c0",
-  fullHash = "bee2c0",
-  text = "Raptor Mastery. In Stranglethorn Vale, Hemet Nesingwary sends hunters after deadlier quarry. After their first raptor hunt, he asks them to track and kill ten Lashtail Raptors. North of Grom'gol Base Camp, Hemet Nesingwary sends hunters into dense jungle brush. After their first raptor hunt, he expects them to prove their focus and skill with deadlier quarry. Ten fierce Lashtail Raptors must be tracked and killed.",
+  hash = "150718",
+  fullHash = "150718",
+  text = "Raptor Mastery. In Stranglethorn Vale, Hemet Nesingwary sends hunters after deadlier quarry. After their first raptor hunt, he asks them to track and kill ten Lashtail Raptors. The dense jungle brush north of Grom'gol Base Camp is where Hemet Nesingwary tests his hunters. After their first raptor hunt, he expects them to prove their focus and skill with deadlier quarry. Ten fierce Lashtail Raptors must be tracked and killed.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_195-de07ffda6a6979dec716/1-0000.mp3", duration = 27.3240816, start = 0},
+    {file = "Audio/Transport/full_quest_195-41e032904de47b4568a2/1-0000.mp3", duration = 29.1265306, start = 0},
   },
 }
 P.transport["quest:196"] = {
@@ -1466,11 +1466,11 @@ P.transport["quest:209"] = {
   },
 }
 P.transport["quest:210"] = {
-  hash = "110030",
-  fullHash = "110030",
-  text = "Krazek's Cookery. In Booty Bay, Corporal Kaleb has a broken pot to get mended. He asks you to carry the mechanical cooker he bought from a goblin trader to Krazek. Corporal Kaleb handles most of the camp's cooking. Before he bought a mechanical pot from a goblin trader in Booty Bay, cooking took hours. The pot spared him that work until it broke. Now he asks you to carry Krazek's Crock Pot to Krazek, the goblin who can repair it.",
+  hash = "a43716",
+  fullHash = "a43716",
+  text = "Krazek's Cookery. Corporal Kaleb's mechanical pot, bought from a goblin trader in Booty Bay, has broken. He asks you to carry it to Krazek to be mended. Corporal Kaleb handles most of the camp's cooking. Before he bought a mechanical pot from a goblin trader in Booty Bay, cooking took hours. The pot spared him that work until it broke. Now he asks you to carry Krazek's Crock Pot to Krazek, the goblin who can repair it.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_210-0c53e9803eb6005efba9/1-0000.mp3", duration = 31.9216327, start = 0},
+    {file = "Audio/Transport/full_quest_210-e45ec45d269a79e7c38b/1-0000.mp3", duration = 30.0669388, start = 0},
   },
 }
 P.transport["quest:213"] = {
@@ -1530,11 +1530,11 @@ P.transport["quest:261"] = {
   },
 }
 P.transport["quest:2622"] = {
-  hash = "36fd7b",
-  fullHash = "36fd7b",
-  text = "The Missing Orders. Dispatch Commander Ruag sends you to find Bengor after the orders go missing. Dispatch Commander Ruag bristles when you ask about the missing orders. He says they went with the soldiers sent to carry them. Murlocs ambushed and brutally beat the soldiers, and only one survived. Bengor can barely speak, cannot walk, and is fed through a tube. Ruag sends you to find him nearby, then warns you to mind what you poke your nose into.",
+  hash = "8bad11",
+  fullHash = "8bad11",
+  text = "The Missing Orders. Dispatch Commander Ruag sends you to find Bengor after the orders go missing. Questions about the missing orders are a sore subject for Dispatch Commander Ruag. He says they went with the soldiers sent to carry them. Murlocs ambushed and brutally beat the soldiers, and only one survived. Bengor can barely speak, cannot walk, and is fed through a tube. Ruag sends you to find him nearby, then warns you to mind what you poke your nose into.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2622-65375fe45336be069628/1-0000.mp3", duration = 27.5853061, start = 0},
+    {file = "Audio/Transport/full_quest_2622-7c02615aa41b0c9400e3/1-0000.mp3", duration = 29.5967347, start = 0},
   },
 }
 P.transport["quest:2623"] = {
@@ -1554,11 +1554,11 @@ P.transport["quest:2641"] = {
   },
 }
 P.transport["quest:2661"] = {
-  hash = "4eeb23",
-  fullHash = "4eeb23",
-  text = "Delivery for Marin. In Gadgetzan, Sprinkle sends Violet Powder to Marin Noggenfogger and reminds her of the favor Marin owes. In Gadgetzan, Sprinkle gives you Violet Powder after you bring her the Violet Tragan. Marin Noggenfogger is in the same town, and Sprinkle asks you to remind Marin that she owes a favor.",
+  hash = "cc585e",
+  fullHash = "cc585e",
+  text = "Delivery for Marin. In Gadgetzan, Sprinkle sends Violet Powder to Marin Noggenfogger and reminds him of the favor he owes. Once you bring Sprinkle the Violet Tragan, she hands you Violet Powder to pass on. Marin Noggenfogger is in the same town, and Sprinkle asks you to remind Marin that he owes her a favor.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2661-16c96e0e22364e2690c1/1-0000.mp3", duration = 19.6963265, start = 0},
+    {file = "Audio/Transport/full_quest_2661-4c9ed9c58043b7a7c3ec/1-0000.mp3", duration = 21.3159184, start = 0},
   },
 }
 P.transport["quest:2662"] = {
@@ -1570,19 +1570,19 @@ P.transport["quest:2662"] = {
   },
 }
 P.transport["quest:2741"] = {
-  hash = "953ead",
-  fullHash = "953ead",
-  text = "The Super Egg-O-Matic. At the control panel, Curgle Cranklehop's newest invention sputters wildly as hippogryph eggs go into the machine. At its control panel, Curgle Cranklehop's newest invention sputters wildly. It takes a hippogryph egg found in the mountains of southern Feralas, around the Ruins of Isildien.",
+  hash = "0c1cc4",
+  fullHash = "0c1cc4",
+  text = "The Super Egg-O-Matic. At the control panel, Curgle Cranklehop's newest invention sputters wildly as hippogryph eggs go into the machine. Curgle Cranklehop's newest invention needs feeding, and it is particular about what goes in. It takes a hippogryph egg found in the mountains of southern Feralas, around the Ruins of Isildien.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2741-2153e91af0cb7e565606/1-0000.mp3", duration = 20.0097959, start = 0},
+    {file = "Audio/Transport/full_quest_2741-5ce29b83abf016fa338f/1-0000.mp3", duration = 21.995102, start = 0},
   },
 }
 P.transport["quest:2742"] = {
-  hash = "852176",
-  fullHash = "852176",
-  text = "Rin'ji is Trapped!. At Quel'Danil Lodge, Rin'ji has lost an axe and is held captive. Rin'ji asks a passer-by for help escaping, offers something in return, and speaks of a secret at the Overlook Cliffs. At Quel'Danil Lodge, Rin'ji is frightened and held captive. The axe is gone, so Rin'ji begs a passer-by to help escape. Many dislike Rin'ji's kind. Still, Rin'ji offers something to a kind soul who helps and says a secret lies hidden at the Overlook Cliffs.",
+  hash = "8d95f1",
+  fullHash = "8d95f1",
+  text = "Rin'ji is Trapped!. At Quel'Danil Lodge, Rin'ji has lost an axe and is held captive. Rin'ji asks a passer-by for help escaping, offers something in return, and speaks of a secret at the Overlook Cliffs. Rin'ji is a troll of the Hinterlands, and captivity has left Rin'ji frightened. The axe is gone, so Rin'ji begs a passer-by to help escape. Many dislike Rin'ji's kind. Still, Rin'ji offers something to a kind soul who helps and says a secret lies hidden at the Overlook Cliffs.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2742-b93fae55281762b6e6a4/1-0000.mp3", duration = 32.2873469, start = 0},
+    {file = "Audio/Transport/full_quest_2742-7dcf7d9752c9704238e8/1-0000.mp3", duration = 35.9444898, start = 0},
   },
 }
 P.transport["quest:2747"] = {
@@ -1594,11 +1594,11 @@ P.transport["quest:2747"] = {
   },
 }
 P.transport["quest:2748"] = {
-  hash = "c5e931",
-  fullHash = "c5e931",
-  text = "A Fine Egg. Curgle Cranklehop speaks of an egg that may hatch free of the Gordunni ogres’ evil incantations. Curgle Cranklehop says an egg has a good chance of hatching untouched by the Gordunni ogres’ wicked chanting, if conditions are ideal.",
+  hash = "eb0345",
+  fullHash = "eb0345",
+  text = "A Fine Egg. Curgle Cranklehop speaks of an egg that may hatch free of the Gordunni ogres’ evil incantations. Curgle says that if conditions are ideal, the egg has a good chance of hatching untouched by the ogres’ wicked chanting.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2748-8702aaac372aee696582/1-0000.mp3", duration = 15.3077551, start = 0},
+    {file = "Audio/Transport/full_quest_2748-0b80ac2679b84e4cf9e8/1-0000.mp3", duration = 15.5428571, start = 0},
   },
 }
 P.transport["quest:2749"] = {
@@ -1610,11 +1610,11 @@ P.transport["quest:2749"] = {
   },
 }
 P.transport["quest:2750"] = {
-  hash = "f4e812",
-  fullHash = "f4e812",
-  text = "A Bad Egg. Curgle Cranklehop takes charge when a hippogryph egg cannot be saved. Some hippogryph eggs cannot be saved. Curgle Cranklehop handles those that will never hatch.",
+  hash = "2bc313",
+  fullHash = "2bc313",
+  text = "A Bad Egg. Curgle Cranklehop takes charge when a hippogryph egg cannot be saved. Sadly, not every hippogryph egg will ever hatch. Curgle Cranklehop handles those that will never hatch.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2750-c43d3acc1006042bbd16/1-0000.mp3", duration = 11.8073469, start = 0},
+    {file = "Audio/Transport/full_quest_2750-2ad2fcf569926b2e5785/1-0000.mp3", duration = 13.1134694, start = 0},
   },
 }
 P.transport["quest:2766"] = {
@@ -1662,7 +1662,7 @@ P.transport["quest:2822"] = {
   fullHash = "d1e55c",
   text = "The Mark of Quality. At Camp Mojache, Jangdor Swiftstrider seeks ten thick yeti hides and will not compromise on quality. Jangdor Swiftstrider takes pride in fine leatherwork. He has found thick yeti hides in Feralas, where the yetis make their home. Many roam west of Camp Mojache in Feral Scar Vale, just inland of the Forgotten Coast. Bring Jangdor a stack of ten hides at Camp Mojache. In return, he will let you choose one of the leather goods he has made.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2822-fcda5cfbf870b01a679d/1-0000.mp3", duration = 31.2685714, start = 0},
+    {file = "Audio/Transport/full_quest_2822-6c583e9794ad2c15c213/1-0000.mp3", duration = 32.4440816, start = 0},
   },
 }
 P.transport["quest:2844"] = {
@@ -1686,7 +1686,7 @@ P.transport["quest:2862"] = {
   fullHash = "000b12",
   text = "War on the Woodpaw. At Camp Mojache, Hadoken Swiftstrider asks you to thin the Woodpaw gnolls’ growing numbers. Their attacks have grown more fevered, and ten Woodpaw Gnoll Manes will answer his call. Hadoken Swiftstrider says the camp’s survival matters more than the gnolls’ claim to Feralas. Unless Camp Mojache stands firm, he warns, the gnolls may drive it from the whole region. Their attacks have grown more fevered, so he wants their numbers thinned. For ten Woodpaw gnoll manes, he offers generous pay.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2862-e1f897ad5d2f62653749/1-0000.mp3", duration = 34.4816327, start = 0},
+    {file = "Audio/Transport/full_quest_2862-dead5af19f39b743f406/1-0000.mp3", duration = 32.7053061, start = 0},
   },
 }
 P.transport["quest:2863"] = {
@@ -1738,11 +1738,11 @@ P.transport["quest:2871"] = {
   },
 }
 P.transport["quest:2872"] = {
-  hash = "7babf1",
-  fullHash = "7babf1",
-  text = "Stoley's Debt. At Steamwheedle Port, “Sea Wolf” MacKinley wants the rum Stoley wagered with him. He asks you to speak with the barkeep about it. “Sea Wolf” MacKinley says Stoley owes him a special bottle of rum. Stoley boasted that Steamwheedle Port’s rum was stronger than anything in Booty Bay. He promised to double the money he owes MacKinley if MacKinley tried it and disagreed.\n\nNow MacKinley thinks Stoley has lost his nerve about handing over the bottle. But MacKinley never backs away from a wager, so he asks you to speak with Stoley at the Steamwheedle Port bar.",
+  hash = "9e85e3",
+  fullHash = "9e85e3",
+  text = "Stoley's Debt. In Booty Bay, “Sea Wolf” MacKinley wants the rum Stoley wagered with him. He asks you to speak with the barkeep at Steamwheedle Port about it. “Sea Wolf” MacKinley says Stoley owes him a special bottle of rum. Stoley boasted that Steamwheedle Port’s rum was stronger than anything in Booty Bay. He promised to double the money he owes MacKinley if MacKinley tried it and disagreed.\n\nNow MacKinley thinks Stoley has lost his nerve about handing over the bottle. But MacKinley never backs away from a wager, so he asks you to speak with Stoley at the Steamwheedle Port bar.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2872-f5cbea847bd2835e192a/1-0000.mp3", duration = 38.6089796, start = 0},
+    {file = "Audio/Transport/full_quest_2872-8d9312c93995463a6aa9/1-0000.mp3", duration = 37.4595918, start = 0},
   },
 }
 P.transport["quest:2873"] = {
@@ -1814,7 +1814,7 @@ P.transport["quest:2902"] = {
   fullHash = "9393d4",
   text = "Woodpaw Investigation. At Camp Mojache, Hadoken Swiftstrider suspects the Woodpaw gnolls are following written plans. He sends you south to search their camps for battle plans. After Alpha Strike, Hadoken Swiftstrider sends you back to the Woodpaw. He doubts the gnolls are clever, yet their recent assaults have been too well coordinated to be chance. He suspects they keep a written record of their strategy. If you find it, he may learn what stirred them up, so he asks you to search the camps and bring back anything that looks like battle plans.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2902-153d09d1bc5606197531/1-0000.mp3", duration = 32.2873469, start = 0},
+    {file = "Audio/Transport/full_quest_2902-5a40c088e181569bc2a9/1-0000.mp3", duration = 33.9591837, start = 0},
   },
 }
 P.transport["quest:2903"] = {
@@ -1822,7 +1822,7 @@ P.transport["quest:2903"] = {
   fullHash = "73ac5e",
   text = "The Battle Plans. You carry the Woodpaw battle plans toward Camp Mojache, where Hadoken Swiftstrider hopes to learn what the gnolls intend. After Woodpaw Investigation, you bring the Woodpaw battle plans back to Hadoken Swiftstrider at Camp Mojache. He needs firm evidence of what the gnolls intend.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2903-e3d91c32f123060ebf5d/1-0000.mp3", duration = 19.6179592, start = 0},
+    {file = "Audio/Transport/full_quest_2903-3caec8c6227b352c0665/1-0000.mp3", duration = 20.0097959, start = 0},
   },
 }
 P.transport["quest:2932"] = {
@@ -1834,27 +1834,27 @@ P.transport["quest:2932"] = {
   },
 }
 P.transport["quest:2933"] = {
-  hash = "093198",
-  fullHash = "093198",
-  text = "Venom Bottles. In the Hinterlands, Venom Bottles fill a Witherbark village. Their great number suggests the Witherbarks value the vile green venom, and an apothecary in nearby Tarren Mill may want a sample. Vile green venom fills bottles throughout the Witherbark village. There are many of them, suggesting the Witherbarks consider the venom important. An apothecary in Tarren Mill may want a sample to examine.",
+  hash = "1b3586",
+  fullHash = "1b3586",
+  text = "Venom Bottles. In the Hinterlands, Venom Bottles fill a Witherbark village. Their great number suggests the Witherbarks value the vile green venom, and an apothecary in nearby Tarren Mill may want a sample. Bottles stand throughout the Witherbark village, each one filled with vile green venom. There are many of them, suggesting the Witherbarks consider the venom important. An apothecary in Tarren Mill may want a sample to examine.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2933-a2e9a9a7bd3d9f3cd432/1-0000.mp3", duration = 28.395102, start = 0},
+    {file = "Audio/Transport/full_quest_2933-ac7f211762529e9b2996/1-0000.mp3", duration = 27.637551, start = 0},
   },
 }
 P.transport["quest:2934"] = {
-  hash = "354817",
-  fullHash = "354817",
-  text = "Undamaged Venom Sac. In Tarren Mill, Apothecary Lydon needs a fresh sample of venom. You search the Hinterlands for the spiders that yield it, and the sac must reach him fresh. After Venom Bottles, Apothecary Lydon asks you for a fresher sample. The spiders that yield the venom live in the Hinterlands, many near the troll city of Shadra'Alor. Lydon wants an undamaged venom sac, delivered while it is fresh. He is eager to experiment with it and has ordered several small, terribly cute animals for testing.",
+  hash = "1d2667",
+  fullHash = "1d2667",
+  text = "Undamaged Venom Sac. In Tarren Mill, Apothecary Lydon needs a fresh sample of venom. You search the Hinterlands for the spiders that yield it, and the sac must reach him fresh. The venom you brought Lydon from a Witherbark village was not fresh enough for his work. The spiders that yield the venom live in the Hinterlands, many near the troll city of Shadra'Alor. Lydon wants an undamaged venom sac, delivered while it is fresh. He is eager to experiment with it and has ordered several small, terribly cute animals for testing.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2934-6769feb4485f8fab3f6a/1-0000.mp3", duration = 35.9183673, start = 0},
+    {file = "Audio/Transport/full_quest_2934-a74965793c6cf7b15ecd/1-0000.mp3", duration = 32.9926531, start = 0},
   },
 }
 P.transport["quest:2935"] = {
-  hash = "b3bea6",
-  fullHash = "b3bea6",
-  text = "Consult Master Gadrin. In Sen'jin Village, Apothecary Lydon seeks a stronger venom sample. The broodguard venom you brought was weaker than your first sample, so another kind of spider may be the source. Apothecary Lydon needs a fresh sample of the stronger venom. The broodguard venom you brought was weaker than your first sample, so it must come from another kind of spider.\n\nLydon sends you to Master Gadrin in Sen'jin Village, in Durotar. Gadrin is a troll well acquainted with the Witherbark, and may know where the venom comes from.",
+  hash = "0444d3",
+  fullHash = "0444d3",
+  text = "Consult Master Gadrin. In Tarren Mill, Apothecary Lydon seeks a stronger venom sample. The broodguard venom you brought was weaker than your first sample, so another kind of spider may be the source. Master Gadrin in Sen'jin Village may know. Lydon wants a sample of a stronger venom. The broodguard venom you brought was weaker than your first sample, so it must come from another kind of spider.\n\nLydon sends you to Master Gadrin in Sen'jin Village, in Durotar. Gadrin is a troll well acquainted with the Witherbark, and may know where the venom comes from.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2935-1cef35f114561d89494a/1-0000.mp3", duration = 35.3959184, start = 0},
+    {file = "Audio/Transport/full_quest_2935-c558e7964af721a1d9b9/1-0000.mp3", duration = 35.5526531, start = 0},
   },
 }
 P.transport["quest:2937"] = {
@@ -1906,19 +1906,19 @@ P.transport["quest:2942"] = {
   },
 }
 P.transport["quest:2943"] = {
-  hash = "1106ca",
-  fullHash = "1106ca",
-  text = "Return to Troyas. Daryn Lightwind sends you to Feathermoon Stronghold with her book, Feralas: A History. Troyas Moonbreeze is eager for your return. After the Super Snapper FX, Daryn Lightwind entrusts you with her book, Feralas: A History. She urges you to hurry because Troyas Moonbreeze is eager for your return. The book is bound for Troyas at Feathermoon Stronghold.",
+  hash = "a4ad63",
+  fullHash = "a4ad63",
+  text = "Return to Troyas. Daryn Lightwind sends you to Feathermoon Stronghold with her book, Feralas: A History. Troyas Moonbreeze is eager for your return. With the Super Snapper FX behind you, Daryn Lightwind has a favor to ask. She urges you to hurry because Troyas Moonbreeze is eager for your return. The book is bound for Troyas at Feathermoon Stronghold.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2943-432ff81418c72480a4dc/1-0000.mp3", duration = 26.2008163, start = 0},
+    {file = "Audio/Transport/full_quest_2943-92e608a7e43b375f3581/1-0000.mp3", duration = 25.9395918, start = 0},
   },
 }
 P.transport["quest:2944"] = {
-  hash = "ae8a0a",
-  fullHash = "ae8a0a",
-  text = "The Super Snapper FX. Curgle Cranklehop has a new device for you to try: the Super Snapper FX. Aim it at Gammerita, a creature from the Hinterlands, then bring the picture and device to Daryn Lightwind in Rut'theran Village. This follows The Borrower. After The Borrower, Curgle Cranklehop puts a new invention in your hands: the Super Snapper FX. Aim it at what you want pictured, then press the button. Curgle gives it to you to try. Gammerita, a creature from the Hinterlands, is the subject you mentioned to Curgle. He wishes you luck in finding her and expects Daryn Lightwind to be pleased with the snapshot. Once you have the picture, bring it and the device to Daryn in Rut'theran Village.",
+  hash = "e3107f",
+  fullHash = "e3107f",
+  text = "The Super Snapper FX. Curgle Cranklehop has a new device for you to try: the Super Snapper FX. Aim it at Gammerita, a creature from the Hinterlands, then bring the picture and device to Daryn Lightwind in Rut'theran Village. This follows The Borrower. Curgle Cranklehop has invented a device that takes pictures, and it needs testing. Aim it at what you want pictured, then press the button. Curgle gives it to you to try. Gammerita, a creature from the Hinterlands, is the subject you mentioned to Curgle. She wishes you luck in finding her and expects Daryn Lightwind to be pleased with the snapshot. Once you have the picture, bring it and the device to Daryn in Rut'theran Village.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2944-3f72e5e9b6aecd013596/1-0000.mp3", duration = 50.3118367, start = 0},
+    {file = "Audio/Transport/full_quest_2944-5ee4b724fc34b9c1ed91/1-0000.mp3", duration = 44.1991837, start = 0},
   },
 }
 P.transport["quest:2945"] = {
@@ -1946,27 +1946,27 @@ P.transport["quest:2949"] = {
   },
 }
 P.transport["quest:2954"] = {
-  hash = "2bc0de",
-  fullHash = "2bc0de",
-  text = "The Stone Watcher. At the Uldum Pedestal, The Stone Watcher guards the way into the compound. You have carried the platinum discs across Tanaris, and now it asks you to learn its story before you go on. At the Uldum Pedestal, the Stone Watcher blocks the way into the Uldum compound. You brought the platinum discs across Tanaris. The guardian says entry is allowed only when the Plates of Uldum are part of your set. Learn the Watcher's story, then use the pedestal.",
+  hash = "f9808e",
+  fullHash = "f9808e",
+  text = "The Stone Watcher. At the Uldum Pedestal, The Stone Watcher guards the way into the compound. You have carried the platinum discs across Tanaris, and now it asks you to learn its story before you go on. Your set of discs is still lacking, and the Stone Watcher will not let you pass. You brought the platinum discs across Tanaris. The guardian says entry is allowed only when the Plates of Uldum are part of your set. Learn the Watcher's story, then use the pedestal.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2954-247eda21274a7262cc1c/1-0000.mp3", duration = 38.3477551, start = 0},
+    {file = "Audio/Transport/full_quest_2954-c0384e8883d6e9b0e820/1-0000.mp3", duration = 35.9183673, start = 0},
   },
 }
 P.transport["quest:2969"] = {
-  hash = "65112d",
-  fullHash = "65112d",
-  text = "Freedom for All Creatures. At the Grimtotem camp, Kindal Moonweaver asks you to free the captured faerie dragons. Neither Kindal nor Jer'kai knows what the Grimtotem clan intends. Kindal will go with you, while Jer'kai stays behind. Kindal Moonweaver calls the Grimtotem clan filthy for taking faerie dragons. Neither Kindal nor Jer'kai knows what the clan intends, only that it means no good. They are not strong enough to fight into the camp, so Kindal asks you to help free the sprite darters. The Bamboo Cage Key opens their pen, and Kindal wants them to escape alive. Bring strong friends to stand with you. Kindal waits on a ledge behind the Grimtotem Compound, above the water. A path climbs the cliff face to reach him. Kindal fights beside you through the camp. Jer'kai stays behind.",
+  hash = "1af568",
+  fullHash = "1af568",
+  text = "Freedom for All Creatures. At the Grimtotem camp, Kindal Moonweaver asks you to free the captured faerie dragons. Neither Kindal nor Jer'kai knows what the Grimtotem clan intends. Kindal will go with you, while Jer'kai stays behind. Kindal Moonweaver calls the Grimtotem clan filthy for taking faerie dragons. Neither Kindal nor Jer'kai knows what the clan intends, only that it means no good. They are not strong enough to fight into the camp, so Kindal asks you to help free the sprite darters. The Bamboo Cage Key opens their pen, and Kindal wants them to escape alive. Bring strong friends to stand with you. Kindal waits on a ledge behind the Grimtotem Compound, above the water. A path climbs the cliff face to reach her. Kindal fights beside you through the camp. Jer'kai stays behind.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2969-1c273a4512b029bb4131/1-0000.mp3", duration = 54.3085714, start = 0},
+    {file = "Audio/Transport/full_quest_2969-54ed8a279aac24f7e217/1-0000.mp3", duration = 58.4881633, start = 0},
   },
 }
 P.transport["quest:2970"] = {
-  hash = "23275d",
-  fullHash = "23275d",
-  text = "Doling Justice. In Feralas, Jer'kai Moonweaver and Kindal are ready to strike back after the sprite darters' rescue. Jer'kai asks you to thin the Grimtotem ranks, then return to him. After the sprite darter rescue, Jer'kai Moonweaver and Kindal are ready to strike at the Grimtotem. They can thin the tauren ranks together without much risk, and welcome your help.\n\nYou have seen the camp below, and more lie to the east. Choose your own tactics against Grimtotem Naturalists, Raiders and Shamans, then return to Jer'kai.",
+  hash = "633e7b",
+  fullHash = "633e7b",
+  text = "Doling Justice. In Feralas, Jer'kai Moonweaver and Kindal are ready to strike back after the sprite darters' rescue. Jer'kai asks you to thin the Grimtotem ranks, then return to her. The Grimtotem who held the sprite darters have not paid for it, and Jer'kai Moonweaver and Kindal mean to change that. They can thin the tauren ranks together without much risk, and welcome your help.\n\nYou have seen the camp below, and more lie to the east. Choose your own tactics against Grimtotem Naturalists, Raiders and Shamans, then return to Jer'kai.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2970-c4d7aafc4a190b1325e5/1-0000.mp3", duration = 36.2579592, start = 0},
+    {file = "Audio/Transport/full_quest_2970-ece12bb5d80ae81d240f/1-0000.mp3", duration = 39.5232653, start = 0},
   },
 }
 P.transport["quest:2972"] = {
@@ -1982,7 +1982,7 @@ P.transport["quest:2973"] = {
   fullHash = "4dab52",
   text = "A New Cloak's Sheen. At Camp Mojache, Krueg Skullsplitter asks you to gather wings for Korrin’s cloak. He came to Feralas with companions sent by their masters in Orgrimmar. Krueg Skullsplitter came to Feralas with companions sent by their masters in Orgrimmar. His life-mate Korrin loves new clothes, so he plans a cloak adorned with delicate faerie dragon wings. The sprite darters he seeks live west of Camp Mojache. Bring Krueg ten Iridescent Sprite Darter Wings. Krueg warns that provoked sprite darters are dangerous. Nearby night elves tend to hole up in the forests, so take even greater care around them.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2973-f5b0ec7bca5a012145e4/1-0000.mp3", duration = 39.7583673, start = 0},
+    {file = "Audio/Transport/full_quest_2973-a91fd8e3782cfdf85340/1-0000.mp3", duration = 41.2473469, start = 0},
   },
 }
 P.transport["quest:2974"] = {
@@ -1990,7 +1990,7 @@ P.transport["quest:2974"] = {
   fullHash = "98fdd7",
   text = "A Grim Discovery. In Camp Mojache, Krueg Skullsplitter hears that you met tauren in Feralas and names them the Grimtotem. Belgrom has put a bounty on them, and Krueg asks for twenty horns. You tell Krueg Skullsplitter about the tauren you met in Feralas. He names them as the Grimtotem clan. Belgrom, one of Krueg's masters, has put a bounty on them and takes a keen interest in their kind. Krueg warns you that the Grimtotem are evil and must not be underestimated. He wants twenty horns brought back before they can raze villages or pilfer land.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2974-ec15fb6ae7c95e082ad0/1-0000.mp3", duration = 38.4783673, start = 0},
+    {file = "Audio/Transport/full_quest_2974-607b0cad91c30f01b66a/1-0000.mp3", duration = 37.3812245, start = 0},
   },
 }
 P.transport["quest:2975"] = {
@@ -1998,7 +1998,7 @@ P.transport["quest:2975"] = {
   fullHash = "c8faf4",
   text = "The Ogres of Feralas. At Camp Mojache, Rok Orhan calls for the Gordunni to be driven back. Their outpost lies up the river to the north. Rok Orhan says the Gordunni ogres scar the land around Camp Mojache. Drive the tribe back before it reaches deeper into Feralas. Follow the river north to find their outpost. There, slay ten Gordunni Ogres, ten Gordunni Ogre-Magi and five Gordunni Brutes to show the tribe they are unwelcome.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2975-8c7e2283f4001378f9d4/1-0000.mp3", duration = 30.5371429, start = 0},
+    {file = "Audio/Transport/full_quest_2975-5fd23080126f9c02a8c4/1-0000.mp3", duration = 30.2497959, start = 0},
   },
 }
 P.transport["quest:2976"] = {
@@ -2014,23 +2014,23 @@ P.transport["quest:2978"] = {
   fullHash = "4e6ffd",
   text = "The Gordunni Scroll. At the Gordunni Outpost, the Gordunni Scroll may reveal a gathering or ceremony. Rok Orhan at Camp Mojache wants to see it and learn what it means for the Gordunni. You find a soiled scroll at the Gordunni Outpost. Its image seems to show a gathering or ceremony. Rok Orhan at Camp Mojache wants to see it and learn what it might mean for the Gordunni.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2978-e33f2407e724a332d6aa/1-0000.mp3", duration = 27.8726531, start = 0},
+    {file = "Audio/Transport/full_quest_2978-ea50fe2b1077e413d9d7/1-0000.mp3", duration = 24.9730612, start = 0},
   },
 }
 P.transport["quest:2979"] = {
-  hash = "c1bc9e",
-  fullHash = "c1bc9e",
-  text = "Dark Ceremony. At Camp Mojache, Rok Orhan studies the Gordunni Scroll and seeks an orb from a Gordunni mage-lord. He hopes it will reveal more about the ceremony and the Gordunni's magic. Rok Orhan reads the Gordunni Scroll as plans for a dark ceremony. He believes the Gordunni mage-lords conduct it. Find one of them and take his orb. A mage's orb holds great power, and Rok hopes it will teach him more about the ceremony and the magic the Gordunni wield.",
+  hash = "777f66",
+  fullHash = "777f66",
+  text = "Dark Ceremony. At Camp Mojache, Rok Orhan studies the Gordunni Scroll and seeks an orb from a Gordunni mage-lord. She hopes it will reveal more about the ceremony and the Gordunni's magic. Rok Orhan reads the Gordunni Scroll as plans for a dark ceremony. She believes the Gordunni mage-lords conduct it. Find one of them and take his orb. A mage's orb holds great power, and Rok hopes it will teach her more about the ceremony and the magic the Gordunni wield.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2979-706ff4c2de1f0ff3f5c6/1-0000.mp3", duration = 34.3771429, start = 0},
+    {file = "Audio/Transport/full_quest_2979-04a0bd2a03cad9c1089b/1-0000.mp3", duration = 33.5673469, start = 0},
   },
 }
 P.transport["quest:2980"] = {
-  hash = "040972",
-  fullHash = "040972",
-  text = "The Ogres of Feralas. In Feralas, Rok Orhan sends you southwest of Camp Mojache to drive back the Gordunni ogres. You have proved yourself a true fighter, and he trusts you with this work in the High Wilderness. Rok Orhan trusts you with this work because you have proved yourself a true fighter. Southwest of Camp Mojache, the High Wilderness holds abandoned, wrecked structures on ground the night elves once owned.\n\nWithered trees and desecrated ground mark the Gordunni's territory. Rok warns that these ogres are far tougher than the earlier ones. Ten Gordunni Shamans, ten Gordunni Warlocks and five Gordunni Maulers are to fall.",
+  hash = "382d5b",
+  fullHash = "382d5b",
+  text = "The Ogres of Feralas. In Feralas, Rok Orhan sends you southwest of Camp Mojache to drive back the Gordunni ogres. You have proved yourself a true fighter, and she trusts you with this work in the High Wilderness. Rok Orhan trusts you with this work because you have proved yourself a true fighter. Southwest of Camp Mojache, the High Wilderness holds abandoned, wrecked structures on ground the night elves once owned.\n\nWithered trees and desecrated ground mark the Gordunni's territory. Rok warns that these ogres are far tougher than the earlier ones. Ten Gordunni Shamans, ten Gordunni Warlocks and five Gordunni Maulers are to fall.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2980-8742430df3c1d36d442b/1-0000.mp3", duration = 43.0759184, start = 0},
+    {file = "Audio/Transport/full_quest_2980-2ad5663ce7476af093da/1-0000.mp3", duration = 45.6620408, start = 0},
   },
 }
 P.transport["quest:2982"] = {
@@ -2046,7 +2046,7 @@ P.transport["quest:2987"] = {
   fullHash = "18cef0",
   text = "Gordunni Cobalt. Orwin Gizzmick has come to Feralas seeking cobalt buried by the Gordunni ogres. He asks you to search the Gordunni Outpost, north of Camp Mojache, for twelve samples. New to Feralas, Orwin Gizzmick has heard that the Gordunni ogres bury interesting minerals. They guard the minerals fiercely, keeping them from folk like Orwin. He does not know what they want them for.\n\nOrwin gives you a shovel and points you north of Camp Mojache to the Gordunni Outpost. Follow the blue glow and dig up twelve samples of Gordunni cobalt.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2987-cd63dfe705017b6b287c/1-0000.mp3", duration = 35.3959184, start = 0},
+    {file = "Audio/Transport/full_quest_2987-f6043e0652082101ff04/1-0000.mp3", duration = 36.4146939, start = 0},
   },
 }
 P.transport["quest:2988"] = {
@@ -2074,11 +2074,11 @@ P.transport["quest:2990"] = {
   },
 }
 P.transport["quest:2992"] = {
-  hash = "5c07b0",
-  fullHash = "5c07b0",
-  text = "The Divination. Thadius Grimshade turns to Sharpbeak’s feather, seeking the gryphon through its trace. He asks you to give him room as he follows the bond to its owner. Thadius Grimshade follows the bond between Sharpbeak’s feather and the gryphon who owns it. He hopes to reach Sharpbeak himself, and asks you for silence and room to work. The ritual may not go as planned. If it does not, he warns, you had better close your eyes.",
+  hash = "2d370d",
+  fullHash = "2d370d",
+  text = "The Divination. Thadius Grimshade turns to Sharpbeak’s feather, seeking the gryphon through its trace. He asks you to give him room as he follows the bond to its owner. Gryphon Master Talonaxe has been trying to find young Sharpbeak, so Thadius Grimshade turns to a ritual. He hopes to reach Sharpbeak himself, and asks you for silence and room to work. The ritual may not go as planned. If it does not, he warns, you had better close your eyes.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_2992-8d8552b1d404a60ff863/1-0000.mp3", duration = 32.1828571, start = 0},
+    {file = "Audio/Transport/full_quest_2992-1dc80de472e139d76343/1-0000.mp3", duration = 30.2236735, start = 0},
   },
 }
 P.transport["quest:2993"] = {
@@ -2098,11 +2098,11 @@ P.transport["quest:2994"] = {
   },
 }
 P.transport["quest:3002"] = {
-  hash = "6164be",
-  fullHash = "6164be",
-  text = "The Gordunni Orb. After Dark Ceremony, Rok Orhan sends you to Orgrimmar with the Gordunni Orb. Uthel'nay at Darkbriar Lodge can judge its power. After Dark Ceremony, Rok Orhan holds the Gordunni Orb. He knows the Gordunni well, but a warrior cannot judge the orb's power. So he sends you to Orgrimmar with it. There, Uthel'nay at Darkbriar Lodge can tell you more.",
+  hash = "ec442d",
+  fullHash = "ec442d",
+  text = "The Gordunni Orb. After Dark Ceremony, Rok Orhan sends you to Orgrimmar with the Gordunni Orb. Uthel'nay at Darkbriar Lodge can judge its power. The orb you took from a Gordunni mage-lord is now in Rok Orhan's hands. She knows the Gordunni well, but a warrior cannot judge the orb's power. So she sends you to Orgrimmar with it. There, Uthel'nay at Darkbriar Lodge can tell you more.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3002-080b42cb3203437d347d/1-0000.mp3", duration = 26.3314286, start = 0},
+    {file = "Audio/Transport/full_quest_3002-0346ae30b481dfbc6f58/1-0000.mp3", duration = 28.6302041, start = 0},
   },
 }
 P.transport["quest:3022"] = {
@@ -2118,7 +2118,7 @@ P.transport["quest:3062"] = {
   fullHash = "f48764",
   text = "Dark Heart. At Camp Mojache, Talo Thornhoof seeks Edana Hatetalon’s heart to end the hatred she spreads. Edana Hatetalon rules the Northspring brood in ruins to the west. Talo calls her pure evil and says she feels nothing but hatred for everyone. He has heard her heart is made of crystal. He asks you to face her and bring back her dark heart, so her hatred can be stopped. Talo has heard that harpies carry a horn. Sound it near the Hatetalon stones in the northern part of the ruins, and it is said to draw Edana out. Talo relishes the thought that death, rather than her kin, will answer her call.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3062-2d122c299c41bffaaed0/1-0000.mp3", duration = 42.4228571, start = 0},
+    {file = "Audio/Transport/full_quest_3062-0b77ec456b33a0c4f4af/1-0000.mp3", duration = 40.724898, start = 0},
   },
 }
 P.transport["quest:3063"] = {
@@ -2146,11 +2146,11 @@ P.transport["quest:3122"] = {
   },
 }
 P.transport["quest:3123"] = {
-  hash = "48b4dc",
-  fullHash = "48b4dc",
-  text = "Testing the Vessel. You return to Witch Doctor Uzer'i, who tests the ritual and your skill. Now you must capture ten wildkin in the Hinterlands and bring them with the vessel back to Feralas. Witch Doctor Uzer'i tests the ritual you just performed and your own skill. The vessel Uzer'i gives you can shrink a creature and trap it inside. You travel to the Hinterlands to find wildkin. Their kind once belonged to Elune, the night elf goddess, as pets. Uzer'i names the vicious, primitive, savage owlbeasts as your quarry. Capture ten before their spirits slip away, then return with them and the vessel to Uzer'i in Feralas.",
+  hash = "c18c05",
+  fullHash = "c18c05",
+  text = "Testing the Vessel. You return to Witch Doctor Uzer'i, who tests the ritual and your skill. Now you must capture ten wildkin in the Hinterlands and bring them with the vessel back to Feralas. After the ritual you just performed, Witch Doctor Uzer'i is not yet done with you. The vessel Uzer'i gives you can shrink a creature and trap it inside. You travel to the Hinterlands to find wildkin. Their kind once belonged to Elune, the night elf goddess, as pets. Uzer'i names the vicious, primitive, savage owlbeasts as your quarry. Capture ten before their spirits slip away, then return with them and the vessel to Uzer'i in Feralas.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3123-ed183e530788f016d0ae/1-0000.mp3", duration = 45.9493878, start = 0},
+    {file = "Audio/Transport/full_quest_3123-207d1c0e302a1a0cc5ef/1-0000.mp3", duration = 42.4228571, start = 0},
   },
 }
 P.transport["quest:3124"] = {
@@ -2190,7 +2190,7 @@ P.transport["quest:3128"] = {
   fullHash = "252c11",
   text = "Natural Materials. In Camp Mojache, Natural Materials are needed by Witch Doctor Uzer'i for an endeavor. The materials come from treants, mountain giants, faerie dragons, owlbeasts and hippogryphs, alongside the other trials. After you return to Witch Doctor Uzer'i, another list of materials awaits alongside the other trials. Bring two splintered logs from a Feralas treant. Mountain giants and faerie dragons westward carry six pieces of encrusted minerals. Owlbeasts in the Hinterlands or hippogryphs in Feralas provide twenty pieces of resilient sinew. Any of these creatures can yield the forty metallic fragments needed.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3128-0b2bc447356c4c97c402/1-0000.mp3", duration = 39.9412245, start = 0},
+    {file = "Audio/Transport/full_quest_3128-7fa019468064bb225436/1-0000.mp3", duration = 40.0457143, start = 0},
   },
 }
 P.transport["quest:3129"] = {
@@ -2290,11 +2290,11 @@ P.transport["quest:3368"] = {
   },
 }
 P.transport["quest:3372"] = {
-  hash = "9dece5",
-  fullHash = "9dece5",
-  text = "Release Them. In Searing Gorge, a dying archaeologist begs you to free those still laboring under Suntara's power. Their bodies have failed, and the relic guarded by Twilight's Hammer must be placed on Suntara's altar. A dying archaeologist asks you to release those still at their labor, then collapses. Their bodies have given out, yet Suntara's power drives them on. The archaeologist says Suntara's altar is the key. Northwest of the cave, in the hills above it, Twilight's Hammer Idolaters guard the Mysterious Artifact. Take the relic from them and carry it to the Slag Pit. There, set it upon Suntara's altar.",
+  hash = "516978",
+  fullHash = "516978",
+  text = "Release Them. In Searing Gorge, a dying archaeologist begs you to free those still laboring under Suntara's power. Their bodies have failed, and the relic guarded by Twilight's Hammer must be placed on Suntara's altar. One archaeologist collapses, and the rest labor on. Their bodies have given out, yet Suntara's power drives them on. The archaeologist says Suntara's altar is the key. Northwest of the cave, in the hills above it, Twilight's Hammer Idolaters guard the Mysterious Artifact. Take the relic from them and carry it to the Slag Pit. There, set it upon Suntara's altar.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3372-29cbc8a473ebece5af1a/1-0000.mp3", duration = 48.7183673, start = 0},
+    {file = "Audio/Transport/full_quest_3372-c22f969f5fb2bddc1fd5/1-0000.mp3", duration = 43.0236735, start = 0},
   },
 }
 P.transport["quest:3374"] = {
@@ -2354,11 +2354,11 @@ P.transport["quest:341"] = {
   },
 }
 P.transport["quest:342"] = {
-  hash = "23b738",
-  fullHash = "23b738",
-  text = "Chapter IV. Barnil Stonepot is searching for the ending of Hemet Nesingwary's hunting tale in Chapter IV. Three pages are missing from the jungle. Barnil Stonepot calls the fourth chapter Hemet Nesingwary's grand finale. He needs you to find pages twenty-five, twenty-six, and twenty-seven. The three sheets lie scattered across the jungle. Without them, he cannot restore the tale's conclusion.",
+  hash = "b05e58",
+  fullHash = "b05e58",
+  text = "Chapter IV. Barnil Stonepot is searching for the ending of Hemet Nesingwary's hunting tale in Chapter IV. Three pages are missing from the jungle. The Green Hills of Stranglethorn is nearly whole in Barnil Stonepot's hands, except for its fourth chapter. He needs you to find pages twenty-five, twenty-six, and twenty-seven. The three sheets lie scattered across the jungle. Without them, he cannot restore the tale's conclusion.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_342-9e494f0e2d80131f7176/1-0000.mp3", duration = 26.1746939, start = 0},
+    {file = "Audio/Transport/full_quest_342-b5d316799270e744eb99/1-0000.mp3", duration = 28.5257143, start = 0},
   },
 }
 P.transport["quest:3441"] = {
@@ -2378,11 +2378,11 @@ P.transport["quest:3442"] = {
   },
 }
 P.transport["quest:3443"] = {
-  hash = "f0a582",
-  fullHash = "f0a582",
-  text = "Forging the Shaft. After The Flawless Flame, Kalaran Windblade needs a shaft to hold its fire. Eight thorium plated daggers from the cauldron can be reforged into one. Kalaran Windblade needs a shaft and a casing to hold the flawless flame. In the cauldron, Dark Iron slavers and taskmasters wield enchanted thorium, a sturdy metal. Kalaran can break down eight of their daggers and reforge the alloy into a shaft.",
+  hash = "5c7520",
+  fullHash = "5c7520",
+  text = "Forging the Shaft. After The Flawless Flame, Kalaran Windblade needs a shaft to hold its fire. Eight thorium plated daggers from the cauldron can be reforged into one. Kalaran Windblade has a flawless flame but no shaft or casing to hold it, and metal is where both begin. In the cauldron, Dark Iron slavers and taskmasters wield enchanted thorium, a sturdy metal. Kalaran can break down eight of their daggers and reforge the alloy into a shaft.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3443-180e24e9261487e25e8c/1-0000.mp3", duration = 28.4995918, start = 0},
+    {file = "Audio/Transport/full_quest_3443-00bd8b68505d13be9c2e/1-0000.mp3", duration = 32.0261224, start = 0},
   },
 }
 P.transport["quest:3444"] = {
@@ -2410,27 +2410,27 @@ P.transport["quest:3452"] = {
   },
 }
 P.transport["quest:3453"] = {
-  hash = "22f6ee",
-  fullHash = "22f6ee",
-  text = "The Torch of Retribution. At Kalaran Windblade's side, you wait while he joins the pieces and enchants The Torch of Retribution. Kalaran Windblade needs time to join the pieces and enchant the torch. He channels magic as he works, so you wait and leave him undisturbed.",
+  hash = "cea861",
+  fullHash = "cea861",
+  text = "The Torch of Retribution. At Kalaran Windblade's side, you wait while he joins the pieces and enchants The Torch of Retribution. Kalaran Windblade needs both time and quiet to join the pieces. He channels magic as he works, so you wait and leave him undisturbed.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3453-2bb2980263c0998f2925/1-0000.mp3", duration = 18.5469388, start = 0},
+    {file = "Audio/Transport/full_quest_3453-e83211dee40e95aeb041/1-0000.mp3", duration = 22.2040816, start = 0},
   },
 }
 P.transport["quest:3454"] = {
-  hash = "7ab3d5",
-  fullHash = "7ab3d5",
-  text = "The Torch of Retribution. Kalaran Windblade has finished the torch and asks you to claim it. Kalaran Windblade says the torch must be bound to its owner. He asks you to take it up yourself.",
+  hash = "bfe606",
+  fullHash = "bfe606",
+  text = "The Torch of Retribution. Kalaran Windblade has finished the torch and asks you to claim it. A torch is idle until it is bound to an owner, as Kalaran Windblade knows. He asks you to take it up yourself.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3454-e43ffb414dd71c55878b/1-0000.mp3", duration = 13.2440816, start = 0},
+    {file = "Audio/Transport/full_quest_3454-20935beec33d3d6353b4/1-0000.mp3", duration = 15.2032653, start = 0},
   },
 }
 P.transport["quest:3462"] = {
-  hash = "838c0b",
-  fullHash = "838c0b",
-  text = "Squire Maltrake. With the Torch of Retribution in hand, Kalaran Windblade sends you to Squire Maltrake for instructions. Kalaran Windblade sends you to Squire Maltrake. The squire will explain how to use the Torch of Retribution.",
+  hash = "1bbc9e",
+  fullHash = "1bbc9e",
+  text = "Squire Maltrake. With the Torch of Retribution in hand, Kalaran Windblade sends you to Squire Maltrake for instructions. Holding the torch is not enough, and Squire Maltrake can tell you more. The squire will explain how to use the Torch of Retribution.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3462-fe363e65b800996cc293/1-0000.mp3", duration = 15.0465306, start = 0},
+    {file = "Audio/Transport/full_quest_3462-34e7a992878387c2625d/1-0000.mp3", duration = 19.5657143, start = 0},
   },
 }
 P.transport["quest:3463"] = {
@@ -2450,19 +2450,19 @@ P.transport["quest:348"] = {
   },
 }
 P.transport["quest:3481"] = {
-  hash = "de4ada",
-  fullHash = "de4ada",
-  text = "Trinkets.... After Set Them Ablaze!, you find the Hoard of the Black Dragonflight in Searing Gorge. The Hoard of the Black Dragonflight waits in Searing Gorge after the towers burn. The chest looks locked, and it is yours to open.",
+  hash = "f60b3c",
+  fullHash = "f60b3c",
+  text = "Trinkets.... After Set Them Ablaze!, you find the Hoard of the Black Dragonflight in Searing Gorge. Now that the towers have burned, a chest of dragon treasure waits in the gorge. The chest looks locked, and it is yours to open.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3481-b207130f43620ac6d134/1-0000.mp3", duration = 16.3265306, start = 0},
+    {file = "Audio/Transport/full_quest_3481-e8bd6c4e75f2d5e7748d/1-0000.mp3", duration = 16.9273469, start = 0},
   },
 }
 P.transport["quest:349"] = {
-  hash = "de2d1e",
-  fullHash = "de2d1e",
-  text = "Stranglethorn Fever. In Stranglethorn Vale, Witch Doctor Unbagwa prepares a chant to draw Mokk the Savage from the jungle. He needs ten Gorilla Fangs to begin. As he communes with the spirits, nearby gorillas come to threaten him. Witch Doctor Unbagwa knows a ritual that can draw Mokk the Savage from the jungle. He asks for ten Gorilla Fangs before beginning the chant. As he communes with the spirits, the chant draws nearby gorillas. They threaten the witch doctor while he tries to finish the ritual.",
+  hash = "3f24db",
+  fullHash = "3f24db",
+  text = "Stranglethorn Fever. In Stranglethorn Vale, Witch Doctor Unbagwa prepares a chant to draw Mokk the Savage from the jungle. He needs ten Gorilla Fangs to begin. As he communes with the spirits, nearby gorillas come to threaten him. Mokk the Savage is a formidable gorilla, and Witch Doctor Unbagwa is the troll who knows how to summon him. He asks for ten Gorilla Fangs before beginning the chant. As he communes with the spirits, the chant draws nearby gorillas. They threaten the witch doctor while he tries to finish the ritual.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_349-5edb191c7cde8dabee5f/1-0000.mp3", duration = 35.7877551, start = 0},
+    {file = "Audio/Transport/full_quest_349-f05387a9943bf39e5938/1-0000.mp3", duration = 35.4742857, start = 0},
   },
 }
 P.transport["quest:351"] = {
@@ -2562,11 +2562,11 @@ P.transport["quest:3843"] = {
   },
 }
 P.transport["quest:4041"] = {
-  hash = "e4808e",
-  fullHash = "e4808e",
-  text = "The Videre Elixir. Bring Gregan Brewspewer an Evoroot, and he can brew the Videre Elixir. He boasts of his knowledge of herbs and alchemy. Gregan Brewspewer needs an Evoroot before he can brew your Videre Elixir. He boasts that he knows a great many things about herbs and alchemy, then begins a tale about turning the cheese meant for lunch into gold. When you walk away, he asks where you are going. Ask Gregan where to find an Evoroot.",
+  hash = "c06c58",
+  fullHash = "c06c58",
+  text = "The Videre Elixir. Bring Gregan Brewspewer an Evoroot, and he can brew the Videre Elixir. He boasts of his knowledge of herbs and alchemy. The Evoroot is the one thing Gregan lacks, and your elixir waits on it. He boasts that he knows a great many things about herbs and alchemy, then begins a tale about turning the cheese meant for lunch into gold. When you walk away, he asks where you are going. Ask Gregan where to find an Evoroot.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4041-7b48589ae7fa969494ef/1-0000.mp3", duration = 26.7493878, start = 0},
+    {file = "Audio/Transport/full_quest_4041-f7b4ad2c93f0a4150f22/1-0000.mp3", duration = 28.6563265, start = 0},
   },
 }
 P.transport["quest:4062"] = {
@@ -2582,7 +2582,7 @@ P.transport["quest:4120"] = {
   fullHash = "75ddef",
   text = "The Strength of Corruption. At Camp Mojache, Talo Thornhoof sends you north to Felwood to judge the strength of its tainted beasts. Talo Thornhoof hunts by studying the strengths of his foes. He believes knowing an enemy can turn a battle in your favor. Felwood lies north of Ashenvale, where fel has tainted the creatures. Talo fears its maddened bears and wolves have grown stronger. Face twelve Angerclaw grizzlies and twelve Felpaw ravagers there. Fel-touched creatures glow a strange green. Talo senses that fel is evil, yet very powerful.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4120-2da9c1a77b2035d47617/1-0000.mp3", duration = 33.3061224, start = 0},
+    {file = "Audio/Transport/full_quest_4120-b5fa2d7c31209063f0cd/1-0000.mp3", duration = 35.7093878, start = 0},
   },
 }
 P.transport["quest:4124"] = {
@@ -2610,11 +2610,11 @@ P.transport["quest:4127"] = {
   },
 }
 P.transport["quest:4129"] = {
-  hash = "f4a3f9",
-  fullHash = "f4a3f9",
-  text = "The Knife Revealed. Ginro Hearthkindle sends you to Quintis Jonespyre with the knife, seeking a reading of its past. Ginro says the reading will settle Quintis's Kalimdor Hold 'Em debt. After Boat Wreckage, Ginro Hearthkindle sends you to Quintis Jonespyre with the knife. Quintis is Feathermoon Stronghold's resident druid, and he lives in a little tree-house there.\n\nBy touching an object, Quintis can learn its past. Ginro calls this psychometry magic he does not understand and chooses not to understand, though he has seen it work. Quintis owes Ginro a Kalimdor Hold 'Em debt, and Ginro says the knife's reading will clear it. Quintis says psychometric readings drain the psyche, much like losses at Kalimdor Hold 'Em. The Stronghold calls him the King of the Bad Beats. He is unlucky at cards, yet lucky with nature's secrets.\n\nQuintis agrees to read the knife. He hopes it will bring the breakthrough needed to uncover Raschal's fate.",
+  hash = "e11627",
+  fullHash = "e11627",
+  text = "The Knife Revealed. Ginro Hearthkindle sends you to Quintis Jonespyre with the knife, seeking a reading of its past. Ginro says the reading will settle Quintis's Kalimdor Hold 'Em debt. The knife was found at Boat Wreckage, and Ginro Hearthkindle knows someone who can read its past. Quintis is Feathermoon Stronghold's resident druid, and he lives in a little tree-house there.\n\nBy touching an object, Quintis can learn its past. Ginro calls this psychometry magic he does not understand and chooses not to understand, though he has seen it work. Quintis owes Ginro a Kalimdor Hold 'Em debt, and Ginro says the knife's reading will clear it. Quintis says psychometric readings drain the psyche, much like losses at Kalimdor Hold 'Em. The Stronghold calls him the King of the Bad Beats. He is unlucky at cards, yet lucky with nature's secrets.\n\nQuintis agrees to read the knife. He hopes it will bring the breakthrough needed to uncover Raschal's fate.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4129-7bb4d244aed3c3b302c9/1-0000.mp3", duration = 66.1420408, start = 0},
+    {file = "Audio/Transport/full_quest_4129-a27dfdd19d28a441691c/1-0000.mp3", duration = 67.6310204, start = 0},
   },
 }
 P.transport["quest:4130"] = {
@@ -2714,11 +2714,11 @@ P.transport["quest:4451"] = {
   },
 }
 P.transport["quest:4496"] = {
-  hash = "5b4239",
-  fullHash = "5b4239",
-  text = "Bungle in the Jungle. In Gadgetzan, Alchemist Pestlezugg studies the silithid and likens them to bees. He believes their queen is the weak point, and needs scent and soil from Un'Goro Crater to the west. Alchemist Pestlezugg likens the silithid to bees. He believes that if their queen is destroyed, the rest will fall into disarray. A lure can draw her out. You are to bring her down when she appears. To make the lure, Pestlezugg needs reagents from Un'Goro Crater. The silithid hive lies west of Gadgetzan. He asks you to bring an undamaged scent gland from one of the bugs and five samples of the native soil.",
+  hash = "d91990",
+  fullHash = "d91990",
+  text = "Bungle in the Jungle. In Gadgetzan, Alchemist Pestlezugg studies the silithid and likens them to bees. He believes their queen is the weak point, and needs scent and soil from Un'Goro Crater to the west. Pestlezugg sees the silithid hive as a beehive, with one queen at its heart. He believes that if their queen is destroyed, the rest will fall into disarray. A lure can draw her out. You are to bring her down when she appears. To make the lure, Pestlezugg needs reagents from Un'Goro Crater. The silithid hive lies west of Gadgetzan. He asks you to bring an undamaged scent gland from one of the bugs and five samples of the native soil.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4496-1fd72c36209447545c28/1-0000.mp3", duration = 39.5755102, start = 0},
+    {file = "Audio/Transport/full_quest_4496-a248a06046d8cae2c718/1-0000.mp3", duration = 42.6318367, start = 0},
   },
 }
 P.transport["quest:4504"] = {
@@ -2730,11 +2730,11 @@ P.transport["quest:4504"] = {
   },
 }
 P.transport["quest:4507"] = {
-  hash = "2356b2",
-  fullHash = "2356b2",
-  text = "Pawn Captures Queen. Alchemist Pestlezugg sends you into Un'Goro Crater with a lure for the Gorishi Hive Queen. After Bungle in the Jungle, he wants her brain brought to Gadgetzan for study. Pestlezugg gives you a lure for the silithid hive. He believes a crystal in the hive network attunes the whole swarm, and the hatcheries are the best place to search. Apply the lure to the crystal, and the queen should emerge with several guards beside her. Pestlezugg wants you to carry the queen's brain to Gadgetzan. He knows it sounds icky, but says the brain is badly needed for study.",
+  hash = "1fbe5a",
+  fullHash = "1fbe5a",
+  text = "Pawn Captures Queen. Alchemist Pestlezugg sends you into Un'Goro Crater with a lure for the Gorishi Hive Queen. After Bungle in the Jungle, he wants her brain brought to Gadgetzan for study. The lure alone will not draw the queen out, Pestlezugg warns. He believes a crystal in the hive network attunes the whole swarm, and the hatcheries are the best place to search. Apply the lure to the crystal, and the queen should emerge with several guards beside her. Pestlezugg wants you to carry the queen's brain to Gadgetzan. He knows it sounds icky, but says the brain is badly needed for study.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4507-4dd5f8cfa4ed5b40d9d8/1-0000.mp3", duration = 38.1387755, start = 0},
+    {file = "Audio/Transport/full_quest_4507-acaeec15fc2495b054d7/1-0000.mp3", duration = 41.2473469, start = 0},
   },
 }
 P.transport["quest:4508"] = {
@@ -2746,11 +2746,11 @@ P.transport["quest:4508"] = {
   },
 }
 P.transport["quest:4509"] = {
-  hash = "64eb39",
-  fullHash = "64eb39",
-  text = "Calm Before the Storm. After the queen's fall, Alchemist Pestlezugg sends his latest findings to those who may act. You carry his report on Un'Goro to Zilzibin Drumlore in Orgrimmar. Gadgetzan cannot manage alone, so Alchemist Pestlezugg sends you with his latest findings on Un'Goro. He wants them in the hands of those who can act. Pestlezugg expects Zilzibin Drumlore to be in the upper part of the Drag in Orgrimmar. Zilzibin has friends high in the Horde, and drawing them in may offer a way through this alive.",
+  hash = "e3a877",
+  fullHash = "e3a877",
+  text = "Calm Before the Storm. After the queen's fall, Alchemist Pestlezugg sends his latest findings to those who may act. You carry his report on Un'Goro to Zilzibin Drumlore in Orgrimmar. Un'Goro has given Pestlezugg new findings, and Gadgetzan cannot manage alone. He wants them in the hands of those who can act. Pestlezugg expects Zilzibin Drumlore to be in the upper part of the Drag in Orgrimmar. Zilzibin has friends high in the Horde, and drawing them in may offer a way through this alive.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4509-8ae57a2fdf278d032fe4/1-0000.mp3", duration = 34.3510204, start = 0},
+    {file = "Audio/Transport/full_quest_4509-fb0b66186d0f7bd3925e/1-0000.mp3", duration = 35.7355102, start = 0},
   },
 }
 P.transport["quest:4787"] = {
@@ -2778,11 +2778,11 @@ P.transport["quest:500"] = {
   },
 }
 P.transport["quest:503"] = {
-  hash = "20b1dd",
-  fullHash = "20b1dd",
-  text = "Gol'dir. In Tarren Mill, Krusk has found where Gol'dir is held. The documents point north to a large Syndicate base, perhaps in the Alterac Mountains, and Gol'dir has been captive too long. In Tarren Mill, Krusk studies the documents you brought back after Infiltration. They point to a large Syndicate base up north, perhaps in the Alterac Mountains. Gol'dir has been held too long, and Krusk wants him freed. Syndicate fill the inn at Strahnbrad, where Gol'dir is held in the top room. A Rusted Iron Key opens the lock. Jailor Borhuin carries it and may be in any building in town.",
+  hash = "b5c059",
+  fullHash = "b5c059",
+  text = "Gol'dir. In Tarren Mill, Krusk has found where Gol'dir is held. The documents point north to a large Syndicate base, perhaps in the Alterac Mountains, and Gol'dir has been captive too long. Krusk has gone through the documents you brought back after Infiltration. They point to a large Syndicate base up north, perhaps in the Alterac Mountains. Gol'dir has been held too long, and Krusk wants him freed. Syndicate fill the inn at Strahnbrad, where Gol'dir is held in the top room. A Rusted Iron Key opens the lock. Jailor Borhuin carries it and may be in any building in town.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_503-e83a9347a34459c44604/1-0000.mp3", duration = 41.3779592, start = 0},
+    {file = "Audio/Transport/full_quest_503-1322b6593c4922ad5677/1-0000.mp3", duration = 41.6130612, start = 0},
   },
 }
 P.transport["quest:504"] = {
@@ -2914,11 +2914,11 @@ P.transport["quest:525"] = {
   },
 }
 P.transport["quest:533"] = {
-  hash = "64999a",
-  fullHash = "64999a",
-  text = "Infiltration. In Tarren Mill, Krusk seeks word of Gol'dir, the orc prisoner the Syndicate keeps moving. He sends you to its large camp just north of town for any information you can bring back. Krusk has heard word and rumor of Gol'dir, an orc prisoner held by the Syndicate. Its human captors keep moving him, but the search has narrowed to their large camp just north of Tarren Mill. Krusk sends you there to find what you can and carry it back. Each day, he fears Gol'dir's prospects grow darker.",
+  hash = "6a3c6b",
+  fullHash = "6a3c6b",
+  text = "Infiltration. In Tarren Mill, Krusk seeks word of Gol'dir, the orc prisoner the Syndicate keeps moving. He sends you to its large camp just north of town for any information you can bring back. The Syndicate's prisoner Gol'dir is known to Krusk only through rumor. Its human captors keep moving him, but the search has narrowed to their large camp just north of Tarren Mill. Krusk sends you there to find what you can and carry it back. Each day, he fears Gol'dir's prospects grow darker.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_533-4409faf831c9f569a482/1-0000.mp3", duration = 32.9404082, start = 0},
+    {file = "Audio/Transport/full_quest_533-a1de78bff06f8b4335b9/1-0000.mp3", duration = 34.4816327, start = 0},
   },
 }
 P.transport["quest:535"] = {
@@ -2946,27 +2946,27 @@ P.transport["quest:537"] = {
   },
 }
 P.transport["quest:5381"] = {
-  hash = "13fc9d",
-  fullHash = "13fc9d",
-  text = "Hand of Iruxos. At Shadowprey Village, Taiga Wisemane sends you to Thunder Axe Fortress for a Demon Box. The Burning Blade uses the Hand of Iruxos inside it to open portals for demons at Mannoroc Coven. Taiga Wisemane wants the demons' passage into our world stopped. She gives you a demon pick for the red crystal inside Thunder Axe Fortress. Use it to reach the Demon Box, then bring the box and pick back to Taiga in Shadowprey Village.",
+  hash = "af2a37",
+  fullHash = "af2a37",
+  text = "Hand of Iruxos. At Shadowprey Village, Taiga Wisemane sends you to Thunder Axe Fortress for a Demon Box. The Burning Blade uses the Hand of Iruxos inside it to open portals for demons at Mannoroc Coven. Taiga Wisemane wants the demons' passage into our world stopped. He gives you a demon pick for the red crystal inside Thunder Axe Fortress. Use it to reach the Demon Box, then bring the box and pick back to Taiga in Shadowprey Village.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5381-934de630c41968f890b5/1-0000.mp3", duration = 33.5673469, start = 0},
+    {file = "Audio/Transport/full_quest_5381-c9f2c197358185bf6d64/1-0000.mp3", duration = 31.1640816, start = 0},
   },
 }
 P.transport["quest:5386"] = {
-  hash = "767746",
-  fullHash = "767746",
-  text = "Catch of the Day. At Ghost Walker Post, Nataka Longhorn is longing for cooked fish. She praises the trolls of Shadowprey Village as the finest fish-catchers, but centaur activity keeps her from making the journey. She asks you to bring her two Bloodbelly fish. At Ghost Walker Post, Nataka Longhorn has gone a long while without cooked fish. She trusts the trolls of Shadowprey Village to catch the finest fish, but centaur activity leaves her little time to travel. So she asks you to speak with Jinar'Zillen, the village's local fisherman, and bring back two Bloodbelly fish. They are Nataka's favorite. The road south of the post bends west toward the troll village.",
+  hash = "409374",
+  fullHash = "409374",
+  text = "Catch of the Day. At Ghost Walker Post, Nataka Longhorn is longing for cooked fish. He praises the trolls of Shadowprey Village as the finest fish-catchers, but centaur activity keeps him from making the journey. He asks you to bring him two Bloodbelly fish. Nataka Longhorn has not tasted cooked fish at Ghost Walker Post in a long while. He trusts the trolls of Shadowprey Village to catch the finest fish, but centaur activity leaves him little time to travel. So he asks you to speak with Jinar'Zillen, the village's local fisherman, and bring back two Bloodbelly fish. They are Nataka's favorite. The road south of the post bends west toward the troll village.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5386-ffcc5568431dd5520639/1-0000.mp3", duration = 41.4302041, start = 0},
+    {file = "Audio/Transport/full_quest_5386-218268552499e71d93c7/1-0000.mp3", duration = 42.1093878, start = 0},
   },
 }
 P.transport["quest:544"] = {
-  hash = "9b41a8",
-  fullHash = "9b41a8",
-  text = "Prison Break In. Magus Wordeen Voidglare faces a crisis in Tarren Mill while pursuing his research. Four Forsaken fled the Undercity months ago with artifacts stolen from a secure vault, and Sylvanas wants them returned. Magus Wordeen Voidglare came to Tarren Mill to research. Now a crisis calls for his attention. Four Forsaken turned from their brethren and stole from the Dark Lady. They broke into a secure vault and took four artifacts the apothecaries need for certain studies. Sylvanas wants them returned. The thieves fled the Undercity for Dalaran. Its wizards placed them in quarantine at the Lordamere Internment Camp. You are sent to find the traitors, recover the artifacts and report to Voidglare in Tarren Mill. There are four: a Bloodstone Wedge, Marble, Shard and Oval. Dermot holds the wedge, Ricter the marble, Alina the shard and Kegan Darkmar the oval.",
+  hash = "8c9f5d",
+  fullHash = "8c9f5d",
+  text = "Prison Break In. Magus Wordeen Voidglare faces a crisis in Tarren Mill while pursuing his research. Four Forsaken fled the Undercity months ago with artifacts stolen from a secure vault, and Sylvanas wants them returned. Research brought Magus Voidglare to Tarren Mill, and little else concerned him. Now a crisis calls for his attention. Four Forsaken turned from their brethren and stole from the Dark Lady. They broke into a secure vault and took four artifacts the apothecaries need for certain studies. Sylvanas wants them returned. The thieves fled the Undercity for Dalaran. Its wizards placed them in quarantine at the Lordamere Internment Camp. You are sent to find the traitors, recover the artifacts and report to Voidglare in Tarren Mill. There are four: a Bloodstone Wedge, Marble, Shard and Oval. Dermot holds the wedge, Ricter the marble, Alina the shard and Kegan Darkmar the oval.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_544-cbeee86a606cf9dae390/1-0000.mp3", duration = 67.6832653, start = 0},
+    {file = "Audio/Transport/full_quest_544-1fc7f1cda4e83dde5db5/1-0000.mp3", duration = 63.1640816, start = 0},
   },
 }
 P.transport["quest:545"] = {
@@ -3058,11 +3058,11 @@ P.transport["quest:557"] = {
   },
 }
 P.transport["quest:5581"] = {
-  hash = "1a6512",
-  fullHash = "1a6512",
-  text = "Portals of the Legion. At Mannoroc Coven, six demon portals threaten to widen the flow of demons into this world. Taiga Wisemane asks you to close them from Shadowprey Village. From Shadowprey Village, Taiga Wisemane gives you the Hand of Iruxos. She says you need to carry it to Mannoroc Coven and banish the portals there. The demon threat is growing, and each portal you close limits how many demons cross into this world. She wants all six banished. Beware their guardians.",
+  hash = "986647",
+  fullHash = "986647",
+  text = "Portals of the Legion. At Mannoroc Coven, six demon portals threaten to widen the flow of demons into this world. Taiga Wisemane asks you to close them from Shadowprey Village. From Shadowprey Village, Taiga Wisemane gives you the Hand of Iruxos. He says you need to carry it to Mannoroc Coven and banish the portals there. The demon threat is growing, and each portal you close limits how many demons cross into this world. He wants all six banished. Beware their guardians.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5581-0a6b0f2d3feeccb623eb/1-0000.mp3", duration = 36.3102041, start = 0},
+    {file = "Audio/Transport/full_quest_5581-443a45c4a8dc5bc82c66/1-0000.mp3", duration = 38.3477551, start = 0},
   },
 }
 P.transport["quest:559"] = {
@@ -3122,19 +3122,19 @@ P.transport["quest:565"] = {
   },
 }
 P.transport["quest:566"] = {
-  hash = "05b5de",
-  fullHash = "05b5de",
-  text = "WANTED: Baron Vardus. In Tarren Mill, High Executor Darthalia calls for Baron Vardus's death. He is a human and a high-ranking member of the Syndicate, accused of crimes against the Forsaken. Bring Darthalia proof of his death. High Executor Darthalia has set a price on Baron Vardus. He is a human accused of crimes against the Forsaken and one of the Syndicate's high-ranking members. Word last placed him in the Uplands of the Alterac Mountains, north of Tarren Mill. Darthalia calls for his death, and payment awaits whoever brings her proof. Baron Vardus may be at any of the Syndicate camps across the Uplands. He may also be hiding in the cellar of the inn at Strahnbrad.",
+  hash = "803e48",
+  fullHash = "803e48",
+  text = "WANTED: Baron Vardus. In Tarren Mill, High Executor Darthalia calls for Baron Vardus's death. He is a human and a high-ranking member of the Syndicate, accused of crimes against the Forsaken. Bring Darthalia proof of his death. Baron Vardus has drawn the anger of the Forsaken, and High Executor Darthalia will pay to see it answered. He is a human accused of crimes against the Forsaken and one of the Syndicate's high-ranking members. Word last placed him in the Uplands of the Alterac Mountains, north of Tarren Mill. Darthalia calls for his death, and payment awaits whoever brings her proof. Baron Vardus may be at any of the Syndicate camps across the Uplands. He may also be hiding in the cellar of the inn at Strahnbrad.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_566-9a0c8ca71470806d0c64/1-0000.mp3", duration = 48.9534694, start = 0},
+    {file = "Audio/Transport/full_quest_566-37e73125de430cd4d60d/1-0000.mp3", duration = 50.8081633, start = 0},
   },
 }
 P.transport["quest:568"] = {
-  hash = "c77146",
-  fullHash = "c77146",
-  text = "The Defense of Grom'gol. At Grom'gol, Commander Aggro'gosh guards the Horde's foothold in Stranglethorn Vale. He works to keep supplies moving safely to Stonard by thinning the Lashtail Raptors outside the base camp. Commander Aggro'gosh guards the Horde at Grom'gol Base Camp. The camp is vital to a safe supply line to Stonard, but local inhabitants stand in the way. Lashtail Raptors outside Grom'gol threaten the supply line. Aggro'gosh calls on loyal fighters to thin their numbers, then report back for new orders.",
+  hash = "d3cd52",
+  fullHash = "d3cd52",
+  text = "The Defense of Grom'gol. At Grom'gol, Commander Aggro'gosh guards the Horde's foothold in Stranglethorn Vale. He works to keep supplies moving safely to Stonard by thinning the Lashtail Raptors outside the base camp. The Warchief's stronghold at Grom'gol Base Camp answers to Commander Aggro'gosh. The camp is vital to a safe supply line to Stonard, but local inhabitants stand in the way. Lashtail Raptors outside Grom'gol threaten the supply line. Aggro'gosh calls on loyal fighters to thin their numbers, then report back for new orders.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_568-e6a657954904b1d04fb1/1-0000.mp3", duration = 33.9330612, start = 0},
+    {file = "Audio/Transport/full_quest_568-b8bf175b220af36890fa/1-0000.mp3", duration = 36.2840816, start = 0},
   },
 }
 P.transport["quest:569"] = {
@@ -3146,11 +3146,11 @@ P.transport["quest:569"] = {
   },
 }
 P.transport["quest:570"] = {
-  hash = "363a27",
-  fullHash = "363a27",
-  text = "Mok'thardin's Enchantment. At Grom'gol Base Camp, Far Seer Mok'thardin gathers the jungle's power for the Horde. His earlier rites have succeeded, and he seeks sharp claws and a pristine feline fang for an enchantment. At Grom'gol Base Camp, Far Seer Mok'thardin studies the wild's feral power. He seeks to bend it for the Horde. His first rites have succeeded, and he offers to shape an enchanted relic. Those willing must enter the thick underbrush and hunt the deadly predators nearby. Mok'thardin's rite calls for eight claws from shadowmaw panthers and a pristine fang from a tigress. The fierce cats roam across Stranglethorn Vale. Many prowl southeast of the Mizjah Ruins, just beyond the river.",
+  hash = "47d487",
+  fullHash = "47d487",
+  text = "Mok'thardin's Enchantment. At Grom'gol Base Camp, Far Seer Mok'thardin gathers the jungle's power for the Horde. His earlier rites have succeeded, and he seeks sharp claws and a pristine feline fang for an enchantment. Feral power thrives in the wild around the camp, and Far Seer Mok'thardin studies it. He seeks to bend it for the Horde. His first rites have succeeded, and he offers to shape an enchanted relic. Those willing must enter the thick underbrush and hunt the deadly predators nearby. Mok'thardin's rite calls for eight claws from shadowmaw panthers and a pristine fang from a tigress. The fierce cats roam across Stranglethorn Vale. Many prowl southeast of the Mizjah Ruins, just beyond the river.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_570-43c51dbdf3237de6e740/1-0000.mp3", duration = 48.875102, start = 0},
+    {file = "Audio/Transport/full_quest_570-60ea64108c2749af01c6/1-0000.mp3", duration = 50.5730612, start = 0},
   },
 }
 P.transport["quest:571"] = {
@@ -3162,11 +3162,11 @@ P.transport["quest:571"] = {
   },
 }
 P.transport["quest:572"] = {
-  hash = "e8bc4a",
-  fullHash = "e8bc4a",
-  text = "Mok'thardin's Enchantment. At Grom'gol Base Camp, Far Seer Mok'thardin gathers materials for a shamanistic ritual. With feline trophies collected, he now seeks feathers from Stranglethorn Vale's raptors. Far Seer Mok'thardin still needs more before his shamanistic ritual can begin. He is gathering materials for a tool to aid the Warchief. Now he asks you to bring feathers worn by Jungle Stalkers. The raptors live in the dense jungle south of Grom'gol Base Camp, near the great arena.",
+  hash = "cf0ee5",
+  fullHash = "cf0ee5",
+  text = "Mok'thardin's Enchantment. At Grom'gol Base Camp, Far Seer Mok'thardin gathers materials for a shamanistic ritual. With feline trophies collected, he now seeks feathers from Stranglethorn Vale's raptors. The feline trophies are not enough, and the ritual of Far Seer Mok'thardin stalls for want of more. He is gathering materials for a tool to aid the Warchief. Now he asks you to bring feathers worn by Jungle Stalkers. The raptors live in the dense jungle south of Grom'gol Base Camp, near the great arena.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_572-e1e53ef3a52c2d401f38/1-0000.mp3", duration = 30.3804082, start = 0},
+    {file = "Audio/Transport/full_quest_572-94e0cb99f22993093e9c/1-0000.mp3", duration = 33.3061224, start = 0},
   },
 }
 P.transport["quest:573"] = {
@@ -3202,11 +3202,11 @@ P.transport["quest:576"] = {
   },
 }
 P.transport["quest:577"] = {
-  hash = "d7fb77",
-  fullHash = "d7fb77",
-  text = "Some Assembly Required. In Booty Bay, Drizzlik says the Excelsior boots are coming along, but the skins you brought will not cover their insides. He plans to use cheaper, thicker hides from crocolisks near Lake Nazferiti for those hidden layers. Drizzlik says the Excelsior boots are coming along nicely. The skins from Supply and Demand will not cover their insides. Since no one will see those layers, he plans to use thicker, cheaper hides from the crocolisks near Lake Nazferiti.",
+  hash = "575033",
+  fullHash = "575033",
+  text = "Some Assembly Required. In Booty Bay, Drizzlik says the Excelsior boots are coming along, but the skins you brought will not cover their insides. He plans to use cheaper, thicker hides from crocolisks near Lake Nazferiti for those hidden layers. Your first delivery went into the Excelsior boots, but Drizzlik still has a gap to fill. The skins from Supply and Demand will not cover their insides. Since no one will see those layers, he plans to use thicker, cheaper hides from the crocolisks near Lake Nazferiti.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_577-c458d1d0b5fd01f8d040/1-0000.mp3", duration = 28.7346939, start = 0},
+    {file = "Audio/Transport/full_quest_577-294adf1d6a0ae834ea1b/1-0000.mp3", duration = 32.6530612, start = 0},
   },
 }
 P.transport["quest:578"] = {
@@ -3242,27 +3242,27 @@ P.transport["quest:5802"] = {
   },
 }
 P.transport["quest:581"] = {
-  hash = "1a6941",
-  fullHash = "1a6941",
-  text = "Hunt for Yenniku. At Grom'gol Base Camp, Nimboya searches for Yenniku, the youngest son of his chieftain. He suspects the Bloodscalp tribe holds the boy and asks you to prove your strength by hunting their warriors and bringing back their tusks. At Grom'gol Base Camp, Nimboya fears a grim fate for Yenniku, the youngest son of the Darkspear chieftain. An old tribal custom placed the boy among the Gurubashi trolls of Zul'Gurub. When the Darkspear tribe left their homeland with the orc warchief Thrall, Yenniku was left behind and lost. Nimboya has returned from Orgrimmar to Stranglethorn Vale to find the chieftain's son and bring him to safety. Nimboya suspects the Bloodscalp tribe holds Yenniku. To prove you are strong enough to hunt them, he sends you north to gather nine tusks from Bloodscalp trolls. Bring the trophies back to Grom'gol Base Camp as proof of your strength in battle. Then the search for the chieftain's boy can continue with Headhunting.",
+  hash = "1d5ec7",
+  fullHash = "1d5ec7",
+  text = "Hunt for Yenniku. At Grom'gol Base Camp, Nimboya searches for Yenniku, the youngest son of his chieftain. He suspects the Bloodscalp tribe holds the boy and asks you to prove your strength by hunting their warriors and bringing back their tusks. The Darkspear chieftain's youngest son is lost, and Nimboya fears the worst. An old tribal custom placed the boy among the Gurubashi trolls of Zul'Gurub. When the Darkspear tribe left their homeland with the orc warchief Thrall, Yenniku was left behind and lost. Nimboya has returned from Orgrimmar to Stranglethorn Vale to find the chieftain's son and bring him to safety. Nimboya suspects the Bloodscalp tribe holds Yenniku. To prove you are strong enough to hunt them, he sends you north to gather nine tusks from Bloodscalp trolls. Bring the trophies back to Grom'gol Base Camp as proof of your strength in battle. Then the search for the chieftain's boy can continue with Headhunting.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_581-277ad5c0b4236bf4a35e/1-0000.mp3", duration = 62.6416327, start = 0},
+    {file = "Audio/Transport/full_quest_581-0c16d81ab2ecc25a9b06/1-0000.mp3", duration = 64.1044898, start = 0},
   },
 }
 P.transport["quest:582"] = {
-  hash = "abc611",
-  fullHash = "abc611",
-  text = "Headhunting. At Grom'gol Base Camp, Nimboya seeks news of Yenniku, the Darkspear chieftain's son. He sends you to hunt Bloodscalp headhunters and bring back their shrunken heads, hoping to learn whether Yenniku is dead. Nimboya fears the Bloodscalp tribe may have killed Yenniku, the Darkspear chieftain's son. The search began with Hunt for Yenniku, and now he sends you after Bloodscalp Headhunters at the ruins of Zuuldaia and Zul'Kunda along Stranglethorn Vale's northern coast.\n\nBring back twenty shrunken heads. Nimboya will inspect them for signs that Yenniku met a violent end. If the youth is dead, Nimboya curses Gan'zulah, chief of the Bloodscalp.",
+  hash = "d61733",
+  fullHash = "d61733",
+  text = "Headhunting. At Grom'gol Base Camp, Nimboya seeks news of Yenniku, the Darkspear chieftain's son. He sends you to hunt Bloodscalp headhunters and bring back their shrunken heads, hoping to learn whether Yenniku is dead. No word of Yenniku has come, and Nimboya's fears point to the Bloodscalp tribe. The search began with Hunt for Yenniku, and now he sends you after Bloodscalp Headhunters at the ruins of Zuuldaia and Zul'Kunda along Stranglethorn Vale's northern coast.\n\nBring back twenty shrunken heads. Nimboya will inspect them for signs that Yenniku met a violent end. If the youth is dead, Nimboya curses Gan'zulah, chief of the Bloodscalp.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_582-746b9e66e8306047a140/1-0000.mp3", duration = 42.8669388, start = 0},
+    {file = "Audio/Transport/full_quest_582-9f6aa7e5243326b8651c/1-0000.mp3", duration = 46.0277551, start = 0},
   },
 }
 P.transport["quest:5821"] = {
-  hash = "c3ac9e",
-  fullHash = "c3ac9e",
-  text = "Bodyguard for Hire. In Desolace, Cork Gizelton and Rigger stop their kodo caravan at the sound of centaur war drums. Cork asks you to guard it past the Kolkar village, with payment waiting down the road. Cork Gizelton and Rigger lead their kodo caravan past the Kolkar centaur. Then the war drums sound, and the caravan stops. Dead traders bring no profit, so Cork asks you to guard it a short distance past the Kolkar village and keep it safe. The caravan waits north of the Kolkar Village and southeast of Thunder Axe Fortress. Smeed Scrabblescrew waits with payment at Scrabblescrew's Camp, a little way down the road. Smeed does a little business with the Gizelton caravan.",
+  hash = "bfcdb6",
+  fullHash = "bfcdb6",
+  text = "Bodyguard for Hire. In Desolace, Cork Gizelton and Rigger stop their kodo caravan at the sound of centaur war drums. Cork asks you to guard it past the Kolkar village, with payment waiting down the road. Cork Gizelton's kodos tread a road that runs close by the Kolkar centaur. Then the war drums sound, and the caravan stops. Dead traders bring no profit, so Cork asks you to guard it a short distance past the Kolkar village and keep it safe. The caravan waits north of the Kolkar Village and southeast of Thunder Axe Fortress. Smeed Scrabblescrew waits with payment at Scrabblescrew's Camp, a little way down the road. Smeed does a little business with the Gizelton caravan.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5821-ee1e53915bb262dba45c/1-0000.mp3", duration = 43.4938776, start = 0},
+    {file = "Audio/Transport/full_quest_5821-258eac7f9ac711f1b9e1/1-0000.mp3", duration = 45.7404082, start = 0},
   },
 }
 P.transport["quest:584"] = {
@@ -3282,11 +3282,11 @@ P.transport["quest:585"] = {
   },
 }
 P.transport["quest:586"] = {
-  hash = "cff3aa",
-  fullHash = "cff3aa",
-  text = "Speaking with Gan'zulah. At Grom'gol Base Camp, Gan'zulah curses those who stand over the bubbling pot. The Bloodscalp chieftain demands the deaths of his Skullsplitter rivals and the ruin of their ruler, Ana'thek the Cruel. Gan'zulah's severed head curses anyone who stands over the bubbling pot. Though dead, the Bloodscalp chieftain still hates his captors and ancestral enemies. He points you east toward the Skullsplitter stronghold and demands the deaths of its hunters, headhunters, and berserkers. Their ferocious warband may kill those who dare face it. Gan'zulah expects the assault to end in disaster. He believes Chief Ana'thek the Cruel will tear apart any intruder who challenges him. Still, he demands Ana'thek's shattered armor as proof of triumph. Bring that trophy back to the cauldron at Grom'gol Base Camp to satisfy Gan'zulah's spite.",
+  hash = "97fa82",
+  fullHash = "97fa82",
+  text = "Speaking with Gan'zulah. At Grom'gol Base Camp, Gan'zulah curses those who stand over the bubbling pot. The Bloodscalp chieftain demands the deaths of his Skullsplitter rivals and the ruin of their ruler, Ana'thek the Cruel. Only a severed head remains of Gan'zulah, yet it still speaks. Though dead, the Bloodscalp chieftain still hates his captors and ancestral enemies. He points you east toward the Skullsplitter stronghold and demands the deaths of its hunters, headhunters, and berserkers. Their ferocious warband may kill those who dare face it. Gan'zulah expects the assault to end in disaster. He believes Chief Ana'thek the Cruel will tear apart any intruder who challenges him. Still, he demands Ana'thek's shattered armor as proof of triumph. Bring that trophy back to the cauldron at Grom'gol Base Camp to satisfy Gan'zulah's spite.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_586-94ba272c495c63a12fea/1-0000.mp3", duration = 57.8089796, start = 0},
+    {file = "Audio/Transport/full_quest_586-434497bceba8b737850a/1-0000.mp3", duration = 58.1485714, start = 0},
   },
 }
 P.transport["quest:5863"] = {
@@ -3314,11 +3314,11 @@ P.transport["quest:588"] = {
   },
 }
 P.transport["quest:589"] = {
-  hash = "124e30",
-  fullHash = "124e30",
-  text = "The Singing Crystals. Kin'weelay seeks a way to free Yenniku from the darkness holding him. He turns to the Mind's Eye and asks you to gather shards that may help him command its power. Kin'weelay searches old jungle lore for a way to free Yenniku's spirit. The tales speak of the Mind's Eye, a gem hidden deep in Stranglethorn and mighty in magic. Kin'weelay believes it may hold the answer. As he seeks the jungle spirits' guidance to find it, he needs rare catalysts to control its sorcery safely. Kin'weelay sends you southeast to Crystalvein Mine, where ironjaw basilisks dwell beneath the earth. He asks you to recover three pulsing blue shards from them. He plans to channel the magic in these singing stones during a final ritual. Once he has recovered the Mind's Eye, he means to bend its power to his will.",
+  hash = "3c0ce6",
+  fullHash = "3c0ce6",
+  text = "The Singing Crystals. Kin'weelay seeks a way to free Yenniku from the darkness holding him. He turns to the Mind's Eye and asks you to gather shards that may help him command its power. Kin'weelay, a troll medicine man at Grom'gol Base Camp, searches old jungle lore for answers. The tales speak of the Mind's Eye, a gem hidden deep in Stranglethorn and mighty in magic. Kin'weelay believes it may hold the answer. As he seeks the jungle spirits' guidance to find it, he needs rare catalysts to control its sorcery safely. Kin'weelay sends you southeast to Crystalvein Mine, where ironjaw basilisks dwell beneath the earth. He asks you to recover three pulsing blue shards from them. He plans to channel the magic in these singing stones during a final ritual. Once he has recovered the Mind's Eye, he means to bend its power to his will.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_589-824054cd221895e63c2c/1-0000.mp3", duration = 60.8130612, start = 0},
+    {file = "Audio/Transport/full_quest_589-7d95524c5410b1387718/1-0000.mp3", duration = 63.8432653, start = 0},
   },
 }
 P.transport["quest:591"] = {
@@ -3410,11 +3410,11 @@ P.transport["quest:600"] = {
   },
 }
 P.transport["quest:601"] = {
-  hash = "73a00a",
-  fullHash = "73a00a",
-  text = "Water Elementals. On the island off the coast, Water Elementals may offer a clue to the Stone of the Tides' curse. Baron Revilgaz wants their bracers examined for a way to counter it. Baron Revilgaz suspects the Water Elementals' magical residue may help fight the Stone of the Tides' curse. The stone is said to make anyone who wields it drift in and out of reality. So he sends you back to the island off the coast to gather bracers for the scholarly mages of Dalaran to examine. Baron Revilgaz admits he lacks the skill to judge whether the bracers can help. He refuses to leave Booty Bay just to speak with tiresome old mages. So he sends you north to have a mage examine them.",
+  hash = "803416",
+  fullHash = "803416",
+  text = "Water Elementals. On the island off the coast, Water Elementals may offer a clue to the Stone of the Tides' curse. Baron Revilgaz wants their bracers examined for a way to counter it. Gazban is said to have found the Stone of the Tides, and Baron Revilgaz blames the goblin wizard for the elementals. The stone is said to make anyone who wields it drift in and out of reality. So he sends you back to the island off the coast to gather bracers for the scholarly mages of Dalaran to examine. Baron Revilgaz admits he lacks the skill to judge whether the bracers can help. He refuses to leave Booty Bay just to speak with tiresome old mages. So he sends you north to have a mage examine them.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_601-4e4f8ba5889604243f7b/1-0000.mp3", duration = 42.0310204, start = 0},
+    {file = "Audio/Transport/full_quest_601-2e5518e0f93728bd92a1/1-0000.mp3", duration = 43.9902041, start = 0},
   },
 }
 P.transport["quest:602"] = {
@@ -3426,11 +3426,11 @@ P.transport["quest:602"] = {
   },
 }
 P.transport["quest:6027"] = {
-  hash = "cfcef4",
-  fullHash = "cfcef4",
-  text = "Book of the Ancients. At the Ethel Rethor tower, Azore Aldamort entrusts you with the Gem of the Serpent. Set it on the Serpent Statue on Ranazjar Isle, northwest of the tower, and the guardian of the Book of the Ancients will appear. After Sceptre of Light, Azore Aldamort gives you the Gem of the Serpent. Ranazjar Isle lies northwest of the Ethel Rethor tower, and there the Serpent Statue waits. Set the gem on its hand to call forth the Book of the Ancients’ guardian. The naga have kept the book’s secrets for centuries, and Azore hopes it will teach much about their scaled foes.",
+  hash = "514ea5",
+  fullHash = "514ea5",
+  text = "Book of the Ancients. At the Ethel Rethor tower, Azore Aldamort entrusts you with the Gem of the Serpent. Set it on the Serpent Statue on Ranazjar Isle, northwest of the tower, and the guardian of the Book of the Ancients will appear. With Sceptre of Light behind you, Azore Aldamort has the naga in mind. Ranazjar Isle lies northwest of the Ethel Rethor tower, and there the Serpent Statue waits. Set the gem on its hand to call forth the Book of the Ancients’ guardian. The naga have kept the book’s secrets for centuries, and Azore hopes it will teach much about their scaled foes.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6027-4d978a9f8d991765f6cb/1-0000.mp3", duration = 45.2440816, start = 0},
+    {file = "Audio/Transport/full_quest_6027-5f4f1da01b0d666ddad6/1-0000.mp3", duration = 46.0016327, start = 0},
   },
 }
 P.transport["quest:603"] = {
@@ -3490,19 +3490,19 @@ P.transport["quest:609"] = {
   },
 }
 P.transport["quest:610"] = {
-  hash = "1e9fca",
-  fullHash = "1e9fca",
-  text = "\"Pretty Boy\" Duncan. Catelyn the Blade has lost the dagger her father asked her to return. She wants it back from Pretty Boy Duncan before she helps you further. Catelyn the Blade has left the mages and their dusty tomes behind. Ansirem's Key led you to her, but she cannot give you the dagger her father asked her to return. A Bloodsail Buccaneer took it. Until her blade is recovered, Catelyn will hand over nothing else. Pretty Boy Duncan struck Catelyn unconscious and took the knife she carried in a fight. She relies on that weapon. Now she insists on getting that very blade back from the buccaneer before she helps you further.",
+  hash = "8f2792",
+  fullHash = "8f2792",
+  text = "\"Pretty Boy\" Duncan. Catelyn the Blade has lost the dagger her father asked her to return. She wants it back from Pretty Boy Duncan before she helps you further. Catelyn has put the life of mages and dusty tomes behind her. Ansirem's Key led you to her, but she cannot give you the dagger her father asked her to return. A Bloodsail Buccaneer took it. Until her blade is recovered, Catelyn will hand over nothing else. Pretty Boy Duncan struck Catelyn unconscious and took the knife she carried in a fight. She relies on that weapon. Now she insists on getting that very blade back from the buccaneer before she helps you further.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_610-768a92ca1a9b294b2c78/1-0000.mp3", duration = 45.3746939, start = 0},
+    {file = "Audio/Transport/full_quest_610-64765e611f2c4c96e868/1-0000.mp3", duration = 42.8146939, start = 0},
   },
 }
 P.transport["quest:611"] = {
-  hash = "4fc380",
-  fullHash = "4fc380",
-  text = "The Curse of the Tides. Off Stranglethorn's coast, Catelyn the Blade lends you her recovered knife to strike a sunken altar. Baron Revilgaz in Booty Bay seeks the Stone of the Tides for his collection of ancient troll artifacts. Catelyn the Blade lends you her recovered troll dagger to break an altar beneath the waves. She knows less of troll ruins than her father, but has heard of a sunken troll city. So she points you northwest of Grom'gol Base Camp. There, in the Vile Reef's underwater ruins, the Altar of the Tides glows blue among sea life and murlocs.",
+  hash = "839462",
+  fullHash = "839462",
+  text = "The Curse of the Tides. Off Stranglethorn's coast, Catelyn the Blade lends you her recovered knife to strike a sunken altar. Baron Revilgaz in Booty Bay seeks the Stone of the Tides for his collection of ancient troll artifacts. The recovered troll dagger is only a loan from Catelyn the Blade, and she wants it back safely. She knows less of troll ruins than her father, but has heard of a sunken troll city. So she points you northwest of Grom'gol Base Camp. There, in the Vile Reef's underwater ruins, the Altar of the Tides glows blue among sea life and murlocs.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_611-6c65414bf22bdef0a57d/1-0000.mp3", duration = 37.3028571, start = 0},
+    {file = "Audio/Transport/full_quest_611-750c45868d468e98902b/1-0000.mp3", duration = 40.4114286, start = 0},
   },
 }
 P.transport["quest:613"] = {
@@ -3522,11 +3522,11 @@ P.transport["quest:6132"] = {
   },
 }
 P.transport["quest:6134"] = {
-  hash = "f85682",
-  fullHash = "f85682",
-  text = "Ghost-o-plasm Round Up. Hornizz Brimbuzzle sends you into the Valley of Bones for ghost energy, hoping the Magram will pay well for it. Hornizz Brimbuzzle sends you southeast to the Valley of Bones, where Magram ghosts walk. The valley sounds frightening to him. Yet he thinks the spirits must frighten the Magram even more, and he is sure the centaurs would pay well for ghost energy captured there. Hornizz Brimbuzzle gives you a crate of ghost magnets. Set one between the two huge skeletons called the Dead Goliaths, and it draws the ghosts toward it. The spirits yield ghost-o-plasm, which Hornizz plans to sell to the Magram. He asks you to bring him eight ghost-o-plasms and the crate.",
+  hash = "2212c0",
+  fullHash = "2212c0",
+  text = "Ghost-o-plasm Round Up. Hornizz Brimbuzzle sends you into the Valley of Bones for ghost energy, hoping the Magram will pay well for it. Magram ghosts walk the Valley of Bones, southeast of Hornizz Brimbuzzle's camp. The valley sounds frightening to him. Yet he thinks the spirits must frighten the Magram even more, and he is sure the centaurs would pay well for ghost energy captured there. Hornizz Brimbuzzle gives you a crate of ghost magnets. Set one between the two huge skeletons called the Dead Goliaths, and it draws the ghosts toward it. The spirits yield ghost-o-plasm, which Hornizz plans to sell to the Magram. He asks you to bring him eight ghost-o-plasms and the crate.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6134-93acc281e4535c4d83ca/1-0000.mp3", duration = 41.9787755, start = 0},
+    {file = "Audio/Transport/full_quest_6134-e3af5410fc92a12b72b1/1-0000.mp3", duration = 43.9640816, start = 0},
   },
 }
 P.transport["quest:6141"] = {
@@ -3538,11 +3538,11 @@ P.transport["quest:6141"] = {
   },
 }
 P.transport["quest:6142"] = {
-  hash = "cd5f78",
-  fullHash = "cd5f78",
-  text = "Clam Bait. At Shadowprey Village, Mai'Lahii trusts one bait above all others. He asks for ten pieces of soft-shelled clam meat from the wrecked ship north along the coast. Mai'Lahii asks you for bait fish cannot resist. He has fished all his life and trusts soft-shelled clam meat above all else. North of Shadowprey Village, a wrecked ship lies off the coast, and soft-shelled clams are scattered throughout the area. He wants ten pieces of the meat.",
+  hash = "a82acf",
+  fullHash = "a82acf",
+  text = "Clam Bait. At Shadowprey Village, Mai'Lahii trusts one bait above all others. She asks for ten pieces of soft-shelled clam meat from the wrecked ship north along the coast. Mai'Lahii asks you for bait fish cannot resist. She has fished all her life and trusts soft-shelled clam meat above all else. North of Shadowprey Village, a wrecked ship lies off the coast, and soft-shelled clams are scattered throughout the area. She wants ten pieces of the meat.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6142-96f35440f4b3bf058d0b/1-0000.mp3", duration = 27.5591837, start = 0},
+    {file = "Audio/Transport/full_quest_6142-627c05718751468b9478/1-0000.mp3", duration = 31.5820408, start = 0},
   },
 }
 P.transport["quest:6143"] = {
@@ -3626,11 +3626,11 @@ P.transport["quest:624"] = {
   },
 }
 P.transport["quest:625"] = {
-  hash = "f11874",
-  fullHash = "f11874",
-  text = "Cortello's Riddle. Travelers follow Cortello's second verse across the sea to Kalimdor. Its lines point treasure hunters toward a cave in southwestern Dustwallow Marsh. Cortello's second verse sends searchers toward Kalimdor. It describes Dustwallow Marsh, a gloomy wetland east of the Barrens. The riddle points to a clue in a cave in the southwest of the marsh.",
+  hash = "83baa5",
+  fullHash = "83baa5",
+  text = "Cortello's Riddle. Travelers follow Cortello's second verse across the sea to Kalimdor. Its lines point treasure hunters toward a cave in southwestern Dustwallow Marsh. Cortello's second verse takes up the trail that ended with a soggy scroll in the Swamp of Sorrows. It describes Dustwallow Marsh, a gloomy wetland east of the Barrens. The riddle points to a clue in a cave in the southwest of the marsh.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_625-41eb07d3487548488658/1-0000.mp3", duration = 23.5363265, start = 0},
+    {file = "Audio/Transport/full_quest_625-40dc50b3826ac9ebb5f9/1-0000.mp3", duration = 27.1673469, start = 0},
   },
 }
 P.transport["quest:626"] = {
@@ -3666,11 +3666,11 @@ P.transport["quest:629"] = {
   },
 }
 P.transport["quest:630"] = {
-  hash = "e53948",
-  fullHash = "e53948",
-  text = "Message in a Bottle. The message in a bottle brings you to an island off the Stranglethorn coast, where Princess Poobah waits in chains. King Mukla commands the island’s beasts and keeps her captive. To free her, you need the key to her shackle. On an island off the Stranglethorn coast, Princess Poobah waits in chains. The message in the bottle has brought you to her. King Mukla is a great Skymane gorilla who commands the creatures roaming the island. He keeps Poobah imprisoned, and she trusts you to face the ape and bring back her shackle key. Princess Poobah says her captor often prowls the island’s southeastern side. King Mukla is a formidable foe. Defeating him is the only way to claim the shackle key and free Poobah.",
+  hash = "ba5e13",
+  fullHash = "ba5e13",
+  text = "Message in a Bottle. The message in a bottle brings you to an island off the Stranglethorn coast, where Princess Poobah waits in chains. King Mukla commands the island’s beasts and keeps her captive. To free her, you need the key to her shackle. Princess Poobah sent her plea out to sea in a bottle. The message in the bottle has brought you to her. King Mukla is a great Skymane gorilla who commands the creatures roaming the island. He keeps Poobah imprisoned, and she trusts you to face the ape and bring back her shackle key. Princess Poobah says her captor often prowls the island’s southeastern side. King Mukla is a formidable foe. Defeating him is the only way to claim the shackle key and free Poobah.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_630-43af9f4164134b87a04d/1-0000.mp3", duration = 45.2702041, start = 0},
+    {file = "Audio/Transport/full_quest_630-34680bb25a73134507d5/1-0000.mp3", duration = 44.7738776, start = 0},
   },
 }
 P.transport["quest:635"] = {
@@ -3746,11 +3746,11 @@ P.transport["quest:645"] = {
   },
 }
 P.transport["quest:646"] = {
-  hash = "129544",
-  fullHash = "129544",
-  text = "Trol'kalar. At Trollbane's Tomb, Trol'kalar slips free of its stone sheath as the light fades. You carry the sword to Zengu in Hammerfall. At Trollbane's Tomb, you find Trol'kalar free of its stone sheath. You carry the sheathed sword to Zengu in Hammerfall, in the Arathi Highlands.",
+  hash = "96550e",
+  fullHash = "96550e",
+  text = "Trol'kalar. At Trollbane's Tomb, Trol'kalar slips free of its stone sheath as the light fades. You carry the sword to Zengu in Hammerfall. The long road behind you has led to Trollbane's Tomb and the sword Trol'kalar. You carry the sheathed sword to Zengu in Hammerfall, in the Arathi Highlands.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_646-62df86703765564a7a0b/1-0000.mp3", duration = 18.8342857, start = 0},
+    {file = "Audio/Transport/full_quest_646-293abc18c973f53c4ad4/1-0000.mp3", duration = 21.9428571, start = 0},
   },
 }
 P.transport["quest:648"] = {
@@ -3762,11 +3762,11 @@ P.transport["quest:648"] = {
   },
 }
 P.transport["quest:651"] = {
-  hash = "cb7066",
-  fullHash = "cb7066",
-  text = "Stones of Binding. In Arathi, four Stones of Binding hold Myzrael beneath the ground. A voice from the iridescent shards says the strongest stone needs keys from the other three. Across Arathi, four stones keep Myzrael beneath the ground, a voice says. The Stone of Inner Binding is strongest, and keys from the Stones of West, East and Outer Binding can unlock it. Gather the Burning Key, the Cresting Key and the Thundering Key. Guardians watch the stones, though someone clever or lucky may find a way to banish them. Carry the keys to the Stone of Inner Binding.",
+  hash = "0205fc",
+  fullHash = "0205fc",
+  text = "Stones of Binding. In Arathi, four Stones of Binding hold Myzrael beneath the ground. A voice from the iridescent shards says the strongest stone needs keys from the other three. The four stones open in a set order, and the voice knows which comes first. The Stone of Inner Binding is strongest, and keys from the Stones of West, East and Outer Binding can unlock it. Gather the Burning Key, the Cresting Key and the Thundering Key. Guardians watch the stones, though someone clever or lucky may find a way to banish them. Carry the keys to the Stone of Inner Binding.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_651-c914c8b3683627a402b4/1-0000.mp3", duration = 40.3591837, start = 0},
+    {file = "Audio/Transport/full_quest_651-0ca98a4bbd3044ee0e9c/1-0000.mp3", duration = 48.117551, start = 0},
   },
 }
 P.transport["quest:652"] = {
@@ -3778,11 +3778,11 @@ P.transport["quest:652"] = {
   },
 }
 P.transport["quest:653"] = {
-  hash = "0d0520",
-  fullHash = "0d0520",
-  text = "Myzrael's Allies. Myzrael is free, yet she must gather strength before she can face her captors. She calls you a noble ally and sends you to Gerrig Bonegrip in a shop in Ironforge's Forlorn Cavern, where he knows how to summon her. Myzrael is free, but not strong enough to face her captors. They would overpower her now and lock her away again. So she will gather strength in hiding. When she is ready, she means to face the giants and make them rue the day they held her. She calls you a noble ally and says she will need your help to summon her to the surface. Myzrael sends you to Gerrig Bonegrip, whose shop is in Ironforge's Forlorn Cavern. He knows how to summon her.",
+  hash = "69a56d",
+  fullHash = "69a56d",
+  text = "Myzrael's Allies. Myzrael is free, yet she must gather strength before she can face her captors. She calls you a noble ally and sends you to Gerrig Bonegrip in a shop in Ironforge's Forlorn Cavern, where he knows how to summon her. The giants who held Myzrael are her captors, and for now they are the stronger. They would overpower her now and lock her away again. So she will gather strength in hiding. When she is ready, she means to face the giants and make them rue the day they held her. She calls you a noble ally and says she will need your help to summon her to the surface. Myzrael sends you to Gerrig Bonegrip, whose shop is in Ironforge's Forlorn Cavern. He knows how to summon her.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_653-324939a29bb706fea25c/1-0000.mp3", duration = 44.8, start = 0},
+    {file = "Audio/Transport/full_quest_653-ea3d3388b04676d40ab2/1-0000.mp3", duration = 47.4644898, start = 0},
   },
 }
 P.transport["quest:654"] = {
@@ -3842,11 +3842,11 @@ P.transport["quest:659"] = {
   },
 }
 P.transport["quest:660"] = {
-  hash = "a77c2b",
-  fullHash = "a77c2b",
-  text = "Hints of a New Plague?. Kinelory is ready to go down to the farm, and asks you to come with her. She fears the undead may harm Hillsbrad while they wait. You are needed to see her safely back. Kinelory is ready to act after the earlier steps of the investigation. She asks you to go with her down to the farm, then return safely to Quae. The people of Hillsbrad need her protected.",
+  hash = "05d9fb",
+  fullHash = "05d9fb",
+  text = "Hints of a New Plague?. Kinelory is ready to go down to the farm, and asks you to come with her. She fears the undead may harm Hillsbrad while they wait. You are needed to see her safely back. The earlier steps of the investigation have given Kinelory reason enough to act. She asks you to go with her down to the farm, then return safely to Quae. The people of Hillsbrad need her protected.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_660-5088bbbc111785e5ea6f/1-0000.mp3", duration = 25.1036735, start = 0},
+    {file = "Audio/Transport/full_quest_660-edc147d51e3338a92e40/1-0000.mp3", duration = 24.9208163, start = 0},
   },
 }
 P.transport["quest:661"] = {
@@ -3874,11 +3874,11 @@ P.transport["quest:663"] = {
   },
 }
 P.transport["quest:664"] = {
-  hash = "c1838a",
-  fullHash = "c1838a",
-  text = "Drowned Sorrows. At Faldir's Cove, Captain Steelgut mourns the Maiden's Folly and asks you to kill the Daggerspine naga who slew the wreck's survivors. At Faldir's Cove, Captain Steelgut sits by the fire and wishes the sea had taken him too. His crew fought hard to save the Maiden's Folly, but water rushed in all at once and the ship sank. O'Breen reached shore safely, while the naga killed the other survivors. Steelgut wants ten Daggerspine raiders and three Daggerspine sorceresses dead.",
+  hash = "967429",
+  fullHash = "967429",
+  text = "Drowned Sorrows. At Faldir's Cove, Captain Steelgut mourns the Maiden's Folly and asks you to kill the Daggerspine naga who slew the wreck's survivors. Captain Steelgut sits by the fire and wishes the sea had taken him as well. His crew fought hard to save the Maiden's Folly, but water rushed in all at once and the ship sank. O'Breen reached shore safely, while the naga killed the other survivors. Steelgut wants ten Daggerspine raiders and three Daggerspine sorceresses dead.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_664-2232f73fcafaa372bc37/1-0000.mp3", duration = 33.3061224, start = 0},
+    {file = "Audio/Transport/full_quest_664-2afcf372b947cd3e426d/1-0000.mp3", duration = 33.7502041, start = 0},
   },
 }
 P.transport["quest:665"] = {
@@ -3898,11 +3898,11 @@ P.transport["quest:666"] = {
   },
 }
 P.transport["quest:667"] = {
-  hash = "b907b3",
-  fullHash = "b907b3",
-  text = "Death From Below. Aboard Shakes O'Breen's ship in the Arathi Highlands, the Daggerspine naga gather to strike. You stand with O'Breen, man the cannon, and help the crew sail back to Booty Bay. After the Sunken Treasure, Shakes O'Breen sees the Daggerspine naga gathering to attack. They are ruthless and will keep coming until O'Breen is dead. O'Breen puts the crew's safety ahead of their own and asks you to defend them. Without O'Breen's knowledge of the seas, the crew cannot reach Booty Bay. So you wait aboard with O'Breen for the naga to rise from the water.",
+  hash = "c24dc1",
+  fullHash = "c24dc1",
+  text = "Death From Below. Aboard Shakes O'Breen's ship in the Arathi Highlands, the Daggerspine naga gather to strike. You stand with O'Breen, man the cannon, and help the crew sail back to Booty Bay. With the Sunken Treasure behind you, the naga have turned their hunt on Shakes O'Breen. They are ruthless and will keep coming until O'Breen is dead. O'Breen puts the crew's safety ahead of their own and asks you to defend them. Without O'Breen's knowledge of the seas, the crew cannot reach Booty Bay. So you wait aboard with O'Breen for the naga to rise from the water.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_667-881c4b49a8ee98e193b9/1-0000.mp3", duration = 41.5085714, start = 0},
+    {file = "Audio/Transport/full_quest_667-61706a782fdbc9f07bd8/1-0000.mp3", duration = 37.9297959, start = 0},
   },
 }
 P.transport["quest:668"] = {
@@ -3930,11 +3930,11 @@ P.transport["quest:670"] = {
   },
 }
 P.transport["quest:671"] = {
-  hash = "4633de",
-  fullHash = "4633de",
-  text = "Foul Magics. In the Arathi Highlands, Tor'gan follows a demonic presence to Northfold Manor. From Hammerfall, he seeks help recovering bloodstone amulets from the summoners. Demonic energy stirs in the Arathi Highlands, and Tor'gan feels it from his post at Hammerfall. The pull draws the orc west toward Northfold Manor. There, he finds signs of demonic summoning, but the lingering corruption makes his blood boil and stirs an involuntary rage tied to the blood curse's history. He retreats before the influence overwhelms his senses, then seeks help from others. At Northfold Manor, Tor'gan found a bloodstone amulet on the ground. It showed that dark rituals were being performed there. Such charms help channel and steady demonic summonings, but the amulet he recovered had lost its magic. It held too little power for a thorough study. Tor'gan asks Horde travelers to retrieve ten intact amulets from the manor's practitioners, so he can examine the rituals and learn what entities were summoned.",
+  hash = "0fabb3",
+  fullHash = "0fabb3",
+  text = "Foul Magics. In the Arathi Highlands, Tor'gan follows a demonic presence to Northfold Manor. From Hammerfall, he seeks help recovering bloodstone amulets from the summoners. Demonic energy stirs in the Arathi Highlands, and Tor'gan feels it from his post at Hammerfall. The pull draws the troll west toward Northfold Manor. There, he finds signs of demonic summoning, but the lingering corruption makes his blood boil and stirs an involuntary rage. He retreats before the influence overwhelms his senses, then seeks help from others. At Northfold Manor, Tor'gan found a bloodstone amulet on the ground. It showed that dark rituals were being performed there. Such charms help channel and steady demonic summonings, but the amulet he recovered had lost its magic. It held too little power for a thorough study. Tor'gan asks Horde travelers to retrieve ten intact amulets from the manor's practitioners, so he can examine the rituals and learn what entities were summoned.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_671-b52b58e82f7ab9eb6c85/1-0000.mp3", duration = 74.0310204, start = 0},
+    {file = "Audio/Transport/full_quest_671-d4c550fd3db00ae8db76/1-0000.mp3", duration = 64.6791837, start = 0},
   },
 }
 P.transport["quest:672"] = {
@@ -3978,19 +3978,19 @@ P.transport["quest:676"] = {
   },
 }
 P.transport["quest:677"] = {
-  hash = "2fb61d",
-  fullHash = "2fb61d",
-  text = "Call to Arms. Drum Fel calls the Horde to strike from Hammerfall in the Arathi Highlands. The Witherbark have joined the Boulderfist ogres, and the Horde means to hold its foothold there. At Hammerfall, Drum Fel rallies the Horde from its fortified outpost in the Arathi Highlands. Old human ruins and hostile powers surround the settlement. The Witherbark forest trolls and Boulderfist ogres have made a pact, putting the Horde's foothold at risk. Drum Fel calls on champions to strike first and keep their enemies from deciding the struggle's course. South of Hammerfall, the Horde's first strikes reach Witherbark territory. The forest trolls have rejected diplomacy and joined the Boulderfist ogres in trying to drive the Horde from the highlands. Hammerfall targets their axe throwers, headhunters and witch doctors to weaken their leaders and show that the Horde intends to stay.",
+  hash = "bec3f0",
+  fullHash = "bec3f0",
+  text = "Call to Arms. Drum Fel calls the Horde to strike from Hammerfall in the Arathi Highlands. The Witherbark have joined the Boulderfist ogres, and the Horde means to hold its foothold there. Hammerfall is the Horde's fortified outpost, set in an old Alliance internment camp. Old human ruins and hostile powers surround the settlement. The Witherbark forest trolls and Boulderfist ogres have made a pact, putting the Horde's foothold at risk. Drum Fel calls on champions to strike first and keep their enemies from deciding the struggle's course. South of Hammerfall, the Horde's first strikes reach Witherbark territory. The forest trolls have rejected diplomacy and joined the Boulderfist ogres in trying to drive the Horde from the highlands. Hammerfall targets their axe throwers, headhunters and witch doctors to weaken their leaders and show that the Horde intends to stay.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_677-53b1e50331b6f456f7a9/1-0000.mp3", duration = 56.32, start = 0},
+    {file = "Audio/Transport/full_quest_677-0a286ab157ac80d42772/1-0000.mp3", duration = 58.4620408, start = 0},
   },
 }
 P.transport["quest:678"] = {
-  hash = "283987",
-  fullHash = "283987",
-  text = "Call to Arms. At Hammerfall, Drum Fel sends proven warriors against the Boulderfist ogres. Their attacks threaten the Horde's foothold in Arathi. At Hammerfall, Drum Fel calls on travelers who have aided the outpost to face a real threat. Boulderfist ogres have harassed the Horde expedition and tested its defenders. Fel sends warriors against these foes, not minor skirmishers. He expects them to return alive or with honor, and promises praise for their tenacity in battle. Southwest of Hammerfall, the Boulderfist clan has dug in near the dwarven bridge between Arathi and the Wetlands. Brutes fight alongside cunning magi, bringing crushing strength and deadly magic. Their aggression threatens Horde supply lines and control of the region. Drum Fel orders warriors to defeat ten Boulderfist brutes and four magi. Their defeat will weaken the clan and show that Hammerfall will not yield ground or tolerate rivals in Arathi.",
+  hash = "37ca8d",
+  fullHash = "37ca8d",
+  text = "Call to Arms. At Hammerfall, Drum Fel sends proven warriors against the Boulderfist ogres. Their attacks threaten the Horde's foothold in Arathi. A real threat has dug in southwest of Hammerfall, near the dwarven bridge to the Wetlands. Boulderfist ogres have harassed the Horde expedition and tested its defenders. Fel sends warriors against these foes, not minor skirmishers. He expects them to return alive or with honor, and promises praise for their tenacity in battle. Southwest of Hammerfall, the Boulderfist clan has dug in near the dwarven bridge between Arathi and the Wetlands. Brutes fight alongside cunning magi, bringing crushing strength and deadly magic. Their aggression threatens Horde supply lines and control of the region. Drum Fel orders warriors to defeat ten Boulderfist brutes and four magi. Their defeat will weaken the clan and show that Hammerfall will not yield ground or tolerate rivals in Arathi.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_678-5f4aea7758f549d397f3/1-0000.mp3", duration = 69.2506122, start = 0},
+    {file = "Audio/Transport/full_quest_678-f33094c01a661af3ab38/1-0000.mp3", duration = 62.1453061, start = 0},
   },
 }
 P.transport["quest:679"] = {
@@ -4074,11 +4074,11 @@ P.transport["quest:692"] = {
   },
 }
 P.transport["quest:693"] = {
-  hash = "de8aa4",
-  fullHash = "de8aa4",
-  text = "Wand over Fist. At Refuge Pointe, Skuerto has found where Trelane's first item went. Kor'gresh holds Trelane's Wand of Invocation in Boulderfist Hall, and Skuerto wants it back. After your work for Apprentice Kryten, Skuerto has traced Trelane's first item to Kor'gresh. The ogre holds the wand in Boulderfist Hall and uses blasts of ice to keep his kin in line. Skuerto fears Kor'gresh is close to discovering all its powers. Boulderfist Hall lies south of Refuge Pointe, then east of Thandol Span.",
+  hash = "cc8a18",
+  fullHash = "cc8a18",
+  text = "Wand over Fist. At Refuge Pointe, Skuerto has found where Trelane's first item went. Kor'gresh holds Trelane's Wand of Invocation in Boulderfist Hall, and Skuerto wants it back. With your work for Apprentice Kryten done, Skuerto has news of an ogre named Kor'gresh. The ogre holds the wand in Boulderfist Hall and uses blasts of ice to keep his kin in line. Skuerto fears Kor'gresh is close to discovering all its powers. Boulderfist Hall lies south of Refuge Pointe, then east of Thandol Span.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_693-d3875f3d5352a8b605c0/1-0000.mp3", duration = 28.3428571, start = 0},
+    {file = "Audio/Transport/full_quest_693-9ce6f27d04b90eff3c4f/1-0000.mp3", duration = 34.6122449, start = 0},
   },
 }
 P.transport["quest:694"] = {
@@ -4154,11 +4154,11 @@ P.transport["quest:702"] = {
   },
 }
 P.transport["quest:703"] = {
-  hash = "109edf",
-  fullHash = "109edf",
-  text = "Barbecued Buzzard Wings. Rigglefuzz has every ingredient for his barbecued buzzard wings except the wings themselves. Rigglefuzz takes pride in his barbecued buzzard wings. He coats the tangy meat in rich sauce, and its aroma carries to hungry folk nearby. He has all the ingredients for a batch but the wings. Bring him four buzzard wings, and he may share the recipe.",
+  hash = "2844c9",
+  fullHash = "2844c9",
+  text = "Barbecued Buzzard Wings. Rigglefuzz has every ingredient for his barbecued buzzard wings except the wings themselves. Rigglefuzz is proud of the barbecue he makes from buzzard wings. He coats the tangy meat in rich sauce, and its aroma carries to hungry folk nearby. He has all the ingredients for a batch but the wings. Bring him four buzzard wings, and he may share the recipe.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_703-8ad34195e78c36221f4f/1-0000.mp3", duration = 22.9877551, start = 0},
+    {file = "Audio/Transport/full_quest_703-9bc09161fdfde8506dbe/1-0000.mp3", duration = 25.5216327, start = 0},
   },
 }
 P.transport["quest:705"] = {
@@ -4170,11 +4170,11 @@ P.transport["quest:705"] = {
   },
 }
 P.transport["quest:706"] = {
-  hash = "3d1825",
-  fullHash = "3d1825",
-  text = "Fiery Blaze Enchantments. A rare black drake whelp's still-beating heart is needed for Fiery Blaze Enchantments in the Badlands. Sigrun Ironhew waits for word from Ironforge, and the whelps of Lethlor Ravine may supply what she needs. Sigrun Ironhew learned to kindle fire on weapons while apprenticed to Feranor Steeltoe. Feranor was last heard of among the smiths of a hunting party in Lordaeron. Sigrun waits in the Badlands for word from Ironforge. She has little else to do. Sigrun shares little about the process. It calls for blood from the still-beating heart of a rare black drake whelp. Bring her a heart from a whelp in Lethlor Ravine, and she will show you the skill. The Scalding Whelps and Scorched Guardians there yield the hearts.",
+  hash = "6a00c3",
+  fullHash = "6a00c3",
+  text = "Fiery Blaze Enchantments. A rare black drake whelp's still-beating heart is needed for Fiery Blaze Enchantments in the Badlands. Sigrun Ironhew waits for word from Ironforge, and the whelps of Lethlor Ravine may supply what he needs. Sigrun Ironhew learned to kindle fire on weapons while apprenticed to Feranor Steeltoe. Feranor was last heard of among the smiths of a hunting party in Lordaeron. Sigrun waits in the Badlands for word from Ironforge. She has little else to do. Sigrun shares little about the process. It calls for blood from the still-beating heart of a rare black drake whelp. Bring her a heart from a whelp in Lethlor Ravine, and she will show you the skill. The Scalding Whelps and Scorched Guardians there yield the hearts.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_706-4283f3a9fe35e0b66839/1-0000.mp3", duration = 49.3714286, start = 0},
+    {file = "Audio/Transport/full_quest_706-85b987a5881d8e7a049a/1-0000.mp3", duration = 52.0359184, start = 0},
   },
 }
 P.transport["quest:708"] = {
@@ -4290,11 +4290,11 @@ P.transport["quest:724"] = {
   },
 }
 P.transport["quest:725"] = {
-  hash = "041220",
-  fullHash = "041220",
-  text = "Passing Word of a Threat. Karnik sends you to Advisor Belgrum with a sealed note. Tell Belgrum what you witnessed and ask how to proceed while Karnik seeks answers from Hammertoe's spirit. Historian Karnik needs you to reach Advisor Belgrum quickly. Tell him what you witnessed and ask how he wants to proceed. The sealed note explains more.\n\nMeanwhile, Karnik speaks with Hammertoe's spirit, hoping to learn how to end the Shadowforge's doings in the Badlands. He can only pray that Hammertoe knows something that will help.",
+  hash = "50a21c",
+  fullHash = "50a21c",
+  text = "Passing Word of a Threat. Karnik sends you to Advisor Belgrum with a sealed note. Tell Belgrum what you witnessed and ask how to proceed while Karnik seeks answers from Hammertoe's spirit. Historian Karnik wants no delay in getting word of the threat to Advisor Belgrum. Tell him what you witnessed and ask how he wants to proceed. The sealed note explains more.\n\nMeanwhile, Karnik speaks with Hammertoe's spirit, hoping to learn how to end the Shadowforge's doings in the Badlands. He can only pray that Hammertoe knows something that will help.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_725-2434d75b07fcf7895be2/1-0000.mp3", duration = 34.1942857, start = 0},
+    {file = "Audio/Transport/full_quest_725-b4db7aafedb22fad19fd/1-0000.mp3", duration = 37.2244898, start = 0},
   },
 }
 P.transport["quest:726"] = {
@@ -4330,11 +4330,11 @@ P.transport["quest:732"] = {
   },
 }
 P.transport["quest:733"] = {
-  hash = "3f8582",
-  fullHash = "3f8582",
-  text = "Scrounging. At Sigrun Ironhew's camp, defenses and supplies wait on scrap metal. She needs seven pieces, and nearby ogres carry plenty. Sigrun Ironhew needs materials for the camp's defenses and other needs. The Prospector worries about the camp's condition, so Sigrun wants to begin work soon. Scrap metal is what she lacks. Nearby ogres carry scrap metal, adding weight to talk of siege engines in the Badlands. Their main camp, Dustbelch Grotto, lies a long trek west of Sigrun's camp.",
+  hash = "7b5e85",
+  fullHash = "7b5e85",
+  text = "Scrounging. At Sigrun Ironhew's camp, defenses and supplies wait on scrap metal. He needs seven pieces, and nearby ogres carry plenty. Sigrun Ironhew needs materials for the camp's defenses and other needs. The Prospector worries about the camp's condition, so Sigrun wants to begin work soon. Scrap metal is what he lacks. Nearby ogres carry scrap metal, adding weight to talk of siege engines in the Badlands. Their main camp, Dustbelch Grotto, lies a long trek west of Sigrun's camp.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_733-40cc559777c364a0c9bb/1-0000.mp3", duration = 33.6979592, start = 0},
+    {file = "Audio/Transport/full_quest_733-b39811f89bfb6e3f7d16/1-0000.mp3", duration = 34.0636735, start = 0},
   },
 }
 P.transport["quest:734"] = {
@@ -4346,11 +4346,11 @@ P.transport["quest:734"] = {
   },
 }
 P.transport["quest:735"] = {
-  hash = "046386",
-  fullHash = "046386",
-  text = "The Star, the Hand and the Heart. In Ironforge, Gerrig Bonegrip offers Yagyin's Digest in exchange for three items of power. Their names are kept from listening ears and written in a note. Gerrig Bonegrip hears you ask for Yagyin's Digest and wonders whether you mean to begin a new chapter of the order somewhere. Gerrig decides it is not their place to ask. With an extra copy on hand, Gerrig believes those of the order should aid one another. So Gerrig asks you to bring three items of power. Their names stay unspoken in case someone is listening, and Gerrig writes them down. Gerrig's note names the Star of Xil'yeh, the Hand of Dagun and the Legacy Heart. Gerrig wants all three before handing over Yagyin's Digest.",
+  hash = "e90f77",
+  fullHash = "e90f77",
+  text = "The Star, the Hand and the Heart. In Ironforge, Gerrig Bonegrip offers Yagyin's Digest in exchange for three items of power. Their names are kept from listening ears and written in a note. Gerrig Bonegrip hears you ask for Yagyin's Digest and wonders whether you mean to begin a new chapter of the order somewhere. Gerrig decides it is not his place to ask. With an extra copy on hand, Gerrig believes those of the order should aid one another. So Gerrig asks you to bring three items of power. Their names stay unspoken in case someone is listening, and Gerrig writes them down. Gerrig's note names the Star of Xil'yeh, the Hand of Dagun and the Legacy Heart. Gerrig wants all three before handing over Yagyin's Digest.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_735-6b47c4f4f7ec7c1989df/1-0000.mp3", duration = 53.6032653, start = 0},
+    {file = "Audio/Transport/full_quest_735-cb9b4f638fbc0c3ef2f3/1-0000.mp3", duration = 50.1812245, start = 0},
   },
 }
 P.transport["quest:736"] = {
@@ -4410,11 +4410,11 @@ P.transport["quest:77"] = {
   },
 }
 P.transport["quest:7701"] = {
-  hash = "087e93",
-  fullHash = "087e93",
-  text = "WANTED: Overseer Maltorius. In the Cauldron, a bounty calls for Overseer Maltorius's death. It names him a rogue Thorium Brotherhood agent and the newly hired commander of the Dark Iron Slag Pit crew. Overseer Oilfist orders his head brought to Lookout Captain Lolo Longstriker as proof. In the Cauldron's Slag Pit, you are sent to find and slay Overseer Maltorius. The notice calls him a traitorous Dark Iron dwarf. Bring his head to Lookout Captain Lolo Longstriker to claim the bounty.",
+  hash = "e7dca5",
+  fullHash = "e7dca5",
+  text = "WANTED: Overseer Maltorius. In the Cauldron, a bounty calls for Overseer Maltorius's death. It names him a rogue Thorium Brotherhood agent and the newly hired commander of the Dark Iron Slag Pit crew. Overseer Oilfist orders his head brought to Lookout Captain Lolo Longstriker as proof. Overseer Maltorius commands the Cauldron's Slag Pit, and a notice calls for someone to find him. The notice calls him a traitorous Dark Iron dwarf. Bring his head to Lookout Captain Lolo Longstriker to claim the bounty.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7701-27aa8b3320e86b01133d/1-0000.mp3", duration = 33.1493878, start = 0},
+    {file = "Audio/Transport/full_quest_7701-b02961edd1714fa6ca0e/1-0000.mp3", duration = 39.444898, start = 0},
   },
 }
 P.transport["quest:7704"] = {
@@ -4474,11 +4474,11 @@ P.transport["quest:7726"] = {
   },
 }
 P.transport["quest:7727"] = {
-  hash = "6f3fcf",
-  fullHash = "6f3fcf",
-  text = "Incendosaurs? Whateverosaur is More Like It. Hansel Heavyhands cannot fight with his feet in such disarray. So he sends you to slay twenty incendosaurs in the Slag Pit, where Scrange and Burninate want the lava pools cleared for expeditionary teams. Hansel Heavyhands cannot fight while his bunions are in such a state. Scrange and Burninate told him to kill the incendosaurs so expeditionary teams can explore the Slag Pit’s lava pools. Now he sends you in his place. The incendosaurs occupy the lava pools in the Slag Pit, within the Cauldron. Hansel wants twenty slain before you return.",
+  hash = "db15fc",
+  fullHash = "db15fc",
+  text = "Incendosaurs? Whateverosaur is More Like It. Hansel Heavyhands cannot fight with his feet in such disarray. So he sends you to slay twenty incendosaurs in the Slag Pit, where Scrange and Burninate want the lava pools cleared for expeditionary teams. In the Searing Gorge, Hansel Heavyhands has been given orders his bunions will not let him carry out. Scrange and Burninate told him to kill the incendosaurs so expeditionary teams can explore the Slag Pit’s lava pools. Now he sends you in his place. The incendosaurs occupy the lava pools in the Slag Pit, within the Cauldron. Hansel wants twenty slain before you return.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7727-cbdbf6d13cc951585daa/1-0000.mp3", duration = 38.5828571, start = 0},
+    {file = "Audio/Transport/full_quest_7727-b4690aa9e4dc0dd066b5/1-0000.mp3", duration = 44.2514286, start = 0},
   },
 }
 P.transport["quest:7728"] = {
@@ -4502,7 +4502,7 @@ P.transport["quest:7730"] = {
   fullHash = "abfe04",
   text = "Zukk'ash Infestation. At Camp Mojache, Hadoken Swiftstrider suspects the Zukk'ash south of the gnolls are driving them into a frenzy. He sends you to the Writhing Deep to thin their numbers and return with twenty carapaces. Hadoken Swiftstrider believes insect-like creatures live south of the gnolls. Whether they can think matters little to him. If they drive the gnolls into a frenzy against Camp Mojache, they threaten the camp as much as the gnolls do. So you enter their home, the Writhing Deep, to thin their numbers. Bring back twenty Zukk'ash carapaces as proof, and tell Hadoken what you find.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7730-4fc0a4b1b7f65ba8584d/1-0000.mp3", duration = 36.6236735, start = 0},
+    {file = "Audio/Transport/full_quest_7730-c53d2d576b2547423a67/1-0000.mp3", duration = 38.0865306, start = 0},
   },
 }
 P.transport["quest:7731"] = {
@@ -4510,7 +4510,7 @@ P.transport["quest:7731"] = {
   fullHash = "ae692e",
   text = "Stinglasher. In the Writhing Deep, Hadoken Swiftstrider's scout has found an insect far larger than the others. A scout has found a giant insect wandering the twisted terrain of the Writhing Deep. It seems to give off an aura unlike the others, and Hadoken Swiftstrider has named it Stinglasher. Hadoken wants its secretion glands brought straight to Camp Mojache. By studying the insect's innards, Hadoken hopes to learn how to deal with this new threat.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7731-bd729503a5d5275dbfe7/1-0000.mp3", duration = 28.7085714, start = 0},
+    {file = "Audio/Transport/full_quest_7731-0f1b60e2a5a62eff39db/1-0000.mp3", duration = 28.395102, start = 0},
   },
 }
 P.transport["quest:7732"] = {
@@ -4518,7 +4518,7 @@ P.transport["quest:7732"] = {
   fullHash = "52a97e",
   text = "Zukk'ash Report. At Camp Mojache, Hadoken Swiftstrider says your work against the Zukk'ash has gone doubly well, though danger remains. He asks you to carry the camp's report to Zilzibin Drumlore in Orgrimmar. Hadoken Swiftstrider has a document about what Camp Mojache has learned of the Zukk'ash insects. Their threat remains, so he asks you to take the report to Orgrimmar. Zilzibin Drumlore lives in the Drag and knows alien creatures like these. Hadoken hopes the camp's findings will prove useful.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7732-9c971bf61997575bf0ed/1-0000.mp3", duration = 33.8546939, start = 0},
+    {file = "Audio/Transport/full_quest_7732-545156581014c0c96210/1-0000.mp3", duration = 32.6008163, start = 0},
   },
 }
 P.transport["quest:7733"] = {
@@ -4534,7 +4534,7 @@ P.transport["quest:7734"] = {
   fullHash = "bce2f0",
   text = "Improved Quality. At Camp Mojache, Jangdor Swiftstrider now seeks finer hides from the tougher yetis in Rage Scar Hold. After The Mark of Quality, Jangdor Swiftstrider has found a better source of hides. Tougher yetis roam inside Rage Scar Hold in northern Feralas. Bring ten hides to Camp Mojache, and Jangdor will pay handsomely. If they match the Feral Scar hides, they may prove as resilient as thorium.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7734-26fd203b4ee0c16e3e4c/1-0000.mp3", duration = 26.7755102, start = 0},
+    {file = "Audio/Transport/full_quest_7734-6296766a8892d97544ed/1-0000.mp3", duration = 28.6302041, start = 0},
   },
 }
 P.transport["quest:7735"] = {
@@ -4558,15 +4558,15 @@ P.transport["quest:7738"] = {
   fullHash = "86a17f",
   text = "Perfect Yeti Hide. At Camp Mojache, Jangdor Swiftstrider is buying yeti hides, and one you found may be perfect. It is thicker and tougher than the hides from the yetis of Rage Scar. The hide feels thicker and sturdier than those from the yetis of Rage Scar. Jangdor Swiftstrider at Camp Mojache in Feralas buys yeti hides. This one is worth bringing to him.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7738-fcc23a1e1f3a05285d11/1-0000.mp3", duration = 21.0808163, start = 0},
+    {file = "Audio/Transport/full_quest_7738-7b60306e64ac5c3cfb7c/1-0000.mp3", duration = 24.7640816, start = 0},
   },
 }
 P.transport["quest:777"] = {
-  hash = "8f96d2",
-  fullHash = "8f96d2",
-  text = "This Is Going to Be Hard. Behind cover, Lucien Tosselwrench waits while you carry cog #5 to Lotwil Veriatus. Lucien Tosselwrench gives you the cog for Lotwil Veriatus. Then he waits behind cover and welcomes you to join him. Lotwil is still bent over the shackles when you arrive. Without looking up, he holds out his hand and waggles his fingers for the cog.",
+  hash = "8fb162",
+  fullHash = "8fb162",
+  text = "This Is Going to Be Hard. Behind cover, Lucien Tosselwrench waits while you carry cog #5 to Lotwil Veriatus. Lotwil Veriatus is working on a set of shackles, and Lucien Tosselwrench gives you a cog to carry over. Then he waits behind cover and welcomes you to join him. Lotwil is still bent over the shackles when you arrive. Without looking up, he holds out his hand and waggles his fingers for the cog.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_777-6b6cf760fe76ce060755/1-0000.mp3", duration = 23.0661224, start = 0},
+    {file = "Audio/Transport/full_quest_777-598dce7b89204d54b76d/1-0000.mp3", duration = 27.2718367, start = 0},
   },
 }
 P.transport["quest:778"] = {
@@ -4602,11 +4602,11 @@ P.transport["quest:7815"] = {
   },
 }
 P.transport["quest:7816"] = {
-  hash = "5ca6da",
-  fullHash = "5ca6da",
-  text = "Gammerita, Mon!. At Revantusk Village, Katoom the Angler wants his best lure back from Gammerita, Mon!, who leads the saltwater snapjaws. Find her and recover it. Katoom says Gammerita, Mon! is no ordinary turtle. She leads the saltwater snapjaws, and he calls her a thief. She snapped his best lure off his line. Since then, the fish have not bitten as they once did. Katoom wants you to find Gammerita, Mon! and recover his lure from her stomach. She stays along the coast among the other turtles.",
+  hash = "3f59c8",
+  fullHash = "3f59c8",
+  text = "Gammerita, Mon!. At Revantusk Village, Katoom the Angler wants his best lure back from Gammerita, who leads the saltwater snapjaws. Find her and recover it. Katoom says Gammerita is no ordinary turtle. She leads the saltwater snapjaws, and he calls her a thief. She snapped his best lure off his line. Since then, the fish have not bitten as they once did. Katoom wants you to find Gammerita and recover his lure from her stomach. She stays along the coast among the other turtles.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7816-204baaee2a9f10fbfc9d/1-0000.mp3", duration = 32.9142857, start = 0},
+    {file = "Audio/Transport/full_quest_7816-7759ffad4e83fe45e91f/1-0000.mp3", duration = 33.2016327, start = 0},
   },
 }
 P.transport["quest:782"] = {
@@ -4666,19 +4666,19 @@ P.transport["quest:7841"] = {
   },
 }
 P.transport["quest:7842"] = {
-  hash = "f214bb",
-  fullHash = "f214bb",
-  text = "Another Message to the Wildhammer. At Revantusk Village, Otho Moji'ko sends another message to the Wildhammer. He sees their bond with gryphons as close as a troll and a mate, and means to turn it against them. After the Highvale high elves, Otho Moji'ko has another message for the Wildhammer. Their closeness with gryphons disgusts him, but he sees a use for it. Kill the gryphons you meet across the Hinterlands and gather their Long Elegant Feathers. Gryphons live in every region there. Otho will make his final message from the feathers.",
+  hash = "58ebae",
+  fullHash = "58ebae",
+  text = "Another Message to the Wildhammer. At Revantusk Village, Otho Moji'ko sends another message to the Wildhammer. He sees their bond with gryphons as close as a troll and a mate, and means to turn it against them. The slaughter of the Highvale high elves was a warning to the Wildhammer, and Otho Moji'ko is not finished. Their closeness with gryphons disgusts him, but he sees a use for it. Kill the gryphons you meet across the Hinterlands and gather their Long Elegant Feathers. Gryphons live in every region there. Otho will make his final message from the feathers.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7842-fad68afc42fed06ede96/1-0000.mp3", duration = 39.8367347, start = 0},
+    {file = "Audio/Transport/full_quest_7842-f49f56e876a4b2b40770/1-0000.mp3", duration = 38.7134694, start = 0},
   },
 }
 P.transport["quest:7843"] = {
-  hash = "407d05",
-  fullHash = "407d05",
-  text = "The Final Message to the Wildhammer. At Revantusk Village, Otho Moji'ko sends you west with a blood-soaked spear bound in gryphon feathers. The Wildhammer dwarves will find it planted beside the well at Aerie Peak's heart. After Another Message to the Wildhammer, Otho Moji'ko gives you a spear soaked in blood and bound with gryphon feathers. Carry it west to Aerie Peak and plant it beside the well at the town's heart. The Wildhammer dwarves will see that the trolls mean business. Furious dwarves and rowdy Alliance folk await you there, and Otho hopes you return alive.",
+  hash = "dd994f",
+  fullHash = "dd994f",
+  text = "The Final Message to the Wildhammer. At Revantusk Village, Otho Moji'ko sends you west with a blood-soaked spear bound in gryphon feathers. The Wildhammer dwarves will find it planted beside the well at Aerie Peak's heart. Otho Moji'ko has one more message for the Wildhammer, and it is a spear. Carry it west to Aerie Peak and plant it beside the well at the town's heart. The Wildhammer dwarves will see that the trolls mean business. Furious dwarves and rowdy Alliance folk await you there, and Otho hopes you return alive.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7843-4b06d3991aa21a9c59f3/1-0000.mp3", duration = 39.0269388, start = 0},
+    {file = "Audio/Transport/full_quest_7843-808c8c4373979a6ab34f/1-0000.mp3", duration = 39.2359184, start = 0},
   },
 }
 P.transport["quest:7844"] = {
@@ -4706,11 +4706,11 @@ P.transport["quest:7846"] = {
   },
 }
 P.transport["quest:7847"] = {
-  hash = "2ce3b4",
-  fullHash = "2ce3b4",
-  text = "Return to Primal Torntusk. Elder Torntusk is free and sends you to Revantusk Village with word for his mate, Primal Torntusk. Elder Torntusk is free of his bindings and asks you to return to Revantusk Village. Tell his mate, Primal Torntusk, that he is coming home.",
+  hash = "654578",
+  fullHash = "654578",
+  text = "Return to Primal Torntusk. Elder Torntusk is free and sends you to Revantusk Village with word for his mate, Primal Torntusk. With his bindings gone, Elder Torntusk turns toward Revantusk Village. Tell his mate, Primal Torntusk, that he is coming home.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7847-7e091ab84a180985b327/1-0000.mp3", duration = 17.0318367, start = 0},
+    {file = "Audio/Transport/full_quest_7847-a9fbb65dd559225e9e95/1-0000.mp3", duration = 18.3902041, start = 0},
   },
 }
 P.transport["quest:7849"] = {
@@ -4722,19 +4722,19 @@ P.transport["quest:7849"] = {
   },
 }
 P.transport["quest:7850"] = {
-  hash = "624d38",
-  fullHash = "624d38",
-  text = "Dark Vessels. In Revantusk Village, Primal Torntusk says the Vilebranch fight with a fury beyond the natural. He blames Vile Priestess Hexx's foul magic and asks you to take the tainted blood vessels from Jintha'alor, so he can cleanse them. Across Jintha'alor, tainted blood vessels bear the power of the faceless blood God. That power strengthens the Vilebranch and drives them mad. Torntusk believes taking the vessels away and cleansing them will loosen the blood God's grip on the trolls.",
+  hash = "1584fe",
+  fullHash = "1584fe",
+  text = "Dark Vessels. In Revantusk Village, Primal Torntusk says the Vilebranch fight with a fury beyond the natural. She blames Vile Priestess Hexx's foul magic and asks you to take the tainted blood vessels from Jintha'alor, so she can cleanse them. Across Jintha'alor, tainted blood vessels bear the power of the faceless blood God. That power strengthens the Vilebranch and drives them mad. Torntusk believes taking the vessels away and cleansing them will loosen the blood God's grip on the trolls.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7850-484e5e76f7b854988bfe/1-0000.mp3", duration = 32.1567347, start = 0},
+    {file = "Audio/Transport/full_quest_7850-52b711c639ad9fb5daf3/1-0000.mp3", duration = 33.4628571, start = 0},
   },
 }
 P.transport["quest:7861"] = {
-  hash = "6998ff",
-  fullHash = "6998ff",
-  text = "Wanted: Vile Priestess Hexx and Her Minions. Primal Torntusk has sent you to Jintha'alor to bring Vile Priestess Hexx and her minions to justice. He offers a grand prize for slaying Hexx and her elite Aman'zasi guard. Primal Torntusk sends you after Vile Priestess Hexx and her minions. They are atop Jintha'alor in the Hinterlands, where Hexx's elite Aman'zasi guards stand with her. Slay them, then report to Torntusk at Revantusk Village.",
+  hash = "1cc3cf",
+  fullHash = "1cc3cf",
+  text = "Wanted: Vile Priestess Hexx and Her Minions. Primal Torntusk has sent you to Jintha'alor to bring Vile Priestess Hexx and her minions to justice. She offers a grand prize for slaying Hexx and her elite Aman'zasi guard. Vile Priestess Hexx and her minions have a price on their heads, set by Primal Torntusk. They are atop Jintha'alor in the Hinterlands, where Hexx's elite Aman'zasi guards stand with her. Slay them, then report to Torntusk at Revantusk Village.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_7861-835e6e475938fd72ea67/1-0000.mp3", duration = 29.3093878, start = 0},
+    {file = "Audio/Transport/full_quest_7861-bf5863e4b37b2177cde0/1-0000.mp3", duration = 35.5526531, start = 0},
   },
 }
 P.transport["quest:7862"] = {
@@ -4754,11 +4754,11 @@ P.transport["quest:793"] = {
   },
 }
 P.transport["quest:79974"] = {
-  hash = "f1c694",
-  fullHash = "f1c694",
-  text = "Wet Job. On a mountainside, Wet Job sends you to recover an emergency reserve stash. Someone prepared it for a hasty escape and hid it near a high cliffside perch. In dangerous country, a reserve can make a quick escape possible. You search the rugged heights for a stash someone left there in case plans went wrong. Its supplies are waiting to be recovered. The directions lead to a high mountain perch, described as carved from the waterfalls of time. There, at the eagle's nest, a weathered messenger bag lies partly buried in the earth. Inside, provisions and parchment have endured beneath the soil, protected by dwarven craft.",
+  hash = "4e4511",
+  fullHash = "4e4511",
+  text = "Wet Job. A buried messenger bag in the Stonetalon Mountains holds someone's emergency stash. Its parchment points to the eagle's nest: the Stonewrought Dam in Loch Modan. In a mound of dirt near Sun Rock Retreat in the Stonetalon Mountains, a weathered messenger bag lies partly buried: a reserve stash someone kept for a hasty escape. Inside, provisions and parchment have endured beneath the soil, protected by dwarven craft. The parchment's directions lead to a mountainside \"carved from the waterfalls of time\": the eagle's nest is the Stonewrought Dam in Loch Modan, where a carved figurine waits. From there, Eagle's Fist leads on to the Arathi Highlands.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_79974-8794cf9b8bb41ad5329e/1-0000.mp3", duration = 41.1689796, start = 0},
+    {file = "Audio/Transport/full_quest_79974-704d1cabbf777eec3a78/1-0000.mp3", duration = 45.3746939, start = 0},
   },
 }
 P.transport["quest:79976"] = {
@@ -4802,11 +4802,11 @@ P.transport["quest:8249"] = {
   },
 }
 P.transport["quest:8273"] = {
-  hash = "b2a8c7",
-  fullHash = "b2a8c7",
-  text = "Oran's Gratitude. You bring Oran Snakewrithe a tablet, and Rin'ji's chain reaches its end. After Rin'ji's Secret, you carry the tablet to Oran Snakewrithe. You place it in his hands.",
+  hash = "e72f70",
+  fullHash = "e72f70",
+  text = "Oran's Gratitude. You bring Oran Snakewrithe a tablet, and Rin'ji's chain reaches its end. After Rin'ji's Secret, you carry the tablet to Oran Snakewrithe. You place it in her hands.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8273-2d74a74f01c435481d40/1-0000.mp3", duration = 13.2179592, start = 0},
+    {file = "Audio/Transport/full_quest_8273-927163a0a1931f442370/1-0000.mp3", duration = 14.4718367, start = 0},
   },
 }
 P.transport["quest:8312"] = {
@@ -4874,19 +4874,19 @@ P.transport["quest:8555"] = {
   },
 }
 P.transport["quest:8576"] = {
-  hash = "de448e",
-  fullHash = "de448e",
-  text = "Translating the Ledger. You bring Azuregos's ledger to Narain Soothfancy, who must decipher its writing. What he finds may bring you closer to opening the Gates of Ahn'Qiraj. Azuregos's ledger is in your hands, and Narain Soothfancy must decipher it. You bring the ledger to him so he can learn what Azuregos wrote.",
+  hash = "5bd361",
+  fullHash = "5bd361",
+  text = "Translating the Ledger. You bring Azuregos's ledger to Narain Soothfancy, who must decipher its writing. What he finds may bring you closer to opening the Gates of Ahn'Qiraj. The ledger is yours to carry, but Narain Soothfancy must make sense of what is in it. You bring the ledger to him so he can learn what Azuregos wrote.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8576-fac744e458b131885db2/1-0000.mp3", duration = 21.3420408, start = 0},
+    {file = "Audio/Transport/full_quest_8576-e7f912ca45d59286a96d/1-0000.mp3", duration = 24.3461224, start = 0},
   },
 }
 P.transport["quest:8577"] = {
-  hash = "b95ebd",
-  fullHash = "b95ebd",
-  text = "Stewvul, Ex-B.F.F.. Narain cannot translate anything without the scrying goggles. Stewvul, Ex-B.F.F., has them, and you need to bring them back. Narain Soothfancy cannot translate anything without the scrying goggles. Stewvul was once Narain's best friend forever, but stole them a while ago. Then Stewvul broke Narain's heart in five places and abandoned Narain here. Narain's crystal ball points to two places where Stewvul might be. One is the Greymane Wall in Silverpine. The other lies beyond a portal. You need to find Stewvul and bring back the goggles.",
+  hash = "8f1262",
+  fullHash = "8f1262",
+  text = "Stewvul, Ex-B.F.F.. Narain cannot translate anything without the scrying goggles. Stewvul, Ex-B.F.F., has them, and you need to bring them back. The scrying goggles are gone, and Narain Soothfancy knows exactly who took them. Stewvul was once Narain's best friend forever, but stole them a while ago. Then Stewvul broke Narain's heart in five places and abandoned Narain here. Narain's crystal ball points to two places where Stewvul might be. One is the Greymane Wall in Silverpine. The other lies beyond a portal. You need to find Stewvul and bring back the goggles.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8577-c6903c8ca0f5921063e1/1-0000.mp3", duration = 36.4146939, start = 0},
+    {file = "Audio/Transport/full_quest_8577-1999cd4fef544d5d446c/1-0000.mp3", duration = 39.2620408, start = 0},
   },
 }
 P.transport["quest:8584"] = {
@@ -4930,11 +4930,11 @@ P.transport["quest:8598"] = {
   },
 }
 P.transport["quest:8599"] = {
-  hash = "da5e06",
-  fullHash = "da5e06",
-  text = "Love Song for Narain. Meridith sends her love to Narain Soothfancy, and you carry her letter to him in Tanaris. She rescued the gnome from a crashed flying machine and asks you to seek his book, Draconic for Dummies. Meridith the Mermaiden seldom has visitors. Her last was the gnome she rescued from a crashed flying machine. The memory takes her gaze far away for a moment. Then she asks if you know Narain Soothfancy. She needs to tell him how she feels, and she is sure it is love. Meridith begs you to carry her message to him and promises to be forever in your debt.",
+  hash = "ed5123",
+  fullHash = "ed5123",
+  text = "Love Song for Narain. Meridith sends her love to Narain Soothfancy, and you carry her letter to him in Tanaris. She rescued the gnome from a crashed flying machine. You can carry it while seeking his book in Draconic for Dummies. Meridith the Mermaiden seldom has visitors. Her last was the gnome she rescued from a crashed flying machine. The memory takes her gaze far away for a moment. Then she asks if you know Narain Soothfancy. She needs to tell him how she feels, and she is sure it is love. Meridith begs you to carry her message to him and promises to be forever in your debt.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8599-1739c963969bdb19b63f/1-0000.mp3", duration = 35.4220408, start = 0},
+    {file = "Audio/Transport/full_quest_8599-f5fb70ca1e514a680b97/1-0000.mp3", duration = 38.3216327, start = 0},
   },
 }
 P.transport["quest:8606"] = {
@@ -4962,11 +4962,11 @@ P.transport["quest:8724"] = {
   },
 }
 P.transport["quest:8728"] = {
-  hash = "13eb62",
-  fullHash = "13eb62",
-  text = "The Good News and The Bad News. Narain Soothfancy has read the ledger and found good news and bad. He is nearly certain he can build the arcanite buoy you specified, but needs arcanite, elementium ore, and fine gems. The chicken, the goggles, and the second Draconic For Dummies book must all be done first. Narain Soothfancy studies the ledger and murmurs under his breath. He is ninety-nine percent sure he can build the arcanite buoy to your specifications. The materials are the bad news. He asks for twenty arcanite bars, ten elementium ore, ten Azerothian diamonds, and ten blue sapphires. Bring them, and he will craft the buoy.",
+  hash = "f96f2d",
+  fullHash = "f96f2d",
+  text = "The Good News and The Bad News. Narain Soothfancy has read the ledger and found good news and bad. He is nearly certain he can build the arcanite buoy you specified, but needs arcanite, elementium ore, and fine gems. The chicken, the goggles, and the second Draconic For Dummies book must all be done first. Murmuring under his breath, Narain Soothfancy studies the ledger. He is ninety-nine percent sure he can build the arcanite buoy to your specifications. The materials are the bad news. He asks for twenty arcanite bars, ten elementium ore, ten Azerothian diamonds, and ten blue sapphires. Bring them, and he will craft the buoy.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8728-26fbf48a594bc67e823a/1-0000.mp3", duration = 41.0383673, start = 0},
+    {file = "Audio/Transport/full_quest_8728-b615f65788dfd0798f96/1-0000.mp3", duration = 43.8073469, start = 0},
   },
 }
 P.transport["quest:8742"] = {
@@ -4978,11 +4978,11 @@ P.transport["quest:8742"] = {
   },
 }
 P.transport["quest:88756"] = {
-  hash = "44d80b",
-  fullHash = "44d80b",
-  text = "Bring Back a Bang. A construction site has lost blasting powder to Dark Iron dwarves camped east on Direforge Hill. Their marked barrels could bring danger to the surrounding lands. Dark Iron dwarves camp east on Direforge Hill. They raided a nearby construction site and carried its vital blasting powder back to their tents. Blasting powder in malicious Dark Iron hands threatens the surrounding lands. The stolen barrels bear red markings that set them apart from common supplies. Recover them before the dwarves put the powder to destructive use.",
+  hash = "a313f1",
+  fullHash = "a313f1",
+  text = "Bring Back a Bang. A construction site has lost blasting powder to Dark Iron dwarves camped east on Direforge Hill. Their marked barrels could bring danger to the surrounding lands. The Dark Iron dwarves on Direforge Hill are known for malice toward their neighbors. They raided a nearby construction site and carried its vital blasting powder back to their tents. Blasting powder in malicious Dark Iron hands threatens the surrounding lands. The stolen barrels bear red markings that set them apart from common supplies. Recover them before the dwarves put the powder to destructive use.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_88756-8c776ef6fffc4d5e012b/1-0000.mp3", duration = 35.2130612, start = 0},
+    {file = "Audio/Transport/full_quest_88756-0b5d83537dcd6513ea61/1-0000.mp3", duration = 37.355102, start = 0},
   },
 }
 P.transport["quest:8921"] = {
@@ -4994,19 +4994,19 @@ P.transport["quest:8921"] = {
   },
 }
 P.transport["quest:8922"] = {
-  hash = "275427",
-  fullHash = "275427",
-  text = "A Supernatural Device. Deliana needs a way to speak with Anthion Harmon's ghost. You carry the collected blood to an engineer in Gadgetzan as payment for a device that speaks with the dead. Deliana seeks a way to reach Anthion Harmon, or rather his ghost. She has Mux Manascrambler in mind, an engineer who claims to have a machine for speaking with the dead. The blood you collected was meant for him all along. Carry it to Mux in Gadgetzan, in Tanaris, and give it to him for his services.",
+  hash = "e30c6a",
+  fullHash = "e30c6a",
+  text = "A Supernatural Device. Deliana needs a way to speak with Anthion Harmon's ghost. You carry the collected blood to an engineer in Gadgetzan as payment for a device that speaks with the dead. Death has put Anthion Harmon beyond ordinary reach, and Deliana seeks another road to him. She has Mux Manascrambler in mind, an engineer who claims to have a machine for speaking with the dead. The blood you collected was meant for him all along. Carry it to Mux in Gadgetzan, in Tanaris, and give it to him for his services.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8922-726670d3a6a21f1fb917/1-0000.mp3", duration = 36.2318367, start = 0},
+    {file = "Audio/Transport/full_quest_8922-91fa6b835f4400bf1d68/1-0000.mp3", duration = 35.3436735, start = 0},
   },
 }
 P.transport["quest:8923"] = {
-  hash = "944846",
-  fullHash = "944846",
-  text = "A Supernatural Device. In Gadgetzan, Mokvar sends you with venom for an engineer studying the dead. Mux Manascrambler is building a device to speak with them, and Mokvar hopes it can reach Anthion. Mokvar says you have shown courage by staying on, and more armor awaits those still willing to help. The venom you gathered is for Mux Manascrambler, an engineer who studies the supernatural and knows Mokvar. Mux is building a device to speak with the dead. Mokvar hopes it can reach Anthion and reveal more about his own situation. Carry the sealed container to Mux in Gadgetzan, in Tanaris.",
+  hash = "43b0ac",
+  fullHash = "43b0ac",
+  text = "A Supernatural Device. Mokvar sends you to Gadgetzan with venom for an engineer studying the dead. Mux Manascrambler is building a device to speak with them, and Mokvar hopes it can reach Anthion. Mokvar says you have shown courage by staying on, and more armor awaits those still willing to help. The venom you gathered is for Mux Manascrambler, an engineer who studies the supernatural and knows Mokvar. Mux is building a device to speak with the dead. Mokvar hopes it can reach Anthion and reveal more about his own situation. Carry the sealed container to Mux in Gadgetzan, in Tanaris.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8923-17736b41809661168326/1-0000.mp3", duration = 43.9902041, start = 0},
+    {file = "Audio/Transport/full_quest_8923-2475fd36fa5e8461e945/1-0000.mp3", duration = 40.8293878, start = 0},
   },
 }
 P.transport["quest:8924"] = {
@@ -5018,19 +5018,19 @@ P.transport["quest:8924"] = {
   },
 }
 P.transport["quest:8925"] = {
-  hash = "52720f",
-  fullHash = "52720f",
-  text = "A Portable Power Source. Mux Manascrambler needs steady power for his ectoplasm. Rumour points to Magma Lord Bokk in the Burning Steppes, whose heart is a Magma Core, and Mux asks you to bring it to Gadgetzan. Mux Manascrambler needs power he can carry to keep the ectoplasm active. Rumour says Magma Lord Bokk, a mighty elemental, has a Magma Core for a heart. Its heat never ends. Bokk is said to dwell in the Burning Steppes, south of Blackrock Mountain and west of the Pillar of Ash. Mux wants you to bring the core to Gadgetzan to run his extra-dimensional ghost revealer.",
+  hash = "b6f070",
+  fullHash = "b6f070",
+  text = "A Portable Power Source. Mux Manascrambler needs steady power for his ectoplasm. Rumour points to Magma Lord Bokk in the Burning Steppes, whose heart is a Magma Core, and Mux asks you to bring it to Gadgetzan. Mux Manascrambler has his ectoplasm, but it will not stay active without power he can carry. Rumour says Magma Lord Bokk, a mighty elemental, has a Magma Core for a heart. Its heat never ends. Bokk is said to dwell in the Burning Steppes, south of Blackrock Mountain and west of the Pillar of Ash. Mux wants you to bring the core to Gadgetzan to run his extra-dimensional ghost revealer.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8925-d6d8dd6f71c8777a5bb1/1-0000.mp3", duration = 36.4146939, start = 0},
+    {file = "Audio/Transport/full_quest_8925-bf2bc2f77130e27d3df0/1-0000.mp3", duration = 38.8963265, start = 0},
   },
 }
 P.transport["quest:8928"] = {
-  hash = "a6341b",
-  fullHash = "a6341b",
-  text = "A Shifty Merchant. In Gadgetzan, Mux Manascrambler has a core for his device but still needs a rod to carry its force without melting. He remembers an imp in Winterspring who offered an elemental rod, and regrets not buying it. You find the imp in a cave at Darkwhisper Gorge’s entrance and buy the Fel Elemental Rod. Mux Manascrambler has the core for his device, but still needs a rod that can carry its force without melting. After A Portable Power Source, he recalls an elemental rod an imp was selling in Winterspring. Mux regrets not buying it then.\n\nThe imp is in a cave at the entrance to Darkwhisper Gorge in southern Winterspring. You buy the Fel Elemental Rod and bring it to Mux in Gadgetzan. He says the imp quoted him forty gold and insists you pay no more.",
+  hash = "e2d5ba",
+  fullHash = "e2d5ba",
+  text = "A Shifty Merchant. In Gadgetzan, Mux Manascrambler has a core for his device but still needs a rod to carry its force without melting. He remembers an imp in Winterspring who offered an elemental rod, and regrets not buying it. You find the imp in a cave at Darkwhisper Gorge’s entrance and buy the Fel Elemental Rod. Mux Manascrambler’s device is close to done, but one part is still missing. After A Portable Power Source, he recalls an elemental rod an imp was selling in Winterspring. Mux regrets not buying it then.\n\nThe imp is in a cave at the entrance to Darkwhisper Gorge in southern Winterspring. You buy the Fel Elemental Rod and bring it to Mux in Gadgetzan. He says the imp quoted him forty gold and insists you pay no more.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8928-f2ce9b732ec6d88816c0/1-0000.mp3", duration = 48.5877551, start = 0},
+    {file = "Audio/Transport/full_quest_8928-927ffdbdce62e104e95c/1-0000.mp3", duration = 48.9534694, start = 0},
   },
 }
 P.transport["quest:92432"] = {

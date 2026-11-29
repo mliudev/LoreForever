@@ -186,11 +186,11 @@ P.transport["item:ambercorn"] = {
   },
 }
 P.transport["item:amethyst-phial"] = {
-  hash = "4b7ec1",
-  fullHash = "4b7ec1",
-  text = "Amethyst Phial. In Dolanaar, Corithras Moonrage entrusts travelers with the Amethyst Phial. They take it to the Oracle Glade and gather water from the moonwell beneath the Oracle Tree. Corithras Moonrage gives travelers on Teldrassil the Amethyst Phial. It is the final vessel in the Crown of the Earth pilgrimage. They carry it to the Oracle Glade in the far northwest of the boughs.\n\nBeneath the Oracle Tree’s ancient canopy lies the island’s first and most potent moonwell. Travelers dip the phial into its radiant waters to gather the essence of Elune’s grace. Druids and priestesses study and tend the World Tree’s unpredictable growth with that water.",
+  hash = "824de7",
+  fullHash = "824de7",
+  text = "Amethyst Phial. In Dolanaar, Corithras Moonrage entrusts travelers with the Amethyst Phial. They take it to the Oracle Glade and gather water from the moonwell beneath the Oracle Tree. Teldrassil's troubled growth is why travelers go out with the phial. It is the final vessel in the Crown of the Earth pilgrimage. They carry it to the Oracle Glade in the far northwest of the boughs.\n\nBeneath the Oracle Tree’s ancient canopy lies the island’s first and most potent moonwell. Travelers dip the phial into its radiant waters to gather the essence of Elune’s grace. Druids and priestesses study and tend the World Tree’s unpredictable growth with that water.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_amethyst-phial-cab4adc8d5c325b8f351/1-0000.mp3", duration = 53.4726531, start = 0},
+    {file = "Audio/Transport/full_item_amethyst-phial-ed983a40158ac0fe66fd/1-0000.mp3", duration = 50.7297959, start = 0},
   },
 }
 P.transport["item:an-undelivered-letter"] = {
@@ -258,11 +258,11 @@ P.transport["item:arnak-s-hoof"] = {
   },
 }
 P.transport["item:astor-s-letter-of-introduction"] = {
-  hash = "785090",
-  fullHash = "785090",
-  text = "Astor's Letter of Introduction. Astor Hadren carries a letter between Silverpine Forest and the Undercity. Deathstalkers use it to investigate Andron Gant, a shopkeeper Lord Varimathras suspects of leaking Forsaken intelligence. Astor Hadren carries messages between Silverpine Forest and the Undercity. His letter gives its bearer credentials with illicit contacts in the city. Mennet Carkad, a Deathstalker handler, needs to investigate suspicious leaks there. Astor's travels make him a target. An operative can kill him and take his papers, then assume his identity and intercept the covert messages meant for him.",
+  hash = "f5ec68",
+  fullHash = "f5ec68",
+  text = "Astor's Letter of Introduction. Astor Hadren carries a letter between Silverpine Forest and the Undercity. Deathstalkers use it to investigate Andron Gant, a shopkeeper Lord Varimathras suspects of leaking Forsaken intelligence. Astor is an emissary trusted with private correspondence. His letter gives its bearer credentials with illicit contacts in the city. Mennet Carkad, a Deathstalker handler, needs to investigate suspicious leaks there. Astor's travels make him a target. An operative can kill him and take his papers, then assume his identity and intercept the covert messages meant for him.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_astor-s-letter-of-introduction-9e1d4c866c04c8d0b4ff/1-0000.mp3", duration = 47.0204082, start = 0},
+    {file = "Audio/Transport/full_item_astor-s-letter-of-introduction-cbde49bb974e4a064716/1-0000.mp3", duration = 40.6204082, start = 0},
   },
 }
 P.transport["item:ataeric-s-staff"] = {
@@ -282,11 +282,11 @@ P.transport["item:athrikus-narassin-s-head"] = {
   },
 }
 P.transport["item:bag-of-empty-ooze-containers"] = {
-  hash = "898c9a",
-  fullHash = "898c9a",
-  text = "Bag of Empty Ooze Containers. In Ironforge, Laris Geardawdle supplies empty jars for his study of Azeroth’s oozes. He means them to hold clean slime gathered in the wild. Laris Geardawdle studies the strange biology of Azeroth’s oozes. He found that they quickly take on the corruption around them, including Felwood’s tainted residues. So he commissioned sturdy jars that can hold acidic specimens without harming them. The bag carries enough jars to gather clean slime in wild regions, especially Un’Goro Crater, where ancient glutinous oozes live free of demonic taint.",
+  hash = "2e7deb",
+  fullHash = "2e7deb",
+  text = "Bag of Empty Ooze Containers. In Ironforge, Laris Geardawdle supplies empty jars for his study of Azeroth’s oozes. He means them to hold clean slime gathered in the wild. Oozes are not all alike, and Laris Geardawdle studies why. He found that they quickly take on the corruption around them, including Felwood’s tainted residues. So he commissioned sturdy jars that can hold acidic specimens without harming them. The bag carries enough jars to gather clean slime in wild regions, especially Un’Goro Crater, where ancient glutinous oozes live free of demonic taint.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_bag-of-empty-ooze-containers-d3caac7f4b82fc7e8d35/1-0000.mp3", duration = 34.324898, start = 0},
+    {file = "Audio/Transport/full_item_bag-of-empty-ooze-containers-c5df599440257341cc96/1-0000.mp3", duration = 36.9110204, start = 0},
   },
 }
 P.transport["item:balnir-snapdragons"] = {
@@ -298,11 +298,11 @@ P.transport["item:balnir-snapdragons"] = {
   },
 }
 P.transport["item:baron-longshore-s-head"] = {
-  hash = "5c9f2b",
-  fullHash = "5c9f2b",
-  text = "Baron Longshore's Head. Along the Merchant Coast, Baron Longshore's Head proves the pirate captain is dead. Gazlowe offers a bounty for identifiable remains to protect Ratchet's commercial shipping. From camps along the Merchant Coast south of Ratchet, Baron Longshore led Southsea Freebooter raids. His flagship, the Heedless, threatened goblin trade lanes between Kalimdor and the Eastern Kingdoms. So Gazlowe, Ratchet's Chief Engineer, offered a bounty for proof of Longshore's death. The port authority pays a monetary reward when the pirate's head is delivered.",
+  hash = "f5de95",
+  fullHash = "f5de95",
+  text = "Baron Longshore's Head. Along the Merchant Coast, Baron Longshore's Head proves the pirate captain is dead. Gazlowe offers a bounty for identifiable remains to protect Ratchet's commercial shipping. Baron Longshore led the Southsea Freebooters, raiding from camps south of Ratchet. His flagship, the Heedless, threatened goblin trade lanes between Kalimdor and the Eastern Kingdoms. So Gazlowe, Ratchet's Chief Engineer, offered a bounty for proof of Longshore's death. The port authority pays a monetary reward when the pirate's head is delivered.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_baron-longshore-s-head-49a4c93fe2d7572f9969/1-0000.mp3", duration = 40.7771429, start = 0},
+    {file = "Audio/Transport/full_item_baron-longshore-s-head-f385d31c67094c3849b7/1-0000.mp3", duration = 37.6163265, start = 0},
   },
 }
 P.transport["item:barrel-of-barleybrew-scalder"] = {
@@ -450,11 +450,11 @@ P.transport["item:black-claw-stout"] = {
   },
 }
 P.transport["item:black-feather-quill"] = {
-  hash = "7bce05",
-  fullHash = "7bce05",
-  text = "Black Feather Quill. In Ban'ethil Barrow Den, the Black Feather Quill is needed to wake the Druids of the Talon. The Black Feather Quill is one of four sacred focuses that wake the Druids of the Talon from hibernation. The others are the Raven Claw Talisman, the Sapphire of Sky, and the Rune of Nesting. Together, the focuses call slumbering druids back from the Emerald Dream. Without them, a druid may remain trapped in the Dream, unable to return to their waking body. Corrupted Gnarlpine furbolgs overran Ban'ethil Barrow Den and threatened the chests that held the relics. Athridas Bearmantle in Dolanaar ordered their swift recovery. The captive druids had to be freed before they were lost to the Dream.",
+  hash = "e181c9",
+  fullHash = "e181c9",
+  text = "Black Feather Quill. In Ban'ethil Barrow Den, the Black Feather Quill is needed to wake the Druids of the Talon. Four sacred focuses wake the Druids of the Talon from hibernation, and the quill is one. The others are the Raven Claw Talisman, the Sapphire of Sky, and the Rune of Nesting. Together, the focuses call slumbering druids back from the Emerald Dream. Without them, a druid may remain trapped in the Dream, unable to return to their waking body. Corrupted Gnarlpine furbolgs overran Ban'ethil Barrow Den and threatened the chests that held the relics. Athridas Bearmantle in Dolanaar ordered their swift recovery. The captive druids had to be freed before they were lost to the Dream.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_black-feather-quill-cbc873cb86b87d61e1e7/1-0000.mp3", duration = 54.0212245, start = 0},
+    {file = "Audio/Transport/full_item_black-feather-quill-930d2aeb4f72ee52d28d/1-0000.mp3", duration = 52.715102, start = 0},
   },
 }
 P.transport["item:blackened-skull"] = {
@@ -578,11 +578,11 @@ P.transport["item:bristleback-belt"] = {
   },
 }
 P.transport["item:bristleback-quilboar-tusk"] = {
-  hash = "2d500f",
-  fullHash = "2d500f",
-  text = "Bristleback Quilboar Tusk. Across the northern and central Barrens, Bristleback Quilboar Tusk are taken from slain quilboar. Mankrik gathers them as proof of slaughter and tokens of vengeance. Bristleback quilboar defend their territory across the Barrens from Horde expansion. Their jagged ivory tusks are weapons in close combat. Mankrik, a veteran orc warrior stationed at the Crossroads, lost his wife in a vicious quilboar ambush. He gathers dozens of tusks in retribution, counting the suffering he means to return to the Bristlebacks.",
+  hash = "27f9b9",
+  fullHash = "27f9b9",
+  text = "Bristleback Quilboar Tusk. Across the northern and central Barrens, Bristleback Quilboar Tusks are taken from slain quilboar. Mankrik gathers them as proof of slaughter and tokens of vengeance. Bristleback quilboar defend their territory across the Barrens from Horde expansion. Their jagged ivory tusks are weapons in close combat. Mankrik, a veteran orc warrior stationed at the Crossroads, lost his wife in a vicious quilboar ambush. He gathers dozens of tusks in retribution, counting the suffering he means to return to the Bristlebacks.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_bristleback-quilboar-tusk-9021b10d842700611bca/1-0000.mp3", duration = 32.6269388, start = 0},
+    {file = "Audio/Transport/full_item_bristleback-quilboar-tusk-0a5cadef471558f31e80/1-0000.mp3", duration = 35.7093878, start = 0},
   },
 }
 P.transport["item:brock-s-list"] = {
@@ -618,11 +618,11 @@ P.transport["item:broken-tools"] = {
   },
 }
 P.transport["item:bundle-of-crocolisk-skins"] = {
-  hash = "d335f1",
-  fullHash = "d335f1",
-  text = "Bundle of Crocolisk Skins. Hunters in the Wetlands send crocolisk skins west to Menethil Harbor. There, leatherworkers put the hides to use. In the Wetlands, hunters gather and cure tough, water-resistant crocolisk skins for Menethil Harbor. James Halloran is among the artisans who receive them. Einar has gathered this bundle, but asks a traveler to carry it into town. He hopes to avoid going home to face the temper of his frustrated wife, Sida.",
+  hash = "49a80b",
+  fullHash = "49a80b",
+  text = "Bundle of Crocolisk Skins. Hunters in the Wetlands send crocolisk skins west to Menethil Harbor. There, leatherworkers put the hides to use. Tough and water-resistant, crocolisk hides are gathered and cured by the marsh hunters. James Halloran is among the artisans who receive them. Einar has gathered this bundle, but asks a traveler to carry it into town. He hopes to avoid going home to face the temper of his frustrated wife, Sida.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_bundle-of-crocolisk-skins-4c80ca87588111bde699/1-0000.mp3", duration = 28.395102, start = 0},
+    {file = "Audio/Transport/full_item_bundle-of-crocolisk-skins-ddd613fe92e1c6a342bf/1-0000.mp3", duration = 29.4661224, start = 0},
   },
 }
 P.transport["item:bundle-of-hides"] = {
@@ -738,11 +738,11 @@ P.transport["item:cask-of-shimmer-stout"] = {
   },
 }
 P.transport["item:cats-eye-emerald"] = {
-  hash = "cf3854",
-  fullHash = "cf3854",
-  text = "Cats Eye Emerald. At Boulder Lode Mine, the Cats Eye Emerald is under guard while Wharfmaster Dizzywig seeks a buyer. The fist-sized gem has drawn his eye from Ratchet's docks. Venture Company laborers found a massive emerald at Boulder Lode Mine, northeast of the Sludge Fen. News spread quickly across the savanna. In goblin country, rare gemstones do not stay secret for long. Trade gossip carried word from Ratchet's docks to Booty Bay, where Wharfmaster Dizzywig heard of the prize. He began plotting to send it to the open market in Undermine. Venture Company management keeps the emerald inside the mine under heavy guard. Overseers, Enforcers, and chief operators such as Boss Copperplug defend it from rival cartels and fortune-hunters. Dizzywig has promised a fifty-percent cut to those who help him secure the gem.",
+  hash = "bd45e9",
+  fullHash = "bd45e9",
+  text = "Cats Eye Emerald. At Boulder Lode Mine, the Cats Eye Emerald is under guard while Wharfmaster Dizzywig seeks a buyer. The fist-sized gem has drawn his eye from Ratchet's docks. Venture Company laborers found a massive emerald at Boulder Lode Mine, northeast of the Sludge Fen. News spread quickly across the savanna. In goblin country, rare gemstones do not stay secret for long. Trade gossip carried word from Ratchet's docks to Booty Bay, and Wharfmaster Dizzywig heard of the prize. He began plotting to send it to the open market in Undermine. Venture Company management keeps the emerald inside the mine under heavy guard. Overseers, Enforcers, and chief operators such as Boss Copperplug defend it from rival cartels and fortune-hunters. Dizzywig has promised a fifty-percent cut to those who help him secure the gem.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_cats-eye-emerald-8f1cc3fc685611d66de8/1-0000.mp3", duration = 52.2710204, start = 0},
+    {file = "Audio/Transport/full_item_cats-eye-emerald-27ecc249beaf44100fdc/1-0000.mp3", duration = 55.1706122, start = 0},
   },
 }
 P.transport["item:cenarion-lunardust"] = {
@@ -1018,19 +1018,19 @@ P.transport["item:crude-flint"] = {
   },
 }
 P.transport["item:crystal-kelp-frond"] = {
-  hash = "89a0a0",
-  fullHash = "89a0a0",
-  text = "Crystal Kelp Frond. Murlocs carry Crystal Kelp Fronds from the ocean to Crystal Lake in Elwynn Forest. William Pestle in Goldshire seeks them for an invisibility liquor. Crystal Kelp Fronds come from saltwater oceans, which makes them unusual in Elwynn Forest’s fresh water. Along Crystal Lake’s shores, murloc tribes gather and keep the fronds for reasons of their own. Alchemists value the fronds for their strange power to distort sight. William Pestle in Goldshire uses them as the chief ingredient in an invisibility liquor meant to help sweethearts slip past watchful family eyes.",
+  hash = "a4f360",
+  fullHash = "a4f360",
+  text = "Crystal Kelp Frond. Murlocs carry Crystal Kelp Fronds from the ocean to Crystal Lake in Elwynn Forest. William Pestle in Goldshire seeks them for an invisibility liquor. Crystal kelp grows in saltwater oceans, so fronds beside a freshwater lake are an oddity. Along Crystal Lake’s shores, murloc tribes gather and keep the fronds for reasons of their own. Alchemists value the fronds for their strange power to distort sight. William Pestle in Goldshire uses them as the chief ingredient in an invisibility liquor meant to help sweethearts slip past watchful family eyes.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_crystal-kelp-frond-f372ac1727f847e4245e/1-0000.mp3", duration = 37.4857143, start = 0},
+    {file = "Audio/Transport/full_item_crystal-kelp-frond-eebbc88bbf37d917c9ac/1-0000.mp3", duration = 38.0604082, start = 0},
   },
 }
 P.transport["item:crystal-phial"] = {
-  hash = "08a5be",
-  fullHash = "08a5be",
-  text = "Crystal Phial. In Shadowglen, Tenaron Stormgrip gives young night elves a Crystal Phial to carry to a nearby moonwell. There they draw sacred water for rites honoring and nourishing Teldrassil. Atop Aldrassil, Tenaron Stormgrip gives young night elves a Crystal Phial. He sends them to the moonwell just north of the bough to gather its glowing waters. The delicate vessel holds water touched by the sacred legacy of the Well of Eternity.\n\nWhen they return with a Filled Crystal Phial, the Crown of the Earth pilgrimage begins. The young kaldorei learn about the balance of magic, history, and nature in their new island home.",
+  hash = "45aa64",
+  fullHash = "45aa64",
+  text = "Crystal Phial. In Shadowglen, Tenaron Stormgrip gives young night elves a Crystal Phial to carry to a nearby moonwell. There they draw sacred water for rites honoring and nourishing Teldrassil. Tenaron Stormgrip sets the young kaldorei their first trial atop Aldrassil. He sends them to the moonwell just north of the bough to gather its glowing waters. The delicate vessel holds water touched by the sacred legacy of the Well of Eternity.\n\nWhen they return with a Filled Crystal Phial, the Crown of the Earth pilgrimage begins. The young kaldorei learn about the balance of magic, history, and nature in their new island home.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_crystal-phial-dce19276c2ee873ca935/1-0000.mp3", duration = 48.9795918, start = 0},
+    {file = "Audio/Transport/full_item_crystal-phial-0a92abe4817bd296f014/1-0000.mp3", duration = 49.0318367, start = 0},
   },
 }
 P.transport["item:crystalized-scales"] = {
@@ -1154,11 +1154,11 @@ P.transport["item:deadmire-s-tooth"] = {
   },
 }
 P.transport["item:death-cap"] = {
-  hash = "45cafa",
-  fullHash = "45cafa",
-  text = "Death Cap. In Darkshore, Death Cap grows in a cave behind Cliffspring Falls. Night elf herbalists seek the scarce fungus, though the Grove of the Ancients warns against going near the falls. Death Cap grows in a damp cave behind Cliffspring Falls, along Darkshore’s northeastern mountain ridges. Scaber stalks cover the cavern floor, but Death Cap is scarce. Night elf herbalists such as Barithras Moonshade value it for experimental brewing. To find even one, you must enter a cave the Grove of the Ancients warns against, where corruption is taking root.",
+  hash = "ea538e",
+  fullHash = "ea538e",
+  text = "Death Cap. In Darkshore, Death Cap grows in a cave behind Cliffspring Falls. Night elf herbalists seek the scarce fungus, though the Grove of the Ancients warns against going near the falls. The damp cave behind Cliffspring Falls lies hidden among Darkshore’s northeastern mountain ridges. Scaber stalks cover the cavern floor, but Death Cap is scarce. Night elf herbalists such as Barithras Moonshade value it for experimental brewing. To find even one, you must enter a cave the Grove of the Ancients warns against, where corruption is taking root.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_death-cap-d8939751189275ca1262/1-0000.mp3", duration = 30.9812245, start = 0},
+    {file = "Audio/Transport/full_item_death-cap-242131b5636eacdf4f2b/1-0000.mp3", duration = 36.3885714, start = 0},
   },
 }
 P.transport["item:deathstalker-report"] = {
@@ -1530,11 +1530,11 @@ P.transport["item:encrypted-memorandum"] = {
   },
 }
 P.transport["item:encrypted-parchment"] = {
-  hash = "efeb6c",
-  fullHash = "efeb6c",
-  text = "Encrypted Parchment. In the Valley of Trials, Encrypted Parchment calls promising young orc rogues to the Den. Gornek gives it to recruits after their first trials, and its cipher points to Rwag, the hidden trainer. In the Valley of Trials, young orcs prove their strength beneath the open sun. Those gifted in stealth, deception, and bladecraft draw a different notice. After facing the local wildlife, promising orc rogues receive Encrypted Parchment from Gornek. Its coded words call to those who can read a message meant to stay hidden. The cipher guides a novice through the Den, past the other clan trainers, to Rwag. There, the recruit learns that the Shattered Hand arranged the summons. The order works within the Horde's covert network. Answering its call begins a rogue's training in espionage and shadowcraft.",
+  hash = "97efcb",
+  fullHash = "97efcb",
+  text = "Encrypted Parchment. In the Valley of Trials, Encrypted Parchment calls promising young orc rogues to the Den. Gornek gives it to recruits after their first trials, and its cipher points to Rwag, the hidden trainer. Most young orcs in the valley prove their strength beneath the open sun. Those gifted in stealth, deception, and bladecraft draw a different notice. After facing the local wildlife, promising orc rogues receive Encrypted Parchment from Gornek. Its coded words call to those who can read a message meant to stay hidden. The cipher guides a novice through the Den, past the other clan trainers, to Rwag. There, the recruit learns that the Shattered Hand arranged the summons. The order works within the Horde's covert network. Answering its call begins a rogue's training in espionage and shadowcraft.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_encrypted-parchment-4eca81c9ccf08b2d8259/1-0000.mp3", duration = 51.5134694, start = 0},
+    {file = "Audio/Transport/full_item_encrypted-parchment-fa9890c9cbb8b1cfd5b6/1-0000.mp3", duration = 53.0285714, start = 0},
   },
 }
 P.transport["item:encrypted-rune"] = {
@@ -1658,11 +1658,11 @@ P.transport["item:fang-of-vagash"] = {
   },
 }
 P.transport["item:fangore-s-paw"] = {
-  hash = "61d38a",
-  fullHash = "61d38a",
-  text = "Fangore's Paw. In the Redridge Mountains, Fangore leads the Shadowhide gnolls against Lakeshire. His severed paw proves his death to Magistrate Solomon and may ease the danger closing around the town. Lieutenant Fangore leads the Shadowhide gnolls across the Redridge Mountains. He serves the renegade mage Morganth and directs attacks on trade roads, outlying farms, and the defenses around Lake Everstill. The gnolls leave no uniforms, seals, or banners behind to identify their dead. So Magistrate Solomon demands Fangore's paw as proof that the lieutenant has been executed, giving Lakeshire some relief amid the dangers around town.",
+  hash = "78b71b",
+  fullHash = "78b71b",
+  text = "Fangore's Paw. In the Redridge Mountains, Fangore leads the Shadowhide gnolls against Lakeshire. His severed paw proves his death to Magistrate Solomon and may ease the danger closing around the town. Few Shadowhide gnolls are as notorious as Lieutenant Fangore. He serves the renegade mage Morganth and directs attacks on trade roads, outlying farms, and the defenses around Lake Everstill. The gnolls leave no uniforms, seals, or banners behind to identify their dead. So Magistrate Solomon demands Fangore's paw as proof that the lieutenant has been executed, giving Lakeshire some relief amid the dangers around town.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_fangore-s-paw-1e81434c8d9e396d2f81/1-0000.mp3", duration = 41.4563265, start = 0},
+    {file = "Audio/Transport/full_item_fangore-s-paw-cccb21f9a91e7290c952/1-0000.mp3", duration = 43.1542857, start = 0},
   },
 }
 P.transport["item:farren-s-report"] = {
@@ -1674,11 +1674,11 @@ P.transport["item:farren-s-report"] = {
   },
 }
 P.transport["item:fathom-core"] = {
-  hash = "7450db",
-  fullHash = "7450db",
-  text = "Fathom Core. Beneath the Moonshrine Ruins, the Fathom Core records the elements at work in Blackfathom Deeps. The Earthen Ring seeks it to learn how the Twilight's Hammer turns those forces to its own ends. Inside an ancient fathom stone beneath the Moonshrine Ruins, the Fathom Core records the elements. Its account follows their shifts, disruptions, and surges over time. Je'neu Sancrea is an Earthen Ring shaman at Zoram'gar Outpost. He seeks the core to learn how the Twilight's Hammer cultists turn the region's elements to their own ends.",
+  hash = "abe49a",
+  fullHash = "abe49a",
+  text = "Fathom Core. Beneath the Moonshrine Ruins, the Fathom Core records the elements at work in Blackfathom Deeps. The Earthen Ring seeks it to learn how the Twilight's Hammer turns those forces to its own ends. Inside an ancient fathom stone, the core holds a chronicle of the elements. Its account follows their shifts, disruptions, and surges over time. Je'neu Sancrea is an Earthen Ring shaman at Zoram'gar Outpost. He seeks the core to learn how the Twilight's Hammer cultists turn the region's elements to their own ends.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_fathom-core-250e2c7fafddc232493e/1-0000.mp3", duration = 39.9673469, start = 0},
+    {file = "Audio/Transport/full_item_fathom-core-3a53642fabb0c917f6f8/1-0000.mp3", duration = 40.4636735, start = 0},
   },
 }
 P.transport["item:feather-charm"] = {
@@ -1690,11 +1690,11 @@ P.transport["item:feather-charm"] = {
   },
 }
 P.transport["item:fel-cone"] = {
-  hash = "638fab",
-  fullHash = "638fab",
-  text = "Fel Cone. In Teldrassil, Fel Cones carry corruption beneath the tree's boughs. Night elf defenders use the pods against nearby tricksters. Beneath Teldrassil's boughs, Fel Cones mark corruption in the young tree. The gnarled pine cones have fallen and billow foul green smoke. They lie scattered just east of Dolanaar. Tainted magic has warped the surrounding plants, and the pods are dangerous to touch or eat without care.",
+  hash = "30b1cb",
+  fullHash = "30b1cb",
+  text = "Fel Cone. In Teldrassil, Fel Cones carry corruption beneath the tree's boughs. Night elf defenders use the pods against nearby tricksters. The corruption in the young tree shows plainest in its Fel Cones. The gnarled pine cones have fallen and billow foul green smoke. They lie scattered just east of Dolanaar. Tainted magic has warped the surrounding plants, and the pods are dangerous to touch or eat without care.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_fel-cone-7b48884512eefba30bac/1-0000.mp3", duration = 29.3616327, start = 0},
+    {file = "Audio/Transport/full_item_fel-cone-2a1dc774811da2af7d64/1-0000.mp3", duration = 30.1191837, start = 0},
   },
 }
 P.transport["item:fel-moss"] = {
@@ -1834,11 +1834,11 @@ P.transport["item:filled-jade-phial"] = {
   },
 }
 P.transport["item:filled-pure-sample-jar"] = {
-  hash = "cc0afd",
-  fullHash = "cc0afd",
-  text = "Filled Pure Sample Jar. In Ironforge, Laris Geardawdle studies how corruption changes living matter. A Filled Pure Sample Jar holds primordial ooze from the remote wilds, giving him a clean specimen for comparison. Laris Geardawdle studies oozes across Azeroth and how corruption changes living matter. He found that these shapeless creatures absorb the magic and conditions of their homes, then reflect them. After cataloging tainted slimes in Felwood, he sought a clean sample for comparison. A Filled Pure Sample Jar holds primordial ooze gathered from the wilds of Un'Goro Crater, away from corrupted strains. Oozes change readily, so Laris cannot find pure samples near civilization, demonic blights, or necromantic fallout. The glutinous oozes of Un'Goro Crater's untamed basin remain relatively isolated from outside corruption. That makes them a useful standard for scholars in Ironforge.",
+  hash = "01ada7",
+  fullHash = "01ada7",
+  text = "Filled Pure Sample Jar. In Ironforge, Laris Geardawdle studies how corruption changes living matter. A Filled Pure Sample Jar holds primordial ooze from the remote wilds, giving him a clean specimen for comparison. Laris Geardawdle has turned his attention to the oozes that crawl across Azeroth. He found that these shapeless creatures absorb the magic and conditions of their homes, then reflect them. After cataloging tainted slimes in Felwood, he sought a clean sample for comparison. A Filled Pure Sample Jar holds primordial ooze gathered from the wilds of Un'Goro Crater, away from corrupted strains. Oozes change readily, so Laris cannot find pure samples near civilization, demonic blights, or necromantic fallout. The glutinous oozes of Un'Goro Crater's untamed basin remain relatively isolated from outside corruption. That makes them a useful standard for scholars in Ironforge.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_filled-pure-sample-jar-6c773226a0cf41218c62/1-0000.mp3", duration = 69.1983673, start = 0},
+    {file = "Audio/Transport/full_item_filled-pure-sample-jar-e1c96016b834747dbaf5/1-0000.mp3", duration = 65.0710204, start = 0},
   },
 }
 P.transport["item:filled-red-waterskin"] = {
@@ -1882,11 +1882,11 @@ P.transport["item:final-clue-to-sanders-treasure"] = {
   },
 }
 P.transport["item:fine-crab-chunks"] = {
-  hash = "ffe552",
-  fullHash = "ffe552",
-  text = "Fine Crab Chunks. Along Darkshore's coast, Reef Crawlers and Encrusted Tide Crawlers yield Fine Crab Chunks. Gubber Blump seeks them for his cooking. Reef Crawlers and Encrusted Tide Crawlers roam Darkshore's shores. By the water, travelers may find them pests or dangers, while cooks prize their meat. The chunks can be boiled, broiled, fried, or stirred into stews.",
+  hash = "b080dd",
+  fullHash = "b080dd",
+  text = "Fine Crab Chunks. Along Darkshore's coast, Reef Crawlers and Encrusted Tide Crawlers yield Fine Crab Chunks. Gubber Blump seeks them for his cooking. Both kinds of crab scuttle over the rocky beaches and tidal shallows of Darkshore. By the water, travelers may find them pests or dangers, while cooks prize their meat. The chunks can be boiled, broiled, fried, or stirred into stews.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_fine-crab-chunks-9336156a9c0dd46869b5/1-0000.mp3", duration = 22.4391837, start = 0},
+    {file = "Audio/Transport/full_item_fine-crab-chunks-18253f85290f4507f03e/1-0000.mp3", duration = 28.2383673, start = 0},
   },
 }
 P.transport["item:fine-moonstalker-pelt"] = {
@@ -2098,11 +2098,11 @@ P.transport["item:gem-of-pythas"] = {
   },
 }
 P.transport["item:gem-of-serpentis"] = {
-  hash = "89e591",
-  fullHash = "89e591",
-  text = "Gem of Serpentis. Deep in the Wailing Caverns, Lord Serpentis keeps the Gem of Serpentis close. The enchanted dream gem binds his will to the corrupted vision reshaping the caverns and threatening the Barrens. Naralex fell into slumber in the Wailing Caverns, and the Emerald Nightmare reached him there. His most devoted followers became the fanatical Druids of the Fang. Lord Serpentis leads one part of the cabal, with three other leaders beside him. Each carries an enchanted dream gem, binding their shared will to the corrupted vision. Recovering Serpentis's gem breaks his hold over the caverns' life and strikes at the leaders directing corruption across the Barrens.",
+  hash = "cc6de4",
+  fullHash = "cc6de4",
+  text = "Gem of Serpentis. Deep in the Wailing Caverns, Lord Serpentis keeps the Gem of Serpentis close. The enchanted dream gem binds his will to the corrupted vision reshaping the caverns and threatening the Barrens. Naralex fell into slumber in the Wailing Caverns, and the Emerald Nightmare reached him there. His most devoted followers became the fanatical Druids of the Fang. Lord Serpentis is one of the cabal's four leaders, with three others beside him. Each carries an enchanted dream gem, binding their shared will to the corrupted vision. Recovering Serpentis's gem breaks his hold over the caverns' life and strikes at the leaders directing corruption across the Barrens.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_gem-of-serpentis-443f35daa69272aed3fc/1-0000.mp3", duration = 51.6963265, start = 0},
+    {file = "Audio/Transport/full_item_gem-of-serpentis-847046acae56dd88c33e/1-0000.mp3", duration = 49.8416327, start = 0},
   },
 }
 P.transport["item:gerenzo-s-mechanical-arm"] = {
@@ -2122,11 +2122,11 @@ P.transport["item:ghost-hair-comb"] = {
   },
 }
 P.transport["item:ghost-hair-thread"] = {
-  hash = "439244",
-  fullHash = "439244",
-  text = "Ghost Hair Thread. In Darkshire, Madame Eva spins Ghost Hair Thread from the spirit world. Its occult power can bind spirits or stitch life into inanimate things, and Abercrombie asks for it to ward his shack against restless ghosts. In Darkshire, Madame Eva spins Ghost Hair Thread, a spectral strand with strange powers. Eva says it can bind malevolent spirits or stitch vitality into inanimate objects. In Duskwood, people use it in rituals and wards.",
+  hash = "17ef20",
+  fullHash = "17ef20",
+  text = "Ghost Hair Thread. In Darkshire, Madame Eva spins Ghost Hair Thread from the spirit world. Its occult power can bind spirits or stitch life into inanimate things, and Abercrombie asks for it to ward his shack against restless ghosts. Madame Eva is Darkshire's fortune teller, and the spectral strand she spins has strange powers. Eva says it can bind malevolent spirits or stitch vitality into inanimate objects. In Duskwood, people use it in rituals and wards.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_ghost-hair-thread-0d3634be626bb16fe339/1-0000.mp3", duration = 43.5722449, start = 0},
+    {file = "Audio/Transport/full_item_ghost-hair-thread-2cb0d9a3aba107db5e19/1-0000.mp3", duration = 33.1493878, start = 0},
   },
 }
 P.transport["item:ghoul-fang"] = {
@@ -2170,11 +2170,11 @@ P.transport["item:glowing-ember"] = {
   },
 }
 P.transport["item:glowing-fruit"] = {
-  hash = "fe013c",
-  fullHash = "fe013c",
-  text = "Glowing Fruit. Beneath strange fronds on Teldrassil, Glowing Fruit shines with its own light. Denalan at Lake Al'Ameth studies how it reacts to the World Tree's soil. Beneath unusual fronds on Teldrassil, Glowing Fruit hangs bright and round. Botanist Denalan at Lake Al'Ameth knows it is foreign to the World Tree. He believes its seeds came from distant lands across the sea. Its reaction to Teldrassil's rich, enchanted soil shows how foreign plants can affect the young World Tree.",
+  hash = "8be208",
+  fullHash = "8be208",
+  text = "Glowing Fruit. Beneath strange fronds on Teldrassil, Glowing Fruit shines with its own light. Denalan at Lake Al'Ameth studies how it reacts to the World Tree's soil. Round and bright, Glowing Fruit stands apart from the plants around it. Botanist Denalan at Lake Al'Ameth knows it is foreign to the World Tree. He believes its seeds came from distant lands across the sea. Its reaction to Teldrassil's rich, enchanted soil shows how foreign plants can affect the young World Tree.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_glowing-fruit-e29d019c4af988905370/1-0000.mp3", duration = 32.8359184, start = 0},
+    {file = "Audio/Transport/full_item_glowing-fruit-30cb361d6eb9c5be8531/1-0000.mp3", duration = 38.8440816, start = 0},
   },
 }
 P.transport["item:glowing-gem"] = {
@@ -2202,11 +2202,11 @@ P.transport["item:glutton-shackle"] = {
   },
 }
 P.transport["item:glyph-of-azora"] = {
-  hash = "82fda7",
-  fullHash = "82fda7",
-  text = "Glyph of Azora. From the Tower of Azora, Theocritus watches threats beyond Elwynn. His glyphs carry the Eye of Azora's power farther, so he can read enemies' thoughts and plans. From his tower in Elwynn Forest, Theocritus watches hostile powers. The Eye of Azora lets him see far away, but it cannot reach the minds or plans of his adversaries. So he places small focuses called Glyphs of Azora on distant surfaces. Each one anchors his magic, letting him read enemy intentions and project his voice across miles to speak with field agents.",
+  hash = "48a8ef",
+  fullHash = "48a8ef",
+  text = "Glyph of Azora. From the Tower of Azora, Theocritus watches threats beyond Elwynn. His glyphs carry the Eye of Azora's power farther, so he can read enemies' thoughts and plans. Among the hostile powers Theocritus watches is a rogue dark wizard named Morganth. The Eye of Azora lets him see far away, but it cannot reach the minds or plans of his adversaries. So he places small focuses called Glyphs of Azora on distant surfaces. Each one anchors his magic, letting him read enemy intentions and project his voice across miles to speak with field agents.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_glyph-of-azora-83bdd60385d0f807fab5/1-0000.mp3", duration = 36.6759184, start = 0},
+    {file = "Audio/Transport/full_item_glyph-of-azora-be0e1ad93b92adfc1190/1-0000.mp3", duration = 40.8293878, start = 0},
   },
 }
 P.transport["item:glyphic-letter"] = {
@@ -2338,11 +2338,11 @@ P.transport["item:grelin-s-report"] = {
   },
 }
 P.transport["item:grelin-whitebeard-s-journal"] = {
-  hash = "b10d57",
-  fullHash = "b10d57",
-  text = "Grelin Whitebeard's Journal. Grelin Whitebeard records Frostmane troll activity in a field journal in Coldridge Valley. Grik'nir the Cold steals the journal and carries it into the troll cave. Grelin Whitebeard watches the Frostmane trolls near Coldridge Valley and writes down what they do. His leatherbound notebook records their strength, their organization, and the danger they pose. Grik'nir the Cold takes the journal during a confrontation or ambush. The marked troll brute carries it into the troll cave, leaving Grelin without the notes he needs to finish his report. So he asks passing adventurers to retrieve the book.",
+  hash = "35bcad",
+  fullHash = "35bcad",
+  text = "Grelin Whitebeard's Journal. Grelin Whitebeard records Frostmane troll activity in a field journal in Coldridge Valley. Grik'nir the Cold steals the journal and carries it into the troll cave. Grelin Whitebeard keeps watch on the Frostmane trolls and reports what he learns to the dwarven authorities. His leatherbound notebook records their strength, their organization, and the danger they pose. Grik'nir the Cold takes the journal during a confrontation or ambush. The marked troll brute carries it into the troll cave, leaving Grelin without the notes he needs to finish his report. So he asks passing adventurers to retrieve the book.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_grelin-whitebeard-s-journal-98ce9e0c4ab47ff973e4/1-0000.mp3", duration = 42.6840816, start = 0},
+    {file = "Audio/Transport/full_item_grelin-whitebeard-s-journal-49b3adcb56de6d371114/1-0000.mp3", duration = 42.4489796, start = 0},
   },
 }
 P.transport["item:grell-earring"] = {
@@ -2386,11 +2386,11 @@ P.transport["item:grizzled-scalp"] = {
   },
 }
 P.transport["item:gryshka-s-letter"] = {
-  hash = "3c8476",
-  fullHash = "3c8476",
-  text = "Gryshka's Letter. Innkeeper Gryshka sends Zargh a note of thanks after receiving fresh meat from the Barrens. Her letter also introduces young Horde couriers to the wind rider routes. Innkeeper Gryshka thanks Zargh for the steaks he sends from the Barrens to Orgrimmar. She remembers when he lost a finger preparing meat. Even bloodied by his trade, she tells him, he still looks handsome. To return Gryshka's Letter to the Crossroads, you report to Doras, the wind rider master atop Orgrimmar's plateau. Show him you have already checked in with Devrak at the Crossroads. Then Doras introduces young couriers to the wyvern flight paths linking settlements in Durotar and the Barrens.",
+  hash = "d3be3b",
+  fullHash = "d3be3b",
+  text = "Gryshka's Letter. Innkeeper Gryshka sends Zargh a note of thanks after receiving fresh meat from the Barrens. Her letter also introduces young Horde couriers to the wind rider routes. Gryshka's thanks to Zargh come wrapped in a friendly tease. She remembers when he lost a finger preparing meat. Even bloodied by his trade, she tells him, he still looks handsome. To return Gryshka's Letter to the Crossroads, you report to Doras, the wind rider master atop Orgrimmar's plateau. Show him you have already checked in with Devrak at the Crossroads. Then Doras introduces young couriers to the wyvern flight paths linking settlements in Durotar and the Barrens.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_gryshka-s-letter-a0f2b05be06237ea4e0b/1-0000.mp3", duration = 44.4081633, start = 0},
+    {file = "Audio/Transport/full_item_gryshka-s-letter-d72bc70cbb16502ef21d/1-0000.mp3", duration = 44.7738776, start = 0},
   },
 }
 P.transport["item:gunther-s-spellbook"] = {
@@ -2466,11 +2466,11 @@ P.transport["item:handful-of-oats-classic"] = {
   },
 }
 P.transport["item:handful-of-stardust"] = {
-  hash = "6cc6a2",
-  fullHash = "6cc6a2",
-  text = "Handful of Stardust. In the Ruins of Stardust, frost gathers on bushes south of Astranaar. Night elven healers use the powder to cool intense fevers. Stardust clings to shrubs in the Ruins of Stardust, south of Astranaar. Its fine powder shines like frost. Elemental spirits linger among the broken stones, yet plants thrive there and take in a rare glow. Night elven healers make the residue into poultices for dangerous, persistent fevers. They use it when ordinary salves and moonwell waters bring no full relief.",
+  hash = "8d5833",
+  fullHash = "8d5833",
+  text = "Handful of Stardust. In the Ruins of Stardust, frost gathers on bushes south of Astranaar. Night elven healers use the powder to cool intense fevers. Stardust is gathered straight from the shrubs among the ruins. Its fine powder shines like frost. Elemental spirits linger among the broken stones, yet plants thrive there and take in a rare glow. Night elven healers make the residue into poultices for dangerous, persistent fevers. They use it when ordinary salves and moonwell waters bring no full relief.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_handful-of-stardust-fe389138a830b68758ed/1-0000.mp3", duration = 34.9257143, start = 0},
+    {file = "Audio/Transport/full_item_handful-of-stardust-fb5baffa74cc44f34f00/1-0000.mp3", duration = 35.2130612, start = 0},
   },
 }
 P.transport["item:hardened-tortoise-shell"] = {
@@ -2898,11 +2898,11 @@ P.transport["item:jitters-completed-journal"] = {
   },
 }
 P.transport["item:johaan-s-findings"] = {
-  hash = "f15dba",
-  fullHash = "f15dba",
-  text = "Johaan's Findings. In Brill, Apothecary Johaan sends his findings south to the Sepulcher. His research carries recent alchemical work from Tirisfal Glades to Apothecary Renferrel in Silverpine Forest. Apothecary Johaan sends his research from Brill to Apothecary Renferrel at the Sepulcher. The Royal Apothecary Society answers Lady Sylvanas Windrunner's demand for a New Plague that can destroy both the living and the Scourge. Its researchers are scattered across Lordaeron's contested ruins, so they share their findings between outposts.\n\nRenferrel directs the Society's efforts from Silverpine Forest, while Johaan records his local tests in Brill. His documents join the Society's wider work to refine its deadly brews.",
+  hash = "73a909",
+  fullHash = "73a909",
+  text = "Johaan's Findings. In Brill, Apothecary Johaan sends his findings south to the Sepulcher. His research carries recent alchemical work from Tirisfal Glades to Apothecary Renferrel in Silverpine Forest. Johaan in Brill and Renferrel at the Sepulcher labor in the same cause. The Royal Apothecary Society answers Lady Sylvanas Windrunner's demand for a New Plague that can destroy both the living and the Scourge. Its researchers are scattered across Lordaeron's contested ruins, so they share their findings between outposts.\n\nRenferrel directs the Society's efforts from Silverpine Forest, while Johaan records his local tests in Brill. His documents join the Society's wider work to refine its deadly brews.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_johaan-s-findings-3880efb580005273310b/1-0000.mp3", duration = 47.8040816, start = 0},
+    {file = "Audio/Transport/full_item_johaan-s-findings-5428ecb63d1353f87bd6/1-0000.mp3", duration = 48.0914286, start = 0},
   },
 }
 P.transport["item:johaan-s-special-drink"] = {
@@ -3002,11 +3002,11 @@ P.transport["item:kodobane-s-head"] = {
   },
 }
 P.transport["item:kravel-s-crate"] = {
-  hash = "f767aa",
-  fullHash = "f767aa",
-  text = "Kravel's Crate. At the Mirage Raceway, Kravel Koalbeard has a crate to send to the Nesingwary expedition in Stranglethorn Vale. It holds specialized ammunition for hunting the jungle’s deadliest game. At the Mirage Raceway, Kravel Koalbeard hands the crate to travelers. A wealthy dwarven patron ordered it weeks ago, but the shipment was delayed until the buyer had left Kalimdor. The patron had paid for forwarding, and Kravel wants to keep the favor of a wealthy customer. So he trusts passing travelers to carry it across continents to northern Stranglethorn Vale. Salt dust gathers on the crate as it waits in the Shimmering Flats. Inside are heavy, special-gauge rounds made for hunting rifles. The travelers deliver them to the expedition camp north of Grom'gol. The recipient says big-game hunters prize the potent ammunition. Against the predators roaming the jungle canopy, it is vital for survival.",
+  hash = "eb8f03",
+  fullHash = "eb8f03",
+  text = "Kravel's Crate. At the Mirage Raceway, Kravel Koalbeard has a crate to send to the Nesingwary expedition in Stranglethorn Vale. It holds specialized ammunition for hunting the jungle’s deadliest game. The crate in Kravel Koalbeard's keeping was never meant to stay with him. A wealthy dwarven patron ordered it weeks ago, but the shipment was delayed until the buyer had left Kalimdor. The patron had paid for forwarding, and Kravel wants to keep the favor of a wealthy customer. So he trusts passing travelers to carry it across continents to northern Stranglethorn Vale. Salt dust gathers on the crate as it waits in the Shimmering Flats. Inside are heavy, special-gauge rounds made for hunting rifles. The travelers deliver them to the expedition camp north of Grom'gol. The recipient says big-game hunters prize the potent ammunition. Against the predators roaming the jungle canopy, it is vital for survival.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_kravel-s-crate-c91d8799c42122cdf3ba/1-0000.mp3", duration = 56.6857143, start = 0},
+    {file = "Audio/Transport/full_item_kravel-s-crate-b05707d7f670fe916551/1-0000.mp3", duration = 56.9991837, start = 0},
   },
 }
 P.transport["item:kreenig-snarlsnout-s-tusk"] = {
@@ -3234,11 +3234,11 @@ P.transport["item:maggot-eye-s-paw"] = {
   },
 }
 P.transport["item:maggran-s-reserve-letter"] = {
-  hash = "70dc11",
-  fullHash = "70dc11",
-  text = "Maggran's Reserve Letter. At Sun Rock Retreat, Maggran Earthbinder sends a reserve warrior south to relieve Grish Longrunner at the Great Lift. The orders let Grish return home and visit his family. From Sun Rock Retreat, Maggran Earthbinder sends orders to the Great Lift. Grish Longrunner, a Horde sentry there, is to be relieved by a replacement warrior.\n\nThe Great Lift's wooden winches stand far to the south. Grish has kept watch there, but now the new warrior takes his place. Grish can leave his post and return home to visit his family.",
+  hash = "ee3e54",
+  fullHash = "ee3e54",
+  text = "Maggran's Reserve Letter. At Sun Rock Retreat, Maggran Earthbinder sends a reserve warrior south to relieve Grish Longrunner at the Great Lift. The orders let Grish return home and visit his family. Orders written by the elder Maggran Earthbinder are bound for the Great Lift. Grish Longrunner, a Horde sentry there, is to be relieved by a replacement warrior.\n\nThe Great Lift's wooden winches stand far to the south. Grish has kept watch there, but now the new warrior takes his place. Grish can leave his post and return home to visit his family.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_maggran-s-reserve-letter-a97babee3546753545e1/1-0000.mp3", duration = 38.0865306, start = 0},
+    {file = "Audio/Transport/full_item_maggran-s-reserve-letter-8bf2f85ea19ebda6fdfd/1-0000.mp3", duration = 39.2097959, start = 0},
   },
 }
 P.transport["item:mangy-claw"] = {
@@ -3946,11 +3946,11 @@ P.transport["item:razorflank-s-medallion"] = {
   },
 }
 P.transport["item:reagent-pouch-shaman"] = {
-  hash = "403ba2",
-  fullHash = "403ba2",
-  text = "Reagent Pouch. In Durotar, Burning Blade cultists carry reagents for a shaman's first fire sapta. Telf Joolam mixes them with fire tar from Razormane quilboar to make a draught that lets a young shaman see the realm of fire. Burning Blade cultists carry reagents for a young shaman's first fire sapta. The hermit Telf Joolam mixes the powders and oils from their pouches with fire tar from Razormane quilboar. Together, these ingredients make a draught that grants sight into the realm of fire and attunes the shaman to the spirits of flame. Burning Blade cultists turn flame toward destruction and fel sorcery. Yet the elements in their pouches still belong to heat and combustion. Shaman teach that elemental forces exist in tension: fire creates as well as destroys. A shaman can use the cultists' tools to awaken true communion with the spirits.",
+  hash = "a7e268",
+  fullHash = "a7e268",
+  text = "Reagent Pouch. In Durotar, Burning Blade cultists carry reagents for a shaman's first fire sapta. Telf Joolam mixes them with fire tar from Razormane quilboar to make a draught that lets a young shaman see the realm of fire. Alone, the reagents in the cultists' pouches make nothing a shaman could drink. The hermit Telf Joolam mixes the powders and oils from their pouches with fire tar from Razormane quilboar. Together, these ingredients make a draught that grants sight into the realm of fire and attunes the shaman to the spirits of flame. Burning Blade cultists turn flame toward destruction and fel sorcery. Yet the elements in their pouches still belong to heat and combustion. Shaman teach that elemental forces exist in tension: fire creates as well as destroys. A shaman can use the cultists' tools to awaken true communion with the spirits.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_reagent-pouch-shaman-dd5a796bc53a4c3d90f2/1-0000.mp3", duration = 55.1967347, start = 0},
+    {file = "Audio/Transport/full_item_reagent-pouch-shaman-b2d3a35778ec84f23930/1-0000.mp3", duration = 56.4244898, start = 0},
   },
 }
 P.transport["item:reconstructed-tome"] = {
@@ -3994,11 +3994,11 @@ P.transport["item:red-linen-bandana"] = {
   },
 }
 P.transport["item:red-wool-bandana"] = {
-  hash = "786e3a",
-  fullHash = "786e3a",
-  text = "Red Wool Bandana. In the Stormwind Stockade, Red Wool Bandana scraps mark the Defias Brotherhood. Prisoners tear wool from their blankets and wear the red cloth as emblems of defiance. In the Stormwind Stockade, Defias Brotherhood inmates keep their identity alive. They secretly tear scraps from prison wool blankets and stitch them into red bandanas. Guards treat the scarves as contraband, and finding them can spark fatal mutinies. Each bandana declares that the brotherhood and its rebellion endure, even in chains. Red Wool Bandanas are tied to the death of Mac Raskol, a fourteen-year-old prison guard. He caught inmates shredding blankets for scarves and tried to discipline them. Defias convicts stabbed him in the back. His grieving grandmother, Nikova, now seeks adventurers to enter the rioting dungeon, cull the rioters, and bring back a crimson cloth as proof of vengeance.",
+  hash = "fad50f",
+  fullHash = "fad50f",
+  text = "Red Wool Bandana. In the Stormwind Stockade, Red Wool Bandana scraps mark the Defias Brotherhood. Prisoners tear wool from their blankets and wear the red cloth as emblems of defiance. The Defias inmates in the Stockade have lost their freedom but not their cause. They secretly tear scraps from prison wool blankets and stitch them into red bandanas. Guards treat the scarves as contraband, and finding them can spark fatal mutinies. Each bandana declares that the brotherhood and its rebellion endure, even in chains. Red Wool Bandanas are tied to the death of Mac Raskol, a fourteen-year-old prison guard. He caught inmates shredding blankets for scarves and tried to discipline them. Defias convicts stabbed him in the back. His grieving grandmother, Nikova, now seeks adventurers to enter the rioting dungeon, cull the rioters, and bring back a crimson cloth as proof of vengeance.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_red-wool-bandana-7081e78a596abd2efcfc/1-0000.mp3", duration = 59.9510204, start = 0},
+    {file = "Audio/Transport/full_item_red-wool-bandana-590fa567ba80deda982c/1-0000.mp3", duration = 62.0408163, start = 0},
   },
 }
 P.transport["item:remaining-drops-of-purest-water"] = {
@@ -4098,11 +4098,11 @@ P.transport["item:rolf-and-malakai-s-medallions"] = {
   },
 }
 P.transport["item:rot-blossom"] = {
-  hash = "dc4f61",
-  fullHash = "dc4f61",
-  text = "Rot Blossom. In Duskwood, Rot Blossoms rise from desecrated graves, fed by blighted soil and undead remains. Their foul alchemical properties make them sought after. In Duskwood, Rot Blossoms grow in defiled graveyard earth, including the Tranquil Gardens Cemetery. Local rumors say they take root inside the cracked skulls of Skeletal Horrors and Skeletal Fiends that stalk the barrows. Gathering them is grim work for people in Darkshire. Disturb the soil, and the unrested dead must be faced. Rot Blossoms provide an ingredient for local brews. Their dark essences are needed to make Zombie Juice, a foul draft tied to Duskwood's struggle to survive. Those sent to gather the flowers often aid the Night Watch by cutting down restless skeletons wandering the haunted graves.",
+  hash = "1fba2b",
+  fullHash = "1fba2b",
+  text = "Rot Blossom. In Duskwood, Rot Blossoms rise from desecrated graves, fed by blighted soil and undead remains. Their foul alchemical properties make them sought after. Rot Blossoms grow most often in the Tranquil Gardens Cemetery. Local rumors say they take root inside the cracked skulls of Skeletal Horrors and Skeletal Fiends that stalk the barrows. Gathering them is grim work for people in Darkshire. Disturb the soil, and the unrested dead must be faced. Rot Blossoms provide an ingredient for local brews. Their dark essences are needed to make Zombie Juice, a foul draft tied to Duskwood's struggle to survive. Those sent to gather the flowers often aid the Night Watch by cutting down restless skeletons wandering the haunted graves.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_rot-blossom-59562d375d84614e898a/1-0000.mp3", duration = 50.9910204, start = 0},
+    {file = "Audio/Transport/full_item_rot-blossom-e7a6884fa990f22effc5/1-0000.mp3", duration = 49.3714286, start = 0},
   },
 }
 P.transport["item:rot-hide-ichor"] = {
@@ -4154,11 +4154,11 @@ P.transport["item:rune-inscribed-tablet"] = {
   },
 }
 P.transport["item:rune-of-nesting"] = {
-  hash = "451479",
-  fullHash = "451479",
-  text = "Rune of Nesting. At Ban'ethil Barrow Den, the Rune of Nesting helps prepare a rite to wake the Druids of the Talon. They sleep in the Emerald Dream, and four sacred relics guide their safe return. Deep in the winding chambers of Ban'ethil Barrow Den, the Rune of Nesting lies in the Chest of Nesting. Night elf druids sleep in underground barrow dens and commune with nature through the Emerald Dream.\n\nTo return safely, the Druids of the Talon need a careful awakening ritual guided by sacred relics. The Rune of Nesting is one of four, alongside the Raven Claw Talisman, the Black Feather Quill, and the Sapphire of Sky. Together, the relics call the sleeping druids back to the waking world. Corrupted Gnarlpine furbolgs have overrun Ban'ethil Barrow Den, and its sleeping defenders are in peril. Without the relics, the druids may remain trapped in the Emerald Dream while invaders desecrate their sanctuary. Recovering the Rune of Nesting and its companion relics lets Athridas Bearmantle in Dolanaar prepare the rite that can wake them safely.",
+  hash = "05350b",
+  fullHash = "05350b",
+  text = "Rune of Nesting. At Ban'ethil Barrow Den, the Rune of Nesting helps prepare a rite to wake the Druids of the Talon. They sleep in the Emerald Dream, and four sacred relics guide their safe return. Down in the winding chambers of the barrow, the Chest of Nesting holds the rune. Night elf druids sleep in underground barrow dens and commune with nature through the Emerald Dream.\n\nTo return safely, the Druids of the Talon need a careful awakening ritual guided by sacred relics. The Rune of Nesting is one of four, alongside the Raven Claw Talisman, the Black Feather Quill, and the Sapphire of Sky. Together, the relics call the sleeping druids back to the waking world. Corrupted Gnarlpine furbolgs have overrun Ban'ethil Barrow Den, and its sleeping defenders are in peril. Without the relics, the druids may remain trapped in the Emerald Dream while invaders desecrate their sanctuary. Recovering the Rune of Nesting and its companion relics lets Athridas Bearmantle in Dolanaar prepare the rite that can wake them safely.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_rune-of-nesting-4181293fb00f230d513e/1-0000.mp3", duration = 78.4195918, start = 0},
+    {file = "Audio/Transport/full_item_rune-of-nesting-758893a90f614b4c0378/1-0000.mp3", duration = 78.7853061, start = 0},
   },
 }
 P.transport["item:runes-of-summoning"] = {
@@ -4586,19 +4586,19 @@ P.transport["item:sida-s-bag"] = {
   },
 }
 P.transport["item:signed-recruitment-letter"] = {
-  hash = "317cb6",
-  fullHash = "317cb6",
-  text = "Signed Recruitment Letter. From the Far Watch Post, Kargal Battlescar sends a signed letter west with recruits ready for duty. It directs them to report to Sergra Darkthorn at the Crossroads. At the Far Watch Post, Kargal Battlescar prepares recruits for service in the Barrens. The post lies east of the Southfury River, where newcomers cross from Durotar. When a conscript proves ready, Kargal stamps and signs a letter of introduction. Its orders send recruits west along the road to the Crossroads, where Sergra Darkthorn coordinates supplies and the defense of the dry plains. Kargal's orders carry his contempt for the officer awaiting the recruit. He calls Sergra Darkthorn an abrasive shaman who talks in circles around soldiers. Kargal openly questions Warchief Thrall's high opinion of her. Even so, the dispatch must reach Sergra before any further assignments at the Crossroads are granted.",
+  hash = "e03a3a",
+  fullHash = "e03a3a",
+  text = "Signed Recruitment Letter. From the Far Watch Post, Kargal Battlescar sends a signed letter west with recruits ready for duty. It directs them to report to Sergra Darkthorn at the Crossroads. No recruit leaves the Far Watch Post for service in the Barrens without Kargal Battlescar's word. The post lies east of the Southfury River, where newcomers cross from Durotar. When a conscript proves ready, Kargal stamps and signs a letter of introduction. Its orders send recruits west along the road to the Crossroads, where Sergra Darkthorn coordinates supplies and the defense of the dry plains. Kargal's orders carry his contempt for the officer awaiting the recruit. He calls Sergra Darkthorn an abrasive shaman who talks in circles around soldiers. Kargal openly questions Warchief Thrall's high opinion of her. Even so, the dispatch must reach Sergra before any further assignments at the Crossroads are granted.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_signed-recruitment-letter-e77f278253971ba24dfb/1-0000.mp3", duration = 64.522449, start = 0},
+    {file = "Audio/Transport/full_item_signed-recruitment-letter-458c60166ccb6b9ebe24/1-0000.mp3", duration = 61.7012245, start = 0},
   },
 }
 P.transport["item:silithid-egg-the-barrens"] = {
-  hash = "7e1c78",
-  fullHash = "7e1c78",
-  text = "Silithid Egg. Across the Field of Giants, Silithid Egg lie buried beneath the soil. Horde researchers gather the eggs to learn about the swarm spreading through the southern Barrens. Silithid mounds rise across the Field of Giants as strange insect-like creatures churn the earth. Their eggs lie beneath hardened soil, guarded by territorial silithid. The Horde knows little of them, yet scouts at the Crossroads have seen signs of coordination and intelligence beyond ordinary wild beasts. Unhatched eggs may help scholars in Orgrimmar learn about the silithid’s life cycle and nature. An adapted digging claw is needed to pry Silithid Eggs from the mounds. The creatures defend their underground nurseries fiercely and swarm anyone who threatens their unhatched young. Korran, a troll researcher, needs intact specimens for study before the swarm spreads farther across Kalimdor.",
+  hash = "31b258",
+  fullHash = "31b258",
+  text = "Silithid Egg. Across the Field of Giants, Silithid Eggs lie buried beneath the soil. Horde researchers gather the eggs to learn about the swarm spreading through the southern Barrens. Silithid mounds rise across the Field of Giants as strange insect-like creatures churn the earth. Their eggs lie beneath hardened soil, guarded by territorial silithid. The Horde knows little of them, yet scouts at the Crossroads have seen signs of coordination and intelligence beyond ordinary wild beasts. Unhatched eggs may help scholars in Orgrimmar learn about the silithid’s life cycle and nature. An adapted digging claw is needed to pry Silithid Eggs from the mounds. The creatures defend their underground nurseries fiercely and swarm anyone who threatens their unhatched young. Korran, a troll researcher, needs intact specimens for study before the swarm spreads farther across Kalimdor.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_silithid-egg-the-barrens-50036699a26e310e8eb7/1-0000.mp3", duration = 64.1828571, start = 0},
+    {file = "Audio/Transport/full_item_silithid-egg-the-barrens-601cfe950ae8a4b91126/1-0000.mp3", duration = 65.2538776, start = 0},
   },
 }
 P.transport["item:silixiz-s-tower-key"] = {
@@ -4698,11 +4698,11 @@ P.transport["item:sleepers-key"] = {
   },
 }
 P.transport["item:smoky-iron-ingot"] = {
-  hash = "3a0ba8",
-  fullHash = "3a0ba8",
-  text = "Smoky Iron Ingot. At Windshear, kobolds smelt Smoky Iron Ingots from ore dug in the Stonetalon Mountains. Orcish armorers prize the bars for sturdy mail gear made for Horde warriors. Kobolds smelt Smoky Iron Ingots in the Windshear Crag tunnels of the Stonetalon Mountains. They dig ore from the rocky slopes and heat it over crude, smoking fires. Residue and charcoal cling to the bars, yet the metal stays dense and strong. Thun'grim Firegaze is a near-blind orc armorer at a rugged camp overlooking the Barrens. He asks for these ingots to make armor for proven Horde warriors. With refined iron bars, powdered azurite, and volatile phlogiston, the smoky metal forms a resilient core for Brutal Hauberks.",
+  hash = "4c8081",
+  fullHash = "4c8081",
+  text = "Smoky Iron Ingot. At Windshear, kobolds smelt Smoky Iron Ingots from ore dug in the Stonetalon Mountains. Orcish armorers prize the bars for sturdy mail gear made for Horde warriors. The kobolds of Windshear Crag work their smelting in dim tunnels cut into the mountain. They dig ore from the rocky slopes and heat it over crude, smoking fires. Residue and charcoal cling to the bars, yet the metal stays dense and strong. Thun'grim Firegaze is a near-blind orc armorer at a rugged camp overlooking the Barrens. He asks for these ingots to make armor for proven Horde warriors. With refined iron bars, powdered azurite, and volatile phlogiston, the smoky metal forms a resilient core for Brutal Hauberks.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_smoky-iron-ingot-4c81c056eeace5606fc8/1-0000.mp3", duration = 50.442449, start = 0},
+    {file = "Audio/Transport/full_item_smoky-iron-ingot-e567cb2617903696ba03/1-0000.mp3", duration = 52.0359184, start = 0},
   },
 }
 P.transport["item:smoldering-embers"] = {
@@ -4738,11 +4738,11 @@ P.transport["item:snufflenose-owner-s-manual"] = {
   },
 }
 P.transport["item:sodium-nitrate"] = {
-  hash = "4bd69f",
-  fullHash = "4bd69f",
-  text = "Sodium Nitrate. At Bael Modan, Sodium Nitrate goes into the charges the dwarves use against the southern Barrens’ stone. Gann Stonespire seeks the chemical for charges against the fortress. At Bael Modan, dwarven excavators use Sodium Nitrate to break through the southern Barrens’ rock. The Bael'dun expedition entered the Stonespire tribe’s ancestral lands with earthmovers and blasting reagents. Riflemen, soldiers, and officers carry the chemical inside the excavation works and nearby fortress.",
+  hash = "49b9bf",
+  fullHash = "49b9bf",
+  text = "Sodium Nitrate. At Bael Modan, Sodium Nitrate goes into the charges the dwarves use against the southern Barrens’ stone. Gann Stonespire seeks the chemical for charges against the fortress. On its own, Sodium Nitrate is only a chemical salt, but mixed with fuel it turns dangerous. The Bael'dun expedition entered the Stonespire tribe’s ancestral lands with earthmovers and blasting reagents. Riflemen, soldiers, and officers carry the chemical inside the excavation works and nearby fortress.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_sodium-nitrate-2373a3ed7a0d6c5dafac/1-0000.mp3", duration = 31.5297959, start = 0},
+    {file = "Audio/Transport/full_item_sodium-nitrate-b17a8635b27d906de69b/1-0000.mp3", duration = 33.3844898, start = 0},
   },
 }
 P.transport["item:solomon-s-plea-to-darkshire"] = {
@@ -4914,11 +4914,11 @@ P.transport["item:sturdy-dragonmaw-shinbone"] = {
   },
 }
 P.transport["item:sully-balloo-s-letter"] = {
-  hash = "8e75f5",
-  fullHash = "8e75f5",
-  text = "Sully Balloo's Letter. Beneath the Thandol Span, Sully Balloo's Letter carries a soldier's farewell to Sara in Ironforge. His words hold the love he bore her through his final days. Beneath the Thandol Span, the road from the Wetlands crosses toward the Arathi Highlands. Under the rushing water, a dwarf's skeletal remains lie pinned. A fragile, waterlogged envelope rests in his grasp. Inside, the letter begins, “My dear Sara...” The parchment has suffered beneath the water, yet the ink still bears the care of the dwarven defender in his final days or hours. He never returned to Ironforge.",
+  hash = "30f684",
+  fullHash = "30f684",
+  text = "Sully Balloo's Letter. Beneath the Thandol Span, Sully Balloo's Letter carries a soldier's farewell to Sara in Ironforge. His words hold the love he bore her through his final days. The road from the Wetlands to the Arathi Highlands crosses the river by way of the Thandol Span. Under the rushing water, a dwarf's skeletal remains lie pinned. A fragile, waterlogged envelope rests in his grasp. Inside, the letter begins, “My dear Sara...” The parchment has suffered beneath the water, yet the ink still bears the care of the dwarven defender in his final days or hours. He never returned to Ironforge.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_sully-balloo-s-letter-418b2e395fc1f5604632/1-0000.mp3", duration = 43.755102, start = 0},
+    {file = "Audio/Transport/full_item_sully-balloo-s-letter-d2975d1442949229d47b/1-0000.mp3", duration = 43.1020408, start = 0},
   },
 }
 P.transport["item:sunscorched-shell"] = {
@@ -5010,11 +5010,11 @@ P.transport["item:talisman-of-corruption"] = {
   },
 }
 P.transport["item:tallonkai-s-jewel"] = {
-  hash = "2e6402",
-  fullHash = "2e6402",
-  text = "Tallonkai's Jewel. On Teldrassil, the jewel is missing from Tallonkai's druidic talisman. Ferocitas the Dream Eater prizes the emerald, needed to mend the Emerald Dreamcatcher. Tallonkai Swiftroot received the Emerald Dreamcatcher from Gaerolas Talvethen, warden of the druids in the Ban'ethil Barrow Den. The talisman is a powerful focus that draws energy from the Emerald Dream. When it was damaged, someone pried out its radiant central emerald and carried it into eastern Teldrassil.\n\nFerocitas the Dream Eater, a corrupted Gnarlpine, took the jewel and made it into a necklace. Its green light glimmered in the forest gloom, but the furbolg cared nothing for its harmony with the Emerald Dream. To Ferocitas, it was only a trophy until it could be recovered.",
+  hash = "040208",
+  fullHash = "040208",
+  text = "Tallonkai's Jewel. On Teldrassil, the jewel is missing from Tallonkai's druidic talisman. Ferocitas the Dream Eater prizes the emerald, needed to mend the Emerald Dreamcatcher. Tallonkai Swiftroot received the Emerald Dreamcatcher from Gaerolas Talvethren, warden of the druids in the Ban'ethil Barrow Den. The talisman is a powerful focus that draws energy from the Emerald Dream. When it was damaged, someone pried out its radiant central emerald and carried it into eastern Teldrassil.\n\nFerocitas the Dream Eater, a corrupted Gnarlpine, took the jewel and made it into a necklace. Its green light glimmered in the forest gloom, but the furbolg cared nothing for its harmony with the Emerald Dream. To Ferocitas, it was only a trophy until it could be recovered.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_tallonkai-s-jewel-76b4e1dc2e45c70cf0a4/1-0000.mp3", duration = 67.4220408, start = 0},
+    {file = "Audio/Transport/full_item_tallonkai-s-jewel-7b9d691be006bb67549c/1-0000.mp3", duration = 56.4506122, start = 0},
   },
 }
 P.transport["item:taming-rod"] = {
@@ -5042,11 +5042,11 @@ P.transport["item:tattered-manuscript"] = {
   },
 }
 P.transport["item:tazan-s-satchel"] = {
-  hash = "10f6dc",
-  fullHash = "10f6dc",
-  text = "Tazan's Satchel. Near Ratchet, Tazan faces pirates along the coast with a locked satchel in hand. The Shattered Hand wants the intelligence within. Near Ratchet, Tazan deals with pirates camped along the Barrens coast. Therzok, a guild master of the Shattered Hand beneath Orgrimmar in the Cleft of Shadow, has taken notice. The guild seeks power in secret beyond Warchief Thrall's cautious diplomacy. It has marked Tazan for elimination to seize the intelligence in his satchel.",
+  hash = "c4bf85",
+  fullHash = "c4bf85",
+  text = "Tazan's Satchel. Near Ratchet, Tazan faces pirates along the coast with a locked satchel in hand. The Shattered Hand wants the intelligence within. Tazan's dealings with the pirates camped along the Barrens coast have not gone unnoticed. Therzok, a guild master of the Shattered Hand beneath Orgrimmar in the Cleft of Shadow, has taken notice. The guild seeks power in secret beyond Warchief Thrall's cautious diplomacy. It has marked Tazan for elimination to seize the intelligence in his satchel.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_tazan-s-satchel-aad1ce22cd7dfbdde425/1-0000.mp3", duration = 35.5265306, start = 0},
+    {file = "Audio/Transport/full_item_tazan-s-satchel-c3b788eac4658e67e2a8/1-0000.mp3", duration = 32.6530612, start = 0},
   },
 }
 P.transport["item:tear-of-the-moons"] = {
@@ -5058,11 +5058,11 @@ P.transport["item:tear-of-the-moons"] = {
   },
 }
 P.transport["item:tear-of-tilloa"] = {
-  hash = "2dabdd",
-  fullHash = "2dabdd",
-  text = "Tear of Tilloa. Near Darkshire, the Tear of Tilloa draws those seeking rare alchemical reagents. The flower grows on the Mistmantle estate in Duskwood. Outside Darkshire, the Tear of Tilloa grows on Stalvan Mistmantle’s estate. Duskwood’s soil has turned hostile to wholesome vegetation, yet the small white flower persists among the shadowed plots. Rare and secluded, it draws those seeking uncommon reagents beyond lawful markets.",
+  hash = "db3d31",
+  fullHash = "db3d31",
+  text = "Tear of Tilloa. Near Darkshire, the Tear of Tilloa draws those seeking rare alchemical reagents. The flower grows on the Mistmantle estate in Duskwood. Stalvan Mistmantle’s overgrown garden shelters the Tear of Tilloa. Duskwood’s soil has turned hostile to wholesome vegetation, yet the small white flower persists among the shadowed plots. Rare and secluded, it draws those seeking uncommon reagents beyond lawful markets.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_tear-of-tilloa-bd13386d6d47b0affc27/1-0000.mp3", duration = 28.7869388, start = 0},
+    {file = "Audio/Transport/full_item_tear-of-tilloa-b991475ce46111856db0/1-0000.mp3", duration = 28.7085714, start = 0},
   },
 }
 P.transport["item:techbot-s-memory-core"] = {
@@ -5098,11 +5098,11 @@ P.transport["item:tharil-zun-s-head"] = {
   },
 }
 P.transport["item:tharnariun-s-hope"] = {
-  hash = "fbc853",
-  fullHash = "fbc853",
-  text = "Tharnariun's Hope. In Darkshore, Tharnariun Treetender seeks a cure for the sick thistle bears. His trap calms them long enough to bring them to his camp. Tharnariun Treetender made a trap to calm the sick thistle bears. A mysterious affliction has made them more and more frenzied and violent across Darkshore. He hopes to cure them instead of seeing them killed. Set on the ground, Tharnariun's Hope shines with a soothing light. A rabid thistle bear that crosses it grows calm for a time and can follow a traveler back to Tharnariun's camp for treatment.",
+  hash = "a04c17",
+  fullHash = "a04c17",
+  text = "Tharnariun's Hope. In Darkshore, Tharnariun Treetender seeks a cure for the sick thistle bears. His trap calms them long enough to bring them to his camp. Tharnariun Treetender needs the thistle bears alive, because his cleansing remedies must be tested on them. A mysterious affliction has made them more and more frenzied and violent across Darkshore. He hopes to cure them instead of seeing them killed. Set on the ground, Tharnariun's Hope shines with a soothing light. A rabid thistle bear that crosses it grows calm for a time and can follow a traveler back to Tharnariun's camp for treatment.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_tharnariun-s-hope-3d7c88acf7edc92e939a/1-0000.mp3", duration = 33.1493878, start = 0},
+    {file = "Audio/Transport/full_item_tharnariun-s-hope-37cae2e52302e46c6ae5/1-0000.mp3", duration = 37.5118367, start = 0},
   },
 }
 P.transport["item:the-book-of-ur"] = {
@@ -5394,11 +5394,11 @@ P.transport["item:trophy-swoop-quill"] = {
   },
 }
 P.transport["item:twilight-pendant"] = {
-  hash = "052b90",
-  fullHash = "052b90",
-  text = "Twilight Pendant. In Blackfathom Deeps, Twilight Pendants mark the Twilight's Hammer cultists who gather with the naga. The Argent Dawn seeks the pendants as proof of the cult's work along Ashenvale's coast. Beneath Blackfathom Deeps, the Twilight's Hammer gathers with the naga to honor the chaotic Old Gods. Shadowmages, aquamancers, reavers, and loreseekers wear Twilight Pendants to show devotion to their shadowy patrons. The cult keeps to the ruins of a former night elf temple. So the pendants give outsiders one of the few ways to learn how many cultists gather there and hinder their plans. In Darnassus, Argent Guard Manados seeks Twilight Pendants as evidence that the growing darkness is being driven back. Blackfathom Deeps once held a pristine moonwell, and void-worshipers have desecrated it. That threatens Kalimdor. Gathering the pendants shows the Twilight's Hammer foothold in Ashenvale is being dismantled before its patrons unleash greater terror.",
+  hash = "d09305",
+  fullHash = "d09305",
+  text = "Twilight Pendant. In Blackfathom Deeps, Twilight Pendants mark the Twilight's Hammer cultists who gather with the naga. The Argent Dawn seeks the pendants as proof of the cult's work along Ashenvale's coast. The chaotic Old Gods have found worshipers in the Twilight's Hammer and the naga beneath Blackfathom Deeps. Shadowmages, aquamancers, reavers, and loreseekers wear Twilight Pendants to show devotion to their shadowy patrons. The cult keeps to the ruins of a former night elf temple. So the pendants give outsiders one of the few ways to learn how many cultists gather there and hinder their plans. In Darnassus, Argent Guard Manados seeks Twilight Pendants as evidence that the growing darkness is being driven back. Blackfathom Deeps once held a pristine moonwell, and void-worshipers have desecrated it. That threatens Kalimdor. Gathering the pendants shows the Twilight's Hammer foothold in Ashenvale is being dismantled before its patrons unleash greater terror.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_twilight-pendant-763e9d4f43184b673920/1-0000.mp3", duration = 62.4065306, start = 0},
+    {file = "Audio/Transport/full_item_twilight-pendant-5f7bc952759408c03f94/1-0000.mp3", duration = 65.1232653, start = 0},
   },
 }
 P.transport["item:twilight-whisker"] = {
@@ -5674,11 +5674,11 @@ P.transport["item:warsong-outrider-update"] = {
   },
 }
 P.transport["item:warsong-runner-update"] = {
-  hash = "9e2a24",
-  fullHash = "9e2a24",
-  text = "Warsong Runner Update. At Zoram'gar Outpost, Warsong Runner Update carries word from western Ashenvale to Kadrak. At Zoram'gar Outpost, the Warsong runner watches the coast and nearby threats in western Ashenvale. Scouts gather observations there, and the dispatch records what they see. It travels to Kadrak's watchtower on the Barrens border. The report helps Horde leaders strengthen their position and plan movements into the elves' ancestral woods.",
+  hash = "5e0688",
+  fullHash = "5e0688",
+  text = "Warsong Runner Update. At Zoram'gar Outpost, Warsong Runner Update carries word from western Ashenvale to Kadrak. The Warsong runner keeps watch over Ashenvale's far western coast and any threats nearby. Scouts gather observations there, and the dispatch records what they see. It travels to Kadrak's watchtower on the Barrens border. The report helps Horde leaders strengthen their position and plan movements into the elves' ancestral woods.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_warsong-runner-update-b31853f61bff0bbec5a1/1-0000.mp3", duration = 32.0522449, start = 0},
+    {file = "Audio/Transport/full_item_warsong-runner-update-b8ba2ce44388f1c7db39/1-0000.mp3", duration = 30.1714286, start = 0},
   },
 }
 P.transport["item:warsong-saw-blades"] = {
@@ -5698,19 +5698,19 @@ P.transport["item:warsong-scout-update"] = {
   },
 }
 P.transport["item:water-of-the-seers"] = {
-  hash = "7624cb",
-  fullHash = "7624cb",
-  text = "Water of the Seers. In Bloodhoof Village, young tauren drink the sacred Water of the Seers before their tribal trials. The draught opens their minds to the spirit world and calls a Plains Vision to guide them. Young tauren drink the Water of the Seers before the tribal fire in Bloodhoof Village. Tribal mystics prepare the draught for the ancient Rite of Vision. It opens the drinker’s spiritual sight. Then the Plains Vision rises from the embers and guides the way to Seer Wiserunner.",
+  hash = "a965cb",
+  fullHash = "a965cb",
+  text = "Water of the Seers. In Bloodhoof Village, young tauren drink the sacred Water of the Seers before their tribal trials. The draught opens their minds to the spirit world and calls a Plains Vision to guide them. The tribal fire in Bloodhoof Village burns just north of the shamanic elders. Tribal mystics prepare the draught for the ancient Rite of Vision. It opens the drinker’s spiritual sight. Then the Plains Vision rises from the embers and guides the way to Seer Wiserunner.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_water-of-the-seers-a794c1b94b3e7682a877/1-0000.mp3", duration = 31.4253061, start = 0},
+    {file = "Audio/Transport/full_item_water-of-the-seers-a5e1dcd3fd372f076f47/1-0000.mp3", duration = 34.5338776, start = 0},
   },
 }
 P.transport["item:water-pitcher"] = {
-  hash = "0578a2",
-  fullHash = "0578a2",
-  text = "Water Pitcher. At Red Cloud Mesa, Water Pitcher carries fresh well water to Camp Narache. Greatmother Hawkwind asks young tauren to bring it back and learn humility, service, and respect for tribal elders. Water Pitcher rests beside the well southeast of Camp Narache. Greatmother Hawkwind asks a novice to fill it and carry it to Chief Hawkwind. The chore tests their character and teaches young braves that no duty is beneath a tribal protector. Tending to their kin’s everyday needs matters as much as bearing a weapon on the hunt.",
+  hash = "b5b680",
+  fullHash = "b5b680",
+  text = "Water Pitcher. At Red Cloud Mesa, Water Pitcher carries fresh well water to Camp Narache. Greatmother Hawkwind asks young tauren to bring it back and learn humility, service, and respect for tribal elders. Water Pitcher stands empty beside a well southeast of the camp, waiting to be filled. Greatmother Hawkwind asks a novice to fill it and carry it to Chief Hawkwind. The chore tests their character and teaches young braves that no duty is beneath a tribal protector. Tending to their kin’s everyday needs matters as much as bearing a weapon on the hunt.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_water-pitcher-738cb65ba5057f7fa73d/1-0000.mp3", duration = 33.8546939, start = 0},
+    {file = "Audio/Transport/full_item_water-pitcher-50af94f684e9412e7105/1-0000.mp3", duration = 36.1012245, start = 0},
   },
 }
 P.transport["item:webwood-egg"] = {
@@ -5746,11 +5746,11 @@ P.transport["item:webwood-venom-sac"] = {
   },
 }
 P.transport["item:well-stone"] = {
-  hash = "e3c137",
-  fullHash = "e3c137",
-  text = "Well Stone. Across Mulgore, Well Stones rest beside the water wells. Their earth and water magic helps prepare the Water of the Seers for tauren rites of passage. Beside Mulgore’s wells, Well Stones rest in the soft earth. They take in the spiritual resonance of the plains and the waters beneath them. Shaman and seers such as Zarlman Two-Moons know they hold vital magic. They are more than ordinary river pebbles.\n\nWith Ambercorn gathered beneath the plains’ mighty trees, the stones’ minerals temper a brew. It awakens visionary trances in young tauren during the sacred Rite of Vision.",
+  hash = "f82225",
+  fullHash = "f82225",
+  text = "Well Stone. Across Mulgore, Well Stones rest beside the water wells. Their earth and water magic helps prepare the Water of the Seers for tauren rites of passage. Well Stones lie in the soft earth where the plains’ life-giving moisture meets the soil. They take in the spiritual resonance of the plains and the waters beneath them. Shaman and seers such as Zarlman Two-Moons know they hold vital magic. They are more than ordinary river pebbles.\n\nWith Ambercorn gathered beneath the plains’ mighty trees, the stones’ minerals temper a brew. It awakens visionary trances in young tauren during the sacred Rite of Vision.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_well-stone-2df909d9f6aa9a20c409/1-0000.mp3", duration = 41.2734694, start = 0},
+    {file = "Audio/Transport/full_item_well-stone-47e1350b3a49dd97943f/1-0000.mp3", duration = 43.1542857, start = 0},
   },
 }
 P.transport["item:wendigo-mane"] = {
@@ -5898,11 +5898,11 @@ P.transport["item:yowler-s-paw"] = {
   },
 }
 P.transport["item:zalazane-s-head"] = {
-  hash = "27af85",
-  fullHash = "27af85",
-  text = "Zalazane's Head. Master Gadrin seeks proof that Zalazane has fallen. The Darkspear long for relief from the witch doctor who drove them from the Echo Isles. Master Gadrin asks you to prove that Zalazane is dead. The witch doctor betrayed the Darkspear and seized their island home with hexes that enslaved minds. His magic drove Vol'jin's people to Durotar's shores.\n\nFrom the Echo Isles, Zalazane still sends hexed thralls across the water to seize more victims. Sen'jin Village needs proof that his rule has ended. His severed head confirms his defeat and brings the displaced tribe some peace, with hope of reclaiming their stolen islands one day.",
+  hash = "849b3c",
+  fullHash = "849b3c",
+  text = "Zalazane's Head. Master Gadrin seeks proof that Zalazane has fallen. The Darkspear long for relief from the witch doctor who drove them from the Echo Isles. Zalazane was once a respected sorcerer among the Darkspear. The witch doctor betrayed the Darkspear and seized their island home with hexes that enslaved minds. His magic drove Vol'jin's people to Durotar's shores.\n\nFrom the Echo Isles, Zalazane still sends hexed thralls across the water to seize more victims. Sen'jin Village needs proof that his rule has ended. His severed head confirms his defeat and brings the displaced tribe some peace, with hope of reclaiming their stolen islands one day.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_zalazane-s-head-42c8e8269755d4a0afe6/1-0000.mp3", duration = 43.9640816, start = 0},
+    {file = "Audio/Transport/full_item_zalazane-s-head-0fa80490343a1545f30a/1-0000.mp3", duration = 46.7591837, start = 0},
   },
 }
 P.transport["item:zamah-s-note"] = {

@@ -22,8 +22,8 @@ Options.DEFAULTS = {
                            -- Log.Init's featuresOn)
   pageSlip = true,         -- a note at the top of the screen when you find a new page (Slip.lua)
   minimap = true,          -- minimap button (turned on once for installs from before it was the default: Log.Init)
-  -- The Lore button on the quest giver's window (Hooks.lua). Shift-drag moves it; where to is questButtonPos, which
-  -- Options › Reset quest button forgets (Hooks.ResetQuestButton).
+  -- The Lore button on the quest giver's window and map quest details (Hooks.lua). Shift-drag moves them; where to
+  -- is questButtonPos and logButtonPos, which Options › Reset quest button forgets (Hooks.ResetQuestButton).
   questButton = true,
   typing = true,           -- answers type in quickly instead of appearing at once
   chatLinks = true,        -- names of other entries in answers are links (UI.Linker), Back / Forward above the chat
@@ -1941,7 +1941,7 @@ function Options.Create()
   questResetBtn:SetSize(150, 24)
   fit(questResetBtn, 130)
   setTip(questResetBtn, L["Reset quest button"],
-    L["Put the quest window's Lore button back in its own place, clear of other add-ons' buttons, after you Shift-dragged it somewhere else."])
+    L["Put the Lore buttons on the quest window and the map's quest details back in their own places, clear of other add-ons' buttons, after you Shift-dragged them somewhere else."])
   questResetBtn:SetScript("OnClick", function() ns.Hooks.ResetQuestButton() end)
   p.resetQuestButton = questResetBtn
   local restoreRow = buttonsRow(sR, { windowsBtn, questResetBtn })

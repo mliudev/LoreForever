@@ -1,0 +1,80 @@
+{
+ "key": "quest:5228",
+ "type": "quest",
+ "name": "The Scourge Cauldrons",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5228
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "At the Bulwark, Shadow Priestess Vandis coordinates a plan against the Scourge's cauldrons. You are asked to speak with her about changing the plague they create.",
+ "sections": [
+  {
+   "title": "Vandis at the Bulwark",
+   "body": "Shadow Priestess Vandis waits at the Bulwark in the Western Plaguelands. She coordinates a plan to sabotage the Scourge's cauldrons. The aim is to alter the plague they produce so it harms the Scourge, and that requires access to all four cauldrons in the region.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is coordinating the plan?",
+   "aliases": [
+    "who is Vandis",
+    "Shadow Priestess Vandis",
+    "who do I speak to"
+   ],
+   "answer": "Shadow Priestess Vandis coordinates the plan against the Scourge's cauldrons at the Bulwark."
+  },
+  {
+   "q": "Where can I find Vandis?",
+   "aliases": [
+    "Vandis location",
+    "where is Shadow Priestess",
+    "Bulwark Vandis"
+   ],
+   "answer": "Shadow Priestess Vandis is at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "What is the plan for the cauldrons?",
+   "aliases": [
+    "cauldron plan",
+    "Scourge cauldrons plan",
+    "what are we doing"
+   ],
+   "answer": "The plan is to change the plague created by the Scourge's cauldrons into something that affects the Scourge negatively."
+  },
+  {
+   "q": "How many cauldrons need access?",
+   "aliases": [
+    "four cauldrons",
+    "cauldron access",
+    "how many cauldrons"
+   ],
+   "answer": "The plan calls for securing access to all four cauldrons in the Western Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bulwark",
+  "four cauldrons",
+  "plague",
+  "sabotage",
+  "scourge cauldrons",
+  "shadow priestess vandis",
+  "western plaguelands"
+ ],
+ "related": [
+  "zone:westernplaguelands",
+  "subzone:bulwark",
+  "subzone:cauldron",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Scourge Cauldrons"
+ ]
+}

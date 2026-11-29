@@ -7,6 +7,12 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.23.0 (2026-11-29)
+
+- Corrected lore in 18 entries.
+
+- **Image-only pages:** pictures in books and letters no longer show a "Share this text" button.
+
 ## 1.22.0 (2026-11-28)
 
 - Corrected lore in 18 entries.

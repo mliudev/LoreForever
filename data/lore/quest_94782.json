@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "A crow sends you from the area where the warlocks are under control to an old outpost. Zet'gan is waiting there, in a village long cut off in a corner of the mountain.",
+ "summary": "A crow sends you northwest along the road to an old outpost, now that the warlocks are under control. Zet'gan, an old friend, is waiting there.",
  "sections": [
   {
    "title": "The Road Northwest",
@@ -20,8 +20,8 @@
   },
   {
    "title": "At the Outpost",
-   "body": "Zet'gan says Scourge are on the way here, though few people reach this place. The village has been trapped in this corner of the mountain for a long time.",
-   "spoiler": 0
+   "body": "Zet'gan asks how many Scourge you had to fight on the road here, noting that few travelers reach this place. The village has been trapped in this corner of the mountain for a long time.",
+   "spoiler": 1
   }
  ],
  "faq": [
@@ -78,8 +78,7 @@
   "zet'gan"
  ],
  "related": [
-  "topic:scourge",
-  "topic:warlock"
+  "topic:scourge"
  ],
  "style": 2,
  "attribution": [

@@ -10,11 +10,11 @@ P.transport["npc:anastasia-hartwell"] = {
   },
 }
 P.transport["npc:apothecary-johaan"] = {
-  hash = "b9e863",
-  fullHash = "b9e863",
-  text = "Apothecary Johaan. In Brill, Apothecary Johaan works on a plague for the Forsaken. The Royal Apothecary Society and Lady Sylvanas have set him to lethal experiments on local plants and animals. In Brill, Apothecary Johaan works openly for the newly formed Royal Apothecary Society. Like his colleagues across Lordaeron, he follows direct orders to create biological and alchemical weapons. The Forsaken hope these weapons will secure their fragile future against the living and the Scourge alike.",
+  hash = "36bf42",
+  fullHash = "36bf42",
+  text = "Apothecary Johaan. In Brill, Apothecary Johaan works on a plague for the Forsaken. The Royal Apothecary Society and Lady Sylvanas have set him to lethal experiments on local plants and animals. Apothecary Johaan makes no secret of his work for the newly formed Royal Apothecary Society. Like his colleagues across Lordaeron, he follows direct orders to create biological and alchemical weapons. The Forsaken hope these weapons will secure their fragile future against the living and the Scourge alike.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_apothecary-johaan-5e7bc104812b7df4fdf3/1-0000.mp3", duration = 43.8334694, start = 0},
+    {file = "Audio/Transport/full_npc_apothecary-johaan-980e5c196411ca800c6c/1-0000.mp3", duration = 37.4073469, start = 0},
   },
 }
 P.transport["npc:apothecary-renferrel"] = {
@@ -27,10 +27,10 @@ P.transport["npc:apothecary-renferrel"] = {
 }
 P.transport["npc:aramis-hammerhand"] = {
   hash = "0e57d9",
-  fullHash = "b2f95e",
-  text = "Aramis Hammerhand. In Deathknell's chapel, Aramis Hammerhand teaches the newly risen Forsaken to fight with the Holy Light. They can call on its power, but it burns their decayed flesh and demands fierce discipline. In Deathknell's chapel, Aramis Hammerhand guides Forsaken who still hold to their former faith. Before the Scourge swept across the north, many people of Lordaeron answered the Silver Hand's call. Aramis survived Lordaeron's fall, then rose into undeath. He kept the martial and spiritual teachings of his former life, and now guides others who will not surrender their devotion. For the Forsaken, channeling the Holy Light takes fierce will. Its power burns necrotic flesh and stirs long-dead nerves into excruciating pain. Aramis teaches new paladins that faith means enduring this torment. He asks them to face the physical and spiritual cost of wielding a force opposed to their undead nature.",
+  fullHash = "2a5bb0",
+  text = "Aramis Hammerhand. In Deathknell's chapel, Aramis Hammerhand teaches the newly risen Forsaken to fight with the Holy Light. They can call on its power, but it burns their decayed flesh and demands fierce discipline. Some of the Forsaken still hold to the faith they kept in life. Before the Scourge swept across the north, many people of Lordaeron answered the Silver Hand's call. Aramis survived Lordaeron's fall, then rose into undeath. He kept the martial and spiritual teachings of his former life, and now guides others who will not surrender their devotion. For the Forsaken, channeling the Holy Light takes fierce will. Its power burns necrotic flesh and stirs long-dead nerves into excruciating pain. Aramis teaches new paladins that faith means enduring this torment. He asks them to face the physical and spiritual cost of wielding a force opposed to their undead nature.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_aramis-hammerhand-0d19c7dd35c17452b683/1-0000.mp3", duration = 66.7428571, start = 0},
+    {file = "Audio/Transport/full_npc_aramis-hammerhand-f2c4b8dfecde142e836e/1-0000.mp3", duration = 66.5338776, start = 0},
   },
 }
 P.transport["npc:arugal"] = {
@@ -50,11 +50,11 @@ P.transport["npc:baine-bloodhoof"] = {
   },
 }
 P.transport["npc:bethor-iceshard"] = {
-  hash = "5c0281",
-  fullHash = "5c0281",
-  text = "Bethor Iceshard. In the Undercity, Bethor Iceshard directs the Magic Quarter's arcane and shadow practitioners. He holds authority in Sylvanas's realm, though old friendships still mark his past. From the Temple of the Damned in the Undercity, Bethor Iceshard directs arcane and shadow practitioners. His keen mind and icy resolve earn respect and fear. His political and magical authority reaches magistrates across Lordaeron. He sends Forsaken agents after valuable grimoires and arcane disturbances, and against rival powers that threaten the Undercity's rule.",
+  hash = "c0a45b",
+  fullHash = "c0a45b",
+  text = "Bethor Iceshard. In the Undercity, Bethor Iceshard directs the Magic Quarter's arcane and shadow practitioners. He holds authority in Sylvanas's realm, though old friendships still mark his past. Bethor Iceshard makes his home in the Temple of the Damned. His keen mind and icy resolve earn respect and fear. His political and magical authority reaches magistrates across Lordaeron. He sends Forsaken agents after valuable grimoires and arcane disturbances, and against rival powers that threaten the Undercity's rule.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_bethor-iceshard-55ef3e6b10334002f3a1/1-0000.mp3", duration = 47.5167347, start = 0},
+    {file = "Audio/Transport/full_npc_bethor-iceshard-048fbf346746b90c3d09/1-0000.mp3", duration = 38.9485714, start = 0},
   },
 }
 P.transport["npc:brewmaster-drohn"] = {
@@ -99,10 +99,18 @@ P.transport["npc:carendin-halgar"] = {
 }
 P.transport["npc:chief-hawkwind"] = {
   hash = "9d1df3",
-  fullHash = "faa69c",
-  text = "Chief Hawkwind. At Camp Narache, Chief Hawkwind readies young Shu'halo for life beyond Red Cloud Mesa. He guides their traditional rites in Mulgore and teaches humility, respect for the land, and the strength to protect their people. At Camp Narache, Chief Hawkwind prepares young tauren for life beyond Red Cloud Mesa. Fledgling hunters, shamans, druids, and warriors undertake the ancient Rites of the Earthmother on the mesa. Hawkwind oversees their customs and teaches each youth duty and endurance before they leave its safety. Chief Hawkwind begins with humility, not martial glory. He sends initiates to fetch clean spring water and perform simple chores, teaching reverence for nature and their elders. Once they show humility, the braves face tests of martial skill. Their trials test their resolve against aggressive Bristleback quilboar encroaching on the ancestral plains. Danger presses close to Camp Narache. The Bristleback tribe grows bolder along Red Cloud Mesa's perimeter. Hawkwind coordinates the settlement's defense and sends newly proven braves to blunt quilboar assaults and keep the sacred training grounds secure.",
+  fullHash = "f83eda",
+  text = "Chief Hawkwind. At Camp Narache, Chief Hawkwind readies young Shu'halo for life beyond Red Cloud Mesa. He guides their traditional rites in Mulgore and teaches humility, respect for the land, and the strength to protect their people. Chief Hawkwind comes from a family with deep roots and long leadership among the tauren of the mesa. Fledgling hunters, shamans, druids, and warriors undertake the ancient Rites of the Earthmother on the mesa. Hawkwind oversees their customs and teaches each youth duty and endurance before they leave its safety. Chief Hawkwind begins with humility, not martial glory. He sends initiates to fetch clean spring water and perform simple chores, teaching reverence for nature and their elders. Once they show humility, the braves face tests of martial skill. Their trials test their resolve against aggressive Bristleback quilboar encroaching on the ancestral plains. Danger presses close to Camp Narache. The Bristleback tribe grows bolder along Red Cloud Mesa's perimeter. Hawkwind coordinates the settlement's defense and sends newly proven braves to blunt quilboar assaults and keep the sacred training grounds secure.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_chief-hawkwind-747b1fbc57d90917b6b1/1-0000.mp3", duration = 84.6367347, start = 0},
+    {file = "Audio/Transport/full_npc_chief-hawkwind-70b9e4aa1ff0b86ed728/1-0000.mp3", duration = 84.0881633, start = 0},
+  },
+}
+P.transport["npc:cliffwatcher-longhorn"] = {
+  hash = "f85960",
+  fullHash = "f85960",
+  text = "Cliffwatcher Longhorn. At Freewind Post, Cliffwatcher Longhorn watches over the Horde's isolated hold in Thousand Needles. He directs its defense against the Galak centaur and keeps an eye on the Grimtotem tribe's dealings. Cliffwatcher Longhorn guards Freewind Post, an isolated settlement atop the rock spires of Thousand Needles. He oversees its daily security and gathers reports from scouts on the canyon floor and nearby ridges. Hostile forces are gathering around the post, so his steady leadership guides its defenses.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_cliffwatcher-longhorn-c4d57a993989172c1159/1-0000.mp3", duration = 36.5714286, start = 0},
   },
 }
 P.transport["npc:coleman-farthing"] = {
@@ -123,10 +131,10 @@ P.transport["npc:dalar-dawnweaver"] = {
 }
 P.transport["npc:darsok-swiftdagger"] = {
   hash = "6cf2c8",
-  fullHash = "937f91",
-  text = "Darsok Swiftdagger. At the Crossroads, Darsok Swiftdagger keeps watch over the northern trails. The orc scout sends Horde fighters against Witchwing harpies in the Dry Hills, whose raids threaten travelers and settlements. He is also an old friend of Witch Doctor Jin'Zil in Malaka'jin. From the Crossroads, Darsok Swiftdagger watches the northern scrubland. The roads between Durotar, Mulgore, and the Barrens’ northern reaches face raiders and centaur. Organized hunters also descend from the sky. Darsok’s anger is aimed at the Witchwing harpies. Their roosts lie in the Dry Hills, northwest of the Forgotten Pools, where they threaten caravans traveling north. Far northwest of the Barrens, Darsok has an old friend: Witch Doctor Jin'Zil. Jin'Zil is a troll who lives at Malaka'jin in the Stonetalon Mountains, the land the harpies come from. Darsok sends him a letter with news of the harpy campaign. The two friends have not been in touch for many years.",
+  fullHash = "7f8afb",
+  text = "Darsok Swiftdagger. At the Crossroads, Darsok Swiftdagger keeps watch over the northern trails. The orc scout sends Horde fighters against Witchwing harpies in the Dry Hills, whose raids threaten travelers and settlements. He is also an old friend of Witch Doctor Jin'Zil in Malaka'jin. Danger crosses the northern scrub from more than one side, and Darsok Swiftdagger knows it. The roads between Durotar, Mulgore, and the Barrens’ northern reaches face raiders and centaur. Organized hunters also descend from the sky. Darsok’s anger is aimed at the Witchwing harpies. Their roosts lie in the Dry Hills, northwest of the Forgotten Pools, where they threaten caravans traveling north. Far northwest of the Barrens, Darsok has an old friend: Witch Doctor Jin'Zil. Jin'Zil is a troll who lives at Malaka'jin in the Stonetalon Mountains, the land the harpies come from. Darsok sends him a letter with news of the harpy campaign. The two friends have not been in touch for many years.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_darsok-swiftdagger-fab8954627a505bd1077/1-0000.mp3", duration = 63.6604082, start = 0},
+    {file = "Audio/Transport/full_npc_darsok-swiftdagger-95bbfd255ccad2b4b21b/1-0000.mp3", duration = 65.8285714, start = 0},
   },
 }
 P.transport["npc:deathguard-dillinger"] = {
@@ -135,6 +143,14 @@ P.transport["npc:deathguard-dillinger"] = {
   text = "Deathguard Dillinger. At Brill's edge, Deathguard Dillinger watches the town and guides new Forsaken arrivals. He sends recruits to drive Scourge remnants from nearby farms and mills. Deathguard Dillinger guards Brill and guides those arriving from Deathknell. At the town entrance, he points newly awakened undead toward the inn, town hall, and local trainers. Under the Dark Lady's rule, they must learn their way through a changed life. Deathguard Dillinger sends capable recruits to clear mindless Scourge from nearby farms and mills. They cull rotting ghouls and reclaim infested facilities. In doing so, they make Brill's border safer and help the fledgling Forsaken settlements endure the undead threat.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_deathguard-dillinger-b7fc9865b8304a5bdefb/1-0000.mp3", duration = 41.5346939, start = 0},
+  },
+}
+P.transport["npc:delgren-the-purifier"] = {
+  hash = "a4139c",
+  fullHash = "9c8c07",
+  text = "Delgren the Purifier. At Maestra's Post, Delgren the Purifier helps the night elves resist demonic and shadow magic on Ashenvale's northern edge. He stands watch with Balthule Shadowstrike and Feero Ironhand. Delgren the Purifier watches the road south from Auberdine. Human paladins are rare in Kalimdor's ancient forests, yet he came west with holy warriors of the Argent Dawn. They set out to help the Alliance's new night elf allies face demons and undead remnants left by the Third War. Delgren now guards the border of Darkshore and Ashenvale, where danger reaches the road. Delgren's devotion to the Holy Light has not kept him from studying Kalimdor's tangled politics. He learned Orcish, to the annoyance and disdain of his conservative superiors. The language helps him understand the enemies and neighbors who share this untamed continent, beyond his order's teachings.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_delgren-the-purifier-50e78e22c39560711b4d/1-0000.mp3", duration = 62.3542857, start = 0},
   },
 }
 P.transport["npc:dendrite-starblaze"] = {
@@ -147,10 +163,18 @@ P.transport["npc:dendrite-starblaze"] = {
 }
 P.transport["npc:devrak"] = {
   hash = "5e8cff",
-  fullHash = "d4420c",
-  text = "Devrak. At the Crossroads, Devrak keeps the Horde’s wind riders ready for flights across Kalimdor. He carries couriers and supplies between Durotar, Mulgore, frontier outposts, and the Horde’s capitals. At the Crossroads, Devrak tends the wind riders that connect the Horde’s distant holdings. The outpost stands where Kalimdor’s major trade routes meet, exposed beneath the sun and vulnerable to quilboar, centaur, and Alliance scouts. Quick flights matter here. Devrak pairs seasoned travelers and new messengers with trained wind riders to cross the savannah and reach Mulgore’s mountains or Durotar’s stone canyons. Devrak helps move supplies from the frontier. Barrens hunters bring in meat and pelts, and he helps send them to Orgrimmar’s cooking fires and Thunder Bluff’s tanners. He introduces new couriers to flight masters across the continents, keeping an aerial route open to the Horde’s heartlands. Devrak tends more than beasts at the Crossroads. When the settlement comes under attack, he calls enraged wyverns to strike intruders with venomous stingers and talons. His roost is a dangerous target for anyone who attacks.",
+  fullHash = "0811ec",
+  text = "Devrak. At the Crossroads, Devrak keeps the Horde’s wind riders ready for flights across Kalimdor. He carries couriers and supplies between Durotar, Mulgore, frontier outposts, and the Horde’s capitals. Devrak's wind riders are what hold the Horde's distant holdings together. The outpost stands where Kalimdor’s major trade routes meet, exposed beneath the sun and vulnerable to quilboar, centaur, and Alliance scouts. Quick flights matter here. Devrak pairs seasoned travelers and new messengers with trained wind riders to cross the savannah and reach Mulgore’s mountains or Durotar’s stone canyons. Devrak helps move supplies from the frontier. Barrens hunters bring in meat and pelts, and he helps send them to Orgrimmar’s cooking fires and Thunder Bluff’s tanners. He introduces new couriers to flight masters across the continents, keeping an aerial route open to the Horde’s heartlands. Devrak tends more than beasts at the Crossroads. When the settlement comes under attack, he calls enraged wyverns to strike intruders with venomous stingers and talons. His roost is a dangerous target for anyone who attacks.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_devrak-42b9dcf3d8296c5f4888/1-0000.mp3", duration = 77.3485714, start = 0},
+    {file = "Audio/Transport/full_npc_devrak-183eccd5d8b76a05af85/1-0000.mp3", duration = 77.4530612, start = 0},
+  },
+}
+P.transport["npc:dorn-plainstalker"] = {
+  hash = "b82730",
+  fullHash = "64da14",
+  text = "Dorn Plainstalker. At the Weathered Nook, Dorn Plainstalker tests travelers who seek to prove their character and fortitude. The tauren elder guides Horde adventurers through rites of faith, endurance, strength, and lore, judging whether they are worthy servants of the Earth Mother and their people. Dorn Plainstalker lives in a shallow cave high on the Weathered Nook’s canyon ridges, apart from Freewind Post. Follow the northern cliffs above the towering mesas to reach his shelter. From this quiet vantage, he keeps ancient customs and judges those who seek guidance in the harsh southern barrens. Dorn Plainstalker guides pilgrims through four tests of a tauren champion: faith, endurance, strength, and lore. The trials ask aspirants to face fear, leap into the unknown, outlast cunning wilderness predators, and reflect on Kalimdor’s sacred history. Only then can they claim their final passage.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_dorn-plainstalker-5c9c7fbb9c8cab085dcb/1-0000.mp3", duration = 65.6979592, start = 0},
   },
 }
 P.transport["npc:eitrigg"] = {
@@ -193,6 +217,14 @@ P.transport["npc:gann-stonespire"] = {
     {file = "Audio/Transport/full_npc_gann-stonespire-8e924d16b0243adf9086/1-0000.mp3", duration = 42.3183673, start = 0},
   },
 }
+P.transport["npc:gaxim-rustfizzle"] = {
+  hash = "5dcb1f",
+  fullHash = "9fe273",
+  text = "Gaxim Rustfizzle. On the Webwinder Path, Gaxim Rustfizzle seeks to win Stonetalon’s night elves to his cause. The ambitious gnome scholar and tinker represents the Enlightened Assembly of Arcanology, Alchemy and Engineering Sciences. He hopes artifice and alchemy can preserve their woodland realm, and bears a fierce grudge against the Venture Company’s destructive operations. In Stonetalon’s craggy passes, Gaxim Rustfizzle offers the night elves another way to defend the wilds. He represents the Enlightened Assembly of Arcanology, Alchemy and Engineering Sciences.\n\nGaxim believes careful mechanisms and chemical solutions can defend and restore Kalimdor’s wilderness as well as prayers to Elune. Alongside the sentinel Kaela Shadowspear, he camps on the Webwinder Path and seeks to convince his tall, reclusive allies that engineering can protect the living forest. The Venture Company’s clear-cutting and industrial greed scar nearby Windshear Crag. Much of Gaxim’s effort goes toward resisting them. He believes their crude goblin machinery deserves neither respect nor mercy, and coordinates covert operations and volatile chemical sabotage against their logging. He also coordinates efforts to cripple the shredders and steal their schematics, hoping to show that gnomish intellect can defeat careless corporate plunder.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_gaxim-rustfizzle-0ff4e35b427b9a806fb3/1-0000.mp3", duration = 107.676735, start = 0},
+  },
+}
 P.transport["npc:gazrog"] = {
   hash = "7eb672",
   fullHash = "f79cbd",
@@ -203,10 +235,10 @@ P.transport["npc:gazrog"] = {
 }
 P.transport["npc:gornek"] = {
   hash = "49e14c",
-  fullHash = "7a83a7",
-  text = "Gornek. In the Valley of Trials, Gornek oversees new orc and Darkspear troll recruits preparing to prove their worth to the New Horde. At the Valley of Trials, Gornek assesses new Horde recruits and gives them their first test of discipline. Warchief Thrall's order is clear: every youth and newcomer must earn a place through grit and perseverance. Gornek reads their introductory orders and directs them to trainers around the compound. Whether they carry an encrypted scrawl, a glyphic parchment, or a simple tablet, he receives their credentials and sends them onto a hard path of survival. The valley's arid canyons test battle skill and teach the New Horde's communal ways. Gornek keeps novices from lingering, pointing them toward nearby scorpid burrows, feral boar dens, and veteran instructors. Those who survive the training grounds and slay the threats in the red rock gullies receive his final acknowledgment. Then he sends them into Durotar's wider, perilous landscape.",
+  fullHash = "9466ec",
+  text = "Gornek. In the Valley of Trials, Gornek oversees new orc and Darkspear troll recruits preparing to prove their worth to the New Horde. Discipline is the first test Gornek sets every new recruit in the valley. Warchief Thrall's order is clear: every youth and newcomer must earn a place through grit and perseverance. Gornek reads their introductory orders and directs them to trainers around the compound. Whether they carry an encrypted scrawl, a glyphic parchment, or a simple tablet, he receives their credentials and sends them onto a hard path of survival. The valley's arid canyons test battle skill and teach the New Horde's communal ways. Gornek keeps novices from lingering, pointing them toward nearby scorpid burrows, feral boar dens, and veteran instructors. Those who survive the training grounds and slay the threats in the red rock gullies receive his final acknowledgment. Then he sends them into Durotar's wider, perilous landscape.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_gornek-40d0de8cdc02d6e5e1d3/1-0000.mp3", duration = 65.4367347, start = 0},
+    {file = "Audio/Transport/full_npc_gornek-6c1b5163eaee96e53197/1-0000.mp3", duration = 64.0522449, start = 0},
   },
 }
 P.transport["npc:gunther-arcanus"] = {
@@ -217,12 +249,28 @@ P.transport["npc:gunther-arcanus"] = {
     {file = "Audio/Transport/full_npc_gunther-arcanus-a02c26e33e596254e8bb/1-0000.mp3", duration = 52.3232653, start = 0},
   },
 }
+P.transport["npc:high-executor-darthalia"] = {
+  hash = "bbc7c6",
+  fullHash = "abfdd9",
+  text = "High Executor Darthalia. At Tarren Mill, High Executor Darthalia directs the Forsaken war in Hillsbrad. Under Lady Sylvanas Windrunner and Varimathras, she targets Southshore and the Syndicate. Two foes press the Forsaken of Tarren Mill, and Darthalia answers both. She works to contain the human forces in Southshore and hunt Syndicate brigands across the Hillsbrad Foothills. Every Forsaken offensive in southern Hillsbrad passes through her command. High Executor Darthalia follows orders from Lady Sylvanas Windrunner and Varimathras, the Undercity's leaders. She directs the war across Hillsbrad through scouting and strikes against human leaders. Bounties target outlaws who threaten Forsaken control of northern Lordaeron.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_high-executor-darthalia-97c6a300e5729d75b741/1-0000.mp3", duration = 55.9281633, start = 0},
+  },
+}
 P.transport["npc:high-executor-hadrec"] = {
   hash = "a2be37",
-  fullHash = "d9e1ea",
-  text = "High Executor Hadrec. At the Sepulcher, High Executor Hadrec directs the Forsaken garrison across Silverpine Forest. He oversees defense against threats such as the Rot Hide gnolls and investigates scouts missing across the zone. High Executor Hadrec directs Forsaken military operations from the Sepulcher in Silverpine Forest. The Dark Lady’s forces hold Tirisfal Glades, but Silverpine faces hostile Dalaran mages, feral worgen, and encroaching gnolls. Hadrec must strengthen Forsaken control and suppress threats to Undercity authority south of the capital. The Rot Hide gnolls and Fenris Isle occupy much of Hadrec’s attention. Tainted by undeath, the beasts have overrun the Dead Fields and the shores of Lake Lordamere, threatening Forsaken patrols. Hadrec sends agents to search ruined ferries and farmsteads for clues, learn what empowers the gnolls, and prepare a strike against their island stronghold.",
+  fullHash = "5ddb19",
+  text = "High Executor Hadrec. At the Sepulcher, High Executor Hadrec directs the Forsaken garrison across Silverpine Forest. He oversees defense against threats such as the Rot Hide gnolls and investigates scouts missing across the zone. Silverpine Forest lies south of Undercity, and High Executor Hadrec is charged with holding it for the Forsaken. The Dark Lady’s forces hold Tirisfal Glades, but Silverpine faces hostile Dalaran mages, feral worgen, and encroaching gnolls. Hadrec must strengthen Forsaken control and suppress threats to Undercity authority south of the capital. The Rot Hide gnolls and Fenris Isle occupy much of Hadrec’s attention. Tainted by undeath, the beasts have overrun the Dead Fields and the shores of Lake Lordamere, threatening Forsaken patrols. Hadrec sends agents to search ruined ferries and farmsteads for clues, learn what empowers the gnolls, and prepare a strike against their island stronghold.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_high-executor-hadrec-db9ccc2ecd011fb222de/1-0000.mp3", duration = 65.802449, start = 0},
+    {file = "Audio/Transport/full_npc_high-executor-hadrec-fb2d471a3a59f8956892/1-0000.mp3", duration = 68.8065306, start = 0},
+  },
+}
+P.transport["npc:illiyana"] = {
+  hash = "fbcce9",
+  fullHash = "44a553",
+  text = "Illiyana. Near the Shrine of Aessina, Illiyana patrols the woods of southwestern Ashenvale. This ancient dryad guards the woodland against corruption and calls on Alliance champions to drive back the satyrs. Illiyana is one of Cenarius's daughters, a dryad of the southwestern Ashenvale woods. Dryads live in peace, yet defend wild lands fiercely. As corruption spreads through the woodland, she guards sacred relics and groves. She keeps watch over nature's primal sanctity. Satyrs threaten the glades and Illiyana's dryad sisters. Twisted by demonic corruption, these creatures seek to taint the woods. Illiyana calls on travelers to slay them and recover lost relics, including the Branch of Cenarius. So the woodland may remain free of demonic taint.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_illiyana-f362efb5c846258349b6/1-0000.mp3", duration = 59.7942857, start = 0},
   },
 }
 P.transport["npc:islen-waterseer"] = {
@@ -233,12 +281,44 @@ P.transport["npc:islen-waterseer"] = {
     {file = "Audio/Transport/full_npc_islen-waterseer-0be80e278032d0780d7b/1-0000.mp3", duration = 85.1330612, start = 0},
   },
 }
+P.transport["npc:jaina-proudmoore"] = {
+  hash = "775d87",
+  fullHash = "1d0d4c",
+  text = "Jaina Proudmoore. On Theramore Isle, Jaina Proudmoore works to preserve peace between the Alliance and the New Horde. Once a gifted student of Dalaran’s Kirin Tor, she led Lordaeron’s survivors across the Great Sea and now rules the island as its most powerful human sorceress. Jaina Proudmoore, daughter of Grand Admiral Daelin Proudmoore of Kul Tiras, showed an early gift for magic. In Dalaran, she studied under Archmage Antonidas. During the Third War, she investigated the Plague of Undeath with Prince Arthas Menethil and witnessed Lordaeron’s fall.\n\nThen the Prophet Medivh warned her of the coming danger, and she gathered human survivors to sail west for Kalimdor. There, Jaina’s forces joined Thrall’s Horde and the night elves. Together they stood at Mount Hyjal, defeated Archimonde, and broke the Burning Legion’s invasion. After the Legion’s defeat, Jaina founded Theramore, an island citadel off the coast of Dustwallow Marsh. It became the Alliance’s main stronghold in southern Kalimdor. Her commitment to peace faced its greatest test when her father came seeking vengeance against the orcs.\n\nJaina would not join his war. She stood aside as Thrall’s forces killed the Grand Admiral, preventing another devastating conflict in Kalimdor. Now Jaina rules Theramore and speaks for coexistence. She works closely with Warchief Thrall while holding the Alliance’s ground amid rising local tensions.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_jaina-proudmoore-d8d48294b59ac2bdd0ce/1-0000.mp3", duration = 109.191837, start = 0},
+  },
+}
+P.transport["npc:je-neu-sancrea"] = {
+  hash = "9ce985",
+  fullHash = "9ce985",
+  text = "Je'neu Sancrea. At Zoram'gar Outpost, Je'neu Sancrea watches the Ashenvale coast for signs of dark unrest. This Darkspear shaman sends Horde adventurers to seek corruption beneath the waves at Blackfathom Deeps. Je'neu Sancrea has taken his post on the dangerous Zoram Strand. The Earthen Ring works to keep Kalimdor's elements in harmony, while he watches this coast. Dark tremors and unnatural tides stir near the ruined temple of Blackfathom Deeps. His shamanic duties bind him to the Earthen Ring, yet his Darkspear ties and loyalty to Thrall's Horde lead him to work only with Horde champions.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_je-neu-sancrea-9659f408b2c14a5f37a2/1-0000.mp3", duration = 46.5763265, start = 0},
+  },
+}
 P.transport["npc:kadrak"] = {
   hash = "5a62d3",
   fullHash = "c9dd72",
   text = "Kadrak. At the Mor'shan Rampart, Kadrak guards the northern road into Ashenvale. He sends reports and reinforcements toward the fighting between the Horde and the night elves. Kadrak watches over the main road from the Barrens into Ashenvale. The Mor'shan Rampart marks a hard border, with Horde-held plains to the south and woods guarded by night elves to the north. Sentinels and hostile woodland creatures threaten the line, so Kadrak keeps watch against incursions. Kadrak receives military reports from the Barrens and the logging camps deeper in Ashenvale. Couriers bring news from the Warsong Outriders, and he directs supplies and reinforcements to outposts such as Splintertree Post. Those who report to him are sent onward into the struggle for the forest.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_kadrak-41562f103682facb6440/1-0000.mp3", duration = 53.9428571, start = 0},
+  },
+}
+P.transport["npc:kaela-shadowspear"] = {
+  hash = "3bcc5f",
+  fullHash = "2a41cd",
+  text = "Kaela Shadowspear. Southwest of Windshear Crag, Kaela Shadowspear watches the Stonetalon wilderness as tensions rise. She works with fellow sentinels while new disruptions trouble the land. Kaela Shadowspear watches the passes southwest of Windshear Crag. The Horde presses into the Stonetalon Mountains, while goblin operations exploit the land's natural bounty. Beside Gaxim Rustfizzle, a gnome, she tracks threats reaching farther into night elf ancestral territory. Violence against nature has stirred the elementals and harmed the forest's ancient guardians. Kaela sends travelers to face the raging spirits and seeks what has corrupted the wounded treants who once guarded the Vale. She strives to restore peace before the land is scarred beyond repair.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_kaela-shadowspear-b436d897c5f858dfd4eb/1-0000.mp3", duration = 50.8604082, start = 0},
+  },
+}
+P.transport["npc:lieutenant-farren-orinelle"] = {
+  hash = "fb6a56",
+  fullHash = "87b4fe",
+  text = "Lieutenant Farren Orinelle. At Southshore's inn, Lieutenant Farren Orinelle leaves his duties to others and longs for a transfer south. Marshal Redpath has sent him to deal with the murlocs along the coast. Lieutenant Farren Orinelle spends his days at Southshore's inn, far from the Stormwind he favors. Sent north from Stormwind City, he finds Hillsbrad's contested shores a poor fit. He drinks and grumbles instead of patrolling the fields or planning defenses with Marshal Redpath. He waits for orders that will send him south. Marshal Redpath has tasked Lieutenant Farren Orinelle with clearing murlocs from the nearby shoreline. Orinelle leaves the muddy coast to passing travelers, asking them to kill the creatures and bring proof. He hopes their work will satisfy his superiors and speed his return to Stormwind.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_lieutenant-farren-orinelle-11f5041be0ed9ba23b4c/1-0000.mp3", duration = 57.364898, start = 0},
   },
 }
 P.transport["npc:magatha-grimtotem"] = {
@@ -249,12 +329,28 @@ P.transport["npc:magatha-grimtotem"] = {
     {file = "Audio/Transport/full_npc_magatha-grimtotem-c78939e0338d9df8c682/1-0000.mp3", duration = 84.3493878, start = 0},
   },
 }
+P.transport["npc:maggran-earthbinder"] = {
+  hash = "8ab025",
+  fullHash = "84f7ec",
+  text = "Maggran Earthbinder. At Sun Rock Retreat in the Stonetalon Mountains, Maggran Earthbinder leads the camp's defense. Cairne Bloodhoof sent the battle-worn tauren there to guard the Horde outpost. High Chieftain Cairne Bloodhoof sent Maggran Earthbinder to the Stonetalon Mountains to lead Sun Rock Retreat. Countless skirmishes and bloody campaigns have hardened him, taking from him some of the gentleness natural to his people.\n\nThe outpost was also meant to give Maggran respite. Its warm winds and mountain sunshine might ease his battle-worn spirit. Peace remains scarce in Stonetalon. From Sun Rock Retreat, Maggran coordinates defenses against Bloodfury harpies nesting in the peaks and gathers fighters to face predators across the crags.\n\nMaggran once survived an ambush by the giant spider Besseleth, and knows how deadly the wilderness can be. He often enlists travelers to kill regional predators before they overrun the outpost.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_maggran-earthbinder-6b11bce25a9a033f5e20/1-0000.mp3", duration = 68.9632653, start = 0},
+  },
+}
 P.transport["npc:magistrate-sevren"] = {
   hash = "3a159d",
   fullHash = "8ad99e",
   text = "Magistrate Sevren. In Brill, Magistrate Sevren directs the settlement’s defense and sends newcomers to steady the lands around the Undercity. From Brill’s town hall, Magistrate Sevren directs civil and strategic affairs north of the Undercity. New Forsaken arrive in Tirisfal Glades to find local troubles waiting. Sevren sends them to restore order, secure ruined places, and suppress threats in the surrounding hills. The dead of Tirisfal and their burial grounds are chief concerns for Magistrate Sevren. Scourge-aligned Rot Hide gnolls, graverobbers, and rogue undead threaten the graves and Sylvanas Windrunner’s growing dominion. Sevren seeks to reclaim ancestral tombs such as the Agamand Family Crypt. He also keeps deserters and uncooperative forces from undermining Forsaken authority.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_magistrate-sevren-a29ef7c2abfe8225587e/1-0000.mp3", duration = 58.7493878, start = 0},
+  },
+}
+P.transport["npc:makaba-flathoof"] = {
+  hash = "60580d",
+  fullHash = "60580d",
+  text = "Makaba Flathoof. At Camp Aparaje, Makaba Flathoof grieves for the home the Grimtotem took from him. Now he seeks Horde champions to strike back and keep his family safe. Makaba Flathoof grieves for Camp Aparaje, his home in the Stonetalon Mountains. Without warning, the Grimtotem clan struck and laid the settlement low. Many tauren seek peace and unity under Cairne Bloodhoof. Yet the Grimtotem spread discord and violence, leaving Makaba among the displaced and grieving survivors.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_makaba-flathoof-f4245626f0963d74faa2/1-0000.mp3", duration = 33.7763265, start = 0},
   },
 }
 P.transport["npc:mangletooth"] = {
@@ -291,10 +387,10 @@ P.transport["npc:mebok-mizzyrix"] = {
 }
 P.transport["npc:melor-stonehoof"] = {
   hash = "a9a451",
-  fullHash = "63866b",
-  text = "Melor Stonehoof. On Hunter Rise in Thunder Bluff, Melor Stonehoof sends Horde hunters to face dangerous beasts. Their trials across the Barrens and Thousand Needles test tracking and mettle. From Hunter Rise in Thunder Bluff, Melor Stonehoof watches the plains. To the tauren, hunting joins survival with spiritual balance and respect for nature’s greatest predators. He teaches Horde bowmen and bladesmen to honor that balance, sending promising stalkers to test their craft against legendary beasts. Melor sends hunters after elusive beasts that threaten the wilds. In the Barrens, they aid Sergra Darkthorn at the Crossroads. Then they pursue Steelsnap, a cunning and vicious hyena in Thousand Needles. These trials show whether hunters can outsmart and outfight central Kalimdor’s deadliest creatures. Those who prove their skill in the Barrens face beasts in distant lands. Melor sends seasoned hunters after Deadmire, an ancient crocolisk in the swamps of Dustwallow Marsh, and Frostmaw, a savage yeti in the Alterac Mountains. Each hunt tests whether a stalker has mastered the Hunter’s Way.",
+  fullHash = "61bbcd",
+  text = "Melor Stonehoof. On Hunter Rise in Thunder Bluff, Melor Stonehoof sends Horde hunters to face dangerous beasts. Their trials across the Barrens and Thousand Needles test tracking and mettle. Melor Stonehoof keeps a hunter's watch over the plains. To the tauren, hunting joins survival with spiritual balance and respect for nature’s greatest predators. He teaches Horde bowmen and bladesmen to honor that balance, sending promising stalkers to test their craft against legendary beasts. Melor sends hunters after elusive beasts that threaten the wilds. In the Barrens, they aid Sergra Darkthorn at the Crossroads. Then they pursue Steelsnap, a cunning and vicious hyena in Thousand Needles. These trials show whether hunters can outsmart and outfight central Kalimdor’s deadliest creatures. Those who prove their skill in the Barrens face beasts in distant lands. Melor sends seasoned hunters after Deadmire, an ancient crocolisk in the swamps of Dustwallow Marsh, and Frostmaw, a savage yeti in the Alterac Mountains. Each hunt tests whether a stalker has mastered the Hunter’s Way.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_melor-stonehoof-76c8b57a0fd4e16efb4f/1-0000.mp3", duration = 79.9869388, start = 0},
+    {file = "Audio/Transport/full_npc_melor-stonehoof-fbbddc0a5faa2a856ac2/1-0000.mp3", duration = 81.0318367, start = 0},
   },
 }
 P.transport["npc:menara-voidrender"] = {
@@ -313,20 +409,76 @@ P.transport["npc:morin-cloudstalker"] = {
     {file = "Audio/Transport/full_npc_morin-cloudstalker-884fb5597b59ae638e85/1-0000.mp3", duration = 46.5763265, start = 0},
   },
 }
-P.transport["npc:mull-thunderhorn"] = {
-  hash = "a88e3c",
-  fullHash = "a88e3c",
-  text = "Mull Thunderhorn. In Bloodhoof Village, Mull Thunderhorn keeps Mulgore’s sacred wells and the land’s balance. He serves the Earth Mother and guides young tauren as outside exploitation threatens the ancestral springs. From Bloodhoof Village, Mull Thunderhorn watches over Mulgore’s spiritual well-being. The nomadic tribes have gathered under High Chieftain Cairne Bloodhoof to make a permanent home, but greed and reckless expansion already threaten their lands. So Mull guides young braves setting out from Camp Narache and calls on them to guard their ancestors’ vital resources.",
+P.transport["npc:motega-firemane"] = {
+  hash = "3326d7",
+  fullHash = "3326d7",
+  text = "Motega Firemane. At Whitereach Post, Motega Firemane studies the beasts of Thousand Needles. A serpent spirit’s vengeance and his young assistant’s mishaps keep drawing him from his work. Motega Firemane came south to Thousand Needles four years after the Third War. He studies the beasts that survive among its towering mesas. His young assistant, Pao'ka Swiftmountain, came with him, though Pao'ka’s protective father had been reluctant to let him leave Mulgore. Motega made camp at Whitereach Post with Kanati Greycloud. He hoped to observe nature in peace, but dangers on the canyon floor often force him to fight for survival.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_mull-thunderhorn-3a7df5aa7bfba0ed2d7e/1-0000.mp3", duration = 37.5379592, start = 0},
+    {file = "Audio/Transport/full_npc_motega-firemane-cb26dcf08129bb7a82a8/1-0000.mp3", duration = 41.482449, start = 0},
+  },
+}
+P.transport["npc:mull-thunderhorn"] = {
+  hash = "b36faa",
+  fullHash = "b36faa",
+  text = "Mull Thunderhorn. In Bloodhoof Village, Mull Thunderhorn keeps Mulgore’s sacred wells and the land’s balance. He serves the Earth Mother and guides young tauren as outside exploitation threatens the ancestral springs. Mulgore's spiritual well-being is Mull Thunderhorn's charge. The nomadic tribes have gathered under High Chieftain Cairne Bloodhoof to make a permanent home, but greed and reckless expansion already threaten their lands. So Mull guides young braves setting out from Camp Narache and calls on them to guard their ancestors’ vital resources.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_mull-thunderhorn-3f7bb83a44ee5c8fe0f3/1-0000.mp3", duration = 36.6236735, start = 0},
+  },
+}
+P.transport["npc:onyxia"] = {
+  hash = "3dd29c",
+  fullHash = "3dd29c",
+  text = "Onyxia. In Dustwallow Marsh, Onyxia tends her brood and schemes to bring the mortal realms under black dragonflight rule. She is Deathwing’s daughter, while her brother Nefarian gathers armies in Blackrock Spire.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_onyxia-9b5dc1469fcde4265483/1-0000.mp3", duration = 19.1738776, start = 0},
   },
 }
 P.transport["npc:orgnil-soulscar"] = {
-  hash = "ae1db4",
-  fullHash = "ae1db4",
-  text = "Orgnil Soulscar. At Razor Hill, Orgnil Soulscar watches for danger among the orcs of Durotar. He gathers reports and helps direct defenses, with the Burning Blade cult in the canyons foremost in his thoughts. Orgnil Soulscar watches for hidden threats across Durotar from Razor Hill. Grunt patrols guard against Alliance forces and centaur raiders, while he searches for danger among the orcs themselves. Scouts bring reports from across the region. Orgnil studies them for signs of corrupt rites and secret gatherings.",
+  hash = "cead78",
+  fullHash = "cead78",
+  text = "Orgnil Soulscar. At Razor Hill, Orgnil Soulscar watches for danger among the orcs of Durotar. He gathers reports and helps direct defenses, with the Burning Blade cult in the canyons foremost in his thoughts. Some enemies of the orcs never show themselves in the open, and Orgnil Soulscar knows it. Grunt patrols guard against Alliance forces and centaur raiders, while he searches for danger among the orcs themselves. Scouts bring reports from across the region. Orgnil studies them for signs of corrupt rites and secret gatherings.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_orgnil-soulscar-2a29124f900cccf4b149/1-0000.mp3", duration = 33.7763265, start = 0},
+    {file = "Audio/Transport/full_npc_orgnil-soulscar-a52e98ecd267541aabfe/1-0000.mp3", duration = 35.5004082, start = 0},
+  },
+}
+P.transport["npc:orgrim-doomhammer"] = {
+  hash = "5d6780",
+  fullHash = "f63856",
+  text = "Orgrim Doomhammer. During the Second War, Orgrim Doomhammer led the Old Horde as its supreme Warchief. He became one of history’s greatest orc warriors. He died freeing the internment camps in the Arathi Highlands, but his legacy lives on in Orgrimmar and through Thrall, who inherited his warhammer and black plate armor. Orgrim Doomhammer rose from second-in-command to become Chieftain of the Blackrock clan. Gul'dan offered him demonic blood, but Orgrim refused and kept his doubts hidden beneath fierce loyalty. Near the end of the First War, he turned against the Shadow Council after its treachery and the murder of his childhood friend Durotan.\n\nOrgrim slew Blackhand in honorable combat and took the mantle of Warchief. He purged Gul'dan's warlocks and led the Horde across the Eastern Kingdoms during the Second War. A devastating strategist, he drove human kingdoms to the brink of ruin. Gul'dan's betrayal split his forces, and Orgrim was defeated and captured outside Blackrock Spire. Orgrim Doomhammer escaped human captivity and lived in hiding until he met Thrall, Durotan's orphaned son. The young shaman's vision gave Orgrim new purpose, and he rallied the remaining orcish clans to storm the internment camps and free their people.\n\nDuring a fierce battle at an encampment in the Arathi Highlands, a lance struck the Warchief from behind. As he lay dying, Orgrim gave Thrall his black plate armor, his ancestral weapon, the Doomhammer, and the title of Warchief. The liberated outpost was renamed Hammerfall in his honor, and the newly founded capital in Durotar was named Orgrimmar.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_orgrim-doomhammer-11f2f857fd990ae7d5f5/1-0000.mp3", duration = 133.877551, start = 0},
+  },
+}
+P.transport["npc:pelturas-whitemoon"] = {
+  hash = "27de2d",
+  fullHash = "27de2d",
+  text = "Pelturas Whitemoon. In Astranaar, Pelturas Whitemoon is fighting to save his gravely ill daughter, Relara. He seeks aid from herbalist Orendil Broadleaf and Alliance travelers, who search Ashenvale for sacred remedies. Young Relara and her father, Pelturas Whitemoon, make a quiet home in Astranaar. Father and daughter often gather moonstones at Fallen Sky Lake. Then Relara falls critically ill with a mysterious affliction, and Pelturas turns from their quiet days to the urgent work of saving her. Astranaar faces dangers on many fronts, but all his thoughts are on his daughter.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_pelturas-whitemoon-fbaa824eafb38c6c9c63/1-0000.mp3", duration = 43.4938776, start = 0},
+  },
+}
+P.transport["npc:raene-wolfrunner"] = {
+  hash = "1f5ce7",
+  fullHash = "163225",
+  text = "Raene Wolfrunner. In Astranaar, Raene Wolfrunner directs the Sentinels as Ashenvale faces threats from the Horde and corrupted furbolg tribes. Korra, her saber cat, and Dagri, her wolf, remain close at hand. Raene Wolfrunner keeps watch in Astranaar with Korra, her saber cat, and Dagri, her wolf. As a Sentinel officer, she oversees patrols throughout Ashenvale and gathers intelligence from beyond the forest. She sends scouts such as Kaela Shadowspear into neighboring regions, including the Stonetalon Mountains. Raene works to halt the corruption spreading among Ashenvale’s native denizens. She directs campaigns against hostile furbolg tribes, including strikes on Foulweald camps that harass travelers and efforts to remove rising Thistlefur leaders. Her scouts watch for changes in furbolg behavior. Under her command, they guard local settlements and passing travelers against coordinated ambushes.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_raene-wolfrunner-e36f2704ed7899b2d381/1-0000.mp3", duration = 65.3583673, start = 0},
+  },
+}
+P.transport["npc:rorian-the-dayseeker"] = {
+  hash = "56d04e",
+  fullHash = "840228",
+  text = "Rorian the Dayseeker. In Thendal Village, young Skyborne look to Rorian the Dayseeker as they approach adulthood. He teaches them to survive, honor tradition, and serve their island home. In Thendal Village on Zephras Isle, Rorian the Dayseeker guides young Skyborne through the passage into adulthood. Under his calm instruction, fledglings face a traditional rite that marks their readiness to defend and support their island home. Rorian also directs promising fledglings toward callings suited to their talents. Aspiring warriors, hunters, rogues, mages, shamans, and druids find trainers across the isle through his guidance. When elemental disturbances trouble the island, he alerts them and teaches them to preserve its balance.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_rorian-the-dayseeker-ab20a5c41b116d2148f5/1-0000.mp3", duration = 55.0922449, start = 0},
+  },
+}
+P.transport["npc:senani-thunderheart"] = {
+  hash = "720529",
+  fullHash = "d1766d",
+  text = "Senani Thunderheart. At Splintertree Post in Ashenvale, Senani Thunderheart tests hunters sent against the forest’s fiercest predators. Her trials hone their skill and thin the beasts near Horde territory. At Splintertree Post, Senani Thunderheart keeps the tauren hunting traditions alive in Ashenvale. Far from Mulgore’s open plains, she sends Horde hunters after the forest’s great beasts. The trials test their skill at tracking and fighting. For Senani, the hunt is an honorable challenge and a way to survive in a wild, contested land. Senani sends hunters after three feared predators: Ursangous the bear, Shadumbra the cat, and Sharptalon the hippogryph. Their tokens are a paw, a head, and a claw. Claiming them marks a hunter’s passage. It also shows respect for the land and mastery of its fiercest beasts.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_senani-thunderheart-f2d30e260df263e06820/1-0000.mp3", duration = 61.3093878, start = 0},
   },
 }
 P.transport["npc:shadow-priest-allister"] = {
@@ -339,10 +491,18 @@ P.transport["npc:shadow-priest-allister"] = {
 }
 P.transport["npc:shadow-priest-sarvis"] = {
   hash = "e2b908",
-  fullHash = "a437e8",
-  text = "Shadow Priest Sarvis. In Deathknell's ruined chapel, Shadow Priest Sarvis gives the newly awakened Forsaken purpose and direction. In Deathknell, Shadow Priest Sarvis guides Forsaken who have just risen from their graves. The awakening can be harsh and frightening. Some lose their minds to frenzy or despair, so Sarvis gives the newly risen a purpose. He sends them to put down the mindless corpses roaming the cemetery and guard Deathknell's borders against the Scourge. Shadow Priest Sarvis directs Deathknell's defenses against threats in Tirisfal Glades. Scourge forces test the town's perimeter, so Sarvis sends novices to gather vital intelligence and face trials of arms. The Forsaken must hold Deathknell against those forces.",
+  fullHash = "54bd32",
+  text = "Shadow Priest Sarvis. In Deathknell's ruined chapel, Shadow Priest Sarvis gives the newly awakened Forsaken purpose and direction. Forsaken rise from their graves at Deathknell, and Shadow Priest Sarvis is there to meet them. The awakening can be harsh and frightening. Some lose their minds to frenzy or despair, so Sarvis gives the newly risen a purpose. He sends them to put down the mindless corpses roaming the cemetery and guard Deathknell's borders against the Scourge. Shadow Priest Sarvis directs Deathknell's defenses against threats in Tirisfal Glades. Scourge forces test the town's perimeter, so Sarvis sends novices to gather vital intelligence and face trials of arms. The Forsaken must hold Deathknell against those forces.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_shadow-priest-sarvis-23b3913474a40e3dee5d/1-0000.mp3", duration = 52.715102, start = 0},
+    {file = "Audio/Transport/full_npc_shadow-priest-sarvis-c7a9e1febcf05101c3e8/1-0000.mp3", duration = 55.04, start = 0},
+  },
+}
+P.transport["npc:shael-dryn"] = {
+  hash = "cf873a",
+  fullHash = "cf873a",
+  text = "Shael'dryn. At the Moonwell of Purity, Shael'dryn watches corruption spread through Ashenvale. East of Iris Lake, she gives night elf scouts and Astranaar's sentinels relics tainted by demonic and foul influences. Shael'dryn keeps watch with the night elf sentinels over Ashenvale's eastern approaches. When corruption reaches local wildlife or tainted relics threaten the land's harmony, she draws on her knowledge of nature. Her guidance helps adventurers restore spiritual balance.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_shael-dryn-fe9f4aa8c3714a862a47/1-0000.mp3", duration = 35.7093878, start = 0},
   },
 }
 P.transport["npc:shenthul"] = {
@@ -355,10 +515,10 @@ P.transport["npc:shenthul"] = {
 }
 P.transport["npc:sputtervalve"] = {
   hash = "5b5869",
-  fullHash = "4ab2d9",
-  text = "Sputtervalve. In Ratchet, Sputtervalve races to finish shredder research for the Tinkers' Union. Director Riddlevox sets crushing deadlines, so Sputtervalve hires adventurers to steal designs from the rival Venture Company. In Ratchet, goblin engineer Sputtervalve answers to Director Riddlevox of the Tinkers' Union. He oversees shredder development, and the work has grown brutal. Mechanization moves fast, the Venture Company presses hard, and his own prototypes are few. With the deadline near, Sputtervalve fears admitting failure to the Union. So he turns to a familiar goblin practice: stealing better designs from those who made them first. The Venture Company's drilling operation at the Sludge Fen, to the northwest, is Sputtervalve's chief target. Its latest shredders have interchangeable hands, refined control grips, and advanced inner workings. Among them is the elusive samophlange. Sputtervalve sent his associate Wizzlecrank into the Fen for field research, but Wizzlecrank became trapped. Now Sputtervalve hires wandering mercenaries to recover the stolen technology and rescue his partner. Sputtervalve also helps with strange curiosities found in the Barrens. Adventurers sometimes bring him bizarre artifacts corrupted in the Wailing Caverns, such as a glowing shard. Though machinery is his trade, he knows the local land well. He points those who bring him such things toward the isolated druids encamped above the caverns.",
+  fullHash = "95e4fa",
+  text = "Sputtervalve. In Ratchet, Sputtervalve races to finish shredder research for the Tinkers' Union. Director Riddlevox sets crushing deadlines, so Sputtervalve hires adventurers to steal designs from the rival Venture Company. Sputtervalve is a goblin engineer, and he answers to Director Riddlevox. He oversees shredder development, and the work has grown brutal. Mechanization moves fast, the Venture Company presses hard, and his own prototypes are few. With the deadline near, Sputtervalve fears admitting failure to the Union. So he turns to a familiar goblin practice: stealing better designs from those who made them first. The Venture Company's drilling operation at the Sludge Fen, to the northwest, is Sputtervalve's chief target. Its latest shredders have interchangeable hands, refined control grips, and advanced inner workings. Among them is the elusive samophlange. Sputtervalve sent his associate Wizzlecrank into the Fen for field research, but Wizzlecrank became trapped. Now Sputtervalve hires wandering mercenaries to recover the stolen technology and rescue his partner. Sputtervalve also helps with strange curiosities found in the Barrens. Adventurers sometimes bring him bizarre artifacts corrupted in the Wailing Caverns, such as a glowing shard. Though machinery is his trade, he knows the local land well. He points those who bring him such things toward the isolated druids encamped above the caverns.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_sputtervalve-1868f0a221a0f1375c31/1-0000.mp3", duration = 94.6155102, start = 0},
+    {file = "Audio/Transport/full_npc_sputtervalve-030ff38fbcd282578616/1-0000.mp3", duration = 94.0146939, start = 0},
   },
 }
 P.transport["npc:strahad-farsan"] = {
@@ -409,12 +569,28 @@ P.transport["npc:thrall"] = {
     {file = "Audio/Transport/full_npc_thrall-97b31bfcc267404eb5e0/1-0000.mp3", duration = 129.802449, start = 0},
   },
 }
+P.transport["npc:thyn-tel-bladeweaver"] = {
+  hash = "eb3745",
+  fullHash = "eb3745",
+  text = "Thyn'tel Bladeweaver. On Darnassus's Warrior's Terrace, Thyn'tel Bladeweaver searches for the vanished Priestess Velinde Starsong. She sends trusted Alliance adventurers to seek clues to Velinde's whereabouts and the mystery of the Scythe of Elune. Thyn'tel Bladeweaver, a night elf sentinel, has taken up the case of a priestess from Ashenvale. Priestess Velinde Starsong vanished without a word, and Thyn'tel will not let her trail go cold. She fears grave forces may be involved, so she sends trusted adventurers to search Velinde's belongings and learn where her journey led.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_thyn-tel-bladeweaver-44880fab8ba8234a1e23/1-0000.mp3", duration = 42.9191837, start = 0},
+  },
+}
+P.transport["npc:tirion-fordring"] = {
+  hash = "ef1889",
+  fullHash = "e9f13d",
+  text = "Tirion Fordring. Beside the Thondroril River, Tirion Fordring watches Lordaeron's tragedy unfold from exile. Once a paladin and lord of Mardenholde Keep, he lost his title and lands for honoring an oath to an enemy orc. Now he worries for his son. Before Lordaeron fell, Tirion Fordring was among its finest knights. He served as a paladin of the Knights of the Silver Hand, founded by Archbishop Alonsus Faol during the Second War. With plate, hammer, and faith in the Holy Light, he fought the Old Horde. His fellow knights revered him as a steadfast example of the Light's power. After the Second War, Tirion governed Hearthglen from Mardenholde Keep with his wife Karandra and their young son Taelan. Then he met Eitrigg, an aged orc warrior living as a hermit, and saw honor in him. Tirion promised to protect Eitrigg.\n\nWhen Alliance authorities found the orc, Tirion fought his own countrymen to keep that oath. The Alliance of Lordaeron stripped Tirion of his nobility, and the Silver Hand cast him out. He was banished, while Uther spared Karandra and Taelan from the sentence.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_tirion-fordring-3e91122c445b02173c5a/1-0000.mp3", duration = 89.0253061, start = 0},
+  },
+}
 P.transport["npc:tonga-runetotem"] = {
   hash = "a0d213",
-  fullHash = "68ba10",
-  text = "Tonga Runetotem. At the Crossroads, Tonga Runetotem seeks the sickness harming the Barrens' oases. Sent from Thunder Bluff, the tauren druid studies the corruption spreading through the region's wildlife before the fragile ecosystem fails. At the Crossroads, Tonga Runetotem studies the changing land of the Barrens. His elders sent him from Mulgore, and he knows the dry savannah well. Travelers see scrub and predators, but Tonga watches for signs of the land's health. Lately, those signs have grown troubling. He seeks travelers to help investigate the scattered oases, the heart of life across the savannah. Tonga bears the Runetotem clan name and the druidic heritage championed by Archdruid Hamuul Runetotem. Hamuul keeps ties with the Cenarion Circle and studies in Moonglade's sacred groves, while scouts like Tonga serve on the frontier. Tonga draws on Moonglade's botanical wisdom to prepare healing salves and counter poisons. His work puts the young tauren druidic tradition to use within the fledgling Horde.",
+  fullHash = "0dd1a5",
+  text = "Tonga Runetotem. At the Crossroads, Tonga Runetotem seeks the sickness harming the Barrens' oases. Sent from Thunder Bluff, the tauren druid studies the corruption spreading through the region's wildlife before the fragile ecosystem fails. The land of the Barrens is changing, and Tonga Runetotem has taken notice. His elders sent him from Mulgore, and he knows the dry savannah well. Travelers see scrub and predators, but Tonga watches for signs of the land's health. Lately, those signs have grown troubling. He seeks travelers to help investigate the scattered oases, the heart of life across the savannah. Tonga bears the Runetotem clan name and the druidic heritage championed by Archdruid Hamuul Runetotem. Hamuul keeps ties with the Cenarion Circle and studies in Moonglade's sacred groves, while scouts like Tonga serve on the frontier. Tonga draws on Moonglade's botanical wisdom to prepare healing salves and counter poisons. His work puts the young tauren druidic tradition to use within the fledgling Horde.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_tonga-runetotem-fc5408af890a462fe77a/1-0000.mp3", duration = 71.5755102, start = 0},
+    {file = "Audio/Transport/full_npc_tonga-runetotem-d00845142cf319d68310/1-0000.mp3", duration = 73.5346939, start = 0},
   },
 }
 P.transport["npc:turak-runetotem"] = {
@@ -489,20 +665,36 @@ P.transport["subzone:apothecarium"] = {
     {file = "Audio/Transport/full_subzone_apothecarium-3cfa8205f160536c0c33/1-0000.mp3", duration = 79.9085714, start = 0},
   },
 }
+P.transport["subzone:astranaar"] = {
+  hash = "495cf6",
+  fullHash = "2f3c7a",
+  text = "Astranaar. Across its island in central Ashenvale, Astranaar offers refuge to Alliance travelers as threats gather in the forest. The old forest road runs beside the settlement, where furbolgs, satyrs, and the Horde endanger the Night Elves’ hold. Wooden footbridges lead from Astranaar’s island to the mainland across the forest lake. This is Ashenvale’s largest night elven settlement, where sentinels, priests, and artisans watch over the woodland. Travelers can find an inn, traders, and an expert leatherworker. From the high perches, a flight master sends hippogryphs to distant outposts across Kalimdor. Lanterns shine over Astranaar’s quiet waters, yet the town stays ready for attack. Raene Wolfrunner and other local leaders direct patrols and defenses against the corrupted Thistlefur furbolgs advancing from the north. The Sentinels fear the furbolgs may assault the settlement.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_astranaar-8ed2c99fa66511f88100/1-0000.mp3", duration = 65.7502041, start = 0},
+  },
+}
+P.transport["subzone:azurelode-mine"] = {
+  hash = "98170d",
+  fullHash = "d3b233",
+  text = "Azurelode Mine. Southshore's militia guards the human laborers at Azurelode Mine, whose iron feeds the Alliance war effort in southwestern Hillsbrad. Just west of Southshore, Azurelode Mine cuts into the coastal ridges, beyond the open farmland. Human miners work deep underground under Foreman Bonds's watch, drawing iron for arms and armor. That iron helps Alliance defenders hold the region against the Undercity. Southshore's garrisons and town militia rely on Azurelode Mine for most of their raw iron. So Tarren Mill targets the workers and guards, seeking to break the supply lines that sustain Hillsbrad's human strongholds.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_azurelode-mine-dedbdc10e392431a5051/1-0000.mp3", duration = 43.7812245, start = 0},
+  },
+}
 P.transport["subzone:bael-dun-digsite"] = {
   hash = "1da3fe",
-  fullHash = "6d63a9",
-  text = "Bael'dun Digsite. Dwarven prospectors dig into the western hills of Mulgore at Bael'dun Digsite. Their search for ancient Titan relics has brought them against the tauren, who see the work as an insult to the Earth Mother. Dwarven prospectors cut into the mountain slopes of western Mulgore. Their camp marks the southernmost reach of the Explorers' League expedition based at Bael Modan in the southern Barrens. They seek ancient Titan relics buried beneath the plains, bringing picks, shovels, and blasting powder. They heed neither borders nor the spiritual traditions of the newly settled tribes. The Bloodhoof tribe sees the digging as an assault on the Earth Mother. Baine Bloodhoof urged caution and warned the dwarves to leave, but they would not abandon their trenches. With diplomacy failed, the tauren resolved to break the expedition's tools and drive out the miners before their work cuts deeper into Mulgore's sacred earth.",
+  fullHash = "1df873",
+  text = "Bael'dun Digsite. Dwarven prospectors dig into the western hills of Mulgore at Bael'dun Digsite. Their search for ancient Titan relics has brought them against the tauren, who see the work as an insult to the Earth Mother. Western Mulgore is tauren country, yet dwarven prospectors have cut into its mountain slopes. Their camp marks the southernmost reach of the Explorers' League expedition based at Bael Modan in the southern Barrens. They seek ancient Titan relics buried beneath the plains, bringing picks, shovels, and blasting powder. They heed neither borders nor the spiritual traditions of the newly settled tribes. The Bloodhoof tribe sees the digging as an assault on the Earth Mother. Baine Bloodhoof urged caution and warned the dwarves to leave, but they would not abandon their trenches. With diplomacy failed, the tauren resolved to break the expedition's tools and drive out the miners before their work cuts deeper into Mulgore's sacred earth.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_bael-dun-digsite-3237dedd13a7e14d1c44/1-0000.mp3", duration = 67.8922449, start = 0},
+    {file = "Audio/Transport/full_subzone_bael-dun-digsite-a877344f0a97f56b5b89/1-0000.mp3", duration = 70.0604082, start = 0},
   },
 }
 P.transport["subzone:bael-dun-keep"] = {
   hash = "6ce2f8",
-  fullHash = "a85938",
-  text = "Bael'dun Keep. Dwarven forces hold Bael'dun Keep above the Bael Modan excavation in the southern Barrens. Under General Twinbraid, the keep anchors the Alliance's contested presence and draws the surrounding Horde into violent conflict. Bael'dun Keep guards the Bael Modan excavation in the southern Barrens. Dwarven architect Haggis Boatmurder designed the stronghold to protect the Prospectors and archaeologists searching the trenches for ancient titan artifacts. Ironworks and artillery arm its garrison. From here, the dwarves watch the area, secure their supply lines, and carry Alliance military power into Kalimdor's heartland. The keep and its adjoining digsite drove the local Stonespire tribe of tauren from their ancestral home. Bael'dun remains a flashpoint in the Barrens, and nearby Horde outposts see it as a brazen military intrusion. Gann Stonespire wages a personal war of vengeance against the invaders. Aggrieved tauren, opportunistic scouts, and suspicious outposts such as Camp Taurajo keep the fortress under threat of raids and sabotage.",
+  fullHash = "2ab0e5",
+  text = "Bael'dun Keep. Dwarven forces hold Bael'dun Keep above the Bael Modan excavation in the southern Barrens. Under General Twinbraid, the keep anchors the Alliance's contested presence and draws the surrounding Horde into violent conflict. Far from Ironforge, the dwarves have planted a stronghold in the southern Barrens. Dwarven architect Haggis Boatmurder designed the stronghold to protect the Prospectors and archaeologists searching the trenches for ancient titan artifacts. Ironworks and artillery arm its garrison. From here, the dwarves watch the area, secure their supply lines, and carry Alliance military power into Kalimdor's heartland. The keep and its adjoining digsite drove the local Stonespire tribe of tauren from their ancestral home. Bael'dun remains a flashpoint in the Barrens, and nearby Horde outposts see it as a brazen military intrusion. Gann Stonespire wages a personal war of vengeance against the invaders. Aggrieved tauren, opportunistic scouts, and suspicious outposts such as Camp Taurajo keep the fortress under threat of raids and sabotage.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_bael-dun-keep-cd257735c007efd1d535/1-0000.mp3", duration = 78.602449, start = 0},
+    {file = "Audio/Transport/full_subzone_bael-dun-keep-e446f876a08995aa4789/1-0000.mp3", duration = 77.1918367, start = 0},
   },
 }
 P.transport["subzone:bael-modan"] = {
@@ -526,7 +718,15 @@ P.transport["subzone:bandarion-keep"] = {
   fullHash = "0a01e3",
   text = "Bandarion Keep. At Bandarion Keep, defenders watch the coast and the woodland for danger. Near the Whispering Forest, the outpost bears Garek Bandarion’s name and is bound to Tyr's Watch. Bandarion Keep guards western Tirisfal Glades near the Whispering Forest. Named for Garek Bandarion, the stronghold is closely bound to Tyr's Watch. Quartermaster Jorin Croge works to keep the garrison supplied. Yet the keep lies far from the courtyards of the Undercity. Threats press Bandarion Keep from several directions. Vile Fin murlocs raid the nearby waters, while the Scarlet Crusade tests the defenders in skirmishes. Mindless Scourge thralls wander through the gloom. Some paladins have struggled to accept their unlife as Forsaken and have fallen to madness. They turn their weapons against their own kindred.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_bandarion-keep-bf4bdf0a7d6254d2c347/1-0000.mp3", duration = 55.7191837, start = 0},
+    {file = "Audio/Transport/full_subzone_bandarion-keep-a3cf125a99ff13644443/1-0000.mp3", duration = 56.7902041, start = 0},
+  },
+}
+P.transport["subzone:bathran-s-haunt"] = {
+  hash = "8faa1f",
+  fullHash = "cb6847",
+  text = "Bathran's Haunt. Forsaken herbalists harvest rare plants at Bathran's Haunt, east of the Zoram Strand in northwestern Ashenvale. Their work is withering the woodland around the ancient kaldorei ruin. Crumbling night elf pillars rise north of the Ruins of Ordil'Aran, caught in Ashenvale's thick foliage. Once a tranquil kaldorei relic, Bathran's Haunt now shelters Forsaken herbalists and their enforcers. They work among broken marble in an open-air laboratory, gathering rare woodland reagents for experiments. As they harvest, grass rots brown and blossoms wilt. Decay creeps through the grove, blighting the ancient soil. Bathran's Hair grows only among these stones, and it is a unique remedial herb. Night elf and Alliance scouts see its harvest as desecration of sacred elven soil. Forsaken herbalists seek the plant's potent properties, and the Horde has an interest in its yield. Yet the Forsaken keep their methods secret. The corrupted earth draws suspicion from outsiders and allies alike.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_bathran-s-haunt-570283ff743ac197f115/1-0000.mp3", duration = 77.3485714, start = 0},
   },
 }
 P.transport["subzone:beren-s-peril"] = {
@@ -538,11 +738,19 @@ P.transport["subzone:beren-s-peril"] = {
   },
 }
 P.transport["subzone:blackthorn-ridge"] = {
-  hash = "868e30",
-  fullHash = "868e30",
-  text = "Blackthorn Ridge. At Blackthorn Ridge, Razormane quilboar guard the southern Barrens north of Razorfen Kraul. Brine, an orc shaman, watches from a camp above a pool of unusually pure mountain water. Beside Razorfen Kraul, Blackthorn Ridge rises through thickets of sharp briars. The Razormane quilboar claim these slopes as ancestral ground. They use the thorn barriers to ambush outsiders and skirmish across the southern Barrens. Travelers still seek the ridge despite the danger, drawn by Brine, a hermit orc shaman. His camp overlooks a spring famed across Kalimdor for its clear, spiritually pure water.",
+  hash = "d951a8",
+  fullHash = "d951a8",
+  text = "Blackthorn Ridge. At Blackthorn Ridge, Razormane quilboar guard the southern Barrens north of Razorfen Kraul. Brine, an orc shaman, watches from a camp above a pool of unusually pure mountain water. Beside Razorfen Kraul, Blackthorn Ridge rises through thickets of sharp briars. The Razormane quilboar claim these slopes as ancestral ground. They use the thorn barriers to ambush outsiders and skirmish across the southern Barrens. Travelers still seek the ridge despite the danger, drawn by Brine, a hermit orc shaman. Her camp overlooks a spring famed across Kalimdor for its clear, spiritually pure water.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_blackthorn-ridge-2d267db69143c675b072/1-0000.mp3", duration = 35.7877551, start = 0},
+    {file = "Audio/Transport/full_subzone_blackthorn-ridge-eeacaf7e4f9fe9f47cab/1-0000.mp3", duration = 44.9044898, start = 0},
+  },
+}
+P.transport["subzone:blackwolf-river"] = {
+  hash = "544ef0",
+  fullHash = "544ef0",
+  text = "Blackwolf River. Through Windshear Crag, Blackwolf River carries runoff from the Venture Company's logging and industrial work. Its waters flow down from Cragpool Lake. Fed by Cragpool Lake, Blackwolf River runs through Windshear Crag. Venture Company loggers cut the surrounding woods with heavy machinery and buzzsaws. Sludge, oil, and logging waste drain into the current, carrying the cost of the company's work through the basin.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_blackwolf-river-15713c6bd854325e7b83/1-0000.mp3", duration = 25.1820408, start = 0},
   },
 }
 P.transport["subzone:bladefist-bay"] = {
@@ -561,12 +769,44 @@ P.transport["subzone:bloodhoof-village"] = {
     {file = "Audio/Transport/full_subzone_bloodhoof-village-74b36c4dbc3e3645c6cd/1-0000.mp3", duration = 64.9404082, start = 0},
   },
 }
+P.transport["subzone:bloodtooth-camp"] = {
+  hash = "d3989a",
+  fullHash = "d3989a",
+  text = "Bloodtooth Camp. In central Ashenvale, Bloodtooth Camp lies west of the Falfarren River. Ran Bloodtooth leads the corrupted furbolgs, who attack anyone approaching. Alliance scouts seek to cleanse the surrounding woodlands. Furbolgs of the Bloodtooth clan have raised a settlement southwest of the southern Moonwell. The furbolgs were once bound to Kalimdor’s sacred wilderness, but lingering spiritual corruption has consumed their tribe. Ran Bloodtooth commands the crude settlement. His followers attack travelers and night elven protectors alike.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_bloodtooth-camp-4a39a6336e404192f9e9/1-0000.mp3", duration = 38.4783673, start = 0},
+  },
+}
+P.transport["subzone:bough-shadow"] = {
+  hash = "fcc48c",
+  fullHash = "fcc48c",
+  text = "Bough Shadow. In northeastern Ashenvale, Bough Shadow lies east of Forest Song beneath a colossal Great Tree. Its roots surround an ancient portal into the Emerald Dream. At Bough Shadow, the Great Tree’s roots wind around a natural crossing into the Emerald Dream. The Green Dragonflight guards the quiet grove. Emerald drakes such as Phantim and Dreamstalker circle above the canopy. Emeraldon dragonspawn and oracles patrol the swirling green portal at the tree’s base. Mortals who approach without permission are turned away.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_bough-shadow-ad2e4ef815ab4c4d5ee3/1-0000.mp3", duration = 43.52, start = 0},
+  },
+}
 P.transport["subzone:boulder-lode-mine"] = {
   hash = "bb8084",
   fullHash = "fcd830",
   text = "Boulder Lode Mine. In the northeastern Barrens, the Venture Company tears into Boulder Lode Mine for its riches. Orcish banners and watchtowers mark a claim the Horde once held. Weathered orcish works frame the mine mouth. They show that the Horde once held or founded the claim. Now Venture Company overseers and enforcers answer to Boss Copperplug. The goblin syndicate strips the canyon for minerals, gems, and machinery, with little care for the land or its workers. Riches from the mine have drawn attention from Ratchet. Wharfmaster Dizzywig has sent mercenaries after a rumored massive emerald found in the tunnels. Engineers seeking to understand goblin machinery also know that Boss Copperplug keeps key operating manuals in his camp.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_boulder-lode-mine-c8bee3b24a9314e0efaa/1-0000.mp3", duration = 49.8677551, start = 0},
+  },
+}
+P.transport["subzone:boulderslide-cavern"] = {
+  hash = "7b4c82",
+  fullHash = "7b4c82",
+  text = "Boulderslide Cavern. Boulderslide kobolds dig deep in Boulderslide Cavern, at the far end of Boulderslide Ravine. They search the stone for glowing mineral formations. Boulderslide kobolds have carved a stronghold into the Stonetalon crags. They dig frantically for resonite, a rare purple crystal embedded in the stone. Its glow carries traces of earthen magic, and the kobolds turn fiercely against anyone who approaches their excavation.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_boulderslide-cavern-283221a2b4de5cacd90a/1-0000.mp3", duration = 29.204898, start = 0},
+  },
+}
+P.transport["subzone:boulderslide-ravine"] = {
+  hash = "3c8a0f",
+  fullHash = "f07006",
+  text = "Boulderslide Ravine. Along Webwinder Path, Boulderslide Ravine cuts through the central peaks of the Stonetalon Mountains. Horde and Alliance fighting rarely reaches this quiet pass. Rocky slopes lead toward Boulderslide Cavern, while wild mountain beasts roam the heights. Boulderslide Ravine is a narrow pass leading to a subterranean lair deep in the mountains. Loggers, night elves, and the Horde fight over timber and sacred glades elsewhere in the region, but soldiers rarely enter this narrow pass. Mountain rams and crag beasts roam its ledges and sheer walls. Cliff Stormers are among them. Prospectors watch the slopes for rich mineral veins on the way toward the deeper cavern network. Across from Boulderslide Cavern's entrance, a small cave looks over the ravine. Rough torches light weathered supply barrels and primitive tribal paintings. The designs resemble ancient tauren art. They suggest native tribes once traveled through these crags or took shelter here, long before modern conflict reached the mountains.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_boulderslide-ravine-83c21acedacf50429ea5/1-0000.mp3", duration = 66.5861224, start = 0},
   },
 }
 P.transport["subzone:brambleblade-ravine"] = {
@@ -617,12 +857,28 @@ P.transport["subzone:burning-blade-coven"] = {
     {file = "Audio/Transport/full_subzone_burning-blade-coven-c29e93bd873cf429ea4c/1-0000.mp3", duration = 72.6204082, start = 0},
   },
 }
-P.transport["subzone:camp-taurajo"] = {
-  hash = "480a32",
-  fullHash = "480a32",
-  text = "Camp Taurajo. At Camp Taurajo, travelers find shelter and a road west into Mulgore. The tauren camp offers supplies, mentors, and wind rider routes across the plains and central Kalimdor. From Camp Taurajo, you can take the pass west into Mulgore. For young tauren leaving Bloodhoof Village, the camp is often their first glimpse of the wider Barrens. Dry scrubland and rugged mesas surround this outpost and trading hub. Hunters, leathercrafters, and field herbalists find shelter here. Wind riders carry travelers to Thunder Bluff, the Crossroads, and Freewind Post farther south.",
+P.transport["subzone:calmbreeze-inn"] = {
+  hash = "8baf22",
+  fullHash = "8baf22",
+  text = "Calmbreeze Inn. In Shen'dar Village and Valaanar, Calmbreeze Inns offer travelers rest on Zephras Isle. Both provide shelter and local services. Travelers can rest at the Calmbreeze Inns on Zephras Isle. Coriella Calmbreeze runs the inn in Shen'dar Village, where island tradesfolk gather. There, you can find mentors in herbalism, skinning, and enchanting.\n\nAcross the way, the Valaanar inn welcomes local wayfarers and shelters rare curios. Upstairs, an audio crystal holds a recording of the ancient rebellion in Eldre'Thalas.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_camp-taurajo-f128d42b65cd79628785/1-0000.mp3", duration = 34.4293878, start = 0},
+    {file = "Audio/Transport/full_subzone_calmbreeze-inn-00c84fe98790298cada8/1-0000.mp3", duration = 37.877551, start = 0},
+  },
+}
+P.transport["subzone:camp-aparaje"] = {
+  hash = "a70dcc",
+  fullHash = "534ccc",
+  text = "Camp Aparaje. Grimtotem warriors now hold Camp Aparaje in the eastern heights of the Stonetalon Mountains. They slaughtered the peaceful tauren who settled there and claimed the outpost. Peaceful tauren once made their home among the Stonetalon crags, seeking a quiet life in the highlands. Then raiders from nearby Grimtotem Post struck under Grundig Darkcloud's lead. The attackers butchered some villagers and drove others away. Survivors such as Makaba Flathoof mourn their lost home and fear for kin taken captive. Grimtotem warriors now occupy Camp Aparaje as a forward base for their aggressive tribe in the region. Many Grimtotem settlements bear blue markings, but the great totem here is painted deep crimson.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_camp-aparaje-e2b62acbe6894d5627a4/1-0000.mp3", duration = 52.0620408, start = 0},
+  },
+}
+P.transport["subzone:camp-taurajo"] = {
+  hash = "c5d4d3",
+  fullHash = "c5d4d3",
+  text = "Camp Taurajo. At Camp Taurajo, travelers find shelter and a road west into Mulgore. The tauren camp offers supplies, mentors, and wind rider routes across the plains and central Kalimdor. Camp Taurajo sits in the southern Barrens, where the mountain pass opens toward Mulgore. For young tauren leaving Bloodhoof Village, the camp is often their first glimpse of the wider Barrens. Dry scrubland and rugged mesas surround this outpost and trading hub. Hunters, leathercrafters, and field herbalists find shelter here. Wind riders carry travelers to Thunder Bluff, the Crossroads, and Freewind Post farther south.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_camp-taurajo-7a9e3b8f14a1c300e2d6/1-0000.mp3", duration = 43.2587755, start = 0},
   },
 }
 P.transport["subzone:canals-undercity"] = {
@@ -634,11 +890,19 @@ P.transport["subzone:canals-undercity"] = {
   },
 }
 P.transport["subzone:cavern-of-mists"] = {
-  hash = "0bc60b",
-  fullHash = "0bc60b",
-  text = "Cavern of Mists. Geysers veil the way into the Wailing Caverns from the Cavern of Mists. You cross the Cavern of Mists on the way to the Wailing Caverns' deeper heart. Geysers burst through the floor and feed a deep pool at the center. Warm vapor cloaks the ledges and water, where raptors, serpents, oozes, and threshadons roam. Trigore the Lasher, a rare hydra, prowls here too. Such creatures mark the unnatural growth deeper below.",
+  hash = "54b354",
+  fullHash = "54b354",
+  text = "Cavern of Mists. Geysers veil the way into the Wailing Caverns from the Cavern of Mists. Across the Cavern of Mists, a portal leads into the deeper caves of the Wailing Caverns. Geysers burst through the floor and feed a deep pool at the center. Warm vapor cloaks the ledges and water, where raptors, serpents, oozes, and threshadons roam. Trigore the Lasher, a rare hydra, prowls here too. Such creatures mark the unnatural growth deeper below.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_cavern-of-mists-99bf83ce190abfff8aed/1-0000.mp3", duration = 27.1673469, start = 0},
+    {file = "Audio/Transport/full_subzone_cavern-of-mists-a386c3b7305e29b23511/1-0000.mp3", duration = 32.7053061, start = 0},
+  },
+}
+P.transport["subzone:charred-vale"] = {
+  hash = "0b7e2b",
+  fullHash = "6e3e57",
+  text = "Charred Vale. In southwestern Stonetalon, fire and smoke still consume the Charred Vale. The Venture Company's logging left the woodland in ruins, and fire elementals roam while Bloodfury harpies defend their territory. Once, trees filled the basin in southwestern Stonetalon, and treants guarded the woodland. Native chimaeras and harpies lived among them. Then the Venture Company's goblins arrived with explosive machinery and cut down the forest. Their work corrupted the treants and woke chaotic fire elementals.\n\nThe treants drove the goblins back, but the loggers left a broken land scarred by fire. Whatever foul devices they used as they fled also tainted the valley. Blackened ancients wander blindly through smoke and ash, while enraged elementals roam nearby. Bloodfury harpies roost in skeletal snags and defend what remains of their territory.\n\nDruids from Sun Rock Retreat will not abandon the valley. They send travelers to sow enchanted seeds and tend the corrupted ancients as they work to reclaim the scorched earth.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_charred-vale-cd218b34e762fb34103d/1-0000.mp3", duration = 70.9746939, start = 0},
   },
 }
 P.transport["subzone:cleft-of-shadow"] = {
@@ -665,20 +929,28 @@ P.transport["subzone:crag-of-the-everliving"] = {
     {file = "Audio/Transport/full_subzone_crag-of-the-everliving-48d77b155a458884b151/1-0000.mp3", duration = 78.9942857, start = 0},
   },
 }
+P.transport["subzone:cragpool-lake"] = {
+  hash = "ce4a52",
+  fullHash = "ce4a52",
+  text = "Cragpool Lake. In Windshear Crag, the Venture Company’s timberworks hang above Cragpool Lake and its dark water. At Cragpool Lake, Venture Company platforms cross above the water beneath a vast timber structure. Gerenzo Wrenchwhistle watches operations across the mountain valley. Company workers occupy the platforms overhead.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_cragpool-lake-54b6ec2bfa8f2463de49/1-0000.mp3", duration = 22.9877551, start = 0},
+  },
+}
 P.transport["subzone:crossroads"] = {
   hash = "fbb431",
-  fullHash = "bf383a",
-  text = "Crossroads. Horde travelers meet at Crossroads, where the Gold Road crosses the route from Ratchet to the Stonetalon Mountains. The outpost handles trade, military staging, and travel between Durotar, Mulgore, and the northern frontlines. Crossroads gathers travelers where the Gold Road meets the route from Ratchet to the Stonetalon Mountains. Its lodgings are modest, but wind rider masters, merchants, blacksmiths, and trainers work beneath the watchtowers. For young warriors from Durotar or Mulgore, the outpost shows how the new Horde links its distant fronts and supplies. Keeping order at Crossroads is a constant struggle. Plains raptors prowl close enough to steal payroll silver from the guard towers. Harpies, quilboar, and centaur tribes press against the perimeter, while Alliance scouts strike near the defensive barricades. Neutral Ratchet lies nearby, and Ashenvale's contested forests are within reach.",
+  fullHash = "475efe",
+  text = "Crossroads. Horde travelers meet at Crossroads, where the Gold Road crosses the route from Ratchet to the Stonetalon Mountains. The outpost handles trade, military staging, and travel between Durotar, Mulgore, and the northern frontlines. Watchtowers rise over Crossroads, the Horde's outpost on the savannah. Its lodgings are modest, but wind rider masters, merchants, blacksmiths, and trainers work beneath the watchtowers. For young warriors from Durotar or Mulgore, the outpost shows how the new Horde links its distant fronts and supplies. Keeping order at Crossroads is a constant struggle. Plains raptors prowl close enough to steal payroll silver from the guard towers. Harpies, quilboar, and centaur tribes press against the perimeter, while Alliance scouts strike near the defensive barricades. Neutral Ratchet lies nearby, and Ashenvale's contested forests are within reach.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_crossroads-3edac4524936f7b58353/1-0000.mp3", duration = 67.8661224, start = 0},
+    {file = "Audio/Transport/full_subzone_crossroads-df4bf03ff80993074285/1-0000.mp3", duration = 66.7428571, start = 0},
   },
 }
 P.transport["subzone:crusader-outpost"] = {
   hash = "585b99",
-  fullHash = "f18f6b",
-  text = "Crusader Outpost. From the heights of Crusader Outpost, Scarlet Crusaders watch the eastern road. Their tower guards the approaches to the Scarlet Monastery and stands ready for Forsaken incursions. From the bluffs above the valley, Crusader Outpost watches the eastern road. Scarlet sentries scan the route between Brill and Lordaeron’s eastern reaches. They hope to spot undead and scouting parties before they reach the Monastery gates. The tower also lets the garrison flank forces marching up the valley toward their holy bastion. Captain Vachon and the other Scarlet officers keep the garrison alert. To them, the woods are unhallowed ground stolen from humanity by monsters, not Forsaken territory. Travelers loyal to the Undercity face an ambush near the bluffs. Crossbow bolts and cleansing steel await anyone who comes too close.",
+  fullHash = "603cc4",
+  text = "Crusader Outpost. From the heights of Crusader Outpost, Scarlet Crusaders watch the eastern road. Their tower guards the approaches to the Scarlet Monastery and stands ready for Forsaken incursions. In eastern Tirisfal Glades, the Scarlet Crusade holds the bluffs above the valley. Scarlet sentries scan the route between Brill and Lordaeron’s eastern reaches. They hope to spot undead and scouting parties before they reach the Monastery gates. The tower also lets the garrison flank forces marching up the valley toward their holy bastion. Captain Vachon and the other Scarlet officers keep the garrison alert. To them, the woods are unhallowed ground stolen from humanity by monsters, not Forsaken territory. Travelers loyal to the Undercity face an ambush near the bluffs. Crossbow bolts and cleansing steel await anyone who comes too close.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_crusader-outpost-d6b9e797d50fe62a5f23/1-0000.mp3", duration = 59.4808163, start = 0},
+    {file = "Audio/Transport/full_subzone_crusader-outpost-4422aef033c4863e9d47/1-0000.mp3", duration = 62.6677551, start = 0},
   },
 }
 P.transport["subzone:crusader-s-outpost"] = {
@@ -687,6 +959,14 @@ P.transport["subzone:crusader-s-outpost"] = {
   text = "Crusader's Outpost. Scarlet Crusaders hold a fortified scout tower in western Tirisfal Glades, beside Solliden Farmstead. It is their westernmost position in all of Lordaeron, far from their main strongholds and deep in hostile Forsaken territory. A stone tower rises in the western Tirisfal hills, just north of Deathknell. The Scarlet garrison marks the farthest reach of the Crusade’s power in Lordaeron. Its soldiers stand with the surviving human laborers at Solliden Farmstead against the encroaching undead. Lookouts watch the nearby pumpkin fields and forest paths for Scourge fiends and patrols from the Undercity. The western frontier leaves the crusaders in peril. Their main strongholds lie at the Scarlet Monastery and far to the east at Tyr’s Hand, so swift reinforcements are unlikely if an attack breaches the palisade. Forsaken forces are massing across Tirisfal. If they lay siege, the garrison must hold the tower alone or face annihilation before help can arrive.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_crusader-s-outpost-180f7f8b71a97254d07a/1-0000.mp3", duration = 71.5232653, start = 0},
+  },
+}
+P.transport["subzone:darkcloud-pinnacle"] = {
+  hash = "373649",
+  fullHash = "373649",
+  text = "Darkcloud Pinnacle. Grimtotem tauren hold Darkcloud Pinnacle above the canyon east of the Great Lift. From their linked mesas, they disrupt the region and pursue secret dealings. Darkcloud Pinnacle rises above the canyon basin across three main mesas, joined by rope bridges. You can climb a steep natural slope from the canyon floor, then cross wooden bridges. A high crossing near Razorfen Downs offers another way up. From these windswept rocks, Grimtotem watchers survey the valley. The heights guard them from easy attack and leave them apart from the wider tauren tribes.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_darkcloud-pinnacle-f0acf0d67349a7b6e9e0/1-0000.mp3", duration = 39.2620408, start = 0},
   },
 }
 P.transport["subzone:darkspear-strand"] = {
@@ -706,11 +986,11 @@ P.transport["subzone:dawning-isles"] = {
   },
 }
 P.transport["subzone:dead-field"] = {
-  hash = "b2cb7d",
-  fullHash = "b2cb7d",
-  text = "Dead Field. In northern Silverpine Forest, Forsaken assaults falter at Dead Field, a ruined farmstead. Rot Hide gnolls serve the Scourge there, and the banshee Nightlash drives back each attack. In northern Silverpine Forest, the ruined farmstead has stood empty since its human occupants were lost in the Third War. Rot Hide gnolls now use the plot as a base and willingly serve the Scourge. Deathstalker scouts have seen signs of a coming military buildup that threatens Forsaken supply lines and outposts.\n\nSmall Forsaken assaults on the farm have failed again and again. Whenever the gnolls are in danger, Nightlash, a wailing banshee, appears and drives the attackers back.",
+  hash = "e69ef7",
+  fullHash = "e69ef7",
+  text = "Dead Field. In northern Silverpine Forest, Forsaken assaults falter at Dead Field, a ruined farmstead. Rot Hide gnolls serve the Scourge there, and the banshee Nightlash drives back each attack. Dead Field has stood empty since the Third War claimed its human occupants. Rot Hide gnolls now use the plot as a base and willingly serve the Scourge. Deathstalker scouts have seen signs of a coming military buildup that threatens Forsaken supply lines and outposts.\n\nSmall Forsaken assaults on the farm have failed again and again. Whenever the gnolls are in danger, Nightlash, a wailing banshee, appears and drives the attackers back.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_dead-field-f9c02b35c67cedb5df19/1-0000.mp3", duration = 47.124898, start = 0},
+    {file = "Audio/Transport/full_subzone_dead-field-21e66911583851d1a83a/1-0000.mp3", duration = 44.9828571, start = 0},
   },
 }
 P.transport["subzone:deadeye-shore"] = {
@@ -735,6 +1015,30 @@ P.transport["subzone:deep-elem-mine"] = {
   text = "Deep Elem Mine. In central Silverpine Forest, worgen hold Deep Elem Mine and its tunnels. Once worked for ore, the mine fell when Archmage Arugal's magic swept through the region and changed its miners. Deep Elem Mine once supplied ore to the living people of Lordaeron. Then Archmage Arugal unleashed his lupine curse across Silverpine Forest, and it spread through the tunnels. The laborers succumbed and became vicious worgen. They left their pickaxes behind and claimed the cavern as a lair.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_deep-elem-mine-60cef7e55a2af25317f3/1-0000.mp3", duration = 33.2016327, start = 0},
+  },
+}
+P.transport["subzone:demon-fall-canyon"] = {
+  hash = "7f8c0a",
+  fullHash = "427645",
+  text = "Demon Fall Canyon. In southern Ashenvale, the canyon bears the scars of the battle that freed the orcs from the blood curse. Thrall and Grommash Hellscream faced Mannoroth here. Near Felfire Hill and Demon Fall Ridge, the canyon still bears the scars of the Third War. Warchief Thrall and chieftain Grommash Hellscream tracked the pit lord Mannoroth here to break his hold over the Horde. Mannoroth struck Thrall down. Grom seized the chance to drive his axe, Gorehowl, into the demon’s chest.\n\nThe infernal blast shattered Mannoroth and killed Grom. With the pit lord’s death, the orcs were free of their lingering demonic servitude. The Horde named the canyon for Grom’s final stand and raised a monument nearby to honor his redemption. Mannoroth’s death unleashed demonic power that tainted the surrounding land. Fel magic still saturates the canyon, where lesser demons roam. Pilgrims who come to this hallowed ground face danger at every turn.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_demon-fall-canyon-22b9b54b85534e33e2b4/1-0000.mp3", duration = 70.7657143, start = 0},
+  },
+}
+P.transport["subzone:demon-fall-ridge"] = {
+  hash = "e9a7af",
+  fullHash = "43b8d0",
+  text = "Demon Fall Ridge. Demons hold Demon Fall Ridge in southeastern Ashenvale, above the place where Mannoroth fell. Fel magic still stains the heights, and the Burning Legion has claimed a night elf barrow den. West of Demon Fall Canyon, Demon Fall Ridge looks down on the place where Grommash Hellscream fought the pit lord Mannoroth. Its cliffs still bear the fel scars of the Third War. The demons who survived use the heights as a staging ground. Lesser demons patrol the rocky slopes, defile the woodland, and threaten travelers along Ashenvale’s southern border. A night elf barrow den lies abandoned in the ridge’s side. Dark sorcery now fills the passages where druids once slept. Fel fiends prowl its halls, and deep within, Diathorus the Seeker rules the conclave. The cunning dreadlord directs the demons who remain across the forest.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_demon-fall-ridge-13f06ede7ff20a2f387c/1-0000.mp3", duration = 61.9102041, start = 0},
+  },
+}
+P.transport["subzone:dor-danil-barrow-den"] = {
+  hash = "464d96",
+  fullHash = "464d96",
+  text = "Dor'Danil Barrow Den. South of Splintertree Post, Dor'Danil Barrow Den lies under Forsaken shadow. Druids once slept here while their spirits roamed the Emerald Dream. Now horror fills the sanctuary. For centuries, night elven druids have slept in barrow dens across Kalimdor. Their bodies rest underground while their spirits travel the Emerald Dream. When the Horde pushed into Ashenvale, Dor'Danil lay deep behind enemy lines. The orcs mostly left the sleeping elves alone, but the newly allied Forsaken saw an opportunity. Their agents entered the depths and began experiments to sever the druids from their spirits.\n\nThe ordeal fractured the dreamers' minds and drove them mad. Now sinister Forsaken assassins prowl the dark hollows. The tormented spirits of druids who cannot return to their bodies haunt them too.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_dor-danil-barrow-den-f171e162b2418b78bb36/1-0000.mp3", duration = 68.7020408, start = 0},
   },
 }
 P.transport["subzone:drag"] = {
@@ -785,6 +1089,22 @@ P.transport["subzone:drygulch-ravine"] = {
     {file = "Audio/Transport/full_subzone_drygulch-ravine-c6858a97d9ca22196ddb/1-0000.mp3", duration = 50.8342857, start = 0},
   },
 }
+P.transport["subzone:dun-garok"] = {
+  hash = "53341e",
+  fullHash = "a46d32",
+  text = "Dun Garok. Dun Garok holds the southeastern heights of the Hillsbrad Foothills. Captain Ironhill leads its dwarven garrison, defending Alliance interests and nearby operations at the Azurelode Mine. The Forsaken of Tarren Mill see the stronghold as a threat on their border. Dwarves from Ironforge have fortified Dun Garok, an outpost in the crags. Captain Ironhill leads the Ironforge mountaineers and riflemen who defend the outpost. They guard human settlements and protect Alliance operations at the Azurelode Mine. Stone walls and deep entrenchments help the garrison withstand nearby threats. Dun Garok lies close to Tarren Mill, and the Forsaken see it as an intrusion on their southern border. Sylvanas Windrunner's forces resent the armed dwarves near their stronghold. They plot to enter the fortress, break its defenses, and kill Captain Ironhill's garrison to secure Forsaken control of Hillsbrad.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_dun-garok-38dd91c265fb69bc2300/1-0000.mp3", duration = 66.795102, start = 0},
+  },
+}
+P.transport["subzone:durnholde-keep"] = {
+  hash = "e5a6ac",
+  fullHash = "a18caa",
+  text = "Durnholde Keep. Outlaws shelter in Durnholde Keep, east of Tarren Mill in the Hillsbrad Foothills. The shattered fortress once served as the Alliance headquarters for the southern orc internment camps. Now the Syndicate holds its ruins. After the Second War, the Alliance made Durnholde Keep its headquarters for the southern internment camps. Lieutenant General Aedelas Blackmoore commanded the fortress and its arena, where orcs fought for sport and profit. Blackmoore raised the orphaned infant Go'el as a slave, named him Thrall, and trained him to fight.\n\nWith Taretha Foxton's aid, Thrall escaped captivity and later united the scattered orc clans beneath the new Horde. He returned to Durnholde, besieged the keep, and slew Blackmoore. Then he called on the earth spirits to shatter its walls. Durnholde Keep has lain in ruins since its collapse before the Third War. After Lordaeron fell, the Syndicate took refuge among its broken ramparts. The bandits are dispossessed Alterac nobles and cutthroats.\n\nFrom the ruined bailey and towers, they prey on travelers across the Hillsbrad Foothills. The old fortress now serves them as a fortified outpost.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_durnholde-keep-bdff375cdb7cb23795d7/1-0000.mp3", duration = 83.2261224, start = 0},
+  },
+}
 P.transport["subzone:dustwind-cave"] = {
   hash = "f4b0c3",
   fullHash = "dd50ce",
@@ -809,6 +1129,22 @@ P.transport["subzone:elder-rise"] = {
     {file = "Audio/Transport/full_subzone_elder-rise-88d6f3bd124daf53834d/1-0000.mp3", duration = 72.1502041, start = 0},
   },
 }
+P.transport["subzone:falfarren-river"] = {
+  hash = "1b1656",
+  fullHash = "071196",
+  text = "Falfarren River. The Falfarren River runs through central Ashenvale, dividing night elven lands from Horde outposts. Travelers meet wild dangers and open conflict along its banks. From Mount Hyjal, the Falfarren River spills over waterfalls into Xavian. Then it winds between Splintertree Post and Night Run. In ordinary weather, the water is neither especially deep nor hard to cross.\n\nThe river marks a rough boundary through central Ashenvale. Astranaar and the heart of the Kaldorei lands lie west, while Horde camps and lumber operations lie east. Wooden bridges on the main road carry travelers into the contested forest, where patrols clash along the banks. The Falfarren River brings dangers beyond clashes between sentinels and grunts. Near Felfire Hill, corrupted bog beasts and aggressive water creatures prowl the muddy shallows. Rain can swell the currents.\n\nDense canopies line both shores, where ambushes and skirmishes often spill into the stream.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_falfarren-river-a2ffc032ffbffba0ea47/1-0000.mp3", duration = 67.3959184, start = 0},
+  },
+}
+P.transport["subzone:fallen-sky-lake"] = {
+  hash = "3a1a97",
+  fullHash = "3a1a97",
+  text = "Fallen Sky Lake. At Fallen Sky Lake, Shadethickets defend the shores and central isle between Silverwing Outpost and the Warsong Labor Camp. South of Silverwing Outpost and west of the Warsong Labor Camp, Fallen Sky Lake draws you into contested waters. Hulking Shadethickets roam the shore and the small isle at its center, treating intruders as threats.\n\nA powerful Shadethicket Oracle rules from the isle's heart. The Oracle hoards the fallen moonstones once gathered here and keeps the shadethickets bound to the lake, watchful for travelers.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_fallen-sky-lake-12bc33ded5b503bf36e5/1-0000.mp3", duration = 38.1126531, start = 0},
+  },
+}
 P.transport["subzone:faol-s-rest"] = {
   hash = "ea0320",
   fullHash = "5aaf02",
@@ -823,6 +1159,14 @@ P.transport["subzone:far-watch-post"] = {
   text = "Far Watch Post. Horde defenders guard Far Watch Post west of the Southfury River bridge. They protect the frontier and the caravans bound for Crossroads from quilboar packs and Alliance incursions. Far Watch Post guards the western foot of the bridge from Durotar into the Barrens. Beyond it, the arid savannah begins, and the post is the first sign of Horde authority. An orcish watchtower, a burrow, and siege catapults face the plains, all kept ready for trouble.\n\nSouth of the main road, peons tend riding wolves for messengers or reinforcements. The post keeps the supply road to Crossroads secure. Its defenders screen travelers and turn back roaming quilboar tribes and Alliance scouts.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_far-watch-post-b9e45c88143d6d4e221d/1-0000.mp3", duration = 46.6285714, start = 0},
+  },
+}
+P.transport["subzone:felfire-hill"] = {
+  hash = "5bf1c2",
+  fullHash = "ec8612",
+  text = "Felfire Hill. In eastern Ashenvale, demons still crawl across the blighted rise of Felfire Hill. Infernals struck there during the Third War, and fel power still burns in the soil. Horde guards hold the bridges to the hill near their settlements. During the Third War, the Burning Legion sent flaming meteors across Kalimdor, carrying fearsome infernals. Several struck this ridge in Ashenvale. Their fires burned away the ancient woodland and corrupted the earth. The Legion fell at Mount Hyjal, yet demons that survived its defeat still prowl the scorched slopes. Fel energy saturates the land they haunt. Felfire Hill lies southeast of Splintertree Post and southwest of the Warsong Lumber Camp, near vital Horde operations. Demonic remnants threaten to spill into the surrounding forest. So Horde forces raised fortified barricades and guard towers at both bridges leading to the hill. The guards keep the creatures within their blighted haven.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_felfire-hill-f8c7a3d884f80c409714/1-0000.mp3", duration = 79.1771429, start = 0},
   },
 }
 P.transport["subzone:fenris-isle"] = {
@@ -849,6 +1193,22 @@ P.transport["subzone:field-of-giants"] = {
     {file = "Audio/Transport/full_subzone_field-of-giants-74dba853e67bf9e10711/1-0000.mp3", duration = 68.1534694, start = 0},
   },
 }
+P.transport["subzone:fire-scar-shrine"] = {
+  hash = "e943ae",
+  fullHash = "e1147a",
+  text = "Fire Scar Shrine. At Fire Scar Shrine, fel corruption has seized the old night elf place of worship southwest of Astranaar. Demons now gather among its altar stones. Southwest of Astranaar and west of the Ruins of Stardust, Fire Scar Shrine lies beneath a spreading blight. Servants of the Cult of the Dark Strand and the Shadow Council feed its corruption. Fel magic has scorched the earth, and demons gather openly among the trees. The forest's defenders face them there. Ilkrud Magthrull, an orc warlock, brought corruption to Fire Scar Shrine under Athrikus Narassin's orders. He served the Cult of the Dark Strand, alongside agents of the Shadow Council. Summoned fiends now patrol the altar stones unchecked. A tear in the veil sometimes draws greater horrors, including the towering doomguard Akkrilus.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_fire-scar-shrine-f0d21dbbcbd6f60b0779/1-0000.mp3", duration = 49.6326531, start = 0},
+  },
+}
+P.transport["subzone:forest-song"] = {
+  hash = "df6ccc",
+  fullHash = "5e635b",
+  text = "Forest Song. In northeastern Ashenvale, Forest Song keeps watch near Satyrnaar and Bough Shadow. The ancient kaldorei ruins lie mostly deserted, with Kayneth Stillwind guarding the eastern border. Forest Song’s white columns and broken arches rise among the trees of northeastern Ashenvale. Once an elegant kaldorei settlement, the ruin now lies overgrown with ivy and wild ferns. Satyrnaar lies southwest, while the Warsong Lumber Camp presses in from the south. Eastern trails lead from here toward Azshara and Bough Shadow. Demonic corruption and Horde incursions trouble the woods, though the ruins remain quiet. Kayneth Stillwind keeps watch over Forest Song alone. From the crumbling outpost, the druid watches for enemies entering the wilderness, including the Forsaken in the eastern forests. Astranaar lies far away, and Forest Song has no garrison fortifications. Still, Alliance travelers bound north for Felwood or seeking the corruption spreading through the canopy can gather here.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_forest-song-4104fdb0189785d1aabf/1-0000.mp3", duration = 74.0310204, start = 0},
+  },
+}
 P.transport["subzone:forgotten-pools"] = {
   hash = "62332d",
   fullHash = "ce57b1",
@@ -863,6 +1223,14 @@ P.transport["subzone:fray-island"] = {
   text = "Fray Island. Warriors gather on Fray Island, off the Merchant Coast of the Barrens. On this rocky islet, fighters from across Azeroth test their skill in a rough training ring. Off the eastern bluffs of the Barrens, Fray Island lies beyond the watchful eyes of Orgrimmar and Theramore. Warriors of every race and creed train here. Klannoc Macleod oversees the fighting arena at the island’s heart. Seasoned fighters and raw recruits meet there in brutal brawls. Despite the hostile waters around it, Fray Island’s ring follows a simple code of martial combat. At their trainers’ direction, warriors face The Affray, a grueling gauntlet against waves of challengers. The trial ends with a bout against champion Big Will. In the ring, Horde and Alliance allegiance gives way to strength and martial discipline.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_fray-island-92d92c33e873ec70ed6e/1-0000.mp3", duration = 55.0661224, start = 0},
+  },
+}
+P.transport["subzone:freewind-post"] = {
+  hash = "91bae6",
+  fullHash = "91bae6",
+  text = "Freewind Post. Freewind Post guards the Horde’s hold in Thousand Needles from a high canyon mesa. Tauren lifts and winding rope bridges lead to its refuge, where the Horde faces centaur warbands and prepares for the frontier. Freewind Post clings to the canyon mesas, where height helps guard its people. Galak centaur command the arid floor, but cannot climb the sheer cliffs or easily breach the heavy wooden lifts that carry Horde travelers upward. Rope and plank bridges link the post to neighboring spires, sheltering the outpost above.\n\nHarpies screech along the bluffs, while the tauren tend the nearby wyvern grounds at Highperch. There, they cull wild eggs and raise the hatchlings as loyal wind rider mounts for the Horde.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_freewind-post-caa6972e77ccd06cc317/1-0000.mp3", duration = 48.2481633, start = 0},
   },
 }
 P.transport["subzone:gallows-end-tavern"] = {
@@ -903,6 +1271,38 @@ P.transport["subzone:golden-plains"] = {
   text = "Golden Plains. Across central Mulgore, the Golden Plains lie southeast of Thunder Bluff. Tauren hunt in this sunlit basin as wandering kodo herds graze. Below Thunder Bluff’s towering mesas, golden and green grasses spread across Mulgore’s wild heart. Nomadic tauren cherish these traditional hunting grounds, where wildlife thrives. Broad kodo herds roam the basin, and hunters tell stories of legendary quarry. One is the great kodo Arra'chea, wandering through the tall grass.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_golden-plains-c1b55f1131e874d5285a/1-0000.mp3", duration = 29.6489796, start = 0},
+  },
+}
+P.transport["subzone:grand-vestibule"] = {
+  hash = "a1d5c8",
+  fullHash = "f8b0d3",
+  text = "Grand Vestibule. At the Grand Vestibule, Scarlet sentries guard the passage into the monastery’s inner halls. Crimson pillars and statues of fallen crusaders line the entrance. Past the Scarlet Monastery’s outer gates, you enter a marble hall lined with pillars and statues of armored champions. Scarlet sentries, disciples, and augurs patrol the flagstones. They strike down anyone who enters without the order’s crimson tabard. Here, the Crusade’s strict discipline meets its fervor. Every intruder must cross the Grand Vestibule to reach the monastery’s guarded inner wings. Alliance champions sent north and Horde forces advancing from the nearby Undercity both face the Crusade’s defenders beneath its high arches. Beyond them lie the inner cloisters.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_grand-vestibule-4af010c089c412563f9d/1-0000.mp3", duration = 56.5289796, start = 0},
+  },
+}
+P.transport["subzone:great-lift"] = {
+  hash = "0d098a",
+  fullHash = "ee4ad1",
+  text = "Great Lift. At the Great Lift, travelers cross between the southern Barrens and Thousand Needles. Tauren platforms carry people and supplies between the rim and canyon floor, while quilboar threaten the southern road. Two wooden platforms hang over the canyon's sheer drop, built by the tauren to span the gap. Heavy timber, braided rope, and counterweighted pulleys carry caravans, couriers, and warriors across the sheer drop. Brave Moonhorn watches from the top platform, and Grish Longrunner keeps watch below. They guide travelers along the road and help cargo pass safely. The road to the Great Lift crosses hostile ground in the southern Barrens. Quilboar tribes have pushed south and now threaten the route between Thousand Needles and the northern trails. Travelers making the long journey must fend off razorfen raiders before they reach the wooden platforms.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_great-lift-24d31996da99a74e9029/1-0000.mp3", duration = 58.88, start = 0},
+  },
+}
+P.transport["subzone:greatwood-vale"] = {
+  hash = "3d4c9e",
+  fullHash = "28ed50",
+  text = "Greatwood Vale. In eastern Stonetalon, the Grimtotem hold Greatwood Vale and strike at nearby settlements. The dangerous Webwinder Path leads into the forested valley, now their base for bloody assaults. Greatwood Vale has become a violent frontier off the Webwinder Path. Grundig Darkcloud leads the Grimtotem who have moved into the vale in force. They bar safe passage and terrorize the surrounding foothills. From Greatwood Vale, Grimtotem raiders swept into nearby Camp Aparaje and slaughtered nearly every tauren there. Makaba Flathoof escaped. Now he directs vengeful Horde warriors into the heart of the vale to kill the renegade Grimtotem and end Grundig Darkcloud's rule.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_greatwood-vale-bb526bbd7e6ab02e1e33/1-0000.mp3", duration = 51.1216327, start = 0},
+  },
+}
+P.transport["subzone:greenpaw-village"] = {
+  hash = "dfe18e",
+  fullHash = "842f82",
+  text = "Greenpaw Village. Greenpaw Village lies between Raynewood Retreat and Silverwind Refuge, where the Foulweald furbolgs remain hostile. Chief Murgut and Shaman Oakpaw lead the corrupted tribe as Alliance and Horde forces clash with them in Ashenvale. The Foulweald furbolgs of Greenpaw Village were not always so hostile. Since the Third War, corruption in Ashenvale’s soil and spirits has tainted them. Chief Murgut leads the tribe, with Shaman Oakpaw as their corrupted spiritual guide. Travelers who enter their forest territory face attack. The Foulweald’s attacks bring fighting to every side of Greenpaw Village. Alliance sentinels and night elf druids seek to purge the furbolgs and protect nearby outposts and sacred moonwells. Horde forces advancing through Ashenvale clash with them too, as both factions press through the woodland.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_greenpaw-village-f298d38b337cf6e449d5/1-0000.mp3", duration = 62.0930612, start = 0},
   },
 }
 P.transport["subzone:greymane-wall"] = {
@@ -969,12 +1369,44 @@ P.transport["subzone:high-rise"] = {
     {file = "Audio/Transport/full_subzone_high-rise-7e5806c5c2cb5e34632c/1-0000.mp3", duration = 49.5542857, start = 0},
   },
 }
+P.transport["subzone:highperch"] = {
+  hash = "f2d6ef",
+  fullHash = "441656",
+  text = "Highperch. Wild wyverns nest among the crags of Highperch, above the western Thousand Needles canyon. Their prides guard the heights and their young. Highperch rises from the canyon floor, giving Kalimdor’s native wyverns a rugged refuge. Its height shields them from predators and offers a clear launch for hunts across Thousand Needles.\n\nWyvern prides guard their nests under watchful patriarchs and matriarchs. They fiercely defend their territory from any intruder who reaches their high domain. The cliffs draw a few travelers and hunters willing to brave the climb. Pao'ka Swiftmountain, a tauren scout, is stranded on the heights and needs help reaching Whitereach Post.\n\nThose who climb the cliffs face dozens of razor-sharp talons and venomous tails.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_highperch-73a74db9a00df1425588/1-0000.mp3", duration = 44.6171429, start = 0},
+  },
+}
+P.transport["subzone:hillsbrad-fields"] = {
+  hash = "a57ac6",
+  fullHash = "89ed05",
+  text = "Hillsbrad Fields. In western Hillsbrad Foothills, Hillsbrad Fields face constant attacks from nearby Tarren Mill. Farmers and militia defend one of the few human communities in former Lordaeron to resist the Scourge and the Scarlet Crusade. Hillsbrad Fields stretch from Darrow Hill to the Azurelode Mine. Orchards, pumpkin patches, and pastures there supply Southshore and the surviving Alliance resistance. While much of Lordaeron fell to undeath, the people endured and kept the royal tabard and heraldry of their fallen kingdom.\n\nMagistrate Burnside and the Council of Hillsbrad lead the township as an independent civic body under constant siege. Verringtan, the local blacksmith, and his apprentices arm farmers and laborers to defend their land. High Executor Darthalia and the Forsaken forces at Tarren Mill target Hillsbrad's fertile fields. The Undercity sees the thriving human settlement as a threat on its southern flank, so it directs constant raids against crops, livestock, councilors, and farmers. Hillsbrad's defenders have formed a hardened militia in response. Farmer Ray and Farmer Getz organize ambushes and fight the undead to protect their homes.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_hillsbrad-fields-6cb9ad334b4e7a0da8c0/1-0000.mp3", duration = 84.3232653, start = 0},
+  },
+}
+P.transport["subzone:howling-vale"] = {
+  hash = "b26ec2",
+  fullHash = "b26ec2",
+  text = "Howling Vale. In north-central Ashenvale, Terrowulf worgen howl through Howling Vale near the Felwood border. Their caves conceal an ancient shrine to Elune, bound to the worgen’s origins on Kalimdor. North of the road to Felwood, the Terrowulf’s howls break Ashenvale’s calm. Ancient trees fill the vale, but corrupted packlords and aggressive wildlife roam beneath them. At its heart, a cave holds the ruined shrine of Mel'Thandris, an ancient night elf priestess. Once devoted to quiet worship, the shrine is now defiled by feral wolf-men. The nearby Sentinels cannot explain where they came from.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_howling-vale-822912b23ea0a457518e/1-0000.mp3", duration = 47.8563265, start = 0},
+  },
+}
 P.transport["subzone:hunter-rise"] = {
   hash = "82a031",
   fullHash = "991611",
   text = "Hunter Rise. Hunters and warriors gather on Hunter Rise, Thunder Bluff’s southern mesa. Its platforms give tauren hunters, trackers, skinners, and warriors room to train and prepare for battle. Rope bridges join Hunter Rise to Thunder Bluff’s neighboring bluffs. At the heart of the mesa, the Hunter's Hall is where seasoned marksmen, trackers, and warriors teach the young. Practice grounds nearby hold training dummies, weapon racks, and skinning posts. There, tauren learn to wield spear and bow and work hides. Hunter Rise’s people hunt across the plains of Mulgore and help defend Thunder Bluff and the wider Horde. Battlemasters on the rise recruit seasoned fighters for skirmishes against Alliance incursions across contested battlegrounds. When the Horde needs defenders, those sworn to protect the herd gather here.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_hunter-rise-860e2dcd9aa95b4e74f9/1-0000.mp3", duration = 57.4955102, start = 0},
+  },
+}
+P.transport["subzone:iris-lake"] = {
+  hash = "841e73",
+  fullHash = "795ea9",
+  text = "Iris Lake. In north-central Ashenvale, Fel corruption has turned Iris Lake yellow-green. Bog beasts prowl its shores. Between Astranaar and Shael'dryn's moonwell, Iris Lake has been fouled since the Third War. Fel energies drift south from the tainted heights of Felwood and poison the basin. Clear water becomes a yellow-green mire, and the native plants and water spirits are twisted. Aggressive bog beasts lash out at travelers who come near. Pollution chokes Iris Lake, yet sacred traces of the past remain along its edges. Rare crystalline stones called Elune's Tears sometimes lie on the muddy banks. Keepers of elven traditions, including Shael'dryn, seek these holy stones to help purify tainted moonwells and resist the demonic blight spreading across Ashenvale.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_iris-lake-be41b87430d123635cb9/1-0000.mp3", duration = 54.2040816, start = 0},
   },
 }
 P.transport["subzone:ivar-patch"] = {
@@ -993,6 +1425,14 @@ P.transport["subzone:jaggedswine-farm"] = {
     {file = "Audio/Transport/full_subzone_jaggedswine-farm-e716f63183256341c34c/1-0000.mp3", duration = 54.7265306, start = 0},
   },
 }
+P.transport["subzone:kargathia-keep"] = {
+  hash = "b17efe",
+  fullHash = "add9cc",
+  text = "Kargathia Keep. Warsong overseers hold the eastern edge of their lumber camp at Kargathia Keep. The stronghold guards the Southfury River border in Ashenvale and links the outpost to Orgrimmar. At the eastern edge of the Warsong Lumber Camp, Kargathia Keep stands just west of the Southfury River. Spiked barricades guard the outpost, where Overseer Gorthak and his officers direct the Horde’s logging. From the river border, the Warsong clan watches for incursions. When night elf skirmishers strike, reinforcements can come swiftly from Durotar and Orgrimmar. Kargathia Keep takes its name from Kargath Bladefist, famed chieftain of the Shattered Hand clan. Kargath in the Badlands and Bladefist Bay on Durotar’s coast bear his name as well. For Warsong orcs facing Ashenvale’s hostile woodlands, the keep’s imposing walls speak of martial resilience and Horde defiance in lands claimed by the night elves.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_kargathia-keep-5456da665f2d30265908/1-0000.mp3", duration = 67.0563265, start = 0},
+  },
+}
 P.transport["subzone:kodo-rock"] = {
   hash = "6ab2c5",
   fullHash = "bc5649",
@@ -1009,6 +1449,22 @@ P.transport["subzone:kolkar-crag"] = {
     {file = "Audio/Transport/full_subzone_kolkar-crag-da05da1d686ebaf88cc8/1-0000.mp3", duration = 34.5338776, start = 0},
   },
 }
+P.transport["subzone:lake-falathim"] = {
+  hash = "bb0a73",
+  fullHash = "a0242d",
+  text = "Lake Falathim. Murlocs now overrun Lake Falathim, on Ashenvale’s western shore southwest of Maestra’s Post. Night elves once swam and fished here, drawn by moonlight said to touch the water by day and night. Southeast of the Zoram Strand, Lake Falathim once welcomed Kaldorei who came to swim and fish. Local lore says Elune’s gentle light touches the water at every hour, by day and by night. Now ferocious murlocs have surged inland and seized the shores. Their numbers drive travelers and scholars away. Lake Falathim’s murlocs make it dangerous to wander alone. The night elf scholar Teronis recently went missing near the water while pursuing his inquiry. Sentinels fear for anyone who approaches the moonlit pool alone, with hostile murlocs lurking along the banks and in the shallows.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_lake-falathim-b306964bb8acce5f849b/1-0000.mp3", duration = 53.6816327, start = 0},
+  },
+}
+P.transport["subzone:lordamere-lake"] = {
+  hash = "8f21ab",
+  fullHash = "8f21ab",
+  text = "Lordamere Lake. Between Tirisfal Glades, Silverpine Forest, and the Alterac Mountains, Lordamere Lake lies under the shadow of the undead. Once the northern heart of human life, its cold waters and islands are now haunted by Scourge necromancers and feral murlocs. Lordamere Lake once joined the northern centers of human power. The Capital City of Lordaeron guarded its northern shores, Dalaran rose near its southern reach, and Alterac lined its eastern edge beneath the mountains. Merchant vessels and fishing boats crossed the broad lake without fear. After the devastation of the Third War, the lake became a natural barrier between Forsaken-held Tirisfal and Silverpine and the treacherous heights of Alterac.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_lordamere-lake-f0ac9f19495670c3d354/1-0000.mp3", duration = 58.6710204, start = 0},
+  },
+}
 P.transport["subzone:lushwater-oasis"] = {
   hash = "b8f414",
   fullHash = "b8f414",
@@ -1017,12 +1473,28 @@ P.transport["subzone:lushwater-oasis"] = {
     {file = "Audio/Transport/full_subzone_lushwater-oasis-e8068ba55f242375d694/1-0000.mp3", duration = 35.6832653, start = 0},
   },
 }
+P.transport["subzone:maestra-s-post"] = {
+  hash = "fd4768",
+  fullHash = "167eb4",
+  text = "Maestra's Post. Along western Ashenvale's road, Maestra's Post guards the way between Astranaar and the Ruins of Ordil'Aran. Night elven Sentinels hold the settlement, where a few humans serve the Alliance. Maestra's Post keeps watch beneath the trees of western Ashenvale. A slender night elven tower and an open lodge mark the settlement beside the road from the coast of Darkshore to Astranaar. Sentinels scan the wilds as corrupted furbolg stir nearby. Horde movements also threaten Alliance supply lines. At Maestra's Post, a handful of human allies live among the night elven Sentinels. Feero Ironhand and Delgren the Purifier bring martial strength and devotion to the holy Light in service of the Alliance. This remote campsite is an early meeting place between the eastern kingdoms and Kalimdor's ancient defenders.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_maestra-s-post-82dada54fc6d859a6a05/1-0000.mp3", duration = 61.7012245, start = 0},
+  },
+}
 P.transport["subzone:magic-quarter"] = {
   hash = "04a440",
-  fullHash = "2ea932",
-  text = "Magic Quarter. In the Undercity's northeast, Forsaken spellcasters study arcane and fel arts. The Temple of the Damned anchors their work. In the Undercity's northeast, Forsaken mages keep arcane learning alive and explore darker arts. The Temple of the Damned, built by the Scourge, now serves the free-willed undead. Beneath its vaulted ceilings, mages shape magical energies while warlocks commune with demons. Their work makes the quarter a center of study and occult research in Lordaeron. Spellcasters come here to train and practice their crafts. Portal trainers keep routes open across Horde territories, while master tailors make robes and shrouds from magically infused fabrics. Dalaran keeps academic wizardry apart from forbidden magic. Forsaken practitioners study arcane and fel power in the same halls, seeking strength against their many enemies.",
+  fullHash = "7c571e",
+  text = "Magic Quarter. In the Undercity's northeast, Forsaken spellcasters study arcane and fel arts. The Temple of the Damned anchors their work. Arcane learning survives in the Magic Quarter, kept by mages who are themselves undead. The Temple of the Damned, built by the Scourge, now serves the free-willed undead. Beneath its vaulted ceilings, mages shape magical energies while warlocks commune with demons. Their work makes the quarter a center of study and occult research in Lordaeron. Spellcasters come here to train and practice their crafts. Portal trainers keep routes open across Horde territories, while master tailors make robes and shrouds from magically infused fabrics. Dalaran keeps academic wizardry apart from forbidden magic. Forsaken practitioners study arcane and fel power in the same halls, seeking strength against their many enemies.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_magic-quarter-403eb46a888081a9a5c8/1-0000.mp3", duration = 65.1232653, start = 0},
+    {file = "Audio/Transport/full_subzone_magic-quarter-4f761cc94e19ad8b4aaf/1-0000.mp3", duration = 65.9853061, start = 0},
+  },
+}
+P.transport["subzone:malaka-jin"] = {
+  hash = "726d21",
+  fullHash = "d079ba",
+  text = "Malaka'jin. In Malaka'jin, Darkspear hunters shelter Horde travelers climbing from the Barrens into the lower Stonetalon hills, south of Grimtotem Post. Beside the main trail into the Stonetalon Mountains, troll hunters keep a small camp among the crags and scrublands. They trade supplies and fresh game with travelers passing through. They also watch for mountain predators and Grimtotem tauren farther up the trails. Near the Barrens boundary, Malaka'jin gives the Horde an early foothold in Stonetalon. Sun Rock Retreat lies farther north as a larger stronghold. Here, Horde trackers watch for tribal unrest and guard the winding roads against threats.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_malaka-jin-4bda56177046e49ec3e3/1-0000.mp3", duration = 44.8783673, start = 0},
   },
 }
 P.transport["subzone:malden-s-orchard"] = {
@@ -1041,6 +1513,62 @@ P.transport["subzone:merchant-coast"] = {
     {file = "Audio/Transport/full_subzone_merchant-coast-7895ccfc5a66c2669c97/1-0000.mp3", duration = 31.477551, start = 0},
   },
 }
+P.transport["subzone:mirage-raceway"] = {
+  hash = "105565",
+  fullHash = "204643",
+  text = "Mirage Raceway. Rocket cars race across the salt flats at Mirage Raceway. Goblin tinkerer Pozzik and gnome engineer Fizzle Brassbolts test their machines as Horde and Alliance supporters gather to wager and cheer. Across the white salt flats, Pozzik and Fizzle Brassbolts keep up their fierce rivalry. The goblin tinkerer and gnome engineer each built a rocket-powered drag car, then gathered a crew to race it in daily showdowns. Their contest draws invention, sabotage, and testing to the flats. Each crew hunts for a mechanical advantage. Horde and Alliance supporters gather at the raceway. Spectators cheer for gnome precision or goblin firepower, while gamblers and shady opportunists thrive on wagers over the results. The camps also serve as a busy trading depot for travelers journeying between Thousand Needles and the blazing sands of Tanaris.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_mirage-raceway-f90fa54aeaa1c5f0ecb9/1-0000.mp3", duration = 58.8538776, start = 0},
+  },
+}
+P.transport["subzone:mirkfallon-lake"] = {
+  hash = "6f02da",
+  fullHash = "226163",
+  text = "Mirkfallon Lake. Mirkfallon Lake gathers wildlife beneath Windshear Crag in the Stonetalon Mountains. Thunder lizards and wyverns crowd its banks, while aggressive slimes make its waters dangerous. The slopes of the Stonetalon range send their runoff down to Mirkfallon Lake, at the range's heart. It lies between Webwinder Path to the south and Stonetalon Peak to the north. Thunder lizards come down from the highlands to drink, and wyverns leave their roosts overhead. Strange slimes bubble in the water, making the crossing hazardous for travelers. Paths meet across the lake basin. To the east, rocky tracks climb into Windshear Crag and the logging operations in its forested valleys. Northward, travelers climb toward night elven sanctums and tauren heights. Southward, the route skirts venomous spider hollows. Scouts and explorers crossing these contested mountains must reckon with dangers that shift around the lake.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_mirkfallon-lake-e4a9597694a73de46624/1-0000.mp3", duration = 62.3804082, start = 0},
+  },
+}
+P.transport["subzone:moonshrine-ruins"] = {
+  hash = "f101a1",
+  fullHash = "f101a1",
+  text = "Moonshrine Ruins. Deep in Blackfathom Deeps, the Moonshrine Ruins lie flooded and held by the Twilight's Hammer. Their halls once honored Elune, but now the cult performs dark rituals among the ancient stones. Beyond the cavernous Pool of Ask'ar, the Moonshrine Ruins lie along the Ashenvale coast. Their halls once rang with chants to Elune, the Moon Goddess. The Great Sundering shattered the temple and drowned its lower levels in seawater.\n\nMurky waters churn with aggressive crabs and serpentine threshadons. The Twilight's Hammer holds the stones and performs dark rituals that mock the shrine's sacred beginnings.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_moonshrine-ruins-d6d2bffe0fdaae6186d5/1-0000.mp3", duration = 46.5763265, start = 0},
+  },
+}
+P.transport["subzone:moonwell-ashenvale"] = {
+  hash = "319651",
+  fullHash = "319651",
+  text = "Moonwell. In central Ashenvale, the Moonwell of Purity rests east of Iris Lake and west of Raynewood Retreat. Its waters carry Elune's grace to nourish the forest and cleanse foulness from the land. Alliance travelers following Raene Wolfrunner's research seek Shael'dryn beside its basin. Beneath central Ashenvale's canopy, this moonwell is a sacred place for the kaldorei. Its shining waters draw on nature's magic and the light of Elune. Satyr corruption, fel taint, and logging harm the surrounding forest. Shrines of pure water are vital to those working to heal the woods.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_moonwell-ashenvale-03172a85d5c7225d6016/1-0000.mp3", duration = 45.6097959, start = 0},
+  },
+}
+P.transport["subzone:mor-shan-rampart"] = {
+  hash = "9b9d12",
+  fullHash = "7171f2",
+  text = "Mor'shan Rampart. At Mor'shan Rampart, Horde guards hold the northern end of the Gold Road and the way into Ashenvale. The Warsong clan raised the barricade to shield Horde territory from night elf counterattacks and to stage raids into the forest. At the northern end of the Gold Road, Mor'shan Rampart guards the meeting of the Barrens and Ashenvale. Its timber walls and watchtowers were raised against night elf strikes over the Horde's logging. From here, raiding parties head north toward Astranaar. Warsong fighters and sentries keep Mor'shan Rampart ready for battle. They watch the tree line for night elf scouts and archers. The post also keeps supply lines open between Ashenvale's frontline outposts and Horde settlements to the south.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_mor-shan-rampart-de23ed9d303fa47d1103/1-0000.mp3", duration = 54.2040816, start = 0},
+  },
+}
+P.transport["subzone:mystral-lake"] = {
+  hash = "00b79a",
+  fullHash = "9d95e3",
+  text = "Mystral Lake. Travelers from the Horde and Alliance come to Mystral Lake in south-central Ashenvale. Its deep waters draw them beneath the night elves’ watch. Mystral Lake draws travelers to its shores in southern Ashenvale. It lies south of Silverwind Refuge and east of Talondeep Vale, and no lake in the forest is larger. Night elves keep watch from their outpost on the northern shore. Travelers of both the Horde and the Alliance often find their journeys bringing them here. Horde shaman come to Mystral Lake during trials of elemental communion. In its deep waters, they seek to understand the element of water. The lake’s primal resonance makes it an essential pilgrimage for those learning to bind and respect the tidal spirits.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_mystral-lake-e7192cfc0e3eabb2d1ff/1-0000.mp3", duration = 47.3861224, start = 0},
+  },
+}
+P.transport["subzone:night-run"] = {
+  hash = "21998f",
+  fullHash = "21998f",
+  text = "Night Run. In east-central Ashenvale, the Felmusk satyr hold Night Run among ancient elven ruins. Dark soul magic gathers within their outpost. Night Run is Ashenvale’s smallest and most isolated of its three great satyr strongholds, with Xavian and Satyrnaar. Crumbling elven stonework and broken pillars shelter the settlement on a high ridge, ringed by steep cliffs no traveler can cross.\n\nYou can follow the Falfarren River near Xavian’s waters, then turn west up the ridge. Or take the precarious northern ledge above Raynewood Retreat. The Felmusk satyr have joined the shadowy Cult of the Dark Strand. Together they anchor twisted soulgems here to gather demonic essence in the forest.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_night-run-d9b16886cc85e06da6df/1-0000.mp3", duration = 49.0318367, start = 0},
+  },
+}
 P.transport["subzone:night-web-s-hollow"] = {
   hash = "b19e52",
   fullHash = "b19e52",
@@ -1055,6 +1583,14 @@ P.transport["subzone:nightmare-vale"] = {
   text = "Nightmare Vale. In southwestern Tirisfal Glades, Nightmare Vale lies west of the Crusader's Outpost beneath twisted trees and among hungry beasts. Once a forest haven, it now lies blighted and withered. Before the Third War, songbirds and woodland game filled this valley in the Tirisfal countryside. Then the Scourge's plague blackened and rotted its plants. Ravenous darkhounds and massive vampire bats consumed the native wildlife, leaving the hollow to scavengers and beasts of prey. Ressan the Needler, an unusually large, pale vampire bat, lurks in Nightmare Vale and is known to local travelers. The vale lies between haunted wilderness and the zealous sentries at the nearby Crusader's Outpost. Unwary travelers crossing this unforgiving expanse can quickly become prey.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_nightmare-vale-487136cf0b28ec5385c8/1-0000.mp3", duration = 47.9085714, start = 0},
+  },
+}
+P.transport["subzone:nightsong-woods"] = {
+  hash = "10a81c",
+  fullHash = "10a81c",
+  text = "Nightsong Woods. In eastern Ashenvale, Nightsong Woods is a forest where night elves and the Warsong clan fight over lumber and old corruption lingers. Nightsong Woods is Ashenvale’s eastern battleground. The Falfarren River cuts through the western forest, dividing Alliance settlements from Horde incursions. Farther east, Splintertree Post directs Horde campaigns against the Silverwing Sentinels.\n\nWarsong orcs fell the southern groves for lumber to fuel the Horde’s expansion, and the Kaldorei fight back. Satyr strongholds at Satyrnaar and Xavian taint the eastern forest, along with demonic remnants at Demon Fall Canyon and Felfire Hill.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_nightsong-woods-d85c644db64ac74d34e1/1-0000.mp3", duration = 38.9746939, start = 0},
   },
 }
 P.transport["subzone:north-coast"] = {
@@ -1097,12 +1633,20 @@ P.transport["subzone:palemane-rock"] = {
     {file = "Audio/Transport/full_subzone_palemane-rock-ab1cc065e5d81c154baa/1-0000.mp3", duration = 23.1444898, start = 0},
   },
 }
+P.transport["subzone:pool-of-ask-ar"] = {
+  hash = "f02918",
+  fullHash = "76ea67",
+  text = "Pool of Ask'ar. Naga invaders and aquatic beasts crowd Pool of Ask'ar, deep within Blackfathom Deeps. Beneath its waters lie night elven stonework and passages into the corrupted sanctuary. Past the Drowned Sacellum, cold water fills Pool of Ask'ar beneath a vast cavern roof. Oversized snapping turtles and deep-sea crabs nest among natural caverns and ancient stonework. Ghamoo-ra, an enormous ancient chelonian, watches over them.\n\nNaga have seized the temple and guard this flooded threshold. Their patrols watch the approaches leading deeper into the complex, toward Lady Sarevess and the Moonshrine Ruins. Dangerous creatures and naga patrols guard relics from the shrine's past, before the Sundering. Submerged ledges and hidden alcoves along the cavern's edges hold lost artifacts, including the Lorgalis Manuscript sought by Gerrig Bonegrip, a dwarven scholar from Ironforge.\n\nSwim through the flooded southern passages to reach dry tunnels guarded by vile murlocs and Old God cultists. The pool remains a vital waterway through Blackfathom Deeps.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_pool-of-ask-ar-fe26989ba39837493f8f/1-0000.mp3", duration = 89.6522449, start = 0},
+  },
+}
 P.transport["subzone:pools-of-vision"] = {
   hash = "d6c90f",
-  fullHash = "fab9a9",
-  text = "Pools of Vision. Forsaken gather in the Pools of Vision beneath Spirit Rise in Thunder Bluff. Still waters and dim caverns shelter their enclave within the tauren capital. The Pools of Vision lie beneath Spirit Rise, below Thunder Bluff’s sunlit peaks. A cave path beside the bridge to the rise leads down into the grotto. Misty waters fill its shadowed chambers, where Horde spellcasters gather apart from the open-air lodges above. Forsaken make their base within the Pools of Vision. Undead priests practice shadowed arts, and mages conjure arcane portals. Defiler emissaries seek recruits for their campaigns in the Arathi Highlands. Whether tauren skepticism or the Forsaken’s own preference for darkness brought them here, the cavern links Lordaeron’s undead with their allies in Kalimdor.",
+  fullHash = "eb67bc",
+  text = "Pools of Vision. Forsaken gather in the Pools of Vision beneath Spirit Rise in Thunder Bluff. Still waters and dim caverns shelter their enclave within the tauren capital. Thunder Bluff’s peaks stand sunlit above, but beneath Spirit Rise lies a dim grotto. A cave path beside the bridge to the rise leads down into the grotto. Misty waters fill its shadowed chambers, where Horde spellcasters gather apart from the open-air lodges above. Forsaken make their base within the Pools of Vision. Undead priests practice shadowed arts, and mages conjure arcane portals. Defiler emissaries seek recruits for their campaigns in the Arathi Highlands. Whether tauren skepticism or the Forsaken’s own preference for darkness brought them here, the cavern links Lordaeron’s undead with their allies in Kalimdor.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_pools-of-vision-070032c1d5dd8c9649bf/1-0000.mp3", duration = 59.0628571, start = 0},
+    {file = "Audio/Transport/full_subzone_pools-of-vision-4ee988a07671afd57b6d/1-0000.mp3", duration = 58.7755102, start = 0},
   },
 }
 P.transport["subzone:pyrewood-village"] = {
@@ -1143,6 +1687,22 @@ P.transport["subzone:ravaged-caravan"] = {
   text = "Ravaged Caravan. On Stonebull Lake's northeastern shore, smoke still rises from the Ravaged Caravan. The Venture Company convoy was bound for Supervisor Fizsprocket's mining operation, but tauren defenders destroyed it. The wrecked wagons rest on a rise above Stonebull Lake, where tauren from Bloodhoof Village stopped the Venture Company. The convoy carried mining supplies, blueprints, and equipment to Supervisor Fizsprocket's dig site. Tauren defenders wrecked it before it could arrive. Venture Co. survivors still guard the wagons and smoldering crates, protecting what cargo remains.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_ravaged-caravan-9a147b3cd4189b1f7ffc/1-0000.mp3", duration = 38.9746939, start = 0},
+  },
+}
+P.transport["subzone:ravenholdt-manor"] = {
+  hash = "f5c7d7",
+  fullHash = "75f4a5",
+  text = "Ravenholdt Manor. High in the Hillsbrad mountains, Ravenholdt Manor shelters a guild of thieves and assassins. Lord Jorach Ravenholdt leads them as they hone stealth beyond the authorities’ reach. Northwest of Durnholde Keep, a narrow pass winds through a cave to Ravenholdt Manor. The estate stands alone on the border of the Alterac Mountains, under Lord Jorach Ravenholdt’s care. He keeps a disciplined company of rogues, assassins, and intelligence operatives.\n\nA quiet garden and an outdoor arena give them room to practice lockpicking, poison-crafting, and close combat under martial experts such as Master Kang. Those skilled in skullduggery are welcome, but watchful sentries greet clumsy strangers and unwanted visitors with cold suspicion. Before the First War, the lands around Ravenholdt Manor belonged to the kingdom of Alterac. The manor’s weathered orange roof tiles still recall that time. After Alterac fell, displaced nobles formed the Syndicate and sought control of the region. Their ambition brought them into conflict with Ravenholdt. Jorach’s followers now fight across Hillsbrad and Alterac to preserve their sovereign haven.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_ravenholdt-manor-14779197b0c73a3372c5/1-0000.mp3", duration = 83.6440816, start = 0},
+  },
+}
+P.transport["subzone:raynewood-retreat"] = {
+  hash = "b912e1",
+  fullHash = "b912e1",
+  text = "Raynewood Retreat. At Raynewood Retreat, Cenarion guards watch Ashenvale’s northern approaches to Felwood. Keeper Ordanus makes his home in the great tree at the heart of the outpost. Raynewood Retreat stands between Shael'dryn's moonwell and the satyr-infested ruins of Night Run. Cenarion Protectors, faerie dragons, and Laughing Sisters guard the outpost. Their watch turns north, toward the taint spreading from Felwood.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_raynewood-retreat-80e3367717a84fc9e332/1-0000.mp3", duration = 32.1567347, start = 0},
   },
 }
 P.transport["subzone:razor-hill"] = {
@@ -1233,6 +1793,30 @@ P.transport["subzone:royal-quarter"] = {
     {file = "Audio/Transport/full_subzone_royal-quarter-932edb5660e5462eda24/1-0000.mp3", duration = 71.8889796, start = 0},
   },
 }
+P.transport["subzone:ruins-of-ordil-aran"] = {
+  hash = "33e7de",
+  fullHash = "33e7de",
+  text = "Ruins of Ordil'Aran. Between Maestra's Post and Bathran's Haunt, the Ruins of Ordil'Aran have fallen to Thistlefur furbolgs. The ancient night elf settlement once sheltered shadow cultists. Weathered pillars and cracked arches mark the old Kaldorei buildings. The Cult of the Dark Strand once hid among these stones and ambushed travelers on Ashenvale's northwestern paths. Recently, Thistlefur furbolgs drove the cultists out in a bloody takeover. Their fallen practitioners still lie across the ground. Now the furbolgs patrol the perimeter and guard the ancient Heartswood tree within the ruins.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_ruins-of-ordil-aran-c58f408cfb9287edac72/1-0000.mp3", duration = 39.0530612, start = 0},
+  },
+}
+P.transport["subzone:ruins-of-stardust"] = {
+  hash = "c2d7dd",
+  fullHash = "12d8da",
+  text = "Ruins of Stardust. South of Astranaar, corruption from Felwood reaches the island sanctuary at the Ruins of Stardust. Bog beasts prowl its fallen stones, while healing shrubs still grow among them. You find the ruins on a lone island, where marble pillars still rise among the fallen stones. The night elves once revered this holy place. Now demonic rot spreads south from Felwood, turning the water sickly yellow-green, as it does at nearby Iris Lake. The corruption has twisted local plant life into hostile bog beasts. They prowl the fallen stones, warped by the tainted water. Stardust shrubs still bloom among the ruins, untouched by corruption in the soil and along the shore. Their leaves and blossoms can cleanse and heal. Shamans, herbalists, and local night elf defenders seek them for remedies against Ashenvale's encroaching decay.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_ruins-of-stardust-5542756a3616d5ab6c0c/1-0000.mp3", duration = 59.6636735, start = 0},
+  },
+}
+P.transport["subzone:satyrnaar"] = {
+  hash = "39ef1c",
+  fullHash = "39ef1c",
+  text = "Satyrnaar. In Satyrnaar, Bleakheart satyrs hold an ancient night elf settlement in northeastern Ashenvale. The ruins sit beside the road from Splintertree Post toward Azshara, and their stonework is more intact than that of other satyr camps deep in the forest. You find Satyrnaar northeast of Splintertree Post and southwest of Forest Song. Along with Xavian and Night Run, it is one of Ashenvale’s three chief satyr settlements. Its elven buildings are more intact than those deep in the wilderness, though tents now stand among the broken stone. The Bleakheart satyrs make the trade road east toward Azshara dangerous. They are allied with the Cult of the Dark Strand, whose soulgem lies among the corrupted stones.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_satyrnaar-9b3dd061486ee8a19086/1-0000.mp3", duration = 57.0253061, start = 0},
+  },
+}
 P.transport["subzone:scarlet-watch-post"] = {
   hash = "c70d14",
   fullHash = "c70d14",
@@ -1274,11 +1858,19 @@ P.transport["subzone:sewers"] = {
   },
 }
 P.transport["subzone:shadow-grave"] = {
-  hash = "42499f",
-  fullHash = "42499f",
-  text = "Shadow Grave. Newly freed Forsaken awaken in Shadow Grave, above Deathknell in Tirisfal Glades. Above Deathknell, newly freed Forsaken awaken in Shadow Grave. They once served the Scourge without thought. In the mausoleum's vaults, they recover their free will. Undertaker Mordo watches as they rise from stone slabs and take their first steps into a world that despises them. Then they follow the footpath down to Deathknell and pledge themselves to the Banshee Queen.",
+  hash = "eff98c",
+  fullHash = "eff98c",
+  text = "Shadow Grave. Newly freed Forsaken awaken in Shadow Grave, above Deathknell in Tirisfal Glades. Shadow Grave's mausoleum is where the Forsaken begin a second life. They once served the Scourge without thought. In the mausoleum's vaults, they recover their free will. Undertaker Mordo watches as they rise from stone slabs and take their first steps into a world that despises them. Then they follow the footpath down to Deathknell and pledge themselves to the Banshee Queen.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_shadow-grave-121459a3c00882e3dd61/1-0000.mp3", duration = 31.6604082, start = 0},
+    {file = "Audio/Transport/full_subzone_shadow-grave-8e38a7c887daa3f74060/1-0000.mp3", duration = 31.1640816, start = 0},
+  },
+}
+P.transport["subzone:shimmering-flats"] = {
+  hash = "b55612",
+  fullHash = "4f27fd",
+  text = "Shimmering Flats. At Thousand Needles' southeastern edge, the Shimmering Flats stretch between the salt pan and Tanaris. The old lakebed now draws racers to the Mirage Raceway, where gnome and goblin tinkerers test their machines among desert beasts. Beneath the southern sun, the Shimmering Flats lie bare, with bleached turtle bones and the wooden wreck of an ancient sailing vessel. Their level salt crust makes them Kalimdor's chief ground for testing experimental vehicles. At the heart of the flats, the Mirage Raceway gathers gnome and goblin tinkerers for fierce contests. Rocket cars, gyrocopters and engines roar across the salt. Their makers chase speed, and fiery crashes leave smoking craters behind. Beyond the raceway, hardened basilisks, aggressive scorpids and circling vultures hunt across the open flats. Farther south, the ground turns treacherous around the Rustmaul Dig Site. Dwarven prospectors first excavated the quarry, then the Horde contested it. The site was abandoned when picks broke into underground tunnels and unleashed vicious silithid across the southern edge of the flats.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_shimmering-flats-176ed0e97bbbff7e13ae/1-0000.mp3", duration = 73.5085714, start = 0},
   },
 }
 P.transport["subzone:shining-strand"] = {
@@ -1287,6 +1879,14 @@ P.transport["subzone:shining-strand"] = {
   text = "Shining Strand. Along Silverpine’s eastern shore, Shining Strand runs south beside Lordamere Lake toward Alterac’s rugged foothills. Vile Fin murlocs hold settlements in its shallows, making the coast dangerous for unseasoned travelers. Shining Strand runs along Silverpine Forest’s eastern edge beside Lordamere Lake. Several aggressive Vile Fin murloc settlements line the shallows and threaten travelers on the lake road. Feral worgen roam the deep woods behind the shore.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_shining-strand-078167d41b32289feb56/1-0000.mp3", duration = 29.6228571, start = 0},
+  },
+}
+P.transport["subzone:shrine-of-aessina"] = {
+  hash = "44932d",
+  fullHash = "44932d",
+  text = "Shrine of Aessina. At the Shrine of Aessina, night elves honor an ancient spirit of nature and wild creatures. The shrine lies in southwestern Ashenvale, between Maestra's Post and Astranaar, where border friction is growing. West of Astranaar, night elves honor Aessina, a Wild God who bears the heart and spirit of the deep forests. For generations, they and their woodland kin have come here to commune with nature, far from the main roads. The Horde presses into Ashenvale for timber and footholds, and peace grows uncertain at sacred grounds across the territory.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_shrine-of-aessina-b74f8240169d7ec900be/1-0000.mp3", duration = 45.9232653, start = 0},
   },
 }
 P.transport["subzone:shrine-of-the-dormant-flame"] = {
@@ -1303,6 +1903,38 @@ P.transport["subzone:shrine-of-the-fallen-warrior"] = {
   text = "Shrine of the Fallen Warrior. At the Shrine of the Fallen Warrior, Koiter watches over an orc laid to rest on a ridge west of the Crossroads. A stone plinth marked 'MK' keeps the warrior's memory beneath the Barrens sky. High on the hills northwest of the Crossroads, the shrine offers a quiet place amid the Barrens' dust and peril. Find the ridge southwest of the summit and follow its winding path to a gentle mound. A carved stone monument rests at the top, its plinth marked with the initials 'MK'.\n\nAn armored orc warrior lies before it, watched day and night by Koiter, a Spirit Healer. No battle horns sound here. The shrine honors a champion who walked Kalimdor's lands. The shrine honors a departed champion of the Horde. The warrior's soul lingers in the spirits' care, beneath the watch of Koiter.\n\nThe monument also remembers Michel Koiter, an illustrator who died while the world was being made. The resting warrior was modeled on Koiter's own early character, Twincruiser, and his memory remains beneath Kalimdor's open skies.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_shrine-of-the-fallen-warrior-b8d8fa40f905c41ff2ec/1-0000.mp3", duration = 78.7853061, start = 0},
+  },
+}
+P.transport["subzone:silverwind-refuge"] = {
+  hash = "78c6cc",
+  fullHash = "78c6cc",
+  text = "Silverwind Refuge. Sentinels guard Silverwind Refuge in south-central Ashenvale, just north of Mystral Lake. Travelers find shelter along the forest trails. Silverwind Refuge lies between Mystral Lake and Iris Lake, with Iris Lake to the north. Alongside Astranaar, it is one of central Ashenvale’s chief night elven waystations. Craftsmen and wilderness trainers teach herbalism, alchemy, skinning, and hunting. Sentinels guard the refuge, where allies crossing the ancient woods can rest.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_silverwind-refuge-681f2f780d90ddf51cf8/1-0000.mp3", duration = 33.6718367, start = 0},
+  },
+}
+P.transport["subzone:silverwing-grove"] = {
+  hash = "513c0b",
+  fullHash = "513c0b",
+  text = "Silverwing Grove. Silverwing Sentinels muster at Silverwing Grove in south-central Ashenvale, near Fallen Sky Lake. From this fortified hollow, night elf warriors gather Alliance forces against the Warsong Clan loggers cutting through the forest. Beneath the canopy southwest of Silverwing Outpost, Silverwing Sentinels gather at Silverwing Grove. They use the post to oppose the Horde's lumbering in Warsong Gulch. Alliance officers, provisions, and scouts assemble here to organize skirmishes and muster champions. Together, they defend Ashenvale against orcish expansion.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_silverwing-grove-ec37abbec35d502c665d/1-0000.mp3", duration = 39.4710204, start = 0},
+  },
+}
+P.transport["subzone:silverwing-outpost"] = {
+  hash = "271fef",
+  fullHash = "271fef",
+  text = "Silverwing Outpost. At Silverwing Outpost, Duriel Moonfire commands the Alliance’s easternmost hold against the Horde in contested Ashenvale. The garrison guards the eastern bank of the Falfarren River in the forest’s south-central reaches. Southwest of Splintertree Post and just north of the Barrens border, Silverwing Outpost holds the eastern bank of the Falfarren River. The Horde contests and patrols this ground. From here, the garrison shields night elf holdings deeper in the forest. Duriel Moonfire and her Silverwing Sentinels face constant attacks from nearby orcs seeking to drive night elf forces away.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_silverwing-outpost-397be8d8ddd83f52c69f/1-0000.mp3", duration = 44.1208163, start = 0},
+  },
+}
+P.transport["subzone:sishir-canyon"] = {
+  hash = "0ad612",
+  fullHash = "99a5a5",
+  text = "Sishir Canyon. Webs and Deepmoss spiders choke Sishir Canyon, the eastern pass through the Stonetalon Mountains. Travelers face the brood on the dangerous way to the Ruins of Eldre'thar. Sishir Canyon cuts through the Stonetalon Mountains toward the ancient Ruins of Eldre'thar. Deepmoss spiders have overrun the gorge. Sheets of web cover its stone floor and walls, and egg sacs cluster among them. Travelers and sentinels heading for the night elven ruins must fight through swarms of aggressive webspinners. Deep in Sishir Canyon, Besseleth rules as matriarch of the Deepmoss brood. Her great size and venom threaten anyone trying to secure the pass. Local forces in Stonetalon keep watch and warn travelers that scattered spiders are not all that lurks in the webbed depths. Besseleth fiercely guards her brood.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_sishir-canyon-b493e6b490ca3ab4b230/1-0000.mp3", duration = 49.7371429, start = 0},
   },
 }
 P.transport["subzone:skittering-dark"] = {
@@ -1353,6 +1985,14 @@ P.transport["subzone:southern-gold-road"] = {
     {file = "Audio/Transport/full_subzone_southern-gold-road-102bf1e9db9e99bdf91b/1-0000.mp3", duration = 73.482449, start = 0},
   },
 }
+P.transport["subzone:southshore"] = {
+  hash = "a59a4b",
+  fullHash = "e3bd9c",
+  text = "Southshore. In Hillsbrad, Southshore shelters the Alliance amid the ruins of Lordaeron. Once a quiet fishing village, the coastal port now faces the Forsaken at Tarren Mill, Syndicate bandits, and monsters along the shore. Refugee boats from the fallen kingdom of Stormwind first brought Southshore to prominence during the First War. The town was contested and overrun during the Second War, then rebuilt. It endured the horrors of the Third War as well.\n\nNow much of Lordaeron lies in ruins or under Forsaken rule, but Southshore remains loyal to the Grand Alliance. It shelters displaced human survivors, veteran paladins of the Silver Hand, and scholars of the Kirin Tor. Southshore's docks see the ship between Menethil Harbor and Auberdine, and the town is known for its turtle bisque. Yet life here is perilous. Magistrate Henry Maleb and Marshal Redpath lead the town as it faces pressure from every side.\n\nTo the north, the Forsaken of Tarren Mill fight a bitter border conflict for control of Hillsbrad. Inland, Syndicate outlaws raid supply lines and assassinate local leaders. Ogres, murlocs, and naga also harass the town's borders.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_southshore-9ec8d21c9aa123044788/1-0000.mp3", duration = 85.8383673, start = 0},
+  },
+}
 P.transport["subzone:spirit-rise"] = {
   hash = "df15d2",
   fullHash = "63fd9f",
@@ -1367,6 +2007,30 @@ P.transport["subzone:spirit-rock"] = {
   text = "Spirit Rock. Above the Valley of Trials in Durotar, Horde initiates climb Spirit Rock to commune with the elements. The Hidden Path winds up to the sacred crag. Spirit Rock looks down on the red canyon where young Horde warriors and scouts train. From the canyon floor, the Hidden Path winds up the rocky ridgeline to a quiet altar. There, aspiring shaman drink sapta, a traditional brew that opens their senses beyond the physical world. They listen for the earth's rumblings and whispers.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_spirit-rock-01fa3a5abdd429d6f6af/1-0000.mp3", duration = 36.9110204, start = 0},
+  },
+}
+P.transport["subzone:splintertree-post"] = {
+  hash = "ac625c",
+  fullHash = "2590eb",
+  text = "Splintertree Post. In eastern Ashenvale, Splintertree Post holds the Horde’s frontier northwest of Felfire Hill. Grommash Hellscream and the Warsong clan raised it during the Third War as a fortified base against the night elves and a staging ground for expansion. Splintertree Post anchors the Horde’s military and supply lines across eastern Ashenvale. Grommash Hellscream and the Warsong clan founded it when the orcs first entered the forest during the Third War. Orcish and tauren scouts and warriors still guard the armed outpost. An inn, a flight master, and steady supplies from Orgrimmar support the Horde’s contested hold beneath the trees. Splintertree Post stays ready for attack. The night elves have neither forgotten nor forgiven Grommash’s actions during the war. They also oppose the Horde’s continued logging and its raids on Astranaar. Sentinels hide in the surrounding woods and strike in constant retaliation, testing the post’s watchmen at all hours.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_splintertree-post-671df285d116d1a119e0/1-0000.mp3", duration = 67.9967347, start = 0},
+  },
+}
+P.transport["subzone:splithoof-crag"] = {
+  hash = "3b7798",
+  fullHash = "090a85",
+  text = "Splithoof Crag. Galak centaur patrol the northern cliffs of Splithoof Crag and guard their canyon stronghold. Their settlement surrounds Splithoof Hold, while they contest the ravine below the Grimtotem heights. On the northern rock face of Thousand Needles, east of Darkcloud Pinnacle, Galak centaur keep their stronghold. Crude tents and dirt paths fill the enclave. Against the cliff stands Splithoof Hold, a cavern beneath the settlement. There, the Galak guard the Cloven Hoof, an ancient centaur relic kept beside a sacred brazier. Galak centaur attack travelers, Horde expeditions, and tauren scouts passing beneath their bluffs. The Grimtotem occupy nearby high pinnacles. Yet the Galak hold the canyon ravine and the caverns beneath its stone.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_splithoof-crag-e831738ddfb82ef31fc5/1-0000.mp3", duration = 50.5991837, start = 0},
+  },
+}
+P.transport["subzone:splithoof-hold"] = {
+  hash = "e99c84",
+  fullHash = "9947e2",
+  text = "Splithoof Hold. Galak centaur guard Splithoof Hold in the caves of Splithoof Crag. Within, the Ancient Brazier keeps their sacred flame burning without end. Within Splithoof Crag, Galak centaur defend their cavern against rival tribes and travelers crossing Thousand Needles. Its deep shelter protects them from the windswept canyon floor. Chokepoints guard the way in, with a secure refuge inside the rock. Deep within Splithoof Hold, the Ancient Brazier cradles the Sacred Flame. The mystic fire burns without end. The centaur honor it in ritual, while spiritual wanderers from across the canyon come to wonder at its power.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_splithoof-hold-19cc31c7d4b4754138e1/1-0000.mp3", duration = 49.9722449, start = 0},
   },
 }
 P.transport["subzone:stagnant-oasis"] = {
@@ -1393,12 +2057,76 @@ P.transport["subzone:stonebull-lake"] = {
     {file = "Audio/Transport/full_subzone_stonebull-lake-2d94e0b15e1b1e6324ff/1-0000.mp3", duration = 31.2946939, start = 0},
   },
 }
+P.transport["subzone:stonetalon-peak"] = {
+  hash = "465f86",
+  fullHash = "1e42fe",
+  text = "Stonetalon Peak. At Stonetalon Peak, kaldorei Sentinels and druids guard an ancient sanctuary. Its sheltered valley is sacred to the night elves and remains the Alliance’s main foothold in the high mountains. High above the dry lower ranges, Stonetalon Peak opens into a green valley. Its ruins reach back millennia to temples that honored Queen Azshara before the Great Sundering. Night elven Sentinels and druids care for the sanctuary now. They keep a barrow den and an Alliance flight roost here. During the Third War, Jaina Proudmoore’s human expedition and Thrall’s Horde climbed Stonetalon Peak, each seeking the Oracle in the deep caverns. Medivh’s visions had led them there. When they met, these mortal enemies laid down their blades. Their uneasy pact helped them stand against the Burning Legion at Mount Hyjal. Sentinel patrols still guard the peak, and Horde incursions in the lowlands keep its defenders alert.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_stonetalon-peak-7ced49cc064118d660b5/1-0000.mp3", duration = 75.1542857, start = 0},
+  },
+}
+P.transport["subzone:strahnbrad"] = {
+  hash = "12a91c",
+  fullHash = "37b0d7",
+  text = "Strahnbrad. Syndicate brigands hold Strahnbrad, a ruined town in the northeastern heights of the Alterac Mountains. Near the Western Plaguelands border, it has fallen into decay since Prince Arthas Menethil defended it from Blackrock orc raiders. Strahnbrad belonged to the Kingdom of Alterac until Lordaeron absorbed it after the Second War. On the eve of the Third War, Blackrock clan orcs raided the town to take human sacrifices for the Burning Legion. Prince Arthas Menethil rode to its defense with the Knights of the Silver Hand. He drove off the raiders and slew their slave master, but Strahnbrad was left bloodied. Soon after, the Scourge brought down Lordaeron, and the town was abandoned to the elements. The Syndicate uses Strahnbrad as an operations hub. Displaced Alteraci nobles and outlaws patrol the abandoned town hall and blacksmith, now their hideouts and staging grounds as they plan to reclaim their fallen realm. The Syndicate keeps supplies and captive labor in the ruins, including the orc Gol'dir. Horde scouts from Tarren Mill seek to free him.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_strahnbrad-3edae14527188bd47b7b/1-0000.mp3", duration = 79.7518367, start = 0},
+  },
+}
+P.transport["subzone:sun-rock-retreat"] = {
+  hash = "d91992",
+  fullHash = "cefd50",
+  text = "Sun Rock Retreat. In the high basin south of Mirkfallon Lake, Sun Rock Retreat shelters the Horde among Stonetalon's peaks. The tauren hold this ground sacred, and orcs and tauren use the settlement as a base and supply post. South of Mirkfallon Lake, Sun Rock Retreat rests in a mountain basin the tauren have long held sacred. Their ancient tradition says An'she, the Sun, kissed the peak above the village. Before the Horde came, tauren shamans and pilgrims traveled here for rites that crossed the mortal veil. They drew strength from the land's close bond with the spirit world. Orcs and tauren now hold Sun Rock Retreat as the Horde's chief base across the Stonetalon Mountains. Together they seek a secure foothold against hostile harpy broods, local night elf sentinels, and the Venture Company's industrial pillaging. Trade and flight routes link the retreat with Thunder Bluff, the Crossroads, and the borders of Ashenvale. Here, those who brave the crags find shelter, provisions, and spiritual guidance.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_sun-rock-retreat-8c8319a16583e700b079/1-0000.mp3", duration = 66.5861224, start = 0},
+  },
+}
+P.transport["subzone:talondeep-path"] = {
+  hash = "21eba1",
+  fullHash = "21eba1",
+  text = "Talondeep Path. Beneath the ridge, Talondeep Path links Ashenvale with the Stonetalon Mountains. Its quiet tunnel runs from the woods west of Mystral Lake to Windshear Crag. Travelers between Ashenvale and the Stonetalon Mountains can climb the ridge or go under it by Talondeep Path. It joins the woods west of Mystral Lake to the northwestern reaches of Windshear Crag. Surface trails cross dangerous country, where predators and warring factions roam. The tunnel stays calm, with no hostile beasts or encampments.\n\nSide pockets twist away from the passage, and crevices and natural alcoves break up the rock. Above ground, faint traces of an old road remain along the peaks. Travelers once crossed there before taking the route through the stone.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_talondeep-path-73ff9d7a88daf04d292d/1-0000.mp3", duration = 51.8530612, start = 0},
+  },
+}
+P.transport["subzone:talondeep-vale"] = {
+  hash = "a4c4cb",
+  fullHash = "a4c4cb",
+  text = "Talondeep Vale. In south-central Ashenvale, the wooded vale carries travelers toward the Stonetalon Mountains. Talondeep Vale lies beneath Ashenvale’s trees. Silverwind Refuge stands to the east, with the Ruins of Stardust nearby. To the south, the land rises toward the Stonetalon Mountains. Travelers cross the valley between Ashenvale’s heart and the high crags beyond.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_talondeep-vale-dd0d951d9eaea81058eb/1-0000.mp3", duration = 25.3910204, start = 0},
+  },
+}
+P.transport["subzone:tarren-mill"] = {
+  hash = "2bb57b",
+  fullHash = "c7bbf1",
+  text = "Tarren Mill. In northern Hillsbrad Foothills, Tarren Mill holds the Horde's line beneath the Alterac Mountains. Once a peaceful human farming village, it is now a Forsaken outpost locked in conflict with Southshore to the south. Since the Third War, Tarren Mill's fields and mill have fallen silent. Before then, the town thrived on farming and served Lordaeron. During the Second War, Alliance forces near Tarren Mill freed high elven archers from orc encampments. Their rescue secured Quel'Thalas's full commitment to the Alliance of Lordaeron.\n\nThe town's living inhabitants are gone, replaced by the Forsaken. Its buildings are weathered, its fields barren, and its mill quiet. The Forsaken fortify Tarren Mill against mountain beasts, Syndicate outlaws, and Alliance skirmishers. Tarren Mill is the Horde's forward base in Hillsbrad. Southshore, the Alliance port, lies directly across from it, and the road between the towns has become a warzone. From Tarren Mill, Horde travelers push back against the human farmers and soldiers occupying Hillsbrad. They also coordinate strikes against dwarven excavators at Dun Garok and secure the dangerous roads that climb into the snowy crags of the Alterac Mountains.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_tarren-mill-6e82a3c129c1bcc0dc59/1-0000.mp3", duration = 87.9804082, start = 0},
+  },
+}
 P.transport["subzone:the-den"] = {
   hash = "0e9c7b",
   fullHash = "587bad",
   text = "The Den. In southwestern Durotar, young orcs and trolls gather at the sheltered Den in the heart of the Valley of Trials. It is their main base, where they train in arms and magic before setting out into the wider world. The Den is an austere proving ground, carved into the red canyon walls of the Valley of Trials. Inside its shadowed halls, novice fighters, spellcasters, and hunters answer to veterans such as Gornek and Zureetha Fargaze. They receive their first combat lessons, supplies, and rites of passage, preparing for Durotar's harshness and the struggles facing the new Horde. The Den houses class trainers and merchants who provide provisions. From this field outpost, overseers send recruits to cull local beasts and aggressive quilboars. They keep a strict watch over the valley.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_the-den-88f994501e95a2e2d5e9/1-0000.mp3", duration = 48.5355102, start = 0},
+  },
+}
+P.transport["subzone:thistlefur-hold"] = {
+  hash = "409dc7",
+  fullHash = "409dc7",
+  text = "Thistlefur Hold. At Thistlefur Hold, corruption has turned the furbolgs against every outsider who draws near. Their cavern den lies at the northern end of Thistlefur Village in west-central Ashenvale. At the northern end of Thistlefur Village, Thistlefur Hold lies at the heart of the Thistlefur tribe's territory. Corruption has driven the furbolgs mad, and they attack travelers and neighbors who draw near. In the winding caverns, the tribe hoards scavenged relics, including troll charms sought by the Darkspear. Deep within, wooden cages hold captives, among them Ruul Snowhoof, a tauren brave.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_thistlefur-hold-e68cb00c5f8e4ba6555f/1-0000.mp3", duration = 39.7844898, start = 0},
+  },
+}
+P.transport["subzone:thistlefur-village"] = {
+  hash = "f019d4",
+  fullHash = "f019d4",
+  text = "Thistlefur Village. In Ashenvale, Thistlefur furbolgs attack outsiders who approach their village north of Astranaar. Corruption has taken hold of the tribe, making the village dangerous to travelers. Among Ashenvale’s woodland communities, Thistlefur Village lies north of Astranaar. Corruption has maddened the Thistlefur furbolgs. They guard the paths through their settlement and attack travelers who draw near. Dal Bloodclaw and Rorgish Jowl lead the clan as fierce chieftains. Their aggression threatens nearby settlements and those traveling the roads.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_thistlefur-village-52c824b69083fb522999/1-0000.mp3", duration = 35.1346939, start = 0},
   },
 }
 P.transport["subzone:thorn-hill"] = {
@@ -1418,11 +2146,11 @@ P.transport["subzone:thunder-ridge"] = {
   },
 }
 P.transport["subzone:thunderhorn-water-well"] = {
-  hash = "1abe31",
-  fullHash = "1abe31",
-  text = "Thunderhorn Water Well. At Thunderhorn Water Well, tauren and their herds draw water in central Mulgore. The well lies along the path from Bloodhoof Village to Thunder Bluff, where the valley’s wells sustain life across the grasslands. The tauren must keep them clean and defended. Thunderhorn Water Well draws water from aquifers beneath central Mulgore. Nomadic tauren and settled villages alike rely on communal wells for water and sustenance. Across the plains, water is precious, and whoever controls the wells controls the land.\n\nThe Venture Company has repeatedly sought these water sources for industrial use. Their efforts threaten the balance the tribes work to preserve.",
+  hash = "211b60",
+  fullHash = "211b60",
+  text = "Thunderhorn Water Well. At Thunderhorn Water Well, tauren and their herds draw water in central Mulgore. The well lies along the path from Bloodhoof Village to Thunder Bluff, where the valley’s wells sustain life across the grasslands. The tauren must keep them clean and defended. Deep aquifers beneath central Mulgore feed Thunderhorn Water Well and others like it. Nomadic tauren and settled villages alike rely on communal wells for water and sustenance. Across the plains, water is precious, and whoever controls the wells controls the land.\n\nThe Venture Company has repeatedly sought these water sources for industrial use. Their efforts threaten the balance the tribes work to preserve.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_thunderhorn-water-well-94549a2237e5cfac2b69/1-0000.mp3", duration = 44.5910204, start = 0},
+    {file = "Audio/Transport/full_subzone_thunderhorn-water-well-79ea942992cb1433b7b6/1-0000.mp3", duration = 45.4791837, start = 0},
   },
 }
 P.transport["subzone:tidus-stair"] = {
@@ -1513,12 +2241,44 @@ P.transport["subzone:war-quarter"] = {
     {file = "Audio/Transport/full_subzone_war-quarter-afaee097962eedd13bd3/1-0000.mp3", duration = 46.315102, start = 0},
   },
 }
+P.transport["subzone:warsong-labor-camp"] = {
+  hash = "c0acc1",
+  fullHash = "a1ab0c",
+  text = "Warsong Labor Camp. Warsong loggers cut Ashenvale timber at Warsong Labor Camp to supply the growing Horde. They work in the southeast, far from help and under threat from the forest's defenders. East of Fallen Sky Lake and southwest of the Dor'Danil Barrow Den, Warsong loggers cut Ashenvale's dense timber. Durotar's dry plains offer little wood for building cities such as Orgrimmar, so the Warsong clan has entered these contested woods. Far from other Horde settlements, loggers and orcish guards fell ancient trees while night elf scouts and Alliance warbands threaten the camp. Warsong Labor Camp lies far from the main road and fortified bases such as Splintertree Post. Alliance raiders strike its working peons and watchmen, knowing help may be slow to arrive. Night elves see each felled tree as a desecration. So the camp remains a point of conflict in the war.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_warsong-labor-camp-a07d62a39e99f43a1900/1-0000.mp3", duration = 62.4065306, start = 0},
+  },
+}
+P.transport["subzone:warsong-lumber-camp"] = {
+  hash = "a95ecf",
+  fullHash = "c4250b",
+  text = "Warsong Lumber Camp. Warsong Lumber Camp cuts Ashenvale timber for the Horde and keeps its conflict with the night elves alive. Kargathia Keep guards the operation. In eastern Ashenvale, Warsong Lumber Camp cuts through the dense canopy for the Horde. Orc peons and hired goblin engineers drive whirring shredders through towering trunks, making lumber for nearby Splintertree Post and the fledgling nation of Durotar.\n\nKargathia Keep anchors the camp's defenses against night elf counterattacks. War wolves wait in an active kennel. To the Warsong, every felled tree means survival and strength. To the native Sentinels, each saw blade is an act of sacrilege. Warsong clan warriors first entered these woods with Grom Hellscream during the Third War, seeking timber for the Horde. Their clearing enraged the demigod Cenarius and drew the ancient wrath of the night elves.\n\nNow Thrall's Horde banners fly over the camp, but old hatreds still burn. Untamed timber, hostile elves, and demonic corruption around neighboring Felfire Hill surround it. Its defenders stay armed around the clock, axes in hand as they harvest, ready to abandon the lumber when the next ambush comes.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_warsong-lumber-camp-b6d103ae9387a8d8fa3a/1-0000.mp3", duration = 82.5208163, start = 0},
+  },
+}
+P.transport["subzone:weathered-nook"] = {
+  hash = "c8caab",
+  fullHash = "c8caab",
+  text = "Weathered Nook. High above Thousand Needles, Dorn Plainstalker and Prate Cloudseer make their home in a quiet cliffside shelter. From there, they look out across the stone spires, far from the canyon floor. North of Freewind Post, a narrow ramp climbs the sandstone cliff to a sheltered ledge and cave. From below, travelers can easily miss the Weathered Nook high above the canyon basin. Dorn Plainstalker and Prate Cloudseer live here, away from any large settlement or military post. The ledge shelters them from the prevailing winds and gives them a broad view across the needle plateaus.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_weathered-nook-391bca28e81e7b18c4f4/1-0000.mp3", duration = 37.12, start = 0},
+  },
+}
+P.transport["subzone:webwinder-path"] = {
+  hash = "a3194e",
+  fullHash = "a3194e",
+  text = "Webwinder Path. Webwinder Path carries travelers through the lower Stonetalon Mountains, from Malaka'jin toward Mirkfallon Lake. Spiders and native beasts roam its crags and woods. Thick webs hang among the trees and cling to jagged cliffs along Webwinder Path. Mountain spiders prowl the road, while thunder lizards and territorial rams roam nearby. Watch your step as the route winds through the lower Stonetalon Mountains.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_webwinder-path-e7b6be11d004451b2770/1-0000.mp3", duration = 24.8946939, start = 0},
+  },
+}
 P.transport["subzone:whispering-forest"] = {
   hash = "20ef26",
   fullHash = "20ef26",
   text = "Whispering Forest. Behind Deathknell, the Whispering Forest lies quiet beneath western Tirisfal’s cliffs. Its lake, giant mushroom ring, and uncanny wildlife break the stillness, while corruption stirs beneath the soil. Beyond Northface Rock and Bandarion Keep, the Whispering Forest feels far from plague-touched Tirisfal. Afflicted deer and roaming predators share its woods with a tranquil lake. Nearby, giant mushrooms form a ring beneath a hovering cloud of mist, glowing with uncanny energy. The ghostly Knight of Mourning wanders among them, bound by oath. Natural magic lingers here in land scarred by the Scourge.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_whispering-forest-f686a23fa31508c2024f/1-0000.mp3", duration = 40.2285714, start = 0},
+    {file = "Audio/Transport/full_subzone_whispering-forest-74e24a97c736a9d9f2e8/1-0000.mp3", duration = 44.8783673, start = 0},
   },
 }
 P.transport["subzone:whispering-shore"] = {
@@ -1527,6 +2287,14 @@ P.transport["subzone:whispering-shore"] = {
   text = "Whispering Shore. Along Tirisfal Glades' western coast, the Whispering Shore lies north of Solliden Farmstead. Hostile murlocs claim its waters. Before the Third War, Lordaeron's fishermen came to the Whispering Shore for calm water and plentiful catches. Now the Great Sea breaks against an empty coast. Its waters are cold and dark, and travelers descending from the hills risk ambush by murlocs along the shore. Hostile murlocs claim the beach and attack anyone who approaches the surf. Their chieftain, Muad, leads them as they guard the shallows and tidal flats. Nearby roads and Solliden Farmstead are under threat.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_whispering-shore-633f30871b3d25e56f8c/1-0000.mp3", duration = 37.1722449, start = 0},
+  },
+}
+P.transport["subzone:whitereach-post"] = {
+  hash = "4fec24",
+  fullHash = "4fec24",
+  text = "Whitereach Post. Horde travelers find rest at Whitereach Post beside the canyon path in Thousand Needles. Near Camp E'thok, the small camp overlooks the harsh road between Feralas and the salt flats beneath the sandstone pillars. The canyon floor of Thousand Needles is rough going, and Whitereach Post watches over it. Near Camp E'thok, this modest Horde foothold is one of several posts in the rugged wastes. Scouts monitor travel along the canyon floor between the mesas. Couriers and travelers crossing the contested wastes can stop here, though the post has fewer defenses than the great lift or the major tribal settlements.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_whitereach-post-921a3149d366c5127bf5/1-0000.mp3", duration = 43.6244898, start = 0},
   },
 }
 P.transport["subzone:wildmane-water-well"] = {
@@ -1538,11 +2306,19 @@ P.transport["subzone:wildmane-water-well"] = {
   },
 }
 P.transport["subzone:windfury-ridge"] = {
-  hash = "655361",
-  fullHash = "655361",
-  text = "Windfury Ridge. Windfury Ridge rises above Mulgore’s pastures, where harpies nest among wolves and cougars. Its slopes endanger travelers, and tauren hunters seek the harpies’ feathers. Windfury Ridge rises above Mulgore’s plains, its crags home to Windfury harpies. They swoop at wanderers who stray too close. Prairie wolves and mountain cougars prowl the rocky slopes, making this edge of the tauren heartland dangerous. Tauren warriors hunt the harpies for their iridescent feathers, sought in Thunder Bluff for ceremonial garments worn at feasts and weddings.",
+  hash = "25b81c",
+  fullHash = "25b81c",
+  text = "Windfury Ridge. Windfury Ridge rises above Mulgore’s pastures, where harpies nest among wolves and cougars. Its slopes endanger travelers, and tauren hunters seek the harpies’ feathers. The Windfury harpies guard the ridge's high crags as their own. They swoop at wanderers who stray too close. Prairie wolves and mountain cougars prowl the rocky slopes, making this edge of the tauren heartland dangerous. Tauren warriors hunt the harpies for their iridescent feathers, sought in Thunder Bluff for ceremonial garments worn at feasts and weddings.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_windfury-ridge-fd2590368a514f96e41f/1-0000.mp3", duration = 38.635102, start = 0},
+    {file = "Audio/Transport/full_subzone_windfury-ridge-3254ab294a03f3ca5f28/1-0000.mp3", duration = 40.96, start = 0},
+  },
+}
+P.transport["subzone:windshear-crag"] = {
+  hash = "647da1",
+  fullHash = "d30b33",
+  text = "Windshear Crag. In central Stonetalon, Windshear Crag lies stripped by the Venture Company's logging. Machinery and muddy runoff have replaced the old forest. Kobolds dig for ore nearby, and a mountain path leads beneath the ridges to Ashenvale. The Venture Company cut down Windshear Crag's old forest for profit. Stumps and machinery now fill the basin. From a platform above Cragpool Lake, Gerenzo Wrenchwhistle oversees the logging. The leper gnome's engineering gave the company the Super Reaper 6000, a machine that fells great trees in moments. As the operation strips the mountain bare, rival engineers and local inhabitants grow angry. Logging is not the only danger or crossing at Windshear Crag. In the southeast, kobolds dig through Windshear Mine for Smoky Iron Ingots. They attack those who come near their haul. From the crag's northeast reaches, the Talondeep Path runs beneath the ridges into Ashenvale. Near its entrance, the tauren elder Braug Dimspirit tests the historical wisdom and resolve of Horde travelers crossing the contested peaks.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_windshear-crag-b9113efffaac4540fdfa/1-0000.mp3", duration = 77.3746939, start = 0},
   },
 }
 P.transport["subzone:winterhoof-water-well"] = {
@@ -1551,5 +2327,29 @@ P.transport["subzone:winterhoof-water-well"] = {
   text = "Winterhoof Water Well. Winterhoof Water Well faces a threat to Mulgore’s water supply from the Venture Company. South of Bloodhoof Village, it stands at the edge of the Rolling Plains, where tauren tribes and roaming herds depend on its fresh water. Deep wells sustain Mulgore’s herds and tauren encampments. Winterhoof Water Well draws from aquifers beneath the Rolling Plains and takes its name from one of the plains’ respected tribes. Now the Venture Company has targeted this vital source. The goblin cartel seeks control of the surrounding territory and has tried to poison the water.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_winterhoof-water-well-9b8747de13e601122b8a/1-0000.mp3", duration = 36.884898, start = 0},
+  },
+}
+P.transport["subzone:xavian"] = {
+  hash = "0199e9",
+  fullHash = "0199e9",
+  text = "Xavian. At Xavian in northeastern Ashenvale, satyrs hold an ancient night elf temple. They make it their chief seat in the forest and use its ruins for dark rites that spread demonic corruption through the woodland. In Ashenvale's northeastern hills, Xavian lies west of Forest Song and north of Satyrnaar. Satyrs hold its ruined temple, once sacred to the night elves, and make it their chief stronghold in the forest. Their leaders, including Prince Raze and Geltharis, direct their followers from its desecrated arches and terraces.\n\nAcross the grounds, satyrs perform rites against the woodland and use stolen Warsong oil to blight it. The place bears the name of Xavius, a highborne councilor who became the first satyr during the War of the Ancients after failing Sargeras.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_xavian-441ea4b9b8edb2bf9ca0/1-0000.mp3", duration = 56.4767347, start = 0},
+  },
+}
+P.transport["subzone:zoram-gar-outpost"] = {
+  hash = "30471b",
+  fullHash = "3d3043",
+  text = "Zoram'gar Outpost. Horde forces hold the western shore of Ashenvale at Zoram'gar Outpost. From this fortified beachhead, they watch the Zoram Strand and the dangers beyond it. Zoram'gar Outpost holds Ashenvale's northwestern edge, where forest meets sea. Night elf territory lies inland, and hazards wait offshore. Scouts, hunters, and shaman keep watch from the isolated camp. Naga prowl the shallows, while cultists and primal horrors stir in Blackfathom Deeps, the cavern system down the shore. Zoram'gar Outpost links by flight to other Horde holdings: Splintertree Post, the Crossroads, and Thunder Bluff. Though small, the camp anchors Horde supply lines along Ashenvale's western coast.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_zoram-gar-outpost-60316ecfb27bf911841b/1-0000.mp3", duration = 49.1102041, start = 0},
+  },
+}
+P.transport["subzone:zoram-strand"] = {
+  hash = "7f56b6",
+  fullHash = "a37424",
+  text = "Zoram Strand. At Ashenvale's northwestern edge, Zoram Strand faces the Veiled Sea. The shore's ancient night elven ruins now lie beneath Wrathtail naga, shipwrecks, and beached leviathans. Blackfathom Deeps begins in the submerged temple complex nearby. Ten thousand years ago, the night elven city of Zoram stood on this coast. Then the Great Sundering tore Kalimdor apart and sank the settlement beneath the sea. Now the tide carries ancient relics, shattered vessels, and the carcasses of massive sea beasts onto the shore. Wrathtail naga overrun the beaches and tidal pools, guarding the flooded ruins and ancient artifacts from anyone who comes near. Travelers from the mainland and along the coast still come to Zoram Strand despite the naga. South of the shore, the Horde holds Zoram'gar Outpost, where its warriors fight to secure the coast. Nearby, Blackfathom Deeps lies deep within the caverns. The ancient temple of Elune has fallen into dark hands, drawing scouts, scholars, and treasure seekers who brave the surf.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_zoram-strand-f22e5e9c5f6f2bc60f45/1-0000.mp3", duration = 84.6106122, start = 0},
   },
 }

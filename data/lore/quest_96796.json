@@ -1,0 +1,78 @@
+{
+ "key": "quest:96796",
+ "type": "quest",
+ "name": "Woods Workshop",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96796
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kaylaena, a tinker in lower Hyjal, may be able to use a spare part from the foothills. You carry it to her workshop, where she has been making use of salvaged machines.",
+ "sections": [
+  {
+   "title": "A Tinker in the Hills",
+   "body": "After Archimonde fell, Kaylaena and her mentor Yaely gathered machines from the foothills. Yaely is gone, and Kaylaena rarely visits the hills now. You bring a spare part to her workshop in lower Hyjal, where the debris may serve a new purpose.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Kaylaena?",
+   "aliases": [
+    "kaylaena",
+    "hyjal tinker",
+    "tinker in the hills"
+   ],
+   "answer": "Kaylaena is a tinker in lower Hyjal. She and her mentor Yaely gathered machines from the foothills after Archimonde fell."
+  },
+  {
+   "q": "Where is Kaylaena's workshop?",
+   "aliases": [
+    "kaylaena workshop",
+    "where is her workshop",
+    "workshop hills"
+   ],
+   "answer": "Kaylaena's workshop is in the hills to the north, in lower Hyjal."
+  },
+  {
+   "q": "Who was Yaely?",
+   "aliases": [
+    "yaely",
+    "kaylaena mentor",
+    "what happened to yaely"
+   ],
+   "answer": "Yaely was Kaylaena's mentor. Kaylaena rarely visits the hills after losing her."
+  },
+  {
+   "q": "Why bring Kaylaena a spare part?",
+   "aliases": [
+    "spare part kaylaena",
+    "why bring part",
+    "woods workshop task"
+   ],
+   "answer": "Kaylaena may be able to use the spare part, putting salvaged debris to new use."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "foothills",
+  "kaylaena",
+  "lower hyjal",
+  "machines",
+  "spare part",
+  "tinker",
+  "workshop",
+  "yaely"
+ ],
+ "related": [
+  "quest:6381"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Woods Workshop"
+ ]
+}

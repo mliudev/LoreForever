@@ -1,0 +1,66 @@
+{
+ "key": "quest:4501",
+ "type": "quest",
+ "name": "Beware of Pterrordax",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4501
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Spraggle Frock asks you to thin the pterrordax near Marshal's Refuge. He needs you to deal with both ordinary and frenzied pterrordax.",
+ "sections": [
+  {
+   "title": "Spraggle's Request",
+   "body": "At Marshal's Refuge, Spraggle Frock is waiting for you to return. He asks you to kill ten pterrordax and fifteen frenzied pterrordax, then speak with him again.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Spraggle Frock want?",
+   "aliases": [
+    "spraggle frock request",
+    "what do i kill",
+    "pterrordax task"
+   ],
+   "answer": "Spraggle Frock asks you to kill ten pterrordax and fifteen frenzied pterrordax, then speak with him at Marshal's Refuge."
+  },
+  {
+   "q": "Where do I report back?",
+   "aliases": [
+    "where is spraggle",
+    "marshal's refuge return",
+    "who do i talk to"
+   ],
+   "answer": "Speak with Spraggle Frock at Marshal's Refuge after killing the pterrordax."
+  },
+  {
+   "q": "How many pterrordax are needed?",
+   "aliases": [
+    "pterrordax count",
+    "how many frenzied",
+    "kill count"
+   ],
+   "answer": "Spraggle asks you to kill ten pterrordax and fifteen frenzied pterrordax."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "frenzied pterrordax",
+  "kill",
+  "marshal's refuge",
+  "pterrordax",
+  "spraggle frock"
+ ],
+ "related": [
+  "subzone:marshal-s-refuge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Beware of Pterrordax"
+ ]
+}

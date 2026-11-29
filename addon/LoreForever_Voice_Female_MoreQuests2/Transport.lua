@@ -90,11 +90,11 @@ P.transport["quest:1020"] = {
   },
 }
 P.transport["quest:1022"] = {
-  hash = "857c56",
-  fullHash = "857c56",
-  text = "The Howling Vale. Worgen have overrun a ruined shrine at the Howling Vale near Felwood. Sentinel Melyria Frostshadow seeks the cause of their arrival in Ashenvale. Worgen cries echo from a ruined shrine in northern Ashenvale. Beyond a cavern path near the Felwood border, the shrine of Mel'Thandris lies overrun. Sentinel Melyria Frostshadow fears the worgen may bring another disaster to the woodland realm. Night elf sentinels already spend great effort holding back demonic corruption from Felwood.",
+  hash = "3217a2",
+  fullHash = "3217a2",
+  text = "The Howling Vale. Worgen have overrun a ruined shrine at the Howling Vale near Felwood. Sentinel Melyria Frostshadow seeks the cause of their arrival in Ashenvale. Worgen have suddenly appeared in Kalimdor, and their cries now echo through northern Ashenvale. Beyond a cavern path near the Felwood border, the shrine of Mel'Thandris lies overrun. Sentinel Melyria Frostshadow fears the worgen may bring another disaster to the woodland realm. Night elf sentinels already spend great effort holding back demonic corruption from Felwood.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1022-c470366c84e3a6bf7a12/1-0000.mp3", duration = 37.2506122, start = 0},
+    {file = "Audio/Transport/full_quest_1022-2a998318437066989232/1-0000.mp3", duration = 38.9746939, start = 0},
   },
 }
 P.transport["quest:1023"] = {
@@ -546,11 +546,11 @@ P.transport["quest:1093"] = {
   },
 }
 P.transport["quest:1094"] = {
-  hash = "072b60",
-  fullHash = "072b60",
-  text = "Further Instructions. Ziz Fizziks sends stolen Venture Company plans from Windshear Crag to Ratchet. They may give his rival Sputtervalve an edge. Ziz Fizziks carries the Venture Company’s secrets from Windshear Crag. The company cast him out of its logging operations, and he took sensitive documents with him. He sealed internal manuals and technical schematics in an envelope bound for Ratchet. Among them are blueprints for the experimental Super Reaper 6000. Bitter over his dismissal, Fizziks hopes to find a buyer or ally willing to use what he stole. In Ratchet, the neutral port in the Barrens, engineer Sputtervalve waits. He has little trust or affection for Fizziks, yet their common rival makes the offer hard to refuse. The Steamwheedle-aligned goblins seek ways to weaken the ruthless Venture Company. They eagerly reverse-engineer superior mechanical inventions they come across.",
+  hash = "6e982a",
+  fullHash = "6e982a",
+  text = "Further Instructions. Ziz Fizziks sends stolen Venture Company plans from Windshear Crag to Ratchet. They may give his rival Sputtervalve an edge. Bitterness drives Ziz Fizziks, and the secrets he carries are his revenge on the Venture Company. The company cast him out of its logging operations, and he took sensitive documents with him. He sealed internal manuals and technical schematics in an envelope bound for Ratchet. Among them are blueprints for the experimental Super Reaper 6000. Bitter over his dismissal, Fizziks hopes to find a buyer or ally willing to use what he stole. In Ratchet, the neutral port in the Barrens, engineer Sputtervalve waits. He has little trust or affection for Fizziks, yet their common rival makes the offer hard to refuse. The Steamwheedle-aligned goblins seek ways to weaken the ruthless Venture Company. They eagerly reverse-engineer superior mechanical inventions they come across.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1094-5537d0626501187c1b2f/1-0000.mp3", duration = 60.0293878, start = 0},
+    {file = "Audio/Transport/full_quest_1094-2c9c3620c55be58f4aab/1-0000.mp3", duration = 62.7461224, start = 0},
   },
 }
 P.transport["quest:1095"] = {
@@ -602,19 +602,19 @@ P.transport["quest:1103"] = {
   },
 }
 P.transport["quest:1104"] = {
-  hash = "9b6fc1",
-  fullHash = "9b6fc1",
-  text = "Salt Flat Venom. At the Mirage Raceway, Fizzle Brassbolts seeks hotter fuel for his rocket car. He believes scorpid venom from the Shimmering Flats can give it the fierce burn he needs. At the Mirage Raceway, gnomish precision meets goblin audacity in contests of speed and invention. Fizzle Brassbolts wants more from fuel and clockwork parts. He seeks a mixture that burns hotter than common propellants and sends rocket cars racing across the dry salt lake at blistering speed. Scorpids in the Shimmering Flats may hold the key to Fizzle's new fuel. They endure an arid wasteland crusted with salt, and their venom carries an unusual amount of it. Fizzle sees a useful chemical payload in their deadly sting. He believes boiling and refining the venom, then treating it with exotic catalysts, can create the fierce combustion needed to leave the goblin pit crews behind.",
+  hash = "dba78b",
+  fullHash = "dba78b",
+  text = "Salt Flat Venom. At the Mirage Raceway, Fizzle Brassbolts seeks hotter fuel for his rocket car. He believes scorpid venom from the Shimmering Flats can give it the fierce burn he needs. Gnomish precision and goblin audacity vie across the raceway in contests of speed and invention. Fizzle Brassbolts wants more from fuel and clockwork parts. He seeks a mixture that burns hotter than common propellants and sends rocket cars racing across the dry salt lake at blistering speed. Scorpids in the Shimmering Flats may hold the key to Fizzle's new fuel. They endure an arid wasteland crusted with salt, and their venom carries an unusual amount of it. Fizzle sees a useful chemical payload in their deadly sting. He believes boiling and refining the venom, then treating it with exotic catalysts, can create the fierce combustion needed to leave the goblin pit crews behind.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1104-399a546ce62649d80032/1-0000.mp3", duration = 57.7828571, start = 0},
+    {file = "Audio/Transport/full_quest_1104-78d37c98c657ea594fd1/1-0000.mp3", duration = 59.0106122, start = 0},
   },
 }
 P.transport["quest:1105"] = {
-  hash = "139213",
-  fullHash = "139213",
-  text = "Hardened Shells. At the Mirage Raceway, Wizzle Brassbolts fears his brother’s fuel will eat through their racer. He seeks tortoise shells to shield the tanks. At the Mirage Raceway, Wizzle Brassbolts and his brother race to outdo goblin engineers. Their custom rocket car runs on an experimental fuel mixture his brother has made. The mixture is so potent that Wizzle fears it will eat through the car’s usual chassis and tanks. He needs a container sturdy enough to hold it across the Shimmering Flats. Wizzle turns to the tortoises native to Thousand Needles. Their shells resist harsh elements and mechanical wear, so they may hold where refined metal fails. He hopes to gather the hardened shells and shape them into fuel tanks. They must contain the volatile mixture and keep the rocket car from blowing to pieces.",
+  hash = "ded18b",
+  fullHash = "ded18b",
+  text = "Hardened Shells. At the Mirage Raceway, Wizzle Brassbolts fears his brother’s fuel will eat through their racer. He seeks tortoise shells to shield the tanks. Wizzle and his brother have set out to outdo the goblin engineers. Their custom rocket car runs on an experimental fuel mixture his brother has made. The mixture is so potent that Wizzle fears it will eat through the car’s usual chassis and tanks. He needs a container sturdy enough to hold it across the Shimmering Flats. Wizzle turns to the tortoises native to Thousand Needles. Their shells resist harsh elements and mechanical wear, so they may hold where refined metal fails. He hopes to gather the hardened shells and shape them into fuel tanks. They must contain the volatile mixture and keep the rocket car from blowing to pieces.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1105-3325e74c585b7476297c/1-0000.mp3", duration = 52.6106122, start = 0},
+    {file = "Audio/Transport/full_quest_1105-03f7afe490ea1ab3ca9a/1-0000.mp3", duration = 51.957551, start = 0},
   },
 }
 P.transport["quest:1110"] = {
@@ -778,11 +778,11 @@ P.transport["quest:1176"] = {
   },
 }
 P.transport["quest:1179"] = {
-  hash = "96cb62",
-  fullHash = "96cb62",
-  text = "The Brassbolts Brothers. Pilot Longbeard in Ironforge needs a traveler to carry helmets to the Brassbolts Brothers. Their test drivers keep crashing rocket cars at the Shimmering Flats, so the gnomes need head protection. Pilot Longbeard, a dwarven aviator in Ironforge, has an urgent request from the Shimmering Flats in southern Kalimdor. His friends, the inventive gnome Brassbolts brothers, have settled on its vast salt pans to race experimental machines. Longbeard's military and piloting duties keep him busy, so he cannot carry their supplies himself. The Brassbolts' rocket car races across the salt beds at extraordinary speed. Yet its test drivers keep crashing and suffering severe concussions. Longbeard has gathered a crate of heavy-duty dwarven Siege Engine helmets to protect them. You carry the crate across the sea to Kalimdor, giving the gnomes the protection they need to bring reluctant pilots back behind the wheel.",
+  hash = "ff4985",
+  fullHash = "ff4985",
+  text = "The Brassbolts Brothers. Pilot Longbeard in Ironforge needs a traveler to carry helmets to the Brassbolts Brothers. Their test drivers keep crashing rocket cars at the Shimmering Flats, so the gnomes need head protection. Pilot Longbeard, a dwarven siege engine pilot in Ironforge, has an urgent request from the Shimmering Flats in southern Kalimdor. His friends, the inventive gnome Brassbolts brothers, have settled on its vast salt pans to race experimental machines. Longbeard's military and piloting duties keep him busy, so he cannot carry their supplies himself. The Brassbolts' rocket car races across the salt beds at extraordinary speed. Yet its test drivers keep crashing and suffering severe concussions. Longbeard has gathered a crate of heavy-duty dwarven Siege Engine helmets to protect them. You carry the crate across the sea to Kalimdor, giving the gnomes the protection they need to bring reluctant pilots back behind the wheel.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1179-74272b80bd17a762f29d/1-0000.mp3", duration = 65.3583673, start = 0},
+    {file = "Audio/Transport/full_quest_1179-bfa0cc785cde0fd577fb/1-0000.mp3", duration = 69.877551, start = 0},
   },
 }
 P.transport["quest:1195"] = {
@@ -874,11 +874,11 @@ P.transport["quest:1243"] = {
   },
 }
 P.transport["quest:1244"] = {
-  hash = "cc8a28",
-  fullHash = "cc8a28",
-  text = "The Missing Diplomat. Watcher Backus has brought the search for Stormwind’s missing diplomat to Duskwood. A gathering of Defias bandits at Addle’s Stead may hold a lead. Watcher Backus of the Night Watch brings you to Duskwood. Several weeks ago, an unusually large gathering of Defias bandits came to Addle’s Stead. They usually keep to themselves across the border in Westfall, so their presence in the dark woods is a troubling change. Now you search the abandoned farmstead for the papers they left behind.",
+  hash = "05ecef",
+  fullHash = "05ecef",
+  text = "The Missing Diplomat. Watcher Backus has brought the search for Stormwind’s missing diplomat to Duskwood. A gathering of Defias bandits at Addle’s Stead may hold a lead. Backus of the Night Watch has been following the Defias through Duskwood. Several weeks ago, an unusually large gathering of Defias bandits came to Addle’s Stead. They usually keep to themselves across the border in Westfall, so their presence in the dark woods is a troubling change. Now you search the abandoned farmstead for the papers they left behind.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1244-116c1bcfeb6b37192115/1-0000.mp3", duration = 38.0081633, start = 0},
+    {file = "Audio/Transport/full_quest_1244-f3fb04b17efc2ef73bc6/1-0000.mp3", duration = 36.9371429, start = 0},
   },
 }
 P.transport["quest:1245"] = {
@@ -970,11 +970,11 @@ P.transport["quest:1366"] = {
   },
 }
 P.transport["quest:1387"] = {
-  hash = "4f7da5",
-  fullHash = "4f7da5",
-  text = "Centaur Bounty. At Nijel's Point, Corporal Melkins sends you after Desolace's centaur clans. He asks for fifteen ears, believing peace cannot come while they remain. At Nijel's Point, Corporal Melkins speaks of Desolace's centaur clans. Each has its own leader and plans. Yet all share the same cruelty. Melkins says peace can come only when the centaur are gone. As you wander Desolace, you hunt centaur and take their ears. Melkins asks you to bring fifteen. He calls this service to the Alliance, bringing the war's end nearer.",
+  hash = "bfd528",
+  fullHash = "bfd528",
+  text = "Centaur Bounty. At Nijel's Point, Corporal Melkins sends you after Desolace's centaur clans. He asks for fifteen ears, believing peace cannot come while they remain. Corporal Melkins looks across Desolace and sees not one enemy but many clans of centaur. Each has its own leader and plans. Yet all share the same cruelty. Melkins says peace can come only when the centaur are gone. As you wander Desolace, you hunt centaur and take their ears. Melkins asks you to bring fifteen. He calls this service to the Alliance, bringing the war's end nearer.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1387-569bedd8392637aa90d9/1-0000.mp3", duration = 39.6538776, start = 0},
+    {file = "Audio/Transport/full_quest_1387-55d6892ea5de02438757/1-0000.mp3", duration = 45.4008163, start = 0},
   },
 }
 P.transport["quest:1431"] = {
@@ -994,11 +994,11 @@ P.transport["quest:1432"] = {
   },
 }
 P.transport["quest:1442"] = {
-  hash = "ef8ff9",
-  fullHash = "ef8ff9",
-  text = "Seeking the Kor Gem. You cross the sea to Darkshore seeking a Kor gem for Jordan Stilwell. Thundris Windweaver sends an Alliance paladin initiate into Blackfathom Deeps, where naga have corrupted the potent stone. Jordan needs it for his craft. Paladins in training travel across the sea to Darkshore for materials Jordan Stilwell needs. In Auberdine, the night elf Thundris Windweaver remembers the human blacksmith with respect. Night elves keep their distance, and some fallen humans have betrayed their trust. Yet Thundris believes paladins can still follow a righteous path. He tells them where ancient gems may be found. Blackfathom Deeps lies beneath Ashenvale's foggy northwestern coast. Twilight's Hammer cultists and treacherous sea-dwellers dwell in its submerged halls. Naga priestesses channel foul magic through ancient Kor gems. The gem you seek lies deep within the temple complex, among its dark halls and dangerous inhabitants.",
+  hash = "4b6c33",
+  fullHash = "4b6c33",
+  text = "Seeking the Kor Gem. You cross the sea to Darkshore seeking a Kor gem for Jordan Stilwell. Thundris Windweaver sends an Alliance paladin initiate into Blackfathom Deeps, where naga have corrupted the potent stone. Jordan needs it for his craft. Jordan Stilwell's name opens a door for paladins in training who cross the sea to Darkshore. In Auberdine, the night elf Thundris Windweaver remembers the human blacksmith with respect. Night elves keep their distance, and some fallen humans have betrayed their trust. Yet Thundris believes paladins can still follow a righteous path. He tells them where ancient gems may be found. Blackfathom Deeps lies beneath Ashenvale's foggy northwestern coast. Twilight's Hammer cultists and treacherous sea-dwellers dwell in its submerged halls. Naga priestesses channel foul magic through ancient Kor gems. The gem you seek lies deep within the temple complex, among its dark halls and dangerous inhabitants.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1442-4ecde0d23b0c05477283/1-0000.mp3", duration = 68.2318367, start = 0},
+    {file = "Audio/Transport/full_quest_1442-4afed99aaccc430f36c0/1-0000.mp3", duration = 70.164898, start = 0},
   },
 }
 P.transport["quest:1447"] = {
@@ -1058,11 +1058,11 @@ P.transport["quest:1487"] = {
   },
 }
 P.transport["quest:149"] = {
-  hash = "e8bd9f",
-  fullHash = "e8bd9f",
-  text = "Ghost Hair Thread. In Duskwood, Madame Eva seeks ghost hair to spin into Ghost Hair Thread for Abercrombie. She sends you south of Darkshire to Blind Mary at an abandoned farmhouse, where an ethereal comb can gather hair from the tormented spirit. Madame Eva needs ghost hair to spin thread for Abercrombie. Linen and wool cannot serve Duskwood's rituals, so she gives you a Spectral Comb to gather strands from a spirit. The comb passes through the veil of death and catches loose spectral hair without violence. South of Darkshire, Blind Mary haunts an abandoned farmhouse. The tormented spirit despairs over her appearance and screams at intruders to look away. In anguish over what she had become, she tore out her own eyes. The Spectral Comb offers brief comfort: she can groom her ghostly hair, though her torment continues.",
+  hash = "3782c4",
+  fullHash = "3782c4",
+  text = "Ghost Hair Thread. In Duskwood, Madame Eva seeks ghost hair to spin into Ghost Hair Thread for Abercrombie. She sends you south of Darkshire to Blind Mary at an abandoned farmhouse, where an ethereal comb can gather hair from the tormented spirit. Madame Eva relies on occult materials for her work and her protective enchantments. Linen and wool cannot serve Duskwood's rituals, so she gives you a Spectral Comb to gather strands from a spirit. The comb passes through the veil of death and catches loose spectral hair without violence. South of Darkshire, Blind Mary haunts an abandoned farmhouse. The tormented spirit despairs over her appearance and screams at intruders to look away. In anguish over what she had become, she tore out her own eyes. The Spectral Comb offers brief comfort: she can groom her ghostly hair, though her torment continues.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_149-8a564bf219f9e48f3a88/1-0000.mp3", duration = 56.7379592, start = 0},
+    {file = "Audio/Transport/full_quest_149-7cdae80496113428beb7/1-0000.mp3", duration = 60.1338776, start = 0},
   },
 }
 P.transport["quest:150"] = {
@@ -1106,11 +1106,11 @@ P.transport["quest:1510"] = {
   },
 }
 P.transport["quest:1511"] = {
-  hash = "607568",
-  fullHash = "607568",
-  text = "Ken'zigla's Draught. On the road to Camp Taurajo, Dogran's life depends on Ken'zigla's Draught. The troll apothecary prepared it in the Stonetalon Mountains for the missing operative. After the first courier failed to return, Ken'zigla prepared another dose. The troll apothecary had sent that emissary to find medicine for the missing scout Dogran. His draught is volatile and powerful. Half a dose gives a mortally wounded soldier strength to move without making the wounds bleed anew. The rest must wait until the next day, when it completes the recovery.",
+  hash = "8bc9c0",
+  fullHash = "8bc9c0",
+  text = "Ken'zigla's Draught. On the road to Camp Taurajo, Dogran's life depends on Ken'zigla's Draught. The troll apothecary prepared it in the Stonetalon Mountains for the missing operative. After the first courier failed to return, Ken'zigla prepared another dose. That emissary had come to the troll apothecary for medicine for the missing scout Dogran. His draught is volatile and powerful. Half a dose gives a mortally wounded soldier strength to move without making the wounds bleed anew. The rest must wait until the next day, when it completes the recovery.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1511-c18db0612aa02d210649/1-0000.mp3", duration = 41.3779592, start = 0},
+    {file = "Audio/Transport/full_quest_1511-791bc0de5fbbcdc123b7/1-0000.mp3", duration = 36.9893878, start = 0},
   },
 }
 P.transport["quest:1512"] = {
@@ -1330,11 +1330,11 @@ P.transport["quest:166"] = {
   },
 }
 P.transport["quest:167"] = {
-  hash = "f6db6d",
-  fullHash = "f6db6d",
-  text = "Oh Brother. . .. In Stormwind, Wilder Thistlenettle waits after escaping a cave-in beneath Moonbrook. His brother, Foreman Thistlenettle, and the rest of the crew remain behind the rubble, and Wilder asks you to find his brother or recover the dwarf's Explorers' League Badge. Wilder Thistlenettle and his brother worked for a mining company in the tunnels beneath Moonbrook. Then thieves swarmed the mines, and a cave-in sealed the lower passages. Wilder escaped to Stormwind. His brother and the rest of the crew remained trapped behind the rubble.",
+  hash = "c37d96",
+  fullHash = "c37d96",
+  text = "Oh Brother. . .. In Stormwind, Wilder Thistlenettle waits after escaping a cave-in beneath Moonbrook. His brother, Foreman Thistlenettle, and the rest of the crew remain behind the rubble, and Wilder asks you to find his brother or recover the dwarf's Explorers' League Badge. Both Thistlenettle brothers worked in the tunnels for a mining company. Then thieves swarmed the mines, and a cave-in sealed the lower passages. Wilder escaped to Stormwind. His brother and the rest of the crew remained trapped behind the rubble.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_167-0908cf7c478a89444189/1-0000.mp3", duration = 43.2587755, start = 0},
+    {file = "Audio/Transport/full_quest_167-f061d06e53a1f4da398c/1-0000.mp3", duration = 36.5191837, start = 0},
   },
 }
 P.transport["quest:169"] = {
@@ -1682,11 +1682,11 @@ P.transport["quest:1825"] = {
   },
 }
 P.transport["quest:1838"] = {
-  hash = "3279b9",
-  fullHash = "3279b9",
-  text = "Brutal Armor. In the northern Barrens, a warrior faces Thun'grim Firegaze's test. The near-blind smith sends seasoned Horde warriors across distant lands for rare ingredients and smelting agents. Bring him what his scroll calls for, and he can begin forging a full set of brutal battle gear. In the northern Barrens, Thun'grim Firegaze listens for news of war. The veteran orc smith's eyesight is failing, yet no hand at the forge is more skilled. Rumors tell him of a warrior whose strength and valor surpass those of ordinary soldiers. So Thun'grim sets out to forge mail fit for the fiercest battles across Kalimdor and the Eastern Kingdoms. Thun'grim's armor requires more than common ore. By firelight, his failing eyes guide him as he writes a precise scroll for the core chestpiece. It calls for refined iron, smoky iron ingots carried by burrowing kobolds, powdered azurite worked by miners across the sea, and a volatile vial of phlogiston. Only a warrior ready for trials across distant lands can gather all the required materials.",
+  hash = "dc021e",
+  fullHash = "dc021e",
+  text = "Brutal Armor. In the northern Barrens, a warrior faces Thun'grim Firegaze's test. The near-blind smith sends seasoned Horde warriors across distant lands for rare ingredients and smelting agents. Bring him what his scroll calls for, and he can begin forging a full set of brutal battle gear. Thun'grim Firegaze keeps to his hill and listens for any rumor of war. The veteran orc smith's eyesight is failing, yet no hand at the forge is more skilled. Rumors tell him of a warrior whose strength and valor surpass those of ordinary soldiers. So Thun'grim sets out to forge mail fit for the fiercest battles across Kalimdor and the Eastern Kingdoms. Thun'grim's armor requires more than common ore. By firelight, his failing eyes guide him as he writes a precise scroll for the core chestpiece. It calls for refined iron, smoky iron ingots carried by burrowing kobolds, powdered azurite worked by miners across the sea, and a volatile vial of phlogiston. Only a warrior ready for trials across distant lands can gather all the required materials.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1838-056a938e05b2b3bd25ba/1-0000.mp3", duration = 75.755102, start = 0},
+    {file = "Audio/Transport/full_quest_1838-7b45f47e518eb8fa9035/1-0000.mp3", duration = 78.3934694, start = 0},
   },
 }
 P.transport["quest:1839"] = {
@@ -1722,11 +1722,11 @@ P.transport["quest:1842"] = {
   },
 }
 P.transport["quest:1843"] = {
-  hash = "c944ac",
-  fullHash = "c944ac",
-  text = "Brutal Gauntlets. In Durotar, Ula'elek has finished Brutal Gauntlets for a seasoned Horde warrior. Rare materials from distant lands went into the work, meant to honor both maker and bearer. In Durotar, Ula'elek brings his lineage and skill to armor for a seasoned frontline warrior. He shapes brutal gauntlets from hardened trophies taken from dangerous foes. The finished armor can withstand fierce blows and strengthen the wearer's attacks. Among orcs and trolls, fine arms and armor carry the forge's prestige and the maker's spirit into battle. When Ula'elek presents the finished gauntlets, he entrusts a warrior with his ancestors' legacy. He expects a champion who wears them to answer that craft with courage, martial discipline, and strength.",
+  hash = "d90046",
+  fullHash = "d90046",
+  text = "Brutal Gauntlets. In Durotar, Ula'elek has finished Brutal Gauntlets for a seasoned Horde warrior. Rare materials from distant lands went into the work, meant to honor both maker and bearer. Ula'elek has both the skill and the lineage to forge armor fit for a frontline warrior. He shapes brutal gauntlets from hardened trophies taken from dangerous foes. The finished armor can withstand fierce blows and strengthen the wearer's attacks. Among orcs and trolls, fine arms and armor carry the forge's prestige and the maker's spirit into battle. When Ula'elek presents the finished gauntlets, he entrusts a warrior with his ancestors' legacy. He expects a champion who wears them to answer that craft with courage, martial discipline, and strength.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1843-c2d16a692b2e1fe2f00e/1-0000.mp3", duration = 55.2228571, start = 0},
+    {file = "Audio/Transport/full_quest_1843-7669f66980b9520813e8/1-0000.mp3", duration = 55.9020408, start = 0},
   },
 }
 P.transport["quest:1844"] = {
@@ -2114,11 +2114,11 @@ P.transport["quest:253"] = {
   },
 }
 P.transport["quest:254"] = {
-  hash = "6566df",
-  fullHash = "6566df",
-  text = "Digging Through the Dirt. At Raven Hill Cemetery, you search for the Embalmer’s missing heart. A mound marked Eliza may hold the answer, buried beneath the dirt. At Raven Hill Cemetery, one patch of loose soil bears the name Eliza. Other graves in Duskwood lie open to scavengers or feral ghouls, yet this earth was laid with care. Dig beneath the topsoil and you find splintered coffin boards. They cover the remnant the Embalmer meant to hide from daylight.",
+  hash = "5a693c",
+  fullHash = "5a693c",
+  text = "Digging Through the Dirt. At Raven Hill Cemetery, you search for the Embalmer’s missing heart. A mound marked Eliza may hold the answer, buried beneath the dirt. One patch of loose soil in the cemetery stands apart from the rest. Other graves in Duskwood lie open to scavengers or feral ghouls, yet this earth was laid with care. Dig beneath the topsoil and you find splintered coffin boards. They cover the remnant the Embalmer meant to hide from daylight.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_254-c0528bf990333bf83788/1-0000.mp3", duration = 30.3281633, start = 0},
+    {file = "Audio/Transport/full_quest_254-238d29f8791f71a9764c/1-0000.mp3", duration = 30.9289796, start = 0},
   },
 }
 P.transport["quest:256"] = {
@@ -2386,11 +2386,11 @@ P.transport["quest:2953"] = {
   },
 }
 P.transport["quest:296"] = {
-  hash = "4b6167",
-  fullHash = "4b6167",
-  text = "Ormer's Revenge. Ormer Ironbraid seeks vengeance at Whelgar Excavation Site. He believes Sarltooth led the raptor attack that slaughtered dwarven excavators, and asks you to bring back one of its talons as proof. After the Explorer's League diggers were slaughtered at Whelgar Excavation Site, Ormer Ironbraid watched the raptors from his ridge. One beast stood larger than the rest. Sarltooth perched above the dig works, where Ormer saw it lead the pack that drove the dwarves out. To Ormer, Sarltooth was more than a wild beast. He believed it had led the attack on King Magni Bronzebeard's subjects. Ormer demands death for the massacre. He sends you up the high paths along the excavation walls to kill Sarltooth. Bring back one of the raptor's formidable talons, and the fallen workers will be avenged. Ormer wants the marshes to know that attacks on dwarven expeditions will not go unanswered.",
+  hash = "387f38",
+  fullHash = "387f38",
+  text = "Ormer's Revenge. Ormer Ironbraid seeks vengeance at Whelgar Excavation Site. He believes Sarltooth led the raptor attack that slaughtered dwarven excavators, and asks you to bring back one of its talons as proof. After the Explorer's League diggers were slaughtered at Whelgar Excavation Site, Ormer Ironbraid watched the raptors from his ridge. One beast stood larger than the rest. Sarltooth perched above the dig works. To Ormer, Sarltooth was more than a wild beast. He believed it had led the attack on King Magni Bronzebeard's subjects. Ormer demands death for the massacre. He sends you up the high paths along the excavation walls to kill Sarltooth. Bring back one of the raptor's formidable talons, and the fallen workers will be avenged. Ormer wants the marshes to know that attacks on dwarven expeditions will not go unanswered.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_296-07c25241c3ac9e68b5fb/1-0000.mp3", duration = 63.3991837, start = 0},
+    {file = "Audio/Transport/full_quest_296-8b29e0d74accb0c71bf2/1-0000.mp3", duration = 60.5779592, start = 0},
   },
 }
 P.transport["quest:2962"] = {
@@ -2538,11 +2538,11 @@ P.transport["quest:337"] = {
   },
 }
 P.transport["quest:3370"] = {
-  hash = "4f4a12",
-  fullHash = "4f4a12",
-  text = "In Nightmares. Falla Sagewind sends a glowing shard to the elder druids in Darnassus. It holds the essence of the Emerald Dream, clouded by dark visions. Falla Sagewind sees more than a crystal in the glowing shard recovered from the depths of Wailing Caverns. Within it lies the pure essence of the Emerald Dream. Yet the shard shows fearful visions where nature should be in harmony. Shaken, Falla will study it no further. She sends you to carry the shard to the senior druids of the Cenarion Circle.",
+  hash = "885d7b",
+  fullHash = "885d7b",
+  text = "In Nightmares. Falla Sagewind sends a glowing shard to the elder druids in Darnassus. It holds the essence of the Emerald Dream, clouded by dark visions. The glowing shard from the depths of Wailing Caverns is no common crystal, as Falla Sagewind soon sees. Within it lies the pure essence of the Emerald Dream. Yet the shard shows fearful visions where nature should be in harmony. Shaken, Falla will study it no further. She sends you to carry the shard to the senior druids of the Cenarion Circle.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3370-7e6dfe2444367d9f27d4/1-0000.mp3", duration = 38.4522449, start = 0},
+    {file = "Audio/Transport/full_quest_3370-7a97b86bab3dfe98846f/1-0000.mp3", duration = 38.2955102, start = 0},
   },
 }
 P.transport["quest:34"] = {
@@ -2586,11 +2586,11 @@ P.transport["quest:346"] = {
   },
 }
 P.transport["quest:347"] = {
-  hash = "530f51",
-  fullHash = "530f51",
-  text = "Rethban Ore. In Redridge, Rethban Ore is needed at Northshire Abbey for its dark color. Foreman Oslow sends you into Rethban Caverns to gather the soft mineral, which cannot make strong weapons or armor. Scribes at Northshire Abbey prize Rethban Ore for its dark, flat color. Bart Rethban discovered it, but the mineral has little use at an armorer’s anvil. Smelted metal from the ore is too weak for sturdy weapons or plate. Its raw color instead makes a valued base for manuscript dyes. The main ore deposits lie in Redridge’s northern mountains, inside Rethban Caverns. Lakeshire’s stoneworkers have left, driven out by a fierce band of Redridge gnolls. The gnolls force drudgers to chip ore from the rocky veins for their own crude purposes. Brother Paxton, a monk at Northshire Abbey, needs the pigment to copy historic texts. His work on The Stresses of Iron has stopped without the proper dye. Messengers and adventurers now travel into gnoll-held territory to bring him the raw stone.",
+  hash = "9360ec",
+  fullHash = "9360ec",
+  text = "Rethban Ore. In Redridge, Rethban Ore is needed at Northshire Abbey for its dark color. Foreman Oslow sends you into Rethban Caverns to gather the soft mineral, which cannot make strong weapons or armor. The mineral gives scribes a dark, flat base for their inks and dyes. Bart Rethban discovered it, but the mineral has little use at an armorer’s anvil. Smelted metal from the ore is too weak for sturdy weapons or plate. Its raw color instead makes a valued base for manuscript dyes. The main ore deposits lie in Redridge’s northern mountains, inside Rethban Caverns. Lakeshire’s stoneworkers have left, driven out by a fierce band of Redridge gnolls. The gnolls force drudgers to chip ore from the rocky veins for their own crude purposes. Brother Paxton, a monk at Northshire Abbey, needs the pigment to copy historic texts. His work on The Stresses of Iron has stopped without the proper dye. Messengers and adventurers now travel into gnoll-held territory to bring him the raw stone.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_347-1578403ac441f032e8a8/1-0000.mp3", duration = 68.362449, start = 0},
+    {file = "Audio/Transport/full_quest_347-129efe414b73f2fbe36f/1-0000.mp3", duration = 69.9559184, start = 0},
   },
 }
 P.transport["quest:350"] = {
@@ -2618,11 +2618,11 @@ P.transport["quest:3514"] = {
   },
 }
 P.transport["quest:3567"] = {
-  hash = "563c03",
-  fullHash = "563c03",
-  text = "To the Top. Marli Wishrunner offers you a view from one of Feralas's twin colossals, with one warning: the way up is one way. Marli Wishrunner can send you to the top of one of Feralas's twin colossals for a view. She warns you to think about how you will get down. The journey goes only one way.",
+  hash = "65bbfe",
+  fullHash = "65bbfe",
+  text = "To the Top. Marli Wishrunner offers you a view from one of Feralas's twin colossals, with one warning: the way up is one way. Marli Wishrunner can lift a traveler to the summit of a colossal. She warns you to think about how you will get down. The journey goes only one way.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3567-3929a06acf0248ea8642/1-0000.mp3", duration = 19.6702041, start = 0},
+    {file = "Audio/Transport/full_quest_3567-1d7c77b375adba636b99/1-0000.mp3", duration = 20.4277551, start = 0},
   },
 }
 P.transport["quest:373"] = {
@@ -2802,11 +2802,11 @@ P.transport["quest:455"] = {
   },
 }
 P.transport["quest:4581"] = {
-  hash = "c3aff5",
-  fullHash = "c3aff5",
-  text = "Kayneth Stillwind. In Ashenvale, Sentinel Shindrell Swiftfire sends a scouting report east from Astranaar. Druid Kayneth Stillwind needs help watching corruption spread through the ancient woods. In Astranaar, Sentinel Shindrell Swiftfire watches over western Ashenvale. Kayneth Stillwind, a druid at Forest Song in the eastern forest, has asked her to judge the region's security. Shifting wildlife and dark omens along the coasts and through the woods trouble him. So Swiftfire seals her observations in a note and entrusts it to a traveler crossing the dangerous central forest. The road to Forest Song crosses Nightsong Woods, where satyrs encroach, wildlife turns hostile, and the Horde ventures from the south. At the shrine, Kayneth Stillwind studies the balance of Ashenvale's natural spirits. Swiftfire's report confirms his fear: corruption spreads through the forest, neither confined to one place nor passing quickly. The druids need more help to confront the wickedness taking root.",
+  hash = "f370bb",
+  fullHash = "f370bb",
+  text = "Kayneth Stillwind. In Ashenvale, Sentinel Shindrell Swiftfire sends a scouting report east from Astranaar. Druid Kayneth Stillwind needs help watching corruption spread through the ancient woods. Shindrell Swiftfire is a Sentinel of Astranaar, and western Ashenvale is hers to watch. Kayneth Stillwind, a druid at Forest Song in the eastern forest, has asked her to judge the region's security. Shifting wildlife and dark omens along the coasts and through the woods trouble him. So Swiftfire seals her observations in a note and entrusts it to a traveler crossing the dangerous central forest. The road to Forest Song crosses Nightsong Woods, where satyrs encroach, wildlife turns hostile, and the Horde ventures from the south. At the shrine, Kayneth Stillwind studies the balance of Ashenvale's natural spirits. Swiftfire's report confirms his fear: corruption spreads through the forest, neither confined to one place nor passing quickly. The druids need more help to confront the wickedness taking root.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4581-dd84be6dd022cb523813/1-0000.mp3", duration = 71.8367347, start = 0},
+    {file = "Audio/Transport/full_quest_4581-f7f1fd3baf12c0698b4b/1-0000.mp3", duration = 76.0946939, start = 0},
   },
 }
 P.transport["quest:463"] = {
@@ -2962,11 +2962,11 @@ P.transport["quest:480"] = {
   },
 }
 P.transport["quest:4821"] = {
-  hash = "b8d22a",
-  fullHash = "b8d22a",
-  text = "Alien Egg. At Freewind Post, Hagar Lightninghoof sends you after an egg guarded by serpents beneath the stone needles. He wants it brought back before anything inside can break free. Hagar Lightninghoof hears of an unusual egg in the serpent dens below the stone needles. The canyon serpents guard it as though it were their own brood, striking at travelers who draw near. Concerned for the hunting grounds, Hagar asks you to find the nest, pass its sentries, and bring the strange egg back for study.",
+  hash = "3db4d8",
+  fullHash = "3db4d8",
+  text = "Alien Egg. At Freewind Post, Hagar Lightninghoof sends you after an egg guarded by serpents beneath the stone needles. He wants it brought back before anything inside can break free. The serpent dens below the stone needles hide an unusual egg, and word of it has reached Hagar Lightninghoof. The canyon serpents guard it as though it were their own brood, striking at travelers who draw near. Concerned for the hunting grounds, Hagar asks you to find the nest, pass its sentries, and bring the strange egg back for study.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_4821-74650aca4e898002e507/1-0000.mp3", duration = 32.4702041, start = 0},
+    {file = "Audio/Transport/full_quest_4821-5df3a1e1a10024f9a3cd/1-0000.mp3", duration = 35.3697959, start = 0},
   },
 }
 P.transport["quest:484"] = {
@@ -3354,11 +3354,11 @@ P.transport["quest:56"] = {
   },
 }
 P.transport["quest:5643"] = {
-  hash = "89aeb5",
-  fullHash = "89aeb5",
-  text = "Shadowguard. In the Undercity, Aelthalyste sends a Darkspear priest across the Great Sea to Orgrimmar. She has seen the young troll grow ready for the tribe’s sacred rites, and Ur'kyo awaits in the Valley of Spirits. In the Undercity, Aelthalyste watches the troll priests who come to learn. When an initiate grows strong enough for the tribe’s trials, she sends them across the Great Sea to their own elders. She does not press Forsaken teachings upon them. Their faith follows the traditions of their people. In Orgrimmar’s Valley of Spirits, Ur'kyo tends to the Darkspear tribe’s spiritual needs and ancient rites. He welcomes the returning initiate and prepares them for a rite of passage. The rite deepens the priest’s bond with the loa and uses spells to ward off harm.",
+  hash = "0c0b6c",
+  fullHash = "0c0b6c",
+  text = "Shadowguard. In the Undercity, Aelthalyste sends a Darkspear priest across the Great Sea to Orgrimmar. She has seen the young troll grow ready for the tribe’s sacred rites, and Ur'kyo awaits in the Valley of Spirits. Aelthalyste trains priests in the War Quarter, and some of her pupils are trolls. When an initiate grows strong enough for the tribe’s trials, she sends them across the Great Sea to their own elders. She does not press Forsaken teachings upon them. Their faith follows the traditions of their people. In Orgrimmar’s Valley of Spirits, Ur'kyo tends to the Darkspear tribe’s spiritual needs and ancient rites. He welcomes the returning initiate and prepares them for a rite of passage. The rite deepens the priest’s bond with the loa and uses spells to ward off harm.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5643-62f57d54dece75657ed1/1-0000.mp3", duration = 58.4359184, start = 0},
+    {file = "Audio/Transport/full_quest_5643-875637859869da8a5642/1-0000.mp3", duration = 56.3983673, start = 0},
   },
 }
 P.transport["quest:5644"] = {
@@ -3698,11 +3698,11 @@ P.transport["quest:6565"] = {
   },
 }
 P.transport["quest:6571"] = {
-  hash = "e4b659",
-  fullHash = "e4b659",
-  text = "Warsong Supplies. At Splintertree Post, Locke Okarr needs Warsong Supplies to keep the lumber camp working. Some wait in town, some in Booty Bay, and others lie in enemy hands across Ashenvale. From Splintertree Post, Locke Okarr works to keep the Warsong Lumber Camp supplied. The Warsong Clan needs a steady flow of heavy tools to harvest Ashenvale's ancient timber. Furbolg and satyr raids have scattered or seized local supplies, leaving the camp short of vital gear. You gather equipment from across Kalimdor and beyond. Pixel, the goblin courier at Splintertree Post, has circular saw blades. In Booty Bay, Wharfmaster Lozgil holds a crate of heavy axes. Foulweald and Thistlefur furbolgs have taken logging ropes, while satyrs at Night Run, Satyrnaar, and Xavian stole barrels of Warsong machinery oil for their profane rites.",
+  hash = "52441a",
+  fullHash = "52441a",
+  text = "Warsong Supplies. At Splintertree Post, Locke Okarr needs Warsong Supplies to keep the lumber camp working. Some wait in town, some in Booty Bay, and others lie in enemy hands across Ashenvale. Locke Okarr coordinates the deliveries on which the Warsong Lumber Camp depends. The Warsong Clan needs a steady flow of heavy tools to harvest Ashenvale's ancient timber. Furbolg and satyr raids have scattered or seized local supplies, leaving the camp short of vital gear. You gather equipment from across Kalimdor and beyond. Pixel, the goblin courier at Splintertree Post, has circular saw blades. In Booty Bay, Wharfmaster Lozgil holds a crate of heavy axes. Foulweald and Thistlefur furbolgs have taken logging ropes, while satyrs at Night Run, Satyrnaar, and Xavian stole barrels of Warsong machinery oil for their profane rites.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6571-0010698c7483f9652489/1-0000.mp3", duration = 58.88, start = 0},
+    {file = "Audio/Transport/full_quest_6571-dd78bcdf868eff842875/1-0000.mp3", duration = 58.7232653, start = 0},
   },
 }
 P.transport["quest:6581"] = {
@@ -3746,11 +3746,11 @@ P.transport["quest:6628"] = {
   },
 }
 P.transport["quest:67"] = {
-  hash = "1e2afc",
-  fullHash = "1e2afc",
-  text = "The Legend of Stalvan. In Darkshire, Clerk Daltry searches the town records for Stalvan Mistmantle. An old address points west to Moonbrook in Westfall, where the search for Stalvan’s past begins. After your inquiries in Darkshire, Clerk Daltry searches the town registry for Stalvan Mistmantle. The ledger has gone years without an update, and lists Stalvan’s last known home as the schoolhouse in Moonbrook, far to the west. Daltry takes the old address as routine record keeping. He asks you to investigate and bring back any records that could bring Darkshire’s archives up to date. The trail runs from Duskwood into Westfall, where the Defias Brotherhood holds Moonbrook. Once a thriving farming settlement, the town is now under outlaw control. Near its center stands the abandoned schoolhouse. Inside, an old footlocker holds the first clear clues to Stalvan’s former life as an educator. A sorrow still lingers around the chest.",
+  hash = "b3c147",
+  fullHash = "b3c147",
+  text = "The Legend of Stalvan. In Darkshire, Clerk Daltry searches the town records for Stalvan Mistmantle. An old address points west to Moonbrook in Westfall, where the search for Stalvan’s past begins. The questions you ask send Clerk Daltry to the registry. The ledger has gone years without an update, and lists Stalvan’s last known home as the schoolhouse in Moonbrook, far to the west. Daltry takes the old address as routine record keeping. He asks you to investigate and bring back any records that could bring Darkshire’s archives up to date. The trail runs from Duskwood into Westfall, where the Defias Brotherhood holds Moonbrook. Once a thriving farming settlement, the town is now under outlaw control. Near its center stands the abandoned schoolhouse. Inside, an old footlocker holds the first clear clues to Stalvan’s former life as an educator. A sorrow still lingers around the chest.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_67-ee0be48dbdb0c478292d/1-0000.mp3", duration = 66.6383673, start = 0},
+    {file = "Audio/Transport/full_quest_67-ccc0c92cc3988d7720eb/1-0000.mp3", duration = 65.1493878, start = 0},
   },
 }
 P.transport["quest:68"] = {
@@ -3762,11 +3762,11 @@ P.transport["quest:68"] = {
   },
 }
 P.transport["quest:681"] = {
-  hash = "1b8d2b",
-  fullHash = "1b8d2b",
-  text = "Northfold Manor. At Refuge Pointe, Captain Nials seeks your help against the Syndicate at Northfold Manor. Their hold between Stromgarde's defenders and Southshore slows supplies. Ogres, the Syndicate and the Alliance divide Stromgarde, and the factions fight to a bloody stalemate. The Alliance's forces dwindle as their enemies grow. The defenders need help from Southshore, but supplies arrive slowly. The Syndicate holds the ground between the defenders and Southshore. Captain Nials asks you to go to Northfold Manor, the Syndicate's base, and cut down their highwaymen and mercenaries. He hopes easing their pressure will let more supply trains through.",
+  hash = "c7b542",
+  fullHash = "c7b542",
+  text = "Northfold Manor. At Refuge Pointe, Captain Nials seeks your help against the Syndicate at Northfold Manor. Their hold between Stromgarde's defenders and Southshore slows supplies. Ogres, the Syndicate and the Alliance divide Stromgarde, and the factions fight to a bloody stalemate. The Alliance's forces dwindle as their enemies grow. The defenders need help from Southshore, but supplies arrive slowly. The Syndicate holds the ground between the defenders and Southshore. Captain Nials asks you to go to Northfold Manor, the Syndicate's base, and cut down their highwaymen and mercenaries. She hopes easing their pressure will let more supply trains through.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_681-0daaa1ce2c95654573d1/1-0000.mp3", duration = 46.0277551, start = 0},
+    {file = "Audio/Transport/full_quest_681-41922dcfe803c547870c/1-0000.mp3", duration = 50.3379592, start = 0},
   },
 }
 P.transport["quest:683"] = {
@@ -3978,11 +3978,11 @@ P.transport["quest:79093"] = {
   },
 }
 P.transport["quest:79095"] = {
-  hash = "68ba2a",
-  fullHash = "68ba2a",
-  text = "The Apothecary's Metaphysical Primer. Curators seek The Apothecary's Metaphysical Primer to enrich their archives. Its delivery helps preserve rare alchemical and arcane theory for researchers and spellcasters. Curators welcome The Apothecary's Metaphysical Primer for its study of esoteric and magical principles. Owen Thadd adds the text directly to his working collection of magical references. Owen Thadd's collection in Undercity preserves specialized treatises. By bringing him rare primers on arcane and alchemical theory, you help keep metaphysical insights safe in the archives and accessible to researchers instead of leaving them lost in the wilderness.",
+  hash = "2bf66f",
+  fullHash = "2bf66f",
+  text = "The Apothecary's Metaphysical Primer. Curators seek The Apothecary's Metaphysical Primer to enrich their archives. Its delivery helps preserve rare alchemical and arcane theory for researchers and spellcasters. The primer is a rare apothecary's study of esoteric and magical principles. Owen Thadd adds the text directly to his working collection of magical references. Owen Thadd's collection in Undercity preserves specialized treatises. By bringing him rare primers on arcane and alchemical theory, you help keep metaphysical insights safe in the archives and accessible to researchers instead of leaving them lost in the wilderness.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_79095-b7e42e3d63a29783040a/1-0000.mp3", duration = 51.3567347, start = 0},
+    {file = "Audio/Transport/full_quest_79095-9bc765bbff3813d0f8e9/1-0000.mp3", duration = 50.1812245, start = 0},
   },
 }
 P.transport["quest:79097"] = {
@@ -4370,11 +4370,11 @@ P.transport["quest:94497"] = {
   },
 }
 P.transport["quest:94499"] = {
-  hash = "a0b1f5",
-  fullHash = "a0b1f5",
-  text = "Call of Water. Hervdana Saegrund sends you from the Wetlands to test the waters at Stonewatch Falls in Redridge. What you bring back will serve in your spiritual trials. Hervdana Saegrund sends you south from the Wetlands to examine the waters at Stonewatch Falls in Redridge. Lake Everstill supplies clean water to Lakeshire, but murlocs lurk beneath the cascade. They have grown unusually large and twisted. Hervdana suspects venom, foul sorcery, or seepage from the old fortress above. She asks you to gather a sample in an Empty Red Waterskin.",
+  hash = "243ddb",
+  fullHash = "243ddb",
+  text = "Call of Water. Hervdana Saegrund sends you from the Wetlands to test the waters at Stonewatch Falls in Redridge. What you bring back will serve in your spiritual trials. Hervdana Saegrund fears that something foul has tainted the falls. Lake Everstill supplies clean water to Lakeshire, but murlocs lurk beneath the cascade. They have grown unusually large and twisted. Hervdana suspects venom, foul sorcery, or seepage from the old fortress above. She asks you to gather a sample in an Empty Red Waterskin.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_94499-c252029d0e2335e1f03f/1-0000.mp3", duration = 40.4114286, start = 0},
+    {file = "Audio/Transport/full_quest_94499-a60543b936b544d0a4f8/1-0000.mp3", duration = 37.877551, start = 0},
   },
 }
 P.transport["quest:94500"] = {
@@ -4530,11 +4530,11 @@ P.transport["quest:95810"] = {
   },
 }
 P.transport["quest:95883"] = {
-  hash = "21eb9a",
-  fullHash = "21eb9a",
-  text = "The Tortured Soul. At Beren's Peril in Silverpine Forest, a dark rite waits unfinished. An abandoned note names the last offerings still needed: blood and a soul marked by suffering. At Beren's Peril in Silverpine Forest, an altar bears the remains of a hastily assembled dark rite. A scrawled note lies among the scattered materials. Most of the ingredients are already gathered, but the rite still calls for blood and a Tortured Soul.",
+  hash = "b9168a",
+  fullHash = "b9168a",
+  text = "The Tortured Soul. At Beren's Peril in Silverpine Forest, a dark rite waits unfinished. An abandoned note names the last offerings still needed: blood and a soul marked by suffering. Someone built an altar at Beren's Peril in haste, then left the work behind. A scrawled note lies among the scattered materials. Most of the ingredients are already gathered, but the rite still calls for blood and a Tortured Soul.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_95883-6ffcf97e3ba9372acb0f/1-0000.mp3", duration = 36.2057143, start = 0},
+    {file = "Audio/Transport/full_quest_95883-183061f7eedd9d8f7ef0/1-0000.mp3", duration = 34.0636735, start = 0},
   },
 }
 P.transport["quest:95884"] = {
@@ -4626,11 +4626,11 @@ P.transport["quest:972"] = {
   },
 }
 P.transport["quest:97250"] = {
-  hash = "232a30",
-  fullHash = "232a30",
-  text = "Wrongly Blamed, Justly Corrected. Along the eastern coast, Wrongly Blamed, Justly Corrected follows rising Horde and Alliance tensions after a roadside tavern is destroyed. The incident warns Alliance forces, while the question of who threatened a vital civilian trade route remains open. Along the eastern coast, Horde and Alliance skirmishes are reaching contested ground. Then a tavern on a major thoroughfare is destroyed. Ordinary travelers now face danger, and the region's stability is at risk. The affair ends in victory for Horde forces in the area, though questions about the tavern remain. The result warns the Alliance that any move into Horde territory along the coast will meet immediate resistance.",
+  hash = "56e1da",
+  fullHash = "56e1da",
+  text = "Wrongly Blamed, Justly Corrected. Along the eastern coast, Wrongly Blamed, Justly Corrected follows rising Horde and Alliance tensions after a roadside tavern is destroyed. The incident warns Alliance forces, while the question of who threatened a vital civilian trade route remains open. Skirmishes between the Horde and the Alliance have spread onto contested ground. Then a tavern on a major thoroughfare is destroyed. Ordinary travelers now face danger, and the region's stability is at risk. The affair ends in victory for Horde forces in the area, though questions about the tavern remain. The result warns the Alliance that any move into Horde territory along the coast will meet immediate resistance.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_97250-2f75a2072425736277b4/1-0000.mp3", duration = 51.0955102, start = 0},
+    {file = "Audio/Transport/full_quest_97250-95f81e3be32f9a0ceb00/1-0000.mp3", duration = 55.3012245, start = 0},
   },
 }
 P.transport["quest:97288"] = {
@@ -4650,11 +4650,11 @@ P.transport["quest:97289"] = {
   },
 }
 P.transport["quest:97290"] = {
-  hash = "d9b3c5",
-  fullHash = "d9b3c5",
-  text = "Unending Torment. At the Undercity, a defiant subject refuses the Royal Apothecary Society's demands. Master Apothecary Faranell welcomes the news, eager to break a difficult captive. A subject under the Royal Apothecary Society's scrutiny despises you. The captive calls you an abomination and refuses to help. Such hatred is familiar to the Forsaken, for many living beings and captives recoil from Lordaeron's undead. You bring the subject's refusal to Master Apothecary Faranell in the Undercity. The head of the Royal Apothecary Society greets the news with wicked delight. To him, resistance makes the subject a challenge, fit for the cruel experiments of the Apothecarium.",
+  hash = "fabd84",
+  fullHash = "fabd84",
+  text = "Unending Torment. At the Undercity, a defiant subject refuses the Royal Apothecary Society's demands. Master Apothecary Faranell welcomes the news, eager to break a difficult captive. The Royal Apothecary Society's subject loathes the sight of you. The captive calls you an abomination and refuses to help. Such hatred is familiar to the Forsaken, for many living beings and captives recoil from Lordaeron's undead. You bring the subject's refusal to Master Apothecary Faranell in the Undercity. The head of the Royal Apothecary Society greets the news with wicked delight. To him, resistance makes the subject a challenge, fit for the cruel experiments of the Apothecarium.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_97290-d13b7f3fc76181f38fa1/1-0000.mp3", duration = 60.1861224, start = 0},
+    {file = "Audio/Transport/full_quest_97290-abf76a28622445057030/1-0000.mp3", duration = 52.8718367, start = 0},
   },
 }
 P.transport["quest:97291"] = {
@@ -4674,11 +4674,11 @@ P.transport["quest:97292"] = {
   },
 }
 P.transport["quest:973"] = {
-  hash = "a74817",
-  fullHash = "a74817",
-  text = "The Tower of Althalaxx. At the Tower of Althalaxx, dark cultists lead Delgren the Purifier to Ilkrud Magthrull. He sends you south through Darkshore into Ashenvale to slay the orc warlock at Fire Scar Shrine and recover his tome. Delgren the Purifier traces the dark cultists at the Tower of Althalaxx to Ilkrud Magthrull, an orc warlock. Ilkrud works from Fire Scar Shrine in southwestern Ashenvale. Delgren fears his magic could spread through the elven woodlands, so he sends you to kill the warlock and take his tome. He hopes its contents will reveal his master's designs.",
+  hash = "02bd64",
+  fullHash = "02bd64",
+  text = "The Tower of Althalaxx. At the Tower of Althalaxx, dark cultists lead Delgren the Purifier to Ilkrud Magthrull. He sends you south to slay the orc warlock at Fire Scar Shrine in Ashenvale and recover his tome. Delgren the Purifier traces the dark cultists at the Tower of Althalaxx to Ilkrud Magthrull, an orc warlock. Ilkrud works from Fire Scar Shrine in southwestern Ashenvale. Delgren fears his magic could spread through the elven woodlands, so he sends you to kill the warlock and take his tome. He hopes its contents will reveal his master's designs.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_973-dd786a116f68d03dfa69/1-0000.mp3", duration = 42.004898, start = 0},
+    {file = "Audio/Transport/full_quest_973-6516eaa37b6f9c32e9e4/1-0000.mp3", duration = 43.284898, start = 0},
   },
 }
 P.transport["quest:97538"] = {
@@ -4874,11 +4874,11 @@ P.transport["quest:98404"] = {
   },
 }
 P.transport["quest:98459"] = {
-  hash = "e2c31f",
-  fullHash = "e2c31f",
-  text = "A Lack of Virtue. Tom Half-fish sends a parcel across the sea to Bart Tidewater in Menethil Harbor. Their old quarrel over cards and the Maiden's Virtue now reaches a traveler carrying it. Tom Half-fish asks you to carry a parcel across the water to Bart Tidewater in Menethil Harbor. The delivery is meant to sting his former companion. Tom says Bart is no true sea dog, but an actor who cheated at cards to buy his command.",
+  hash = "492437",
+  fullHash = "492437",
+  text = "A Lack of Virtue. Tom Half-fish sends a parcel across the sea to Bart Tidewater in Menethil Harbor. Their old quarrel over cards and the Maiden's Virtue now reaches a traveler carrying it. The parcel Tom Half-fish sends is called a gift, but it carries a grudge. The delivery is meant to sting his former companion. Tom says Bart is no true sea dog, but an actor who cheated at cards to buy his command.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_98459-b07c9db1013d9ba81cff/1-0000.mp3", duration = 29.3093878, start = 0},
+    {file = "Audio/Transport/full_quest_98459-65d5183334262c8102a7/1-0000.mp3", duration = 28.2644898, start = 0},
   },
 }
 P.transport["quest:98461"] = {

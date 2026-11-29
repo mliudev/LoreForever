@@ -22,11 +22,11 @@
   "qtype": "Group",
   "category": "Hinterlands"
  },
- "summary": "In Sen'jin Village, Apothecary Lydon seeks a stronger venom sample. The broodguard venom you brought was weaker than your first sample, so another kind of spider may be the source.",
+ "summary": "In Tarren Mill, Apothecary Lydon seeks a stronger venom sample. The broodguard venom you brought was weaker than your first sample, so another kind of spider may be the source. Master Gadrin in Sen'jin Village may know.",
  "sections": [
   {
    "title": "A Search for Potency",
-   "body": "Apothecary Lydon needs a fresh sample of the stronger venom. The broodguard venom you brought was weaker than your first sample, so it must come from another kind of spider.\n\nLydon sends you to Master Gadrin in Sen'jin Village, in Durotar. Gadrin is a troll well acquainted with the Witherbark, and may know where the venom comes from.",
+   "body": "Lydon wants a sample of a stronger venom. The broodguard venom you brought was weaker than your first sample, so it must come from another kind of spider.\n\nLydon sends you to Master Gadrin in Sen'jin Village, in Durotar. Gadrin is a troll well acquainted with the Witherbark, and may know where the venom comes from.",
    "spoiler": 0
   }
  ],
