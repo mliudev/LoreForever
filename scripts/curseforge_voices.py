@@ -56,7 +56,9 @@ Standard library only, plus curl, gh and (if there) zip: the public repo's workf
 """
 
 import argparse
+import contextlib
 import hashlib
+import http.client
 import json
 import os
 import re
@@ -64,6 +66,9 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import time
+import urllib.error
+import urllib.request
 import zipfile
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -833,41 +838,127 @@ def cmd_upload(args) -> int:
 
 LANGUAGES_TAG = "languages"
 NARRATION_TAG = "voices"
+DOWNLOADS_PUBLIC_BASE = "https://downloads.loreforeverwow.com"
+
+
+def _public_downloads_base() -> str:
+    return (os.environ.get("LORE_DOWNLOADS_PUBLIC_URL") or DOWNLOADS_PUBLIC_BASE).rstrip("/")
+
+
+def _public_url(tag: str, name: str, explicit_url: str | None = None) -> str:
+    base = _public_downloads_base()
+    if isinstance(explicit_url, str) and explicit_url.startswith(base + "/"):
+        return explicit_url
+    return f"{base}/{tag}/{name}"
+
+
+def fetch_public(
+    url: str,
+    dest: Path,
+    expected_sha256: str | None = None,
+    *,
+    opener=urllib.request.urlopen,
+    sleep_fn=time.sleep,
+) -> Path:
+    """Download public R2 asset <url> atomically to <dest>, retrying transient errors and verifying sha256."""
+    explicit_base = bool((os.environ.get("LORE_DOWNLOADS_PUBLIC_URL") or "").strip())
+    if not explicit_base and not url.startswith("https://"):
+        raise Failure(f"refusing non-HTTPS public download URL: {url!r}")
+    dest = Path(dest)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    req = urllib.request.Request(url, headers={"User-Agent": "LoreForever-curseforge-voices (bot)"})
+    for attempt in range(1, 5):
+        tmp = dest.with_name(f".{dest.name}.{os.getpid()}.tmp")
+        h = hashlib.sha256()
+        size = 0
+        try:
+            with opener(req, timeout=600) as resp:
+                raw_len = resp.headers.get("Content-Length") if getattr(resp, "headers", None) else None
+                with tmp.open("wb") as fh:
+                    while True:
+                        chunk = resp.read(1 << 20)
+                        if not chunk:
+                            break
+                        h.update(chunk)
+                        size += len(chunk)
+                        fh.write(chunk)
+            if raw_len and str(raw_len).strip().isdigit() and size != int(str(raw_len).strip()):
+                raise OSError(f"short read from {url}: {size} != {int(str(raw_len).strip())} bytes")
+            if expected_sha256:
+                got = h.hexdigest()
+                want = str(expected_sha256).strip().lower()
+                if got != want:
+                    raise Failure(f"sha256 mismatch for {url}: got {got[:12]}, expected {want[:12]}")
+            os.replace(tmp, dest)
+            tmp = None
+            return dest
+        except urllib.error.HTTPError as e:
+            if e.code == 404:
+                raise FileNotFoundError(url) from None
+            if (e.code != 429 and e.code < 500) or attempt == 4:
+                raise Failure(f"HTTP {e.code} fetching {url}") from None
+        except Failure:
+            raise
+        except (OSError, http.client.HTTPException) as e:
+            if attempt == 4:
+                raise Failure(f"couldn't fetch {url}: {e}") from None
+        finally:
+            if tmp is not None:
+                with contextlib.suppress(OSError):
+                    tmp.unlink()
+        sleep_fn(5 * attempt)
+    raise Failure(f"couldn't fetch {url}")
 
 
 def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -> int:
-    """Narration projects from the narration's own release (scripts/release-narration.sh): the newest
-    narration-<version>.json on the "voices" release names each download's newest file (<name>-<version>.zip, version
-    <add-on>.<n>), and each project (including complete bundles) goes up at its newest source's or manifest's version.
-    One none of whose downloads is there yet is absent; one whose files are what was last sent is unchanged."""
+    """Narration projects from the narration's own R2 release (scripts/release-narration.sh) or --dir:
+    narration-latest.json points at the newest narration-<version>.json naming each download's newest file
+    (<name>-<version>.zip, version <add-on>.<n>), and each project goes up at its newest source's or manifest's
+    version. One none of whose downloads is there yet is absent; one whose files match what was last sent is skipped."""
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state(STATE_FILE)
     with tempfile.TemporaryDirectory() as tmp:
         source_dir = Path(args.dir) if args.dir else Path(tmp, "release")
         source_dir.mkdir(parents=True, exist_ok=True)
         if args.from_release:
-            have = {a["name"] for a in json.loads(run(["gh", "release", "view", NARRATION_TAG, "--json", "assets"]).stdout)["assets"]}
-        else:
-            have = {f.name for f in source_dir.iterdir()}
-        dated = [n for n in have if re.fullmatch(r"narration-[\d.]+\.json", n)]
-        if not dated:
-            print(f"No narration-<version>.json on the {NARRATION_TAG} release yet: narration still goes up with the "
-                  "add-on's releases; nothing to upload here.")
-            return 0
-        doc, zips = None, None   # the newest manifest that reads whole (one cut off halfway is passed over)
-        for newest in sorted(dated, key=lambda n: tuple(int(x) for x in re.findall(r"\d+", n)), reverse=True):
-            if args.from_release:
-                fetch({newest}, NARRATION_TAG, source_dir)
+            try:
+                latest_path = fetch_public(_public_url(NARRATION_TAG, "narration-latest.json"),
+                                           source_dir / "narration-latest.json")
+            except FileNotFoundError:
+                print(f"No narration-latest.json in R2 {NARRATION_TAG}/ yet; nothing to upload here.")
+                return 0
+            latest = json.loads(latest_path.read_text(encoding="utf-8"))
+            newest = latest.get("manifest") if isinstance(latest, dict) else None
+            if not isinstance(newest, str) or not re.fullmatch(r"narration-[\d.]+\.json", newest):
+                raise Failure(f"invalid narration-latest.json manifest pointer: {newest!r}")
+            fetch_public(_public_url(NARRATION_TAG, newest, latest.get("url")), source_dir / newest,
+                         expected_sha256=latest.get("sha256"))
             try:
                 doc = json.loads((source_dir / newest).read_text(encoding="utf-8"))
                 zips = doc.get("zips") if isinstance(doc, dict) else None
             except (OSError, ValueError, AttributeError):
                 doc, zips = None, None
-            if isinstance(zips, dict):
-                break
-        if not isinstance(zips, dict):
-            raise Failure(f"no narration-<version>.json on the {NARRATION_TAG} release reads whole")
+            if not isinstance(zips, dict):
+                raise Failure(f"{newest} in R2 {NARRATION_TAG}/ is invalid")
+        else:
+            have = {f.name for f in source_dir.iterdir()}
+            dated = [n for n in have if re.fullmatch(r"narration-[\d.]+\.json", n)]
+            if not dated:
+                print(f"No narration-<version>.json on the {NARRATION_TAG} release yet: narration still goes up with the "
+                      "add-on's releases; nothing to upload here.")
+                return 0
+            doc, zips = None, None   # the newest manifest that reads whole (one cut off halfway is passed over)
+            for newest in sorted(dated, key=lambda n: tuple(int(x) for x in re.findall(r"\d+", n)), reverse=True):
+                try:
+                    doc = json.loads((source_dir / newest).read_text(encoding="utf-8"))
+                    zips = doc.get("zips") if isinstance(doc, dict) else None
+                except (OSError, ValueError, AttributeError):
+                    doc, zips = None, None
+                if isinstance(zips, dict):
+                    break
+            if not isinstance(zips, dict):
+                raise Failure(f"no narration-<version>.json in {source_dir} reads whole")
         manifest_ver = doc.get("version") if parse_version(doc.get("version")) else newest[len("narration-"):-len(".json")]
-        groups, absent, want, project_versions = {}, [], {}, {}
+        groups, absent, want, want_meta, project_versions = {}, [], {}, {}, {}
         for p in todo:
             if p.get("bundle"):
                 continue
@@ -882,6 +973,7 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -
             for s in sources(p):
                 if s in zips:
                     want[s] = zips[s]["file"]
+                    want_meta[s] = zips[s]
         for p in todo:
             if not p.get("bundle"):
                 continue
@@ -901,7 +993,14 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -
             version = max(candidates, key=parse_version)
             groups.setdefault(version, []).append(p)
         if args.from_release:
-            fetch(set(want.values()), NARRATION_TAG, source_dir)
+            fetched_files = set()
+            for base_name, file_name in sorted(want.items()):
+                if file_name in fetched_files:
+                    continue
+                fetched_files.add(file_name)
+                entry = want_meta.get(base_name) or {}
+                fetch_public(_public_url(NARRATION_TAG, file_name, entry.get("url")), source_dir / file_name,
+                             expected_sha256=entry.get("sha256"))
         for base, file in want.items():   # prepare() reads each source by its plain name
             if (source_dir / file).is_file() and file != base:
                 (source_dir / file).replace(source_dir / base)
@@ -914,36 +1013,45 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -
 
 
 def upload_languages(args, todo: list[dict], projects: list[dict], token: str) -> int:
-    """Translation projects, each at its pack's own version (manifest.json on the languages release, or in --dir):
+    """Translation projects, each at its pack's own version (from R2 languages-latest.json -> manifest-<v>.json, or --dir):
     a language with no released pack is absent; one whose file is what was last sent is unchanged."""
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state("languages.json")
     with tempfile.TemporaryDirectory() as tmp:
         source_dir = Path(args.dir) if args.dir else Path(tmp, "release")
         source_dir.mkdir(parents=True, exist_ok=True)
-        # The newest manifest-<version>.json (publish-language-packs.sh never replaces one in place; manifest.json is
-        # the first runs' name).
-        def newest(names):
-            dated = [n for n in names if re.fullmatch(r"manifest-[\d.]+\.json", n)]
-            return (max(dated, key=lambda n: tuple(int(x) for x in re.findall(r"\d+", n))) if dated
-                    else "manifest.json" if "manifest.json" in names else None)
-        def whole(path):   # (a manifest cut off halfway doesn't read: the one before it counts)
-            try:
-                return json.loads(path.read_text(encoding="utf-8"))
-            except (OSError, ValueError):
-                return None
         if args.from_release:
-            have = {a["name"] for a in json.loads(run(["gh", "release", "view", LANGUAGES_TAG, "--json", "assets"]).stdout)["assets"]}
-            while newest(have):
-                fetch({newest(have)}, LANGUAGES_TAG, source_dir)
-                if isinstance(whole(source_dir / newest(have)), dict):
-                    break
-                (source_dir / newest(have)).unlink(missing_ok=True)
-                have.discard(newest(have))
-        names = {p.name for p in source_dir.iterdir()}
-        while newest(names) and not isinstance(whole(source_dir / newest(names)), dict):
-            names.discard(newest(names))
-        manifest_path = source_dir / (newest(names) or "manifest.json")
-        manifest = (whole(manifest_path) or {}) if manifest_path.is_file() else {}
+            try:
+                latest_path = fetch_public(_public_url(LANGUAGES_TAG, "languages-latest.json"),
+                                           source_dir / "languages-latest.json")
+            except FileNotFoundError:
+                latest_path = None
+            if latest_path is None:
+                manifest = {}
+            else:
+                latest = json.loads(latest_path.read_text(encoding="utf-8"))
+                m_name = latest.get("manifest") if isinstance(latest, dict) else None
+                if not isinstance(m_name, str) or not re.fullmatch(r"manifest(?:-[\d.]+)?\.json", m_name):
+                    raise Failure(f"invalid languages-latest.json manifest pointer: {m_name!r}")
+                manifest_path = fetch_public(_public_url(LANGUAGES_TAG, m_name, latest.get("url")),
+                                             source_dir / m_name, expected_sha256=latest.get("sha256"))
+                manifest = json.loads(manifest_path.read_text(encoding="utf-8"))
+                if not isinstance(manifest, dict):
+                    raise Failure(f"{m_name} in R2 {LANGUAGES_TAG}/ is invalid")
+        else:
+            def newest(names):
+                dated = [n for n in names if re.fullmatch(r"manifest-[\d.]+\.json", n)]
+                return (max(dated, key=lambda n: tuple(int(x) for x in re.findall(r"\d+", n))) if dated
+                        else "manifest.json" if "manifest.json" in names else None)
+            def whole(path):
+                try:
+                    return json.loads(path.read_text(encoding="utf-8"))
+                except (OSError, ValueError):
+                    return None
+            names = {p.name for p in source_dir.iterdir()}
+            while newest(names) and not isinstance(whole(source_dir / newest(names)), dict):
+                names.discard(newest(names))
+            manifest_path = source_dir / (newest(names) or "manifest.json")
+            manifest = (whole(manifest_path) or {}) if manifest_path.is_file() else {}
         groups, absent = {}, []
         for p in todo:
             entry = manifest.get(project_locale(p) or "")
@@ -952,7 +1060,11 @@ def upload_languages(args, todo: list[dict], projects: list[dict], token: str) -
             else:
                 absent.append({"project": p, "absent": "no released pack (publish-language-packs.sh)", "action": "absent"})
         if args.from_release:
-            fetch({s for v, ps in groups.items() for p in ps for s in sources(p, v)}, LANGUAGES_TAG, source_dir)
+            by_file = {e.get("file"): e for e in manifest.values() if isinstance(e, dict) and e.get("file")}
+            for fname in sorted({s for v, ps in groups.items() for p in ps for s in sources(p, v)}):
+                entry = by_file.get(fname) or {}
+                fetch_public(_public_url(LANGUAGES_TAG, fname, entry.get("url")), source_dir / fname,
+                             expected_sha256=entry.get("sha256"))
         failed = send(absent, projects, state, "", token, args.dry_run, source=LANGUAGES_TAG, state_file="languages.json")
         for version, group in sorted(groups.items()):
             steps = plan(prepare(group, source_dir, Path(tmp, "files", version), version, projects), state,
