@@ -1010,7 +1010,8 @@ local function ringPage(payload)
       skyUpStage = 2
       local identity = type(keepIdent) == "table" and keepIdent or (identityFromWillo() and Strip.Identity())
       if identity then
-        skyUpPage, skyUpUntil = identity, t + ((Strip.Asking and Strip.Asking()) and SKY_UP_HOLD or 0.65)
+        -- Non-asking sky-up fades in over FADE (0.2s) before alpha reaches 1.0; hold FADE + 0.65s so alpha=1.0 spans >0.50s (2 Hz idle poll).
+        skyUpPage, skyUpUntil = identity, t + ((Strip.Asking and Strip.Asking()) and SKY_UP_HOLD or (FADE + 0.65))
         skyUpRepaintAt = skyUpUntil
         lastIdentity, identityTurn, sheetNext = table.concat(identity, ":"), 0, sheetFromWillo()
         return identity

@@ -1,0 +1,65 @@
+{
+ "key": "quest:2849",
+ "type": "quest",
+ "name": "Wild Leather Vest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2849
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pratt McGrubben seeks specialized leather garments and wild flora at Feathermoon Stronghold. Delivering the requested armaments helps supply his craft on the island outpost.",
+ "sections": [
+  {
+   "title": "Supplies for Feathermoon",
+   "body": "Two pairs of turtle scale gloves and two turtle scale breastplates must accompany a rare wildvine out to Feathermoon Stronghold. Bringing Pratt McGrubben these worked goods ensures he has the specialized materials needed for his craft.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Pratt McGrubben?",
+   "aliases": [
+    "who is pratt mcgrubben",
+    "pratt mcgrubben"
+   ],
+   "answer": "Pratt McGrubben is stationed at Feathermoon Stronghold, where he gathers finely crafted armor pieces and rare wildvine."
+  },
+  {
+   "q": "What items does Pratt McGrubben need?",
+   "aliases": [
+    "what does pratt need",
+    "pratt items",
+    "wild leather vest materials"
+   ],
+   "answer": "He requires two turtle scale breastplates, two pairs of turtle scale gloves, and a single wildvine."
+  },
+  {
+   "q": "Where is Feathermoon Stronghold?",
+   "aliases": [
+    "where is feathermoon stronghold",
+    "feathermoon location"
+   ],
+   "answer": "Feathermoon Stronghold is an Alliance bastion located off the coast of Feralas."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feathermoon stronghold",
+  "pratt mcgrubben",
+  "turtle scale breastplate",
+  "turtle scale gloves",
+  "wild leather vest",
+  "wildvine"
+ ],
+ "related": [
+  "subzone:feathermoon-stronghold-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Leather Vest"
+ ]
+}

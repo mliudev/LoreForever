@@ -3695,9 +3695,9 @@
     "npc:feero-ironhand": {
       "1": [
         {
-          "duration": 36.23183673469388,
-          "file": "Audio/Transport/full_npc_feero-ironhand-feebdd4caa696bc1ed6a/1-0000.mp3",
-          "sha256": "0fc0d888376acd4a292b56eda64ad80b6d6ae38c9d625fbb6436b3a9f9f5fdcd",
+          "duration": 38.94857142857143,
+          "file": "Audio/Transport/full_npc_feero-ironhand-44765bf6880665948ee5/1-0000.mp3",
+          "sha256": "41585779015763839ee2f82fe82d1dd74d47731259a73b154f827fbcd9b377c7",
           "start": 0
         }
       ],
@@ -3708,15 +3708,15 @@
           "1"
         ]
       },
-      "fullHash": "07b9c0",
-      "generation": "56ed32bcbdf956116b4f",
-      "hash": "07b9c0",
+      "fullHash": "79b5f0",
+      "generation": "77f7f44f024fbe88738d",
+      "hash": "79b5f0",
       "source": {
-        "duration": 36.257959,
+        "duration": 38.974694,
         "file": null,
-        "sha256": "feebdd4caa696bc1ed6a294c68ed2dff24732026713272355566fe1173badb90"
+        "sha256": "44765bf6880665948ee552f445f4e8ac680cb223e5a4331f3e844986bcedbf28"
       },
-      "text": "Feero Ironhand. At Maestra's Post, Feero Ironhand keeps watch over the road from Darkshore into Ashenvale. He works with Delgren the Purifier against the Cult of the Dark Strand. Maestra's Post guards the road south from Darkshore into Ashenvale. Feero Ironhand keeps communication and trade with Auberdine moving while he watches the surrounding woods. He and Delgren the Purifier oppose the Cult of the Dark Strand. Cultists and forest predators threaten the route between Darnassus's supply lines and Ashenvale's front lines."
+      "text": "Feero Ironhand. At Maestra's Post, Feero Ironhand keeps watch over the road from Darkshore into Ashenvale. He works with Delgren the Purifier against the Cult of the Dark Strand. Couriers and traders rely on the road that Maestra's Post guards. Feero Ironhand keeps communication and trade with Auberdine moving while he watches the surrounding woods. The Cult of the Dark Strand shadows those trees, and Delgren the Purifier stands beside Feero to fight them. Cultists and forest predators threaten the route between Darnassus's supply lines and Ashenvale's front lines."
     },
     "npc:fel-zerul": {
       "1": [
@@ -4423,9 +4423,9 @@
     "npc:godrick-farsan": {
       "1": [
         {
-          "duration": 34.84734693877551,
-          "file": "Audio/Transport/full_npc_godrick-farsan-082d8c19edd058516795/1-0000.mp3",
-          "sha256": "4e418d9442b0a5b3bc79d2eed78b6a77bde06d81ea5fc38b93b4c932d2b7cca8",
+          "duration": 35.42204081632653,
+          "file": "Audio/Transport/full_npc_godrick-farsan-a8b3f08561798fb89304/1-0000.mp3",
+          "sha256": "85a3bf2201481bf926cad7947635f5543d8d2e75098d54b0a487293a36381bac",
           "start": 0
         }
       ],
@@ -4436,15 +4436,15 @@
           "1"
         ]
       },
-      "fullHash": "81be05",
-      "generation": "1ecea411000aa9b04639",
-      "hash": "81be05",
+      "fullHash": "e4d750",
+      "generation": "2bd692c49de0d9ac9c04",
+      "hash": "e4d750",
       "source": {
-        "duration": 34.873469,
+        "duration": 35.448163,
         "file": null,
-        "sha256": "082d8c19edd0585167957e86104fda73dba9f5852834e611777be7e9cdfcb654"
+        "sha256": "a8b3f08561798fb893043cc2eb97a7f1d7896a6992f972880fd6e3bb413e338b"
       },
-      "text": "Godrick Farsan. In the Undercity’s Magic Quarter, Godrick Farsan aids Forsaken warlocks beside Carendin Halgar. Though blind, he says he sees in a different way. In the Magic Quarter, Godrick Farsan helps Master Carendin Halgar guide aspiring Forsaken warlocks. Godrick is blind, yet says he sees in a different way. He does not explain how.\n\nThose seeking to bind greater demons face Godrick’s tests. He sends them to gather pure hearts and essences for intricate summoning rites."
+      "text": "Godrick Farsan. In the Undercity’s Magic Quarter, Godrick Farsan aids Forsaken warlocks beside Carendin Halgar. Though blind, he says he sees in a different way. Godrick Farsan guides fledgling warlocks through the rituals of the Magic Quarter. His eyes have lost their sight, yet he claims another way of seeing. He does not explain how.\n\nThose seeking to bind greater demons face Godrick’s tests. He sends them to gather pure hearts and essences for intricate summoning rites."
     },
     "npc:golnir-bouldertoe": {
       "1": [
@@ -11573,9 +11573,9 @@
     "npc:skuerto": {
       "1": [
         {
-          "duration": 50.72979591836735,
-          "file": "Audio/Transport/full_npc_skuerto-e4376b30e8a649b8cb97/1-0000.mp3",
-          "sha256": "1e721ed6d517093a6caff25ffb58760d9dac3235ee9a2b8639f6e51bd3416e52",
+          "duration": 52.45387755102041,
+          "file": "Audio/Transport/full_npc_skuerto-e8d9204ed5b06f194ccb/1-0000.mp3",
+          "sha256": "5717f7ec6ba7ebd7eab6186e689dd29b29137e16fc48a2ed3958118e95cc5e58",
           "start": 0
         }
       ],
@@ -11586,15 +11586,15 @@
           "1"
         ]
       },
-      "fullHash": "626245",
-      "generation": "5e2502f934d61d58016f",
-      "hash": "626245",
+      "fullHash": "834ec9",
+      "generation": "8a67ade06e16e01922d4",
+      "hash": "834ec9",
       "source": {
-        "duration": 50.755918,
+        "duration": 52.48,
         "file": null,
-        "sha256": "e4376b30e8a649b8cb9745f19b93371f3994d7d6cf4494139139175df8df2133"
+        "sha256": "e8d9204ed5b06f194ccbc1eb97ad8eaf3d477ec7bd8e8e348cbee1a796e4327a"
       },
-      "text": "Skuerto. At Refuge Pointe, Skuerto scouts the dangerous Arathi Highlands for the Alliance. Archmage Malin sent him with Apprentice Kryten to gather arcane reagents and recover artifacts once owned by Malin's old master, Archmage Trelane. Skuerto scouts the dangerous Arathi Highlands for the Alliance. The Ironforge dwarf is stationed at Refuge Pointe with Apprentice Kryten. Archmage Malin directs their search for arcane reagents and powerful artifacts once owned by his old master, Archmage Trelane. Skuerto takes pride in scouting the harsh Highlands and bristles when anyone questions his skill. His work brings him near the region's dangers: the hostile Syndicate, Boulderfist ogres, and ancient entities bound to the land."
+      "text": "Skuerto. At Refuge Pointe, Skuerto scouts the dangerous Arathi Highlands for the Alliance. Archmage Malin sent him with Apprentice Kryten to gather arcane reagents and recover artifacts once owned by Malin's old master, Archmage Trelane. The hostile Syndicate is never far from Skuerto's work in the Arathi Highlands. The Ironforge dwarf is stationed at Refuge Pointe with Apprentice Kryten. Together they hunt down arcane reagents and track the lost artifacts of Archmage Trelane, who once taught their patron, Archmage Malin. Skuerto takes pride in scouting the harsh Highlands and bristles when anyone questions his skill. His work brings him near the region's dangers: the hostile Syndicate, Boulderfist ogres, and ancient entities bound to the land."
     },
     "npc:smith-argus": {
       "1": [
@@ -15484,13 +15484,6 @@
       769,
       919
     ],
-    "0fc0d888376acd4a292b56eda64ad80b6d6ae38c9d625fbb6436b3a9f9f5fdcd": [
-      276,
-      481,
-      675,
-      939,
-      1112
-    ],
     "0fd94864d3d270587df72c645f9709d7fddc653fa5acd4ed4e7a5aa2d18223df": [
       154,
       345,
@@ -15821,15 +15814,6 @@
     ],
     "1e25c52cfc0ee5ccae5060e9e96f0da490501bf453af0c7d9f7646ace6037f44": [
       690
-    ],
-    "1e721ed6d517093a6caff25ffb58760d9dac3235ee9a2b8639f6e51bd3416e52": [
-      253,
-      584,
-      812,
-      995,
-      1357,
-      1602,
-      1769
     ],
     "1e82d4b6212a0c0dd34587d1a17006ff1d2e5bf3af58099591e3db31a3286a18": [
       237,
@@ -16625,6 +16609,14 @@
       1741,
       1961
     ],
+    "41585779015763839ee2f82fe82d1dd74d47731259a73b154f827fbcd9b377c7": [
+      141,
+      324,
+      524,
+      690,
+      942,
+      1222
+    ],
     "41d2f1bbab9f38df457eece84769edb370e78c1ca68fdc7d7d6822fc9356e9a7": [
       267,
       475,
@@ -16941,13 +16933,6 @@
       1565,
       1784
     ],
-    "4e418d9442b0a5b3bc79d2eed78b6a77bde06d81ea5fc38b93b4c932d2b7cca8": [
-      288,
-      441,
-      725,
-      881,
-      1139
-    ],
     "4ecbdd9ef62f0d55329e8d02dc42d64d36dce77c22374ef837faf8aff94cbd93": [
       186,
       376,
@@ -17128,6 +17113,15 @@
       477,
       677,
       943
+    ],
+    "5717f7ec6ba7ebd7eab6186e689dd29b29137e16fc48a2ed3958118e95cc5e58": [
+      263,
+      661,
+      849,
+      1017,
+      1379,
+      1518,
+      1758
     ],
     "5750fcda5667e0fcc945879efb9438f05ce0c6de66832e968c665ae3f90e7901": [
       291,
@@ -18176,6 +18170,13 @@
       474,
       672,
       970
+    ],
+    "85a3bf2201481bf926cad7947635f5543d8d2e75098d54b0a487293a36381bac": [
+      361,
+      505,
+      710,
+      880,
+      1155
     ],
     "86332c62ad442ae06bb28675e30dcd811be4c9fd6a6a4f11bd8798a6b2b09583": [
       400,
@@ -21171,9 +21172,6 @@
     "0fbfb87a253052de5c1b244a0a676c96a805746859fa5ae3ca4f989f5e452454": {
       "402": 1
     },
-    "0fc0d888376acd4a292b56eda64ad80b6d6ae38c9d625fbb6436b3a9f9f5fdcd": {
-      "481": 1
-    },
     "0fd94864d3d270587df72c645f9709d7fddc653fa5acd4ed4e7a5aa2d18223df": {
       "1489": 2,
       "722": 1
@@ -21279,9 +21277,6 @@
     },
     "1df13a5f2fa5eac24b9f6283458c0796167f0805d810d7d4657e83dc3a05b816": {
       "419": 1
-    },
-    "1e721ed6d517093a6caff25ffb58760d9dac3235ee9a2b8639f6e51bd3416e52": {
-      "1357": 2
     },
     "1e82d4b6212a0c0dd34587d1a17006ff1d2e5bf3af58099591e3db31a3286a18": {
       "1150": 2,
@@ -21564,6 +21559,9 @@
       "1343": 2,
       "555": 1
     },
+    "41585779015763839ee2f82fe82d1dd74d47731259a73b154f827fbcd9b377c7": {
+      "524": 1
+    },
     "41d2f1bbab9f38df457eece84769edb370e78c1ca68fdc7d7d6822fc9356e9a7": {
       "475": 1
     },
@@ -21672,9 +21670,6 @@
       "1406": 2,
       "431": 1
     },
-    "4e418d9442b0a5b3bc79d2eed78b6a77bde06d81ea5fc38b93b4c932d2b7cca8": {
-      "441": 1
-    },
     "4ecbdd9ef62f0d55329e8d02dc42d64d36dce77c22374ef837faf8aff94cbd93": {
       "1053": 2,
       "376": 1
@@ -21730,6 +21725,10 @@
     },
     "560dba73e82be024f8ea93da0085c86652951d195b7a5caf7b09fae54c2c44ce": {
       "477": 1
+    },
+    "5717f7ec6ba7ebd7eab6186e689dd29b29137e16fc48a2ed3958118e95cc5e58": {
+      "1379": 2,
+      "661": 1
     },
     "5750fcda5667e0fcc945879efb9438f05ce0c6de66832e968c665ae3f90e7901": {
       "291": 1
@@ -22088,6 +22087,9 @@
     },
     "854f476b3643efb3bd3176dc74fddaae4b77967766dc3885bc056b8a2733fc24": {
       "474": 1
+    },
+    "85a3bf2201481bf926cad7947635f5543d8d2e75098d54b0a487293a36381bac": {
+      "505": 1
     },
     "8657ad1f8028d4c4797574aefd05a74363adc47bd36a04137949947919acf910": {
       "552": 1

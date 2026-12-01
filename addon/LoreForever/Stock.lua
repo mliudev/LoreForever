@@ -14,6 +14,10 @@
 --   runes), for "what should I upgrade?" and "am I ready for this dungeon?" (LOR-834)
 --   talents = { { name = tree, points, ranks = { [talent] = rank } } },   each tree's points and the talents taken
 --   bags = { [itemID] = { count, name } },   what's in their bags (BAGS_MAX kinds at most), for "do I have enough?"
+--   bank = { [itemID] = { count, name } },   what's in their bank when last opened (BANK_CONTAINER + bank bags),
+--   bank_t = time() it was last read while open (preserved when away from the bank)
+--   mail = { [itemID] = { count, name } },   non-COD inbox attachments when last opened (never sender, subject, or body),
+--   mail_t = time() it was last read while open, mail_money = attached non-COD copper (preserved when away from mailbox)
 --   bars = { [action slot] = { kind, id, name, rank } },   what each action button holds ("spell", "item", "macro", ...),
 --   by name, rank where the game gives a spell's: an icon carries no words, so "what's on my action bar?" was out of
 --   her reach (LOR-1516)
@@ -209,24 +213,84 @@ local function talents()
   return out
 end
 
-local function bags()
+local function addItem(out, kinds, maxKinds, id, count, link, fallbackName)
+  if not id then return kinds end
+  local have = out[id]
+  if not have and kinds < maxKinds then
+    kinds = kinds + 1
+    have = { 0, itemName(id, link) or (ns.Context.Usable(fallbackName) and fallbackName) or "" }
+    out[id] = have
+  end
+  if have then have[1] = have[1] + (number(count) or 1) end
+  return kinds
+end
+
+local function scanContainers(bagList, maxKinds)
   local out, kinds, CC = {}, 0, _G.C_Container
-  for bag = 0, (NUM_BAG_SLOTS or 4) do
-    for slot = 1, (CC and try(CC.GetContainerNumSlots, bag)) or try(GetContainerNumSlots, bag) or 0 do
-      local info = CC and try(CC.GetContainerItemInfo, bag, slot)
-      local id = type(info) == "table" and number(info.itemID)
-      if id then
-        local have = out[id]
-        if not have and kinds < BAGS_MAX then
-          kinds = kinds + 1
-          have = { 0, itemName(id, info.hyperlink) or (ns.Context.Usable(info.itemName) and info.itemName) or "" }
-          out[id] = have
+  for _, bag in ipairs(bagList) do
+    local slots = (CC and try(CC.GetContainerNumSlots, bag)) or try(GetContainerNumSlots, bag) or 0
+    for slot = 1, slots do
+      local id, count, link, name
+      if CC and type(CC.GetContainerItemInfo) == "function" then
+        local info = try(CC.GetContainerItemInfo, bag, slot)
+        if type(info) == "table" then
+          link, name = info.hyperlink, info.itemName
+          id = number(info.itemID) or (type(link) == "string" and number(link:match("item:(%d+)")))
+          count = info.stackCount
         end
-        if have then have[1] = have[1] + (number(info.stackCount) or 1) end
+      elseif type(GetContainerItemInfo) == "function" then
+        local _, c, _, _, _, _, l, _, _, itemID = all(GetContainerItemInfo, bag, slot)
+        link = l or try(GetContainerItemLink, bag, slot)
+        id = number(itemID) or (type(link) == "string" and number(link:match("item:(%d+)")))
+        count = c
       end
+      kinds = addItem(out, kinds, maxKinds, id, count, link, name)
     end
   end
   return out
+end
+
+local function bags()
+  local list = {}
+  for bag = 0, (NUM_BAG_SLOTS or 4) do list[#list + 1] = bag end
+  return scanContainers(list, BAGS_MAX)
+end
+
+local function scanBank()
+  local first = (NUM_BAG_SLOTS or 4) + 1
+  local last = (NUM_BAG_SLOTS or 4) + (NUM_BANKBAGSLOTS or 6)
+  local list = { _G.BANK_CONTAINER or -1 }
+  for bag = first, last do list[#list + 1] = bag end
+  return scanContainers(list, BAGS_MAX)
+end
+
+-- Non-COD inbox attachments and attached copper only: never sender, subject, or message body text.
+local function scanMail()
+  local out, kinds, money = {}, 0, 0
+  local n = number(try(GetInboxNumItems)) or 0
+  for i = 1, n do
+    local _, _, _, _, m, cod, _, hasItem = all(GetInboxHeaderInfo, i)
+    if (number(cod) or 0) <= 0 then
+      money = money + (number(m) or 0)
+      if hasItem then
+        for j = 1, (ATTACHMENTS_MAX_RECEIVE or 12) do
+          local link = try(GetInboxItemLink, i, j)
+          local linkId = type(link) == "string" and number(link:match("item:(%d+)"))
+          local name, a, b, c = all(GetInboxItem, i, j)
+          local id, count
+          if type(a) == "number" then
+            id, count = number(a) or linkId, number(c) or 1
+          else
+            id, count = linkId, number(b) or 1
+          end
+          if id then
+            kinds = addItem(out, kinds, BAGS_MAX, id, count, link, type(name) == "string" and name or nil)
+          end
+        end
+      end
+    end
+  end
+  return out, money
 end
 
 -- Each filled action slot (1 to ACTION_SLOTS: the modern client's 180, Classic's 120) by name: a spell's and its rank,
@@ -273,7 +337,10 @@ end
 function Stock.Talents(char)
   if type(char) ~= "table" or type(char.stock) ~= "table" then return end
   local read = talents()
-  if #read > 0 then char.stock.talents = read end
+  if #read > 0 then
+    local now = time()
+    char.stock.talents, char.stock.talents_t, char.stock.t = read, now, now
+  end
 end
 
 -- What the game showed last while the character was in the world (Mike's QA 11/15, LOR-1516). By PLAYER_LOGOUT on a
@@ -302,17 +369,71 @@ local function readLater()
   readDue = true
   C_Timer.After(1, function() readDue = false; local ok, parts = pcall(partsNow); if ok then inWorld = parts end end)
 end
+local currentChar = nil
+local bankOpen, mailOpen = false, false
+local bankSnap, mailSnap = nil, nil
+
+local function syncBank()
+  local items, now = scanBank(), time()
+  bankSnap = { items = items, t = now }
+  if type(currentChar) == "table" and type(currentChar.stock) == "table" then
+    currentChar.stock.bank, currentChar.stock.bank_t = items, now
+  end
+end
+
+local function syncMail()
+  local items, money = scanMail()
+  local now = time()
+  mailSnap = { items = items, t = now, money = money }
+  if type(currentChar) == "table" and type(currentChar.stock) == "table" then
+    currentChar.stock.mail, currentChar.stock.mail_t, currentChar.stock.mail_money = items, now, money
+  end
+end
+
 local watch = CreateFrame and CreateFrame("Frame")
 if watch then
   for _, e in ipairs({ "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_MONEY", "PLAYER_XP_UPDATE",
-    "PLAYER_LEVEL_UP", "SKILL_LINES_CHANGED", "BAG_UPDATE_COOLDOWN", "ACTIONBAR_SLOT_CHANGED" }) do pcall(watch.RegisterEvent, watch, e) end
-  watch:SetScript("OnEvent", function() if inWorld then readLater() end end)
+    "PLAYER_LEVEL_UP", "SKILL_LINES_CHANGED", "BAG_UPDATE_COOLDOWN", "ACTIONBAR_SLOT_CHANGED",
+    "BANKFRAME_OPENED", "BANKFRAME_CLOSED", "PLAYERBANKSLOTS_CHANGED", "BAG_UPDATE",
+    "MAIL_SHOW", "MAIL_INBOX_UPDATE", "MAIL_CLOSED", "PLAYER_ENTERING_WORLD" }) do pcall(watch.RegisterEvent, watch, e) end
+  watch:SetScript("OnEvent", function(_, event, arg1)
+    if event == "BANKFRAME_OPENED" then
+      bankOpen = true
+      pcall(syncBank)
+    elseif event == "BANKFRAME_CLOSED" then
+      bankOpen = false
+    elseif event == "PLAYERBANKSLOTS_CHANGED" then
+      if bankOpen then pcall(syncBank) end
+    elseif event == "BAG_UPDATE" then
+      if bankOpen then
+        local bagID = number(arg1)
+        if arg1 == nil or (bagID ~= nil and (bagID == (_G.BANK_CONTAINER or -1) or bagID > (NUM_BAG_SLOTS or 4))) then
+          pcall(syncBank)
+        end
+      end
+    elseif event == "MAIL_SHOW" then
+      mailOpen = true
+      if (number(try(GetInboxNumItems)) or 0) > 0 then pcall(syncMail) end
+    elseif event == "MAIL_INBOX_UPDATE" then
+      if mailOpen then pcall(syncMail) end
+    elseif event == "MAIL_CLOSED" then
+      mailOpen = false
+    elseif event == "PLAYER_ENTERING_WORLD" then
+      bankOpen, mailOpen = false, false
+    elseif inWorld then
+      readLater()
+    end
+  end)
 end
 
 -- Take stock of the character (char: Journey's record for it). leaving: the game is about to save (logout or
 -- /reload), so this session's time goes on its day.
 function Stock.Take(char, leaving)
   if type(char) ~= "table" then return end
+  if currentChar ~= nil and currentChar ~= char then
+    bankOpen, mailOpen, bankSnap, mailSnap = false, false, nil, nil
+  end
+  currentChar = char
   local level = number(try(UnitLevel, "player")) or number(char.level)
   local parts = partsNow()
   if leaving and inWorld then
@@ -332,13 +453,22 @@ function Stock.Take(char, leaving)
   local now = time()
   -- The game can have no talents to give yet at login and none left at logout: keep what was last read.
   local had = type(char.stock) == "table" and char.stock.talents
+  local hadT = type(char.stock) == "table" and (char.stock.talents_t or char.stock.t) or nil
   -- The save as it reached the disk, which is what Willo holds of this character (none for a new one).
   local held = char.stock
+  local heldBank = type(held) == "table" and type(held.bank) == "table" and held.bank or nil
+  local heldMail = type(held) == "table" and type(held.mail) == "table" and held.mail or nil
   local read = talents()
   char.stock = { t = now, level = level, xp = xp, xpMax = xpMax, money = money, riding = parts.riding,
     skills = parts.skills, rep = reputations(), gear = parts.gear,
-    talents = #read > 0 and read or type(had) == "table" and had or read, bags = parts.bags, ready = parts.ready,
-    bars = parts.bars }
+    talents = #read > 0 and read or type(had) == "table" and had or read,
+    talents_t = #read > 0 and now or type(had) == "table" and hadT or nil,
+    bags = parts.bags, ready = parts.ready, bars = parts.bars,
+    bank = bankSnap and bankSnap.items or heldBank,
+    bank_t = bankSnap and bankSnap.t or (heldBank and number(held.bank_t)) or nil,
+    mail = mailSnap and mailSnap.items or heldMail,
+    mail_t = mailSnap and mailSnap.t or (heldMail and number(held.mail_t)) or nil,
+    mail_money = mailSnap and mailSnap.money or (heldMail and number(held.mail_money)) or nil }
   -- What's live for Willo counts from the save she holds (Own.lua, LOR-1516): at login or a /reload, the one just
   -- loaded, not this read. Counted from this read, what they've carried since before it never reached her: a new
   -- character's Hearthstone, or anything at all once a logout had saved empty bags (Mike's QA 11/15).

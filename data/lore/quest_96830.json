@@ -1,0 +1,93 @@
+{
+ "key": "quest:96830",
+ "type": "quest",
+ "name": "Farsight Guided",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96830
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An orc fighter watching over a dying human enemy asks you to seek out his allies on Mount Hyjal. The farseers' visions reveal that friends still survive in the far northwest, and honor keeps him by the fallen warrior's side.",
+ "sections": [
+  {
+   "title": "A Duty of Honor",
+   "body": "On the slopes of Mount Hyjal, an orc warrior tends to a dying human who fell from the talons of a chimaera. Bound by honor to grant his enemy peace in the shade, he cannot leave. The farseers saw visions of surviving allies in the far northwest, and he needs you to search for them in his place.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is the orc tending to a human?",
+   "aliases": [
+    "why help the human",
+    "orc helping human hyjal",
+    "dying human hyjal"
+   ],
+   "answer": "The human fell from the sky after breaking free from a chimaera's claws. Even though humans are enemies, the orc believes every warrior deserves dignity in death."
+  },
+  {
+   "q": "Where are the surviving allies located?",
+   "aliases": [
+    "where are the horde in hyjal",
+    "farseer visions location",
+    "northwest hyjal friends"
+   ],
+   "answer": "Farseers foresaw that surviving members of the Horde remain far to the northwest on Mount Hyjal."
+  },
+  {
+   "q": "Why can the orc not look for his friends himself?",
+   "aliases": [
+    "why can't the orc go",
+    "why does he stay with the human",
+    "orc honor hyjal"
+   ],
+   "answer": "Honor requires him to stay with the fallen human warrior so the man does not pass alone under the harsh sun."
+  },
+  {
+   "q": "What happened to the human warrior?",
+   "aliases": [
+    "how did the human fall",
+    "chimaera attack human",
+    "human dropped by chimaera"
+   ],
+   "answer": "A great chimaera carried him through the air until he fought back fiercely, causing the beast to lose its grip and drop him from a fatal height."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "Your brothers in arms are scattered across Mount Hyjal, and a fellow warrior relies on you to see if any still draw breath."
+  },
+  {
+   "target": "class:Warrior",
+   "text": "Even across battle lines, the code of warriors demands respect for a brave death after a fierce fight in the sky."
+  },
+  {
+   "target": "race:Human",
+   "text": "A dying human soldier receives unexpected mercy and dignity from an orc enemy who honors his courage."
+  }
+ ],
+ "keywords": [
+  "chimaera",
+  "farseer",
+  "farsight guided",
+  "honor",
+  "hyjal",
+  "mount hyjal",
+  "orc"
+ ],
+ "related": [
+  "zone:hyjal",
+  "topic:horde",
+  "topic:human",
+  "topic:warrior"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Farsight Guided"
+ ]
+}

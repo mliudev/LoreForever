@@ -1,0 +1,77 @@
+{
+ "key": "quest:91755",
+ "type": "quest",
+ "name": "Leaves to Ligatures",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91755
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tainted shrubberies wander the foothills below Mount Hyjal, aggressive yet retaining foliage fit for medicine. You are asked to gather these living cuttings before their healing virtues are lost to corruption.",
+ "sections": [
+  {
+   "title": "Medicinal Pruning",
+   "body": "Hostile brush roams the vale beneath Mount Hyjal, corrupted yet still bearing healthy green leaves. Gathering the foliage requires confronting the aggressive plants where they wander. These clean cuttings hold healing virtues that cannot be obtained from ordinary deadwood.",
+   "spoiler": 0
+  },
+  {
+   "title": "Remedy for Fraxinus",
+   "body": "The gathered foliage is brought to prepare medicines for Fraxinus. Once distilled into treatments, the remedy helps draw out the virulent toxins that are poisoning him.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where are the tainted shrubberies found?",
+   "aliases": [
+    "shrubbery location",
+    "where are tainted shrubberies",
+    "find tainted shrubberies"
+   ],
+   "answer": "The tainted shrubberies wander through the valley in the foothills of Mount Hyjal."
+  },
+  {
+   "q": "Why harvest leaves from corrupted plants?",
+   "aliases": [
+    "why harvest tainted plants",
+    "purpose of leaves",
+    "why these leaves"
+   ],
+   "answer": "Though the wandering shrubs are aggressive and tainted, portions of their growth remain untainted and hold valuable medicinal properties."
+  },
+  {
+   "q": "Who is Fraxinus?",
+   "aliases": [
+    "who needs the medicine",
+    "who is poisoned",
+    "fraxinus lore"
+   ],
+   "answer": "Fraxinus suffers from dangerous toxins, and fresh medicine brewed from the gathered foliage is needed to draw the poison out."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Herbalism",
+   "text": "As an herbalist, you recognize that even hostile, tainted plant life can yield clean, potent remedies when pruned with care."
+  }
+ ],
+ "keywords": [
+  "foothills",
+  "fraxinus",
+  "leaves to ligatures",
+  "medicine",
+  "mount hyjal",
+  "tainted shrubbery"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Leaves to Ligatures"
+ ]
+}

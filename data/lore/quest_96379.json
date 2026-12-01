@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "You bring documents recovered from Westfall to a goblin who deals in asset recovery. He offers to take the papers off your hands while insisting they are worthless.",
+ "summary": "You bring a box of documents recovered from Westfall to a goblin who deals in asset recovery. Perhaps he can make sense of the papers and pay well for them.",
  "sections": [
   {
    "title": "The Documents",
-   "body": "A goblin who deals in asset recovery wants to inspect the documents you recovered from Westfall. You ask what they mean and what he might pay for them. As he opens the box, his reaction suggests the papers catch his interest.",
+   "body": "Recovered papers from Westfall seem like the sort of find an asset-recovery goblin might prize. You carry the document box to him to see whether he recognizes what is inside and what he might offer for it.",
    "spoiler": 0
   },
   {

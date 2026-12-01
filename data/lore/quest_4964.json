@@ -1,0 +1,66 @@
+{
+ "key": "quest:4964",
+ "type": "quest",
+ "name": "The Completed Orb of Dar'Orahil",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4964
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Menara Voidrender prepares to finish shaping the Orb of Dar'Orahil. All the necessary materials are in her hands, and you need only wait while she binds the dark relic together.",
+ "sections": [
+  {
+   "title": "A Moment of Binding",
+   "body": "The gathered reagents rest with Menara Voidrender at last. Her work requires a brief spell of patience while she weaves the magic into the Orb of Dar'Orahil. Once she finishes crafting the vessel, she will speak with you to hand it over.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is finishing the Orb of Dar'Orahil?",
+   "aliases": [
+    "who finishes the orb",
+    "who crafts darorahil",
+    "orb of dar'orahil crafter"
+   ],
+   "answer": "Menara Voidrender finishes assembling the Orb of Dar'Orahil once all components have been gathered."
+  },
+  {
+   "q": "What should you do while Menara works?",
+   "aliases": [
+    "what to do now",
+    "waiting for menara",
+    "how long to wait"
+   ],
+   "answer": "You need only wait by Menara Voidrender while she completes her work, then speak with her again."
+  },
+  {
+   "q": "What item is Menara creating?",
+   "aliases": [
+    "what item is made",
+    "completed orb name",
+    "dar'orahil item"
+   ],
+   "answer": "She is creating the completed Orb of Dar'Orahil."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "binding",
+  "dar'orahil",
+  "menara voidrender",
+  "orb of dar'orahil",
+  "warlock orb"
+ ],
+ "related": [
+  "npc:menara-voidrender"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Completed Orb of Dar'Orahil"
+ ]
+}

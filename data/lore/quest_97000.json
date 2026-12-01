@@ -1,0 +1,99 @@
+{
+ "key": "quest:97000",
+ "type": "quest",
+ "name": "Grain of Memory",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97000
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Undercity, Abigail Sawyer seeks word of the father she fled during the Third War. Lawrence Sawyer remained behind on Mount Hyjal to craft arms for the summit defenders, and she hopes an ascent into the ruined camps can recover any remnant of his passing.",
+ "sections": [
+  {
+   "title": "A Woodworker's Daughter",
+   "body": "Before her death, Abigail Sawyer worked alongside her father Lawrence, learning his craft in their woodshop. When the Third War climbed toward Mount Hyjal, she fled east to Lordaeron while her father stayed behind to shape arms for the armies marching to the peak. A single letter arrived from his camp on the slopes, and nothing followed.",
+   "spoiler": 0
+  },
+  {
+   "title": "Remnants on the Mountain",
+   "body": "Abigail did not escape the war's reach. Rising in Undercity barely two years after her demise, she still carries the memory of the shop and seeks peace regarding her father's fate. She asks travelers ready for the long climb into Hyjal to search the broken Alliance encampments for any sign Lawrence left behind.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Abigail Sawyer?",
+   "aliases": [
+    "abigail sawyer",
+    "who gives grain of memory",
+    "abigail sawyer lore"
+   ],
+   "answer": "Abigail Sawyer is an Undead woman living in Undercity. In life, she learned woodworking from her father Lawrence before fleeing Mount Hyjal for Lordaeron during the Third War."
+  },
+  {
+   "q": "Who was Lawrence Sawyer?",
+   "aliases": [
+    "lawrence sawyer",
+    "abigail sawyer father",
+    "who is lawrence"
+   ],
+   "answer": "Lawrence Sawyer was a craftsman who stayed behind on Mount Hyjal to build arms for the fighters defending the summit during the Third War."
+  },
+  {
+   "q": "Where did Abigail Sawyer flee during the Third War?",
+   "aliases": [
+    "where did abigail go",
+    "abigail sawyer journey",
+    "abigail flight"
+   ],
+   "answer": "She fled eastward from Mount Hyjal to Lordaeron, where she eventually met her death and later rose among the Forsaken."
+  },
+  {
+   "q": "What are you asked to find in Hyjal?",
+   "aliases": [
+    "grain of memory search",
+    "what to find on hyjal",
+    "lawrence sawyer remnants"
+   ],
+   "answer": "You are asked to search the ruined Alliance camps on Mount Hyjal for any trace or belonging left by Lawrence Sawyer."
+  },
+  {
+   "q": "Why does Abigail seek remnants of her father?",
+   "aliases": [
+    "why abigail wants remnants",
+    "grain of memory purpose",
+    "abigail solace"
+   ],
+   "answer": "She never received word after his final letter from the mountain and seeks any lingering sign of his fate to bring herself solace."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Undead",
+   "text": "As one of the Forsaken, you share the disorienting weight of rising into an unlife separated by only a few short years from the mortal world you left behind."
+  }
+ ],
+ "keywords": [
+  "abigail sawyer",
+  "grain of memory",
+  "hyjal",
+  "lawrence sawyer",
+  "lordaeron",
+  "mount hyjal",
+  "undercity",
+  "woodworker"
+ ],
+ "related": [
+  "zone:undercity",
+  "topic:lordaeron",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Grain of Memory"
+ ]
+}

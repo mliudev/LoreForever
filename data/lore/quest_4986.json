@@ -1,0 +1,88 @@
+{
+ "key": "quest:4986",
+ "type": "quest",
+ "name": "Glyphed Oaken Branch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4986
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An enchanted wooden bough bears magic intended for the Cenarion Circle. A tauren druid sought to send it onward, and it falls to you to carry the Glyphed Oaken Branch across the sea to Darnassus.",
+ "sections": [
+  {
+   "title": "A Bough for the Circle",
+   "body": "The Glyphed Oaken Branch hums with quiet magic, shaped and inscribed for the Cenarion Circle. A tauren druid intended it to reach Darnassus, where elders of the order can unravel what was set inside the wood.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Glyphed Oaken Branch?",
+   "aliases": [
+    "what is the branch",
+    "glyphed oaken branch lore",
+    "enchanted branch"
+   ],
+   "answer": "It is an enchanted piece of oaken bough imbued with magical power intended for delivery to the Cenarion Circle."
+  },
+  {
+   "q": "Where does the branch need to be taken?",
+   "aliases": [
+    "where to bring branch",
+    "glyphed branch destination",
+    "where does branch go"
+   ],
+   "answer": "The magic woven within the wood marks it for the Cenarion Circle in Darnassus."
+  },
+  {
+   "q": "Who sought to send the branch to Darnassus?",
+   "aliases": [
+    "who wanted the branch sent",
+    "who started this",
+    "tauren druid branch"
+   ],
+   "answer": "A tauren druid sought its delivery to the Cenarion Circle as the next step in their work."
+  },
+  {
+   "q": "Who should be sought out in Darnassus?",
+   "aliases": [
+    "who takes the branch",
+    "darnassus turn in",
+    "who in darnassus"
+   ],
+   "answer": "The branch must be brought to one of the druids dwelling within Darnassus for further aid."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, carrying enchanted wood across faction divides to the Cenarion Circle directly touches the shared bonds of your calling."
+  },
+  {
+   "target": "race:Tauren",
+   "text": "As a tauren, this journey honors the efforts of a fellow tauren druid who sought wisdom from the Cenarion Circle in Darnassus."
+  }
+ ],
+ "keywords": [
+  "cenarion circle",
+  "darnassus",
+  "enchanted branch",
+  "glyphed oaken branch",
+  "tauren druid"
+ ],
+ "related": [
+  "topic:cenarion-circle",
+  "zone:darnassus",
+  "topic:druid",
+  "topic:tauren",
+  "quest:92472"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Glyphed Oaken Branch"
+ ]
+}

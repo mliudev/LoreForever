@@ -1,0 +1,78 @@
+{
+ "key": "quest:3824",
+ "type": "quest",
+ "name": "Gor'tesh the Brute Lord",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3824
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Oralius wants Gor'tesh slain in the ash wastes of the Burning Steppes. The brute lord lurks west of Dreadmaul Rock, and Oralius expects his severed head as proof.",
+ "sections": [
+  {
+   "title": "A Hunt Near Dreadmaul",
+   "body": "Oralius has directed you west of Dreadmaul Rock across the charred plains of the Burning Steppes. There prowls Gor'tesh, a brute lord marked for death. Taking his head is the only way to satisfy Oralius and prove the brute has fallen.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Gor'tesh?",
+   "aliases": [
+    "who is gortesh",
+    "gortesh identity",
+    "who is the brute lord"
+   ],
+   "answer": "Gor'tesh is a brute lord prowling the Burning Steppes west of Dreadmaul Rock."
+  },
+  {
+   "q": "Where is Gor'tesh found?",
+   "aliases": [
+    "gortesh location",
+    "where to find gortesh",
+    "find gortesh"
+   ],
+   "answer": "He ranges somewhere to the west of Dreadmaul Rock in the Burning Steppes."
+  },
+  {
+   "q": "Who wants Gor'tesh dead?",
+   "aliases": [
+    "who gives gortesh the brute lord",
+    "who wants gortesh dead",
+    "who sent me after gortesh"
+   ],
+   "answer": "Oralius in the Burning Steppes sends you to slay Gor'tesh and bring back his lopped off head."
+  },
+  {
+   "q": "What proof does Oralius require?",
+   "aliases": [
+    "gortesh proof",
+    "what do i bring oralius",
+    "gortesh head"
+   ],
+   "answer": "Oralius expects Gor'tesh's lopped off head returned to him in the Burning Steppes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brute lord",
+  "burning steppes",
+  "dreadmaul rock",
+  "gor'tesh",
+  "gortesh",
+  "head",
+  "oralius"
+ ],
+ "related": [
+  "subzone:dreadmaul-rock",
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Gor'tesh the Brute Lord"
+ ]
+}

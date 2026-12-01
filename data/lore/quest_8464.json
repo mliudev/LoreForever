@@ -1,0 +1,71 @@
+{
+ "key": "quest:8464",
+ "type": "quest",
+ "name": "Winterfall Activity",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8464
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Outside the gates of Timbermaw Hold, Salfa watches the furbolg packs of Winterspring closely. The Winterfall tribe stirs nearby, and Salfa calls upon travelers to strike down their shaman, den watchers, and ursa before the threat reaches the tunnel threshold.",
+ "sections": [
+  {
+   "title": "Watching the Passes",
+   "body": "Salfa keeps watch in the snows just outside the entrance to Timbermaw Hold. The Winterfall furbolgs roam Winterspring in force, and Salfa asks you to cull their ranks. Driving back eight of their shaman, eight den watchers, and eight mighty ursa will blunt their strength against the hold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for help with Winterfall Activity?",
+   "aliases": [
+    "who gives winterfall activity",
+    "salfa winterfall quest",
+    "winterfall activity questgiver"
+   ],
+   "answer": "Salfa asks for aid. You can find him standing in Winterspring, just outside the tunnel leading into Timbermaw Hold."
+  },
+  {
+   "q": "Where is Salfa located?",
+   "aliases": [
+    "where is salfa",
+    "salfa location",
+    "salfa winterspring"
+   ],
+   "answer": "Salfa stands in the bitter cold of Winterspring, right by the entrance to Timbermaw Hold."
+  },
+  {
+   "q": "Which furbolgs are you asked to hunt?",
+   "aliases": [
+    "winterfall targets",
+    "which winterfall to kill",
+    "winterfall activity enemies"
+   ],
+   "answer": "Salfa seeks the defeat of eight Winterfall Shaman, eight Winterfall Den Watchers, and eight Winterfall Ursa across the snows of Winterspring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "den watchers",
+  "furbolg",
+  "salfa",
+  "shaman",
+  "timbermaw hold",
+  "ursa",
+  "winterfall",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring",
+  "subzone:timbermaw-hold",
+  "topic:shaman"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Winterfall Activity"
+ ]
+}

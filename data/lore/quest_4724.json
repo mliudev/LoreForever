@@ -1,0 +1,75 @@
+{
+ "key": "quest:4724",
+ "type": "quest",
+ "name": "The Pack Mistress",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4724
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Blackrock orcs breed massive worgs to guard their stronghold. Their pack springs from a single enormous den mother named Halycon, whose death would strike at the very heart of the clan's beasts.",
+ "sections": [
+  {
+   "title": "The Den Mother",
+   "body": "Rumors surround the beasts controlled by the Blackrock orcs, with some claiming they are demon dogs bred by a fallen pit lord. The reality is that the pack descends from Halycon, a gigantic den mother, and an unseen mate that none have survived meeting. Striking her down aims to break the source of the Bloodaxe worgs.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Halycon?",
+   "aliases": [
+    "what is halycon",
+    "who is the pack mistress",
+    "halycon lore"
+   ],
+   "answer": "Halycon is the enormous den mother responsible for birthing the worgs used by the Blackrock orcs."
+  },
+  {
+   "q": "Are the Blackrock worgs demons?",
+   "aliases": [
+    "are blackrock worgs demon dogs",
+    "worg origin blackrock",
+    "demon dog rumor"
+   ],
+   "answer": "Some believe the worgs are demonic hounds granted by a fallen pit lord, but they are natural beasts born of Halycon and her mate."
+  },
+  {
+   "q": "Who is Halycon's mate?",
+   "aliases": [
+    "halycon mate",
+    "mate of halycon",
+    "other worg parent"
+   ],
+   "answer": "No one who has encountered Halycon's mate has lived to tell the tale."
+  },
+  {
+   "q": "Which orc clan keeps these worgs?",
+   "aliases": [
+    "who owns the worgs",
+    "what orcs use worgs",
+    "bloodaxe worg clan"
+   ],
+   "answer": "The worgs serve the Blackrock orcs, specifically the Bloodaxe legion among them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock",
+  "bloodaxe",
+  "den mother",
+  "halycon",
+  "pack mistress",
+  "pit lord",
+  "worg"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Pack Mistress"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "key": "quest:7484",
+ "type": "quest",
+ "name": "Libram of Focus",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7484
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lorekeeper Lydros waits in Dire Maul for ancient texts and rare reagents of power. Bringing him the Libram of Focus alongside pristine diamonds, brilliant shards, and skins of shadow allows him to fashion an Arcanum of Focus.",
+ "sections": [
+  {
+   "title": "Tomes of Dire Maul",
+   "body": "Deep within Dire Maul, Lorekeeper Lydros studies ancient tomes. If you bring him a Libram of Focus, four Large Brilliant Shards, two Skins of Shadow, and a Pristine Black Diamond, he will bind their power together. In return, the scholar crafts an Arcanum of Focus to aid your journey.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Lorekeeper Lydros?",
+   "aliases": [
+    "lydros",
+    "who accepts the libram of focus",
+    "where to turn in libram of focus"
+   ],
+   "answer": "Lorekeeper Lydros is a scholar residing in the ruins of Dire Maul who studies ancient tomes and crafts arcana."
+  },
+  {
+   "q": "Where is Lorekeeper Lydros found?",
+   "aliases": [
+    "lydros location",
+    "lorekeeper lydros dire maul",
+    "where is lydros"
+   ],
+   "answer": "Lorekeeper Lydros makes his home within the ancient elven city of Dire Maul."
+  },
+  {
+   "q": "What materials does Lorekeeper Lydros require?",
+   "aliases": [
+    "libram of focus materials",
+    "arcanum of focus reagents",
+    "what do i need for libram of focus"
+   ],
+   "answer": "He requires the Libram of Focus itself, one Pristine Black Diamond, four Large Brilliant Shards, and two Skins of Shadow."
+  },
+  {
+   "q": "What does Lorekeeper Lydros create from the libram?",
+   "aliases": [
+    "libram of focus reward",
+    "what do you get from libram of focus",
+    "arcanum of focus"
+   ],
+   "answer": "Lorekeeper Lydros binds the reagents and the tome to create an Arcanum of Focus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanum of focus",
+  "dire maul",
+  "large brilliant shard",
+  "libram of focus",
+  "lorekeeper lydros",
+  "pristine black diamond",
+  "skin of shadow"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Libram of Focus"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:5262",
+ "type": "quest",
+ "name": "The Truth Comes Crashing Down",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5262
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The dreadlord Balnazzar has fallen, and his severed head must be delivered to Duke Nicholas Zverenhoff in the Eastern Plaguelands. Bringing this grim trophy proves Stratholme's terror has been struck down.",
+ "sections": [
+  {
+   "title": "Proof for the Duke",
+   "body": "Duke Nicholas Zverenhoff awaits proof of Balnazzar's defeat in the blighted reaches of the Eastern Plaguelands. With the dreadlord fallen, his severed head must reach the Duke so the Argent Dawn knows Stratholme's master has been broken.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are you delivering the head of Balnazzar to?",
+   "aliases": [
+    "who gets the head",
+    "where do i bring balnazzar's head",
+    "who wants the head of balnazzar"
+   ],
+   "answer": "Duke Nicholas Zverenhoff expects the dreadlord's severed head in the Eastern Plaguelands."
+  },
+  {
+   "q": "Where is Duke Nicholas Zverenhoff?",
+   "aliases": [
+    "where is duke nicholas zverenhoff",
+    "duke zverenhoff location",
+    "where to find duke nicholas"
+   ],
+   "answer": "Duke Nicholas Zverenhoff awaits you in the Eastern Plaguelands."
+  },
+  {
+   "q": "What proof are you bringing out of Stratholme?",
+   "aliases": [
+    "what do i carry",
+    "what proof is needed",
+    "what is taken to zverenhoff"
+   ],
+   "answer": "You carry the severed head of Balnazzar to show Duke Nicholas Zverenhoff that the dreadlord has fallen."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "balnazzar",
+  "duke nicholas zverenhoff",
+  "eastern plaguelands",
+  "head of balnazzar",
+  "stratholme",
+  "zverenhoff"
+ ],
+ "related": [
+  "zone:easternplaguelands",
+  "quest:6030"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Truth Comes Crashing Down"
+ ]
+}

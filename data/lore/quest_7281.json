@@ -1,0 +1,64 @@
+{
+ "key": "quest:7281",
+ "type": "quest",
+ "name": "Brotherly Love",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7281
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Louis Philips calls for blood against Commander Karl Philips across the front lines. The clash carries you deep into Stormpike territory to strike down an opposing commander.",
+ "sections": [
+  {
+   "title": "Blood and Kin",
+   "body": "Commander Louis Philips directs you across the front lines into Stormpike territory. There stands Commander Karl Philips, an officer marked for death by his own kin in the midst of war. Louis Philips awaits word once the commander has fallen.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Commander Louis Philips?",
+   "aliases": [
+    "who is louis philips",
+    "commander louis philips",
+    "who gives brotherly love"
+   ],
+   "answer": "Commander Louis Philips is an officer who calls for the death of Commander Karl Philips across enemy lines."
+  },
+  {
+   "q": "Who is Commander Karl Philips?",
+   "aliases": [
+    "who is karl philips",
+    "commander karl philips",
+    "target in stormpike territory"
+   ],
+   "answer": "Commander Karl Philips is an officer holding ground within Stormpike territory, marked for death by Commander Louis Philips."
+  },
+  {
+   "q": "Where is Commander Karl Philips located?",
+   "aliases": [
+    "where is karl philips",
+    "where do i go",
+    "stormpike territory location"
+   ],
+   "answer": "Karl Philips stands within Stormpike territory, where the fighting takes you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brotherly love",
+  "commander philips",
+  "karl philips",
+  "louis philips",
+  "stormpike"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Brotherly Love"
+ ]
+}

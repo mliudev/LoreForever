@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Spraggle Frock asks you to thin the pterrordax near Marshal's Refuge. He needs you to deal with both ordinary and frenzied pterrordax.",
+ "summary": "A wanted notice at Marshal's Refuge calls for a fighter to thin the pterrordax in Un'Goro Crater. Afterward, you are to report to Spraggle Frock.",
  "sections": [
   {
    "title": "Spraggle's Request",
-   "body": "At Marshal's Refuge, Spraggle Frock is waiting for you to return. He asks you to kill ten pterrordax and fifteen frenzied pterrordax, then speak with him again.",
+   "body": "Growing numbers of pterrordax threaten travelers across Un'Goro Crater, and a posted notice calls for ten pterrordax and fifteen frenzied pterrordax to be slain. Once the hunt is done, Spraggle Frock waits at Marshal's Refuge to hear from you.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "what do i kill",
     "pterrordax task"
    ],
-   "answer": "Spraggle Frock asks you to kill ten pterrordax and fifteen frenzied pterrordax, then speak with him at Marshal's Refuge."
+   "answer": "A posted notice asks for ten pterrordax and fifteen frenzied pterrordax to be killed, and Spraggle Frock waits at Marshal's Refuge to speak with you afterward."
   },
   {
    "q": "Where do I report back?",
@@ -45,7 +45,7 @@
     "how many frenzied",
     "kill count"
    ],
-   "answer": "Spraggle asks you to kill ten pterrordax and fifteen frenzied pterrordax."
+   "answer": "The notice calls for ten pterrordax and fifteen frenzied pterrordax."
   }
  ],
  "angles": [],

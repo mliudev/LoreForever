@@ -2826,11 +2826,11 @@ P.transport["subzone:timbermaw-hold"] = {
   },
 }
 P.transport["subzone:timbermaw-post"] = {
-  hash = "0d9c97",
-  fullHash = "0d9c97",
-  text = "Timbermaw Post. Winterfall furbolgs hold Timbermaw Post in central Winterspring. The camp lies southeast across the road from Frostfire Hot Springs and west of Lake Kel'Theril. Winterfall furbolgs crowd Timbermaw Post in central Winterspring. You find the camp southeast across the road from Frostfire Hot Springs and west of frozen Lake Kel'Theril. Though it bears the Timbermaw name, the hostile Winterfall tribe controls the outpost. Demonic corruption has driven them mad and violent, and they press toward the central road.",
+  hash = "820f5f",
+  fullHash = "820f5f",
+  text = "Timbermaw Post. Winterfall furbolgs hold Timbermaw Post in central Winterspring. The camp lies southeast across the road from Frostfire Hot Springs and west of Lake Kel'Theril. Timbermaw Post is a camp where Winterfall furbolgs attack any intruder on sight. Crossing the road southeast from Frostfire Hot Springs brings you straight to it, with frozen Lake Kel'Theril lying just to the east. Though it bears the Timbermaw name, the hostile Winterfall tribe controls the outpost. Demonic corruption has driven them mad and violent, and they press toward the central road.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_timbermaw-post-d7fad8ea6dac08c81c16/1-0000.mp3", duration = 29.3093878, start = 0},
+    {file = "Audio/Transport/full_subzone_timbermaw-post-2fac903e813ee8194e25/1-0000.mp3", duration = 36.6759184, start = 0},
   },
 }
 P.transport["subzone:tkashi-ruins"] = {

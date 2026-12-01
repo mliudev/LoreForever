@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Sergeant Durgen Stormpike asks you to capture a mine beyond Stormpike control in the Alterac Mountains. The mine\u2019s capture matters to the Stormpike.",
+ "summary": "Sergeant Durgen Stormpike asks you to capture a mine in Alterac Valley outside Stormpike control. Return to him in the Alterac Mountains once it falls.",
  "sections": [
   {
    "title": "A Mine for Stormpike",
-   "body": "Sergeant Durgen Stormpike in the Alterac Mountains seeks your help with a mine the Stormpike do not control. You are asked to capture it, then return to the sergeant.",
+   "body": "Both the Stormpike and the Frostwolf vie for the mines of Alterac Valley, and one currently lies outside Stormpike hands. Sergeant Durgen Stormpike waits in the Alterac Mountains for you to seize it and report back.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "capture a mine",
     "stormpike mine task"
    ],
-   "answer": "Sergeant Durgen Stormpike asks you to capture a mine outside Stormpike control and return to him in the Alterac Mountains."
+   "answer": "Sergeant Durgen Stormpike wants you to capture a mine in Alterac Valley outside Stormpike control, then report back to him in the Alterac Mountains."
   },
   {
    "q": "Where is Sergeant Durgen Stormpike?",

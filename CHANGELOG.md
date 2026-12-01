@@ -7,6 +7,18 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.24.0 (2026-12-01)
+
+- Corrected lore in 18 entries.
+
+- **NPC dialogue narration controls:** gossip windows now include narration playback controls and voice-pack support.
+
+- **Bank, mailbox, and talent snapshots:** captures your personal bank, mailbox, and talent build cleanly for live answers.
+
+- **Cleaner login zone detection:** fixes early zone detection while fading into the world.
+
+- **New lore and updated translations:** 75 new lore entries, plus translation updates across the supported languages.
+
 ## 1.23.0 (2026-11-29)
 
 - Corrected lore in 18 entries.

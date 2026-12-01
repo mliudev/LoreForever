@@ -841,6 +841,20 @@ function Capture.PlaceBook()
   place(b, ns.Hooks.AtBookRow, pill)
 end
 
+local function gossipCorner(b)
+  if ns.GossipVoice and ns.GossipVoice.AtCorner then
+    ns.GossipVoice.AtCorner(b)
+  else
+    b:SetPoint("TOPRIGHT", GossipFrame, "TOPRIGHT", -30, -32)
+  end
+end
+
+function Capture.PlaceGossip()
+  local b = buttons.gossip
+  if not b then return end
+  place(b, gossipCorner, ns.GossipVoice and ns.GossipVoice.pill)
+end
+
 -- The buttons' places follow the Lore and play buttons (Hooks.lua).
 local hooked
 function Capture.Hook()
@@ -868,7 +882,7 @@ local function make(key)
     Capture.PlaceQuest()
   elseif key == "gossip" and _G.GossipFrame then
     buttons.gossip = button(GossipFrame, "LoreForeverContributeGossip")
-    buttons.gossip:SetPoint("TOPRIGHT", GossipFrame, "TOPRIGHT", -30, -32)
+    Capture.PlaceGossip()
   elseif key == "book" and _G.ItemTextFrame then
     buttons.book = button(ItemTextFrame, "LoreForeverContributeBook")
     Capture.PlaceBook()
@@ -900,6 +914,7 @@ end
 
 function Capture.UpdateGossip()
   show("gossip", Capture.GossipLine())
+  Capture.PlaceGossip()
 end
 
 function Capture.UpdateBook()
@@ -924,7 +939,7 @@ function Capture.TestButton(key, line)
   local b = make(key)
   if not b then return nil end
   show(key, line, true)
-  if key == "quest" then Capture.PlaceQuest() elseif key == "book" then Capture.PlaceBook() end
+  if key == "quest" then Capture.PlaceQuest() elseif key == "book" then Capture.PlaceBook() elseif key == "gossip" then Capture.PlaceGossip() end
   return b
 end
 

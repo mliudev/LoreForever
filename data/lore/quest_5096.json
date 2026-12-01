@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "High Executor Derrington sends you against a Scarlet Crusade camp between Felstone Field and Dalson\u2019s Tears. He wants its command tent destroyed and a Scourge banner raised there.",
+ "summary": "High Executor Derrington sends you against a Scarlet Crusade camp between Felstone Field and Dalson’s Tears. He wants its command tent destroyed and a Scourge banner raised there.",
  "sections": [
   {
    "title": "At the Camp",
-   "body": "High Executor Derrington waits at the Bulwark in the Western Plaguelands. Between Felstone Field and Dalson\u2019s Tears, the Scarlet Crusade has a base camp. You are sent to destroy its command tent and place a Scourge banner at the camp. Then you are to return to Derrington.",
+   "body": "High Executor Derrington waits at the Bulwark in the Western Plaguelands. Between Felstone Field and Dalson’s Tears, the Scarlet Crusade has a base camp. You are sent to destroy its command tent and place a Scourge banner at the camp. Then you are to return to Derrington.",
    "spoiler": 0
   }
  ],
@@ -36,7 +36,7 @@
     "scarlet camp location",
     "camp between fields"
    ],
-   "answer": "The Scarlet Crusade\u2019s base camp lies between Felstone Field and Dalson\u2019s Tears."
+   "answer": "The Scarlet Crusade’s base camp lies between Felstone Field and Dalson’s Tears."
   },
   {
    "q": "What does Derrington want done?",
@@ -45,7 +45,7 @@
     "scarlet diversions task",
     "what's the job"
    ],
-   "answer": "Derrington wants you to destroy the camp\u2019s command tent and place a Scourge banner there."
+   "answer": "Derrington wants you to destroy the camp’s command tent and place a Scourge banner there."
   },
   {
    "q": "Where do I return?",
@@ -69,7 +69,6 @@
   "scourge banner"
  ],
  "related": [
-  "quest:381",
   "zone:westernplaguelands",
   "subzone:bulwark",
   "subzone:dalson-s-tears",

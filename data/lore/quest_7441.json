@@ -1,0 +1,89 @@
+{
+ "key": "quest:7441",
+ "type": "quest",
+ "name": "Pusillin and the Elder Azj'Tordin",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7441
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elder Azj'Tordin waits at the Lariss Pavilion in Feralas, desperate to recover his stolen Book of Incantations. A mischievous imp named Pusillin carried the tome into the ancient ruins of Dire Maul.",
+ "sections": [
+  {
+   "title": "A Thief in the Ruins",
+   "body": "The crumbling halls of Dire Maul shelter many squatters, but an elusive imp named Pusillin holds Azj'Tordin's lost spellbook. Tracking down the creature means cornering him inside the ruins and demanding the volume back by whatever force is required. Once the tome is wrested from the thief, Elder Azj'Tordin awaits its safe return beneath the stone canopy of the Lariss Pavilion.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Elder Azj'Tordin?",
+   "aliases": [
+    "elder azjtordin",
+    "who is azjtordin",
+    "azjtordin feralas"
+   ],
+   "answer": "Elder Azj'Tordin is an elder who makes his camp at the Lariss Pavilion in Feralas."
+  },
+  {
+   "q": "Who is Pusillin?",
+   "aliases": [
+    "who is pusillin",
+    "pusillin imp",
+    "pusillin dire maul"
+   ],
+   "answer": "Pusillin is an imp who fled into the ruins of Dire Maul with Elder Azj'Tordin's Book of Incantations."
+  },
+  {
+   "q": "What item was taken?",
+   "aliases": [
+    "what did pusillin steal",
+    "book of incantations",
+    "what does azjtordin need"
+   ],
+   "answer": "Pusillin took Azj'Tordin's Book of Incantations, a spellbook that Elder Azj'Tordin wants brought back to him."
+  },
+  {
+   "q": "Where is the Lariss Pavilion?",
+   "aliases": [
+    "lariss pavilion location",
+    "where is azjtordin",
+    "find lariss pavilion"
+   ],
+   "answer": "The Lariss Pavilion stands in the wilderness of Feralas, where Elder Azj'Tordin rests and waits for news of his tome."
+  },
+  {
+   "q": "Where did Pusillin go?",
+   "aliases": [
+    "where is pusillin",
+    "pusillin location",
+    "find pusillin"
+   ],
+   "answer": "Pusillin ran into the broken halls of Dire Maul, hiding among the ancient elven stone."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azj'tordin",
+  "book of incantations",
+  "dire maul",
+  "elder azj'tordin",
+  "feralas",
+  "imp",
+  "lariss pavilion",
+  "pusillin"
+ ],
+ "related": [
+  "subzone:dire-maul",
+  "subzone:lariss-pavilion",
+  "zone:feralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Pusillin and the Elder Azj'Tordin"
+ ]
+}

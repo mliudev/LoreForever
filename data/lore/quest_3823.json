@@ -1,0 +1,61 @@
+{
+ "key": "quest:3823",
+ "type": "quest",
+ "name": "Extinguish the Firegut",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3823
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Oralius seeks someone to cut down the ranks of the Firegut ogres. He asks for their brutes, ogre-mages, and common kin to be slain before you report back to him.",
+ "sections": [
+  {
+   "title": "Thinning the Firegut",
+   "body": "Oralius wants the Firegut ogres dealt with directly. Their clan fields brutes alongside spellcasting ogre-mages, and Oralius expects their numbers cut down before you return to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives this request?",
+   "aliases": [
+    "who is oralius",
+    "who gives extinguish the firegut"
+   ],
+   "answer": "Oralius is the contact who asks for the Firegut ogres to be culled and waits for word once they are dealt with."
+  },
+  {
+   "q": "Which enemies are targeted?",
+   "aliases": [
+    "who are the firegut",
+    "firegut ogres target"
+   ],
+   "answer": "The targets are members of the Firegut ogre clan, including their common ogres, brutes, and ogre-mages."
+  },
+  {
+   "q": "Who do you report to when finished?",
+   "aliases": [
+    "where to report extinguish the firegut",
+    "who to speak to after finishing"
+   ],
+   "answer": "You return to Oralius after thinning the ranks of the Firegut clan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brutes",
+  "firegut",
+  "ogre",
+  "ogre-mages",
+  "oralius"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Extinguish the Firegut"
+ ]
+}

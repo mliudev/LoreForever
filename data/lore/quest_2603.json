@@ -1,0 +1,77 @@
+{
+ "key": "quest:2603",
+ "type": "quest",
+ "name": "Vulture's Vigor",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2603
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Lynnore studies how the scavengers of the Blasted Lands survive feasting upon corrupted carrion. She asks you to gather vulture gizzards and snickerfang jowls to brew a potent concoction from their hardy vitals.",
+ "sections": [
+  {
+   "title": "Carrion and Pestilence",
+   "body": "High above the scorched red wastes of the Blasted Lands, black slayers and bonepickers circle over fallen explorers and feast upon diseased carcasses. Bloodmage Lynnore watches them with fascination, wondering how their flesh withstands the pestilence that corrupts the soil. She seeks their gizzards alongside the jowls of snickerfangs to brew a concoction drawn from that resilience.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Bloodmage Lynnore?",
+   "aliases": [
+    "who is lynnore",
+    "lynnore blasted lands",
+    "who wants the gizzards"
+   ],
+   "answer": "Bloodmage Lynnore is a researcher dwelling in the Blasted Lands who studies the creatures thriving amid the red wastes and prepares strange draughts from their remains."
+  },
+  {
+   "q": "Why does Bloodmage Lynnore need vulture gizzards?",
+   "aliases": [
+    "why vulture gizzards",
+    "vulture vigor purpose",
+    "what is the concoction"
+   ],
+   "answer": "She seeks to understand how the local vultures consume diseased carrion without succumbing to the rot of the Blasted Lands. She intends to brew their gizzards into a potent concoction."
+  },
+  {
+   "q": "Why are snickerfang jowls needed?",
+   "aliases": [
+    "why snickerfang jowls",
+    "snickerfang jowl base"
+   ],
+   "answer": "Bloodmage Lynnore uses the snickerfang jowls as the base for her prepared mixture."
+  },
+  {
+   "q": "What vultures dwell in the Blasted Lands?",
+   "aliases": [
+    "what vultures blasted lands",
+    "which vultures drop gizzards"
+   ],
+   "answer": "The black slayers and bonepickers that circle overhead and feed upon fallen explorers throughout the wastes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black slayers",
+  "blasted lands",
+  "bloodmage lynnore",
+  "bonepickers",
+  "snickerfang jowls",
+  "vulture gizzard",
+  "vulture's vigor"
+ ],
+ "related": [
+  "npc:bloodmage-lynnore",
+  "zone:blastedlands",
+  "quest:2581"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Vulture's Vigor"
+ ]
+}

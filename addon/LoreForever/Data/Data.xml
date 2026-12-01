@@ -2,6 +2,7 @@
   <!-- Written by pipeline/lore/compile_lua.py, do not edit by hand: the lore data files in load order. LoreForever.xml includes this file. -->
   <Script file="Index.lua"/>
   <Script file="QuestVoice.lua"/>
+  <Script file="GossipVoice.lua"/>
   <Script file="Z_alterac.lua"/>
   <Script file="Z_alteracvalley.lua"/>
   <Script file="Z_arathi.lua"/>

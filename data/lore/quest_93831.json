@@ -1,0 +1,92 @@
+{
+ "key": "quest:93831",
+ "type": "quest",
+ "name": "Sweetpaw Jam",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93831
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Osi Mistpaw wants to brew a fresh batch of Sweetpaw Jam on the slopes of Mount Hyjal. The best bear berries grow in the shaded woods, where jagged stone and hostile creatures keep the furbolg from gathering them.",
+ "sections": [
+  {
+   "title": "A Taste of the Wild",
+   "body": "Osi Mistpaw longs to make Sweetpaw Jam, a beloved treat sweet as honey after frost. The ripest bear berries grow near the shade of trees across Mount Hyjal, but sharp rocks and hostile winged creatures make reaching the bushes dangerous. If you brave the slopes and bring back thirty round red berries, Osi promises to share a taste of the batch.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the bear berries?",
+   "aliases": [
+    "who gives sweetpaw jam",
+    "sweetpaw jam quest giver",
+    "osi mistpaw"
+   ],
+   "answer": "Osi Mistpaw seeks someone willing to gather ripe berries on Mount Hyjal to brew a batch of jam."
+  },
+  {
+   "q": "What is Sweetpaw Jam?",
+   "aliases": [
+    "what is sweetpaw jam",
+    "sweetpaw jam treat",
+    "osi mistpaw jam"
+   ],
+   "answer": "Sweetpaw Jam is a special sweet treat made by Osi Mistpaw from ripe bear berries gathered in the mountains."
+  },
+  {
+   "q": "Where do bear berries grow?",
+   "aliases": [
+    "where to find bear berries",
+    "bear berry location",
+    "bear berries hyjal"
+   ],
+   "answer": "Bear berries grow on the slopes of Mount Hyjal, found close to the shade of trees."
+  },
+  {
+   "q": "Why hasn't Osi Mistpaw gathered the berries?",
+   "aliases": [
+    "why does osi need help",
+    "why cant osi get berries",
+    "bear berries danger"
+   ],
+   "answer": "Sharp rocks and aggressive winged creatures make reaching the bushes too perilous for Osi to harvest them alone."
+  },
+  {
+   "q": "What do bear berries look like?",
+   "aliases": [
+    "bear berry appearance",
+    "what do bear berries look like",
+    "describe bear berries"
+   ],
+   "answer": "Bear berries are round, red fruits that taste sweet like honey after frost."
+  },
+  {
+   "q": "How many bear berries are needed?",
+   "aliases": [
+    "how many bear berries",
+    "bear berries count",
+    "sweetpaw jam berry amount"
+   ],
+   "answer": "Osi Mistpaw needs thirty bear berries gathered from Mount Hyjal to prepare the recipe."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bear berries",
+  "berries",
+  "hyjal",
+  "mount hyjal",
+  "osi mistpaw",
+  "sweetpaw jam"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Sweetpaw Jam"
+ ]
+}

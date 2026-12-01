@@ -1,0 +1,69 @@
+{
+ "key": "quest:4301",
+ "type": "quest",
+ "name": "The Mighty U'cha",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4301
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Torwa Pathfinder seeks a hunter willing to prove their might at the entrance to Un'Goro Crater. You are sent into the steaming wilds to overcome U'cha, a formidable ape of legendary strength, and return with its pelt.",
+ "sections": [
+  {
+   "title": "A Test in the Crater",
+   "body": "Torwa Pathfinder waits near the entrance of Un'Goro Crater, watching for hunters who can survive the untamed basin. Deep in the wild dwells U'cha, an ape celebrated for sheer power. Torwa asks you to venture into the crater, face the beast, and return with U'cha's pelt.",
+   "spoiler": 0
+  },
+  {
+   "title": "Respect of the Pathfinder",
+   "body": "Torwa Pathfinder regards U'cha as one of the greatest apes he has ever seen. Presenting the beast's pelt proves your strength and courage against the fiercest life in the basin, earning the pathfinder's genuine respect.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for U'cha's pelt?",
+   "aliases": [
+    "who wants the pelt",
+    "torwa pathfinder location"
+   ],
+   "answer": "Torwa Pathfinder waits at the entrance to Un'Goro Crater and sends hunters into the wilds to bring back the pelt of U'cha."
+  },
+  {
+   "q": "What is U'cha?",
+   "aliases": [
+    "who is ucha",
+    "what is ucha"
+   ],
+   "answer": "U'cha is one of the greatest and strongest apes ever seen in the basin of Un'Goro Crater."
+  },
+  {
+   "q": "Where does Torwa Pathfinder stay?",
+   "aliases": [
+    "where is torwa",
+    "torwa location"
+   ],
+   "answer": "Torwa Pathfinder watches the wilds from his camp near the entrance to Un'Goro Crater."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ape",
+  "pelt",
+  "torwa pathfinder",
+  "ucha",
+  "ungoro crater"
+ ],
+ "related": [
+  "npc:torwa-pathfinder",
+  "zone:ungoro"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Mighty U'cha"
+ ]
+}

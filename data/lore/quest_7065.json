@@ -1,0 +1,66 @@
+{
+ "key": "quest:7065",
+ "type": "quest",
+ "name": "Corruption of Earth and Seed",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7065
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Keeper Marandis calls for the death of Princess Theradras from his refuge at Nijel's Point. He asks you to venture into the depths of Desolace and put an end to her reign.",
+ "sections": [
+  {
+   "title": "A Plea from Nijel's Point",
+   "body": "High above the gray wastes of Desolace, Keeper Marandis holds Nijel's Point. He seeks the death of Princess Theradras, sending travelers deep into the barren land to strike her down. He awaits word of her demise upon the heights.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Princess Theradras dead?",
+   "aliases": [
+    "who gives this",
+    "who is keeper marandis",
+    "who asks for theradras dead"
+   ],
+   "answer": "Keeper Marandis calls for her death from Nijel's Point in Desolace."
+  },
+  {
+   "q": "Where is Keeper Marandis?",
+   "aliases": [
+    "keeper marandis location",
+    "where is nijel's point",
+    "marandis location"
+   ],
+   "answer": "Keeper Marandis stays at Nijel's Point, an outpost overlooking Desolace."
+  },
+  {
+   "q": "What must be done to Princess Theradras?",
+   "aliases": [
+    "what do i do with theradras",
+    "corruption of earth and seed objective"
+   ],
+   "answer": "Keeper Marandis demands that Princess Theradras be slain before you report back to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corruption of earth and seed",
+  "desolace",
+  "keeper marandis",
+  "nijel's point",
+  "princess theradras"
+ ],
+ "related": [
+  "subzone:nijel-s-point",
+  "zone:desolace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corruption of Earth and Seed"
+ ]
+}

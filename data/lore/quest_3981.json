@@ -1,0 +1,62 @@
+{
+ "key": "quest:3981",
+ "type": "quest",
+ "name": "Commander Gor'shak",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3981
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An orc officer languishes behind bars within the fiery halls of Blackrock Depths. Guided only by a rough sketch of Commander Gor'shak, you must scour the subterranean prison before his captors silence him.",
+ "sections": [
+  {
+   "title": "Behind the Iron Bars",
+   "body": "A crude portrait of Commander Gor'shak shows iron bars sketched over his face. Deep inside the fiery tunnels of Blackrock Depths, dark iron cells hold captives far from the sun. The commander awaits rescue, holding secret reports that cannot fall into enemy hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Commander Gor'shak held?",
+   "aliases": [
+    "where is commander gorshak",
+    "gorshak location",
+    "how to find gorshak"
+   ],
+   "answer": "Search the prison cells deep within Blackrock Depths. A sketch of the captured commander shows iron bars drawn across his face."
+  },
+  {
+   "q": "Who is Commander Gor'shak?",
+   "aliases": [
+    "who is gorshak",
+    "gorshak backstory"
+   ],
+   "answer": "Commander Gor'shak is an orc officer held prisoner in Blackrock Depths. He holds sensitive intelligence meant only for trusted ears."
+  },
+  {
+   "q": "What clues point to his location?",
+   "aliases": [
+    "gorshak drawing",
+    "orc sketch with bars"
+   ],
+   "answer": "The crude portrait shows the orc commander behind iron bars. It hints that his captors keep him locked away in a cellblock rather than loose in the mountain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock depths",
+  "commander gor'shak",
+  "dark iron prison",
+  "gor'shak",
+  "orc prisoner"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Commander Gor'shak"
+ ]
+}

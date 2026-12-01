@@ -1,0 +1,88 @@
+{
+ "key": "quest:95379",
+ "type": "quest",
+ "name": "A Revenge So Sweet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95379
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Felflick seeks vengeance against Brashann Grimdark, the Master of Vessels who subjugated him at the summit. By draining Grimdark's power with a pristine crystal and claiming his soulstone, you can break the dark experiments that sustain the entire operation.",
+ "sections": [
+  {
+   "title": "The Master of Vessels",
+   "body": "Armed with a pristine crystal, you can bleed Brashann Grimdark of his power before cutting him down. Grimdark anchors stolen spirits into fel-ash crystals to fuel the camp, drawing the notice of the Blackthorne. Claiming the master's soulstone will strip away his hold and settle an old score for his captive.",
+   "spoiler": 0
+  },
+  {
+   "title": "An Incomplete End",
+   "body": "Brashann Grimdark leaves no soulstone behind upon his defeat. Without the stone in hand, the master cheats death to resurrect elsewhere, though the loss of his ward leaves him severely weakened and vulnerable to Felflick's future hunt.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Felflick?",
+   "aliases": [
+    "who is felflick",
+    "felflick lore",
+    "felflick"
+   ],
+   "answer": "Felflick is a captive held by dark forces after Brashann Grimdark subjugated him during a summit."
+  },
+  {
+   "q": "Who is Brashann Grimdark?",
+   "aliases": [
+    "who is grimdark",
+    "brashann grimdark",
+    "master of vessels"
+   ],
+   "answer": "Brashann Grimdark is the Master of Vessels whose experiments with fel-ash crystals anchor souls to empower the local enterprise."
+  },
+  {
+   "q": "What is the pristine crystal used for?",
+   "aliases": [
+    "pristine crystal",
+    "why drain grimdark",
+    "drain brashann power"
+   ],
+   "answer": "The pristine crystal siphons away Brashann Grimdark's strength so that he can be defeated in battle."
+  },
+  {
+   "q": "What do the fel-ash crystals do?",
+   "aliases": [
+    "fel ash crystals",
+    "fel-ash crystals purpose",
+    "fel ash"
+   ],
+   "answer": "Fel-ash crystals serve as vessels that Brashann Grimdark obsessively experiments upon to anchor souls."
+  },
+  {
+   "q": "Who are the Blackthorne?",
+   "aliases": [
+    "blackthorne",
+    "blackthorne creeps",
+    "who are the blackthorne"
+   ],
+   "answer": "The Blackthorne are an interested party watching Brashann Grimdark's experiments with fel-ash crystals and soul anchoring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackthorne",
+  "brashann grimdark",
+  "fel-ash crystals",
+  "felflick",
+  "master of vessels",
+  "soulstone"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Revenge So Sweet"
+ ]
+}

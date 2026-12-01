@@ -1,0 +1,79 @@
+{
+ "key": "quest:5961",
+ "type": "quest",
+ "name": "The Champion of the Banshee Queen",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5961
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller awaits word deep within the plagued north. Word has reached you to seek out this chosen champion of Lady Sylvanas where he dwells amidst the blighted ruins of his old estate. Reaching him means braving the heart of the Eastern Plaguelands.",
+ "sections": [
+  {
+   "title": "A Summons to Marris Stead",
+   "body": "The road leads north into the blasted fields of the Eastern Plaguelands, where the air hangs foul with rot. Word points toward the Marris Stead, the remote farmhouse where Nathanos Blightcaller has established his lonely post. Lady Sylvanas's champion does not welcome curious travelers lightly, yet his counsel and orders now await you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nathanos Blightcaller?",
+   "aliases": [
+    "who is nathanos",
+    "nathanos lore",
+    "champion of the banshee queen"
+   ],
+   "answer": "Nathanos Blightcaller is the trusted champion of Lady Sylvanas Windrunner, serving the Forsaken from his outpost in the northern plague-stricken lands."
+  },
+  {
+   "q": "Where is Marris Stead located?",
+   "aliases": [
+    "marris stead location",
+    "where is marris stead",
+    "find marris stead"
+   ],
+   "answer": "Marris Stead lies in the Eastern Plaguelands, an isolated homestead where Nathanos Blightcaller has made his home."
+  },
+  {
+   "q": "Why seek out Nathanos Blightcaller?",
+   "aliases": [
+    "why go to nathanos",
+    "nathanos blightcaller purpose",
+    "banshee queen champion"
+   ],
+   "answer": "You are directed to speak with him directly to receive the champion's commands and aid the Banshee Queen's efforts in the blighted territories."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Undead",
+   "text": "As one of the Forsaken, answering the summons of the Banshee Queen's champion carries the full weight of Lady Sylvanas's command."
+  },
+  {
+   "target": "faction:Horde",
+   "text": "The Horde's foothold in the ravaged northern kingdoms relies on solitary champions like Nathanos Blightcaller holding ground against surrounding horrors."
+  }
+ ],
+ "keywords": [
+  "banshee queen",
+  "blightcaller",
+  "champion",
+  "eastern plaguelands",
+  "marris stead",
+  "nathanos",
+  "sylvanas"
+ ],
+ "related": [
+  "npc:nathanos-blightcaller",
+  "subzone:marris-stead",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Champion of the Banshee Queen"
+ ]
+}

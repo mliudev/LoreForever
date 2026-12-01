@@ -1,0 +1,408 @@
+-- GossipFrame voice playback UI and auto-play yielding (LOR-1739).
+-- Resolves NPC gossip pages against ns.DB.gossipClip and installed voice packs (QuestGivers* + active narrators),
+-- attaches a 20px stone Play/Stop pill to GossipFrame at login (zero GamepadUI taint), shifts
+-- LoreForeverContributeGossip left of the pill, yields to Spoken Quests / other voice add-ons when active,
+-- respects the 2.5s NPC greeting, and stops only gossip: clips on page switches, quest transitions, and close.
+
+local _, ns = ...
+local GV = {}
+ns.GossipVoice = GV
+local L = ns.L
+
+local ROW_H = 20
+local ROW_GAP = 4
+local END_X = -30
+local TOP_Y = -32
+local PREFIX = "gossip:"
+
+local function usable(v)
+  if ns.Context and ns.Context.Usable then return ns.Context.Usable(v) end
+  if v == nil then return false end
+  local isSecret = _G.issecretvalue
+  if isSecret then
+    local ok, s = pcall(isSecret, v)
+    if not ok or s then return false end
+  end
+  return true
+end
+
+local function call(fn, ...)
+  if type(fn) ~= "function" then return nil end
+  local ok, a, b, c, d = pcall(fn, ...)
+  if ok then return a, b, c, d end
+  return nil
+end
+
+local function isGossipClip(id)
+  return usable(id) and type(id) == "string" and id:sub(1, #PREFIX) == PREFIX
+end
+GV.IsGossipClip = isGossipClip
+
+local function settings()
+  return (LoreForeverDB and LoreForeverDB.settings) or {}
+end
+
+local function closeOpenPages()
+  local open = ns.Voice and ns.Voice.openPages
+  if not open then return end
+  for id in pairs(open) do
+    if isGossipClip(id) then open[id] = nil end
+  end
+end
+
+local function rectIn(f, scale)
+  if not (f and f.GetRect and f.GetEffectiveScale) then return nil end
+  local l, b, w, h = call(f.GetRect, f)
+  local s = call(f.GetEffectiveScale, f)
+  if not (usable(l) and usable(b) and usable(w) and usable(h) and usable(s)) then
+    return nil
+  end
+  if type(l) ~= "number" or type(b) ~= "number" or type(w) ~= "number" or type(h) ~= "number"
+      or type(s) ~= "number" or s <= 0 or w <= 0 or h <= 0 then
+    return nil
+  end
+  s = s / scale
+  return l * s, b * s, (l + w) * s, (b + h) * s
+end
+
+-- Rightmost x <= END_X on GossipFrame's top-right row that stays clear of foreign clickable controls.
+local function clearCornerX(width)
+  local f = _G.GossipFrame
+  if not (f and ns.Hooks and ns.Hooks.Obstacles) then return END_X end
+  local rawScale = call(f.GetEffectiveScale, f)
+  local scale = (usable(rawScale) and type(rawScale) == "number" and rawScale > 0) and rawScale or 1
+  local l, b, r, topEdge = rectIn(f, scale)
+  if not l then return END_X end
+  local mid = topEdge + TOP_Y - ROW_H / 2
+  local top, bottom = mid + ROW_H / 2, mid - ROW_H / 2
+  local spans = {}
+  for _, o in ipairs(ns.Hooks.Obstacles(f)) do
+    local ol, ob, oright, ot = rectIn(o, scale)
+    if ol and oright - ol <= 260 and ot - ob <= 60 and math.min(ot, top) - math.max(ob, bottom) > 2 then
+      spans[#spans + 1] = { ol - r, oright - r }
+    end
+  end
+  local function clear(x)
+    if x > END_X or x - width < 60 - (r - l) then return false end
+    for _, s in ipairs(spans) do
+      if s[1] - ROW_GAP < x and s[2] + ROW_GAP > x - width then return false end
+    end
+    return true
+  end
+  if clear(END_X) then return END_X end
+  local best
+  for _, s in ipairs(spans) do
+    local x = s[1] - ROW_GAP
+    if (not best or x > best) and clear(x) then best = x end
+  end
+  return best or END_X
+end
+
+local function frameWidth(f, fallback)
+  local w = f and call(f.GetWidth, f)
+  if usable(w) then return tonumber(w) or fallback end
+  return fallback
+end
+
+function GV.AtCorner(btn)
+  if not (btn and _G.GossipFrame) then return end
+  btn:SetPoint("TOPRIGHT", GossipFrame, "TOPRIGHT", clearCornerX(frameWidth(btn, 16)), TOP_Y)
+end
+
+function GV.PlacePill()
+  local p, f = GV.pill, _G.GossipFrame
+  if not (p and f) then return end
+  p:ClearAllPoints()
+  p:SetPoint("TOPRIGHT", f, "TOPRIGHT", clearCornerX(frameWidth(p, 22)), TOP_Y)
+end
+
+local function shouldYield()
+  local V = ns.Voice
+  if V.otherVoice and V.otherVoice ~= "Spoken Quests" then return true end
+  if V.SpokenTimingAvailable and V.SpokenTimingAvailable() then
+    return (V.SpokenAnyActive and V.SpokenAnyActive("gossip")) or (V.SpokenSpeaking and V.SpokenSpeaking()) or false
+  end
+  return V.otherVoice ~= nil
+end
+
+local function npcGenderAndRace(atWindow)
+  if not atWindow or settings().voiceMatchGender == false then return nil, nil end
+  local guid = call(_G.UnitGUID, "npc")
+  local isPlayer = usable(guid) and type(guid) == "string" and guid:sub(1, 7) == "Player-"
+  if isPlayer then return nil, nil end
+  local sex = ns.Giver and ns.Giver.Sex and ns.Giver.Sex("npc") or nil
+  local want = (usable(sex) and ((sex == 2 and "male") or (sex == 3 and "female"))) or nil
+  local seen = ns.Voice and ns.Voice.NpcRace and ns.Voice.NpcRace() or nil
+  if not usable(seen) then seen = nil end
+  return want, seen
+end
+
+-- Resolve ordered candidate audio paths for `clipId` across QuestGivers* packs then active narrators.
+function GV.PathsFor(clipId, hash, atWindow)
+  local V = ns.Voice
+  if not (V and isGossipClip(clipId)) then return nil end
+  if ns.lang and ns.lang.edition then return nil end
+  if V.Current and V.Current() == "none" then return nil end
+  if not V.ready and V.Refresh then V.Refresh() end
+  hash = hash or (ns.DB and ns.DB.gossipClip and ns.DB.gossipClip[clipId])
+  if not hash then return nil end
+
+  local paths, served = {}, nil
+  local matchGender = settings().voiceMatchGender ~= false
+  local want, seen = npcGenderAndRace(atWindow)
+
+  if matchGender then
+    for _, base in ipairs(V.GiverPacks or {}) do
+      local pack = V.InLanguage and V.InLanguage(base)
+      local data = pack and V.Ensure and V.Ensure(pack)
+      if data and type(data.clips) == "table" and data.clips[clipId] == hash then
+        local spk = type(data.speaker) == "table" and data.speaker[clipId]
+        local race, gender = tostring(spk or ""):match("^(%a+)%-(%a+)$")
+        local fits = true
+        if spk then
+          if want and gender ~= want then fits = false end
+          if fits and atWindow and seen then
+            local expect = (type(data.model) == "table" and type(data.model[clipId]) == "string" and data.model[clipId])
+              or race
+            if expect and expect ~= seen and V.Voiced and V.Voiced(data, seen) then fits = false end
+          end
+        end
+        if fits then
+          paths[#paths + 1] = V.ClipPath(pack, clipId, data.ext)
+          served = served or pack
+        end
+      end
+    end
+  end
+
+  local s = V.Prefs and V.Prefs() or settings()
+  local matched, other, servedMatch, servedOther = {}, {}, nil, nil
+  for _, key in ipairs(s.voiceOrder or {}) do
+    if not (s.voiceOff and s.voiceOff[key]) then
+      local name = V.PackOfKey and V.PackOfKey(key)
+      local packs = name and V.WithExtensions and V.WithExtensions(name)
+      if not packs then
+        local base = key == "auto" and "LoreForever_Voice_Default" or key
+        packs = V.Extensions and V.Extensions(base)
+      end
+      for _, pack in ipairs(packs or {}) do
+        local data = V.Ensure and V.Ensure(pack)
+        if data and type(data.clips) == "table" and data.clips[clipId] == hash then
+          local path = V.ClipPath(pack, clipId, data.ext)
+          local g = V.Gender and V.Gender(pack)
+          if want and matchGender and g == want then
+            matched[#matched + 1] = path
+            servedMatch = servedMatch or pack
+          else
+            other[#other + 1] = path
+            servedOther = servedOther or pack
+          end
+        end
+      end
+    end
+  end
+  for _, p in ipairs(matched) do paths[#paths + 1] = p end
+  for _, p in ipairs(other) do paths[#paths + 1] = p end
+  served = served or servedMatch or servedOther
+
+  if #paths == 0 then return nil end
+  V.gossipPaths = V.gossipPaths or {}
+  V.gossipServed = V.gossipServed or {}
+  V.gossipPaths[clipId] = paths
+  V.gossipServed[clipId] = served
+  return paths, served
+end
+
+function GV.ResolveClip()
+  local V = ns.Voice
+  if not V or (ns.lang and ns.lang.edition) then return nil end
+  if V.Current and V.Current() == "none" then return nil end
+  local G = _G.C_GossipInfo
+  local rawText = (G and call(G.GetText)) or call(_G.GetGossipText)
+  if not usable(rawText) or type(rawText) ~= "string" or not rawText:find("%S") then return nil end
+  if _G.UnitIsPlayer then
+    local okPlayer, isPlayer = pcall(_G.UnitIsPlayer, "npc")
+    if not okPlayer or (isPlayer ~= nil and (not usable(isPlayer) or isPlayer)) then return nil end
+  end
+  local npcName = call(_G.UnitName, "npc")
+  if not usable(npcName) or type(npcName) ~= "string" or not npcName:find("%S") then return nil end
+
+  local npcLower = ns.Engine and ns.Engine.lower and ns.Engine.lower(npcName)
+  local fps = V.QuestFingerprints and V.QuestFingerprints(rawText)
+  if not (npcLower and fps) then return nil end
+  local gossipDB = ns.DB and ns.DB.gossipClip
+  if type(gossipDB) ~= "table" then return nil end
+
+  for _, fp in ipairs(fps) do
+    local clipId = PREFIX .. npcLower .. "#" .. fp
+    local hash = gossipDB[clipId]
+    if hash and GV.PathsFor(clipId, hash, true) then
+      return { id = clipId, key = clipId, label = npcName, text = rawText }
+    end
+  end
+  return nil
+end
+
+function GV.IsPlayingCurrent(target)
+  local UI = ns.UI
+  if not (UI and UI.speaking and isGossipClip(UI.playingKey)) then return false end
+  if target then return UI.playingKey == target.key end
+  local cur = GV.currentTarget
+  return not cur or UI.playingKey == cur.key
+end
+
+function GV.UpdateButton(target)
+  if target ~= nil then GV.currentTarget = target or nil end
+  local p = GV.pill
+  if not p then return end
+  local t = GV.currentTarget
+  local playing = GV.IsPlayingCurrent(t)
+  local show = playing or (t ~= nil)
+  ns.Theme.SetPill(p, playing, false, false, true)
+  if show then GV.PlacePill() end
+  p:SetShown(show)
+  if ns.Capture and ns.Capture.PlaceGossip then ns.Capture.PlaceGossip() end
+end
+
+local function stopGossipAudio(keepOpenPages)
+  GV.greetToken = nil
+  if not keepOpenPages then closeOpenPages() end
+  local UI, V = ns.UI, ns.Voice
+  if UI and UI.pl and UI.pl.items then
+    for i = #UI.pl.items, math.max(UI.pl.pos or 1, 1), -1 do
+      local it = UI.pl.items[i]
+      if it and (it.how == "gossip" or isGossipClip(it.id)) then
+        local playingHere = i == UI.pl.pos and UI.pl.state == "playing" and UI.speaking
+        local nxt = playingHere and UI.pl.items[i + 1] or nil
+        local wasResume = nxt and nxt.resume
+        UI.LeaveQueue(it, L["window closed"], true)
+        if playingHere and UI.pl.gate and nxt and wasResume and UI.pl.items[UI.pl.pos] == nxt then
+          nxt.resume = true
+        end
+      end
+    end
+  end
+  if UI and UI.speaking and isGossipClip(UI.playingKey) then
+    if UI.pl and UI.pl.state == "waiting" then
+      V.Stop()
+      UI.speaking, UI.playingId, UI.playToken, UI.activeTarget = false, nil, nil, nil
+      UI.OnClipEnded()
+    else
+      UI.StopAll()
+    end
+  end
+  if not keepOpenPages then GV.currentTarget = nil end
+  GV.UpdateButton()
+end
+
+function GV.Stop()
+  GV.closing = nil
+  stopGossipAudio(false)
+end
+
+function GV.OnClosing()
+  GV.closing = true
+  GV.greetToken = nil
+end
+
+function GV.StartAuto(target)
+  local V, UI = ns.Voice, ns.UI
+  if not (target and V and UI and UI.frame) then return end
+  if V.OnDemand() or not V.QuestDialogue() or V.GameTalking() or shouldYield() then return end
+  if V.openPages[target.id] or UI.playingId == target.id or (UI.QueuedLine and UI.QueuedLine(target.id)) then
+    return
+  end
+  if V.AutoPlayingNow and V.AutoPlayingNow() and UI.StopSolo then UI.StopSolo() end
+  V.openPages[target.id] = true
+  UI.Admit({ id = target.id, key = target.key, label = target.label, target = target, how = "gossip" })
+  GV.UpdateButton(target)
+end
+
+function GV.PlayClick()
+  local UI, V = ns.UI, ns.Voice
+  if not (UI and UI.frame) then return end
+  GV.greetToken = nil
+  local target = GV.ResolveClip()
+  if UI.speaking and isGossipClip(UI.playingKey) then
+    if target and UI.playingKey == target.key then
+      UI.ListenTo(target)
+    else
+      stopGossipAudio(true)
+    end
+    GV.UpdateButton(target or false)
+    return
+  end
+  if not target then
+    GV.UpdateButton(false)
+    return
+  end
+  V.openPages[target.id] = true
+  UI.ListenTo(target)
+  GV.UpdateButton(target)
+end
+
+function GV.OnShow()
+  local V, UI = ns.Voice, ns.UI
+  GV.closing = nil
+  if not V then return end
+  V.OnNpcWindow()
+  if V.SyncSpoken then V.SyncSpoken() end
+  V.OnOtherVoice("gossip")
+
+  local target = GV.ResolveClip()
+  -- Switching to a different gossip page stops any playing/queued gossip clip immediately.
+  if UI and UI.speaking and isGossipClip(UI.playingKey) and (not target or UI.playingKey ~= target.key) then
+    stopGossipAudio(true)
+  elseif GV.greetToken and (not target or GV.greetToken.id ~= target.id) then
+    GV.greetToken = nil
+  end
+  GV.UpdateButton(target or false)
+
+  if not (target and UI and UI.frame) then return end
+  if V.OnDemand() or not V.QuestDialogue() or V.GameTalking() or shouldYield() then return end
+  if V.openPages[target.id] or UI.playingId == target.id or (UI.QueuedLine and UI.QueuedLine(target.id)) then
+    return
+  end
+  if GV.greetToken and GV.greetToken.id == target.id then return end
+
+  local wait = V.GreetingLeft and V.GreetingLeft() or 0
+  if wait > 0.05 then
+    local token = { id = target.id }
+    GV.greetToken = token
+    C_Timer.After(wait, function()
+      if GV.greetToken ~= token or V.shuttingDown or GV.closing then return end
+      GV.greetToken = nil
+      if not (_G.GossipFrame and call(_G.GossipFrame.IsShown, _G.GossipFrame)) then return end
+      local current = GV.ResolveClip()
+      if not current or current.id ~= token.id then return end
+      GV.StartAuto(current)
+    end)
+    return
+  end
+  GV.StartAuto(target)
+end
+
+function GV.Init()
+  local f = _G.GossipFrame
+  if not f or GV.pill then return end
+  local p = ns.Theme.Pill(f, ROW_H, true)
+  if ns.Hooks and ns.Hooks.Mine then ns.Hooks.Mine(p) end
+  ns.Theme.SetPill(p, false, false, false, true)
+  p.play:SetScript("OnClick", function() GV.PlayClick() end)
+  p.play.onEnter = function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+    GameTooltip:AddLine(GV.IsPlayingCurrent() and L["Stop narration"] or L["Play narration"])
+    GameTooltip:Show()
+  end
+  p.play.onLeave = function() GameTooltip:Hide() end
+  local wait = 0
+  p:SetScript("OnUpdate", function(_, elapsed)
+    wait = wait + (elapsed or 0)
+    if wait < 0.5 then return end
+    wait = 0
+    GV.UpdateButton()
+  end)
+  GV.pill = p
+  GV.PlacePill()
+  p:Hide()
+end

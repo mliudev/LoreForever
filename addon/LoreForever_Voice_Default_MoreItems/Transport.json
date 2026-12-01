@@ -18749,9 +18749,9 @@
     "item:wildmane-cleansing-totem": {
       "1": [
         {
-          "duration": 38.89632653061225,
-          "file": "Audio/Transport/full_item_wildmane-cleansing-totem-78041ca3190a9db94e8e/1-0000.mp3",
-          "sha256": "7e8a634fd52d029187f684f06d5ac0d055b55b93a2618ef4a81c397499509c59",
+          "duration": 44.74775510204082,
+          "file": "Audio/Transport/full_item_wildmane-cleansing-totem-fa43c0151e6b5cad00a5/1-0000.mp3",
+          "sha256": "fbd0720f149c3ebabba9049205f382add83c75a3fe9b19d5453a171536451348",
           "start": 0
         }
       ],
@@ -18762,15 +18762,15 @@
           "1"
         ]
       },
-      "fullHash": "37856a",
-      "generation": "5019f2eea63b6cd34419",
-      "hash": "37856a",
+      "fullHash": "7947aa",
+      "generation": "8ca6d7125d68a9ceb5bd",
+      "hash": "7947aa",
       "source": {
-        "duration": 38.922449,
+        "duration": 44.773878,
         "file": null,
-        "sha256": "78041ca3190a9db94e8e42e86d581600777b519075213952246de6ce0a0cb5bf"
+        "sha256": "fa43c0151e6b5cad00a5c26e42984c9efaa322e6e811c9289e086756835dce03"
       },
-      "text": "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The Wildmane Water Well still needs cleansing. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nAfter the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn crafts a final totem for the well north of Thunder Bluff. Natural spirits fill it, and it purifies the fetid water so life can nourish the plains again."
+      "text": "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The tauren hold Mulgore's wells sacred, and one of them still runs foul. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nNorth of Thunder Bluff, the Wildmane Water Well awaits the final rite now that Winterhoof and Thunderhorn run clear. Mull Thunderhorn crafts its last totem, and natural spirits fill it to purify the fetid water so life can nourish the plains again."
     },
     "item:wiley-s-note": {
       "1": [
@@ -22214,13 +22214,6 @@
       1147,
       1383
     ],
-    "7e8a634fd52d029187f684f06d5ac0d055b55b93a2618ef4a81c397499509c59": [
-      194,
-      483,
-      773,
-      921,
-      1229
-    ],
     "7e9053c85803b5b927bff823e26e96d621bd730583e50b5a63ab1a6543067ed5": [
       258,
       472,
@@ -22534,9 +22527,6 @@
     "8a3f0bc9d2964aaebc6e78fbaffa8257758d7b73f8336ea40197a162d4c24013": [
       509,
       794
-    ],
-    "8ac1ab170ccf13daf56918aad32b897285e98d5c9bf323674f11c5f00ec941fb": [
-      760
     ],
     "8ad387715261676afaab8e8a25ac7190b185e18ab557d0ce72dd74ce0c1d2cbc": [
       197,
@@ -25230,6 +25220,10 @@
     "f68f727fe2f4d2962711bcb613a06bbf554afb8bf316e80eeaa7ebebddc11760": [
       171
     ],
+    "f6a544ba08a3accca6b8a98ac10e2b2cc3ed5774c45449b0249d687baf065fe1": [
+      397,
+      649
+    ],
     "f6c173157e1538c5d16ffbe2ca63a0f20d65f96e3a84ccaa7467ef3dc0ebadac": [
       285,
       712,
@@ -25361,6 +25355,15 @@
       659,
       830,
       1055
+    ],
+    "fbd0720f149c3ebabba9049205f382add83c75a3fe9b19d5453a171536451348": [
+      193,
+      419,
+      597,
+      778,
+      950,
+      1096,
+      1379
     ],
     "fbff7dc37cc27405ad4126adec5dec2cd2928c283941d4a3374de311400fd3b8": [
       250,
@@ -26575,9 +26578,6 @@
       "300": 1,
       "795": 2
     },
-    "7e8a634fd52d029187f684f06d5ac0d055b55b93a2618ef4a81c397499509c59": {
-      "483": 1
-    },
     "7e9053c85803b5b927bff823e26e96d621bd730583e50b5a63ab1a6543067ed5": {
       "1356": 2,
       "472": 1
@@ -27752,6 +27752,9 @@
     },
     "fba738d9a45031c2e49333b745aa5042f90efe96dd7d2472e6d4fd7bffa5ae81": {
       "659": 1
+    },
+    "fbd0720f149c3ebabba9049205f382add83c75a3fe9b19d5453a171536451348": {
+      "597": 1
     },
     "fbff7dc37cc27405ad4126adec5dec2cd2928c283941d4a3374de311400fd3b8": {
       "554": 1

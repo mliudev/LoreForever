@@ -1,0 +1,79 @@
+{
+ "key": "quest:2501",
+ "type": "quest",
+ "name": "Badlands Reagent Run II",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2501
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ghak Healtouch in Thelsamar offers to part with a prized potion recipe in exchange for a perilous favor. To claim it, you must carry enchanted thaumaturgy vessels into the arid wastes of the Badlands and harvest the blood of scorched guardian dragons.",
+ "sections": [
+  {
+   "title": "Blood of the Guardians",
+   "body": "Inside the lockbox Ghak provides wait three empty thaumaturgy vessels, each imbued with an aura designed to siphon dragon blood. Drawing the blood from a living scorched guardian enrages the creature, turning an already arduous search into a deadly fight across the badlands. Only when all three vessels are filled and carried back to Thelsamar will the alchemist share his formula.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you to collect the dragon blood?",
+   "aliases": [
+    "who gives badlands reagent run ii",
+    "ghak healtouch quest",
+    "who wants the vessels filled"
+   ],
+   "answer": "Ghak Healtouch, an alchemist residing in Thelsamar, asks you to collect the blood using enchanted vessels."
+  },
+  {
+   "q": "Where are the scorched guardian dragons found?",
+   "aliases": [
+    "scorched guardian location",
+    "where to find scorched guardians",
+    "badlands scorched dragon location"
+   ],
+   "answer": "Scorched guardian dragons inhabit the harsh wastes of the Badlands."
+  },
+  {
+   "q": "What happens when you use an empty thaumaturgy vessel?",
+   "aliases": [
+    "how to use thaumaturgy vessel",
+    "using the thaumaturgy vessel",
+    "dragon blood vessel effect"
+   ],
+   "answer": "Using an attuned vessel drains blood from a scorched guardian dragon, which enrages the beast and provokes an immediate attack."
+  },
+  {
+   "q": "What does Ghak Healtouch offer in return for the blood?",
+   "aliases": [
+    "ghak healtouch reward",
+    "potion recipe reward",
+    "what do you get for the vessels"
+   ],
+   "answer": "Ghak Healtouch promises the recipe for the potion he previously gave you once you return with all three filled vessels."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "badlands",
+  "badlands reagent run ii",
+  "dragon blood",
+  "ghak healtouch",
+  "potion recipe",
+  "scorched guardian dragon",
+  "thaumaturgy vessel",
+  "thelsamar"
+ ],
+ "related": [
+  "subzone:thelsamar",
+  "zone:badlands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Badlands Reagent Run II"
+ ]
+}

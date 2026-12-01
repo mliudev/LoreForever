@@ -1,0 +1,98 @@
+{
+ "key": "quest:84155",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84155
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers to exchange an exceptional piece of armor for ordinary Wildheart Bracers. To seal the trade, he requires a supply of venom drawn from the scorpions and spiders of Silithus alongside twenty gold coins.",
+ "sections": [
+  {
+   "title": "Mokvar's Trade",
+   "body": "In Orgrimmar, an orc named Mokvar is searching for an experienced traveler willing to make a trade. He claims to hold a piece of armor unlike ordinary battle gear, and he is willing to part with it in exchange for a set of Wildheart Bracers. Before handing it over, however, he demands twenty gold coins and a sizeable collection of venom samples taken from the scorpions and spiders prowling the wastes of Silithus.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who offers this exchange?",
+   "aliases": [
+    "who gives the quest",
+    "who is mokvar",
+    "where is mokvar"
+   ],
+   "answer": "Mokvar offers the exchange from inside the Horde capital of Orgrimmar."
+  },
+  {
+   "q": "What armor does Mokvar ask for?",
+   "aliases": [
+    "what bracers are needed",
+    "bracers required",
+    "which bracers"
+   ],
+   "answer": "Mokvar asks for an ordinary set of Wildheart Bracers to trade for his own armor piece."
+  },
+  {
+   "q": "Where do the venom samples come from?",
+   "aliases": [
+    "silithus venom location",
+    "where to get venom",
+    "venom sources"
+   ],
+   "answer": "The venom samples come from the spiders and scorpions that inhabit the desert of Silithus."
+  },
+  {
+   "q": "How many venom samples does Mokvar require?",
+   "aliases": [
+    "how much venom",
+    "venom sample count",
+    "number of venom samples"
+   ],
+   "answer": "Mokvar requires fifteen venom samples gathered from Silithus."
+  },
+  {
+   "q": "How much gold does Mokvar require?",
+   "aliases": [
+    "gold required",
+    "how much gold",
+    "cost of trade"
+   ],
+   "answer": "Mokvar requires twenty gold coins to complete the trade."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, the Wildheart Bracers Mokvar seeks belong to the traditional regalia of your order, making his promised trade of keen interest to your path."
+  },
+  {
+   "target": "faction:Horde",
+   "text": "For the Horde, Mokvar conducts his business from the red stone heart of Orgrimmar, dealing directly with champions who walk its streets."
+  }
+ ],
+ "keywords": [
+  "mokvar",
+  "orgrimmar",
+  "scorpions",
+  "silithus",
+  "spiders",
+  "trade",
+  "venom samples",
+  "wildheart bracers"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

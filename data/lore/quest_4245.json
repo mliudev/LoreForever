@@ -1,0 +1,71 @@
+{
+ "key": "quest:4245",
+ "type": "quest",
+ "name": "Chasing A-Me 01",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4245
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Un'Goro Crater, Karna Remtravel needs A-Me 01 escorted safely back to her side. The battered mechanical companion cannot make the trek through the dangerous wilds alone.",
+ "sections": [
+  {
+   "title": "Return to Karna",
+   "body": "Deep in Un'Goro Crater, Karna Remtravel is waiting for the return of A-Me 01. The mechanical companion has taken a beating in the jungle and needs someone to guide her through the wilds before further harm comes to her.",
+   "spoiler": 0
+  },
+  {
+   "title": "Battered but Safe",
+   "body": "Karna Remtravel welcomes A-Me 01 back with relief. Though covered in dents from the jungle journey, Karna is confident the mechanical creation will run smoothly again after a little repair work.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Karna Remtravel?",
+   "aliases": [
+    "who is karna",
+    "karna remtravel",
+    "karna remtravel ungoro"
+   ],
+   "answer": "Karna Remtravel is an explorer stationed in Un'Goro Crater who looks after the mechanical companion A-Me 01."
+  },
+  {
+   "q": "What is A-Me 01?",
+   "aliases": [
+    "what is a-me",
+    "who is ame",
+    "a-me 01"
+   ],
+   "answer": "A-Me 01 is a mechanical companion belonging to Karna Remtravel in Un'Goro Crater."
+  },
+  {
+   "q": "Where does this take place?",
+   "aliases": [
+    "where is a-me 01",
+    "chasing ame location",
+    "a-me location"
+   ],
+   "answer": "The escort takes place across the wilds of Un'Goro Crater."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a-me 01",
+  "escort",
+  "karna remtravel",
+  "mechanical",
+  "un'goro crater"
+ ],
+ "related": [
+  "zone:ungoro"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Chasing A-Me 01"
+ ]
+}

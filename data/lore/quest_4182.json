@@ -1,0 +1,63 @@
+{
+ "key": "quest:4182",
+ "type": "quest",
+ "name": "Dragonkin Menace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4182
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Helendis Riverhorn seeks help driving back a dangerous gathering of black dragonkin. Thinning out broodlings, dragonspawn, wyrmkin, and a mature drake is vital to keeping the surrounding lands safe.",
+ "sections": [
+  {
+   "title": "The Black Flight",
+   "body": "Helendis Riverhorn calls for a decisive cull of the black dragonflight's forces. Broodlings and scaled dragonspawn prowl the land alongside larger wyrmkin, while a full black drake wheels overhead. Bringing down these beasts blunts the threat before their numbers overwhelm the region.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Helendis Riverhorn?",
+   "aliases": [
+    "who is helendis riverhorn",
+    "who gives dragonkin menace"
+   ],
+   "answer": "Helendis Riverhorn directs the strike against the black dragonflight and awaits word once the beasts fall."
+  },
+  {
+   "q": "What creatures are targeted in Dragonkin Menace?",
+   "aliases": [
+    "which dragons need to be killed",
+    "targets dragonkin menace"
+   ],
+   "answer": "The targets include fifteen black broodlings, ten black dragonspawn, four black wyrmkin, and a single black drake."
+  },
+  {
+   "q": "Where do you go once the dragonkin are dealt with?",
+   "aliases": [
+    "where to report after dragonkin menace",
+    "who to return to dragonkin menace"
+   ],
+   "answer": "Report back to Helendis Riverhorn once the broodlings, dragonspawn, wyrmkin, and drake have been slain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black broodling",
+  "black dragonflight",
+  "black dragonspawn",
+  "black drake",
+  "black wyrmkin",
+  "dragonkin menace",
+  "helendis riverhorn"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dragonkin Menace"
+ ]
+}

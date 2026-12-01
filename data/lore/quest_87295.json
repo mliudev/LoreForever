@@ -1,0 +1,87 @@
+{
+ "key": "quest:87295",
+ "type": "quest",
+ "name": "Deflective Surface",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   87295
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bernie Heisten at Nethergarde Keep wants to fashion shields from the tough hides of Redstone basilisks. Their scales deflect weapon blows and harsh desert winds, making them prized armor for those braving the Blasted Lands.",
+ "sections": [
+  {
+   "title": "Scales of the Red Wastes",
+   "body": "At Nethergarde Keep, Bernie Heisten has taken notice of the Redstone basilisks prowling the arid wastes outside the fortress. Their thick hides let them survive the punishing desert, turning aside scouring wind, blistering heat, and sharp blades. Bernie sees fine armor in those tough hides. He needs someone to venture into the red dust, hunt the beasts, and bring back a bundle of pristine scales to fashion into sturdy shields.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for basilisk scales?",
+   "aliases": [
+    "who wants the scales",
+    "who gives deflective surface"
+   ],
+   "answer": "Bernie Heisten at Nethergarde Keep seeks the scales to craft protective shields."
+  },
+  {
+   "q": "What makes Redstone basilisks unusual?",
+   "aliases": [
+    "what are redstone basilisks",
+    "why are basilisks special in blasted lands"
+   ],
+   "answer": "They are hardy beasts wandering the red wastes outside Nethergarde Keep. Their thick scales shield them from the searing heat, scouring sands, and striking weapons."
+  },
+  {
+   "q": "Why does Bernie Heisten want these scales?",
+   "aliases": [
+    "what are basilisk scales for",
+    "why collect scales"
+   ],
+   "answer": "Bernie Heisten uses them as armor material to craft sturdy shields capable of turning aside weapon strikes."
+  },
+  {
+   "q": "Where can Redstone basilisks be found?",
+   "aliases": [
+    "where are the basilisks",
+    "where do redstone basilisks live"
+   ],
+   "answer": "Redstone basilisks roam the arid wastes of the Blasted Lands, out beyond the gates of Nethergarde Keep."
+  },
+  {
+   "q": "What quality of scales does Bernie Heisten require?",
+   "aliases": [
+    "what kind of scales does bernie need",
+    "can i bring damaged scales"
+   ],
+   "answer": "Bernie insists that only intact scales in good condition can be worked into protective shields."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As an armorer, you know the value of sturdy plating. Scales that turn aside weapon blows and harsh desert winds offer fine raw material for crafting reliable shields."
+  }
+ ],
+ "keywords": [
+  "basilisk scales",
+  "bernie heisten",
+  "blasted lands",
+  "deflective surface",
+  "nethergarde keep",
+  "redstone basilisk",
+  "shields"
+ ],
+ "related": [
+  "subzone:nethergarde-keep",
+  "zone:blastedlands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deflective Surface"
+ ]
+}

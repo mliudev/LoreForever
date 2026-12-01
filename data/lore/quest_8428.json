@@ -1,0 +1,70 @@
+{
+ "key": "quest:8428",
+ "type": "quest",
+ "name": "Battle of Warsong Gulch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8428
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Horde Warbringer calls for proof of your valor on the battlefield. By taking three Warsong Gulch Marks of Honor to the Warbringer outside the battlegrounds, you demonstrate your commitment to the Horde's struggle.",
+ "sections": [
+  {
+   "title": "Marks of the Gulch",
+   "body": "Outside the battlegrounds, a Horde Warbringer rallies soldiers to the front lines. Fighting in Warsong Gulch yields marks of honor, and the Warbringer seeks three of them to prove your service to the Horde.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are Warsong Gulch Marks of Honor?",
+   "aliases": [
+    "warsong marks",
+    "what are warsong marks",
+    "marks of honor warsong"
+   ],
+   "answer": "They are tokens earned by fighting in the clashes across Warsong Gulch, proving your deeds on the field."
+  },
+  {
+   "q": "Where can I find a Horde Warbringer?",
+   "aliases": [
+    "where is horde warbringer",
+    "warbringer location"
+   ],
+   "answer": "You can find a Horde Warbringer stationed outside the battlegrounds where the Horde gathers its forces."
+  },
+  {
+   "q": "How many marks do I need to bring?",
+   "aliases": [
+    "how many marks needed",
+    "marks needed battle of warsong gulch"
+   ],
+   "answer": "A Horde Warbringer asks for three marks earned from the fighting in Warsong Gulch."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "The Horde Warbringers call on champions of the Horde to fight for the Warsong clan and hold the gulch against the Alliance."
+  }
+ ],
+ "keywords": [
+  "battle of warsong gulch",
+  "horde warbringer",
+  "marks of honor",
+  "warsong",
+  "warsong gulch"
+ ],
+ "related": [
+  "zone:warsonggulch",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Battle of Warsong Gulch"
+ ]
+}

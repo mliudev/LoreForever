@@ -1,0 +1,78 @@
+{
+ "key": "quest:92592",
+ "type": "quest",
+ "name": "Final Death",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92592
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Survivors trapped upon the mountain find their escape blocked by the tireless dead. A Scourge lich raises fallen remains to renew the assault, keeping the living penned against the heights until the creature is destroyed.",
+ "sections": [
+  {
+   "title": "Trapped on the Heights",
+   "body": "Every attempt to escape the mountain has been turned back by the Scourge. A powerful lich gathers the remains of fallen skeletons and raises them again, throwing fresh waves against the living. To draw the reanimator into the open, a survivor provides a torch to incinerate the central bone pile in the nearby ruins. Claiming the creature's amulet will ensure the monster is ended for good.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why cannot the survivors escape the mountain?",
+   "aliases": [
+    "why stuck on mountain",
+    "who blocks the mountain path",
+    "mountain escape"
+   ],
+   "answer": "The Scourge repeatedly turns back any escape attempt, bolstered by a lich that raises fallen skeletons as fast as they are destroyed."
+  },
+  {
+   "q": "How can the lich be drawn out?",
+   "aliases": [
+    "how to lure lich",
+    "summon the lich",
+    "how to find the lich"
+   ],
+   "answer": "Setting fire to the bone pile among the ruins with the survivor's torch forces the lich to answer."
+  },
+  {
+   "q": "Why must the bone pile be burned?",
+   "aliases": [
+    "purpose of burning bones",
+    "why burn bone pile",
+    "burn bones"
+   ],
+   "answer": "The lich uses that mound of bones to rebuild destroyed skeletons, and destroying the supply provokes its wrath."
+  },
+  {
+   "q": "What ensures the lich is truly destroyed?",
+   "aliases": [
+    "how to kill lich permanently",
+    "reanimator amulet purpose",
+    "why take the amulet"
+   ],
+   "answer": "Recovering the reanimator's amulet allows the survivors to break its power and end the threat permanently."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bone pile",
+  "final death",
+  "lich",
+  "mountain",
+  "reanimator's amulet",
+  "scourge",
+  "skeletons",
+  "survivor's torch"
+ ],
+ "related": [
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Final Death"
+ ]
+}
