@@ -1,0 +1,67 @@
+{
+ "key": "quest:7102",
+ "type": "quest",
+ "name": "Towers and Bunkers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7102
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Durgen Stormpike needs the banner at an opposing tower or bunker torn down. Tearing down their standard breaks the enemy's hold on key fortifications in the mountains.",
+ "sections": [
+  {
+   "title": "Striking the Fortifications",
+   "body": "In the Alterac Mountains, Sergeant Durgen Stormpike is directing assaults against fortified positions. He wants you to strike at an enemy tower or bunker and destroy the banner flying over it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks you to destroy the banner?",
+   "aliases": [
+    "who gives towers and bunkers",
+    "durgen stormpike quest",
+    "quest giver towers and bunkers"
+   ],
+   "answer": "Sergeant Durgen Stormpike asks for the assault from his post in the Alterac Mountains."
+  },
+  {
+   "q": "What needs to be destroyed?",
+   "aliases": [
+    "what do i destroy",
+    "towers and bunkers target",
+    "banner location"
+   ],
+   "answer": "You need to tear down the banner flying at an enemy tower or bunker."
+  },
+  {
+   "q": "Where does Sergeant Durgen Stormpike wait?",
+   "aliases": [
+    "where is sergeant durgen stormpike",
+    "durgen stormpike location",
+    "where to turn in"
+   ],
+   "answer": "Sergeant Durgen Stormpike is stationed in the Alterac Mountains."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac mountains",
+  "banner",
+  "bunker",
+  "sergeant durgen stormpike",
+  "tower",
+  "towers and bunkers"
+ ],
+ "related": [
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Towers and Bunkers"
+ ]
+}

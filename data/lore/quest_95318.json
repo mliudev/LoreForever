@@ -1,0 +1,86 @@
+{
+ "key": "quest:95318",
+ "type": "quest",
+ "name": "Taste of Ash",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95318
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A captive trapped inside a warded cage seeks to break the enemy hold on the area. Before sharing crucial plans, the prisoner demands proof that you can withstand the dark spellcasters guarding the camp.",
+ "sections": [
+  {
+   "title": "A Test of Conviction",
+   "body": "A captive sits trapped within a cage bound by demonic wards, unable to be freed until four powerful mortals are destroyed. Before sharing any crucial details about the operation, the prisoner demands proof that you can hold your own against the dark spellcasters nearby. Cutting down the Ashen Acolytes is the first test of your resolve.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why cannot the cage simply be unlocked?",
+   "aliases": [
+    "why is the prisoner in a cage",
+    "how to open cage",
+    "cage wards"
+   ],
+   "answer": "Demonic wards seal the cage shut, and no key will work until four powerful mortals holding the power are dead."
+  },
+  {
+   "q": "Who are the Ashen Acolytes?",
+   "aliases": [
+    "ashen reign",
+    "who are the warlocks",
+    "ashen cultists"
+   ],
+   "answer": "They are warlocks of the Ashen Reign who maintain the local operation and hold the prisoner captive."
+  },
+  {
+   "q": "Why does the captive demand that you fight the acolytes first?",
+   "aliases": [
+    "taste of ash requirements",
+    "why kill acolytes",
+    "prisoner test"
+   ],
+   "answer": "The captive refuses to share vital information until you prove you can survive against skilled demonic spellcasters."
+  },
+  {
+   "q": "What does the prisoner ask you to do?",
+   "aliases": [
+    "taste of ash steps",
+    "what to do",
+    "how many to kill"
+   ],
+   "answer": "You must eliminate twelve Ashen Acolytes among the nearby spellcasters to demonstrate your fighting skill."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Warlock",
+   "text": "As a warlock, you recognize the demonic wards binding the cage, even as the captive demands proof against your fellow practitioners of dark magic."
+  },
+  {
+   "target": "race:Skyborne",
+   "text": "As a Skyborne, the caged prisoner singles out your kind as capable fighters, yet still demands deeds over reputation before offering trust."
+  }
+ ],
+ "keywords": [
+  "ashen acolytes",
+  "ashen reign",
+  "captive",
+  "demonic wards",
+  "taste of ash",
+  "warded cage",
+  "warlocks"
+ ],
+ "related": [
+  "topic:warlock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Taste of Ash"
+ ]
+}

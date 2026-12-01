@@ -1,0 +1,83 @@
+{
+ "key": "quest:7483",
+ "type": "quest",
+ "name": "Libram of Rapidity",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7483
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Dire Maul, Lorekeeper Lydros offers to bind a minor haste cantrip to your gear using the Libram of Rapidity. Master Dreamseeker mislaid the tome somewhere in the east wing, and Lydros requires rare components before he will weave the enchantment.",
+ "sections": [
+  {
+   "title": "A Parlor Trick in Dire Maul",
+   "body": "Lorekeeper Lydros considers the Libram of Rapidity little more than an amusing parlor trick. The book belonged to Master Dreamseeker, who managed to misplace it within the east wing of Dire Maul. If you recover the tome and supply the necessary reagents, Lydros will bind its quickening magic into an Arcanum of Rapidity for your armor.",
+   "spoiler": 0
+  },
+  {
+   "title": "Reagents of the Highborne",
+   "body": "Weaving the cantrip demands rare and potent components alongside the lost tome. Lydros calls for two vials of the blood of heroes, a pristine black diamond, and two large brilliant shards. Once brought together in the ruined elven city, these treasures fuel the ancient enchantment.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who offers to enchant the Libram of Rapidity?",
+   "aliases": [
+    "who turns in libram of rapidity",
+    "libram of rapidity questgiver",
+    "who is lydros"
+   ],
+   "answer": "Lorekeeper Lydros handles the tome inside Dire Maul. He offers to craft an Arcanum of Rapidity if you bring him the book and the necessary materials."
+  },
+  {
+   "q": "Where was the Libram of Rapidity lost?",
+   "aliases": [
+    "where is libram of rapidity",
+    "libram of rapidity location",
+    "master dreamseeker libram location"
+   ],
+   "answer": "Master Dreamseeker lost the tome somewhere within the east wing of Dire Maul."
+  },
+  {
+   "q": "What reagents does Lorekeeper Lydros require?",
+   "aliases": [
+    "libram of rapidity materials",
+    "rapidity arcanum ingredients",
+    "what do i need for libram of rapidity"
+   ],
+   "answer": "Alongside the Libram of Rapidity, you must provide one pristine black diamond, two large brilliant shards, and two vials of blood of heroes."
+  },
+  {
+   "q": "What power does the Libram of Rapidity grant?",
+   "aliases": [
+    "what does arcanum of rapidity do",
+    "rapidity enchantment effect",
+    "libram of rapidity effect"
+   ],
+   "answer": "The libram holds a minor haste cantrip, which Lorekeeper Lydros binds into an arcanum to quicken your equipment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanum of rapidity",
+  "blood of heroes",
+  "dire maul",
+  "large brilliant shards",
+  "libram of rapidity",
+  "lorekeeper lydros",
+  "master dreamseeker",
+  "pristine black diamond"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Libram of Rapidity"
+ ]
+}

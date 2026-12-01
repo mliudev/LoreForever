@@ -1,0 +1,80 @@
+{
+ "key": "quest:92609",
+ "type": "quest",
+ "name": "Feathers in Flight",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92609
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Zet'gan finds his people unable to depart while repeatedly drawn back to defend their kin. With supplies running dangerously low, he looks to replenish their fletching supplies by gathering feathers from the great birds of Mount Hyjal.",
+ "sections": [
+  {
+   "title": "Fletching for Defense",
+   "body": "Zet'gan and his companions hope to move on, yet constant fighting to protect their kin keeps holding them in place. Their armory has run thin under the steady strain of battle. To craft the arrows needed to hold the line, he needs the long flight feathers of the great owls that soar over the heights of Hyjal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Zet'gan?",
+   "aliases": [
+    "zet'gan",
+    "who gives feathers in flight",
+    "zetgan"
+   ],
+   "answer": "Zet'gan is a troll fighter defending his kin, seeking supplies to keep their archers armed."
+  },
+  {
+   "q": "Why does Zet'gan need owl feathers?",
+   "aliases": [
+    "why owl feathers",
+    "what are feathers for",
+    "purpose of feathers"
+   ],
+   "answer": "He needs long, straight feathers to fletch new arrows for defense."
+  },
+  {
+   "q": "Why are Zet'gan and his people still fighting?",
+   "aliases": [
+    "why haven't they left",
+    "why are they stuck",
+    "zet'gan defense"
+   ],
+   "answer": "Though they have tried to leave several times, attacks on their brothers and sisters continually force them back into the fray."
+  },
+  {
+   "q": "What kind of feathers are required?",
+   "aliases": [
+    "which feathers",
+    "hyjal owl feathers",
+    "what birds"
+   ],
+   "answer": "The archers require long feathers gathered from the large owls of Hyjal."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Hunter",
+   "text": "As a hunter, you understand the vital need for true-flying fletching when a settlement's survival depends on every shot hitting its mark."
+  }
+ ],
+ "keywords": [
+  "arrows",
+  "defense",
+  "feathers",
+  "fletching",
+  "hyjal",
+  "owl",
+  "zet'gan"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Feathers in Flight"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "key": "quest:96616",
+ "type": "quest",
+ "name": "Herbs for the Bruised and Weary",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96616
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Mount Hyjal, an aging orc veteran named Ortak tends to survivors suffering from the corrupting raids of east-lying Scourge remnants. He asks you to gather blue-flowered Hyjal Silphium from the northern valley to soothe the pains of the infected.",
+ "sections": [
+  {
+   "title": "Soothing the Wounded",
+   "body": "Ortak tends to soldiers suffering from the corrupting touch of the undead. Constant raids by Scourge remnants in the east have left many here wounded, and his own old war injuries and failing eyesight keep him from gathering medicine himself. In the valley to the north, wild silphium blossoms with blue petals that can dull the pain of the infection. Without those flowers, the camp has little hope of easing their agony.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ortak?",
+   "aliases": [
+    "who is ortak",
+    "ortak backstory"
+   ],
+   "answer": "Ortak is an aging orc veteran living in Mount Hyjal, left injured and with failing eyesight after the war."
+  },
+  {
+   "q": "What is Hyjal Silphium?",
+   "aliases": [
+    "what is hyjal silphium",
+    "blue flower herb hyjal"
+   ],
+   "answer": "Hyjal Silphium is an herb with blue flowers native to the northern valley of Mount Hyjal, used to ease the pain of plague infection."
+  },
+  {
+   "q": "Why does Ortak need these herbs?",
+   "aliases": [
+    "why need herbs",
+    "why help ortak"
+   ],
+   "answer": "Ortak needs the blue flowers to soothe the suffering of soldiers infected during constant raids by nearby Scourge remnants."
+  },
+  {
+   "q": "Who is raiding the area?",
+   "aliases": [
+    "who attacks hyjal",
+    "where are the scourge"
+   ],
+   "answer": "Scourge remnants lingering to the east launch regular raids against the encampment."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Orc",
+   "text": "As an orc, you meet an elder veteran whose battered limbs and failing sight recall the bitter toll paid at Mount Hyjal."
+  },
+  {
+   "target": "profession:Herbalism",
+   "text": "As an herbalist, you can recognize the blue flowers of Hyjal Silphium growing in the northern valley to ease the wounded."
+  }
+ ],
+ "keywords": [
+  "blue flowers",
+  "hyjal silphium",
+  "infection",
+  "mount hyjal",
+  "ortak",
+  "scourge remnants"
+ ],
+ "related": [
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Herbs for the Bruised and Weary"
+ ]
+}

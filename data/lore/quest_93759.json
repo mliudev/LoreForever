@@ -1,0 +1,86 @@
+{
+ "key": "quest:93759",
+ "type": "quest",
+ "name": "The Bounty of Nature",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93759
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "After lending your aid upon Mount Hyjal, a solitary hermit invites you to share a kettle of wild stew. Preparing the meal requires hunting untainted stags for fresh venison and gathering starchy roots from nearby foliage.",
+ "sections": [
+  {
+   "title": "Provisions on the Mountain",
+   "body": "Having aided the hermit and the slopes of Mount Hyjal, you are invited to share in a freshly prepared stew. Living wild requires nourishment, and the mountain provides for those who know where to look. To complete the broth, the hermit needs hearty venison from untainted stags alongside starchy roots pulled from nearby greenery.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives this task?",
+   "aliases": [
+    "who asks for the bounty of nature",
+    "who makes the stew"
+   ],
+   "answer": "A solitary hermit dwelling upon Mount Hyjal asks for your assistance in gathering provisions."
+  },
+  {
+   "q": "What ingredients are needed for the stew?",
+   "aliases": [
+    "stew ingredients",
+    "what do you gather"
+   ],
+   "answer": "The meal calls for fresh cuts of venison taken from untainted stags alongside starchy tubers gathered from nearby green pockets."
+  },
+  {
+   "q": "Why does the hermit hunt the mountain stags?",
+   "aliases": [
+    "why hunt stags",
+    "why kill animals for the hermit"
+   ],
+   "answer": "Though reluctant to slay the wild beasts, the hermit acknowledges that all living things require sustenance to endure."
+  },
+  {
+   "q": "Where do the Scarlet Dart Tubers grow?",
+   "aliases": [
+    "where do tubers grow",
+    "scarlet dart tuber location"
+   ],
+   "answer": "Scarlet Dart Tubers thrive among the green places across the slopes of Mount Hyjal."
+  },
+  {
+   "q": "Why does the hermit invite you to share the meal?",
+   "aliases": [
+    "stew meal share",
+    "bounty of nature purpose"
+   ],
+   "answer": "The hermit offers to share a warm meal with you in gratitude for the aid you have brought to the mountain."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Cooking",
+   "text": "As a cook, you can appreciate the hermit's pursuit of a balanced pot, pairing fresh venison with hearty mountain roots."
+  }
+ ],
+ "keywords": [
+  "bounty of nature",
+  "hermit",
+  "hyjal stags",
+  "hyjal venison",
+  "mount hyjal",
+  "scarlet dart tubers",
+  "stew"
+ ],
+ "related": [
+  "quest:165"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Bounty of Nature"
+ ]
+}

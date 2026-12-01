@@ -1,0 +1,73 @@
+{
+ "key": "quest:7081",
+ "type": "quest",
+ "name": "Alterac Valley Graveyards",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7081
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Durgen Stormpike looks to secure a foothold in Alterac Valley from his post in the Alterac Mountains. Capturing a graveyard pushes the front forward and denies the enemy ground in the frozen basin.",
+ "sections": [
+  {
+   "title": "Taking the High Ground",
+   "body": "Sergeant Durgen Stormpike watches over the heights of the Alterac Mountains, directing the push into the valley below. Taking ground in the frozen basin begins with seizing key rallying points. An assault on an enemy graveyard breaks their hold on the surrounding snow and strengthens the Stormpike advance.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you to assault the graveyard?",
+   "aliases": [
+    "who gives this",
+    "durgen stormpike",
+    "who is sergeant durgen stormpike"
+   ],
+   "answer": "Sergeant Durgen Stormpike is an Alliance commander stationed in the Alterac Mountains who directs assaults into the valley."
+  },
+  {
+   "q": "Where is Sergeant Durgen Stormpike located?",
+   "aliases": [
+    "where is durgen stormpike",
+    "sergeant stormpike location"
+   ],
+   "answer": "Sergeant Durgen Stormpike waits in the snowy heights of the Alterac Mountains, near the entrance to the valley."
+  },
+  {
+   "q": "Why assault a graveyard in Alterac Valley?",
+   "aliases": [
+    "why take graveyards alterac",
+    "graveyard purpose"
+   ],
+   "answer": "Seizing a graveyard provides a foothold in the valley, denying the enemy ground while establishing forward positions."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "Sergeant Durgen Stormpike directs the Alliance push into Alterac Valley, securing tactical positions across the valley floor."
+  },
+  {
+   "target": "race:Dwarf",
+   "text": "The Stormpike clan leads this offensive, calling on dwarven stoutness to claim the cold ground of the valley."
+  }
+ ],
+ "keywords": [
+  "alterac mountains",
+  "alterac valley",
+  "durgen stormpike",
+  "graveyard",
+  "stormpike"
+ ],
+ "related": [
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Alterac Valley Graveyards"
+ ]
+}

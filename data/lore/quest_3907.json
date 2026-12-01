@@ -1,0 +1,90 @@
+{
+ "key": "quest:3907",
+ "type": "quest",
+ "name": "Disharmony of Fire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3907
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thunderheart fears the fiery corruption spreading out from Blackrock Mountain. He needs someone to enter Blackrock Depths, strike down Lord Incendius, and recover whatever intelligence the elemental holds.",
+ "sections": [
+  {
+   "title": "Into the Depths",
+   "body": "Thunderheart looks toward Blackrock Mountain with rising dread, troubled by the corruption spreading outward from its subterranean halls. He asks you to descend into Blackrock Depths and hunt down Lord Incendius. Slaying the fiery elemental is only part of the charge, for you must also search the creature for any writings or records it keeps and carry them back to Kargath.",
+   "spoiler": 0
+  },
+  {
+   "title": "A General of the Old Gods",
+   "body": "The recovered Tablet of Kurniya reveals a terrifying truth to Thunderheart. Ragnaros himself, an elemental general of the Old Gods, has crossed into Azeroth and dwells deep within the mountain's core. The revelation shakes the Horde at Kargath, forcing their scouts and elders to question whether they can hold their outpost or must abandon the Badlands entirely.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives the order to hunt Lord Incendius?",
+   "aliases": [
+    "disharmony of fire quest giver",
+    "who gives disharmony of fire",
+    "thunderheart quest"
+   ],
+   "answer": "Thunderheart charges you with the hunt from the Horde outpost of Kargath."
+  },
+  {
+   "q": "Where does Lord Incendius dwell?",
+   "aliases": [
+    "lord incendius location",
+    "where is incendius",
+    "find lord incendius"
+   ],
+   "answer": "Lord Incendius is found within the subterranean halls of Blackrock Depths inside Blackrock Mountain."
+  },
+  {
+   "q": "Why does Thunderheart want Lord Incendius dead?",
+   "aliases": [
+    "why kill incendius",
+    "incendius purpose",
+    "why fight incendius"
+   ],
+   "answer": "Thunderheart seeks to confront the fiery corruption spreading from Blackrock Mountain and uncover what intelligence the elemental carries."
+  },
+  {
+   "q": "What are you asked to retrieve from Lord Incendius?",
+   "aliases": [
+    "disharmony of fire item",
+    "incendius tablet",
+    "what to bring thunderheart"
+   ],
+   "answer": "You are tasked with bringing back any source of information found upon Lord Incendius."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a warrior of the Horde, your findings directly inform Thunderheart whether the outpost of Kargath can hold its ground against the evil stirring within Blackrock Mountain."
+  }
+ ],
+ "keywords": [
+  "blackrock depths",
+  "blackrock mountain",
+  "disharmony of fire",
+  "kargath",
+  "lord incendius",
+  "ragnaros",
+  "tablet of kurniya",
+  "thunderheart"
+ ],
+ "related": [
+  "subzone:blackrock-mountain",
+  "subzone:kargath",
+  "topic:old-god"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Disharmony of Fire"
+ ]
+}

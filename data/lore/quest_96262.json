@@ -1,0 +1,77 @@
+{
+ "key": "quest:96262",
+ "type": "quest",
+ "name": "Prickly Pinecones",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96262
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A wily crow in the hills needs prickly pinecones gathered from beneath living trees. She warns you away from corrupted woods, promising that this strange request is the opening move in a grand scheme.",
+ "sections": [
+  {
+   "title": "A Feathered Scheme",
+   "body": "A talking crow in the hills has drawn you into her confidence. She has surveyed this country since she was a fledgling, and she insists that ordinary pinecones hold the answer to many troubles. To begin her scheme, she needs sound cones gathered directly from the soil beneath living boughs.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Healthy Groves",
+   "body": "Not every grove will do for the bird's design. Cones resting under corrupted trees are spoiled and worthless to her. Only clean, healthy trees yield the fresh pinecones she demands before she will reveal the next stage of her plan.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for the pinecones?",
+   "aliases": [
+    "who gives prickly pinecones",
+    "who is the crow",
+    "talking crow"
+   ],
+   "answer": "A cunning talking crow who has lived in these hills since hatching makes the request. She addresses groundwalkers directly and devises clever schemes of her own."
+  },
+  {
+   "q": "Where can the pinecones be gathered?",
+   "aliases": [
+    "where to get pinecones",
+    "which trees pinecones",
+    "healthy trees"
+   ],
+   "answer": "Look beneath living, healthy pine trees nearby. Cones lying beneath corrupted trees are tainted and unusable."
+  },
+  {
+   "q": "Why must corrupted trees be avoided?",
+   "aliases": [
+    "why corrupted trees bad",
+    "corrupted pinecones"
+   ],
+   "answer": "The crow warns that cones fallen from corrupted trees are ruined and unfit for her design. Only clean cones from vigorous trees carry the freshness she needs."
+  },
+  {
+   "q": "Why does the crow need so many pinecones?",
+   "aliases": [
+    "why collect pinecones",
+    "crow scheme",
+    "pinecone plan"
+   ],
+   "answer": "Beyond their fresh scent and usefulness in lining a tidy nest, the crow claims they are the essential first step in a broader scheme she is preparing."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crow",
+  "groundtreader",
+  "healthy trees",
+  "pinecones",
+  "prickly pinecones"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Prickly Pinecones"
+ ]
+}

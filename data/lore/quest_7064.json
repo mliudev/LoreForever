@@ -1,0 +1,67 @@
+{
+ "key": "quest:7064",
+ "type": "quest",
+ "name": "Corruption of Earth and Seed",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7064
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Near Shadowprey Village in Desolace, Selendra seeks the death of Princess Theradras. Putting an end to the princess offers hope of easing the blighted land's affliction.",
+ "sections": [
+  {
+   "title": "A Plea in the Wastes",
+   "body": "Desolace remains a broken land, yet Selendra watches near the troll fishing village on the western coast. She has called on you to strike down Princess Theradras. Once the deed is done, you are to bring word of the elemental's fall back to her camp.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the death of Princess Theradras?",
+   "aliases": [
+    "who gives corruption of earth and seed",
+    "who wants theradras dead",
+    "selendra desolace"
+   ],
+   "answer": "Selendra, who waits near Shadowprey Village in the coastal reaches of Desolace, asks for the death of Princess Theradras."
+  },
+  {
+   "q": "Where do you return once Princess Theradras is slain?",
+   "aliases": [
+    "where is selendra",
+    "where to turn in corruption of earth and seed",
+    "shadowprey village selendra"
+   ],
+   "answer": "You return to Selendra by Shadowprey Village on the western shore of Desolace."
+  },
+  {
+   "q": "Who must be defeated for Selendra?",
+   "aliases": [
+    "theradras target",
+    "who to kill for selendra",
+    "corruption of earth and seed target"
+   ],
+   "answer": "Princess Theradras must be slain to satisfy Selendra."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corruption of earth and seed",
+  "desolace",
+  "princess theradras",
+  "selendra",
+  "shadowprey village"
+ ],
+ "related": [
+  "zone:desolace",
+  "subzone:shadowprey-village"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corruption of Earth and Seed"
+ ]
+}

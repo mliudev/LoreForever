@@ -1,0 +1,81 @@
+{
+ "key": "quest:93615",
+ "type": "quest",
+ "name": "Kits and Cats",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93615
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "On the slopes of Mount Hyjal, the wild demigod Shalla'kal asks you to seek out her stray young. Dark forces stir near the summit, and she refuses to leave the kittens to chance.",
+ "sections": [
+  {
+   "title": "A Demigod's Litter",
+   "body": "Shalla'kal considers you a potential meal, yet she offers safety in exchange for aid. Her young have scattered across Mount Hyjal to play. While few beasts dare confront a demigod's bloodline, shadows gather near the peak. She wants her litter checked on before harm reaches them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Shalla'kal?",
+   "aliases": [
+    "shallakal lore",
+    "who is shalla'kal",
+    "shallakal demigod"
+   ],
+   "answer": "Shalla'kal is a demigod of the wilds who prowls Mount Hyjal."
+  },
+  {
+   "q": "Why does Shalla'kal want her kittens found?",
+   "aliases": [
+    "why find kittens",
+    "shallakal kitten quest",
+    "why help shallakal"
+   ],
+   "answer": "Her litter wandered away across the mountain, and she refuses to leave them exposed while dark forces gather near the summit."
+  },
+  {
+   "q": "Where have the kittens gone?",
+   "aliases": [
+    "where are the kittens",
+    "kitten locations hyjal",
+    "where to find shallakal kittens"
+   ],
+   "answer": "The young have scattered throughout the wilderness of Mount Hyjal to entertain themselves."
+  },
+  {
+   "q": "What threatens the kittens on the mountain?",
+   "aliases": [
+    "what threatens the kittens",
+    "hyjal summit danger",
+    "dark things summit hyjal"
+   ],
+   "answer": "Little on the mountain poses a direct threat to a demigod's offspring, but dark things stir near the summit."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, assisting a wild demigod of Mount Hyjal aligns with your sacred duty to safeguard nature and its ancient spirits."
+  }
+ ],
+ "keywords": [
+  "demigod",
+  "hyjal",
+  "kittens",
+  "mount hyjal",
+  "shalla'kal",
+  "shallakal"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Kits and Cats"
+ ]
+}

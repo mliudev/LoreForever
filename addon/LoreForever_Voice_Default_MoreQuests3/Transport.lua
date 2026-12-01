@@ -130,11 +130,11 @@ P.transport["quest:1117"] = {
   },
 }
 P.transport["quest:1118"] = {
-  hash = "a2ac70",
-  fullHash = "a2ac70",
-  text = "Back to Booty Bay. At the Mirage Raceway, Kravel Koalbeard sends you back to Booty Bay with a letter and asks you to keep his scheme quiet. It is risky, but success could bring you both a bundle. This follows Rumors for Kravel. At the Mirage Raceway, Kravel Koalbeard trusts you to finish a job and keep silent. His new scheme is risky, but success could bring you both a bundle. He sends you back to Booty Bay, where his last job took you, to find Crank Fizzlebub and deliver a letter. If Crank needs help, do your best. Kravel says the effort will be worth it.",
+  hash = "cb1cfd",
+  fullHash = "cb1cfd",
+  text = "Back to Booty Bay. At the Mirage Raceway, Kravel Koalbeard sends you back to Booty Bay with a letter and asks you to keep his scheme quiet. It is risky, but success could bring you both a bundle. This follows Rumors for Kravel. Kravel Koalbeard trusts you with another job, and this one calls for silence. The danger is real, yet the payout could make both of you rich. He sends you back to Booty Bay, where his last job took you, to find Crank Fizzlebub and deliver a letter. If Crank needs help, do your best. Kravel says the effort will be worth it.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1118-19b9d9af1c2626c5d64b/1-0000.mp3", duration = 42.3706122, start = 0},
+    {file = "Audio/Transport/full_quest_1118-aaad2d686845f4e8db65/1-0000.mp3", duration = 36.0228571, start = 0},
   },
 }
 P.transport["quest:1119"] = {
@@ -482,11 +482,11 @@ P.transport["quest:1239"] = {
   },
 }
 P.transport["quest:1240"] = {
-  hash = "274ec1",
-  fullHash = "274ec1",
-  text = "The Troll Witchdoctor. Nazeer Bloodpike seeks the truth about Marg Nighteye's death through troll witch-magic. You carry Marg's head to Kin'weelay at Grom'gol Base Camp in Stranglethorn Vale. Nazeer Bloodpike insists the truth about Marg's death must come to light. He says only troll witch-magic can reveal what happened. So you carry Marg's head to Kin'weelay at Grom'gol Base Camp in Stranglethorn Vale. No Darkspear witchdoctor is mightier than Kin'weelay, and Nazeer believes Kin'weelay can reach Marg's spirit.",
+  hash = "49359d",
+  fullHash = "49359d",
+  text = "The Troll Witchdoctor. Nazeer Bloodpike seeks the truth about Marg Nighteye's death through troll witch-magic. You carry Marg's head to Kin'weelay at Grom'gol Base Camp in Stranglethorn Vale. How Marg Nighteye died is still unknown, and Nazeer Bloodpike will not let it rest. He says only troll witch-magic can reveal what happened. In Stranglethorn Vale, the witchdoctor Kin'weelay stays at Grom'gol Base Camp, and you bring Marg's head to him. No Darkspear witchdoctor is mightier than Kin'weelay, and Nazeer believes Kin'weelay can reach Marg's spirit.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1240-18e4ee2fb3b3fd886ed4/1-0000.mp3", duration = 31.7126531, start = 0},
+    {file = "Audio/Transport/full_quest_1240-ded88136f12adbe0cd20/1-0000.mp3", duration = 35.4742857, start = 0},
   },
 }
 P.transport["quest:1248"] = {
@@ -530,11 +530,11 @@ P.transport["quest:1252"] = {
   },
 }
 P.transport["quest:1253"] = {
-  hash = "3ea98b",
-  fullHash = "3ea98b",
-  text = "The Black Shield. At the burned Shady Rest Inn, a fire-blackened shield hangs from the crumbling chimney. Captain Garran Vimes in Theramore awaits evidence from the ruins. Few parts of the burned Shady Rest Inn remain beyond a crumbling chimney. A fire-blackened iron shield is still fixed to its brick, and can be removed. Captain Garran Vimes in Theramore awaits evidence from the inn site.",
+  hash = "993606",
+  fullHash = "993606",
+  text = "The Black Shield. At the burned Shady Rest Inn, a fire-blackened shield hangs from the crumbling chimney. Captain Garran Vimes in Theramore awaits evidence from the ruins. Fire took nearly all of the Shady Rest Inn, but its chimney still stands. A fire-blackened iron shield is still fixed to its brick, and can be removed. Back in Theramore, Captain Garran Vimes is looking for anything pulled from the ashes.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1253-c2de1d44b8944bda9890/1-0000.mp3", duration = 26.7493878, start = 0},
+    {file = "Audio/Transport/full_quest_1253-38593cd3e620446490f6/1-0000.mp3", duration = 29.3877551, start = 0},
   },
 }
 P.transport["quest:1258"] = {
@@ -682,11 +682,11 @@ P.transport["quest:1288"] = {
   },
 }
 P.transport["quest:1289"] = {
-  hash = "991440",
-  fullHash = "991440",
-  text = "Vimes's Report. Lady Jaina Proudmoore has read Vimes's Report and thanks you for aiding Captain Garran Vimes's investigation. She sends you back to Vimes in Theramore to help uncover the mystery. Lady Jaina Proudmoore thanks you for helping Captain Vimes's investigation. His report eases her mind because the matter is in capable hands. She sends you back to him in Theramore to help uncover the mystery.",
+  hash = "a4846b",
+  fullHash = "a4846b",
+  text = "Vimes's Report. Lady Jaina Proudmoore has read Vimes's Report and thanks you for aiding Captain Garran Vimes's investigation. She sends you back to Vimes in Theramore to help uncover the mystery. A mystery has troubled Lady Jaina Proudmoore, and Captain Vimes has been looking into it. His report eases her mind because the matter is in capable hands. Now she asks you to return to the captain in Theramore and press the inquiry further.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1289-58ca081f92e47cac508e/1-0000.mp3", duration = 27.7681633, start = 0},
+    {file = "Audio/Transport/full_quest_1289-0e083c0f8a7d8cab923d/1-0000.mp3", duration = 30.4065306, start = 0},
   },
 }
 P.transport["quest:1302"] = {
@@ -1298,11 +1298,11 @@ P.transport["quest:187"] = {
   },
 }
 P.transport["quest:1878"] = {
-  hash = "3afc11",
-  fullHash = "3afc11",
-  text = "Water Pouch Bounty. In Gadgetzan, Spigot Operator Luglunket welcomes you back for five more Wastewander water pouches. A care package waits with your name on it. Luglunket welcomes you back and asks for five more Wastewander water pouches. A care package is already set aside with your name on it.",
+  hash = "b68d6c",
+  fullHash = "b68d6c",
+  text = "Water Pouch Bounty. In Gadgetzan, Spigot Operator Luglunket welcomes you back for five more Wastewander water pouches. A care package waits with your name on it. Luglunket remembers the water pouches you brought him before. Now he wants five more Wastewander pouches in Gadgetzan, and he already has a care package packed for you.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1878-fb656a0e345678504f69/1-0000.mp3", duration = 20.1926531, start = 0},
+    {file = "Audio/Transport/full_quest_1878-78b7232b050429b4f02e/1-0000.mp3", duration = 21.7077551, start = 0},
   },
 }
 P.transport["quest:188"] = {
@@ -2298,11 +2298,11 @@ P.transport["quest:3372"] = {
   },
 }
 P.transport["quest:3374"] = {
-  hash = "c41695",
-  fullHash = "c41695",
-  text = "The Essence of Eranikus. At the Oathstone, Itharius reaches you through the stone and asks you to help redeem Eranikus's corrupted soul. The first sacrifice is the gem that chains the free part of Eranikus's mind. Itharius waits in the Swamp of Sorrows. Through the Oathstone, Itharius asks you to aid Ysera's Dragonflight in redeeming Eranikus's corrupted soul. He warns that many sacrifices will be asked of you both. First, give him the gem that chains the part of Eranikus's mind still free. Take the Oathstone and the Chained Essence of Eranikus to Itharius in the Swamp of Sorrows. There, you choose whether to aid the dragonflight.",
+  hash = "f6d0b0",
+  fullHash = "f6d0b0",
+  text = "The Essence of Eranikus. At the Oathstone, Itharius reaches you through the stone and asks you to help redeem Eranikus's corrupted soul. The first sacrifice is the gem that chains the free part of Eranikus's mind. Itharius waits in the Swamp of Sorrows. Itharius is the voice of Ysera's Dragonflight, and he speaks directly into your mind. He warns that many sacrifices will be asked of you both. To begin, he asks for the gem holding what remains of Eranikus's uncorrupted mind. Take the Oathstone and the Chained Essence of Eranikus to Itharius in the Swamp of Sorrows. There, you choose whether to aid the dragonflight.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3374-7ff4c335e1886910b4be/1-0000.mp3", duration = 48.6922449, start = 0},
+    {file = "Audio/Transport/full_quest_3374-d7616bed642a58805900/1-0000.mp3", duration = 49.3191837, start = 0},
   },
 }
 P.transport["quest:3377"] = {
@@ -2402,11 +2402,11 @@ P.transport["quest:3445"] = {
   },
 }
 P.transport["quest:3452"] = {
-  hash = "f46828",
-  fullHash = "f46828",
-  text = "The Flame's Casing. Kalaran Windblade seeks the last piece for the torch. A large Twilight's Hammer encampment is rumored to lie in the mountains to the northwest, where its people honor their god with symbols and idols. He wants one Symbol of Ragnaros. Kalaran Windblade says the torch needs one last piece. A large Twilight's Hammer encampment is rumored to lie in the mountains to the northwest, with symbols and idols honoring its god. Their enchantment may give the torch a magical casing. Kalaran asks you for one Symbol of Ragnaros, hoping to draw out its magic. Without a suitable source of arcane energy, the torch of retribution cannot be finished.",
+  hash = "ac4522",
+  fullHash = "ac4522",
+  text = "The Flame's Casing. Kalaran Windblade seeks the last piece for the torch. A large Twilight's Hammer encampment is rumored to lie in the mountains to the northwest, where its people honor their god with symbols and idols. He wants one Symbol of Ragnaros. With its shaft forged, the torch of retribution lacks only a casing. Word tells of Twilight's Hammer followers camped up in the northwestern mountains, where idols and sacred marks honor their god. Their enchantment may give the torch a magical casing. Kalaran asks you for one Symbol of Ragnaros, hoping to draw out its magic. Without that store of arcane energy, the torch of retribution cannot be finished.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_3452-9b33e14c58df23f0033e/1-0000.mp3", duration = 51.8530612, start = 0},
+    {file = "Audio/Transport/full_quest_3452-bd19e209789465a6fe34/1-0000.mp3", duration = 44.9306122, start = 0},
   },
 }
 P.transport["quest:3453"] = {
@@ -2834,11 +2834,11 @@ P.transport["quest:510"] = {
   },
 }
 P.transport["quest:511"] = {
-  hash = "acf00e",
-  fullHash = "acf00e",
-  text = "Encrypted Letter. Among the Syndicate papers, one letter cannot be read. You take it to Loremaster Dibbs in Southshore. Among the Syndicate documents, one letter is written in a cipher no one can read. You bring it to Loremaster Dibbs in Southshore.",
+  hash = "794693",
+  fullHash = "794693",
+  text = "Encrypted Letter. Among the Syndicate papers, one letter cannot be read. You take it to Loremaster Dibbs in Southshore. Several letters lie on a table among the Syndicate documents, and one is written in a cipher. Only in Southshore can Loremaster Dibbs examine the coded page.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_511-df5ef1fcbf3f4f11a526/1-0000.mp3", duration = 17.397551, start = 0},
+    {file = "Audio/Transport/full_quest_511-b78d1d536c6dd71530a8/1-0000.mp3", duration = 18.5991837, start = 0},
   },
 }
 P.transport["quest:512"] = {
@@ -3562,11 +3562,11 @@ P.transport["quest:616"] = {
   },
 }
 P.transport["quest:6161"] = {
-  hash = "722194",
-  fullHash = "722194",
-  text = "Claim Rackmore's Treasure!. During Claim Rackmore's Treasure!, Rackmore's log tells of a ship attacked on its way to Feathermoon Stronghold. He hid his treasure chest on Ranazjar Isle to keep it from his enemies, but both keys to open it were lost. Rackmore's log tells of seafaring creatures attacking his ship on its way to Feathermoon Stronghold. He hid his treasure chest on Ranazjar Isle to keep it from his enemies. Both keys needed to open it were lost, one silver and one gold. Whoever finds the keys and the chest will find a treasure.",
+  hash = "3c5908",
+  fullHash = "3c5908",
+  text = "Claim Rackmore's Treasure!. During Claim Rackmore's Treasure!, Rackmore's log tells of a ship attacked on its way to Feathermoon Stronghold. He hid his treasure chest on Ranazjar Isle to keep it from his enemies, but both keys to open it were lost. After seafaring creatures struck his ship, Rackmore's thoughts turned to his treasure. Out of his enemies' reach, he stashed the chest away on Ranazjar Isle. Both keys needed to open it were lost, one silver and one gold. Whoever finds the keys and the chest will find a treasure.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6161-3c7a080af50fe6a70291/1-0000.mp3", duration = 35.3959184, start = 0},
+    {file = "Audio/Transport/full_quest_6161-7b2b4a1e81f9a1b2f8b1/1-0000.mp3", duration = 34.9257143, start = 0},
   },
 }
 P.transport["quest:617"] = {
@@ -3906,11 +3906,11 @@ P.transport["quest:667"] = {
   },
 }
 P.transport["quest:668"] = {
-  hash = "3ca53f",
-  fullHash = "3ca53f",
-  text = "Sunken Treasure. Doctor Draxlegauge sends you to Captain O'Breen, who waits at the bridge for the elven gems. After weeks among pirates, the doctor and the professor have learned that keeping pirate treasure is bad for their health. Doctor Draxlegauge is eager to bring Captain O'Breen the elven gems. The captain waits at the bridge and wants to see them for himself. After weeks among these pirates, the doctor and the professor have learned that keeping pirate treasure is bad for their health. So Draxlegauge gives you the gems to carry to O'Breen.",
+  hash = "3ef47e",
+  fullHash = "3ef47e",
+  text = "Sunken Treasure. Doctor Draxlegauge sends you to Captain O'Breen, who waits at the bridge for the elven gems. After weeks among pirates, the doctor and the professor have learned that keeping pirate treasure is bad for their health. Doctor Draxlegauge is in a hurry to see the elven gems reach Captain O'Breen. The captain waits at the bridge and wants to see them for himself. Weeks spent living among pirates taught the doctor and the professor not to cling to their hoard. So Draxlegauge gives you the gems to carry to O'Breen.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_668-778140328f708070c09f/1-0000.mp3", duration = 34.0897959, start = 0},
+    {file = "Audio/Transport/full_quest_668-4d19915822d9ac91be99/1-0000.mp3", duration = 32.2612245, start = 0},
   },
 }
 P.transport["quest:669"] = {
@@ -4186,11 +4186,11 @@ P.transport["quest:708"] = {
   },
 }
 P.transport["quest:710"] = {
-  hash = "0dbaa2",
-  fullHash = "0dbaa2",
-  text = "Study of the Elements: Rock. In the Badlands, Lotwil Veriatus needs stone shards to test his work on elemental shackles. Lesser rock elementals roam the hills just west of him. In the Badlands, Lotwil Veriatus is making shackles of elemental binding. When finished, they will let mages summon stronger elementals for greater uses. To test his offensive spells and a few pieced-together gizmos, he needs ten small stone shards. Lesser rock elementals roam the hills immediately west.",
+  hash = "64e9b9",
+  fullHash = "64e9b9",
+  text = "Study of the Elements: Rock. In the Badlands, Lotwil Veriatus needs stone shards to test his work on elemental shackles. Lesser rock elementals roam the hills just west of him. Shackles of elemental binding are taking shape under the hands of Lotwil Veriatus. When finished, they will let mages summon stronger elementals for greater uses. To test his offensive spells and a few pieced-together gizmos, he needs ten small stone shards. Just to the west, lesser rock elementals wander across the hills.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_710-2ed602cbae603b07fe6b/1-0000.mp3", duration = 30.3804082, start = 0},
+    {file = "Audio/Transport/full_quest_710-20201cb9f059d81d6246/1-0000.mp3", duration = 33.9330612, start = 0},
   },
 }
 P.transport["quest:711"] = {
@@ -4242,11 +4242,11 @@ P.transport["quest:7162"] = {
   },
 }
 P.transport["quest:717"] = {
-  hash = "4f928c",
-  fullHash = "4f928c",
-  text = "Tremors of the Earth. At Lethlor, Garek fears the drakes may break free. Black dragons now dwell there, and ogres have taken the Sign of the Earth. So he sends you to free the drakes and kill them. At Lethlor, Garek fears Blacklash and Hematus may escape their prison. Black dragons now dwell there, and ogres have taken the Sign of the Earth. Garek sees no safer course. The drakes must die. Three runestones hold the drakes, and the Sign of the Earth is needed to release them. You use the Sign at the Pillars of Amethyst, Opal and Diamond, then place the runestones in the Seal of the Earth. Blacklash and Hematus are freed, and you slay them. Garek asks you to bring back Blacklash's Bindings, the Chains of Hematus and the Sign of the Earth.",
+  hash = "449f69",
+  fullHash = "449f69",
+  text = "Tremors of the Earth. At Lethlor, Garek fears the drakes may break free. Black dragons now dwell there, and ogres have taken the Sign of the Earth. So he sends you to free the drakes and kill them. The drakes Blacklash and Hematus lie sealed in a prison at Lethlor. Black dragons have moved into the area, and the Sign of the Earth has fallen into ogre hands. Garek sees no safer course. The drakes must die. Three runestones hold the drakes, and the Sign of the Earth is needed to release them. You use the Sign at the Pillars of Amethyst, Opal and Diamond, then place the runestones in the Seal of the Earth. Blacklash and Hematus are freed, and you slay them. Garek asks you to bring back Blacklash's Bindings, the Chains of Hematus and the Sign of the Earth.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_717-161d6c680084eeae5873/1-0000.mp3", duration = 57.835102, start = 0},
+    {file = "Audio/Transport/full_quest_717-cf01528d76ef3069016f/1-0000.mp3", duration = 54.2563265, start = 0},
   },
 }
 P.transport["quest:718"] = {
@@ -4274,11 +4274,11 @@ P.transport["quest:720"] = {
   },
 }
 P.transport["quest:723"] = {
-  hash = "2e2cbb",
-  fullHash = "2e2cbb",
-  text = "Prospect of Faith. In the Badlands, Hammertoe Grez sends you to Prospector Ryedol with his amulet. Ryedol knows Hammertoe sought the origins of their people and wants to keep the scrolls from the Shadowforge clan. Wounded in the Badlands, Hammertoe Grez asks you to carry his amulet to Ryedol. He trusts Ryedol to know what to do. Hammertoe sought the origins of their people and meant to thwart the Shadowforge clan. The clan must not get the scrolls.",
+  hash = "b8b06a",
+  fullHash = "b8b06a",
+  text = "Prospect of Faith. In the Badlands, Hammertoe Grez sends you to Prospector Ryedol with his amulet. Ryedol knows Hammertoe sought the origins of their people and wants to keep the scrolls from the Shadowforge clan. Wounded, Hammertoe Grez cannot carry his amulet to Ryedol himself. He trusts Ryedol to know what to do. All along, Hammertoe hunted for the history of his kin while standing against the Shadowforge dwarves. The clan must not get the scrolls.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_723-87e4f49dabcd52dc137e/1-0000.mp3", duration = 29.6228571, start = 0},
+    {file = "Audio/Transport/full_quest_723-a0e9c964b1ac2db012c4/1-0000.mp3", duration = 31.0595918, start = 0},
   },
 }
 P.transport["quest:724"] = {
@@ -4786,11 +4786,11 @@ P.transport["quest:8241"] = {
   },
 }
 P.transport["quest:8242"] = {
-  hash = "b33607",
-  fullHash = "b33607",
-  text = "Restoring Fiery Flux Supplies via Heavy Leather. In the Searing Gorge, Master Smith Burninate needs more fiery flux supplies. After What the Flux?, he asks you for two incendosaur scales, ten pieces of heavy leather, and coal. Bring all you can offer. Master Smith Burninate needs more fiery flux in the Searing Gorge. The supply is running low, so he asks you for two incendosaur scales, ten pieces of heavy leather, and coal. Bring all you can offer.",
+  hash = "7203a9",
+  fullHash = "7203a9",
+  text = "Restoring Fiery Flux Supplies via Heavy Leather. In the Searing Gorge, Master Smith Burninate needs more fiery flux supplies. After What the Flux?, he asks you for two incendosaur scales, ten pieces of heavy leather, and coal. Bring all you can offer. Fiery flux is what Master Smith Burninate's craft depends on. His stock is running dangerously low in the Searing Gorge. To replenish it, he needs coal along with ten pieces of heavy leather and two incendosaur scales. Every batch you can spare helps keep his work going.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8242-3402da26a9bd16e9ba20/1-0000.mp3", duration = 27.8726531, start = 0},
+    {file = "Audio/Transport/full_quest_8242-43a2b0e647c7447fe13c/1-0000.mp3", duration = 36.597551, start = 0},
   },
 }
 P.transport["quest:8249"] = {
@@ -4866,11 +4866,11 @@ P.transport["quest:8553"] = {
   },
 }
 P.transport["quest:8555"] = {
-  hash = "fe758f",
-  fullHash = "fe758f",
-  text = "The Charge of the Dragonflights. In Tanaris, Anachronos meets you as the first part of the Scepter of the Shifting Sands draws to a close. The chain leads toward the opening of the Gates of Ahn'Qiraj. Anachronos meets you in Tanaris to close the first part of the Scepter of the Shifting Sands. The chain leads toward the opening of the Gates of Ahn'Qiraj.",
+  hash = "1b8795",
+  fullHash = "1b8795",
+  text = "The Charge of the Dragonflights. In Tanaris, Anachronos meets you as the first part of the Scepter of the Shifting Sands draws to a close. The chain leads toward the opening of the Gates of Ahn'Qiraj. Anachronos is a dragon of the bronze dragonflight, and a long chain of deeds has brought you to him. Step by step, those deeds draw you closer to unsealing the Gates of Ahn'Qiraj.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8555-64e3254d4abd969f8926/1-0000.mp3", duration = 24.9208163, start = 0},
+    {file = "Audio/Transport/full_quest_8555-4058531d726095369de4/1-0000.mp3", duration = 29.9102041, start = 0},
   },
 }
 P.transport["quest:8576"] = {

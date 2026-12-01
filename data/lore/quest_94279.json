@@ -1,0 +1,67 @@
+{
+ "key": "quest:94279",
+ "type": "quest",
+ "name": "Craftsman's Writ: Heavy Mithril Axe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94279
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded craftsman's writ calls for a single heavy mithril axe to be forged and delivered for payment. The order is fully transferable, allowing any traveler holding the document to complete the contract.",
+ "sections": [
+  {
+   "title": "A Standing Order",
+   "body": "A faded parchment details an open work order for a single heavy mithril axe. It outlines where the finished weapon must go and promises coin once the delivery arrives. Because the order is transferable, anyone holding the paper can fulfill the contract.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the craftsman's writ ask for?",
+   "aliases": [
+    "what is requested",
+    "heavy mithril axe order"
+   ],
+   "answer": "The writ calls for one heavy mithril axe to be delivered to the client's designated location."
+  },
+  {
+   "q": "Can someone else fill this order?",
+   "aliases": [
+    "who can use the writ",
+    "can i trade this writ"
+   ],
+   "answer": "Yes, the document states at the bottom that it is transferable to another tradesperson."
+  },
+  {
+   "q": "Do you need to hold onto the writ?",
+   "aliases": [
+    "writ requirements",
+    "do i need the paper"
+   ],
+   "answer": "You must keep the parchment in your possession to complete the transaction and receive payment."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, you can forge the heavy mithril axe yourself to fulfill the order and claim the buyer's payment."
+  }
+ ],
+ "keywords": [
+  "blacksmithing",
+  "craftsman's writ",
+  "delivery",
+  "heavy mithril axe",
+  "mithril axe",
+  "order"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Heavy Mithril Axe"
+ ]
+}

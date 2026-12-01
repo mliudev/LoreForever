@@ -1,0 +1,67 @@
+{
+ "key": "quest:78093",
+ "type": "quest",
+ "name": "Return to Delgren",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   78093
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The orb that peered into Azeroth lies in pieces at your feet. Delgren waits to see the shattered fragments and learn that the watching eye has gone dark.",
+ "sections": [
+  {
+   "title": "Proof of Destruction",
+   "body": "A dangerous scrying device lies broken at your feet. Delgren expects proof that the watcher's gaze upon Azeroth has been severed. Taking the shattered fragments back will confirm that the glass can spy no longer.",
+   "spoiler": 0
+  },
+  {
+   "title": "An Unseen Gaze",
+   "body": "Delgren accepts the broken shards with relief, yet unease lingers. Whatever power peered through the glass now knows its window into Azeroth has been shattered.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Delgren?",
+   "aliases": [
+    "who is delgren",
+    "delgren"
+   ],
+   "answer": "Delgren is waiting to hear whether the orb was destroyed and to examine proof of its ruin."
+  },
+  {
+   "q": "What was the orb watching?",
+   "aliases": [
+    "what was the orb",
+    "orb of scrying",
+    "what watched through the orb"
+   ],
+   "answer": "The shattered orb served as a scrying device for an unknown watcher observing Azeroth. Delgren fears whoever peered through it will resent its destruction."
+  },
+  {
+   "q": "Why are the orb shards important?",
+   "aliases": [
+    "why keep orb shards",
+    "what are the orb shards"
+   ],
+   "answer": "The shattered remnants show Delgren that the scrying device has been broken beyond repair."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azeroth watcher",
+  "delgren",
+  "orb shards",
+  "scrying orb",
+  "shattered orb"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Delgren"
+ ]
+}

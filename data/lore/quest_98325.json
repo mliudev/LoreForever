@@ -1,0 +1,70 @@
+{
+ "key": "quest:98325",
+ "type": "quest",
+ "name": "Blood and Thunder",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98325
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Warlord Goretooth calls for able fighters to serve the Kargath Expeditionary Force. Stepping forward places you directly under his command at the Horde outpost of Kargath.",
+ "sections": [
+  {
+   "title": "Reporting for Duty",
+   "body": "The Kargath Expeditionary Force requires seasoned fighters to bolster its ranks. By reporting directly to Warlord Goretooth at Kargath, you place yourself under his command and prepare to take on the front line duties of the Horde.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Warlord Goretooth?",
+   "aliases": [
+    "who is goretooth",
+    "goretooth lore",
+    "warlord goretooth"
+   ],
+   "answer": "Warlord Goretooth commands the Kargath Expeditionary Force, directing soldiers and operations from the outpost of Kargath."
+  },
+  {
+   "q": "What is the Kargath Expeditionary Force?",
+   "aliases": [
+    "what is kargath expeditionary force",
+    "who are kargath forces"
+   ],
+   "answer": "The Kargath Expeditionary Force is the Horde military presence garrisoned at Kargath, operating under the command of Warlord Goretooth."
+  },
+  {
+   "q": "Why are you sent to Warlord Goretooth?",
+   "aliases": [
+    "why speak to goretooth",
+    "blood and thunder reason"
+   ],
+   "answer": "You report to Warlord Goretooth to offer your service and receive your marching orders for the Kargath Expeditionary Force."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "Reporting to Kargath puts your strength directly at the disposal of the expeditionary force in the Eastern Kingdoms."
+  }
+ ],
+ "keywords": [
+  "blood and thunder",
+  "horde",
+  "kargath",
+  "kargath expeditionary force",
+  "warlord goretooth"
+ ],
+ "related": [
+  "npc:warlord-goretooth",
+  "subzone:kargath"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blood and Thunder"
+ ]
+}

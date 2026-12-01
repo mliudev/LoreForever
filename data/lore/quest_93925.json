@@ -1,0 +1,74 @@
+{
+ "key": "quest:93925",
+ "type": "quest",
+ "name": "Beads for Brerufa",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93925
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Brerufa offers to help you win the respect of her tribe through deeds rather than words. The hostile Deadwood furbolgs wear strings of beads to show their rank, and bringing these tokens back proves your will to those who still doubt you.",
+ "sections": [
+  {
+   "title": "Earning Trust",
+   "body": "Some among Brerufa's people still watch you with cold suspicion. Words alone will not win them over, but deeds against the Deadwood furbolgs carry real weight. The Deadwood string cords of rare earth, river stones, and mountain rock to mark standing within their pack. Gathering these beads and delivering them eight at a time shows your strength and slowly wins the tribe's respect.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Brerufa?",
+   "aliases": [
+    "brerufa",
+    "who gives this",
+    "quest giver brerufa"
+   ],
+   "answer": "Brerufa is a furbolg willing to guide outsiders who seek to earn the trust of her wary tribe."
+  },
+  {
+   "q": "Why does Brerufa want Deadwood beads?",
+   "aliases": [
+    "why deadwood beads",
+    "beads purpose",
+    "what are the beads for"
+   ],
+   "answer": "The Deadwood wear cords of beads to show their standing and rank. Taking these trophies proves your strength to Brerufa's people, who still watch newcomers with suspicion."
+  },
+  {
+   "q": "What are the beads made of?",
+   "aliases": [
+    "bead materials",
+    "what are deadwood beads"
+   ],
+   "answer": "The Deadwood string their cords with smooth stones, rare earth, and hard minerals gathered from the mountains."
+  },
+  {
+   "q": "How many beads does Brerufa ask for?",
+   "aliases": [
+    "how many beads",
+    "bead count"
+   ],
+   "answer": "Brerufa takes the beads in bundles of eight, offering more standing with her tribe for each set you deliver."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beads",
+  "brerufa",
+  "deadwood",
+  "furbolg",
+  "rare earth",
+  "tribe"
+ ],
+ "related": [
+  "item:rare-earth"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Beads for Brerufa"
+ ]
+}

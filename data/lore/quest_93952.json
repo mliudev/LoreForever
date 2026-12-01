@@ -1,0 +1,75 @@
+{
+ "key": "quest:93952",
+ "type": "quest",
+ "name": "Balance Through Strength",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93952
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Brerufa fears the Barkskin tribe cannot withstand the encroaching corruption of the Deadwood alone. Striking down the hostile guardians in the forest evens the odds and preserves the sacred slopes of Mount Hyjal.",
+ "sections": [
+  {
+   "title": "Defending the Roots",
+   "body": "The Deadwood Den Guardians form the shield and muscle of their hostile tribe. By culling nine of these front-line fighters, you relieve pressure on the struggling Barkskin and keep Mount Hyjal whole. Brerufa watches to see if an outsider possesses both the strength and will to defend the ancient woods.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Brerufa?",
+   "aliases": [
+    "who is brerufa",
+    "brerufa furbolg",
+    "who gives balance through strength"
+   ],
+   "answer": "Brerufa speaks for the Barkskin tribe, striving to defend their home against the encroaching rot of the Deadwood furbolgs."
+  },
+  {
+   "q": "Why target the Deadwood Den Guardians specifically?",
+   "aliases": [
+    "why kill deadwood den guardians",
+    "why target deadwood guardians",
+    "guardians deadwood"
+   ],
+   "answer": "The Deadwood Den Guardians form the brunt of the hostile tribe's fighting force. Breaking their front line weakens the remaining Deadwood and evens the odds for the Barkskin."
+  },
+  {
+   "q": "What danger do the Deadwood furbolgs pose?",
+   "aliases": [
+    "what do deadwood want",
+    "why deadwood attacking",
+    "deadwood threat hyjal"
+   ],
+   "answer": "The Deadwood claw at the land and spread a foul rot through the wood. Their encroachment threatens to undermine the roots of the forest and tear down Mount Hyjal."
+  },
+  {
+   "q": "How do you win the trust of the Barkskin tribe?",
+   "aliases": [
+    "what does brerufa want",
+    "balance through strength purpose",
+    "how to earn barkskin trust"
+   ],
+   "answer": "Brerufa asks an outsider to cut down nine Deadwood Den Guardians to protect the wood and demonstrate peaceful intentions toward the Barkskin tribe."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "balance through strength",
+  "barkskin",
+  "brerufa",
+  "deadwood",
+  "deadwood den guardians",
+  "furbolg",
+  "hyjal"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Balance Through Strength"
+ ]
+}

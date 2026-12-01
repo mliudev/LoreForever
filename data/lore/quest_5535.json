@@ -1,0 +1,68 @@
+{
+ "key": "quest:5535",
+ "type": "quest",
+ "name": "Spiritual Unrest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5535
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Loh'atu seeks aid against the restless dead lingering along the shores of Azshara. Ancient Highborne apparitions and lichlings wander the ruins, and he asks you to put six of each to rest.",
+ "sections": [
+  {
+   "title": "Ghosts of the Shattered Coast",
+   "body": "In the wild reaches of Azshara, Loh'atu contends with the restless spirits of the ancient past. Highborne apparitions drift among the ruins alongside shivering lichlings, neither truly living nor at rest. Loh'atu needs their numbers cut down, calling on you to break twelve of these spectral wanderers before bringing word back to his camp.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Loh'atu?",
+   "aliases": [
+    "who is lohatu",
+    "lohatu azshara",
+    "who asks for spiritual unrest"
+   ],
+   "answer": "Loh'atu is a traveler dwelling in Azshara who asks for help dealing with the ghosts haunting the ancient ruins."
+  },
+  {
+   "q": "What spirits wander Azshara?",
+   "aliases": [
+    "spirits in azshara",
+    "what enemies for spiritual unrest",
+    "azshara ghosts"
+   ],
+   "answer": "Highborne apparitions and Highborne lichlings haunt the coastal ruins, bound to the stones long after their ancient fall."
+  },
+  {
+   "q": "How many spirits does Loh'atu want destroyed?",
+   "aliases": [
+    "how many apparitions",
+    "how many ghosts spiritual unrest",
+    "spiritual unrest count"
+   ],
+   "answer": "Loh'atu asks for six Highborne apparitions and six Highborne lichlings to be put to rest before you return to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "highborne",
+  "highborne apparitions",
+  "highborne lichlings",
+  "loh'atu",
+  "spiritual unrest"
+ ],
+ "related": [
+  "zone:azshara",
+  "topic:highborne"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Spiritual Unrest"
+ ]
+}

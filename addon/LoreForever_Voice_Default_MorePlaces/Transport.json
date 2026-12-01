@@ -9181,9 +9181,9 @@
     "subzone:timbermaw-post": {
       "1": [
         {
-          "duration": 29.30938775510204,
-          "file": "Audio/Transport/full_subzone_timbermaw-post-d7fad8ea6dac08c81c16/1-0000.mp3",
-          "sha256": "98f766d2092cd507f021382964fd94412473981c9814986f16c6cfd4b365ddfc",
+          "duration": 36.67591836734694,
+          "file": "Audio/Transport/full_subzone_timbermaw-post-2fac903e813ee8194e25/1-0000.mp3",
+          "sha256": "d5bc8f5da6f34bb372451ee4254c2c04fc540f917f1849e8c1924948d6351f28",
           "start": 0
         }
       ],
@@ -9194,15 +9194,15 @@
           "1"
         ]
       },
-      "fullHash": "0d9c97",
-      "generation": "d99e4cde9d06da470a96",
-      "hash": "0d9c97",
+      "fullHash": "820f5f",
+      "generation": "4984af83835c26e6fcbc",
+      "hash": "820f5f",
       "source": {
-        "duration": 29.33551,
+        "duration": 36.702041,
         "file": null,
-        "sha256": "d7fad8ea6dac08c81c165a75e9566d8ba0faae8ebd607bcca504f8d14ce6f380"
+        "sha256": "2fac903e813ee8194e25ecece1aa6bf2f943b819c47d2f0172470f414b04c747"
       },
-      "text": "Timbermaw Post. Winterfall furbolgs hold Timbermaw Post in central Winterspring. The camp lies southeast across the road from Frostfire Hot Springs and west of Lake Kel'Theril. Winterfall furbolgs crowd Timbermaw Post in central Winterspring. You find the camp southeast across the road from Frostfire Hot Springs and west of frozen Lake Kel'Theril. Though it bears the Timbermaw name, the hostile Winterfall tribe controls the outpost. Demonic corruption has driven them mad and violent, and they press toward the central road."
+      "text": "Timbermaw Post. Winterfall furbolgs hold Timbermaw Post in central Winterspring. The camp lies southeast across the road from Frostfire Hot Springs and west of Lake Kel'Theril. Timbermaw Post is a camp where Winterfall furbolgs attack any intruder on sight. Crossing the road southeast from Frostfire Hot Springs brings you straight to it, with frozen Lake Kel'Theril lying just to the east. Though it bears the Timbermaw name, the hostile Winterfall tribe controls the outpost. Demonic corruption has driven them mad and violent, and they press toward the central road."
     },
     "subzone:tkashi-ruins": {
       "1": [
@@ -12991,13 +12991,6 @@
     "98c1fe81a3d15a9de1158554c02c60f265e52f7bf9410fae5e35c53eb27e985b": [
       444
     ],
-    "98f766d2092cd507f021382964fd94412473981c9814986f16c6cfd4b365ddfc": [
-      152,
-      372,
-      540,
-      760,
-      939
-    ],
     "99ca5855538a0ba5a679313ab38949bf7f09b456aa7fbd0c1464d9e6b63dd912": [
       283,
       549,
@@ -14058,6 +14051,13 @@
       697,
       885,
       1071
+    ],
+    "d5bc8f5da6f34bb372451ee4254c2c04fc540f917f1849e8c1924948d6351f28": [
+      228,
+      479,
+      684,
+      857,
+      1187
     ],
     "d5d2adaa279269f03d9321c8fafcaa1bb516d96664c9cbbe999bf0453d382a44": [
       293,
@@ -15589,9 +15589,6 @@
       "1647": 2,
       "609": 1
     },
-    "98f766d2092cd507f021382964fd94412473981c9814986f16c6cfd4b365ddfc": {
-      "372": 1
-    },
     "99ca5855538a0ba5a679313ab38949bf7f09b456aa7fbd0c1464d9e6b63dd912": {
       "283": 1
     },
@@ -15945,6 +15942,9 @@
     },
     "d533b9d3715bc3bc9ab8800c80636e9ad281852e44a9fa35c2249d7c85ce722f": {
       "316": 1
+    },
+    "d5bc8f5da6f34bb372451ee4254c2c04fc540f917f1849e8c1924948d6351f28": {
+      "479": 1
     },
     "d5d2adaa279269f03d9321c8fafcaa1bb516d96664c9cbbe999bf0453d382a44": {
       "1630": 2,

@@ -1,0 +1,91 @@
+{
+ "key": "quest:7241",
+ "type": "quest",
+ "name": "In Defense of Frostwolf",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7241
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "War has come to the Alterac Mountains, where the Frostwolf clan faces assault from Ironforge dwarves. The Horde calls on seasoned champions to travel north and join the fight for their ancestral valley.",
+ "sections": [
+  {
+   "title": "Call to the Frostwolves",
+   "body": "Word has arrived that the Frostwolf clan, the favored people of Warchief Thrall, is under siege in the snowy heights of Alterac. The Stormpike Guard has marched out from Ironforge to claim the valley, and the clan needs every battle-hardened fighter it can muster. You are summoned to report to Warmaster Laggrond, who waits outside the tunnel entrance north of Tarren Mill.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is attacking the Frostwolf clan?",
+   "aliases": [
+    "who attacks frostwolf",
+    "frostwolf enemies",
+    "who are the frostwolves fighting"
+   ],
+   "answer": "The Stormpike Guard, an expedition of dwarves from Ironforge, has invaded Alterac Valley to attack the clan."
+  },
+  {
+   "q": "Why does the Horde care about the Frostwolf clan?",
+   "aliases": [
+    "why help frostwolves",
+    "thrall frostwolf connection",
+    "frostwolf clan horde"
+   ],
+   "answer": "The Frostwolves are the favored clan of Warchief Thrall, making their defense a vital matter of honor for the entire Horde."
+  },
+  {
+   "q": "Where is Warmaster Laggrond stationed?",
+   "aliases": [
+    "find warmaster laggrond",
+    "laggrond location",
+    "where is laggrond"
+   ],
+   "answer": "Warmaster Laggrond stands outside the tunnel entrance leading into Alterac Valley, situated in the mountains north of Tarren Mill."
+  },
+  {
+   "q": "How do you reach Alterac Valley?",
+   "aliases": [
+    "alterac valley entrance",
+    "where is alterac valley",
+    "how to get to alterac valley"
+   ],
+   "answer": "Head north from the settlement of Tarren Mill into the Alterac Mountains, where the passage opens at the base of the peaks."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "The defense of the Frostwolf clan is a personal matter for Warchief Thrall, and answering their call proves your loyalty to the Horde."
+  },
+  {
+   "target": "race:Orc",
+   "text": "As an orc, defending the Frostwolf clan means standing with the kin and bloodline of your own Warchief against dwarven invaders."
+  }
+ ],
+ "keywords": [
+  "alterac mountains",
+  "alterac valley",
+  "frostwolf",
+  "in defense of frostwolf",
+  "stormpike guard",
+  "tarren mill",
+  "thrall",
+  "warmaster laggrond"
+ ],
+ "related": [
+  "zone:alteracvalley",
+  "npc:warmaster-laggrond",
+  "zone:alterac",
+  "subzone:tarren-mill",
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: In Defense of Frostwolf"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "key": "quest:95928",
+ "type": "quest",
+ "name": "Crystalline Elements",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95928
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mayena Earthseeker has been studying peculiar mineral formations and needs specimens from deep within Un'Goro Crater. She hopes that recovering four vibrant crystals from Shaper's Terrace will reveal how the raw elements dwell inside them.",
+ "sections": [
+  {
+   "title": "Stones of the Terrace",
+   "body": "Word has reached Mayena Earthseeker of potent formations resting in Shaper's Terrace, far stronger than the common stones of the crater floor. These stones are said to bind the raw elements inside them. If you make the journey into Un'Goro, she asks you to gather four distinct specimens: moist, charged, noxious, and fiery. With them in hand, she hopes to understand the primal power held within the crater.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mayena Earthseeker?",
+   "aliases": [
+    "who gives crystalline elements",
+    "who wants the crystals",
+    "who is mayena earthseeker"
+   ],
+   "answer": "Mayena Earthseeker is a researcher investigating mineral formations who seeks potent elemental specimens from Un'Goro Crater."
+  },
+  {
+   "q": "Where is Shaper's Terrace?",
+   "aliases": [
+    "where is shaper's terrace",
+    "shaper's terrace location",
+    "where to find the crystals"
+   ],
+   "answer": "Shaper's Terrace is a little-known site situated in Un'Goro Crater where unusually large and potent crystals can be found."
+  },
+  {
+   "q": "What kinds of crystals does Mayena need?",
+   "aliases": [
+    "what crystals are needed",
+    "which crystals does mayena want",
+    "crystalline elements crystal types"
+   ],
+   "answer": "She seeks four distinct varieties from Shaper's Terrace: a moist crystal, a charged crystal, a noxious crystal, and a fiery crystal."
+  },
+  {
+   "q": "Why does Mayena want these crystals?",
+   "aliases": [
+    "why study the crystals",
+    "what do the crystals do",
+    "power of un'goro crystals"
+   ],
+   "answer": "Word has reached Mayena that these peculiar formations hold the raw essence of the elements themselves within their structure."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "charged crystal",
+  "crystalline elements",
+  "fiery crystal",
+  "mayena earthseeker",
+  "moist crystal",
+  "noxious crystal",
+  "shaper's terrace",
+  "un'goro crater"
+ ],
+ "related": [
+  "zone:ungoro",
+  "subzone:shaper-s-terrace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Crystalline Elements"
+ ]
+}

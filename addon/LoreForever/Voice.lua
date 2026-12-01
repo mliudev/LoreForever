@@ -48,6 +48,7 @@ local QUEST_GIVERS = "LoreForever_Voice_QuestGivers"   -- the quest givers' voic
 -- zones' share of the first, inside the main download (LOR-1408): a copy of its recordings, so a player with only the
 -- add-on hears the givers there, and one clip plays whichever of the two packs has it.
 local QUEST_GIVER_PACKS = { QUEST_GIVERS .. "_Start", QUEST_GIVERS, QUEST_GIVERS .. "2", QUEST_GIVERS .. "3", QUEST_GIVERS .. "4" }
+Voice.GiverPacks = QUEST_GIVER_PACKS
 -- Where players get voice packs (the site's Downloads page). Players type it, so keep it short.
 Voice.DOWNLOADS = "loreforeverwow.com/downloads"
 local AUTO = "auto"
@@ -185,6 +186,7 @@ end
 
 Voice.active, Voice.chain, Voice.stats, Voice.total, Voice.provided, Voice.servedBy = {}, {}, {}, 0, {}, {}
 Voice.questPaths, Voice.questServed = {}, {}   -- quest dialogue picked for an open quest window (Voice.QuestClip)
+Voice.gossipPaths, Voice.gossipServed = {}, {}   -- gossip dialogue picked for an open gossip window (GossipVoice)
 Voice.questWords = {}   -- what it reads, when that isn't the window's text (a recording in another language, Voice.QuestClip)
 Voice.questTitles = {}  -- and the quest's title in that language, for the subtitles and the player
 
@@ -229,6 +231,7 @@ local function prefs()
   end
   return s
 end
+Voice.Prefs = prefs
 
 -- The voice the old one-voice picker shows: the first ticked one in the list ("auto", a pack name), or "none".
 function Voice.Current()
@@ -328,6 +331,7 @@ local function ensure(name)
   if reason == "COMBAT" then Voice.deferred = true end
   if data and not Voice.Unusable(name) then return data end   -- the language may only be known once loaded
 end
+Voice.Ensure = ensure
 
 -- Why the default voice can't play in the language shown: its pack is in another language (loaded to read its .toc
 -- if need be), or it isn't installed. Returns the words and the reason code, like Voice.Unusable.
@@ -484,6 +488,7 @@ local function withExtensions(name)
   end
   return out
 end
+Voice.WithExtensions = withExtensions
 
 -- A community voice is a text and voice pack (Mike, 10/12: "it's bad if only text shows just because our text
 -- changes"). Its Clips.lua carries, beside each recording, the exact words it was recorded from (P.scopedClips):
@@ -758,6 +763,7 @@ local function packOf(key)
   if key == AUTO then return Voice.DefaultPack() end
   return Voice.InLanguage(key)
 end
+Voice.PackOfKey = packOf
 
 -- Narrator families (voice pack layering, option A: Mike, 10/21). The top narrator's gender is the family's. A man's
 -- and a woman's narrator fill in for each other (Mike, 11/1: hearing the story in the other narrator's voice beats
@@ -860,6 +866,7 @@ function Voice.Refresh(sameClips)
     end
     Voice.active, Voice.servedBy, Voice.provided, Voice.total = active, served, provided, total
     Voice.questRanked, Voice.questPaths, Voice.questServed = {}, {}, {}
+    Voice.gossipPaths, Voice.gossipServed = {}, {}
     Voice.chain, Voice.stats, Voice.ready, Voice.deferred = valid and { edition.voiceName } or {}, {}, true, nil
     return
   end
@@ -1004,14 +1011,15 @@ function Voice.Refresh(sameClips)
   -- (Voice.ScopedClip, Voice.active) and still play.
   Voice.active, Voice.chain, Voice.stats, Voice.total, Voice.ready = active, chain, stats, total, true
   Voice.provided, Voice.servedBy = provided, servedBy
+  Voice.gossipPaths, Voice.gossipServed = {}, {}
 end
 
 -- The voice (its pack name) that plays a clip and the file it plays first, or nil if no voice has the clip.
 function Voice.Resolve(id)
   if not ns.Lang.ValidateEdition() then return nil end
   if not Voice.ready then Voice.Refresh() end
-  local paths = Voice.active[id] or Voice.questPaths[id]
-  return Voice.servedBy[id] or Voice.questServed[id], paths and paths[1]
+  local paths = Voice.active[id] or Voice.questPaths[id] or Voice.gossipPaths[id]
+  return Voice.servedBy[id] or Voice.questServed[id] or Voice.gossipServed[id], paths and paths[1]
 end
 
 -- A narrator filling in (Mike, 11/1): when a story is told by a voice of the other gender than the player's top
@@ -1425,7 +1433,9 @@ function Voice.HasAudio(key)
   if not ns.Lang.ValidateEdition() then return false end
   if isQuestClip(key) and not Voice.QuestDialogue() and not Voice.askedClips[key] then return false end
   if not Voice.ready then Voice.Refresh() end
-  return key ~= nil and (Voice.active[key] or Voice.questPaths[key]) ~= nil
+  return key ~= nil and ((Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key]) ~= nil
+    or (ns.GossipVoice ~= nil and type(key) == "string" and key:sub(1, 7) == "gossip:"
+      and ns.GossipVoice.PathsFor(key) ~= nil))
 end
 
 -- Recheck permission at every real audio start, including queues and restored playback targets.
@@ -1945,7 +1955,7 @@ end
 
 function Voice.TransportFor(key, pack)
   if not Voice.HasAudio(key) then return nil end
-  for _, path in ipairs(Voice.active[key] or Voice.questPaths[key] or {}) do
+  for _, path in ipairs(Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key] or {}) do
     local source = Voice.PackOf(path)
     local row = (not pack or source == pack) and Voice.Transport(key, source)
     if row then return row end
@@ -1958,7 +1968,7 @@ function Voice.ClipLength(key)
   if not (key and Voice.HasAudio(key)) then return nil end
   local row = Voice.TransportFor(key)
   if row and finite(row.duration) then return row.duration end
-  for _, path in ipairs(Voice.active[key] or Voice.questPaths[key] or {}) do
+  for _, path in ipairs(Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key] or {}) do
     local pack = Voice.PackOf(path)
     local n = pack and Voice.PackLength(ns.Packs.data[pack], key)
     if n then return n end
@@ -2139,7 +2149,7 @@ end
 
 function Voice.Play(key, options)
   if not Voice.CanPlay(key) then return false end
-  local paths = Voice.HasAudio(key) and (Voice.active[key] or Voice.questPaths[key])
+  local paths = Voice.HasAudio(key) and (Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key])
   if not paths or not _G.PlaySoundFile then return false end
   Voice.Stop()
   local continuing = options and type(options.pack) == "string" and finite(options.offset)
@@ -3046,6 +3056,7 @@ local function npcRace()
   if race == "" then return nil end
   return SPEAKER_RACE[race] or race
 end
+Voice.NpcRace = npcRace
 
 -- The quest givers' recording of a clip for a quest giver of this gender, if it's current and fits them: its path, the
 -- fingerprint rows of the words it reads and the pack. window: the quest window's own page, where the NPC in front of
@@ -3074,6 +3085,7 @@ local function voiced(data, race)
   end
   return set[race] == true
 end
+Voice.Voiced = voiced
 
 -- The first of the quest givers' packs (levels 1-20, 21-40, 41-55, 56+) that has a current recording of the clip.
 local function giverClip(id, want, window)
@@ -3534,6 +3546,7 @@ local function greetingLeft()
   if guid:sub(1, 9) ~= "Creature-" and guid:sub(1, 8) ~= "Vehicle-" then return 0 end
   return math.max(0, Voice.greetedAt + GREETING_SECONDS - now())
 end
+Voice.GreetingLeft = greetingLeft
 
 -- Every page of the quest that has words can play from the voices installed (LOR-1408: only a whole quest starts by
 -- itself; a partly recorded one keeps its play button and plays what exists when asked).
@@ -3631,6 +3644,7 @@ local function syncSpokenRuntime()
     Voice.otherVoice = Voice.FindOtherVoice()
   end
 end
+Voice.SyncSpoken = syncSpokenRuntime
 
 -- for the play button and UI.QuestPageClip.
 function Voice.OnQuestFrame(kind, recorded, again)

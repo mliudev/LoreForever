@@ -161,6 +161,11 @@ function Sub.TextFor(target, clip)
     text = clip.text
     title = clip.title or title
   end
+  if type(key) == "string" and key:sub(1, 7) == "gossip:" then
+    local gtext = Sub.Spoken(text or target.text or "")
+    if not gtext:find("%S") then return nil end
+    return ns.Voice.Plain(target.label or ""), gtext
+  end
   local qkind = key:match("^quest:%d+#(%a+)$")
   if not text and qkind then
     -- A recording in Lore Forever's language over the game's English page shows its own words (Voice.QuestClip);

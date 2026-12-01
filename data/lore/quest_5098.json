@@ -1,0 +1,78 @@
+{
+ "key": "quest:5098",
+ "type": "quest",
+ "name": "All Along the Watchtowers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5098
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Executor Derrington at the Bulwark needs the four watchtowers of Andorhal marked with a Beacon Torch. Carrying flame directly into each doorway establishes clear bearings over the Scourge stronghold in the Western Plaguelands.",
+ "sections": [
+  {
+   "title": "Signals in the Ruins",
+   "body": "Four stone watchtowers still loom over the plagued streets of Andorhal. High Executor Derrington needs each one designated by flame from the doorway, ensuring Forsaken forces can pinpoint the Scourge strongpoints across the ruined city. Once the fires are lit, Derrington expects your return at the Bulwark.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking to mark the watchtowers?",
+   "aliases": [
+    "who gives this quest",
+    "where is derrington",
+    "who wants the towers marked"
+   ],
+   "answer": "High Executor Derrington commands the Forsaken outpost at the Bulwark, on the border of the Western Plaguelands."
+  },
+  {
+   "q": "How do you mark each tower?",
+   "aliases": [
+    "what is the beacon torch",
+    "how to mark towers",
+    "marking andorhal towers"
+   ],
+   "answer": "You hold the Beacon Torch within the threshold of each watchtower doorway in Andorhal until the signal is set."
+  },
+  {
+   "q": "How many towers need to be marked?",
+   "aliases": [
+    "how many towers in andorhal",
+    "watchtower count andorhal"
+   ],
+   "answer": "There are four watchtowers standing inside the ruins of Andorhal that require marking."
+  },
+  {
+   "q": "Where do you return after marking the towers?",
+   "aliases": [
+    "where to return beacon torch",
+    "where does beacon torch go"
+   ],
+   "answer": "Bring the Beacon Torch back to High Executor Derrington at the Bulwark once all four towers are marked."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "all along the watchtowers",
+  "andorhal",
+  "beacon torch",
+  "bulwark",
+  "derrington",
+  "watchtowers",
+  "western plaguelands"
+ ],
+ "related": [
+  "npc:high-executor-derrington",
+  "subzone:andorhal",
+  "subzone:bulwark",
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: All Along the Watchtowers"
+ ]
+}

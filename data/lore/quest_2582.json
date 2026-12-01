@@ -1,0 +1,68 @@
+{
+ "key": "quest:2582",
+ "type": "quest",
+ "name": "Rage of Ages",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2582
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Drazial requires fresh beast trophies gathered from across the wastes. Bringing him snickerfang jowls, blasted boar lungs, and a scorpok pincer satisfies the bloodmage's strange demands.",
+ "sections": [
+  {
+   "title": "Reagents of the Wastes",
+   "body": "The beasts of the red wastes carry strange vigor in their organs and claws. Hunting them down provides the three snickerfang jowls, two blasted boar lungs, and solitary scorpok pincer Bloodmage Drazial expects. Once gathered, the bloody trophies belong in the hands of the waiting bloodmage.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who needs these beast parts?",
+   "aliases": [
+    "who wants the beast parts",
+    "drazial request",
+    "who is drazial"
+   ],
+   "answer": "Bloodmage Drazial seeks beast parts from the wastes. He asks for snickerfang jowls, blasted boar lungs, and a scorpok pincer."
+  },
+  {
+   "q": "What items does Bloodmage Drazial ask for?",
+   "aliases": [
+    "rage of ages reagents",
+    "what does drazial want",
+    "drazial beast parts"
+   ],
+   "answer": "Drazial requires three snickerfang jowls, two blasted boar lungs, and one scorpok pincer brought to him in the wastes."
+  },
+  {
+   "q": "Which creatures yield the materials Drazial requires?",
+   "aliases": [
+    "where to get snickerfang jowls",
+    "what beasts to hunt",
+    "creatures for drazial"
+   ],
+   "answer": "The required materials come from the local snickerfangs, blasted boars, and scorpoks roaming the region."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted boar lungs",
+  "bloodmage drazial",
+  "drazial",
+  "rage of ages",
+  "scorpok pincer",
+  "snickerfang jowls"
+ ],
+ "related": [
+  "npc:bloodmage-drazial",
+  "quest:2581"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rage of Ages"
+ ]
+}

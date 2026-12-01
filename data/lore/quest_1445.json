@@ -1,0 +1,74 @@
+{
+ "key": "quest:1445",
+ "type": "quest",
+ "name": "The Temple of Atal'Hakkar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1445
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In the sunken halls of the Temple of Atal'Hakkar, dark idols hold the lingering taint of the Blood God. Fel'zerul in Stonard calls on you to recover twenty of these fetishes before their threat grows.",
+ "sections": [
+  {
+   "title": "Relics of Hakkar",
+   "body": "Deep within the sunken temple of the Atal'ai, twenty fetishes of Hakkar await recovery. Fel'zerul believes that gathering these idols is crucial for the safety of Stonard and the swamp. Once you bring them back to the outpost, he intends to see the dark relics dealt with immediately.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Fel'zerul?",
+   "aliases": [
+    "who is fel'zerul",
+    "where is fel'zerul",
+    "felzerul stonard"
+   ],
+   "answer": "Fel'zerul waits in the Horde settlement of Stonard, seeking champions to bring him the fetishes of Hakkar."
+  },
+  {
+   "q": "What are the Fetishes of Hakkar?",
+   "aliases": [
+    "what are the fetishes",
+    "fetishes of hakkar",
+    "fetish purpose"
+   ],
+   "answer": "They are twenty relics tied to Hakkar that Fel'zerul insists must be dealt with swiftly once gathered."
+  },
+  {
+   "q": "Where is Stonard?",
+   "aliases": [
+    "where is stonard",
+    "stonard location",
+    "fel'zerul location"
+   ],
+   "answer": "Stonard is the Horde stronghold situated in the eastern swamplands, where Fel'zerul receives travelers willing to face Hakkar's influence."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "Fel'zerul looks to champions of the Horde to recover these foul idols before the power of Hakkar spreads across the swamp."
+  }
+ ],
+ "keywords": [
+  "fel'zerul",
+  "fetishes of hakkar",
+  "hakkar",
+  "horde",
+  "stonard",
+  "the temple of atal'hakkar"
+ ],
+ "related": [
+  "npc:fel-zerul",
+  "subzone:stonard",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Temple of Atal'Hakkar"
+ ]
+}

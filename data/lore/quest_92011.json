@@ -1,0 +1,83 @@
+{
+ "key": "quest:92011",
+ "type": "quest",
+ "name": "Rubble Rummage",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92011
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kaylaena needs salvage from an abandoned mountain Horde encampment past Elderwild while preparing new building plans. Gathering discarded metal, old wire, and dried droppings from the ruins provides the raw stock she needs.",
+ "sections": [
+  {
+   "title": "Treasures in the Trash",
+   "body": "High in the mountain heights past Elderwild, the ruins of an old Horde encampment sit exposed to the elements. Kaylaena is preparing to build and needs raw salvage pulled from the debris. Abandoned wire, discarded scrap iron, and weathered droppings still litter the dirt, ready to be turned into useful materials.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Kaylaena?",
+   "aliases": [
+    "who wants the scrap metal",
+    "who is kaylaena",
+    "who gives rubble rummage"
+   ],
+   "answer": "Kaylaena asks for the salvage while sorting through building plans, hoping useful materials can be fashioned from whatever lies abandoned in the heights."
+  },
+  {
+   "q": "Where is the abandoned Horde encampment?",
+   "aliases": [
+    "where is the old horde base",
+    "horde camp location",
+    "where to find rubble rummage items"
+   ],
+   "answer": "The ruined camp sits high up the mountain slopes, past the settlement of Elderwild."
+  },
+  {
+   "q": "What materials are needed from the ruins?",
+   "aliases": [
+    "what items do i need to find",
+    "what to scavenge",
+    "rubble rummage items"
+   ],
+   "answer": "Kaylaena needs five lengths of frayed wire, five pieces of scrap metal, and five bits of calcified excrement gathered from the ruined camp."
+  },
+  {
+   "q": "Why does Kaylaena need calcified excrement?",
+   "aliases": [
+    "why collect bat droppings",
+    "what is calcified excrement for",
+    "why bat guano"
+   ],
+   "answer": "Kaylaena notes that despite being unpleasant refuse, the dried droppings still have practical uses for crafting and building."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, scavenging discarded wire and scrap metal from ruined encampments is familiar work for finding spare building parts."
+  }
+ ],
+ "keywords": [
+  "calcified excrement",
+  "elderwild",
+  "frayed wire",
+  "horde base",
+  "kaylaena",
+  "rubble rummage",
+  "scrap metal"
+ ],
+ "related": [
+  "topic:horde",
+  "item:scrap-metal-scrounging"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rubble Rummage"
+ ]
+}

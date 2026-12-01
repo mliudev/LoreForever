@@ -1,0 +1,61 @@
+{
+ "key": "quest:94256",
+ "type": "quest",
+ "name": "Craftsman's Writ: Frost Protection Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94256
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded trade writ calls for a single Frost Protection Potion to be prepared and brought to a specified destination. Because the document is transferable, any capable traveler holding the paper may fulfill the order for payment.",
+ "sections": [
+  {
+   "title": "A Trade Contract",
+   "body": "A transferable order written in faded ink calls for a Frost Protection Potion. The paper lists both the delivery spot and the promised coin, requiring whoever carries the note to provide the draft and settle the contract.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is being requested in this writ?",
+   "aliases": [
+    "what does the writ ask for",
+    "requested potion"
+   ],
+   "answer": "The order calls for a single Frost Protection Potion to be supplied alongside the document itself."
+  },
+  {
+   "q": "Can someone else deliver this order?",
+   "aliases": [
+    "who can fulfill the writ",
+    "can i trade this writ"
+   ],
+   "answer": "Yes. A note at the bottom explicitly marks the writ as transferable to another bearer."
+  },
+  {
+   "q": "Where does the potion need to go?",
+   "aliases": [
+    "how do i finish the order",
+    "where to bring frost protection potion"
+   ],
+   "answer": "The writ details a specific delivery location and payment terms, directing the bearer to bring both the potion and the note to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman",
+  "craftsman's writ",
+  "frost protection potion",
+  "potion",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Frost Protection Potion"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "key": "quest:92859",
+ "type": "quest",
+ "name": "Shroud of the Winter Wilds",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92859
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Evie Whirlbrew wants to craft a draught that conceals travelers from the demons guarding the path to Mount Hyjal. If her recipe succeeds, the blend of local feathers and fur will let explorers slip past the perils of Darkwhisper Gorge.",
+ "sections": [
+  {
+   "title": "A Way Through the Gorge",
+   "body": "Travelers have sought a way onto Mount Hyjal since the end of the Third War, but demonic forces bar Darkwhisper Gorge. In the frozen reaches of Winterspring, the alchemist Evie Whirlbrew believes native beasts hold the answer. She needs feathers from local owls and thick chimaera fur to concoct a mixture that helps a traveler blend into the snow.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Brewer's Draught",
+   "body": "Evie Whirlbrew brews her draught with the gathered materials, handing the fresh mixture over for you to test. The concoction provides imperfect camouflage suited only for Winterspring, meaning anyone relying on it must still keep their distance from watchful fiends.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Evie Whirlbrew want to brew this concoction?",
+   "aliases": [
+    "evie whirlbrew goal",
+    "why make shroud potion",
+    "darkwhisper gorge potion"
+   ],
+   "answer": "She hopes to create a draught that lets travelers blend into the snowy landscape and bypass the demons guarding Darkwhisper Gorge."
+  },
+  {
+   "q": "What ingredients does Evie Whirlbrew require?",
+   "aliases": [
+    "shroud ingredients",
+    "what does evie need",
+    "winter wilds items"
+   ],
+   "answer": "She requires chimaera fur and owl feathers gathered from native beasts across Winterspring."
+  },
+  {
+   "q": "Where does the draught work?",
+   "aliases": [
+    "does potion work anywhere",
+    "shroud of winter wilds location",
+    "where to use shroud"
+   ],
+   "answer": "The concoction is brewed specifically to match the local surroundings and works only within Winterspring."
+  },
+  {
+   "q": "Does the mixture grant complete invisibility?",
+   "aliases": [
+    "is shroud potion full stealth",
+    "does shroud make you invisible",
+    "can demons see through shroud"
+   ],
+   "answer": "No, it merely helps you blend in with the snowy terrain. Hostile creatures will still spot anyone who gets too close."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alchemy",
+  "chimaera fur",
+  "concoction",
+  "darkwhisper gorge",
+  "evie whirlbrew",
+  "mount hyjal",
+  "owl feathers",
+  "winterspring"
+ ],
+ "related": [
+  "subzone:darkwhisper-gorge",
+  "zone:winterspring",
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Shroud of the Winter Wilds"
+ ]
+}

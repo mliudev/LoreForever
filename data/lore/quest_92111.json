@@ -1,0 +1,64 @@
+{
+ "key": "quest:92111",
+ "type": "quest",
+ "name": "Of Friend and Fur",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92111
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A furbolg acknowledges your efforts and extends an offer of goodwill. You are invited into Barkskin Burrow to speak with Osi, who is open to granting an outsider more opportunities to aid the tribe.",
+ "sections": [
+  {
+   "title": "A Welcoming Paw",
+   "body": "Barkskin Burrow opens its den to you after you prove your willingness to help the tribe. Inside waits Osi, a furbolg known for her open paws, ready to see what an outsider can do for her kind.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Osi?",
+   "aliases": [
+    "who is osi",
+    "where is osi",
+    "osi furbolg"
+   ],
+   "answer": "Osi is a welcoming furbolg residing inside Barkskin Burrow who is willing to offer outsiders a chance to help her people."
+  },
+  {
+   "q": "What is Barkskin Burrow?",
+   "aliases": [
+    "where is barkskin burrow",
+    "barkskin burrow den"
+   ],
+   "answer": "Barkskin Burrow is the furbolg den where Osi makes her home."
+  },
+  {
+   "q": "Why are the furbolgs letting you into their den?",
+   "aliases": [
+    "why do furbolgs trust you",
+    "furbolg goodwill"
+   ],
+   "answer": "They see an outsider trying to help, and they return goodwill over time to those who show it first."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "den",
+  "furbolg",
+  "of friend and fur",
+  "osi"
+ ],
+ "related": [
+  "topic:furbolg"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Of Friend and Fur"
+ ]
+}

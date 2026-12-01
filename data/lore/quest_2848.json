@@ -1,0 +1,67 @@
+{
+ "key": "quest:2848",
+ "type": "quest",
+ "name": "Wild Leather Shoulders",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2848
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pratt McGrubben requires materials out at Feathermoon Stronghold to fashion wild leather shoulders. He asks you to gather six thick armor kits and a rare wildvine before work can begin.",
+ "sections": [
+  {
+   "title": "Supplies for the Craftsman",
+   "body": "Out at Feathermoon Stronghold, Pratt McGrubben waits for materials to stitch sturdy wild leather shoulder armor. He needs six thick armor kits along with a stem of wildvine to finish his work, and he looks to you to deliver them across the waters of Feralas.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who needs the leather shoulder supplies?",
+   "aliases": [
+    "who gives wild leather shoulders",
+    "who is pratt mcgrubben",
+    "who wants the armor kits"
+   ],
+   "answer": "Pratt McGrubben asks for the supplies at Feathermoon Stronghold."
+  },
+  {
+   "q": "What materials does Pratt McGrubben need?",
+   "aliases": [
+    "what items needed for wild leather shoulders",
+    "wild leather shoulders materials",
+    "wild leather shoulders required items"
+   ],
+   "answer": "He requires six thick armor kits and one wildvine."
+  },
+  {
+   "q": "Where is Pratt McGrubben stationed?",
+   "aliases": [
+    "where is pratt mcgrubben",
+    "where to turn in wild leather shoulders",
+    "feathermoon stronghold leatherworker"
+   ],
+   "answer": "Pratt McGrubben is located at Feathermoon Stronghold off the coast of Feralas."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feathermoon stronghold",
+  "feralas",
+  "pratt mcgrubben",
+  "thick armor kits",
+  "wild leather shoulders",
+  "wildvine"
+ ],
+ "related": [
+  "subzone:feathermoon-stronghold-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Leather Shoulders"
+ ]
+}

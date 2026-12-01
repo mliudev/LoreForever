@@ -1,0 +1,78 @@
+{
+ "key": "quest:4981",
+ "type": "quest",
+ "name": "Operative Bijou",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4981
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word has come to find Operative Bijou inside the smoking corridors of Blackrock Spire. No one knows whether she survived the mountain or fell to the dangers lurking within its depths.",
+ "sections": [
+  {
+   "title": "Into the Spire",
+   "body": "Someone needs to know whether Operative Bijou still draws breath within Blackrock Spire. The mountain halls are treacherous, and she has not reported back from the dark iron depths. You venture into the smoking citadel to track down her trail.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Matter of Coin",
+   "body": "Bijou is found alive inside the fortress, having taken private employment on the side. She admits she took work from Kibler because the goblin pays far better than the K.E.F., though she insists she never came to collect beasts or eggs.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Operative Bijou?",
+   "aliases": [
+    "who is bijou",
+    "where is bijou",
+    "bijou blackrock spire"
+   ],
+   "answer": "Bijou is an operative sent deep into Blackrock Spire who has taken work from a goblin named Kibler."
+  },
+  {
+   "q": "Why are you searching for Bijou?",
+   "aliases": [
+    "who sent me to blackrock spire",
+    "why go to blackrock spire"
+   ],
+   "answer": "You head into the volcanic halls of Blackrock Spire to discover Bijou's fate and see if she survived."
+  },
+  {
+   "q": "Who is Kibler?",
+   "aliases": [
+    "who is kibler",
+    "why kibler pay bijou"
+   ],
+   "answer": "Kibler is an eccentric goblin who offers handsome coin, though Bijou insists her true loyalties remain unbroken."
+  },
+  {
+   "q": "What is the K.E.F.?",
+   "aliases": [
+    "what is kef",
+    "bijou kef"
+   ],
+   "answer": "The K.E.F. is an organization Bijou belongs to, though she admits its pay fell far short of Kibler's offers."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bijou",
+  "blackrock spire",
+  "goblin",
+  "k.e.f.",
+  "kibler",
+  "operative bijou"
+ ],
+ "related": [
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Operative Bijou"
+ ]
+}

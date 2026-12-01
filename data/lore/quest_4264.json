@@ -1,0 +1,67 @@
+{
+ "key": "quest:4264",
+ "type": "quest",
+ "name": "A Crumpled Up Note",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4264
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have uncovered a battered message that carries unexpected promise. Marshal Windsor would want to see its contents, for the writing upon it may revive hope when little remains.",
+ "sections": [
+  {
+   "title": "A Spark of Hope",
+   "body": "A discarded parchment has fallen into your hands, battered and crushed but still readable. Marshal Windsor has languished with little cause for optimism, yet the words scribbled across this paper might change that. Carrying it to him could offer the marshal a reason to believe his cause is not entirely lost.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who should see this note?",
+   "aliases": [
+    "who gets the note",
+    "crumpled note turn in",
+    "who wants the note"
+   ],
+   "answer": "Marshal Windsor should receive it, as the writing on the parchment directly concerns him."
+  },
+  {
+   "q": "What does the parchment offer Marshal Windsor?",
+   "aliases": [
+    "why does windsor want this",
+    "what is in the note",
+    "why note matters"
+   ],
+   "answer": "The message offers a glimmer of hope to a marshal who has had very little reason to believe in his fortunes."
+  },
+  {
+   "q": "What condition is the paper in?",
+   "aliases": [
+    "note condition",
+    "what does note look like"
+   ],
+   "answer": "It is wrinkled and crushed, but the text upon it remains intact enough to read."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crumpled up note",
+  "hope",
+  "marshal windsor",
+  "message",
+  "note",
+  "parchment",
+  "windsor"
+ ],
+ "related": [
+  "quest:4241"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Crumpled Up Note"
+ ]
+}

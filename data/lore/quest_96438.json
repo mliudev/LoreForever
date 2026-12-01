@@ -1,0 +1,87 @@
+{
+ "key": "quest:96438",
+ "type": "quest",
+ "name": "Battle at the Mannoroc Coven",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96438
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word reaches Nigel's Point that wielders of holy magic clashed with warlocks at the Mannoroc Coven. You are sent into the wastes of Desolace to learn who fought there and discover if one of your own has fallen.",
+ "sections": [
+  {
+   "title": "Word from Nigel's Point",
+   "body": "Word has reached Nigel's Point of a sudden clash among the demon-haunted ruins of Desolace. Travelers speak of blinding holy power unleashed against the warlocks of the Mannoroc Coven. If a brother of the Light fought there, or fell in the dust, you must discover what took place.",
+   "spoiler": 0
+  },
+  {
+   "title": "Fallen in the Dust",
+   "body": "Among the fallen at the Mannoroc Coven, a shattered warhammer rests amid the dead. The slain do not belong to common travelers. Fallen zealots of the Scarlet Crusade lie scattered across the dirt alongside the warlocks of the Burning Blade.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What happened at the Mannoroc Coven?",
+   "aliases": [
+    "what happened at mannoroc coven",
+    "who fought at mannoroc coven"
+   ],
+   "answer": "Word reached Nigel's Point that a violent clash broke out between warlocks and champions wielding powerful holy magic. You are sent to uncover who fought there and whether any brethren fell."
+  },
+  {
+   "q": "Who asks you to investigate the skirmish?",
+   "aliases": [
+    "who sends you to mannoroc coven",
+    "who wants the battle investigated"
+   ],
+   "answer": "A brother of your order heard travelers speaking of holy magic used against the coven's warlocks and asks you to discover if your kin were involved."
+  },
+  {
+   "q": "Where did the rumor of the battle come from?",
+   "aliases": [
+    "where is nigels point",
+    "what is nigels point"
+   ],
+   "answer": "Nigel's Point is an Alliance outpost in Desolace where travelers pass through and trade news from across the wastes."
+  },
+  {
+   "q": "What is the Mannoroc Coven?",
+   "aliases": [
+    "what is mannoroc coven",
+    "mannoroc coven lore"
+   ],
+   "answer": "The Mannoroc Coven is a gathering of demon-worshiping warlocks located within the arid wastes of Desolace."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin, news of holy magic clashing with warlocks in Desolace strikes close to your order. If a fellow sworn servant of the Light fought or fell among the demons, their fate demands answers."
+  }
+ ],
+ "keywords": [
+  "burning blade",
+  "desolace",
+  "holy magic",
+  "mannoroc coven",
+  "nigel's point",
+  "scarlet crusade",
+  "warlocks"
+ ],
+ "related": [
+  "subzone:mannoroc-coven",
+  "zone:desolace",
+  "topic:light",
+  "topic:scarlet-crusade",
+  "topic:warlock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Battle at the Mannoroc Coven"
+ ]
+}

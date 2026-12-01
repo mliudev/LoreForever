@@ -1,0 +1,74 @@
+{
+ "key": "quest:92594",
+ "type": "quest",
+ "name": "Kindling, Kinda",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92594
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kaylaena Springwhisper wants the corrupted scrub around the Tainted Foothills cleared before it chokes nearby machinery. The foul brush burns hot enough to feed a furnace, yet tangles up gears when left to spread unchecked.",
+ "sections": [
+  {
+   "title": "Weeds in the Machinery",
+   "body": "Around the workshop in the Tainted Foothills, twisted shrubbery creeps across the slopes below the mountain. Kaylaena Springwhisper watches the overgrowth with practical concern. While the dried brush makes useful fuel for a small furnace, living vines foul moving gears and catch on passing boots. Clearing the hills keeps the workshop running freely.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks you to clear the brush?",
+   "aliases": [
+    "who gives kindling kinda",
+    "kindling kinda questgiver",
+    "who is kaylaena springwhisper"
+   ],
+   "answer": "Kaylaena Springwhisper asks for help clearing the growth from her workshop in the Tainted Foothills."
+  },
+  {
+   "q": "Why does Kaylaena want the shrubs destroyed?",
+   "aliases": [
+    "why clear the shrubs",
+    "why destroy tainted shrubbery",
+    "tainted shrubbery purpose"
+   ],
+   "answer": "The twisting vines pose a hazard by catching on boots and jamming mechanical gears, even though dried pieces can feed a furnace."
+  },
+  {
+   "q": "Where is the workshop located?",
+   "aliases": [
+    "kaylaena springwhisper location",
+    "tainted foothills workshop",
+    "where to find kindling kinda"
+   ],
+   "answer": "The workshop sits within the Tainted Foothills, right along the mountain slopes."
+  },
+  {
+   "q": "What will happen to the cleared shrubs?",
+   "aliases": [
+    "what happens to the dead shrubs",
+    "furnace fuel shrubs",
+    "collecting the brush"
+   ],
+   "answer": "Kaylaena intends to gather the withered weeds herself once they dry out, using the wood to stoke a small furnace."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "kaylaena springwhisper",
+  "kindling kinda",
+  "mountain",
+  "tainted foothills",
+  "tainted shrubbery",
+  "workshop"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Kindling, Kinda"
+ ]
+}

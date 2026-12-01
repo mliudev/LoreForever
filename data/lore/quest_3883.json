@@ -1,0 +1,68 @@
+{
+ "key": "quest:3883",
+ "type": "quest",
+ "name": "Alien Ecology",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3883
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Hol'anyee Marshal needs a scraping from the Gorishi hive hatcheries in Un'Goro Crater. Securing it requires heading deep into the chambers where larval spawns hang from the walls.",
+ "sections": [
+  {
+   "title": "Into the Hive",
+   "body": "Beneath the soil of Un'Goro Crater, the Gorishi swarm tends to its brood inside humid hatcheries. Hol'anyee Marshal seeks a scraping taken directly from those living walls, using a specialized glass vial. Finding the right resin means pushing deep underground into the chambers where larval spawns cling overhead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the hive wall sample?",
+   "aliases": [
+    "who needs the sample",
+    "where to take the sample",
+    "alien ecology giver"
+   ],
+   "answer": "Hol'anyee Marshal waits in Un'Goro Crater to study the sample scraped from the hive walls."
+  },
+  {
+   "q": "Where can you find the hive wall sample?",
+   "aliases": [
+    "where is the gorishi hive sample",
+    "which chambers have the sample",
+    "larval spawn chambers"
+   ],
+   "answer": "You can scrape the sample from the walls of the Gorishi hatcheries, specifically within the chambers where larval spawns hang."
+  },
+  {
+   "q": "What do you use to gather the sample?",
+   "aliases": [
+    "tool for collecting sample",
+    "how to scrape hive wall",
+    "scraping vial use"
+   ],
+   "answer": "You take the sample by using a scraping vial directly against the hatchery walls."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alien ecology",
+  "gorishi",
+  "hatchery",
+  "hive wall sample",
+  "hol'anyee marshal",
+  "scraping vial",
+  "un'goro crater"
+ ],
+ "related": [
+  "zone:ungoro"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Alien Ecology"
+ ]
+}

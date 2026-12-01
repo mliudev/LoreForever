@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "A stranger asks you to bring a faintly glowing branch and a feather to Ketharas, an oldstone living in a cave near Hyjal. The staff's magic may mark a grave turning point on the mountain.",
+ "summary": "Curious Crow sends you to Ketharas in his Hyjal cave with a faintly glowing branch and her feather. She fears an unseen shadow is falling over the mountain.",
  "sections": [
   {
    "title": "A Message for Ketharas",
-   "body": "Near Hyjal, someone who calls you Dirtwalker entrusts you with a faintly glowing branch and a feather for Ketharas. The oldstone lives in a cave south of the stranger. They trust him with a grave matter and fear an unseen shadow is falling over the mountain.",
+   "body": "Calling you Dirtwalker, Curious Crow entrusts you with a faintly glowing branch she calls a staff, along with one of her feathers. She sends them south to Ketharas, an oldstone she deems one of the few mortals reliable enough for so grave a matter.",
    "spoiler": 0
   },
   {
@@ -32,7 +32,7 @@
     "oldstone guy",
     "who is the oldstone"
    ],
-   "answer": "Ketharas is an oldstone who lives in a cave south of the stranger who sends you to him. The stranger considers him reliable."
+   "answer": "Ketharas is an oldstone living in a cave south of Curious Crow, who considers him reliable."
   },
   {
    "q": "What am I carrying to Ketharas?",
@@ -41,7 +41,7 @@
     "staff and feather",
     "branch delivery"
    ],
-   "answer": "You carry a faintly glowing branch, called a staff by the stranger, and their feather to Ketharas."
+   "answer": "You carry a faintly glowing branch, which Curious Crow calls a staff, along with her feather."
   },
   {
    "q": "Where does Ketharas live?",
@@ -50,7 +50,7 @@
     "oldstone cave",
     "cave south"
    ],
-   "answer": "Ketharas lives in a cave south of the stranger who gives you the branch and feather."
+   "answer": "Ketharas lives in a cave south of Curious Crow on Mount Hyjal."
   },
   {
    "q": "Why does the stranger trust Ketharas?",
@@ -59,7 +59,7 @@
     "is oldstone reliable",
     "trust the oldstone"
    ],
-   "answer": "The stranger calls Ketharas reliable and trusts him with a grave matter."
+   "answer": "Curious Crow calls Ketharas reliable and one of the few mortals she trusts with a grave matter."
   },
   {
    "q": "What does the stranger fear?",
@@ -68,7 +68,7 @@
     "what's happening on the mountain",
     "hyjal danger"
    ],
-   "answer": "The stranger fears that an unseen shadow is falling over Hyjal."
+   "answer": "Curious Crow fears that an unseen shadow is falling over Hyjal."
   }
  ],
  "angles": [],

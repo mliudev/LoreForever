@@ -18723,9 +18723,9 @@
     "item:whitestone-oak-lumber": {
       "1": [
         {
-          "duration": 13.453061224489796,
-          "file": "Audio/Transport/full_item_whitestone-oak-lumber-c502a9ff910c025335e8/1-0000.mp3",
-          "sha256": "63148d2cd41f4009db4d0eaf8cc35f367e11dba36c4664efed42bdac0f1817f5",
+          "duration": 12.93061224489796,
+          "file": "Audio/Transport/full_item_whitestone-oak-lumber-7777b151bd52fdc22242/1-0000.mp3",
+          "sha256": "4010ec1b48c207107910c43a80f3dea856349206076cf350a1c6790338dd144a",
           "start": 0
         }
       ],
@@ -18737,21 +18737,21 @@
         ]
       },
       "fullHash": "5c0361",
-      "generation": "7ebdc91e94a20690e44e",
+      "generation": "bb2adf64ac7a1724d990",
       "hash": "5c0361",
       "source": {
-        "duration": 13.479184,
+        "duration": 12.956735,
         "file": null,
-        "sha256": "c502a9ff910c025335e84baac95a235bdf1fa2b490213106a5cab51e137308dd"
+        "sha256": "7777b151bd52fdc22242663c2635e5d2f149deee94e9995b52a8f261f04f700e"
       },
       "text": "Whitestone Oak Lumber. Beneath Moonbrook, the Defias shape Whitestone Oak Lumber for their fleet. Its strength also draws Alliance smiths seeking a haft for a sacred weapon."
     },
     "item:wildmane-cleansing-totem": {
       "1": [
         {
-          "duration": 41.48244897959184,
-          "file": "Audio/Transport/full_item_wildmane-cleansing-totem-478b9befb6e244097301/1-0000.mp3",
-          "sha256": "7021c046ab77c3e64763f3793ef2e86758083eaf63de59dab14e9a8eccd72595",
+          "duration": 47.02040816326531,
+          "file": "Audio/Transport/full_item_wildmane-cleansing-totem-237c9cc0e3dd7d31da12/1-0000.mp3",
+          "sha256": "3c1511472132dbb9d989f0aafc6075f2a84c56a566d1dca1f59631bb57c6d6b0",
           "start": 0
         }
       ],
@@ -18762,15 +18762,15 @@
           "1"
         ]
       },
-      "fullHash": "37856a",
-      "generation": "5dcbefed432b748fb3d0",
-      "hash": "37856a",
+      "fullHash": "7947aa",
+      "generation": "d18a5925043817a900ed",
+      "hash": "7947aa",
       "source": {
-        "duration": 41.508571,
+        "duration": 47.046531,
         "file": null,
-        "sha256": "478b9befb6e244097301165261f6eb85c56b4ff7f5d84fd5a6af1e69637cf24d"
+        "sha256": "237c9cc0e3dd7d31da122e2e6921f98d94fbc724e46025118b8e764429b0c4b7"
       },
-      "text": "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The Wildmane Water Well still needs cleansing. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nAfter the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn crafts a final totem for the well north of Thunder Bluff. Natural spirits fill it, and it purifies the fetid water so life can nourish the plains again."
+      "text": "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The tauren hold Mulgore's wells sacred, and one of them still runs foul. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nNorth of Thunder Bluff, the Wildmane Water Well awaits the final rite now that Winterhoof and Thunderhorn run clear. Mull Thunderhorn crafts its last totem, and natural spirits fill it to purify the fetid water so life can nourish the plains again."
     },
     "item:wiley-s-note": {
       "1": [
@@ -20198,6 +20198,10 @@
       437,
       747
     ],
+    "29cb14418f2ae01b685ae9791d6bad4b165f741c402a2f93262c45f32b1d91b2": [
+      388,
+      620
+    ],
     "29dd9e265d0411008d29d6713f3a2323dcffe46c24800fcd1a99457a5c2e0dc5": [
       233,
       514,
@@ -20552,9 +20556,6 @@
       335,
       764
     ],
-    "3868eaa1b137be5fb02ba41c2693ef6d71b3db0d66401273861ba65b8d119a47": [
-      719
-    ],
     "3871df391caf2e8ede2acdad3e3741fcaa8488f0801474701b4337136ae7a327": [
       191,
       372,
@@ -20618,6 +20619,15 @@
       185,
       402,
       598
+    ],
+    "3c1511472132dbb9d989f0aafc6075f2a84c56a566d1dca1f59631bb57c6d6b0": [
+      201,
+      420,
+      593,
+      785,
+      963,
+      1109,
+      1302
     ],
     "3c3a2779dbb63389adc7cc39f7df95b3e2b97471fcd8840d28929b40044de1fb": [
       156,
@@ -20723,6 +20733,10 @@
       1698,
       2115,
       2374
+    ],
+    "4010ec1b48c207107910c43a80f3dea856349206076cf350a1c6790338dd144a": [
+      142,
+      303
     ],
     "4011bb13e1b82b95d5c0363eaf63b207ae95d90acfd97c498fd62f694c19b019": [
       309,
@@ -21662,10 +21676,6 @@
       2168,
       2497
     ],
-    "63148d2cd41f4009db4d0eaf8cc35f367e11dba36c4664efed42bdac0f1817f5": [
-      153,
-      321
-    ],
     "6314ded7aaccc4abf54b72c71caa6ec9d4b7f46ea8c0cd9df4fbfb03a2b74e6c": [
       237,
       392,
@@ -22028,14 +22038,6 @@
       1591,
       1919,
       2212
-    ],
-    "7021c046ab77c3e64763f3793ef2e86758083eaf63de59dab14e9a8eccd72595": [
-      210,
-      517,
-      842,
-      993,
-      1135,
-      1330
     ],
     "71c04d0268a0c64949f7118498b2212e0ab3a5344adc9d0d206da66feacd3a5c": [
       211,
@@ -26174,6 +26176,9 @@
     "3b9d9f1006718fd1a8eeaf1a08cbd38db0df93fc86e3bbdca29b20b115cf575d": {
       "402": 1
     },
+    "3c1511472132dbb9d989f0aafc6075f2a84c56a566d1dca1f59631bb57c6d6b0": {
+      "593": 1
+    },
     "3c3a2779dbb63389adc7cc39f7df95b3e2b97471fcd8840d28929b40044de1fb": {
       "784": 1
     },
@@ -26678,9 +26683,6 @@
     "6f1031934cdd760cdd2fd4bca5ce67f3b3c79cfa13e02d1b8e3eadec48f493a4": {
       "1379": 2,
       "428": 1
-    },
-    "7021c046ab77c3e64763f3793ef2e86758083eaf63de59dab14e9a8eccd72595": {
-      "517": 1
     },
     "71c04d0268a0c64949f7118498b2212e0ab3a5344adc9d0d206da66feacd3a5c": {
       "443": 1

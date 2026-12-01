@@ -1,0 +1,68 @@
+{
+ "key": "quest:1364",
+ "type": "quest",
+ "name": "Mazen's Behest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1364
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Watcher Mahar Ba awaits Khadgar's Essays on Dimensional Convergence at Nethergarde Keep. You are called upon to recover the writings and carry them south to the Blasted Lands.",
+ "sections": [
+  {
+   "title": "A Scholar's Burden",
+   "body": "Nethergarde Keep stands vigilant in the Blasted Lands, where the Alliance monitors the scarred realm around the Dark Portal. Watcher Mahar Ba needs Khadgar's treatise on dimensional convergence delivered directly to the fortress. Bringing the lost writings safely south places the archmage's arcane knowledge into the hands of those watching the frontier.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Watcher Mahar Ba?",
+   "aliases": [
+    "mahar ba",
+    "watcher mahar ba location",
+    "who is mahar ba"
+   ],
+   "answer": "Watcher Mahar Ba is an Alliance watcher stationed at Nethergarde Keep in the Blasted Lands."
+  },
+  {
+   "q": "What are Khadgar's Essays on Dimensional Convergence?",
+   "aliases": [
+    "essays on dimensional convergence",
+    "khadgars essays",
+    "khadgar treatise"
+   ],
+   "answer": "They are scholarly writings on dimensional convergence penned by the archmage Khadgar."
+  },
+  {
+   "q": "Where is Nethergarde Keep?",
+   "aliases": [
+    "nethergarde keep location",
+    "where is nethergarde",
+    "find nethergarde"
+   ],
+   "answer": "Nethergarde Keep stands in the eastern Blasted Lands, watching over the scarred border."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted lands",
+  "dimensional convergence",
+  "khadgar",
+  "mahar ba",
+  "mazen",
+  "mazen's behest",
+  "nethergarde keep"
+ ],
+ "related": [
+  "subzone:nethergarde-keep"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mazen's Behest"
+ ]
+}

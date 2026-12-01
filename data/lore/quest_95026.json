@@ -1,0 +1,63 @@
+{
+ "key": "quest:95026",
+ "type": "quest",
+ "name": "Blight No More",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95026
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Flight from open war has brought little peace, as prowling horrors to the east continue to menace the area. Clearing out the wandering fleshflay raveners and forgotten soldiers offers a chance to secure the surrounding grounds.",
+ "sections": [
+  {
+   "title": "Peril to the East",
+   "body": "Even far from active battlefields, safety remains hard to find. Vicious creatures have taken hold in the lands directly to the east, threatening everyone sheltering nearby. By striking down the fleshflay raveners and forgotten soldiers roaming those grounds, you can push back the encroaching danger.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What creatures threaten the settlement from the east?",
+   "aliases": [
+    "who threatens the area",
+    "creatures to the east",
+    "what enemies are here"
+   ],
+   "answer": "Fleshflay raveners and forgotten soldiers haunt the eastern lands, harrying anyone seeking refuge from war."
+  },
+  {
+   "q": "Why must these eastern creatures be cleared?",
+   "aliases": [
+    "why kill raveners",
+    "purpose of fighting",
+    "why clear the east"
+   ],
+   "answer": "Even far from open battlefield lines, these eastern monsters plague the surrounding grounds and keep the camp in constant danger."
+  },
+  {
+   "q": "What is asked of you?",
+   "aliases": [
+    "blight no more goal",
+    "how to help"
+   ],
+   "answer": "You are asked to march east and cut down the raveners and fallen soldiers before they can menace the camp further."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blight no more",
+  "eastern creatures",
+  "fleshflay raveners",
+  "forgotten soldiers",
+  "refuge"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blight No More"
+ ]
+}

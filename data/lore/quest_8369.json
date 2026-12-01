@@ -1,0 +1,71 @@
+{
+ "key": "quest:8369",
+ "type": "quest",
+ "name": "Invaders of Alterac Valley",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8369
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The war for Alterac Valley demands proof of valor on the front lines. A Horde Warbringer outside the battlegrounds asks for three Alterac Valley Marks of Honor won in the fighting.",
+ "sections": [
+  {
+   "title": "Marks of Battle",
+   "body": "Outside the battlegrounds, Horde Warbringers rally champions to contest Alterac Valley. Proving your mettle means bringing three Alterac Valley Marks of Honor from the clashes ahead back to their post.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who takes the marks of honor?",
+   "aliases": [
+    "who do i bring the marks to",
+    "who wants the marks",
+    "horde warbringer"
+   ],
+   "answer": "Deliver the marks of honor to a Horde Warbringer stationed outside the battlegrounds."
+  },
+  {
+   "q": "How many marks of honor are needed?",
+   "aliases": [
+    "how many marks needed",
+    "alterac marks needed",
+    "marks count"
+   ],
+   "answer": "The war effort calls for three Alterac Valley Marks of Honor."
+  },
+  {
+   "q": "Where can a Horde Warbringer be found?",
+   "aliases": [
+    "where is the warbringer",
+    "warbringer location"
+   ],
+   "answer": "Horde Warbringers stand vigil outside the battlegrounds."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a warrior of the Horde, delivering these marks proves your dedication to the battle in Alterac."
+  }
+ ],
+ "keywords": [
+  "alterac valley",
+  "battlegrounds",
+  "horde",
+  "horde warbringer",
+  "marks of honor"
+ ],
+ "related": [
+  "zone:alteracvalley",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Invaders of Alterac Valley"
+ ]
+}

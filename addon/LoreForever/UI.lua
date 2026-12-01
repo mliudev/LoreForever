@@ -3188,7 +3188,7 @@ local EARLIER_MAX = 50      -- Earlier keeps the last 50 of the session
 local QUEST_WAIT = 600      -- a quest line waiting longer than this from its click is out of step: "waited too long"
 local MAX_HOLD_RESTARTS = 2 -- a line in one recording a hold restarted this often gives up
 local SKIP_NOTE = 4         -- seconds the player says what left
-local QUEST_LINE = { handin = true, newquest = true }
+local QUEST_LINE = { handin = true, newquest = true, gossip = true }
 local function questLine(it) return it ~= nil and QUEST_LINE[it.how] == true end
 UI.IsQuestLine = questLine
 local function bookLine(it) return it ~= nil and it.how == "book" end
@@ -4506,6 +4506,7 @@ function UI.RowTag(it, done, stopped)
   elseif it.how == "book" then   -- the page it reads: the bar says so when another page is on screen (#4375)
     local page = tonumber(tostring(it.id):match("#(%d+)$"))
     tag = page and string.format(L["Page %d"], page) or L["Book page"]
+  elseif it.how == "gossip" then tag = L["Gossip"]
   elseif it.how == "recap" then tag = L["Storyline recap"]
   elseif it.how == "passage" then tag = L["New in the story"]
   elseif it.how == "found" then tag = L["New page"]

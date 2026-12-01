@@ -1,0 +1,66 @@
+{
+ "key": "quest:7201",
+ "type": "quest",
+ "name": "The Last Element",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7201
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Vivian Lagrave seeks ten Essence of the Elements gathered from within Blackrock Depths. To claim them, you must venture among the dark city's golems, their makers, and the wandering elementals.",
+ "sections": [
+  {
+   "title": "Into the Deep City",
+   "body": "Vivian Lagrave is eager for raw elemental substance, and her gaze is fixed on the depths beneath Blackrock Mountain. Within those stone halls, the Dark Iron craftsmen bind fiery power into their walking golems. She sends you into the deep city to pry ten essences from the constructs, their makers, and the elementals bound to the stone.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the essences?",
+   "aliases": [
+    "who gives the last element",
+    "who wants essence of the elements",
+    "the last element quest giver"
+   ],
+   "answer": "Vivian Lagrave seeks them, waiting eagerly to see the gathered power brought out from the mountain."
+  },
+  {
+   "q": "Where are the essences found?",
+   "aliases": [
+    "where to get essence of the elements",
+    "what drops essence of the elements",
+    "the last element location"
+   ],
+   "answer": "They are recovered inside Blackrock Depths, held by the golems, the golem shapers, and the elementals within the mountain."
+  },
+  {
+   "q": "How many essences are needed?",
+   "aliases": [
+    "how many essence of the elements",
+    "the last element requirements",
+    "how many essences"
+   ],
+   "answer": "Vivian Lagrave asks for ten Essence of the Elements brought out from Blackrock Depths."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock depths",
+  "essence of the elements",
+  "golems",
+  "the last element",
+  "vivian lagrave"
+ ],
+ "related": [
+  "quest:4133"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Last Element"
+ ]
+}

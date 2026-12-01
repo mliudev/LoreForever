@@ -1138,11 +1138,11 @@ P.transport["npc:feegly-the-exiled"] = {
   },
 }
 P.transport["npc:feero-ironhand"] = {
-  hash = "07b9c0",
-  fullHash = "07b9c0",
-  text = "Feero Ironhand. At Maestra's Post, Feero Ironhand keeps watch over the road from Darkshore into Ashenvale. He works with Delgren the Purifier against the Cult of the Dark Strand. Maestra's Post guards the road south from Darkshore into Ashenvale. Feero Ironhand keeps communication and trade with Auberdine moving while he watches the surrounding woods. He and Delgren the Purifier oppose the Cult of the Dark Strand. Cultists and forest predators threaten the route between Darnassus's supply lines and Ashenvale's front lines.",
+  hash = "79b5f0",
+  fullHash = "79b5f0",
+  text = "Feero Ironhand. At Maestra's Post, Feero Ironhand keeps watch over the road from Darkshore into Ashenvale. He works with Delgren the Purifier against the Cult of the Dark Strand. Couriers and traders rely on the road that Maestra's Post guards. Feero Ironhand keeps communication and trade with Auberdine moving while he watches the surrounding woods. The Cult of the Dark Strand shadows those trees, and Delgren the Purifier stands beside Feero to fight them. Cultists and forest predators threaten the route between Darnassus's supply lines and Ashenvale's front lines.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_feero-ironhand-feebdd4caa696bc1ed6a/1-0000.mp3", duration = 36.2318367, start = 0},
+    {file = "Audio/Transport/full_npc_feero-ironhand-44765bf6880665948ee5/1-0000.mp3", duration = 38.9485714, start = 0},
   },
 }
 P.transport["npc:fel-zerul"] = {
@@ -1362,11 +1362,11 @@ P.transport["npc:gnoarn"] = {
   },
 }
 P.transport["npc:godrick-farsan"] = {
-  hash = "81be05",
-  fullHash = "81be05",
-  text = "Godrick Farsan. In the Undercity’s Magic Quarter, Godrick Farsan aids Forsaken warlocks beside Carendin Halgar. Though blind, he says he sees in a different way. In the Magic Quarter, Godrick Farsan helps Master Carendin Halgar guide aspiring Forsaken warlocks. Godrick is blind, yet says he sees in a different way. He does not explain how.\n\nThose seeking to bind greater demons face Godrick’s tests. He sends them to gather pure hearts and essences for intricate summoning rites.",
+  hash = "e4d750",
+  fullHash = "e4d750",
+  text = "Godrick Farsan. In the Undercity’s Magic Quarter, Godrick Farsan aids Forsaken warlocks beside Carendin Halgar. Though blind, he says he sees in a different way. Godrick Farsan guides fledgling warlocks through the rituals of the Magic Quarter. His eyes have lost their sight, yet he claims another way of seeing. He does not explain how.\n\nThose seeking to bind greater demons face Godrick’s tests. He sends them to gather pure hearts and essences for intricate summoning rites.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_godrick-farsan-082d8c19edd058516795/1-0000.mp3", duration = 34.8473469, start = 0},
+    {file = "Audio/Transport/full_npc_godrick-farsan-a8b3f08561798fb89304/1-0000.mp3", duration = 35.4220408, start = 0},
   },
 }
 P.transport["npc:golnir-bouldertoe"] = {
@@ -3562,11 +3562,11 @@ P.transport["npc:skorn-whitecloud"] = {
   },
 }
 P.transport["npc:skuerto"] = {
-  hash = "626245",
-  fullHash = "626245",
-  text = "Skuerto. At Refuge Pointe, Skuerto scouts the dangerous Arathi Highlands for the Alliance. Archmage Malin sent him with Apprentice Kryten to gather arcane reagents and recover artifacts once owned by Malin's old master, Archmage Trelane. Skuerto scouts the dangerous Arathi Highlands for the Alliance. The Ironforge dwarf is stationed at Refuge Pointe with Apprentice Kryten. Archmage Malin directs their search for arcane reagents and powerful artifacts once owned by his old master, Archmage Trelane. Skuerto takes pride in scouting the harsh Highlands and bristles when anyone questions his skill. His work brings him near the region's dangers: the hostile Syndicate, Boulderfist ogres, and ancient entities bound to the land.",
+  hash = "834ec9",
+  fullHash = "834ec9",
+  text = "Skuerto. At Refuge Pointe, Skuerto scouts the dangerous Arathi Highlands for the Alliance. Archmage Malin sent him with Apprentice Kryten to gather arcane reagents and recover artifacts once owned by Malin's old master, Archmage Trelane. The hostile Syndicate is never far from Skuerto's work in the Arathi Highlands. The Ironforge dwarf is stationed at Refuge Pointe with Apprentice Kryten. Together they hunt down arcane reagents and track the lost artifacts of Archmage Trelane, who once taught their patron, Archmage Malin. Skuerto takes pride in scouting the harsh Highlands and bristles when anyone questions his skill. His work brings him near the region's dangers: the hostile Syndicate, Boulderfist ogres, and ancient entities bound to the land.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_skuerto-e4376b30e8a649b8cb97/1-0000.mp3", duration = 50.7297959, start = 0},
+    {file = "Audio/Transport/full_npc_skuerto-e8d9204ed5b06f194ccb/1-0000.mp3", duration = 52.4538776, start = 0},
   },
 }
 P.transport["npc:smith-argus"] = {

@@ -1,0 +1,64 @@
+{
+ "key": "quest:94258",
+ "type": "quest",
+ "name": "Craftsman's Writ: Lesser Stoneshield Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94258
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A trade order written in faded ink requests a single Lesser Stoneshield Potion for delivery to an arranged buyer. Anyone holding the document can provide the draught and collect the promised payment.",
+ "sections": [
+  {
+   "title": "A Written Request",
+   "body": "A customer has placed an open order in faded ink for one Lesser Stoneshield Potion, marking down the payment and delivery spot. The agreement is entirely transferable, letting whoever carries the paper fulfill the contract and settle the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ request?",
+   "aliases": [
+    "what item is needed",
+    "writ request",
+    "what potion is asked for"
+   ],
+   "answer": "The note calls for one Lesser Stoneshield Potion, along with directions to deliver it to the customer."
+  },
+  {
+   "q": "Can anyone fulfill this order?",
+   "aliases": [
+    "is the writ transferable",
+    "who can turn this in",
+    "transferable writ"
+   ],
+   "answer": "Yes. The paper bears text marking it as transferable, meaning anyone holding it can provide the potion and claim the payment."
+  },
+  {
+   "q": "Do you need to keep the paper to receive payment?",
+   "aliases": [
+    "do i need the writ",
+    "keep writ for delivery",
+    "must writ be in possession"
+   ],
+   "answer": "You must have the physical document in your possession when you meet the customer to conclude the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "lesser stoneshield potion",
+  "potion",
+  "trade",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Lesser Stoneshield Potion"
+ ]
+}

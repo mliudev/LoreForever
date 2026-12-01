@@ -1,0 +1,66 @@
+{
+ "key": "quest:4184",
+ "type": "quest",
+ "name": "The True Masters",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4184
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Solomon's Plea must reach the highest authority in the capital. You carry the urgent message to Highlord Bolvar Fordragon, who oversees the realm from within Stormwind Keep.",
+ "sections": [
+  {
+   "title": "A Message for the Highlord",
+   "body": "Highlord Bolvar Fordragon holds court within Stormwind Keep, guiding the realm in the king's absence. You carry Solomon's Plea into the capital, seeking the highlord's attention before matters worsen.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who receives Solomon's Plea?",
+   "aliases": [
+    "who gets solomons plea",
+    "where do i take the letter",
+    "who is the plea for"
+   ],
+   "answer": "Highlord Bolvar Fordragon receives the plea. You will find him attending the court inside Stormwind Keep."
+  },
+  {
+   "q": "Where is Highlord Bolvar Fordragon?",
+   "aliases": [
+    "where is bolvar",
+    "find bolvar fordragon",
+    "where in stormwind is bolvar"
+   ],
+   "answer": "Highlord Bolvar Fordragon stays within Stormwind Keep, where he watches over the throne room."
+  },
+  {
+   "q": "Why are you traveling to Stormwind?",
+   "aliases": [
+    "what is the plea about",
+    "why travel to stormwind"
+   ],
+   "answer": "You carry Solomon's Plea directly to the kingdom's leadership in Stormwind Keep. The message seeks aid from Highlord Bolvar Fordragon himself."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bolvar fordragon",
+  "highlord bolvar",
+  "solomon's plea",
+  "stormwind keep",
+  "the true masters"
+ ],
+ "related": [
+  "npc:bolvar-fordragon",
+  "subzone:stormwind-keep"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The True Masters"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "key": "quest:94504",
+ "type": "quest",
+ "name": "Barkskin Beginnings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94504
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Barkskin Burrow keeps a wary eye on outsiders, and only a few of their people will speak with you. They ask you to walk among their young and old, defend them from their enemies, and slowly build their trust. Until you prove your loyalty, the rest of the tribe keeps its distance.",
+ "sections": [
+  {
+   "title": "Earning Their Trust",
+   "body": "A few voices among the Barkskin Burrow are willing to talk, but the rest of the tribe remains wary. Earning their friendship asks for patience rather than haste. You need to prove yourself by helping their people, aiding the young and old alike, and defending their home from danger. Only then will the burrow open its doors and welcome you in.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are the Barkskin Burrow?",
+   "aliases": [
+    "who are barkskin burrow",
+    "barkskin burrow",
+    "what tribe is this"
+   ],
+   "answer": "They are a tribe whose trust you must earn before the whole burrow will treat you as a friend."
+  },
+  {
+   "q": "How do you earn their trust?",
+   "aliases": [
+    "how to get neutral barkskin",
+    "barkskin neutral reputation",
+    "earn trust barkskin"
+   ],
+   "answer": "You earn their standing by helping their people, aiding the young and the elderly, and defending them from their enemies."
+  },
+  {
+   "q": "What do the Barkskin offer in return?",
+   "aliases": [
+    "what do barkskin give",
+    "barkskin burrow help",
+    "why help barkskin"
+   ],
+   "answer": "Once you prove your loyalty and bring aid to the tribe, they open their settlement and share what they have with you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin beginnings",
+  "barkskin burrow",
+  "neutral",
+  "reputation",
+  "tribe",
+  "trust"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Barkskin Beginnings"
+ ]
+}

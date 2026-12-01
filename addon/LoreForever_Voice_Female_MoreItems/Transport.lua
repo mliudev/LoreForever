@@ -5766,15 +5766,15 @@ P.transport["item:whitestone-oak-lumber"] = {
   fullHash = "5c0361",
   text = "Whitestone Oak Lumber. Beneath Moonbrook, the Defias shape Whitestone Oak Lumber for their fleet. Its strength also draws Alliance smiths seeking a haft for a sacred weapon.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_whitestone-oak-lumber-c502a9ff910c025335e8/1-0000.mp3", duration = 13.4530612, start = 0},
+    {file = "Audio/Transport/full_item_whitestone-oak-lumber-7777b151bd52fdc22242/1-0000.mp3", duration = 12.9306122, start = 0},
   },
 }
 P.transport["item:wildmane-cleansing-totem"] = {
-  hash = "37856a",
-  fullHash = "37856a",
-  text = "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The Wildmane Water Well still needs cleansing. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nAfter the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn crafts a final totem for the well north of Thunder Bluff. Natural spirits fill it, and it purifies the fetid water so life can nourish the plains again.",
+  hash = "7947aa",
+  fullHash = "7947aa",
+  text = "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The tauren hold Mulgore's wells sacred, and one of them still runs foul. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nNorth of Thunder Bluff, the Wildmane Water Well awaits the final rite now that Winterhoof and Thunderhorn run clear. Mull Thunderhorn crafts its last totem, and natural spirits fill it to purify the fetid water so life can nourish the plains again.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_wildmane-cleansing-totem-478b9befb6e244097301/1-0000.mp3", duration = 41.482449, start = 0},
+    {file = "Audio/Transport/full_item_wildmane-cleansing-totem-237c9cc0e3dd7d31da12/1-0000.mp3", duration = 47.0204082, start = 0},
   },
 }
 P.transport["item:wiley-s-note"] = {

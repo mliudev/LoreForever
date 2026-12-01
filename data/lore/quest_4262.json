@@ -1,0 +1,64 @@
+{
+ "key": "quest:4262",
+ "type": "quest",
+ "name": "Overmaster Pyron",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4262
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jalinda Sprig seeks the downfall of Overmaster Pyron. The overseer stands watch over the quarry, barring the way until he is brought down.",
+ "sections": [
+  {
+   "title": "Guard of the Quarry",
+   "body": "The quarry lies ahead under heavy watch. Seeking out Overmaster Pyron where he stands sentinel will clear the grounds before you carry word back to Jalinda Sprig.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Overmaster Pyron?",
+   "aliases": [
+    "where is pyron",
+    "overmaster pyron location",
+    "where to find pyron"
+   ],
+   "answer": "Pyron stands watch over the quarry."
+  },
+  {
+   "q": "Who is Jalinda Sprig?",
+   "aliases": [
+    "who gives overmaster pyron",
+    "who is jalinda sprig",
+    "where to return"
+   ],
+   "answer": "Jalinda Sprig seeks the death of Overmaster Pyron and awaits word once he falls."
+  },
+  {
+   "q": "Who is Overmaster Pyron?",
+   "aliases": [
+    "who is overmaster pyron",
+    "what is pyron",
+    "pyron lore"
+   ],
+   "answer": "Overmaster Pyron is a formidable sentry guarding the quarry."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "jalinda sprig",
+  "overmaster pyron",
+  "pyron",
+  "quarry",
+  "slay"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Overmaster Pyron"
+ ]
+}

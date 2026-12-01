@@ -1,0 +1,78 @@
+{
+ "key": "quest:2279",
+ "type": "quest",
+ "name": "The Platinum Discs",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2279
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry a miniature replica of the Discs of Norgannon toward Ironforge. The scholars of the Explorers' League await such relics, hoping to uncover the truth behind the origins of the dwarven race.",
+ "sections": [
+  {
+   "title": "A Journey to the Hall of Explorers",
+   "body": "Scholars in Ironforge spend their lives sifting through broken stone for any clue to their heritage. Delivering these miniature discs to the Explorers' League offers them an artifact of immense value. Within those etched surfaces may rest the evidence they need to verify how the dwarves were first shaped.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Discovery of the Century",
+   "body": "Upon receiving the miniature Discs of Norgannon, the League's scholars react with disbelief and awe. They hail the relic as the greatest archaeological discovery of their era. For the dwarves, the artifact holds promise of confirming their ancient, enchanted creation.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are you carrying to Ironforge?",
+   "aliases": [
+    "what are the discs",
+    "platinum discs item",
+    "miniature discs of norgannon"
+   ],
+   "answer": "You hold a miniature version of the Discs of Norgannon, recovered to be studied by scholars."
+  },
+  {
+   "q": "Who in Ironforge seeks these discs?",
+   "aliases": [
+    "who wants the discs",
+    "ironforge deliver discs",
+    "explorers league discs"
+   ],
+   "answer": "The Explorers' League seeks the discs to examine their records and ancient craftsmanship."
+  },
+  {
+   "q": "Why does the Explorers' League want these relics?",
+   "aliases": [
+    "why discs matter",
+    "explorers league purpose",
+    "what do the discs prove"
+   ],
+   "answer": "The League believes the records upon the discs can confirm the enchanted origins of the dwarven people."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Dwarf",
+   "text": "As a dwarf, carrying these records means holding the key to your own ancestry and proving the enchanted creation of your people."
+  }
+ ],
+ "keywords": [
+  "archaeology",
+  "discs of norgannon",
+  "dwarves",
+  "explorers league",
+  "ironforge",
+  "platinum discs"
+ ],
+ "related": [
+  "topic:explorers-league",
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Platinum Discs"
+ ]
+}

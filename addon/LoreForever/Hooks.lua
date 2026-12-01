@@ -1607,9 +1607,10 @@ function Hooks.Init()
   Hooks.RefreshQuests()
   Hooks.RefreshBags()
   -- Everything of ours on the game's windows is made here, at login, never as one opens (Capture.MakeButtons).
+  local gossip = ns.GossipVoice and ns.GossipVoice.Init
   local capture = ns.Capture and ns.Capture.MakeButtons
   -- Each on its own: one the game broke is kept for /lore errors (Errors.lua) and the others still go in.
-  for _, fn in ipairs({ Hooks.Tooltips, Hooks.QuestFrames, Hooks.BookFrame, Hooks.ChatLinks, capture }) do
+  for _, fn in ipairs({ Hooks.Tooltips, Hooks.QuestFrames, Hooks.BookFrame, Hooks.ChatLinks, gossip, capture }) do
     if fn then ns.Guard(fn) end
   end
 end

@@ -1,0 +1,98 @@
+{
+ "key": "quest:91794",
+ "type": "quest",
+ "name": "Flags of Our Forebears",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91794
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "At Elderwild, Kal'tinzan refuses to let the Horde's sacrifices be forgotten in the long struggle against the Scourge. He seeks recovered battle banners from the ruins of Dae'gun to display their enduring strength.",
+ "sections": [
+  {
+   "title": "Banners of Dae'gun",
+   "body": "Kal'tinzan holds the line at Elderwild, where defenders have battled the Scourge for years. Though the Alliance fights the same enemy beside them, old bloodlines and old rivalries still endure. Far to the east, among the ruins of Dae'gun, demons keep Horde banners and heraldry as grim war trophies. Raising those colors once more will prove to all nearby that the Horde remains unyielding.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Kal'tinzan?",
+   "aliases": [
+    "kaltinzan",
+    "elderwild questgiver",
+    "who gives flags of our forebears"
+   ],
+   "answer": "Kal'tinzan is a Horde defender stationed at Elderwild who has fought against the Scourge for years."
+  },
+  {
+   "q": "Why does Kal'tinzan want Horde flags?",
+   "aliases": [
+    "why collect flags",
+    "why horde banners",
+    "kaltinzan goal"
+   ],
+   "answer": "He intends to raise the recovered colors at Elderwild to remind the Alliance that the Horde remains unbroken and proud."
+  },
+  {
+   "q": "Where are the Horde banners found?",
+   "aliases": [
+    "where is daegun",
+    "flag location",
+    "where to find heraldry"
+   ],
+   "answer": "The banners and torn heraldry lie far to the east at Dae'gun, held as trophies by the demons that roam the battlefield."
+  },
+  {
+   "q": "Who holds the banners at Dae'gun?",
+   "aliases": [
+    "who has the flags",
+    "daegun enemies",
+    "who took the banners"
+   ],
+   "answer": "Demons prowling the war grounds of Dae'gun carry pieces and scraps of the fallen Horde's banners as trophies of battle."
+  },
+  {
+   "q": "How does Kal'tinzan feel about the Alliance?",
+   "aliases": [
+    "alliance relationship",
+    "kaltinzan alliance",
+    "horde alliance truce"
+   ],
+   "answer": "Though the Alliance shares the present struggle against the Scourge, Kal'tinzan does not forget the shared history of blood between the factions."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "For the Horde, recovering these banners honours fallen warriors and displays your faction's unbroken pride before your rival allies."
+  },
+  {
+   "target": "faction:Alliance",
+   "text": "Though both sides share the war against the Scourge, these reclaimed banners serve as a stark reminder of the Horde's enduring presence."
+  }
+ ],
+ "keywords": [
+  "dae'gun",
+  "demons",
+  "elderwild",
+  "flags of our forebears",
+  "heraldry",
+  "horde flag",
+  "kal'tinzan",
+  "scourge"
+ ],
+ "related": [
+  "topic:horde",
+  "topic:alliance",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Flags of Our Forebears"
+ ]
+}

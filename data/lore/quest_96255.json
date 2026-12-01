@@ -11,15 +11,15 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Felflick asks you to face an Awakened Fel Ash Slime stirring in a pile of bones. The strange encounter may hold a clue about the warlock bones mixed into it.",
+ "summary": "Something stirs inside the bone pile as green ooze seeps from beneath the freshly added bones. An Awakened Fel Ash Slime rises from the heap for you to slay.",
  "sections": [
   {
    "title": "The Bone Pile",
-   "body": "Green ooze seeps from beneath freshly added bones, and something stirs in the pile. Felflick sends you after an Awakened Fel Ash Slime, though the cause of its strange movement is not yet clear.",
+   "body": "Green ooze wells up from under the newly dumped bones, and an Awakened Fel Ash Slime emerges from the pile. The creature attacks without warning, and only afterward can you bring word of the strange encounter back to Felflick.",
    "spoiler": 0
   },
   {
-   "title": "Felflick\u2019s Finding",
+   "title": "Felflick’s Finding",
    "body": "After you recount the encounter, Felflick wonders whether the slime gained awareness from the bones of warlocks it had consumed. He suspects their minds may have joined within it, and keeps the thought for later.",
    "spoiler": 1
   }
@@ -39,7 +39,7 @@
     "who is felflick",
     "felflick slime"
    ],
-   "answer": "Felflick asks you to face the Awakened Fel Ash Slime."
+   "answer": "No one sends you after it; the Awakened Fel Ash Slime emerges directly from the bone pile, and you report the encounter to Felflick afterward."
   },
   {
    "q": "Why is the slime aware?",
@@ -68,7 +68,6 @@
   "warlock bones"
  ],
  "related": [
-  "quest:97583",
   "topic:warlock"
  ],
  "style": 2,

@@ -1,0 +1,73 @@
+{
+ "key": "quest:5091",
+ "type": "quest",
+ "name": "A Call to Arms: The Plaguelands!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5091
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The call goes out for fighters willing to face the ruined north. Commander Ashlam Valorfist needs seasoned hands at Chillwind Camp, just beyond the Alterac Mountains, where the Alliance watches the edge of the Plaguelands.",
+ "sections": [
+  {
+   "title": "North to Chillwind Camp",
+   "body": "Word has reached the south that the Alliance needs able blades along the border of the blighted north. Commander Ashlam Valorfist holds Chillwind Camp, a rugged outpost sitting north of the Alterac Mountains. He is rallying volunteers to take the fight directly to the fallen kingdom.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help in the Plaguelands?",
+   "aliases": [
+    "who gives call to arms plaguelands",
+    "who wants me in plaguelands",
+    "who is commander valorfist"
+   ],
+   "answer": "Commander Ashlam Valorfist has sent out the call for reinforcements to bolster the Alliance front."
+  },
+  {
+   "q": "Where is Chillwind Camp located?",
+   "aliases": [
+    "chillwind camp location",
+    "how to get to chillwind camp",
+    "where is chillwind point"
+   ],
+   "answer": "Chillwind Camp sits north of the Alterac Mountains, right on the southern border of the Western Plaguelands."
+  },
+  {
+   "q": "Who do I report to at Chillwind Camp?",
+   "aliases": [
+    "who to see at chillwind camp",
+    "chillwind camp turn in",
+    "call to arms plaguelands contact"
+   ],
+   "answer": "You report directly to Commander Ashlam Valorfist at his base camp."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "The Alliance is massing frontline forces at Chillwind Camp to push back the horrors gripping Lordaeron."
+  }
+ ],
+ "keywords": [
+  "alterac mountains",
+  "ashlam valorfist",
+  "call to arms",
+  "chillwind camp",
+  "plaguelands",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Call to Arms: The Plaguelands!"
+ ]
+}

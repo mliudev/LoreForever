@@ -1,0 +1,66 @@
+{
+ "key": "quest:7124",
+ "type": "quest",
+ "name": "Capture a Mine",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7124
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Corporal Teeka Bloodsnarl needs a mine seized in the high passes of the Alterac Mountains. The outpost counts on you to take the ground and report back.",
+ "sections": [
+  {
+   "title": "Taking the High Ground",
+   "body": "In the cold passes of the Alterac Mountains, Corporal Teeka Bloodsnarl watches over the fighting line. Holding the high country means claiming the works beneath it, and she has sent you forward to capture a mine. Once the ground is yours, her post expects your word.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you to capture a mine?",
+   "aliases": [
+    "who gives capture a mine",
+    "teeka bloodsnarl quest",
+    "capture a mine quest giver"
+   ],
+   "answer": "Corporal Teeka Bloodsnarl directs you to take a mine while stationed in the Alterac Mountains."
+  },
+  {
+   "q": "Where does Corporal Teeka Bloodsnarl wait?",
+   "aliases": [
+    "teeka bloodsnarl location",
+    "where is teeka bloodsnarl",
+    "where to turn in capture a mine"
+   ],
+   "answer": "Corporal Teeka Bloodsnarl is stationed in the Alterac Mountains."
+  },
+  {
+   "q": "What must you do for Corporal Teeka Bloodsnarl?",
+   "aliases": [
+    "capture a mine objective",
+    "how to do capture a mine",
+    "capture a mine goal"
+   ],
+   "answer": "You need to take control of a mine and return to Corporal Teeka Bloodsnarl in the Alterac Mountains."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac mountains",
+  "capture a mine",
+  "corporal teeka bloodsnarl",
+  "mine",
+  "teeka bloodsnarl"
+ ],
+ "related": [
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Capture a Mine"
+ ]
+}

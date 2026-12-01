@@ -1,0 +1,82 @@
+{
+ "key": "quest:96979",
+ "type": "quest",
+ "name": "Sacred Refreshment",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96979
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Galvinquam Leafsyre, a druid of the Cenarion Circle, has paused his pilgrimage to honor the great world tree. Weary from the steep climb and wary of winged hunters along the slopes, he has taken refuge in ancient ruins and asks for living water from the nearby falls for his ritual offering.",
+ "sections": [
+  {
+   "title": "A Pilgrimage Interrupted",
+   "body": "Galvinquam Leafsyre journeys along the mountain slopes to pay homage to the great world tree, but the hard ascent has taken its toll. Winged hunters stalk the high reaches, forcing the druid of the Circle to seek shelter among these ancient stone ruins. Before he can perform a humble ritual here, he requires living water from the falls further up the path, and he looks to you to fetch it while scouting what stirs ahead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Galvinquam Leafsyre?",
+   "aliases": [
+    "galvinquam",
+    "who is the druid",
+    "leafsyre"
+   ],
+   "answer": "Galvinquam Leafsyre is a druid of the Cenarion Circle making a long journey to honor the great world tree."
+  },
+  {
+   "q": "Why is the druid resting in these ruins?",
+   "aliases": [
+    "why is galvinquam here",
+    "why rest in ruins",
+    "why did the druid stop"
+   ],
+   "answer": "The arduous climb demanded more strength than he anticipated, and dangerous winged beasts along the slopes forced him to take refuge."
+  },
+  {
+   "q": "Why does he need water from the waterfall?",
+   "aliases": [
+    "why get living water",
+    "why fill the gourd",
+    "purpose of living water"
+   ],
+   "answer": "He intends to perform a humble ritual within the ruins, which requires pure living water drawn from the falls ahead."
+  },
+  {
+   "q": "What threats wander these slopes?",
+   "aliases": [
+    "what winged hunters",
+    "slope dangers",
+    "threats on the trail"
+   ],
+   "answer": "Winged hunters prowl the heights and keep watch over the mountain trails, making travel perilous for solitary wanderers."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you share Galvinquam Leafsyre's reverence for the great world tree and understand the necessity of living water in sacred rites."
+  }
+ ],
+ "keywords": [
+  "cenarion circle",
+  "drinking gourd",
+  "galvinquam leafsyre",
+  "living water",
+  "sacred refreshment",
+  "world tree"
+ ],
+ "related": [
+  "topic:druid",
+  "topic:hunter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Sacred Refreshment"
+ ]
+}

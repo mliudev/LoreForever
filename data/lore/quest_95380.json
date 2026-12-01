@@ -1,0 +1,79 @@
+{
+ "key": "quest:95380",
+ "type": "quest",
+ "name": "A Prolific Source",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95380
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Demon casters have worsened an already foul situation, and an ally nearby has devised a scheme to answer them. You are called upon to draw corrosive fel-slime from the creatures wallowing in nearby pools of tainted blood.",
+ "sections": [
+  {
+   "title": "Tainted Pools",
+   "body": "Demon casters nearby have created a mess far worse than expected, leaving an ally scrambling for a remedy. Pools of fel blood lie just behind, crawling with foul slime creatures. Gathering their burning residue provides the raw material needed to put a scheme into motion.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Sticky Scheme",
+   "body": "Bringing back the vile ooze satisfies the first stage of the design, even if the corrosive residue leaves you thoroughly drenched in muck. With the fel-slime gathered, the groundwork is laid for whatever follows.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is the fel-slime needed?",
+   "aliases": [
+    "why collect slime",
+    "fel slime purpose",
+    "why do they want ooze"
+   ],
+   "answer": "An ally needs the caustic substance to carry out a plan against nearby demon spellcasters."
+  },
+  {
+   "q": "Where does the fel-slime come from?",
+   "aliases": [
+    "where to find fel slime",
+    "fel slime location",
+    "where are the slimes"
+   ],
+   "answer": "It is gathered from slime creatures lurking within the pools of fel blood nearby."
+  },
+  {
+   "q": "Is fel-slime dangerous to touch?",
+   "aliases": [
+    "is fel slime corrosive",
+    "fel ooze danger",
+    "fel slime acid"
+   ],
+   "answer": "The ooze is corrosive to bare skin, making it essential to handle carefully and clean off quickly."
+  },
+  {
+   "q": "Who caused the trouble here?",
+   "aliases": [
+    "who made the pools",
+    "who are the demon casters",
+    "cause of the mess"
+   ],
+   "answer": "Demon spellcasters in the area are responsible for the worsening corruption."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "demon casters",
+  "dirtwalker",
+  "fel blood",
+  "fel-slime",
+  "ooze",
+  "slime creatures"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Prolific Source"
+ ]
+}

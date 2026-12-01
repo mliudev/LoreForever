@@ -1,0 +1,69 @@
+{
+ "key": "quest:2773",
+ "type": "quest",
+ "name": "The Mithril Kid",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2773
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Trenton Lighthammer wants two heavy mithril breastplates and a pair of ornate mithril gloves. Delivering these crafted pieces demonstrates the reach and discipline of your craft at the forge.",
+ "sections": [
+  {
+   "title": "Tested at the Forge",
+   "body": "Trenton Lighthammer inspects work at the forge and calls for specific pieces of mithril plate. Delivering finished breastplates and gloves proves what a smith can fashion from tempered blue metal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Trenton Lighthammer?",
+   "aliases": [
+    "who is trenton lighthammer",
+    "lighthammer npc",
+    "trenton lighthammer"
+   ],
+   "answer": "Trenton Lighthammer is the smith seeking finished mithril armor pieces."
+  },
+  {
+   "q": "What armor pieces does Trenton Lighthammer need?",
+   "aliases": [
+    "mithril kid items",
+    "what to bring trenton",
+    "items needed for mithril kid"
+   ],
+   "answer": "He seeks two heavy mithril breastplates and a pair of ornate mithril gloves."
+  },
+  {
+   "q": "Does this require blacksmithing?",
+   "aliases": [
+    "mithril kid blacksmithing",
+    "is mithril kid for smiths"
+   ],
+   "answer": "The armor pieces called for require advanced metalworking with mithril to craft."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, forging heavy mithril breastplates and ornate mithril gloves proves your skill at the anvil before Trenton Lighthammer."
+  }
+ ],
+ "keywords": [
+  "blacksmithing",
+  "heavy mithril breastplate",
+  "mithril",
+  "ornate mithril gloves",
+  "the mithril kid",
+  "trenton lighthammer"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Mithril Kid"
+ ]
+}

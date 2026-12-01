@@ -5770,11 +5770,11 @@ P.transport["item:whitestone-oak-lumber"] = {
   },
 }
 P.transport["item:wildmane-cleansing-totem"] = {
-  hash = "37856a",
-  fullHash = "37856a",
-  text = "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The Wildmane Water Well still needs cleansing. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nAfter the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn crafts a final totem for the well north of Thunder Bluff. Natural spirits fill it, and it purifies the fetid water so life can nourish the plains again.",
+  hash = "7947aa",
+  fullHash = "7947aa",
+  text = "Wildmane Cleansing Totem. At Mulgore’s Wildmane Water Well, one last cleansing remains. After the Winterhoof and Thunderhorn wells are cleansed, Mull Thunderhorn prepares a totem for the well north of Thunder Bluff. The tauren hold Mulgore's wells sacred, and one of them still runs foul. Goblin ventures have poisoned the land and fouled Mulgore’s scarce water. So the tauren turn to sacred ritual against the blight.\n\nNorth of Thunder Bluff, the Wildmane Water Well awaits the final rite now that Winterhoof and Thunderhorn run clear. Mull Thunderhorn crafts its last totem, and natural spirits fill it to purify the fetid water so life can nourish the plains again.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_wildmane-cleansing-totem-78041ca3190a9db94e8e/1-0000.mp3", duration = 38.8963265, start = 0},
+    {file = "Audio/Transport/full_item_wildmane-cleansing-totem-fa43c0151e6b5cad00a5/1-0000.mp3", duration = 44.7477551, start = 0},
   },
 }
 P.transport["item:wiley-s-note"] = {
