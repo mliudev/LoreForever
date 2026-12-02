@@ -56,6 +56,7 @@ Standard library only, plus curl, gh and (if there) zip: the public repo's workf
 """
 
 import argparse
+import concurrent.futures
 import contextlib
 import hashlib
 import http.client
@@ -66,6 +67,7 @@ import shutil
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.error
 import urllib.request
@@ -868,7 +870,7 @@ def fetch_public(
     dest.parent.mkdir(parents=True, exist_ok=True)
     req = urllib.request.Request(url, headers={"User-Agent": "LoreForever-curseforge-voices (bot)"})
     for attempt in range(1, 5):
-        tmp = dest.with_name(f".{dest.name}.{os.getpid()}.tmp")
+        tmp = dest.with_name(f".{dest.name}.{os.getpid()}.{threading.get_ident()}.tmp")
         h = hashlib.sha256()
         size = 0
         try:
@@ -910,11 +912,33 @@ def fetch_public(
     raise Failure(f"couldn't fetch {url}")
 
 
-def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -> int:
+def _manifest_project_fingerprint(project: dict, zips: dict[str, dict]) -> str | None:
+    """Return manifest fingerprint when the project keeps the raw R2 zip's exact folder set (no subsetting/merging)."""
+    srcs = sources(project)
+    if len(srcs) != 1:
+        return None
+    entry = zips.get(srcs[0])
+    if not isinstance(entry, dict):
+        return None
+    fp = entry.get("fingerprint")
+    folders = entry.get("folders")
+    if not isinstance(fp, str) or not fp or not isinstance(folders, list) or not folders:
+        return None
+    own = set(project["folders"])
+    locales = {m.group(1) for f in own if (m := re.search(r"_([a-z]{2}[A-Z]{2})$", f))}
+    allowed = own | {f"LoreForever_Lang_{loc}" for loc in locales}
+    entry_folders = set(folders)
+    if not (own <= entry_folders <= allowed):
+        return None
+    return fp
+
+
+def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *, now: datetime | None = None) -> int:
     """Narration projects from the narration's own R2 release (scripts/release-narration.sh) or --dir:
     narration-latest.json points at the newest narration-<version>.json naming each download's newest file
     (<name>-<version>.zip, version <add-on>.<n>), and each project goes up at its newest source's or manifest's
     version. One none of whose downloads is there yet is absent; one whose files match what was last sent is skipped."""
+    now = now or datetime.now(timezone.utc)
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state(STATE_FILE)
     with tempfile.TemporaryDirectory() as tmp:
         source_dir = Path(args.dir) if args.dir else Path(tmp, "release")
@@ -958,7 +982,7 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -
             if not isinstance(zips, dict):
                 raise Failure(f"no narration-<version>.json in {source_dir} reads whole")
         manifest_ver = doc.get("version") if parse_version(doc.get("version")) else newest[len("narration-"):-len(".json")]
-        groups, absent, want, want_meta, project_versions = {}, [], {}, {}, {}
+        groups, pre_steps, absent, want, want_meta, project_versions = {}, {}, [], {}, {}, {}
         for p in todo:
             if p.get("bundle"):
                 continue
@@ -969,6 +993,22 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -
                 continue
             version = max((e["version"] for e in mine), key=parse_version)
             project_versions[p["key"]] = version
+            last = state.get(str(p.get("id") or ""))
+            if is_older_version(version, last):
+                pre_steps.setdefault(version, []).append({"project": p, "action": "older", "last": last})
+                continue
+            known_fp = _manifest_project_fingerprint(p, zips)
+            if known_fp is not None and last and last.get("fingerprint") == known_fp:
+                pre_steps.setdefault(version, []).append({
+                    "project": p, "action": "unchanged", "last": last, "fingerprint": known_fp,
+                })
+                continue
+            until = held_until(p, last)
+            if until is not None and now < until:
+                pre_steps.setdefault(version, []).append({
+                    "project": p, "action": "held", "last": last, "until": until,
+                })
+                continue
             groups.setdefault(version, []).append(p)
             for s in sources(p):
                 if s in zips:
@@ -994,20 +1034,28 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str) -
             groups.setdefault(version, []).append(p)
         if args.from_release:
             fetched_files = set()
+            to_fetch = []
             for base_name, file_name in sorted(want.items()):
                 if file_name in fetched_files:
                     continue
                 fetched_files.add(file_name)
                 entry = want_meta.get(base_name) or {}
-                fetch_public(_public_url(NARRATION_TAG, file_name, entry.get("url")), source_dir / file_name,
-                             expected_sha256=entry.get("sha256"))
+                to_fetch.append((_public_url(NARRATION_TAG, file_name, entry.get("url")),
+                                 source_dir / file_name, entry.get("sha256")))
+            if to_fetch:
+                with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+                    futures = [pool.submit(fetch_public, url, dest, expected_sha256=sha) for url, dest, sha in to_fetch]
+                    for fut in futures:
+                        fut.result()
         for base, file in want.items():   # prepare() reads each source by its plain name
             if (source_dir / file).is_file() and file != base:
                 (source_dir / file).replace(source_dir / base)
         failed = send(absent, projects, state, "", token, args.dry_run, source=NARRATION_TAG)
-        for version, group in sorted(groups.items(), key=lambda kv: parse_version(kv[0]) or ()):
-            steps = plan(prepare(group, source_dir, Path(tmp, "files", version), version, projects), state,
-                         version=version)
+        for version in sorted(set(pre_steps) | set(groups), key=lambda v: parse_version(v) or ()):
+            steps = list(pre_steps.get(version, []))
+            if version in groups:
+                steps.extend(plan(prepare(groups[version], source_dir, Path(tmp, "files", version), version, projects),
+                                  state, now=now, version=version))
             failed |= send(steps, projects, state, version, token, args.dry_run, source=NARRATION_TAG)
         return failed
 
@@ -1098,38 +1146,44 @@ def send(steps: list[dict], projects: list[dict], state: dict, version: str, tok
     todo = [s for s in steps if s["action"] == "upload"]
     if not todo:
         return 1 if failed else 0
+    uploaded_entries: dict[str, dict] = {}
     with tempfile.TemporaryDirectory() as tmp:
         headers = Path(tmp, "headers")
         headers.write_text(f"X-Api-Token: {token}\n", encoding="utf-8")
         os.chmod(headers, 0o600)
         game = 0 if dry_run else game_version(headers)
-        for s in todo:
-            p, parts = s["project"], contents(s["zip"])
-            notes = (bundle_changelog(p, projects) if p.get("bundle")
-                     else changelog(version, parts, (s["last"] or {}).get("counts")))
-            meta = metadata(p, projects, version, game, notes)
-            if dry_run:
-                print(f"{p['key']}: would upload {s['zip'].name} ({s['zip'].stat().st_size // MB} MB) to CurseForge "
-                      f"project {p['id']} (fingerprint {s['fingerprint'][:12]})")
-                print(json.dumps(meta, indent=2))
-                continue
-            try:
-                file_id = upload(p, s["zip"], meta, headers)
-            except Failure as e:
-                print(f"::error::{p['key']}: the upload to CurseForge project {p['id']} failed: {e}")
-                failed += 1
-                continue
-            state[str(p["id"])] = {"key": p["key"], "version": version, "file": file_id,
-                                   "fingerprint": s["fingerprint"], "counts": {f: n for f, _, n in parts},
-                                   "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
-            # Record each success before attempting the next project, on the record as it is now: another upload job (the add-on
-            # release's and voices.yml on a release day) may have saved its own rows since this one read it.
-            fresh = load_state(state_file)
-            fresh[str(p["id"])] = state[str(p["id"])]
-            save_state(fresh, state_file)
-            where = f"https://www.curseforge.com/wow/addons/{p['slug']}" if p.get("slug") else f"project {p['id']}"
-            summary(f"{p['key']}: uploaded {meta['displayName']} to {where} as CurseForge file {file_id}; it goes "
-                    f"live after moderation")
+        try:
+            for s in todo:
+                p, parts = s["project"], contents(s["zip"])
+                notes = (bundle_changelog(p, projects) if p.get("bundle")
+                         else changelog(version, parts, (s["last"] or {}).get("counts")))
+                meta = metadata(p, projects, version, game, notes)
+                if dry_run:
+                    print(f"{p['key']}: would upload {s['zip'].name} ({s['zip'].stat().st_size // MB} MB) to CurseForge "
+                          f"project {p['id']} (fingerprint {s['fingerprint'][:12]})")
+                    print(json.dumps(meta, indent=2))
+                    continue
+                try:
+                    file_id = upload(p, s["zip"], meta, headers)
+                except Failure as e:
+                    print(f"::error::{p['key']}: the upload to CurseForge project {p['id']} failed: {e}")
+                    failed += 1
+                    continue
+                entry = {"key": p["key"], "version": version, "file": file_id,
+                         "fingerprint": s["fingerprint"], "counts": {f: n for f, _, n in parts},
+                         "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+                state[str(p["id"])] = entry
+                uploaded_entries[str(p["id"])] = entry
+                where = f"https://www.curseforge.com/wow/addons/{p['slug']}" if p.get("slug") else f"project {p['id']}"
+                summary(f"{p['key']}: uploaded {meta['displayName']} to {where} as CurseForge file {file_id}; it goes "
+                        f"live after moderation")
+        finally:
+            if uploaded_entries:
+                # Batch save_state once per send() (persisting partial progress on mid-batch failures) and merge into the
+                # latest remote record so concurrent upload jobs never clobber each other's rows.
+                fresh = load_state(state_file)
+                fresh.update(uploaded_entries)
+                save_state(fresh, state_file)
     return 1 if failed else 0
 
 
