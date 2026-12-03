@@ -1,0 +1,75 @@
+{
+ "key": "quest:95925",
+ "type": "quest",
+ "name": "Mapping the Way Forward",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95925
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The ruins in Un'Goro have opened, and an explorer needs your help mapping Shaper's Terrace. A team sent inside has already run into trouble. You are asked to carry an explorer's map to key landmarks within the terrace.",
+ "sections": [
+  {
+   "title": "Charting the Terrace",
+   "body": "Shaper's Terrace lies open in Un'Goro, though the first team sent inside has met with trouble. An explorer asks you to finish charting the ruins on an explorer's map. You are to locate the Achromatic Crystal and an unearthed watcher near the giant Western Gate. The Pillar of Assimilation, the Western Gate, and the Regrowth Vestibule also need to be marked.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "why do they need a map of shaper's terrace?",
+   "aliases": [
+    "why map the ruins",
+    "what is this quest for"
+   ],
+   "answer": "The ruins in Un'Goro have recently opened, and an earlier team sent inside ran into trouble. You are helping finish an explorer's map of the landmarks within Shaper's Terrace."
+  },
+  {
+   "q": "what landmarks are in shaper's terrace?",
+   "aliases": [
+    "what am i looking for",
+    "shaper's terrace landmarks"
+   ],
+   "answer": "The explorer's map needs markings for the Achromatic Crystal, an unearthed watcher near the giant Western Gate, the Pillar of Assimilation, the Western Gate, and the Regrowth Vestibule."
+  },
+  {
+   "q": "what happened to the first team?",
+   "aliases": [
+    "where is the team",
+    "did the team die"
+   ],
+   "answer": "The explorer's team entered the ruins in Un'Goro and encountered trouble, leaving their mapping unfinished."
+  },
+  {
+   "q": "where is the unearthed watcher?",
+   "aliases": [
+    "find unearthed watcher",
+    "watcher location"
+   ],
+   "answer": "The unearthed watcher is said to be somewhere near the giant Western Gate inside Shaper's Terrace."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "achromatic crystal",
+  "explorer's map",
+  "mapping the way forward",
+  "pillar of assimilation",
+  "regrowth vestibule",
+  "shaper's terrace",
+  "un'goro",
+  "unearthed watcher",
+  "western gate"
+ ],
+ "related": [
+  "subzone:shaper-s-terrace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mapping the Way Forward"
+ ]
+}

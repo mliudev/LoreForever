@@ -1,0 +1,68 @@
+{
+ "key": "quest:95924",
+ "type": "quest",
+ "name": "Panic at the Digsite",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95924
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Diggers in Un'Goro have made a great discovery, but fierce beasts have overrun their camp at Shaper's Terrace. They need your help to clear out the ravasaurs and Venomridge so they can return to work.",
+ "sections": [
+  {
+   "title": "Beasts at the Digsite",
+   "body": "An excavation team at Shaper's Terrace in Un'Goro has uncovered something remarkable. Before they can study it, hungry beasts drove them out of their own camp. You are asked to slay six Ravasaur Matriarchs, nine Ironhide Ravasaurs, and Venomridge so the diggers can reclaim the site.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help at Shaper's Terrace?",
+   "aliases": [
+    "who gives this quest",
+    "who is at the digsite",
+    "panic at the digsite"
+   ],
+   "answer": "An excavation team working in Un'Goro is asking for your help. Their camp at Shaper's Terrace has been overrun by beasts."
+  },
+  {
+   "q": "What beasts are attacking the dig site?",
+   "aliases": [
+    "what to kill",
+    "ravasaurs shaper's terrace",
+    "venomridge"
+   ],
+   "answer": "Ravasaur Matriarchs, Ironhide Ravasaurs, and Venomridge have taken over the camp. You need to slay six matriarchs, nine ironhides, and Venomridge."
+  },
+  {
+   "q": "Why do the diggers need the camp cleared?",
+   "aliases": [
+    "why clear the digsite",
+    "what happened at shaper's terrace"
+   ],
+   "answer": "They made a major discovery in Un'Goro and cannot get back to work until the beasts are driven off."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dig site",
+  "ironhide ravasaur",
+  "panic at the digsite",
+  "ravasaur matriarch",
+  "shaper's terrace",
+  "un'goro",
+  "ungoro",
+  "venomridge"
+ ],
+ "related": [
+  "subzone:shaper-s-terrace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Panic at the Digsite"
+ ]
+}

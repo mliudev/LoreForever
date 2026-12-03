@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Aurora Skycaller needs four Highborne Relic Fragments brought to her in the Eastern Plaguelands. You have Jaron's Pick to uncover the broken pieces.",
+ "summary": "Jaron Stoneshaper lends you his pick to uncover four Highborne Relic Fragments. Once you gather the broken pieces, you are to bring them to Aurora Skycaller in the Eastern Plaguelands.",
  "sections": [
   {
    "title": "The Search for Fragments",
-   "body": "You carry Jaron's Pick to seek out four Highborne Relic Fragments. Once you gather them, you bring the fragments to Aurora Skycaller in the Eastern Plaguelands.",
+   "body": "With Jaron's Pick in hand, you head south to Lake Kel'Theril to dig the shattered pieces from the ice. From there, the trail leads east to Aurora Skycaller in the Eastern Plaguelands.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "aurora skycaller",
     "who asked for relics"
    ],
-   "answer": "Aurora Skycaller is waiting for the fragments in the Eastern Plaguelands."
+   "answer": "Jaron Stoneshaper sends you to gather the fragments with his pick and carry them to Aurora Skycaller in the Eastern Plaguelands."
   },
   {
    "q": "How do you find the fragments?",
@@ -60,8 +60,7 @@
  ],
  "related": [
   "zone:easternplaguelands",
-  "topic:highborne",
-  "item:highborne-relic-classic"
+  "topic:highborne"
  ],
  "style": 2,
  "attribution": [

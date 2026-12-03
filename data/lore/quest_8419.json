@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Impsy, an imp, wants felcloth from you. He craves the cloth for the way it burns the skin and fills the mind with dark thoughts.",
+ "summary": "Demisette Cloyce sends word that an imp named Impsy awaits you in Felwood. He has asked for a piece of felcloth as a sign of good faith.",
  "sections": [
   {
-   "title": "Impsy's Craving",
-   "body": "An imp named Impsy asks you to bring him felcloth. He delights in the feel of the cursed fabric against his face. Its touch sears the skin and stirs wicked thoughts, and that is why he wants it.",
+   "title": "An Imp in Felwood",
+   "body": "North of Bloodvenom Falls in Felwood, the imp Impsy has requested your presence. The satyrs roaming the woods carry the felcloth he asked for. You are to bring a piece of the cursed fabric to him as a sign of good faith.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "impsy",
     "who asks for felcloth"
    ],
-   "answer": "Impsy is an imp who asks you for felcloth. He takes pleasure in how the cloth burns and clouds the mind."
+   "answer": "Impsy is an imp waiting north of Bloodvenom Falls in Felwood who has requested your presence and a piece of felcloth."
   },
   {
    "q": "Why does Impsy want felcloth?",

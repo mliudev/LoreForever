@@ -1,0 +1,76 @@
+{
+ "key": "quest:93833",
+ "type": "quest",
+ "name": "Wicked Wisdom",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93833
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elder Pinespeaker in Barkskin Burrow needs five owls from the slopes of Hyjal. Their talons, plumes, and bones go into talismans that bind the spirits and shield his kin. The owls do not give these gifts freely, so he asks you to bring their whole bodies back.",
+ "sections": [
+  {
+   "title": "Talismans of the Wild",
+   "body": "In Barkskin Burrow, Elder Pinespeaker crafts charms from the wild creatures of Hyjal. Every part of the mountain's owls holds value, from their feathers to their bones. He uses these gifts to bind the spirits and protect his people, and he wastes nothing the owls provide. Yet the birds are sleek and dangerous enough to end a life in moments, so he asks you to hunt five of them with care and bring their whole bodies back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Elder Pinespeaker want owl bodies?",
+   "aliases": [
+    "why kill owls",
+    "what are the owls for",
+    "elder pinespeaker owls"
+   ],
+   "answer": "He uses their talons, plumes, and bones to craft talismans that bind the spirits and shield his kin."
+  },
+  {
+   "q": "Why do I have to bring the whole owl back?",
+   "aliases": [
+    "why whole body",
+    "bring whole owl",
+    "why not just feathers"
+   ],
+   "answer": "Elder Pinespeaker wastes nothing from such graceful creatures, so he asks for the entire body rather than just the feathers."
+  },
+  {
+   "q": "Are the owls in Hyjal dangerous?",
+   "aliases": [
+    "hyjal owls dangerous",
+    "how strong are the owls",
+    "owls attack"
+   ],
+   "answer": "Yes, though they look sleek and serene, they can end a life in moments if you are not alert."
+  },
+  {
+   "q": "Where is Elder Pinespeaker?",
+   "aliases": [
+    "elder pinespeaker location",
+    "where to find pinespeaker",
+    "barkskin burrow"
+   ],
+   "answer": "Elder Pinespeaker is in Barkskin Burrow in Hyjal."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "elder pinespeaker",
+  "hyjal",
+  "owls",
+  "plumage",
+  "spirits",
+  "talismans",
+  "wicked wisdom"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wicked Wisdom"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:92446",
+ "type": "quest",
+ "name": "Head Scratcher",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92446
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Zet'gan needs help dealing with Head Scratcher, a cunning bear in the southern woods. The bear ambushes returning hunters, knocks them out, and steals their catch. Because Head Scratcher knows Zet'gan's scent, you are carrying a rabbit carcass to lure him out and bring back his claws.",
+ "sections": [
+  {
+   "title": "A Cunning Bear",
+   "body": "In the forests to the south, a large bear called Head Scratcher preys on returning hunters. He strikes villagers from behind, knocks them unconscious, and flees into the trees with their catch. Zet'gan tracks the beast often, yet the bear has grown wise to him. Now Zet'gan hopes your unfamiliar scent will draw Head Scratcher out. With a rabbit carcass as bait, you are to bring the bear down and return with his claws.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Head Scratcher?",
+   "aliases": [
+    "head scratcher",
+    "what is head scratcher",
+    "bear in southern woods"
+   ],
+   "answer": "Head Scratcher is a large, cunning bear living in the forests to the south. Villagers named him after his habit of striking hunters on the head to steal their prey."
+  },
+  {
+   "q": "Why does Zet'gan need my help?",
+   "aliases": [
+    "why zet'gan ask me",
+    "why can't zet'gan hunt him",
+    "zet'gan scent"
+   ],
+   "answer": "Head Scratcher knows Zet'gan tracks him and avoids him. Since the bear does not know your scent yet, you have a better chance of drawing him out."
+  },
+  {
+   "q": "How do I lure out Head Scratcher?",
+   "aliases": [
+    "how to lure bear",
+    "rabbit carcass",
+    "where to find head scratcher"
+   ],
+   "answer": "Take the rabbit carcass into the woods to the south. The bait will draw Head Scratcher out so you can defeat him and take his claws."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bear",
+  "claws",
+  "head scratcher",
+  "hunters",
+  "rabbit carcass",
+  "southern woods",
+  "zet'gan"
+ ],
+ "related": [
+  "topic:hunter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Head Scratcher"
+ ]
+}

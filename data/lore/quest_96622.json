@@ -1,0 +1,74 @@
+{
+ "key": "quest:96622",
+ "type": "quest",
+ "name": "A Rest Without Pain",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96622
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ortak needs your help to bring a healing poultice to two sick companions in his camp. Enho lies weak with an infection in the infirmary, and Maruke waits near the remaining mounts to the north. With little left to spare, Ortak depends on you to ease their pain.",
+ "sections": [
+  {
+   "title": "Poultice for the Camp",
+   "body": "Ortak has prepared a Hyjal Silphium Poultice for two of his companions on the mountain. Enho rests in the infirmary to the left, where Ortak has been feeding him broth to help him fight off an infection. Maruke stays north of the camp, beside the few mounts they have left. Delivering the poultice brings relief to both of them when the camp has almost nothing else to offer.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ortak?",
+   "aliases": [
+    "who is ortak",
+    "ortak camp"
+   ],
+   "answer": "Ortak is a survivor in the mountain camp who tends to his sick companions. He makes a Hyjal Silphium Poultice and feeds broth to Enho to help him recover."
+  },
+  {
+   "q": "Where are Enho and Maruke?",
+   "aliases": [
+    "enho location",
+    "maruke location",
+    "where to deliver poultice"
+   ],
+   "answer": "Enho is in the camp's infirmary to the left of Ortak. You can find Maruke to the north, where the camp keeps its few remaining mounts."
+  },
+  {
+   "q": "Why does Ortak need help delivering the poultice?",
+   "aliases": [
+    "why deliver poultice",
+    "what is wrong with enho"
+   ],
+   "answer": "Enho is very weak from an infection, and Maruke also needs the Hyjal Silphium Poultice. Ortak's camp has very little left, so your help makes a real difference to their lives."
+  },
+  {
+   "q": "What does Ortak give you for helping?",
+   "aliases": [
+    "ortak salve",
+    "what do you get"
+   ],
+   "answer": "Ortak has little to offer, so he gives you his gratitude and the recipe for a simple salve. He also promises that you are always welcome at his camp and at his fire."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a rest without pain",
+  "enho",
+  "hyjal silphium poultice",
+  "infirmary",
+  "maruke",
+  "mountain camp",
+  "ortak",
+  "poultice",
+  "salve"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Rest Without Pain"
+ ]
+}

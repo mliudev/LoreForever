@@ -1,0 +1,67 @@
+{
+ "key": "quest:6022",
+ "type": "quest",
+ "name": "To Kill With Purpose",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6022
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Scourge hold Corin's Crossing to the east, and you are sent to strike them down. You must gather seven pieces of Living Rot from the town before ten minutes pass. Then you grind that rot into Coagulated Rot with a Mortar and Pestle.",
+ "sections": [
+  {
+   "title": "Rot in the Crossing",
+   "body": "Corin's Crossing lies to the east, overrun by the Scourge. Your work there is a race against time. Seven pieces of Living Rot are needed within ten minutes. Once you have them, a Mortar and Pestle turns the fresh rot into Coagulated Rot.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "where is Corin's Crossing?",
+   "aliases": [
+    "corins crossing location",
+    "where to go"
+   ],
+   "answer": "Corin's Crossing lies to the east. The Scourge inhabit the town."
+  },
+  {
+   "q": "how do I get Coagulated Rot?",
+   "aliases": [
+    "coagulated rot",
+    "how to make coagulated rot",
+    "mortar and pestle"
+   ],
+   "answer": "You collect seven pieces of Living Rot from the Scourge in Corin's Crossing, then grind them with the Mortar and Pestle."
+  },
+  {
+   "q": "how much time do I have for the Living Rot?",
+   "aliases": [
+    "living rot timer",
+    "ten minutes",
+    "how long to collect"
+   ],
+   "answer": "You have under ten minutes to gather all seven pieces of Living Rot."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "coagulated rot",
+  "corin's crossing",
+  "living rot",
+  "mortar and pestle",
+  "scourge",
+  "to kill with purpose"
+ ],
+ "related": [
+  "subzone:corin-s-crossing",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: To Kill With Purpose"
+ ]
+}

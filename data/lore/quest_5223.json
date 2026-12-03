@@ -1,0 +1,66 @@
+{
+ "key": "quest:5223",
+ "type": "quest",
+ "name": "Return to Chillwind Camp",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5223
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priestess MacDonnell waits at Chillwind Camp in the Western Plaguelands. You carry the Filled Writhing Haunt Bottle, and she needs it brought to her there.",
+ "sections": [
+  {
+   "title": "Back to Chillwind Camp",
+   "body": "You have the Filled Writhing Haunt Bottle in hand. Now you carry it back to Chillwind Camp in the Western Plaguelands, where High Priestess MacDonnell awaits your return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for the bottle?",
+   "aliases": [
+    "who do i bring it to",
+    "high priestess macdonnell"
+   ],
+   "answer": "High Priestess MacDonnell is waiting for you to bring her the Filled Writhing Haunt Bottle."
+  },
+  {
+   "q": "Where is High Priestess MacDonnell?",
+   "aliases": [
+    "where is chillwind camp",
+    "where to go"
+   ],
+   "answer": "High Priestess MacDonnell is at Chillwind Camp in the Western Plaguelands."
+  },
+  {
+   "q": "What do I need to bring to Chillwind Camp?",
+   "aliases": [
+    "what item",
+    "filled writhing haunt bottle"
+   ],
+   "answer": "You need to bring the Filled Writhing Haunt Bottle to High Priestess MacDonnell."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind camp",
+  "filled writhing haunt bottle",
+  "high priestess macdonnell",
+  "return to chillwind camp",
+  "western plaguelands",
+  "writhing haunt"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands",
+  "subzone:writhing-haunt"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Chillwind Camp"
+ ]
+}

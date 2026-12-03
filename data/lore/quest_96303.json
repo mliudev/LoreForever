@@ -1,0 +1,73 @@
+{
+ "key": "quest:96303",
+ "type": "quest",
+ "name": "Memory Mist",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96303
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Around Nordrassil, ancestral spirits from the great battle at Hyjal still linger. These wisps remain caught in the root canopy above the well, unable to pass on. You are asked to take an enchanted branch, free five of their wills, and bring the branch back.",
+ "sections": [
+  {
+   "title": "Spirits in the Canopy",
+   "body": "After the great sacrifice at Hyjal, not every spirit departed. Many wisps were drawn to Nordrassil and stayed trapped in the roots hanging over the well, caught between this world and the next. You carry an enchanted branch to bring them peace and join their memories with eternity. You do not need to free them all, only gather the will of five and return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are these wisps still around Nordrassil?",
+   "aliases": [
+    "why wisps here",
+    "what happened to the spirits at hyjal",
+    "wisps in nordrassil"
+   ],
+   "answer": "They are ancestral spirits called to Hyjal during the great battle who did not depart after the great sacrifice. Drawn to Nordrassil, they remain caught in the root canopy above the well between this world and the next."
+  },
+  {
+   "q": "What does the enchanted branch do?",
+   "aliases": [
+    "enchanted branch",
+    "how to free wisps",
+    "memory mist item"
+   ],
+   "answer": "The enchanted branch brings peace to the lingering wisps around Nordrassil. Using it frees their wills and joins their memories with eternity."
+  },
+  {
+   "q": "Do I have to release every wisp?",
+   "aliases": [
+    "how many wisps",
+    "release all wisps"
+   ],
+   "answer": "No, you only need to recover the will of five wisps around Nordrassil before returning the enchanted branch."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:NightElf",
+   "text": "As a night elf, these lingering wisps are your own kaldorei ancestors, and helping them on their journey allows their ancestry to return to its roots."
+  }
+ ],
+ "keywords": [
+  "ancestral spirits",
+  "enchanted branch",
+  "hyjal",
+  "kaldorei",
+  "memory mist",
+  "nordrassil",
+  "wisps"
+ ],
+ "related": [
+  "topic:nordrassil",
+  "quest:3372"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Memory Mist"
+ ]
+}

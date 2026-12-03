@@ -1,0 +1,71 @@
+{
+ "key": "quest:96978",
+ "type": "quest",
+ "name": "Violent Venison",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96978
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "On Hyjal, the god Jereman wants you to reason with Kala'th, a deer acting as a predator. Since the Blackthorne druids took power, lesser gods on the mountain have tried to overturn the natural order. Jereman hopes you can talk Kala'th and her herd back into their proper place.",
+ "sections": [
+  {
+   "title": "Trouble on Hyjal",
+   "body": "Kala'th is a Wild God on Hyjal who has begun treating herself and her herd as hunters. Jereman, another god of the mountain, says this began after the Blackthorne druids rose to power. She asks you to seek out Kala'th and persuade her to give up this new role.",
+   "spoiler": 0
+  },
+  {
+   "title": "Kala'th's Answer",
+   "body": "Kala'th refuses to listen to reason when you approach her. She warns you to stay back and declares that her kind will no longer be anyone's prey. The Wild God reminds you that Jereman is not the only power on Hyjal, and that meddling with gods brings peril.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Jereman?",
+   "aliases": [
+    "who is jereman",
+    "jereman hyjal"
+   ],
+   "answer": "Jereman is a god on Hyjal who wants to restore the natural order on the mountain. She asks you to speak with Kala'th and bring her back to reason."
+  },
+  {
+   "q": "Who is Kala'th?",
+   "aliases": [
+    "who is kalath",
+    "kalath wild god",
+    "violent venison deer"
+   ],
+   "answer": "Kala'th is a Wild God on Hyjal who takes the form of a deer. She has begun acting as a predator along with her herd."
+  },
+  {
+   "q": "Why are the gods on Hyjal acting strangely?",
+   "aliases": [
+    "why hyjal gods acting up",
+    "blackthorne druids hyjal"
+   ],
+   "answer": "Since the Blackthorne druids came to power, several lesser gods on Hyjal have tried to overturn the natural order. Kala'th is the worst among them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackthorne druids",
+  "deer",
+  "hyjal",
+  "jereman",
+  "kala'th",
+  "violent venison",
+  "wild god"
+ ],
+ "related": [
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Violent Venison"
+ ]
+}

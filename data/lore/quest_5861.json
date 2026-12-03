@@ -1,0 +1,72 @@
+{
+ "key": "quest:5861",
+ "type": "quest",
+ "name": "Find Myranda",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5861
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent to Uther's Tomb in the southern Plaguelands to seek out Myranda the Hag. Carrying Tirion's Gift, you must travel south and present it to her.",
+ "sections": [
+  {
+   "title": "South to the Tomb",
+   "body": "Tirion's Gift is your token to show Myranda the Hag when you reach her. The road leads to Uther's Tomb in the southern Plaguelands, where she waits.",
+   "spoiler": 0
+  },
+  {
+   "title": "Myranda's Past",
+   "body": "Myranda was once Tirion's most trusted advisor when he held rank as Lord of Mardenholde. She openly opposed the verdict of the Order of the Silver Hand and was banished for her defiance. Now she asks whether you are ready to right the wrongs done to the Fordrings.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Uther's Tomb?",
+   "aliases": [
+    "uther's tomb location",
+    "where to find uther's tomb"
+   ],
+   "answer": "Uther's Tomb is located in the southern Plaguelands."
+  },
+  {
+   "q": "Who is Myranda the Hag?",
+   "aliases": [
+    "who is myranda",
+    "where is myranda"
+   ],
+   "answer": "Myranda the Hag is the person you are sent to meet at Uther's Tomb in the southern Plaguelands."
+  },
+  {
+   "q": "What do you show Myranda?",
+   "aliases": [
+    "what is tirion's gift",
+    "what to bring myranda"
+   ],
+   "answer": "You bring Tirion's Gift to show Myranda the Hag at Uther's Tomb."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fordrings",
+  "mardenholde",
+  "myranda",
+  "myranda the hag",
+  "order of the silver hand",
+  "plaguelands",
+  "tirion",
+  "tirion's gift",
+  "uther's tomb"
+ ],
+ "related": [
+  "subzone:uther-s-tomb"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Find Myranda"
+ ]
+}

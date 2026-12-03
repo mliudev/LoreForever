@@ -1,0 +1,68 @@
+{
+ "key": "quest:8308",
+ "type": "quest",
+ "name": "Brann Bronzebeard's Lost Letter",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8308
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Brann Bronzebeard's Letter has turned up lost, and it belongs in southern Silithus. You carry the letter to Bronzebeard's Encampment so it reaches the camp where it belongs.",
+ "sections": [
+  {
+   "title": "The Lost Letter",
+   "body": "A lost letter bearing Brann Bronzebeard's name needs a carrier. Bronzebeard's Encampment lies in southern Silithus, and the camp is waiting for word. You take Brann Bronzebeard's Letter south to the encampment.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where does Brann Bronzebeard's Letter go?",
+   "aliases": [
+    "where to take brann's letter",
+    "brann bronzebeard letter destination",
+    "where do i bring the letter"
+   ],
+   "answer": "You carry Brann Bronzebeard's Letter to Bronzebeard's Encampment in southern Silithus."
+  },
+  {
+   "q": "Who does the letter belong to?",
+   "aliases": [
+    "whose letter is this",
+    "who wrote brann's lost letter",
+    "brann bronzebeard letter owner"
+   ],
+   "answer": "The letter belongs to Brann Bronzebeard, and it is meant for Bronzebeard's Encampment."
+  },
+  {
+   "q": "Where is Bronzebeard's Encampment?",
+   "aliases": [
+    "bronzebeard's encampment location",
+    "where is bronzebeard camp",
+    "find bronzebeard's encampment"
+   ],
+   "answer": "Bronzebeard's Encampment is in southern Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brann bronzebeard",
+  "brann bronzebeard's letter",
+  "bronzebeard's encampment",
+  "lost letter",
+  "silithus",
+  "southern silithus"
+ ],
+ "related": [
+  "npc:brann-bronzebeard",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Brann Bronzebeard's Lost Letter"
+ ]
+}

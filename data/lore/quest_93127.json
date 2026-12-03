@@ -1,0 +1,71 @@
+{
+ "key": "quest:93127",
+ "type": "quest",
+ "name": "Summit Sentries",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93127
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Wild King holds more fighters, yet his Blackthorne cultists can still be outmaneuvered. You are asked to empower drained sentinel stones on the hills around their camps. Once awakened, those living stones will track Blackthorne patrols across the ridges.",
+ "sections": [
+  {
+   "title": "Watching the Hills",
+   "body": "Drained sentinel stones sit on the northern ridges, the southern slopes, and the western high ground around the Blackthorne cultists. Your allied presence will wake them so they can bond with the sentinels' sight. Blackthorne patrols crowd those paths, so moving unseen matters. With the stones active again, the hills will be under steady watch against the Wild King's forces.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do the sentinel stones need to be empowered?",
+   "aliases": [
+    "why wake sentinel stones",
+    "what do sentinel stones do"
+   ],
+   "answer": "The living sentinel stones are drained and cannot watch the hills. Once reactivated, they bond with the sentinels' sight and track Blackthorne movements."
+  },
+  {
+   "q": "Where are the drained sentinel stones?",
+   "aliases": [
+    "sentinel stones locations",
+    "where to find sentinel stones"
+   ],
+   "answer": "They stand on the northern ridges, the southern slopes, and the western high ground around the Blackthorne encampments."
+  },
+  {
+   "q": "Who are the Blackthorne cultists?",
+   "aliases": [
+    "who is blackthorne",
+    "what are blackthorne patrols"
+   ],
+   "answer": "They are followers of the Wild King whose patrols crowd the paths through these hills. Keeping watch on their movements is the reason the sentinel stones must be awakened."
+  },
+  {
+   "q": "How do the sentinel stones wake up?",
+   "aliases": [
+    "how to activate sentinel stones",
+    "empowering sentinel stones"
+   ],
+   "answer": "The drained stones respond to your allied presence. Reaching each stone reactivates it without needing anything else."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackthorne",
+  "cultists",
+  "hills",
+  "patrols",
+  "sentinel stones",
+  "summit sentries",
+  "wild king"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Summit Sentries"
+ ]
+}

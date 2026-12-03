@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Tirion Fordring asks you to recover a painting called Of Love and Family from Stratholme. The canvas lies hidden inside the Scarlet Bastion in the northern Plaguelands. You are to bring it back to Tirion once you find it.",
+ "summary": "Artist Renfray sends you to recover a painting called Of Love and Family from Stratholme. The canvas lies hidden inside the Scarlet Bastion in the northern Plaguelands, and you are to bring it back to Tirion Fordring.",
  "sections": [
   {
    "title": "The Hidden Painting",
@@ -36,7 +36,7 @@
     "who to return painting to",
     "tirion fordring painting"
    ],
-   "answer": "Tirion Fordring asks you to find the painting and bring it back to him."
+   "answer": "Tirion Fordring seeks the painting, and Artist Renfray sends you to recover it and return it to him."
   },
   {
    "q": "How do I find the painting in the Scarlet Bastion?",

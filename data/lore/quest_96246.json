@@ -1,0 +1,64 @@
+{
+ "key": "quest:96246",
+ "type": "quest",
+ "name": "Blackmaw Pouches",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96246
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The people of Ursolan seek the Blackmaw Pouches as mementos. Every bundle you bring back marks your service to their people.",
+ "sections": [
+  {
+   "title": "Mementos for Ursolan",
+   "body": "You are asked to recover the Blackmaw Pouches for the people of Ursolan. They prize each bundle as a memento, and your effort shows your commitment to them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Blackmaw Pouches?",
+   "aliases": [
+    "who wants blackmaw pouches",
+    "who are the pouches for"
+   ],
+   "answer": "The people of Ursolan are looking for the Blackmaw Pouches."
+  },
+  {
+   "q": "Why do the people of Ursolan want these pouches?",
+   "aliases": [
+    "why collect blackmaw pouches",
+    "what are blackmaw pouches for"
+   ],
+   "answer": "They value the recovered bundles as mementos and see each one as a sign of your service to their people."
+  },
+  {
+   "q": "What are the Blackmaw Pouches?",
+   "aliases": [
+    "blackmaw pouches quest",
+    "what are blackmaw bundles"
+   ],
+   "answer": "They are bundles that the people of Ursolan wish to have recovered as mementos."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw",
+  "blackmaw pouches",
+  "bundles",
+  "mementos",
+  "pouches",
+  "ursolan"
+ ],
+ "related": [
+  "subzone:ursolan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blackmaw Pouches"
+ ]
+}

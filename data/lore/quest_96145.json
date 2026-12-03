@@ -1,0 +1,66 @@
+{
+ "key": "quest:96145",
+ "type": "quest",
+ "name": "Past Wing and Claw",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96145
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A follower of Aviana warns you that the Wormwing harpies now claim the path to the Shrine of Aviana. Unlike the Highfeather family, the Wormwings are no longer loyal to the sky goddess and attack anyone who crosses their ground. You are asked to make your way past them and reach Phoebe Highfeather at the shrine.",
+ "sections": [
+  {
+   "title": "The Road to the Shrine",
+   "body": "The Shrine of Aviana lies ahead, yet the Wormwing tribe holds the ground around it. These harpies are a danger to every traveler who passes through their territory. A member of the Highfeather family, loyal to Aviana, asks you to slip past the Wormwings and seek out her cousin, Phoebe Highfeather, who helps guard the shrine.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are the Highfeathers?",
+   "aliases": [
+    "highfeather family",
+    "who is phoebe highfeather"
+   ],
+   "answer": "The Highfeathers are followers of Aviana, the sky goddess. Phoebe Highfeather helps guard the Shrine of Aviana alongside Skylord Omnuron."
+  },
+  {
+   "q": "Why are the Wormwings a danger?",
+   "aliases": [
+    "wormwing harpies",
+    "why wormwings attack"
+   ],
+   "answer": "The Wormwing harpies are not loyal to Aviana, and they threaten anyone who passes through their territory. They would exterminate the shrine's guardians if they could."
+  },
+  {
+   "q": "Who guards the Shrine of Aviana?",
+   "aliases": [
+    "shrine of aviana guardians",
+    "who protects the shrine"
+   ],
+   "answer": "Phoebe Highfeather and Skylord Omnuron are the last guardians of the Shrine of Aviana. They defend it with the grace of the sky goddess so her dream lives on."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aviana",
+  "harpy",
+  "highfeather",
+  "past wing and claw",
+  "phoebe highfeather",
+  "shrine of aviana",
+  "skylord omnuron",
+  "wormwing"
+ ],
+ "related": [
+  "topic:harpy"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Past Wing and Claw"
+ ]
+}

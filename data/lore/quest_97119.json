@@ -1,0 +1,82 @@
+{
+ "key": "quest:97119",
+ "type": "quest",
+ "name": "Now We're Cooking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97119
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ortak Lomgok feeds the people of Elderwild, and he wants a change from his usual fare. After five years of cooking without formal training, he misses the Savory Stag Sliders a goblin from Everlook once served. With stags roaming the mountain, he asks you to cook six of those sliders for him.",
+ "sections": [
+  {
+   "title": "A Taste of Everlook",
+   "body": "In Elderwild, Ortak Lomgok tends to both the spiritual needs and the meals of the people gathered on the mountain. Before they assembled there, a goblin from Everlook served platters of tiny Savory Stag Sliders that Ortak still remembers fondly. Plenty of stags live up on the mountain, so you can prepare six sliders and bring them to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ortak Lomgok?",
+   "aliases": [
+    "ortak lomgok",
+    "who is ortak",
+    "who asks for sliders"
+   ],
+   "answer": "Ortak Lomgok tends to the spiritual needs of the people in Elderwild and also cooks their meals. He has been preparing food there for five years, even though he is not a trained cook."
+  },
+  {
+   "q": "Why does Ortak want Savory Stag Sliders?",
+   "aliases": [
+    "why stag sliders",
+    "why cook sliders",
+    "savory stag sliders"
+   ],
+   "answer": "Ortak wants to give the people of Elderwild something different to eat. He fondly remembers a goblin from Everlook serving platters of Savory Stag Sliders before everyone assembled on the mountain."
+  },
+  {
+   "q": "How many Savory Stag Sliders does Ortak need?",
+   "aliases": [
+    "how many sliders",
+    "sliders count"
+   ],
+   "answer": "Ortak asks you to bring six Savory Stag Sliders to him in Elderwild."
+  },
+  {
+   "q": "Where did Ortak first have Savory Stag Sliders?",
+   "aliases": [
+    "where sliders from",
+    "everlook goblin"
+   ],
+   "answer": "A goblin from Everlook served platters of Savory Stag Sliders before the people assembled on the mountain."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Cooking",
+   "text": "As a cook, you can put your skill to use by preparing six Savory Stag Sliders from the mountain's stags for Ortak Lomgok in Elderwild."
+  }
+ ],
+ "keywords": [
+  "cooking",
+  "elderwild",
+  "everlook",
+  "goblin",
+  "now we're cooking",
+  "ortak lomgok",
+  "savory stag sliders",
+  "stags"
+ ],
+ "related": [
+  "subzone:everlook",
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Now We're Cooking"
+ ]
+}

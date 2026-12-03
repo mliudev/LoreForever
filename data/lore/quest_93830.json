@@ -1,0 +1,77 @@
+{
+ "key": "quest:93830",
+ "type": "quest",
+ "name": "Water of Hyjal",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93830
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fennar Mossmane's springs run slow, and his den needs water. He asks you to carry his waterskin to the pond outside the Deadwood Furbolg den. That pond is fed by Mount Hyjal's snow melt, and its pure water can save roots and brew draughts.",
+ "sections": [
+  {
+   "title": "Water from the mountain",
+   "body": "Near the Deadwood Furbolg den, a pond flows with life from Mount Hyjal's snow melt. Fennar Mossmane needs that pure water for his den's draughts and to keep roots from dying. His own springs run too slow to spare enough, so he gives you a waterskin to fill at the Deadwood pond. Even a single pouch of that water means a great deal to his small spring.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Fennar Mossmane?",
+   "aliases": [
+    "fennar mossmane",
+    "who wants the water",
+    "who asks for water"
+   ],
+   "answer": "Fennar Mossmane lives in a den with a small, slow spring. He asks you to bring him a waterskin of pure water from the Deadwood pond."
+  },
+  {
+   "q": "Where does the pond's water come from?",
+   "aliases": [
+    "hyjal water",
+    "where is the water from",
+    "why is the water special"
+   ],
+   "answer": "The pond outside the Deadwood Furbolg den is fed by Mount Hyjal's snow melt. Its water is pure and strong with the mountain's breath."
+  },
+  {
+   "q": "What is the water used for?",
+   "aliases": [
+    "why does he need water",
+    "what does fennar use water for"
+   ],
+   "answer": "Fennar Mossmane's den uses the pure water for draughts and to save roots from death. Even one pouch's worth helps their small spring."
+  },
+  {
+   "q": "Can I drink from the pond?",
+   "aliases": [
+    "drink the water",
+    "drink from pond"
+   ],
+   "answer": "You may drink while you are at the pond, as long as you fill the waterskin back up before returning to Fennar Mossmane."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deadwood",
+  "fennar mossmane",
+  "furbolg",
+  "mount hyjal",
+  "pond",
+  "spring",
+  "water of hyjal",
+  "waterskin"
+ ],
+ "related": [
+  "zone:hyjal",
+  "topic:furbolg"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Water of Hyjal"
+ ]
+}

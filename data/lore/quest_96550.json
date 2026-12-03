@@ -1,0 +1,71 @@
+{
+ "key": "quest:96550",
+ "type": "quest",
+ "name": "Battle Recall",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96550
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "At an overlook in Elderwild, you hold an aged scabbard to summon a war veteran's spirit. Its carved markings match the one he described, and the land stretches out below. Remembering his words may bring him back to this place so you can hear his story.",
+ "sections": [
+  {
+   "title": "The Overlook in Elderwild",
+   "body": "You stand above the land in Elderwild with the Embroidered Scabbard in your hand. Its worn surface bears carved designs that match what the war veteran told you. By holding it and recalling his words, you hope to draw his spirit to this memory and hear what happened to him.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Clouded Memory",
+   "body": "When the war veteran's spirit answers, the memory is still too heavy for him to bear. A darkness in his mind clouds what he tries to recall. He wonders if another man lies trapped in the same restless torpor, suffocated by the stench of walking among the dead.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I use the scabbard?",
+   "aliases": [
+    "where to use scabbard",
+    "overlook location",
+    "where is elderwild overlook"
+   ],
+   "answer": "You use the Embroidered Scabbard at the overlook in Elderwild, looking out over the land below."
+  },
+  {
+   "q": "Why does the scabbard matter to the war veteran?",
+   "aliases": [
+    "why the scabbard",
+    "embroidered scabbard lore",
+    "carved scabbard"
+   ],
+   "answer": "The aged scabbard's carved designs and markings match the one the war veteran described. Holding it while remembering his words is meant to beckon his spirit to the memory."
+  },
+  {
+   "q": "What are you trying to learn at the overlook?",
+   "aliases": [
+    "what is the story",
+    "why summon the veteran",
+    "war veteran story"
+   ],
+   "answer": "You are trying to speak with the war veteran's spirit and hear his story."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battle recall",
+  "elderwild",
+  "embroidered scabbard",
+  "memory",
+  "overlook",
+  "spirit",
+  "war veteran"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Battle Recall"
+ ]
+}

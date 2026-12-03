@@ -1,0 +1,66 @@
+{
+ "key": "quest:5220",
+ "type": "quest",
+ "name": "Return to Chillwind Camp",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5220
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priestess MacDonnell is waiting at Chillwind Camp in the Western Plaguelands. She needs the Filled Dalson's Tears Bottle brought to her there.",
+ "sections": [
+  {
+   "title": "Back to Chillwind Camp",
+   "body": "You carry the Filled Dalson's Tears Bottle across the Western Plaguelands. High Priestess MacDonnell awaits its arrival at Chillwind Camp.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Filled Dalson's Tears Bottle?",
+   "aliases": [
+    "who is waiting for the bottle",
+    "who do i bring the bottle to"
+   ],
+   "answer": "High Priestess MacDonnell is waiting for the Filled Dalson's Tears Bottle."
+  },
+  {
+   "q": "Where is High Priestess MacDonnell?",
+   "aliases": [
+    "where is chillwind camp",
+    "where do i find macdonnell"
+   ],
+   "answer": "High Priestess MacDonnell is at Chillwind Camp in the Western Plaguelands."
+  },
+  {
+   "q": "What needs to be brought to Chillwind Camp?",
+   "aliases": [
+    "what am i bringing",
+    "what does macdonnell need"
+   ],
+   "answer": "You need to bring the Filled Dalson's Tears Bottle to High Priestess MacDonnell at Chillwind Camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind camp",
+  "dalson's tears",
+  "filled dalson's tears bottle",
+  "high priestess macdonnell",
+  "macdonnell",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands",
+  "subzone:dalson-s-tears"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Chillwind Camp"
+ ]
+}

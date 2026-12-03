@@ -1,0 +1,66 @@
+{
+ "key": "quest:97046",
+ "type": "quest",
+ "name": "Your First Mechanostrider",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97046
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Today you are choosing your first mechanostrider. Its handler is ready to link your biometrics to the strider's rider detection system so it knows you from anyone else. You will travel the world together, so you are asked to look over the available striders and pick the one that suits you.",
+ "sections": [
+  {
+   "title": "Choosing Your First Strider",
+   "body": "The mechanostriders are waiting for you to inspect them and make your choice. Once you pick one, its handler sets up your biometrics so the mount recognizes you as its true rider. Any of them will serve you well out in the wide world, and the handler is always here if your strider ever needs a tune-up.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I need to link my biometrics to the mechanostrider?",
+   "aliases": [
+    "why biometrics",
+    "rider detection protocol",
+    "how does the strider know me"
+   ],
+   "answer": "Linking your biometrics to the rider detection system lets the mechanostrider tell you apart from other riders. Once it is set up, the mount knows you as its own."
+  },
+  {
+   "q": "Does it matter which mechanostrider I pick?",
+   "aliases": [
+    "which mechanostrider is best",
+    "wrong choice mechanostrider",
+    "which mount to choose"
+   ],
+   "answer": "Every mechanostrider on offer is a good choice. You are simply asked to look them over and pick the one you want to travel the world with."
+  },
+  {
+   "q": "What happens after I choose my mechanostrider?",
+   "aliases": [
+    "after choosing mechanostrider",
+    "what happens next",
+    "need a tune-up"
+   ],
+   "answer": "The handler finishes setting up your biometrics and gets the mechanostrider's systems running. If it ever needs a tune-up later, you can bring it back to the handler."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "biometrics",
+  "first mechanostrider",
+  "mechanostrider",
+  "mount",
+  "rider detection",
+  "riding",
+  "tune-up"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Your First Mechanostrider"
+ ]
+}

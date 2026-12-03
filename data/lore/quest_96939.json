@@ -1,0 +1,65 @@
+{
+ "key": "quest:96939",
+ "type": "quest",
+ "name": "The Balance of Life and Death",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96939
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An ally of yours seeks another source of power for Ketharas's gambit. You are sent south to Mourning's Rest, a place crawling with the undead, to speak with the Wild God Marrosis.",
+ "sections": [
+  {
+   "title": "Seeking Marrosis",
+   "body": "South of your sender's perch lies Mourning's Rest, an area overrun with the undead. There you are to seek out Marrosis, a Wild God whom your sender calls a close friend. She believes he may have an idea for an additional source of power for Ketharas's gambit. She asks you to mention that she sent you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Marrosis?",
+   "aliases": [
+    "marrosis",
+    "wild god marrosis"
+   ],
+   "answer": "Marrosis is a Wild God who resides in Mourning's Rest. He has a birdlike appearance and is not fond of the one who sent you to him."
+  },
+  {
+   "q": "Where is Mourning's Rest?",
+   "aliases": [
+    "mournings rest",
+    "where to find marrosis"
+   ],
+   "answer": "Mourning's Rest lies to the south and is crawling with the undead."
+  },
+  {
+   "q": "Why am I sent to Marrosis?",
+   "aliases": [
+    "why talk to marrosis",
+    "ketharas gambit power"
+   ],
+   "answer": "Your sender believes Marrosis may know of another source of power for Ketharas's gambit."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ketharas",
+  "ketharas's gambit",
+  "marrosis",
+  "mourning's rest",
+  "source of power",
+  "undead",
+  "wild god"
+ ],
+ "related": [
+  "quest:96988"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Balance of Life and Death"
+ ]
+}

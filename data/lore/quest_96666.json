@@ -1,0 +1,62 @@
+{
+ "key": "quest:96666",
+ "type": "quest",
+ "name": "Burrow Bonding",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96666
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Barkskin Burrow already speaks well of you, yet their trust is not fully won. They ask you to strike at their enemies and respect their customs. They are watching closely, and only when you prove yourself a true friend will they share more with you.",
+ "sections": [
+  {
+   "title": "Earning the Burrow's Trust",
+   "body": "Word of your deeds has reached the Barkskin Burrow, though they still hold back. Before they open their doors to you, they want to see you fight their foes and honor their ways. Every action is watched, and their next words depend on your standing with them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "what do I need to do for the Barkskin Burrow?",
+   "aliases": [
+    "burrow bonding quest",
+    "how to get friendly with barkskin"
+   ],
+   "answer": "You need to raise your standing with the Barkskin Burrow by fighting their enemies and respecting their customs."
+  },
+  {
+   "q": "why do the Barkskin Burrow want me to fight their enemies?",
+   "aliases": [
+    "why fight barkskin foes",
+    "barkskin burrow trust"
+   ],
+   "answer": "They want you to prove your loyalty by standing against their foes and honoring their ways. Only once they see you as a true friend will they speak more openly with you."
+  },
+  {
+   "q": "what happens after I earn their trust?",
+   "aliases": [
+    "what next barkskin burrow",
+    "barkskin friendly"
+   ],
+   "answer": "The Barkskin Burrow promise to share more with you once you have proven yourself a friend. Until then, they are watching your actions closely."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin",
+  "barkskin burrow",
+  "burrow bonding",
+  "friendly",
+  "reputation",
+  "trust"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Burrow Bonding"
+ ]
+}

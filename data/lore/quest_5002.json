@@ -1,0 +1,84 @@
+{
+ "key": "quest:5002",
+ "type": "quest",
+ "name": "Message to Maxwell",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5002
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bijou, a goblin in the citadel, has uncovered who truly commands the orcs here. She hands you a map marking the positions of Nefarian's subordinates for Marshal Maxwell in the Burning Steppes. Delivering Bijou's Information will show the Marshal where the black dragonflight's forces stand.",
+ "sections": [
+  {
+   "title": "Word from the Citadel",
+   "body": "The orcs in this part of the citadel are not their own masters. They are used as laborers and expendable fighters for the black dragonflight, led by Nefarian, brood of Deathwing. Bijou has found where Nefarian's subordinates are stationed and marked their locations on a map. You are asked to bring Bijou's Information to Marshal Maxwell in the Burning Steppes so he can identify those foes.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is behind the orcs in the citadel?",
+   "aliases": [
+    "who leads the orcs",
+    "nefarian orcs",
+    "black dragonflight orcs"
+   ],
+   "answer": "Nefarian, the brood of Deathwing, is their true leader. The black dragonflight uses the orcs as laborers and expendable fighters."
+  },
+  {
+   "q": "What is Bijou's Information?",
+   "aliases": [
+    "what is the map",
+    "bijou map",
+    "message to maxwell"
+   ],
+   "answer": "It is a map Bijou made showing where Nefarian's subordinates are located in that part of the citadel. Marshal Maxwell can use it to identify them."
+  },
+  {
+   "q": "Where is Marshal Maxwell?",
+   "aliases": [
+    "maxwell location",
+    "where to find maxwell",
+    "burning steppes maxwell"
+   ],
+   "answer": "Marshal Maxwell is in the Burning Steppes."
+  },
+  {
+   "q": "Who is Bijou?",
+   "aliases": [
+    "who gives this quest",
+    "goblin in citadel",
+    "bijou"
+   ],
+   "answer": "Bijou is a goblin in the citadel who keeps her word. She tracked down Nefarian's subordinates and marked them on a map for Marshal Maxwell."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bijou",
+  "bijou's information",
+  "black dragonflight",
+  "burning steppes",
+  "citadel",
+  "deathwing",
+  "marshal maxwell",
+  "message to maxwell",
+  "nefarian",
+  "orcs"
+ ],
+ "related": [
+  "npc:marshal-maxwell",
+  "zone:burningsteppes",
+  "topic:black-dragonflight",
+  "npc:deathwing",
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Message to Maxwell"
+ ]
+}

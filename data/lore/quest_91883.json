@@ -1,0 +1,68 @@
+{
+ "key": "quest:91883",
+ "type": "quest",
+ "name": "Spear of the Skylord",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91883
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Wormwing harpy named Zarrat ambushed Omnuron and stole his family spear. The weapon has belonged to his kin for generations, and he needs it back to defend himself. You are asked to hunt down the stealthy harpy and recover Omnuron's Spear.",
+ "sections": [
+  {
+   "title": "The Stolen Heirloom",
+   "body": "Omnuron was fighting off the Wormwing harpies when Zarrat Wormwing caught him off guard. She snatched his spear before he could recover and slipped away into the area she patrols. The spear has passed down through Omnuron's family for generations, and its loss leaves him poorly armed against the harpies around him. Zarrat is cunning and hard to spot, so finding her among the Wormwings will take a sharp eye.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Omnuron?",
+   "aliases": [
+    "who is omnuron",
+    "who asks for the spear",
+    "quest giver"
+   ],
+   "answer": "Omnuron is a spellcaster fighting off the Wormwing harpies. A harpy ambushed him and carried off his family spear."
+  },
+  {
+   "q": "Why does Omnuron want his spear back?",
+   "aliases": [
+    "why is the spear important",
+    "omnuron spear",
+    "why he needs it"
+   ],
+   "answer": "The spear has been in Omnuron's family for generations, and he needs it to defend himself from the Wormwing harpies."
+  },
+  {
+   "q": "Who stole Omnuron's Spear?",
+   "aliases": [
+    "who is zarrat",
+    "zarrat wormwing",
+    "who took the spear"
+   ],
+   "answer": "A stealthy Wormwing harpy named Zarrat ambushed Omnuron and carried off his spear. She patrols the area among the other Wormwing harpies."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "harpy",
+  "omnuron",
+  "spear",
+  "spear of the skylord",
+  "wormwing",
+  "zarrat",
+  "zarrat wormwing"
+ ],
+ "related": [
+  "topic:harpy"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Spear of the Skylord"
+ ]
+}

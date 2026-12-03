@@ -1,0 +1,68 @@
+{
+ "key": "quest:84377",
+ "type": "quest",
+ "name": "End of the Dark Horde",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84377
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Dal'rend Blackhand, the Warchief of the Dark Horde, has fallen. You now bear his head and are bound for Stormwind to present it to Master Mathias Shaw.",
+ "sections": [
+  {
+   "title": "Bringing Word to Stormwind",
+   "body": "Master Mathias Shaw in Stormwind awaits proof of Dal'rend Blackhand's defeat. With the Warchief of the Dark Horde slain, you are carrying the Head of Rend Blackhand back to the city. Presenting it to Shaw will confirm the Dark Horde's leader is no more.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I bring the head to?",
+   "aliases": [
+    "who gets the head",
+    "where do I turn this in",
+    "who is Master Shaw"
+   ],
+   "answer": "You bring the Head of Rend Blackhand to Master Mathias Shaw in Stormwind."
+  },
+  {
+   "q": "Whose head am I carrying?",
+   "aliases": [
+    "who is Rend Blackhand",
+    "who is Dal'rend Blackhand",
+    "head of rend blackhand"
+   ],
+   "answer": "You are carrying the head of Dal'rend Blackhand, the Warchief of the Dark Horde."
+  },
+  {
+   "q": "Where is Master Mathias Shaw?",
+   "aliases": [
+    "where to find Mathias Shaw",
+    "shaw location",
+    "where do I go"
+   ],
+   "answer": "Master Mathias Shaw is in Stormwind."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dal'rend blackhand",
+  "dark horde",
+  "head of rend blackhand",
+  "mathias shaw",
+  "rend blackhand",
+  "stormwind"
+ ],
+ "related": [
+  "npc:mathias-shaw",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: End of the Dark Horde"
+ ]
+}

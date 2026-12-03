@@ -1,0 +1,70 @@
+{
+ "key": "quest:96999",
+ "type": "quest",
+ "name": "Wrap Return",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96999
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry the War Paint Wrap to Sen'jin Village. Someone by the sea will know whose mark the cloth still holds.",
+ "sections": [
+  {
+   "title": "A Cloth for Sen'jin",
+   "body": "The War Paint Wrap belongs in Sen'jin Village, where life moves beside the sea. You bring the worn cloth there to find the one who knows its story.",
+   "spoiler": 0
+  },
+  {
+   "title": "Qujo's Mark",
+   "body": "The War Paint Wrap belonged to Qujo, an older brother lost many seasons ago. He walked the old paths with pride and hunted so others could sleep. Returning his cloth brings him home in spirit, and Sen'jin Village honors both your names around the fire.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the War Paint Wrap?",
+   "aliases": [
+    "where wrap return",
+    "war paint wrap location",
+    "who wants war paint wrap"
+   ],
+   "answer": "You take the War Paint Wrap to someone in Sen'jin Village by the sea."
+  },
+  {
+   "q": "What is the War Paint Wrap?",
+   "aliases": [
+    "what is this wrap",
+    "war paint wrap"
+   ],
+   "answer": "It is a piece of cloth that still holds a mark from seasons past."
+  },
+  {
+   "q": "Why does returning the wrap matter?",
+   "aliases": [
+    "why bring back wrap",
+    "wrap return meaning"
+   ],
+   "answer": "Bringing the cloth back to Sen'jin Village means more than gold or words to the one who receives it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cloth",
+  "mark",
+  "qujo",
+  "sen'jin village",
+  "war paint wrap",
+  "wrap return"
+ ],
+ "related": [
+  "subzone:sen-jin-village"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wrap Return"
+ ]
+}

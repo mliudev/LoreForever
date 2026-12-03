@@ -1,0 +1,68 @@
+{
+ "key": "quest:92067",
+ "type": "quest",
+ "name": "Feeding Time!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92067
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A hungry lasher leans toward you, slime dripping from its mouth. The writhing mass of vines clearly wants something to eat.",
+ "sections": [
+  {
+   "title": "A Hungry Lasher",
+   "body": "Before you stands a writhing mass of vines, its mouth dripping with slime. It leans in close, looking for a meal. Offering it a bite to eat may be the only way to satisfy it.",
+   "spoiler": 0
+  },
+  {
+   "title": "After the Meal",
+   "body": "Once the lasher swallows a hunk of flesh, it lets out a gurgling sound. It then spits out a seed pod covered in goo, which lands right in your hands. With the pod given up, the creature settles down, content.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the lasher want?",
+   "aliases": [
+    "what to feed lasher",
+    "lasher wants what",
+    "hungry vines"
+   ],
+   "answer": "The lasher is looking for something to eat. It leans toward you with slime dripping from its mouth, waiting for a meal."
+  },
+  {
+   "q": "Where is the slime coming from?",
+   "aliases": [
+    "why is it dripping slime",
+    "lasher slime"
+   ],
+   "answer": "Slime drips from the mouth of the writhing mass of vines as it leans toward you."
+  },
+  {
+   "q": "Is the lasher hostile?",
+   "aliases": [
+    "will the lasher attack",
+    "lasher dangerous"
+   ],
+   "answer": "It leans toward you looking for food rather than attacking, clearly wanting something to eat."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feeding time",
+  "flesh",
+  "lasher",
+  "seed pod",
+  "slime",
+  "vines"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Feeding Time!"
+ ]
+}

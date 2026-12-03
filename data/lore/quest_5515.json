@@ -1,0 +1,65 @@
+{
+ "key": "quest:5515",
+ "type": "quest",
+ "name": "Krastinov's Bag of Horrors",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5515
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eva Sarkhoff asks you to recover Krastinov's Bag of Horrors from the Scholomance. Jandice Barov holds the bag, and Eva wants her destroyed so you can bring it back.",
+ "sections": [
+  {
+   "title": "The Bag in Scholomance",
+   "body": "Eva Sarkhoff, who fades in and out of focus, sends you into the Scholomance. Somewhere inside those walls, Jandice Barov carries Krastinov's Bag of Horrors. You are to destroy Jandice Barov, claim the bag from her remains, and carry it back to Eva.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Eva Sarkhoff?",
+   "aliases": [
+    "eva sarkhoff",
+    "who asks for the bag"
+   ],
+   "answer": "Eva Sarkhoff is the one who sends you into the Scholomance for Krastinov's Bag of Horrors. She fades in and out of focus as you speak with her."
+  },
+  {
+   "q": "Where is Jandice Barov?",
+   "aliases": [
+    "jandice barov location",
+    "where to find jandice"
+   ],
+   "answer": "Jandice Barov is inside the Scholomance. You need to find and destroy her there to recover Krastinov's Bag of Horrors."
+  },
+  {
+   "q": "How do I get Krastinov's Bag of Horrors?",
+   "aliases": [
+    "krastinov's bag of horrors",
+    "how to get the bag",
+    "bag of horrors quest"
+   ],
+   "answer": "You take Krastinov's Bag of Horrors from Jandice Barov's corpse in the Scholomance and bring it back to Eva Sarkhoff."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bag of horrors",
+  "eva sarkhoff",
+  "jandice barov",
+  "krastinov's bag of horrors",
+  "scholomance"
+ ],
+ "related": [
+  "npc:eva-sarkhoff",
+  "subzone:scholomance-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Krastinov's Bag of Horrors"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "key": "quest:96296",
+ "type": "quest",
+ "name": "Fetid Corruption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96296
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A pulsing nodule falls from a tree nearby, revealing green sap and a deep rot within the bark. The blight has reached several surrounding trees, though they are not dead yet. Removing six corrupted knots could help save the grove for the Highfeathers.",
+ "sections": [
+  {
+   "title": "Rot in the Bark",
+   "body": "You spot a pulsing nodule on a tree, and it falls away as you step near. Weeping green sap shows that a deep rot has taken hold inside the bark, though the tree still lives. Looking around, you see the same blight in several nearby trees. Not every trunk suffers alike, so there may still be time to save them. Clearing away six corrupted knots would ease the danger and earn the gratitude of the Highfeathers.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Deeper Blight",
+   "body": "Phoebe grimaces at the sight of the corrupted knots, for the rot is worse than she feared. Since the Wormwings took over, the blight has spread far faster than before. Her sisters and matrons used to tend the trees and keep it in check. Cutting out these knots will not cure the grove, yet it acts like lancing an infected wound.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is wrong with the trees here?",
+   "aliases": [
+    "why are the trees sick",
+    "what is the green sap",
+    "pulsing nodule"
+   ],
+   "answer": "A deep rot has taken hold inside their bark, leaving weeping green sap when a pulsing nodule falls away. The trees are not dead yet, and some nearby trunks are less affected than others."
+  },
+  {
+   "q": "Why should I remove the corrupted knots?",
+   "aliases": [
+    "why clear the knots",
+    "how to save the trees",
+    "corrupted knots"
+   ],
+   "answer": "Clearing away six corrupted knots may help save the infected trees before the rot kills them. The Highfeathers would also be grateful for the help."
+  },
+  {
+   "q": "Who are the Highfeathers?",
+   "aliases": [
+    "highfeathers",
+    "who cares about these trees"
+   ],
+   "answer": "The Highfeathers live in this area and care for the trees. They would be grateful to anyone who removes the corrupted knots."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corrupted knots",
+  "fetid corruption",
+  "highfeathers",
+  "phoebe",
+  "pulsing nodule",
+  "weeping green sap",
+  "wormwings"
+ ],
+ "related": [
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fetid Corruption"
+ ]
+}

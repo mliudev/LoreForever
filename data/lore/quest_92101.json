@@ -1,0 +1,79 @@
+{
+ "key": "quest:92101",
+ "type": "quest",
+ "name": "Lifted by Legacy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92101
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A veteran of the Third War carries dark memories from Mount Hyjal and fears for a lost friend. Before their deployment, the two Alliance soldiers rode through The Barrens and carved their names into the Great Lift in Thousand Needles. You are asked to see if those marks still remain, to bring ease to a weary soul.",
+ "sections": [
+  {
+   "title": "Names on the Lift",
+   "body": "The veteran of the Third War still struggles with nightmares from the craters of Hyjal. His friend Tobin enlisted beside him in the Alliance company, yet he fears the worst has befallen Tobin's soul. Before they rode off to war, the pair took their new steeds on a ride across The Barrens. At the Great Lift in Thousand Needles, they carved their names into the wood at the bottom. He asks you to look for those old markings, hoping the sight of them will bring him some peace.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help here?",
+   "aliases": [
+    "who gives this quest",
+    "who is the veteran",
+    "who is Tobin"
+   ],
+   "answer": "A veteran of the Third War who fought at Hyjal is asking for your help. He enlisted alongside his friend Tobin, and he now fears for Tobin's soul."
+  },
+  {
+   "q": "Where are the carved names?",
+   "aliases": [
+    "where are the markings",
+    "where is the Great Lift",
+    "where to find names"
+   ],
+   "answer": "The two soldiers carved their names into the wood at the bottom of the Great Lift in Thousand Needles. They reached it after riding their steeds through The Barrens."
+  },
+  {
+   "q": "Why did they carve their names there?",
+   "aliases": [
+    "why carve names",
+    "what happened at the Great Lift",
+    "why does he want to know"
+   ],
+   "answer": "They carved their names during a ride on the steeds their Alliance company gave them before deployment. Seeing if the marks remain will bring ease to the veteran's weary soul."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As a member of the Alliance, you are helping a veteran of your own forces find peace after the Third War."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "carved names",
+  "great lift",
+  "hyjal",
+  "lifted by legacy",
+  "the barrens",
+  "thousand needles",
+  "tobin",
+  "veteran of the third war"
+ ],
+ "related": [
+  "subzone:great-lift",
+  "zone:thousandneedles",
+  "zone:barrens",
+  "topic:third-war",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Lifted by Legacy"
+ ]
+}

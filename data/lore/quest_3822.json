@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Thal'trak in Kargath needs Sha'ni's Nose-Ring recovered from Krom'Grul. You are asked to search the caves and mines of Dreadmaul Rock and bring the ring back to him.",
+ "summary": "Sha'ni Proudtusk sends you to recover her nose-ring from Krom'Grul. You are asked to search the caves and mines of Dreadmaul Rock and bring the ring back to Thal'trak in Kargath.",
  "sections": [
   {
    "title": "Searching Dreadmaul Rock",
@@ -36,7 +36,7 @@
     "who is thal'trak",
     "return nose-ring"
    ],
-   "answer": "Thal'trak in Kargath asks you to recover Sha'ni's Nose-Ring and bring it back to him."
+   "answer": "Sha'ni Proudtusk asks you to recover her nose-ring from Krom'Grul and return it to Thal'trak in Kargath."
   },
   {
    "q": "What do I need to recover from Krom'Grul?",

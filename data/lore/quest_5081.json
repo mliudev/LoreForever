@@ -1,0 +1,66 @@
+{
+ "key": "quest:5081",
+ "type": "quest",
+ "name": "Maxwell's Mission",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5081
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marshal Maxwell has a dangerous charge for you. He sends you to Blackrock Spire to bring down three commanders. When they fall, you are to report back to him.",
+ "sections": [
+  {
+   "title": "Three Commanders in the Spire",
+   "body": "Inside Blackrock Spire, three commanders stand in your way. Marshal Maxwell wants all three of them slain. You are to hunt down War Master Voone. Highlord Omokk must also fall. Overlord Wyrmthalak is the third. Once they are dead, return to Marshal Maxwell.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives this quest?",
+   "aliases": [
+    "who gives maxwell's mission",
+    "where do i turn this in",
+    "who is maxwell"
+   ],
+   "answer": "Marshal Maxwell sends you on this charge and expects you to return to him when it is done."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is maxwell's mission",
+    "location for maxwell's mission"
+   ],
+   "answer": "You must travel to Blackrock Spire to find the three commanders."
+  },
+  {
+   "q": "Who are the targets?",
+   "aliases": [
+    "who do i kill",
+    "targets for maxwell's mission",
+    "bosses in blackrock spire"
+   ],
+   "answer": "Marshal Maxwell wants War Master Voone, Highlord Omokk, and Overlord Wyrmthalak slain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "highlord omokk",
+  "marshal maxwell",
+  "maxwell's mission",
+  "overlord wyrmthalak",
+  "war master voone"
+ ],
+ "related": [
+  "npc:marshal-maxwell"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Maxwell's Mission"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "key": "quest:93827",
+ "type": "quest",
+ "name": "Windswept Wards",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93827
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thobon Sapclaw sees dark signs in the mountain winds of Hyjal. He needs enchanted amulets from the harpies nesting high in the northeast. Bound with his own charms, those gems ward off curses and hold the spirits.",
+ "sections": [
+  {
+   "title": "Wards in the Wind",
+   "body": "High above the midlands of Hyjal, harpies nest on crags where Thobon Sapclaw cannot climb. They strike with claw and storm, and their sky witches wear gems of strong power. Thobon Sapclaw needs sixteen of those enchanted amulets to strengthen his wards. If you can brave the screaming wind, he asks you to bring them back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the amulets?",
+   "aliases": [
+    "who wants the amulets",
+    "who is thobon sapclaw",
+    "quest giver windswept wards"
+   ],
+   "answer": "Thobon Sapclaw is seeking the enchanted harpy amulets. He needs them to guard against curses and bind spirits to his wards."
+  },
+  {
+   "q": "Where do the harpies nest?",
+   "aliases": [
+    "where are the harpies",
+    "harpy grounds hyjal",
+    "where to find enchanted harpy amulet"
+   ],
+   "answer": "The harpies nest high on the crags in the northeast of midland Hyjal. You can see them flying above the grounds."
+  },
+  {
+   "q": "Why does Thobon Sapclaw need the harpy gems?",
+   "aliases": [
+    "why collect harpy amulets",
+    "what do the wards do",
+    "why harpy gems"
+   ],
+   "answer": "The gems the harpies wear hold strong power. Bound with Thobon Sapclaw's charms, they guard against curses and bind spirits to his wards."
+  },
+  {
+   "q": "What makes the climb dangerous?",
+   "aliases": [
+    "how do the harpies fight",
+    "dangers of the crags"
+   ],
+   "answer": "The mountain winds scream around the high crags, and the climb is hard. The harpies also strike with claw and storm."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "enchanted harpy amulet",
+  "harpies",
+  "harpy",
+  "hyjal",
+  "sky witches",
+  "thobon sapclaw",
+  "wards",
+  "windswept wards"
+ ],
+ "related": [
+  "topic:harpy"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Windswept Wards"
+ ]
+}

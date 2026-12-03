@@ -1,0 +1,68 @@
+{
+ "key": "quest:86791",
+ "type": "quest",
+ "name": "Missing Blackmaw Scouts",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86791
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rageroar fears the worst for the Blackmaw scouts he sent toward the Legashi stronghold. They went to gather information and look for their chieftain, but none have come back. He asks you to search near the Legashi camps east of Ursolan while any survivors might still be alive.",
+ "sections": [
+  {
+   "title": "Scouts in the East",
+   "body": "A party of Blackmaw scouts has gone missing near Ursolan. Rageroar sent them to watch the Legashi stronghold and search for the tribe's chieftain. The Legashi hold many camps to the east, and the scouts have not returned. You are asked to search near those camps before it is too late for anyone left alive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Rageroar looking for?",
+   "aliases": [
+    "missing scouts",
+    "who are the blackmaw scouts",
+    "blackmaw scouting party"
+   ],
+   "answer": "Rageroar is looking for a Blackmaw scouting party that has not returned. He sent them to gather information on the Legashi stronghold and search for their chieftain."
+  },
+  {
+   "q": "Where were the scouts sent?",
+   "aliases": [
+    "where are the scouts",
+    "legashi camps location",
+    "east of ursolan"
+   ],
+   "answer": "They were sent toward the Legashi stronghold. The Legashi have many camps east of Ursolan, and any surviving scouts are likely nearby."
+  },
+  {
+   "q": "Why did the scouts go to the Legashi camps?",
+   "aliases": [
+    "why send scouts",
+    "what were the scouts doing",
+    "blackmaw chieftain"
+   ],
+   "answer": "They went to gather information on the Legashi stronghold and to look for the Blackmaw chieftain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw",
+  "chieftain",
+  "legashi",
+  "missing",
+  "rageroar",
+  "scouts",
+  "ursolan"
+ ],
+ "related": [
+  "subzone:ursolan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Missing Blackmaw Scouts"
+ ]
+}
