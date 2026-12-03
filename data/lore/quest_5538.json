@@ -1,0 +1,65 @@
+{
+ "key": "quest:5538",
+ "type": "quest",
+ "name": "Mold Rhymes With...",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5538
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Krinkle Goodsteel in Gadgetzan wants the Imbued Skeletal Fragments and fifteen gold coins. You are carrying both to the desert town to meet his price.",
+ "sections": [
+  {
+   "title": "A Price in Gadgetzan",
+   "body": "Gadgetzan waits across the sands, and Krinkle Goodsteel is ready to deal. Once you bring him the Imbued Skeletal Fragments and fifteen gold coins, his part of the bargain begins.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting in Gadgetzan?",
+   "aliases": [
+    "who wants the fragments",
+    "krinkle goodsteel gadgetzan"
+   ],
+   "answer": "Krinkle Goodsteel is in Gadgetzan, waiting for the Imbued Skeletal Fragments and fifteen gold coins."
+  },
+  {
+   "q": "What does Krinkle Goodsteel want?",
+   "aliases": [
+    "what to bring krinkle",
+    "how much gold",
+    "imbued skeletal fragments"
+   ],
+   "answer": "He asks for the Imbued Skeletal Fragments along with fifteen gold coins."
+  },
+  {
+   "q": "Where do I bring the fragments?",
+   "aliases": [
+    "where is krinkle goodsteel",
+    "where to go"
+   ],
+   "answer": "You bring them to Krinkle Goodsteel in Gadgetzan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fifteen gold coins",
+  "gadgetzan",
+  "imbued skeletal fragments",
+  "krinkle goodsteel",
+  "skeletal fragments"
+ ],
+ "related": [
+  "subzone:gadgetzan",
+  "quest:964"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mold Rhymes With..."
+ ]
+}

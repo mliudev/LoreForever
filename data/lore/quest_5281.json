@@ -1,0 +1,79 @@
+{
+ "key": "quest:5281",
+ "type": "quest",
+ "name": "The Restless Souls",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5281
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Restless spirits walk the streets of Stratholme, and you are sent to find the one who can aid them. Many who died in the city's fall took their own lives in the flames rather than join the Scourge. Now you must track down Egan, an innovator with ghosts and souls last seen in the Eastern Plaguelands.",
+ "sections": [
+  {
+   "title": "Spirits of the Fallen City",
+   "body": "When Stratholme fell, many of its people chose the flames over becoming part of the Scourge. Their spirits still wander the ruined streets with no peace. An associate named Egan has been doing work with ghosts and souls, and you are asked to seek him out. He was last seen in the Eastern Plaguelands near Stratholme, testing his innovations.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are there restless spirits in Stratholme?",
+   "aliases": [
+    "stratholme ghosts",
+    "why are spirits in stratholme",
+    "restless souls"
+   ],
+   "answer": "When Stratholme fell, many of its people took their own lives in the city's flames rather than become one of the Scourge. Their spirits now walk the streets."
+  },
+  {
+   "q": "Who is Egan?",
+   "aliases": [
+    "who is egan",
+    "egan stratholme",
+    "who am i looking for"
+   ],
+   "answer": "Egan is an associate who has been doing work with ghosts and souls. He tests his innovations in the Eastern Plaguelands near Stratholme."
+  },
+  {
+   "q": "Where can I find Egan?",
+   "aliases": [
+    "where is egan",
+    "egan location",
+    "find egan"
+   ],
+   "answer": "Egan was last seen walking the Eastern Plaguelands around Stratholme."
+  },
+  {
+   "q": "Why am I looking for Egan?",
+   "aliases": [
+    "why find egan",
+    "what does egan do",
+    "aid restless spirits"
+   ],
+   "answer": "You are sent to seek out Egan because his work with ghosts and souls may help aid the restless spirits walking Stratholme."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eastern plaguelands",
+  "egan",
+  "ghosts",
+  "restless souls",
+  "scourge",
+  "spirits",
+  "stratholme"
+ ],
+ "related": [
+  "subzone:stratholme-classic",
+  "zone:easternplaguelands",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Restless Souls"
+ ]
+}

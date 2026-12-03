@@ -1,0 +1,69 @@
+{
+ "key": "quest:7261",
+ "type": "quest",
+ "name": "The Sovereign Imperative",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7261
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are called to Alterac Valley in the Hillsbrad Foothills for the glory of Bronzebeard. Outside the entrance tunnel, Lieutenant Haggerdin waits to speak with you.",
+ "sections": [
+  {
+   "title": "The Call to Alterac",
+   "body": "A summons sends you to the Hillsbrad Foothills, where Alterac Valley lies. Outside the entrance tunnel, you are to seek out Lieutenant Haggerdin and speak with him for the glory of Bronzebeard.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Lieutenant Haggerdin?",
+   "aliases": [
+    "haggerdin location",
+    "where is lieutenant haggerdin",
+    "alterac valley npc"
+   ],
+   "answer": "Lieutenant Haggerdin stands outside the entrance tunnel to Alterac Valley in the Hillsbrad Foothills."
+  },
+  {
+   "q": "Where is Alterac Valley?",
+   "aliases": [
+    "alterac valley location",
+    "how to reach alterac valley",
+    "where to go for sovereign imperative"
+   ],
+   "answer": "Alterac Valley is in the Hillsbrad Foothills, and its entrance tunnel is where you will find Lieutenant Haggerdin."
+  },
+  {
+   "q": "Who is this quest for?",
+   "aliases": [
+    "who is bronzebeard",
+    "sovereign imperative faction",
+    "who asks for this"
+   ],
+   "answer": "The summons is made in the name of Bronzebeard, and Lieutenant Haggerdin awaits you outside Alterac Valley."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac valley",
+  "bronzebeard",
+  "entrance tunnel",
+  "hillsbrad foothills",
+  "lieutenant haggerdin",
+  "sovereign imperative"
+ ],
+ "related": [
+  "npc:lieutenant-haggerdin",
+  "zone:alteracvalley",
+  "zone:hillsbrad"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Sovereign Imperative"
+ ]
+}

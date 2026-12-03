@@ -1,0 +1,68 @@
+{
+ "key": "quest:4134",
+ "type": "quest",
+ "name": "Lost Thunderbrew Recipe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4134
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Vivian Lagrave in Kargath is looking for a lost recipe. She wants the recipe for Thunderbrew Lager brought to her. You have been asked to deliver the Lost Thunderbrew Recipe to her in Kargath.",
+ "sections": [
+  {
+   "title": "A Recipe for Kargath",
+   "body": "The Lost Thunderbrew Recipe is needed in Kargath. Vivian Lagrave is waiting for the Thunderbrew Lager recipe to be brought to her. You are carrying out the delivery to her there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Lost Thunderbrew Recipe?",
+   "aliases": [
+    "who wants recipe",
+    "who do i bring thunderbrew recipe to",
+    "vivian lagrave recipe"
+   ],
+   "answer": "Vivian Lagrave in Kargath is waiting for the Lost Thunderbrew Recipe."
+  },
+  {
+   "q": "Where do I bring the Lost Thunderbrew Recipe?",
+   "aliases": [
+    "where to turn in lost thunderbrew recipe",
+    "where is vivian lagrave",
+    "kargath recipe"
+   ],
+   "answer": "You bring the Lost Thunderbrew Recipe to Vivian Lagrave in Kargath."
+  },
+  {
+   "q": "What is the Lost Thunderbrew Recipe for?",
+   "aliases": [
+    "what is thunderbrew recipe",
+    "thunderbrew lager recipe"
+   ],
+   "answer": "It is the recipe for Thunderbrew Lager, which Vivian Lagrave is asking for in Kargath."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "kargath",
+  "lost thunderbrew recipe",
+  "recipe",
+  "thunderbrew",
+  "thunderbrew lager",
+  "vivian lagrave"
+ ],
+ "related": [
+  "subzone:kargath",
+  "quest:4133",
+  "quest:117"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Lost Thunderbrew Recipe"
+ ]
+}

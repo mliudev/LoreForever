@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "The orb that peered into Azeroth lies in pieces at your feet. Delgren waits to see the shattered fragments and learn that the watching eye has gone dark.",
+ "summary": "The shattered remains of the sinister orb lie at your feet. Delgren awaits the broken fragments as proof that the dark artifact has been destroyed.",
  "sections": [
   {
    "title": "Proof of Destruction",
-   "body": "A dangerous scrying device lies broken at your feet. Delgren expects proof that the watcher's gaze upon Azeroth has been severed. Taking the shattered fragments back will confirm that the glass can spy no longer.",
+   "body": "After breaking the dangerous relic, only jagged glass remains on the ground before you. Carrying the orb shards back to Delgren will show him that you succeeded and that the artifact poses no further threat.",
    "spoiler": 0
   },
   {
@@ -48,7 +48,7 @@
     "why keep orb shards",
     "what are the orb shards"
    ],
-   "answer": "The shattered remnants show Delgren that the scrying device has been broken beyond repair."
+   "answer": "The shattered remnants prove to Delgren that the sinister orb has been broken beyond repair."
   }
  ],
  "angles": [],

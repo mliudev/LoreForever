@@ -1,0 +1,67 @@
+{
+ "key": "quest:5781",
+ "type": "quest",
+ "name": "Of Forgotten Memories",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5781
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tirion Fordring asks you to recover Taelan's Hammer from the Undercroft. That place lies in the southernmost part of the Eastern Plaguelands. Once you have the hammer, you are to bring it back to Tirion.",
+ "sections": [
+  {
+   "title": "The Hammer in the South",
+   "body": "At the southernmost edge of the Eastern Plaguelands sits the Undercroft. Tirion Fordring needs you to journey there and find Taelan's Hammer. When the hammer is in your hands, you return it to Tirion.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the Undercroft?",
+   "aliases": [
+    "undercroft location",
+    "where to find undercroft",
+    "where is Taelan's Hammer"
+   ],
+   "answer": "The Undercroft lies at the southernmost part of the Eastern Plaguelands. That is where Taelan's Hammer is waiting to be recovered."
+  },
+  {
+   "q": "Who wants Taelan's Hammer?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking for the hammer",
+    "return hammer to whom"
+   ],
+   "answer": "Tirion Fordring asks you to recover Taelan's Hammer and bring it back to him."
+  },
+  {
+   "q": "What am I looking for in the Undercroft?",
+   "aliases": [
+    "what to find in undercroft",
+    "what to recover"
+   ],
+   "answer": "You are looking for Taelan's Hammer, which you must recover and return to Tirion Fordring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eastern plaguelands",
+  "of forgotten memories",
+  "taelan's hammer",
+  "tirion fordring",
+  "undercroft"
+ ],
+ "related": [
+  "npc:tirion-fordring",
+  "subzone:undercroft",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Of Forgotten Memories"
+ ]
+}

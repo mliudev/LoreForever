@@ -1,0 +1,64 @@
+{
+ "key": "quest:5846",
+ "type": "quest",
+ "name": "Of Love and Family",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5846
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A painting has gone missing, and clues to where it rests may lie on Caer Darrow. You are asked to cross to the island in the south-central Plaguelands and search for any sign of it.",
+ "sections": [
+  {
+   "title": "Clues on Caer Darrow",
+   "body": "Caer Darrow sits in the south-central Plaguelands, and the trail of a missing painting leads there. You are sent to the island to look for any clues that point to where the painting might be.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "where is Caer Darrow?",
+   "aliases": [
+    "caer darrow location",
+    "how to find caer darrow"
+   ],
+   "answer": "Caer Darrow is an island in the south-central region of the Plaguelands."
+  },
+  {
+   "q": "what am i looking for on the island?",
+   "aliases": [
+    "what to find caer darrow",
+    "of love and family quest"
+   ],
+   "answer": "You are searching for any clues that reveal the whereabouts of the missing painting."
+  },
+  {
+   "q": "is the painting itself on Caer Darrow?",
+   "aliases": [
+    "painting on caer darrow",
+    "where is the painting"
+   ],
+   "answer": "You are sent to Caer Darrow to look for clues about where the painting is."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "caer darrow",
+  "clues",
+  "island",
+  "of love and family",
+  "painting",
+  "plaguelands"
+ ],
+ "related": [
+  "subzone:caer-darrow"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Of Love and Family"
+ ]
+}

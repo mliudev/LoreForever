@@ -1,0 +1,75 @@
+{
+ "key": "quest:94301",
+ "type": "quest",
+ "name": "Craftsman's Writ: Big Voodoo Robe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94301
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded craftsman's writ asks for one Big Voodoo Robe. The note sets out the delivery place and the payment waiting for you. You must bring the robe and keep the writ in hand to settle the trade.",
+ "sections": [
+  {
+   "title": "A Faded Order",
+   "body": "Someone has penned an order in faded ink for one Big Voodoo Robe. The note names the place for delivery and promises payment when the work arrives. It also bears a line at the bottom noting that the writ is transferable. You are to gather the robe, carry it to the marked spot, and hold onto the writ itself to finish the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what item is needed",
+    "big voodoo robe writ",
+    "what do i need to make"
+   ],
+   "answer": "The note requests one Big Voodoo Robe. You need to acquire the robe and bring it to the delivery place."
+  },
+  {
+   "q": "Can someone else take this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "keep the writ",
+    "need writ to turn in",
+    "writ in inventory"
+   ],
+   "answer": "Yes, the writ must be in your possession to complete the transaction."
+  },
+  {
+   "q": "Where do I deliver the robe?",
+   "aliases": [
+    "delivery location",
+    "where to bring the robe",
+    "where do i go"
+   ],
+   "answer": "The note lists the delivery place, and the spot is marked on your map."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "big voodoo robe",
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Big Voodoo Robe"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:4286",
+ "type": "quest",
+ "name": "The Good Stuff",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4286
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Oralius has sent you into Blackrock Depths to gather twenty Dark Iron Fanny Packs. The Dark Iron dwarves who hold the depths are likely carrying these strange contraptions. Once you have them, Oralius expects you to bring them back.",
+ "sections": [
+  {
+   "title": "Into Blackrock Depths",
+   "body": "Deep within Blackrock Depths, Dark Iron dwarves carry odd contraptions known as Dark Iron Fanny Packs. Oralius wants twenty of them recovered from the halls below. You will need to search the dwarves inside and bring the packs back to Oralius.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Dark Iron Fanny Packs?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking for fanny packs",
+    "oralius"
+   ],
+   "answer": "Oralius is the one asking for the Dark Iron Fanny Packs. You are meant to bring them back to Oralius once you have them."
+  },
+  {
+   "q": "Where do I find Dark Iron Fanny Packs?",
+   "aliases": [
+    "where are the fanny packs",
+    "blackrock depths fanny packs",
+    "dark iron fanny pack location"
+   ],
+   "answer": "They are inside Blackrock Depths. The Dark Iron dwarves there are thought to carry these contraptions."
+  },
+  {
+   "q": "How many Dark Iron Fanny Packs do I need?",
+   "aliases": [
+    "how many fanny packs",
+    "fanny pack count"
+   ],
+   "answer": "Oralius wants twenty Dark Iron Fanny Packs."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock depths",
+  "dark iron dwarves",
+  "dark iron fanny packs",
+  "fanny packs",
+  "oralius",
+  "the good stuff"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Good Stuff"
+ ]
+}

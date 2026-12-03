@@ -17,8 +17,8 @@
 #   LoreForever_Voice_QuestGivers.zip                     quest givers' voices: quest dialogue in each quest giver's
 #                                                         race and gender (its own CurseForge project: under 480 MB)
 #   LoreForever_Voice_<Default|Female>_<locale>.zip       either narrator in deDE, esES, frFR, ptBR, itIT or zhCN (LOR-177),
-#                                                         one pack each, once recorded; MorePeople_<locale> (and for zhCN, itIT, deDE and frFR,
-#                                                         MoreItems_<locale> and MoreQuests1-3_<locale>) the rest of its stories
+#                                                         one pack each, once recorded; MorePeople_<locale>, MoreItems_<locale>
+#                                                         and MoreQuests1-3_<locale> carry the rest of each language's stories
 #   LoreForever_Voice_<Default|Female>_Quests_<locale>.zip  either narrator's quest dialogue in one of those languages
 #                                                         (LOR-226, the game's own quest text), once recorded
 # They all follow the core's version (scripts/release.sh stamps it into their .toc files, like the default pack's).
@@ -89,10 +89,10 @@ ONLY = {a for i, a in enumerate(sys.argv[2:]) if i and sys.argv[2:][i - 1] == "-
 DEFLATED = {}   # path -> its deflated size (a language pack's files go in several zips)
 
 # The zip writers: forked here, before the pause-split pool starts its threads, and only for a build that writes zips.
-# Disk-bound past a few, so at most LORE_PACK_ZIP_JOBS (default 8). LORE_PACK_ZIP_JOBS=1 writes them in this process.
+# Disk-bound past a few, so at most LORE_PACK_ZIP_JOBS (default 12). LORE_PACK_ZIP_JOBS=1 writes them in this process.
 ZIP_POOL = None
-if not SIZES and not LIST_DOWNLOADS and int(os.environ.get("LORE_PACK_ZIP_JOBS", "8") or 8) > 1:
-    _zip_slot = build_jobs.reserve("build-voice-packs zips", 150, cap=int(os.environ.get("LORE_PACK_ZIP_JOBS", "8") or 8))
+if not SIZES and not LIST_DOWNLOADS and int(os.environ.get("LORE_PACK_ZIP_JOBS", "12") or 12) > 1:
+    _zip_slot = build_jobs.reserve("build-voice-packs zips", 150, cap=int(os.environ.get("LORE_PACK_ZIP_JOBS", "12") or 12))
     atexit.register(_zip_slot.release)
     if _zip_slot.workers > 1:
         ZIP_POOL = ProcessPoolExecutor(_zip_slot.workers, mp_context=multiprocessing.get_context("fork"))
@@ -285,10 +285,28 @@ DOWNLOADS = {
                                                   "Male narrator: more people, Español {v}"),
     "LoreForever_Voice_Female_MorePeople_esES": (["LoreForever_Voice_Female_MorePeople_esES"],
                                                  "Female narrator: more people, Español {v}"),
+    # Spanish P5b: every story, split in six parts (LOCALE_MORE). Skipped until recorded.
+    "LoreForever_Voice_Default_MoreItems_esES": (["LoreForever_Voice_Default_MoreItems_esES"], "Male narrator: item stories, Español {v}"),
+    "LoreForever_Voice_Female_MoreItems_esES": (["LoreForever_Voice_Female_MoreItems_esES"], "Female narrator: item stories, Español {v}"),
+    "LoreForever_Voice_Default_MoreQuests1_esES": (["LoreForever_Voice_Default_MoreQuests1_esES"], "Male narrator: quest stories 1-19, Español {v}"),
+    "LoreForever_Voice_Female_MoreQuests1_esES": (["LoreForever_Voice_Female_MoreQuests1_esES"], "Female narrator: quest stories 1-19, Español {v}"),
+    "LoreForever_Voice_Default_MoreQuests2_esES": (["LoreForever_Voice_Default_MoreQuests2_esES"], "Male narrator: quest stories 20-39, Español {v}"),
+    "LoreForever_Voice_Female_MoreQuests2_esES": (["LoreForever_Voice_Female_MoreQuests2_esES"], "Female narrator: quest stories 20-39, Español {v}"),
+    "LoreForever_Voice_Default_MoreQuests3_esES": (["LoreForever_Voice_Default_MoreQuests3_esES"], "Male narrator: quest stories 40+, Español {v}"),
+    "LoreForever_Voice_Female_MoreQuests3_esES": (["LoreForever_Voice_Female_MoreQuests3_esES"], "Female narrator: quest stories 40+, Español {v}"),
     "LoreForever_Voice_Default_MorePeople_ptBR": (["LoreForever_Voice_Default_MorePeople_ptBR"],
                                                   "Male narrator: more people, Português {v}"),
     "LoreForever_Voice_Female_MorePeople_ptBR": (["LoreForever_Voice_Female_MorePeople_ptBR"],
                                                  "Female narrator: more people, Português {v}"),
+    # Portuguese P5b: every story, split in six parts (LOCALE_MORE). Skipped until recorded.
+    "LoreForever_Voice_Default_MoreItems_ptBR": (["LoreForever_Voice_Default_MoreItems_ptBR"], "Male narrator: item stories, Português {v}"),
+    "LoreForever_Voice_Female_MoreItems_ptBR": (["LoreForever_Voice_Female_MoreItems_ptBR"], "Female narrator: item stories, Português {v}"),
+    "LoreForever_Voice_Default_MoreQuests1_ptBR": (["LoreForever_Voice_Default_MoreQuests1_ptBR"], "Male narrator: quest stories 1-19, Português {v}"),
+    "LoreForever_Voice_Female_MoreQuests1_ptBR": (["LoreForever_Voice_Female_MoreQuests1_ptBR"], "Female narrator: quest stories 1-19, Português {v}"),
+    "LoreForever_Voice_Default_MoreQuests2_ptBR": (["LoreForever_Voice_Default_MoreQuests2_ptBR"], "Male narrator: quest stories 20-39, Português {v}"),
+    "LoreForever_Voice_Female_MoreQuests2_ptBR": (["LoreForever_Voice_Female_MoreQuests2_ptBR"], "Female narrator: quest stories 20-39, Português {v}"),
+    "LoreForever_Voice_Default_MoreQuests3_ptBR": (["LoreForever_Voice_Default_MoreQuests3_ptBR"], "Male narrator: quest stories 40+, Português {v}"),
+    "LoreForever_Voice_Female_MoreQuests3_ptBR": (["LoreForever_Voice_Female_MoreQuests3_ptBR"], "Female narrator: quest stories 40+, Português {v}"),
     "LoreForever_Voice_Default_MorePeople_frFR": (["LoreForever_Voice_Default_MorePeople_frFR"],
                                                   "Male narrator: more people, Français {v}"),
     "LoreForever_Voice_Female_MorePeople_frFR": (["LoreForever_Voice_Female_MorePeople_frFR"],
@@ -573,11 +591,14 @@ def check_packs(folders):
         if not (addons / f / "Clips.lua").is_file() or not any(p.is_file() for p in (addons / f / "Audio").rglob("*.*")):
             sys.exit(f"build-voice-packs: {f} has no Clips.lua or no recordings")
         # Audio lived in Git LFS until 10/18: a checkout of an older commit has pointer files instead of recordings.
-        pointers = [p for p in (addons / f / "Audio").rglob("*") if p.is_file() and p.stat().st_size <= 1024
-                    and p.read_bytes().startswith(b"version https://git-lfs")]
-        if pointers:
-            sys.exit(f"build-voice-packs: {len(pointers)} files in {f}/Audio are Git LFS pointers, not recordings "
-                     f"(e.g. {pointers[0].name}). Fetch them first: python3 scripts/audio_store.py hydrate")
+        # Packs managed by audio-store already had every clip verified against its manifest by audio_store.py hydrate.
+        store_managed = (root / "scripts" / "audio_store.py").is_file() and (root / "release" / "audio-store" / f"{f}.json").is_file()
+        if not store_managed:
+            pointers = [p for p in (addons / f / "Audio").rglob("*") if p.is_file() and p.stat().st_size <= 1024
+                        and p.read_bytes().startswith(b"version https://git-lfs")]
+            if pointers:
+                sys.exit(f"build-voice-packs: {len(pointers)} files in {f}/Audio are Git LFS pointers, not recordings "
+                         f"(e.g. {pointers[0].name}). Fetch them first: python3 scripts/audio_store.py hydrate")
 # Zips being written, in the table's order: each is taken (its line, its row, the cache) in that order once it's done,
 # so the log and manifest read as before. READY_MARK stands where the installer's downloads end.
 PENDING, HITS, BUILT, READY_MARK = [], [], 0, object()

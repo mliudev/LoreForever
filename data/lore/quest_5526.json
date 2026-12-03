@@ -1,0 +1,72 @@
+{
+ "key": "quest:5526",
+ "type": "quest",
+ "name": "Shards of the Felvine",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5526
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rabine Saturna in Nighthaven seeks a shard of the Felvine from Dire Maul. You have a Reliquary of Purity to seal the shard once you take it. Reaching it likely means bringing down Alzzin the Wildshaper first.",
+ "sections": [
+  {
+   "title": "Into Dire Maul",
+   "body": "The Felvine lies within Dire Maul, guarded by Alzzin the Wildshaper. Rabine Saturna awaits in Nighthaven, Moonglade, with need of a shard from that growth. You carry the Reliquary of Purity to seal the piece safely inside before bringing it back to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Felvine shard?",
+   "aliases": [
+    "who gives shards of the felvine",
+    "rabine saturna",
+    "where do i return the felvine"
+   ],
+   "answer": "Rabine Saturna in Nighthaven, Moonglade, is looking for a shard of the Felvine."
+  },
+  {
+   "q": "Where is the Felvine found?",
+   "aliases": [
+    "felvine location",
+    "where is felvine",
+    "dire maul felvine"
+   ],
+   "answer": "The Felvine is inside Dire Maul, where Alzzin the Wildshaper stands in the way of taking a shard."
+  },
+  {
+   "q": "What is the Reliquary of Purity for?",
+   "aliases": [
+    "reliquary of purity",
+    "how to seal felvine shard",
+    "what does the reliquary do"
+   ],
+   "answer": "You use the Reliquary of Purity to seal the Felvine shard safely inside before carrying it back to Rabine Saturna."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alzzin the wildshaper",
+  "dire maul",
+  "felvine",
+  "moonglade",
+  "nighthaven",
+  "rabine saturna",
+  "reliquary of purity",
+  "shards of the felvine"
+ ],
+ "related": [
+  "subzone:dire-maul",
+  "quest:1123",
+  "subzone:nighthaven",
+  "quest:5921"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Shards of the Felvine"
+ ]
+}

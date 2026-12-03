@@ -1,0 +1,77 @@
+{
+ "key": "quest:98109",
+ "type": "quest",
+ "name": "Bleeding Edge",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98109
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Hailen went to survey the north reaches, and now someone has been found dead. Her last report spoke of the rangers at Quel'Lithien Lodge. You are sent to speak with Adon, a high elf near the road to Quel'Thalas, who may understand elven movements in these lands.",
+ "sections": [
+  {
+   "title": "A Missing Scout",
+   "body": "Hailen's last word was that she meant only to survey the north reaches. If the body you found is hers, something more is at work. Her final report carried useful news about Quel'Lithien Lodge, the stalwart ranger redoubt.\n\nNorthwest of the ruins of Northdale lives a high elf named Adon, near the road to Quel'Thalas. You are to seek him out, for he may know how the elves are moving through this territory.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Fabric's Origin",
+   "body": "Adon is surprised by the visit, yet he knows the cloth you bring from the Thondroril River. He recognizes the fabric as Shen'Dorei in origin.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Adon?",
+   "aliases": [
+    "who is adon",
+    "adon high elf",
+    "where is adon"
+   ],
+   "answer": "Adon is a high elf who lives northwest of the ruins of Northdale, near the road to Quel'Thalas. He may know more about elven movements through the area."
+  },
+  {
+   "q": "Who was Hailen?",
+   "aliases": [
+    "who is hailen",
+    "what happened to hailen",
+    "hailen report"
+   ],
+   "answer": "Hailen set out to survey the north reaches and sent back a report on Quel'Lithien Lodge. You are sent to find out more if the body you discovered is hers."
+  },
+  {
+   "q": "Why am I going to Northdale?",
+   "aliases": [
+    "why northdale",
+    "northdale quest",
+    "road to quel'thalas"
+   ],
+   "answer": "You are heading northwest of the ruins of Northdale to speak with Adon. He lives near the road to Quel'Thalas and may understand elven movements in the region."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "adon",
+  "bleeding edge",
+  "hailen",
+  "high elf",
+  "northdale",
+  "quel'lithien lodge",
+  "quel'thalas",
+  "shen'dorei",
+  "thondroril river"
+ ],
+ "related": [
+  "subzone:northdale",
+  "subzone:quel-lithien-lodge",
+  "subzone:thondroril-river"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bleeding Edge"
+ ]
+}

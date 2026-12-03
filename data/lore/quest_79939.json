@@ -1,0 +1,72 @@
+{
+ "key": "quest:79939",
+ "type": "quest",
+ "name": "The Broken Hammer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   79939
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A recent battle at Mannoroc Coven has left unanswered questions. You are searching for clues about the fight and carrying a Broken Warhammer to Katherine the Pure in Stormwind.",
+ "sections": [
+  {
+   "title": "Clues from the Coven",
+   "body": "The Broken Warhammer points to a recent clash at Mannoroc Coven. You are gathering clues about what happened there and bringing the shattered weapon to Katherine the Pure in Stormwind. Until she sees it, no one knows who wielded it or why the battle took place.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Familiar Weapon",
+   "body": "When you show the Broken Warhammer to Katherine the Pure, her eyes widen in recognition. She knows the weapon well, and she had assumed its owner died long ago.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Broken Warhammer?",
+   "aliases": [
+    "who wants broken warhammer",
+    "where to bring hammer",
+    "broken hammer turn in"
+   ],
+   "answer": "You bring the Broken Warhammer to Katherine the Pure in Stormwind."
+  },
+  {
+   "q": "What happened at Mannoroc Coven?",
+   "aliases": [
+    "mannoroc coven battle",
+    "why go to mannoroc coven",
+    "clues at mannoroc coven"
+   ],
+   "answer": "A recent battle took place at Mannoroc Coven, and you are recovering clues about what happened there."
+  },
+  {
+   "q": "Who is Katherine the Pure?",
+   "aliases": [
+    "who is katherine",
+    "katherine the pure stormwind"
+   ],
+   "answer": "Katherine the Pure resides in Stormwind and receives the Broken Warhammer you bring from Mannoroc Coven."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battle",
+  "broken warhammer",
+  "clues",
+  "katherine the pure",
+  "mannoroc coven",
+  "stormwind",
+  "the broken hammer"
+ ],
+ "related": [
+  "subzone:mannoroc-coven"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Broken Hammer"
+ ]
+}

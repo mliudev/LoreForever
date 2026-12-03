@@ -1,0 +1,72 @@
+{
+ "key": "quest:79946",
+ "type": "quest",
+ "name": "A Brother In Need",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   79946
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aeonas is in danger from the Scarlet Crusade, and you are asked to learn if he still lives. He left the order under unfortunate circumstances, so his death at their hands now would be a bitter irony. To find him, you are sent to speak with Katherine first and then head to the Scarlet Monastery in Tirisfal Glades.",
+ "sections": [
+  {
+   "title": "The zealots of Tirisfal",
+   "body": "In Tirisfal Glades, the Scarlet Crusade has grown bolder in its violence. These zealots strike at anyone they imagine to be an enemy of the Light. Now Aeonas faces their wrath inside the Scarlet Monastery, and Katherine holds word of him before you go.",
+   "spoiler": 0
+  },
+  {
+   "title": "Behind the monastery walls",
+   "body": "When you reach Aeonas inside the Scarlet Monastery, you find him critically injured. He struggles to speak at all. With his remaining strength, he tells you that his attackers never even asked him any questions.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Aeonas?",
+   "aliases": [
+    "aeonas backstory",
+    "who is aeonas"
+   ],
+   "answer": "Aeonas is a man who left his order under unfortunate circumstances. He is now in the Scarlet Monastery in Tirisfal Glades, at risk from the Scarlet Crusade."
+  },
+  {
+   "q": "Why is the Scarlet Crusade dangerous?",
+   "aliases": [
+    "scarlet crusade",
+    "why fight scarlet crusade"
+   ],
+   "answer": "The Scarlet Crusade is a group of zealots who have grown increasingly brazen in their violence. They attack anyone they imagine to be an enemy of the Light."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is aeonas",
+    "scarlet monastery location"
+   ],
+   "answer": "You speak with Katherine first to learn more about Aeonas. After that, you head to the Scarlet Monastery in Tirisfal Glades."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "katherine",
+  "light",
+  "scarlet crusade",
+  "scarlet monastery",
+  "tirisfal glades"
+ ],
+ "related": [
+  "zone:scarlet",
+  "zone:tirisfal",
+  "topic:scarlet-crusade",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Brother In Need"
+ ]
+}

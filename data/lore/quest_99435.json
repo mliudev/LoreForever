@@ -1,0 +1,83 @@
+{
+ "key": "quest:99435",
+ "type": "quest",
+ "name": "The Great Masquerade",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99435
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marshal Reginald Windsor has marched into Stormwind Keep to confront Lady Prestor. He is certain she is Onyxia, brood of Deathwing, and that her magic holds even the Highlord. You are needed at his side to protect him as he moves through the city.",
+ "sections": [
+  {
+   "title": "March on the Keep",
+   "body": "The Marshal believes Stormwind lies under a dark shadow. In his eyes, Lady Prestor is Onyxia, twin to Nefarian of the Spire. He means to break her spell and free the kingdom from these fiends. Follow Reginald Windsor through Stormwind and keep him safe from harm. If you lose sight of him, Squire Rowe can help you reach him again.",
+   "spoiler": 0
+  },
+  {
+   "title": "After the Confrontation",
+   "body": "Windsor's sacrifice frees Stormwind from the spell that bound it. Highlord Bolvar holds the shattered medallion that kept his mind and body captive. That same charm gave him muddled visions of Onyxia's own mind and secrets. Yet the threat of Onyxia and her kin still looms, and the dragon's eye must be attuned to reignite the magic within.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Lady Prestor?",
+   "aliases": [
+    "prestor identity",
+    "who is onyxia"
+   ],
+   "answer": "Reginald Windsor is certain that Lady Prestor is Onyxia, brood of Deathwing and twin to Nefarian of the Spire. He believes she uses her trickery to control even the Highlord."
+  },
+  {
+   "q": "Why does Reginald Windsor need protection?",
+   "aliases": [
+    "why follow windsor",
+    "windsor stormwind"
+   ],
+   "answer": "Windsor has set off to confront Lady Prestor in Stormwind Keep and break her spell over the kingdom. You must follow him through Stormwind and shield him from harm."
+  },
+  {
+   "q": "What if I lose Reginald Windsor?",
+   "aliases": [
+    "find windsor",
+    "lost reginald windsor"
+   ],
+   "answer": "Speak to Squire Rowe if you need to reach Reginald Windsor again."
+  },
+  {
+   "q": "Who is Nefarian?",
+   "aliases": [
+    "nefarian spire",
+    "tyrant of the spire"
+   ],
+   "answer": "Nefarian is the tyrant of the Spire and the twin of Onyxia."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bolvar",
+  "deathwing",
+  "lady prestor",
+  "nefarian",
+  "onyxia",
+  "reginald windsor",
+  "squire rowe",
+  "stormwind keep",
+  "the great masquerade"
+ ],
+ "related": [
+  "subzone:stormwind-keep",
+  "npc:onyxia",
+  "npc:deathwing",
+  "quest:6501"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Great Masquerade"
+ ]
+}

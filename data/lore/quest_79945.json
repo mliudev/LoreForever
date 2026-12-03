@@ -1,0 +1,71 @@
+{
+ "key": "quest:79945",
+ "type": "quest",
+ "name": "Orders from the Grand Crusader",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   79945
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have found orders from Grand Crusader Dathrohan at a scene of struggle in Desolace. The Scarlet Crusade tracked down Aeonas there and took him prisoner after a fight. Carry these orders back to Katherine the Pure so she can learn what happened.",
+ "sections": [
+  {
+   "title": "A Fight in Desolace",
+   "body": "In Desolace, you come upon the aftermath of a battle where Aeonas did not go down easily. The Scarlet Crusade followed him to this place and managed to seize him. Among the signs of the struggle lie orders bearing the name of Grand Crusader Dathrohan. Katherine the Pure is waiting for word of Aeonas, and she needs to see what Dathrohan wrote.",
+   "spoiler": 0
+  },
+  {
+   "title": "Katherine's Doubts",
+   "body": "When Katherine the Pure reads the letter, she frowns at the grave charges levied against Aeonas. She admits he held radical views by the time he left the order, yet she finds it hard to believe he was consorting with demons or the undead in Desolace. She is certain there is more to the story and wants to find Aeonas to hear his side.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Dathrohan?",
+   "aliases": [
+    "grand crusader dathrohan",
+    "who wrote the orders"
+   ],
+   "answer": "Dathrohan is the Grand Crusader of the Scarlet Crusade. His name is on the orders you found in Desolace."
+  },
+  {
+   "q": "What happened to Aeonas in Desolace?",
+   "aliases": [
+    "what happened to aeonas",
+    "aeonas desolace"
+   ],
+   "answer": "The Scarlet Crusade tracked Aeonas to Desolace and apprehended him. The scene shows that he fought back before they took him."
+  },
+  {
+   "q": "Who wants to see these orders?",
+   "aliases": [
+    "who is katherine the pure",
+    "where do i bring the orders"
+   ],
+   "answer": "Katherine the Pure is waiting for word of Aeonas, and you need to bring Dathrohan's orders back to her."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "dathrohan",
+  "desolace",
+  "katherine the pure",
+  "orders from the grand crusader",
+  "scarlet crusade"
+ ],
+ "related": [
+  "zone:desolace",
+  "topic:scarlet-crusade",
+  "quest:381"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Orders from the Grand Crusader"
+ ]
+}

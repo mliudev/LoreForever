@@ -1,0 +1,67 @@
+{
+ "key": "quest:2850",
+ "type": "quest",
+ "name": "Wild Leather Helmet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2850
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pratt McGrubben in Feathermoon Stronghold is asking for a set of supplies. You need to bring him two Nightscape Tunics, two Nightscape Headbands, and a Wildvine.",
+ "sections": [
+  {
+   "title": "Supplies for Feathermoon",
+   "body": "In Feathermoon Stronghold, Pratt McGrubben awaits a delivery of goods. He asks you to gather two Nightscape Tunics, two Nightscape Headbands, and a Wildvine and bring them to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants these supplies?",
+   "aliases": [
+    "who do i bring this to",
+    "who is asking",
+    "pratt mcgrubben"
+   ],
+   "answer": "Pratt McGrubben is the one asking for the items. You can find him in Feathermoon Stronghold."
+  },
+  {
+   "q": "What does Pratt McGrubben need?",
+   "aliases": [
+    "what items do i need",
+    "wild leather helmet items",
+    "what to bring"
+   ],
+   "answer": "He asks for two Nightscape Tunics, two Nightscape Headbands, and a Wildvine."
+  },
+  {
+   "q": "Where do I bring the items?",
+   "aliases": [
+    "where is pratt mcgrubben",
+    "where to go",
+    "feathermoon stronghold"
+   ],
+   "answer": "You bring everything to Pratt McGrubben in Feathermoon Stronghold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feathermoon stronghold",
+  "nightscape headband",
+  "nightscape tunic",
+  "pratt mcgrubben",
+  "wild leather helmet",
+  "wildvine"
+ ],
+ "related": [
+  "subzone:feathermoon-stronghold-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Leather Helmet"
+ ]
+}

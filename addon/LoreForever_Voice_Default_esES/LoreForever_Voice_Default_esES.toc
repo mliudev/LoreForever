@@ -9,5 +9,5 @@
 ## X-LoreForever-Locale: esES
 ## X-LoreForever-Format: 1
 ## X-LoreForever-Gender: male
-## X-LoreForever-Sample: zone:orgrimmar
+## X-LoreForever-Sample: zone:stormwind
 Clips.lua

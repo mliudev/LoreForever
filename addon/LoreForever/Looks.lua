@@ -327,6 +327,7 @@ ns.NPC_LOOK = {
   ["npc:lars"] = 4329,
   ["npc:laurna-morninglight"] = 1708,
   ["npc:lelanai"] = 2788,
+  ["npc:leonid-barthalomew-the-revered"] = 10474,
   ["npc:lieutenant-farren-orinelle"] = 1769,
   ["npc:lieutenant-haggerdin"] = 13841,
   ["npc:lieutenant-lisande"] = 16218,

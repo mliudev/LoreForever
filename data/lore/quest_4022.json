@@ -1,0 +1,70 @@
+{
+ "key": "quest:4022",
+ "type": "quest",
+ "name": "A Taste of Flame",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4022
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry a Black Dragonflight Molt given to you by Velarok Windblade. Cyrus Therepentous is the one you need to show it to. When you bring the molt before him, his eyes turn into two blazing spheres.",
+ "sections": [
+  {
+   "title": "The Molt Before Cyrus",
+   "body": "Velarok Windblade has placed a Black Dragonflight Molt in your hands. You are to present this molt to Cyrus Therepentous. As you stand before Cyrus, his eyes burn like two blazing spheres.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gave me the Black Dragonflight Molt?",
+   "aliases": [
+    "where did i get the molt",
+    "who is velarok windblade",
+    "black dragonflight molt"
+   ],
+   "answer": "Velarok Windblade gave you the Black Dragonflight Molt to show to Cyrus Therepentous."
+  },
+  {
+   "q": "Who do I need to show the molt to?",
+   "aliases": [
+    "who is cyrus therepentous",
+    "where to show molt",
+    "cyrus therepentous"
+   ],
+   "answer": "You need to show the Black Dragonflight Molt to Cyrus Therepentous."
+  },
+  {
+   "q": "How does Cyrus Therepentous react to the molt?",
+   "aliases": [
+    "cyrus reaction",
+    "cyrus eyes",
+    "what happens when i show cyrus"
+   ],
+   "answer": "When you present the Black Dragonflight Molt to Cyrus Therepentous, his eyes form two blazing spheres."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a taste of flame",
+  "black dragonflight",
+  "black dragonflight molt",
+  "blazing spheres",
+  "cyrus therepentous",
+  "molt",
+  "velarok windblade"
+ ],
+ "related": [
+  "npc:cyrus-therepentous",
+  "npc:velarok",
+  "topic:black-dragonflight"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Taste of Flame"
+ ]
+}

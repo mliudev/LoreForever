@@ -1,0 +1,65 @@
+{
+ "key": "quest:5537",
+ "type": "quest",
+ "name": "Skeletal Fragments",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5537
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Alchemist Arbington at Chillwind Point needs fifteen Skeletal Fragments. You are asked to gather them and bring them to him in the Western Plaguelands.",
+ "sections": [
+  {
+   "title": "At Chillwind Point",
+   "body": "Chillwind Point sits in the Western Plaguelands, where Alchemist Arbington waits for your return. Fifteen Skeletal Fragments are what he requires, and bringing them to him is your part.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Skeletal Fragments?",
+   "aliases": [
+    "who asks for skeletal fragments",
+    "who is arbington"
+   ],
+   "answer": "Alchemist Arbington is the one asking for the Skeletal Fragments. He is at Chillwind Point in the Western Plaguelands."
+  },
+  {
+   "q": "How many Skeletal Fragments does Alchemist Arbington need?",
+   "aliases": [
+    "how many fragments",
+    "skeletal fragments count"
+   ],
+   "answer": "Alchemist Arbington needs fifteen Skeletal Fragments."
+  },
+  {
+   "q": "Where do you bring the Skeletal Fragments?",
+   "aliases": [
+    "where is alchemist arbington",
+    "where to bring skeletal fragments"
+   ],
+   "answer": "You bring them to Alchemist Arbington at Chillwind Point in the Western Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alchemist arbington",
+  "arbington",
+  "chillwind point",
+  "skeletal fragments",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-point",
+  "zone:westernplaguelands",
+  "quest:964"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Skeletal Fragments"
+ ]
+}

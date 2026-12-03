@@ -1,0 +1,68 @@
+{
+ "key": "quest:93546",
+ "type": "quest",
+ "name": "Spectral Iron Ore",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93546
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Vindael has his anvil ready in Shen'dralas, and he needs spectral iron ore to work it. Regular iron will not serve his craft, so he has pressed a ghostly pickaxe into your hands. You are to search Shen'dralas for spectral iron deposits and bring back ten pieces.",
+ "sections": [
+  {
+   "title": "Ore for the Anvil",
+   "body": "After centuries away from his craft, Vindael is eager to put his anvil in Shen'dralas to use again. He needs a fresh supply of iron, though ordinary ore will not do for his work. Without waiting for you to agree, he hands you a ghostly pickaxe. Search around Shen'dralas for spectral iron deposits, gather ten pieces of spectral iron ore, and bring them back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Vindael need spectral iron ore?",
+   "aliases": [
+    "why spectral iron",
+    "why regular iron won't work",
+    "vindael iron"
+   ],
+   "answer": "Vindael wants to hone his craft again at his anvil in Shen'dralas, and regular iron will not work for what he is making."
+  },
+  {
+   "q": "Where do I find spectral iron ore?",
+   "aliases": [
+    "spectral iron deposits location",
+    "where to mine spectral iron",
+    "shendralas ore"
+   ],
+   "answer": "You can find spectral iron deposits around Shen'dralas, and you need to gather ten pieces using the ghostly pickaxe Vindael gave you."
+  },
+  {
+   "q": "Who is asking for spectral iron ore?",
+   "aliases": [
+    "who is vindael",
+    "quest giver spectral iron ore",
+    "where is vindael"
+   ],
+   "answer": "Vindael is in Shen'dralas, where he has waited centuries to use his anvil for his craft again."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anvil",
+  "ghostly pickaxe",
+  "iron",
+  "shendralas",
+  "spectral iron deposits",
+  "spectral iron ore",
+  "vindael"
+ ],
+ "related": [
+  "zone:shendralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Spectral Iron Ore"
+ ]
+}

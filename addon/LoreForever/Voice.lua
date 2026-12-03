@@ -3361,11 +3361,18 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
     -- "npc" is whoever's window is open, so only the window's own page asks it (a story's Listen may be another quest),
     -- and only when it's an NPC: on a quest a party member shares, "npc" is that player (the audit, 10/20).
     -- Giver.Sex leaves out a gender the game hides (LOR-572): the data's decides then.
+    -- Beasts (Dadanga, Umpi, Stanley, Mist) keep the player's default narrator rather than forcing a gendered one.
     local ok, guid = pcall(function() return UnitGUID and UnitGUID("npc") end)
     local player = ok and ns.Context.Usable(guid) and type(guid) == "string" and guid:sub(1, 7) == "Player-"
-    local sex = window and not player and ns.Giver and ns.Giver.Sex("npc") or nil
+    local beast = window and not player and (
+      (ns.Giver and ns.Giver.CreatureType and ns.Giver.CreatureType("npc") == "Beast")
+      or (ns.Strip and ns.Strip.CreatureType and ns.Strip.CreatureType("npc") == 1)
+    )
+    local sex = window and not player and not beast and ns.Giver and ns.Giver.Sex("npc") or nil
     if window and not peek then rememberSex(qid, rec, part, sex) end
-    want = (sex == 2 and "male") or (sex == 3 and "female") or pageWant(qid, rec, kind, id)
+    if not beast then
+      want = (sex == 2 and "male") or (sex == 3 and "female") or pageWant(qid, rec, kind, id)
+    end
   end
   local speaker = Voice.QuestSpeaker(qid, rec, kind)
   local giver, giverRows, giverPack = giverClip(id, want, window)

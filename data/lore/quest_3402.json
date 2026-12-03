@@ -1,0 +1,69 @@
+{
+ "key": "quest:3402",
+ "type": "quest",
+ "name": "The Undermarket",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3402
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word in Gadgetzan waits for you at Vizzklick's side. You are sent there to speak with him.",
+ "sections": [
+  {
+   "title": "Meeting in Gadgetzan",
+   "body": "Vizzklick is in Gadgetzan, and you are sent to speak with him there.",
+   "spoiler": 0
+  },
+  {
+   "title": "Word of Kovic",
+   "body": "Kovic is dead, and Vizzklick welcomes the news in Gadgetzan. For years, Kovic ran shady undermarket trades that undercut honest traders across the world.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I supposed to meet in Gadgetzan?",
+   "aliases": [
+    "who is vizzklick",
+    "who do i talk to in gadgetzan"
+   ],
+   "answer": "You are sent to speak with Vizzklick in Gadgetzan."
+  },
+  {
+   "q": "Where is Vizzklick?",
+   "aliases": [
+    "vizzklick location",
+    "where to find vizzklick"
+   ],
+   "answer": "Vizzklick is in Gadgetzan."
+  },
+  {
+   "q": "What is this quest about?",
+   "aliases": [
+    "the undermarket quest",
+    "what do i do in gadgetzan"
+   ],
+   "answer": "You are sent to Gadgetzan to speak with Vizzklick."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "gadgetzan",
+  "kovic",
+  "the undermarket",
+  "traders",
+  "undermarket",
+  "vizzklick"
+ ],
+ "related": [
+  "subzone:gadgetzan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Undermarket"
+ ]
+}

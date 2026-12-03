@@ -1,0 +1,69 @@
+{
+ "key": "quest:5406",
+ "type": "quest",
+ "name": "Corruptor's Scourgestones",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5406
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Argent Dawn seeks Corruptor's Scourgestones from the Scourge's greatest commanders. Each stone marks a powerful overlord who holds authority over the undead ranks. Bringing back even one earns you a valor token and weakens the Scourge's grip.",
+ "sections": [
+  {
+   "title": "Marks of the Overlords",
+   "body": "An emissary of the Argent Dawn offers a valor token for a single Corruptor's Scourgestone. Only a mighty being with command over the Scourge carries such an emblem. Slaying one of those leaders strikes a blow for every good cause, yet they are dangerous foes to face.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is a Corruptor's Scourgestone?",
+   "aliases": [
+    "what are corruptor's scourgestones",
+    "corruptor scourgestone meaning",
+    "what is this stone"
+   ],
+   "answer": "A Corruptor's Scourgestone is an emblem carried by the Scourge's overlords. Only a powerful creature holding authority over the undead carries one."
+  },
+  {
+   "q": "Who wants Corruptor's Scourgestones?",
+   "aliases": [
+    "who do i give scourgestones to",
+    "who takes corruptor's scourgestones",
+    "argent dawn scourgestones"
+   ],
+   "answer": "The Argent Dawn collects them. An emissary of the order will trade you a valor token for just one."
+  },
+  {
+   "q": "Why does the Argent Dawn want these stones?",
+   "aliases": [
+    "why collect scourgestones",
+    "why kill scourge overlords"
+   ],
+   "answer": "Slaying the powerful beings who carry them weakens the Scourge's leadership and advances the Argent Dawn's cause."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "corruptor's scourgestone",
+  "corruptor's scourgestones",
+  "insignia",
+  "overlord",
+  "scourge",
+  "scourgestone",
+  "valor token"
+ ],
+ "related": [
+  "topic:argent-dawn",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corruptor's Scourgestones"
+ ]
+}

@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "A contact sends you to the Theramore Mage Tower in disguise to listen for news of the man found on the beach. What you learn puts a possible rescue of the king in question.",
+ "summary": "A contact sends you to the Theramore Mage Tower in disguise to listen for news of the man found on the beach. The glamour hides you as a Kul Tiras Marine, so long as you stay clear of Jaina.",
  "sections": [
   {
    "title": "At the Mage Tower",
@@ -71,9 +71,7 @@
   "theramore"
  ],
  "related": [
-  "topic:kul-tiras",
-  "topic:human",
-  "topic:mage"
+  "topic:kul-tiras"
  ],
  "style": 2,
  "attribution": [

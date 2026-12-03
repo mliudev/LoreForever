@@ -6,6 +6,7 @@ import os
 import re
 import shutil
 import subprocess
+from dataclasses import dataclass
 from pathlib import Path, PurePosixPath
 
 RATES = ('1', '1.25', '1.33', '1.5', '1.75', '2')
@@ -423,8 +424,82 @@ def pause_split_report(pack, stage):
         return None, [], str(e)
 
 
-def validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), source_root=None):
-    """No-op for legacy packs. Receipts bind runtime metadata to scripts and actual segment bytes."""
+@dataclass
+class _PreparedValidate:
+    pack: Path
+    manifest: dict
+    lua: Path
+    cuts_only: bool
+    cuts: dict
+    heads: dict
+    used: set
+    transport_dir: Path
+    limit: int
+    tasks: list
+    chains: list
+    cut_errors: list
+
+
+def _run_validate_task(task):
+    """Verify one source, segment, or retired MP3 file; returns an error string or None."""
+    kind = task[0]
+    if kind == 'source':
+        _, key, path_str, expected_sha = task
+        file = Path(path_str)
+        try:
+            if digest(file) != expected_sha:
+                return f'{key}: source recording changed'
+        except OSError as e:
+            return f'invalid transport in {file.parent.parent.name}: {e}'
+        return None
+    if kind == 'retired':
+        _, path_str, expected_sha = task
+        file = Path(path_str)
+        try:
+            data = file.read_bytes()
+            if hashlib.sha256(data).hexdigest() != expected_sha:
+                return 'invalid retired generation receipt'
+            frame_starts(data, file.name)
+        except TransportError as e:
+            return str(e)
+        except OSError as e:
+            return f'invalid transport in {file.parent.name}: {e}'
+        return None
+    _, key, path_str, expected_sha, split, bridge, index, seconds, probe, cut_points = task
+    file = Path(path_str)
+    try:
+        data = file.read_bytes()
+        if hashlib.sha256(data).hexdigest() != expected_sha:
+            return f'{key}: segment recording changed: {file.name}'
+        if split:
+            frames = audio_frames(data, file.name)
+            if bridge and (index == 0 or isinstance(bridge, bool) or not isinstance(bridge, int)
+                           or bridge not in {p for p, _, _ in frames[1:5]}):
+                return f'{key}: invalid bridge: {file.name}'
+            if frames[0][0]:
+                return f'tagged transport MP3: {file.name}'
+            frame_seconds = len(frames) * FRAME_SECONDS
+        else:
+            starts = frame_starts(data, file.name)
+            frame_seconds = len(starts) * FRAME_SECONDS
+        if abs(frame_seconds - seconds) > .03:
+            return f'{key}: frame duration does not match receipt'
+        if probe and abs(duration(file) - seconds) > .01:
+            return f'{key}: wrong probed duration'
+        if cut_points is not None:
+            check_cuts(cut_points, len(starts), key)
+            for c in cut_points:
+                if not standalone(data, starts[c]):
+                    return f'cut point {c} needs an earlier frame: {key}'
+    except TransportError as e:
+        return str(e)
+    except (OSError, subprocess.CalledProcessError) as e:
+        return f'invalid transport in {file.parent.name}: {e}'
+    return None
+
+
+def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), source_root=None):
+    """Validate receipt metadata and collect file-level MP3 checks for sequential or pooled execution."""
     pack = Path(pack)
     receipt, lua = pack / 'Transport.json', pack / 'Transport.lua'
     transport_dir = pack / 'Audio' / 'Transport'
@@ -464,6 +539,14 @@ def validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), source_ro
         actual_rates = [r for r in RATES if any(r in e for e in manifest['clips'].values() if isinstance(e, dict))]
         if declared is not None and declared != actual_rates:
             raise TransportError('declared rates differ from recording arrays')
+        cuts = manifest.get('cuts', {})
+        if not isinstance(cuts, dict) or any(not re.fullmatch('[0-9a-f]{64}', k) for k in cuts):
+            cuts_valid_err = 'invalid cut points'
+            cuts_map = {}
+        else:
+            cuts_valid_err = None
+            cuts_map = cuts
+        tasks, chains, cut_errors = [], [], []
         for key, entry in manifest['clips'].items():
             if not isinstance(entry, dict) or key not in legacy or (key not in replacing and entry.get('hash') != legacy.get(key)):
                 raise TransportError(f'{key}: stale legacy hash')
@@ -492,8 +575,9 @@ def validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), source_ro
                 if not re.fullmatch(r'Audio/[A-Za-z0-9_-]+\.mp3', filename):
                     raise TransportError(f'{key}: unsafe source path')
                 original = source_pack / filename
-                if original.is_symlink() or not original.resolve().is_relative_to(source_pack.resolve()) or digest(original) != source['sha256']:
+                if original.is_symlink() or not original.resolve().is_relative_to(source_pack.resolve()):
                     raise TransportError(f'{key}: source recording changed')
+                tasks.append(('source', key, str(original), source['sha256']))
             rates = [r for r in RATES if r in entry]
             if '1' not in rates or any(re.fullmatch(r'[0-9]+(?:\.[0-9]+)?', k) and k not in RATES for k in entry):
                 raise TransportError(f'{key}: unsupported or missing normal rate')
@@ -515,45 +599,21 @@ def validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), source_ro
                     if file in used:
                         raise TransportError(f'{key}: duplicate segment file')
                     used.add(file)
-                    if digest(file) != seg['sha256']:
-                        raise TransportError(f'{key}: segment recording changed: {file.name}')
-                    bridge = seg.get('bridge', 0)
-                    if split:
-                        data = file.read_bytes()
-                        frames = audio_frames(data, file.name)
-                        if bridge and (index == 0 or isinstance(bridge, bool) or not isinstance(bridge, int)
-                                       or bridge not in {p for p, _, _ in frames[1:5]}):
-                            raise TransportError(f'{key}: invalid bridge: {file.name}')
-                        frame_seconds = piece_seconds(data, file.name)
-                    elif bridge:
+                    bridge_val = seg.get('bridge', 0)
+                    if not split and bridge_val:
                         raise TransportError(f'{key}: only answers, quest dialogue and overviews have bridges')
-                    else:
-                        frame_seconds = cbr_frames(file)
-                    if abs(frame_seconds - seconds) > .03:
-                        raise TransportError(f'{key}: frame duration does not match receipt')
-                    if probe and abs(duration(file) - seconds) > .01:
-                        raise TransportError(f'{key}: wrong probed duration')
+                    cut_points = None
+                    if rate == '1' and len(arrays[0]) == 1 and seg['sha256'] in cuts_map:
+                        if not entry.get('fullHash'):
+                            cut_errors.append(f'{key}: only complete stories are split at their pauses')
+                        elif not split:
+                            cut_points = cuts_map[seg['sha256']]
+                    tasks.append(('seg', key, str(file), seg['sha256'], split, bridge_val, index, seconds, probe, cut_points))
             if entry.get('chain') is not None:
-                # Pieces of one recording, split at its pauses (pause_split): together, without their bridges, they're
-                # a complete story's file, or another recording's audio frames.
-                whole = hashlib.sha256()
-                for seg in arrays[0]:
-                    whole.update(confined(pack, seg['file']).read_bytes()[seg.get('bridge', 0):])
-                if rates != ['1'] or not isinstance(entry['chain'], str) or whole.hexdigest() != entry['chain']:
-                    raise TransportError(f'{key}: pieces are not one recording')
-        # Cut points by the sha256 of the file they split: a complete story's (checked here) or another recording's
-        # (Audio/<stem>.mp3; pause_split checks those). A key no current file has (it was re-recorded) is ignored until
-        # `lore.transport cuts` tidies it.
-        cuts = manifest.get('cuts', {})
-        if not isinstance(cuts, dict) or any(not re.fullmatch('[0-9a-f]{64}', k) for k in cuts):
-            raise TransportError('invalid cut points')
-        for key, entry in manifest['clips'].items():
-            base = entry['1']
-            if len(base) == 1 and base[0]['sha256'] in cuts:
-                if not entry.get('fullHash'):
-                    raise TransportError(f'{key}: only complete stories are split at their pauses')
-                split_points(confined(pack, base[0]['file']).read_bytes(), cuts[base[0]['sha256']], key)
-        # Which cut starts which section (spoken headings): only at a story's own cut points, sections from 1.
+                chains.append((key, entry['chain'], rates,
+                               [(confined(pack, seg['file']), seg.get('bridge', 0)) for seg in arrays[0]]))
+        if cuts_valid_err:
+            raise TransportError(cuts_valid_err)
         heads = manifest.get('heads', {})
         if not isinstance(heads, dict) or any(
                 k not in cuts or not isinstance(v, dict) or not v
@@ -564,17 +624,50 @@ def validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), source_ro
             raise TransportError('Transport.lua differs from its receipt')
         for seg in manifest.get('retired', []):
             file = confined(pack, seg['file'])
-            if file in used or digest(file) != seg['sha256']:
+            if file in used:
                 raise TransportError('invalid retired generation receipt')
-            cbr_frames(file)
             used.add(file)
-        actual = {p for p in transport_dir.rglob('*') if p.is_file()}
-        if actual != used:
-            raise TransportError('unlisted or missing transport files')
-        if zip_bound(pack) > limit:
-            raise TransportError(f'pack exceeds {limit / 1000**2:g} MB limit')
-        return manifest
+            tasks.append(('retired', str(file), seg['sha256']))
+        return _PreparedValidate(pack=pack, manifest=manifest, lua=lua, cuts_only=cuts_only, cuts=cuts, heads=heads,
+                                used=used, transport_dir=transport_dir, limit=limit, tasks=tasks, chains=chains,
+                                cut_errors=cut_errors)
     except (OSError, KeyError, TypeError, ValueError, subprocess.CalledProcessError) as e:
         if isinstance(e, TransportError):
             raise
         raise TransportError(f'invalid transport in {pack.name}: {e}') from e
+
+
+def finish_validate(state, results):
+    """Complete validation after file-level MP3 checks ran (in order)."""
+    if state is None:
+        return None
+    try:
+        for err in results:
+            if err is not None:
+                raise TransportError(err)
+        for key, expected_chain, rates, segs in state.chains:
+            whole = hashlib.sha256()
+            for file, skip in segs:
+                whole.update(file.read_bytes()[skip:])
+            if rates != ['1'] or not isinstance(expected_chain, str) or whole.hexdigest() != expected_chain:
+                raise TransportError(f'{key}: pieces are not one recording')
+        if state.cut_errors:
+            raise TransportError(state.cut_errors[0])
+        actual = {p for p in state.transport_dir.rglob('*') if p.is_file()}
+        if actual != state.used:
+            raise TransportError('unlisted or missing transport files')
+        if zip_bound(state.pack) > state.limit:
+            raise TransportError(f'pack exceeds {state.limit / 1000**2:g} MB limit')
+        return state.manifest
+    except (OSError, KeyError, TypeError, ValueError, subprocess.CalledProcessError) as e:
+        if isinstance(e, TransportError):
+            raise
+        raise TransportError(f'invalid transport in {state.pack.name}: {e}') from e
+
+
+def validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), source_root=None):
+    """No-op for legacy packs. Receipts bind runtime metadata to scripts and actual segment bytes."""
+    state = prepare_validate(pack, probe=probe, limit=limit, replacing=replacing, source_root=source_root)
+    if state is None:
+        return None
+    return finish_validate(state, [_run_validate_task(t) for t in state.tasks])

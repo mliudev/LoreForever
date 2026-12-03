@@ -1,0 +1,73 @@
+{
+ "key": "quest:5246",
+ "type": "quest",
+ "name": "Fragments of the Past",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5246
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aurora Skycaller waits near Northpass Tower in the Eastern Plaguelands. She seeks the Sacred Highborne Writings, which lie far away in Azshara.",
+ "sections": [
+  {
+   "title": "Writings in Zin-Malor",
+   "body": "The Temple of Zin-Malor stands in Azshara, where the Sacred Highborne Writings rest. You are to recover those writings from the temple and carry them back to Aurora Skycaller near Northpass Tower.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where are the Sacred Highborne Writings?",
+   "aliases": [
+    "where writings",
+    "highborne writings location",
+    "sacred highborne writings"
+   ],
+   "answer": "They are in the Temple of Zin-Malor in Azshara."
+  },
+  {
+   "q": "Who wants the Sacred Highborne Writings?",
+   "aliases": [
+    "who is aurora skycaller",
+    "who wants writings",
+    "quest giver"
+   ],
+   "answer": "Aurora Skycaller wants them. You can find her near Northpass Tower in the Eastern Plaguelands."
+  },
+  {
+   "q": "Where is Aurora Skycaller?",
+   "aliases": [
+    "aurora skycaller location",
+    "where northpass tower",
+    "where to bring writings"
+   ],
+   "answer": "She is near Northpass Tower in the Eastern Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aurora skycaller",
+  "azshara",
+  "eastern plaguelands",
+  "fragments of the past",
+  "highborne",
+  "northpass tower",
+  "sacred highborne writings",
+  "temple of zin-malor"
+ ],
+ "related": [
+  "subzone:temple-of-zin-malor",
+  "subzone:northpass-tower",
+  "zone:azshara",
+  "zone:easternplaguelands",
+  "topic:highborne"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fragments of the Past"
+ ]
+}

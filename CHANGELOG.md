@@ -7,6 +7,18 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.25.0 (2026-12-03)
+
+- **Community lore & narration:** added 68 new entries and 916 community-contributed lines across six languages, plus new voice recordings and pronunciation refinements.
+
+- **Beast quest-giver narration:** beast quest givers now play with your chosen narrator instead of forcing a gendered voice.
+
+- **Updated translations:** expanded Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations across quests and lore.
+
+- **Clearer voice-pack links in Options:** updated in-game Options text so players can find and manage full voice packs more easily.
+
+- Corrected lore in 21 entries.
+
 ## 1.24.0 (2026-12-01)
 
 - Corrected lore in 18 entries.

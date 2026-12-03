@@ -1,0 +1,71 @@
+{
+ "key": "quest:96060",
+ "type": "quest",
+ "name": "Tempered Expectations",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96060
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "At the temple in Shen'dralas, Vindael wants you to test the Phantasmal Blade. In life, Vindael was a master swordsman who forged weapons by day and wielded them by night. Now Vindael doubts this strange blade can do much beyond fighting other spirits. Still, the forests could use a gentle culling, and you are asked to strike down eight wild creatures with it.",
+ "sections": [
+  {
+   "title": "Testing the Phantasmal Blade",
+   "body": "Vindael awaits at the temple in Shen'dralas with an unusual request. Having once been a master swordsman and smith, Vindael now has a complicated bond with the Phantasmal Blade. The weapon seems suited only for battling spirits, leaving Vindael unsure of its worth in these woods. You are sent into Shen'dralas to thin the local wildlife and see if the blade can still draw blood.",
+   "spoiler": 0
+  },
+  {
+   "title": "An Unexpected Catch",
+   "body": "The Phantasmal Blade proves it can shed blood in Shen'dralas, much to Vindael's delight. Yet the slaughter brings an unexpected sight, as ghosts appear where the creatures fell. Vindael worries those beasts have entangled themselves in the spirit realm and may need to be put down a second time.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Vindael?",
+   "aliases": [
+    "vindael",
+    "who asks for this quest"
+   ],
+   "answer": "Vindael is a spirit at the temple in Shen'dralas who was a master swordsman in life. By day Vindael forged weapons, and by night Vindael wielded them."
+  },
+  {
+   "q": "What is the Phantasmal Blade?",
+   "aliases": [
+    "phantasmal blade",
+    "what is this sword"
+   ],
+   "answer": "The Phantasmal Blade is a weapon with which Vindael has a complicated bond. Vindael doubts it is good for much beyond fighting other spirits, but wants its capabilities tested."
+  },
+  {
+   "q": "Why does Vindael want the wildlife culled?",
+   "aliases": [
+    "why kill wildlife",
+    "why cull the forest"
+   ],
+   "answer": "Vindael wants to test whether the Phantasmal Blade can still shed blood. At the same time, Vindael believes the forests of Shen'dralas could use a gentle culling."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ghosts",
+  "phantasmal blade",
+  "shendralas",
+  "spirits",
+  "tempered expectations",
+  "temple",
+  "vindael",
+  "wildlife"
+ ],
+ "related": [
+  "zone:shendralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tempered Expectations"
+ ]
+}

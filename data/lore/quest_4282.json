@@ -1,0 +1,63 @@
+{
+ "key": "quest:4282",
+ "type": "quest",
+ "name": "A Shred of Hope",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4282
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marshal Windsor has lost vital information and needs it back. He thinks Golem Lord Argelmach and General Angerforge have taken it. You are asked to recover what was lost and return it to him.",
+ "sections": [
+  {
+   "title": "The Missing Information",
+   "body": "Two foes stand between Marshal Windsor and what he needs. Golem Lord Argelmach and General Angerforge are the ones he suspects of keeping his lost information. If you can wrest it from them and bring it back, Marshal Windsor will have what he is looking for.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help?",
+   "aliases": [
+    "who gives this quest",
+    "who wants the information"
+   ],
+   "answer": "Marshal Windsor is looking for his lost information and wants it returned to him."
+  },
+  {
+   "q": "Who has Marshal Windsor's lost information?",
+   "aliases": [
+    "where is the lost information",
+    "who holds the information"
+   ],
+   "answer": "Marshal Windsor believes Golem Lord Argelmach and General Angerforge are holding his lost information."
+  },
+  {
+   "q": "What do I need to bring back to Marshal Windsor?",
+   "aliases": [
+    "what is Marshal Windsor looking for",
+    "what to return"
+   ],
+   "answer": "You need to recover Marshal Windsor's lost information and return it to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "general angerforge",
+  "golem lord argelmach",
+  "lost information",
+  "marshal windsor",
+  "shred of hope"
+ ],
+ "related": [
+  "quest:4241"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Shred of Hope"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:4322",
+ "type": "quest",
+ "name": "Jail Break!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4322
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marshal Windsor needs your help to get his gear back and free his friends. If you succeed, Marshal Maxwell is waiting for you to return.",
+ "sections": [
+  {
+   "title": "Windsor and His Friends",
+   "body": "First, Marshal Windsor's gear must be recovered and his companions set free. You are to help him through both before leaving. Once it is done, Marshal Maxwell expects you back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help?",
+   "aliases": [
+    "who gives this quest",
+    "who needs help"
+   ],
+   "answer": "Marshal Windsor needs your help to get his gear back and free his friends, and Marshal Maxwell awaits your return."
+  },
+  {
+   "q": "What does Marshal Windsor need?",
+   "aliases": [
+    "jail break objectives",
+    "what does windsor want"
+   ],
+   "answer": "You are to help Marshal Windsor recover his gear and free his friends."
+  },
+  {
+   "q": "Who do I return to?",
+   "aliases": [
+    "who to turn in to",
+    "return to marshal maxwell"
+   ],
+   "answer": "You are to return to Marshal Maxwell if you succeed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "friends",
+  "gear",
+  "jail break",
+  "marshal maxwell",
+  "marshal windsor"
+ ],
+ "related": [
+  "npc:marshal-maxwell",
+  "quest:4241"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Jail Break!"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "key": "quest:94288",
+ "type": "quest",
+ "name": "Craftsman's Writ: Mithril Frag Bomb",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94288
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded-ink writ calls for one Mithril Frag Bomb. An unnamed customer has set down the terms, the payment, and the place for delivery. You carry the note itself, since the deal only closes when you hand over both the bomb and the writ.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Someone has written out an order for a single Mithril Frag Bomb in faded ink. The note names the payment and marks where the goods are to go, though it leaves the buyer's name off. A line at the bottom makes clear that anyone holding the paper may fulfill it. You have the writ in hand, and the customer is waiting at the marked spot.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Mithril Frag Bomb?",
+   "aliases": [
+    "who wants the bomb",
+    "who wrote the writ",
+    "customer identity"
+   ],
+   "answer": "The writ is penned in faded ink and does not name the buyer. It gives only the payment terms and the place where the delivery is to be made."
+  },
+  {
+   "q": "Can someone else deliver this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can I trade this writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, a note at the bottom states that the writ is transferable. Whoever holds the paper may acquire the Mithril Frag Bomb and complete the delivery."
+  },
+  {
+   "q": "What do I need to finish the delivery?",
+   "aliases": [
+    "how to complete the writ",
+    "what to bring",
+    "delivery requirements"
+   ],
+   "answer": "You need one Mithril Frag Bomb and the writ itself. Both must be in your possession when you reach the delivery spot marked on your map."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "mithril frag bomb",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Mithril Frag Bomb"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:5097",
+ "type": "quest",
+ "name": "All Along the Watchtowers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5097
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Ashlam Valorfist at Chillwind Camp needs you to mark the four towers of Andorhal. You carry a Beacon Torch into Andorhal in the Western Plaguelands. Once every tower is marked from its doorway, the torch goes back to Ashlam.",
+ "sections": [
+  {
+   "title": "Marking the Four Towers",
+   "body": "At Chillwind Camp in the Western Plaguelands, Commander Ashlam Valorfist sends you out with a Beacon Torch. Four towers stand in Andorhal, and you are to mark each one by standing in its doorway. When all four are marked, you bring the Beacon Torch back to Ashlam at the camp.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who asks me to mark the towers?",
+   "aliases": [
+    "who gives all along the watchtowers",
+    "who is ashlam valorfist"
+   ],
+   "answer": "Commander Ashlam Valorfist at Chillwind Camp in the Western Plaguelands sends you to mark the towers."
+  },
+  {
+   "q": "how do i mark the towers in andorhal?",
+   "aliases": [
+    "how to mark andorhal towers",
+    "beacon torch"
+   ],
+   "answer": "You use the Beacon Torch while standing in the doorway of each of the four towers in Andorhal."
+  },
+  {
+   "q": "what do i do after marking all four towers?",
+   "aliases": [
+    "where to return beacon torch",
+    "after marking towers"
+   ],
+   "answer": "You bring the Beacon Torch back to Commander Ashlam Valorfist at Chillwind Camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "all along the watchtowers",
+  "andorhal",
+  "ashlam valorfist",
+  "beacon torch",
+  "chillwind camp",
+  "towers",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:andorhal",
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: All Along the Watchtowers"
+ ]
+}

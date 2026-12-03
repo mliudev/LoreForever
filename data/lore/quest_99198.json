@@ -1,0 +1,66 @@
+{
+ "key": "quest:99198",
+ "type": "quest",
+ "name": "A Donation of Mageweave",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99198
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Windshapers are seeking sixty pieces of mageweave cloth. Their order finds the material's properties curious, and they take note of anyone generous enough to donate it.",
+ "sections": [
+  {
+   "title": "Cloth for the Windshapers",
+   "body": "An agent of the Windshapers is collecting mageweave cloth from willing travelers. Sixty pieces of the fabric are needed, and the order remembers those who give freely.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the mageweave cloth?",
+   "aliases": [
+    "who asks for mageweave",
+    "who are the windshapers",
+    "mageweave donation"
+   ],
+   "answer": "The Windshapers are asking for the cloth. They are an order interested in its curious properties."
+  },
+  {
+   "q": "How much mageweave do I need to donate?",
+   "aliases": [
+    "how many mageweave",
+    "how much cloth",
+    "sixty mageweave"
+   ],
+   "answer": "You need sixty pieces of mageweave cloth. The collector can take them from you as soon as you have them."
+  },
+  {
+   "q": "Why do the Windshapers want mageweave?",
+   "aliases": [
+    "why donate mageweave",
+    "what do windshapers do with mageweave"
+   ],
+   "answer": "The Windshapers find the properties of mageweave cloth curious. Donating it also earns you the notice of their order."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cloth",
+  "donation",
+  "mageweave",
+  "mageweave cloth",
+  "sixty",
+  "windshapers"
+ ],
+ "related": [
+  "quest:92595"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Donation of Mageweave"
+ ]
+}

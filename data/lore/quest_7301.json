@@ -1,0 +1,78 @@
+{
+ "key": "quest:7301",
+ "type": "quest",
+ "name": "Fallen Sky Lords",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7301
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Duffy needs you to find three pilots shot down over Frostwolf territory. After a fierce battle in the skies, the enemy's Wing Commanders were captured, yet the friendly flyers fell during a counterattack on Frostwolf Keep. You are heading into Frostwolf lands to search for Wing Commander Slidore, Wing Commander Vipore, and Wing Commander Ichman.",
+ "sections": [
+  {
+   "title": "Missing in Frostwolf Lands",
+   "body": "The skies above Frostwolf territory saw a fierce battle, and Commander Duffy's side took their enemy's Wing Commanders prisoner. Yet the fighting cost them their own best flyers, who were shot down during a counterattack against Frostwolf Keep.\n\nCommander Duffy wants you to search Tower Point West and Frostwolf Keep, the last places the missing pilots were seen. Wing Commander Slidore, Wing Commander Vipore, and Wing Commander Ichman are all unaccounted for, and Duffy is waiting for word of their fate.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help?",
+   "aliases": [
+    "who gives this quest",
+    "who is commander duffy",
+    "quest giver"
+   ],
+   "answer": "Commander Duffy is the one asking you to search for the missing pilots. Once you have searched Frostwolf territory for them, you are to report back to Duffy."
+  },
+  {
+   "q": "Which pilots are missing?",
+   "aliases": [
+    "who am i looking for",
+    "missing wing commanders",
+    "fallen sky lords pilots"
+   ],
+   "answer": "Three pilots are missing: Wing Commander Slidore, Wing Commander Vipore, and Wing Commander Ichman. They were shot down during a counterattack against Frostwolf Keep."
+  },
+  {
+   "q": "Where were the pilots last seen?",
+   "aliases": [
+    "where to search",
+    "last known locations",
+    "where are the wing commanders"
+   ],
+   "answer": "Their last known locations are Tower Point West and Frostwolf Keep in Frostwolf territory. Commander Duffy wants both areas searched thoroughly."
+  },
+  {
+   "q": "What happened to the enemy Wing Commanders?",
+   "aliases": [
+    "enemy wing commanders",
+    "who is held prisoner",
+    "battle in the skies"
+   ],
+   "answer": "After a fierce battle in the skies, the enemy's Wing Commanders fell and were taken prisoner. However, the friendly pilots were shot down in the counterattack that followed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "commander duffy",
+  "fallen sky lords",
+  "frostwolf keep",
+  "frostwolf territory",
+  "tower point west",
+  "wing commander ichman",
+  "wing commander slidore",
+  "wing commander vipore"
+ ],
+ "related": [
+  "quest:4021"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fallen Sky Lords"
+ ]
+}

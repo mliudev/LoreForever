@@ -303,19 +303,38 @@ def cached_bundle(pack: str, files: list[tuple[str, Path]], entry: dict, out: Pa
 # --- commands ------------------------------------------------------------------------------------------------------
 
 def check_transport(names: list[str]) -> None:
-    """transport_assets.validate on each pack, side by side: it reads every piece, about a minute one after another."""
-    from transport_assets import TransportError, validate
-    slot = build_jobs.reserve("audio_assets manifest", VALIDATE_WORKER_MB, tasks=len(names))
-    try:
-        # fork: workers that start from this process, scripts/ on their path. A failure reads as it did one by one: the
-        # first pack in order that has one.
-        with ProcessPoolExecutor(slot.workers, mp_context=multiprocessing.get_context("fork")) as pool:
-            try:
-                list(pool.map(validate, [ROOT / "addon" / pack for pack in names]))
-            except TransportError as e:
-                raise Failure(str(e)) from e
-    finally:
-        slot.release()
+    """transport_assets.validate across all packs' segments in parallel."""
+    from transport_assets import TransportError, _run_validate_task, finish_validate, prepare_validate
+    preps = []
+    prep_error = None
+    for pack in names:
+        try:
+            preps.append((pack, prepare_validate(ROOT / "addon" / pack)))
+        except TransportError as e:
+            prep_error = e
+            break
+    all_tasks = [t for _, state in preps if state is not None for t in state.tasks]
+    results = []
+    if all_tasks:
+        slot = build_jobs.reserve("audio_assets manifest", VALIDATE_WORKER_MB, tasks=len(all_tasks), cap=16)
+        try:
+            chunk = max(1, min(32, len(all_tasks) // (slot.workers * 4) or 1))
+            with ProcessPoolExecutor(slot.workers, mp_context=multiprocessing.get_context("fork")) as pool:
+                results = list(pool.map(_run_validate_task, all_tasks, chunksize=chunk))
+        finally:
+            slot.release()
+    pos = 0
+    for pack, state in preps:
+        if state is None:
+            continue
+        n = len(state.tasks)
+        try:
+            finish_validate(state, results[pos:pos + n])
+        except TransportError as e:
+            raise Failure(str(e)) from e
+        pos += n
+    if prep_error is not None:
+        raise Failure(str(prep_error)) from prep_error
 
 
 def pack_fingerprint(pack: str, files: list[tuple[str, Path]], store: Path) -> str:

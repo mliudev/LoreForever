@@ -1,0 +1,71 @@
+{
+ "key": "quest:79940",
+ "type": "quest",
+ "name": "A Lost Brother",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   79940
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Katherine the Pure holds the shattered fragments of a broken hammer. She is reluctant to speak of its master in detail, for the telling fills her with shame. Speak with her to learn what she is willing to share about the weapon.",
+ "sections": [
+  {
+   "title": "The Shattered Hammer",
+   "body": "The broken hammer rests in Katherine the Pure's hands, reduced to fragments. Though speaking of the weapon's master brings her shame, she agrees to tell you what little she can. Listen to what she has to say.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Few Clues",
+   "body": "Katherine shares what details she can about Aeonas. You still have few clues to go on, so finding him will not be easy. She invites you to speak with her again if you need a reminder of what she told you.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why won't Katherine say more about the hammer's master?",
+   "aliases": [
+    "why katherine ashamed",
+    "katherine won't speak",
+    "broken hammer master"
+   ],
+   "answer": "Speaking of the weapon's master in detail fills Katherine the Pure with shame. She is only willing to tell you what she can."
+  },
+  {
+   "q": "What is Katherine holding?",
+   "aliases": [
+    "what does katherine have",
+    "broken hammer",
+    "shattered fragments"
+   ],
+   "answer": "Katherine the Pure holds the shattered fragments of the broken hammer. You can speak with her to learn more about it."
+  },
+  {
+   "q": "Can Katherine remind me of what she said?",
+   "aliases": [
+    "katherine reminder",
+    "speak to katherine again",
+    "forgot what katherine said"
+   ],
+   "answer": "Yes, Katherine tells you to speak with her again if you would like a reminder of anything you discussed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a lost brother",
+  "aeonas",
+  "broken hammer",
+  "katherine the pure",
+  "the broken hammer"
+ ],
+ "related": [
+  "quest:79939"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Lost Brother"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:94311",
+ "type": "quest",
+ "name": "Craftsman's Writ: Red Mageweave Pants",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94311
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Craftsman's Writ asks you to deliver one pair of Red Mageweave Pants. The note is written in faded ink and lists both the payment and the place of delivery. You can pass the writ to another person if you choose, though you need it in hand to finish the trade.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "You hold a faded note from a customer seeking Red Mageweave Pants. It marks the delivery spot on your map and names the payment waiting there. Anyone may carry this Craftsman's Writ, yet the buyer will only settle the deal if you bring the paper along with the goods.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "red mageweave pants writ",
+    "what do i need to deliver",
+    "craftsman writ items"
+   ],
+   "answer": "The note asks for one pair of Red Mageweave Pants, to be brought to the place marked on your map."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade craftsman writ",
+    "pass writ to another"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable, so another person can take it."
+  },
+  {
+   "q": "What do I need to finish the delivery?",
+   "aliases": [
+    "how to complete writ",
+    "do i need the writ",
+    "finish the trade"
+   ],
+   "answer": "You need both the Red Mageweave Pants and the writ itself in your possession when you reach the delivery spot."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "payment",
+  "red mageweave pants",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Red Mageweave Pants"
+ ]
+}

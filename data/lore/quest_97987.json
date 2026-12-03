@@ -1,0 +1,73 @@
+{
+ "key": "quest:97987",
+ "type": "quest",
+ "name": "Stormwind's High Order",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97987
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent to speak with Saera Wirraway in Stormwind's Park. She awaits you there to hear what brings you to her.",
+ "sections": [
+  {
+   "title": "A Summons to the Park",
+   "body": "Word sends you into the Park of Stormwind. There you must seek out Saera Wirraway and speak with her.",
+   "spoiler": 0
+  },
+  {
+   "title": "Saera Wirraway's Answer",
+   "body": "Saera Wirraway has no patience for your visit. She dismisses the matter as mere groundling talk. High Order and Windshaper politics, she insists, lie far beyond a farmer's understanding, and she warns you not to trouble them again.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I need to speak with?",
+   "aliases": [
+    "who is the npc",
+    "who do i talk to",
+    "saera wirraway"
+   ],
+   "answer": "You need to speak with Saera Wirraway."
+  },
+  {
+   "q": "Where is Saera Wirraway?",
+   "aliases": [
+    "where to find saera",
+    "saera wirraway location",
+    "where do i go"
+   ],
+   "answer": "Saera Wirraway is in the Park in Stormwind."
+  },
+  {
+   "q": "Where does this quest take place?",
+   "aliases": [
+    "what zone is this in",
+    "stormwind park",
+    "quest location"
+   ],
+   "answer": "You are sent to the Park in Stormwind to speak with Saera Wirraway."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "high order",
+  "park",
+  "saera wirraway",
+  "stormwind",
+  "stormwind's high order",
+  "the park",
+  "windshaper"
+ ],
+ "related": [
+  "subzone:park"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Stormwind's High Order"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:8419",
+ "type": "quest",
+ "name": "An Imp's Request",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8419
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Impsy, an imp, wants felcloth from you. He craves the cloth for the way it burns the skin and fills the mind with dark thoughts.",
+ "sections": [
+  {
+   "title": "Impsy's Craving",
+   "body": "An imp named Impsy asks you to bring him felcloth. He delights in the feel of the cursed fabric against his face. Its touch sears the skin and stirs wicked thoughts, and that is why he wants it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Impsy?",
+   "aliases": [
+    "who is impsy",
+    "impsy",
+    "who asks for felcloth"
+   ],
+   "answer": "Impsy is an imp who asks you for felcloth. He takes pleasure in how the cloth burns and clouds the mind."
+  },
+  {
+   "q": "Why does Impsy want felcloth?",
+   "aliases": [
+    "why felcloth",
+    "impsy felcloth",
+    "what does impsy do with felcloth"
+   ],
+   "answer": "Impsy loves the feel of felcloth against his face. He enjoys the way it sears the skin and weaves dark thoughts through the mind."
+  },
+  {
+   "q": "What does felcloth do to Impsy?",
+   "aliases": [
+    "felcloth effects",
+    "does felcloth burn",
+    "felcloth"
+   ],
+   "answer": "When Impsy holds felcloth to his face, it burns his skin and fills his mind with wicked thoughts."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an imp's request",
+  "dark thoughts",
+  "felcloth",
+  "imp",
+  "impsy"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Imp's Request"
+ ]
+}

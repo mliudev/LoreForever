@@ -1,0 +1,64 @@
+{
+ "key": "quest:92873",
+ "type": "quest",
+ "name": "Proof of Concept",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92873
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Orgrul wants you to prove you can wield a newly made staff of necromantic power. He has assembled two workable skeletons up the hill from the bones you gathered earlier. While he delivers the Necrokhan's staff, you are to perform a ritual and bring back well cursed bones.",
+ "sections": [
+  {
+   "title": "The Necromantic Staff",
+   "body": "The Gelkis have already shown that these crystals can be twisted for necromantic power, not just for sundering the ground. Orgrul, who works with the Magram Clan, has pieced together two skeletons up the hill from the bones you collected. He hands you a fresh staff and leaves to deliver the Necrokhan's staff. Keep your standing with the Magram Clan, carry out a successful ritual, and return to Orgrul with the cursed bones.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Orgrul?",
+   "aliases": [
+    "orgrul",
+    "who gives proof of concept"
+   ],
+   "answer": "Orgrul is a member of the Magram Clan who crafts a necromantic staff for you. He asks you to test it on two skeletons he assembled up the hill."
+  },
+  {
+   "q": "What do the crystals do?",
+   "aliases": [
+    "crystals",
+    "gelkis crystals"
+   ],
+   "answer": "The crystals can sunder the ground, and the Gelkis have shown they can also be twisted for necromantic power."
+  },
+  {
+   "q": "Why did Orgrul assemble skeletons?",
+   "aliases": [
+    "skeletons up the hill",
+    "two skeletons"
+   ],
+   "answer": "Orgrul pieced together two workable skeletons from the bones you gathered earlier so you can prove you know how to use his new staff."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crystals",
+  "gelkis",
+  "magram clan",
+  "necrokhan",
+  "necromantic",
+  "orgrul",
+  "skeletons",
+  "well cursed bones"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Proof of Concept"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:94352",
+ "type": "quest",
+ "name": "Craftsman's Writ: Wizardweave Turban",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94352
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A customer's note, penned in faded ink, asks for one Wizardweave Turban. It names the delivery place and payment, and it can be passed to another bearer. You carry the writ so you can bring the turban to the marked spot and settle the trade.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Written in faded ink, this transferable writ sets out a simple trade for a Wizardweave Turban. The buyer has marked the delivery spot on your map and listed the payment due on arrival. Keep the note with you until you hand over the turban and close the deal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "wizardweave turban writ",
+    "what is requested"
+   ],
+   "answer": "The note asks for one Wizardweave Turban to be brought to the delivery spot marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this",
+    "give writ to another"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the note with me?",
+   "aliases": [
+    "must i hold the writ",
+    "keep writ in bag",
+    "complete the transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the turban to complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "trade",
+  "transferable",
+  "turban",
+  "wizardweave turban",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Wizardweave Turban"
+ ]
+}

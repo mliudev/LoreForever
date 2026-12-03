@@ -1,0 +1,67 @@
+{
+ "key": "quest:5845",
+ "type": "quest",
+ "name": "Of Lost Honor",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5845
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tirion Fordring asks you to recover the Symbol of Lost Honor. It lies in Northdale, in the northeastern reaches of the Eastern Plaguelands. Once you have it, bring it back to him.",
+ "sections": [
+  {
+   "title": "The Lost Symbol",
+   "body": "Tirion Fordring sends you into the northeastern Eastern Plaguelands. Your journey leads to Northdale, where the Symbol of Lost Honor is waiting to be reclaimed. Bring the symbol back to Tirion Fordring once you find it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the Symbol of Lost Honor?",
+   "aliases": [
+    "symbol of lost honor location",
+    "where to find symbol of lost honor",
+    "northdale location"
+   ],
+   "answer": "The Symbol of Lost Honor is in Northdale, in the northeastern part of the Eastern Plaguelands."
+  },
+  {
+   "q": "Who wants the Symbol of Lost Honor?",
+   "aliases": [
+    "who gives of lost honor",
+    "who do i return to",
+    "tirion fordring quest"
+   ],
+   "answer": "Tirion Fordring asks you to recover the Symbol of Lost Honor and bring it back to him."
+  },
+  {
+   "q": "Where in the Eastern Plaguelands is Northdale?",
+   "aliases": [
+    "where is northdale",
+    "northdale eastern plaguelands"
+   ],
+   "answer": "Northdale lies in the northeastern region of the Eastern Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eastern plaguelands",
+  "northdale",
+  "of lost honor",
+  "symbol of lost honor",
+  "tirion fordring"
+ ],
+ "related": [
+  "npc:tirion-fordring",
+  "subzone:northdale",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Of Lost Honor"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:97045",
+ "type": "quest",
+ "name": "Your First Horse",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97045
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You've come to look over the riding horses and choose a steed of your own. These mounts descend from both old Lordaeron stock and local breeds, and they are trained to hold steady in danger. A good horse will carry you across the world as a steadfast companion.",
+ "sections": [
+  {
+   "title": "Choosing a Steadfast Steed",
+   "body": "The keeper invites you to inspect the horses and pick the one that suits you best. Every steed here carries the blood of Lordaeron alongside local stock, and each is trained to stay calm when trouble strikes. Once you have looked them over, you return to claim your new companion.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do these horses come from?",
+   "aliases": [
+    "horse bloodline",
+    "lordaeron horses",
+    "where are the steeds from"
+   ],
+   "answer": "They descend from both historical Lordaeron stock and local horses."
+  },
+  {
+   "q": "What makes these horses good for travel?",
+   "aliases": [
+    "are these horses good",
+    "why choose these steeds",
+    "horse training"
+   ],
+   "answer": "They are trained to stay steady even in danger, making them reliable companions for long journeys across the world."
+  },
+  {
+   "q": "What happens if my horse needs new horseshoes?",
+   "aliases": [
+    "horseshoes",
+    "horse care",
+    "free horseshoes"
+   ],
+   "answer": "The keeper offers to replace your horse's horseshoes for free whenever you come back."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "companion",
+  "horse",
+  "horseshoes",
+  "lordaeron",
+  "mount",
+  "riding",
+  "steed"
+ ],
+ "related": [
+  "topic:lordaeron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Your First Horse"
+ ]
+}

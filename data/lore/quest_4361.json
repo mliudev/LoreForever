@@ -1,0 +1,68 @@
+{
+ "key": "quest:4361",
+ "type": "quest",
+ "name": "The Bearer of Bad News",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4361
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry grim news back to Ironforge. King Magni Bronzebeard awaits word, and the burden of telling him falls to you.",
+ "sections": [
+  {
+   "title": "Word for the King",
+   "body": "The road leads back to the mountain city of Ironforge. You must stand before King Magni Bronzebeard and speak the bad news aloud. How the dwarf king will take such tidings remains to be seen.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where to go",
+    "where is the king",
+    "which city"
+   ],
+   "answer": "You are headed back to Ironforge to deliver the news."
+  },
+  {
+   "q": "Who am I delivering the news to?",
+   "aliases": [
+    "who is magni",
+    "who gets the news",
+    "king magni"
+   ],
+   "answer": "You are bringing the bad news to King Magni Bronzebeard."
+  },
+  {
+   "q": "What am I supposed to do in Ironforge?",
+   "aliases": [
+    "what to do",
+    "what is the news",
+    "deliver bad news"
+   ],
+   "answer": "You must return to Ironforge and deliver the bad news directly to King Magni Bronzebeard."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bad news",
+  "bearer of bad news",
+  "ironforge",
+  "king magni",
+  "magni",
+  "magni bronzebeard"
+ ],
+ "related": [
+  "npc:magni-bronzebeard",
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Bearer of Bad News"
+ ]
+}

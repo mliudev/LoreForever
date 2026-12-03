@@ -1,0 +1,67 @@
+{
+ "key": "quest:5237",
+ "type": "quest",
+ "name": "Mission Accomplished!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5237
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An Alliance commander calls everyone within earshot to honor your work on the cauldrons. You re-engineered them in the face of great danger, earning the gratitude of the Kingdom of Stormwind.",
+ "sections": [
+  {
+   "title": "Honored Before All",
+   "body": "You have re-engineered the cauldrons, a victory the commander calls tremendous. Now the commander clears his throat and bellows so all around can hear. For your service to the Kingdom of Stormwind and the Alliance in the face of overwhelming odds, he names you a true hero of the Alliance and offers their undying gratitude.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is the commander cheering for me?",
+   "aliases": [
+    "why is he bellowing",
+    "what did i do"
+   ],
+   "answer": "You successfully re-engineered the cauldrons despite overwhelming odds and great danger. The commander is announcing your victory to everyone present."
+  },
+  {
+   "q": "Who is thanking me here?",
+   "aliases": [
+    "who is the commander",
+    "who gives this"
+   ],
+   "answer": "An Alliance commander is speaking on behalf of the Kingdom of Stormwind and the Alliance. He names you a true hero of the Alliance and extends their undying gratitude."
+  },
+  {
+   "q": "What are the cauldrons?",
+   "aliases": [
+    "cauldrons",
+    "re-engineering cauldrons"
+   ],
+   "answer": "They are cauldrons you re-engineered under dangerous conditions, which the commander calls a tremendous victory for the Alliance."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "cauldrons",
+  "commander",
+  "gratitude",
+  "hero",
+  "stormwind",
+  "victory"
+ ],
+ "related": [
+  "topic:stormwind-kingdom",
+  "topic:alliance",
+  "subzone:cauldron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mission Accomplished!"
+ ]
+}

@@ -44,8 +44,9 @@ print("\n".join(re.findall(r"\"([^\"]+)\"", m.group(1))))' "$0")
     || { echo "build-release.sh: couldn't fill in the asset store's recordings (above)" >&2; exit 1; }
 fi
 exec python3 - "$ROOT" "$@" <<'PY'
-import atexit, hashlib, multiprocessing, re, shutil, sys, tempfile, zipfile
-from collections import defaultdict
+import atexit, hashlib, multiprocessing, re, shutil, sys, tempfile, zipfile, zlib
+from collections import defaultdict, deque
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 root = Path(sys.argv[1])
@@ -99,8 +100,16 @@ RELEASE_PACKS = ["LoreForever_Lang_deDE", "LoreForever_Lang_esES", "LoreForever_
                  "LoreForever_Voice_Default_MoreQuests2_deDE", "LoreForever_Voice_Female_MoreQuests2_deDE",
                  "LoreForever_Voice_Default_MoreQuests3_deDE", "LoreForever_Voice_Female_MoreQuests3_deDE",
                  "LoreForever_Voice_Default_MorePeople_esES", "LoreForever_Voice_Female_MorePeople_esES",
+                 "LoreForever_Voice_Default_MoreItems_esES", "LoreForever_Voice_Female_MoreItems_esES",   # Spanish P5b, in six parts
+                 "LoreForever_Voice_Default_MoreQuests1_esES", "LoreForever_Voice_Female_MoreQuests1_esES",
+                 "LoreForever_Voice_Default_MoreQuests2_esES", "LoreForever_Voice_Female_MoreQuests2_esES",
+                 "LoreForever_Voice_Default_MoreQuests3_esES", "LoreForever_Voice_Female_MoreQuests3_esES",
                  "LoreForever_Voice_Default_MorePeople_ptBR", "LoreForever_Voice_Female_MorePeople_ptBR",
                  "LoreForever_Voice_Default_ptBR", "LoreForever_Voice_Female_ptBR",   # recast narrators, back (LOR-567)
+                 "LoreForever_Voice_Default_MoreItems_ptBR", "LoreForever_Voice_Female_MoreItems_ptBR",   # Portuguese P5b, in six parts
+                 "LoreForever_Voice_Default_MoreQuests1_ptBR", "LoreForever_Voice_Female_MoreQuests1_ptBR",
+                 "LoreForever_Voice_Default_MoreQuests2_ptBR", "LoreForever_Voice_Female_MoreQuests2_ptBR",
+                 "LoreForever_Voice_Default_MoreQuests3_ptBR", "LoreForever_Voice_Female_MoreQuests3_ptBR",
                  "LoreForever_Voice_Default_MorePeople_frFR", "LoreForever_Voice_Female_MorePeople_frFR",
                  "LoreForever_Voice_Default_frFR", "LoreForever_Voice_Female_frFR",
                  "LoreForever_Voice_Default_MoreItems_frFR", "LoreForever_Voice_Female_MoreItems_frFR",   # French v3, in six parts (LOR-1082)
@@ -340,20 +349,57 @@ for (path, arc, _), (_, _, secret) in zip(text_files, scans):
     if secret:
         fail(f"{arc} contains something that looks like a secret: {secret[:12]}...")
 
+ZIP_WORKER_MB = 64   # thread-pool pre-compression buffer per worker (deflate releases the GIL)
+def _compress_zip_entry(item):
+    path, arc = item
+    raw = path.read_bytes()
+    crc = zlib.crc32(raw)
+    comp = zlib.compressobj(6, zlib.DEFLATED, -15)
+    return arc, len(raw), crc, comp.compress(raw) + comp.flush()
+
+zip_entries = [(path, f"{folder}/{arc}") for folder, files in ship.items() for path, arc in files]
 dist.mkdir(exist_ok=True)
 out = dist / f"LoreForever-{version}.zip"
-with zipfile.ZipFile(out, "w") as z:
-    for folder, files in ship.items():
-        for path, arc in files:
-            info = zipfile.ZipInfo(f"{folder}/{arc}", date_time=(2026, 1, 1, 0, 0, 0))  # stable bytes per version
-            # Everything deflated at zlib's level 6, recordings too (11/15: our MP3s are 24 kHz renders encoded at
-            # 44.1/48 kHz, so deflate still finds 6-10%, lossless; level 9 saved 0.1% more). Unzipping gives the game
-            # the same bytes; every reader (Willo's updater, Windows tar and Expand-Archive, macOS ditto) inflates.
-            # The same zlib makes the same bytes: the rehearsal and the public workflow both build with Ubuntu
-            # 24.04's python3 (zlib 1.3), and the workflow refuses a zip that isn't the candidate's sha256.
-            info.compress_type = zipfile.ZIP_DEFLATED
-            info.external_attr = 0o644 << 16
-            z.writestr(info, path.read_bytes(), compresslevel=6)
+with zipfile.ZipFile(out, "w") as z, \
+        build_jobs.reserve("build-release zip", ZIP_WORKER_MB, tasks=len(zip_entries)) as slot, \
+        ThreadPoolExecutor(max_workers=slot.workers) as pool:
+    pending = deque()
+    it = iter(zip_entries)
+    window = max(1, slot.workers * 4)
+    for _ in range(window):
+        item = next(it, None)
+        if item is None:
+            break
+        pending.append(pool.submit(_compress_zip_entry, item))
+    while pending:
+        arc, file_size, crc, packed = pending.popleft().result()
+        item = next(it, None)
+        if item is not None:
+            pending.append(pool.submit(_compress_zip_entry, item))
+        info = zipfile.ZipInfo(arc, date_time=(2026, 1, 1, 0, 0, 0))  # stable bytes per version
+        # Everything deflated at zlib's level 6, recordings too (11/15: our MP3s are 24 kHz renders encoded at
+        # 44.1/48 kHz, so deflate still finds 6-10%, lossless; level 9 saved 0.1% more). Unzipping gives the game
+        # the same bytes; every reader (Willo's updater, Windows tar and Expand-Archive, macOS ditto) inflates.
+        # The same zlib makes the same bytes: the rehearsal and the public workflow both build with Ubuntu
+        # 24.04's python3 (zlib 1.3), and the workflow refuses a zip that isn't the candidate's sha256.
+        info.compress_type = zipfile.ZIP_DEFLATED
+        info.external_attr = 0o644 << 16
+        info.file_size = file_size
+        info.compress_size = len(packed)
+        info.CRC = crc
+        info.flag_bits = 0x00
+        zip64 = file_size * 1.05 > zipfile.ZIP64_LIMIT
+        if not zip64 and (file_size > zipfile.ZIP64_LIMIT or len(packed) > zipfile.ZIP64_LIMIT):
+            raise RuntimeError("File size too large, try using force_zip64")
+        z._writecheck(info)
+        z._didModify = True
+        z.fp.seek(z.start_dir)
+        info.header_offset = z.fp.tell()
+        z.fp.write(info.FileHeader(zip64))
+        z.fp.write(packed)
+        z.start_dir = z.fp.tell()
+        z.filelist.append(info)
+        z.NameToInfo[info.filename] = info
 
 # Sizes per add-on folder and subfolder, e.g. "LoreForever/Data/", "LoreForever_Voice_Default/Audio/".
 groups = defaultdict(lambda: [0, 0, 0])

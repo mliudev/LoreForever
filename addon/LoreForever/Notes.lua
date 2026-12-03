@@ -3,13 +3,13 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.24.0",
-  released = "2026-12-01",
+  version = "1.25.0",
+  released = "2026-12-03",
   items = {
-    { "", "Corrected lore in 18 entries.", "" },
-    { "NPC dialogue narration controls", "gossip windows now include narration playback controls and voice-pack support.", "NPC dialogue narration controls:" },
-    { "Bank, mailbox, and talent snapshots", "captures your personal bank, mailbox, and talent build cleanly for live answers.", "Bank, mailbox, and talent snapshots:" },
-    { "Cleaner login zone detection", "fixes early zone detection while fading into the world.", "Cleaner login zone detection:" },
-    { "New lore and updated translations", "75 new lore entries, plus translation updates across the supported languages.", "New lore and updated translations:" },
+    { "Community lore & narration", "added 68 new entries and 916 community-contributed lines across six languages, plus new voice recordings and pronunciation refinements.", "Community lore & narration:" },
+    { "Beast quest-giver narration", "beast quest givers now play with your chosen narrator instead of forcing a gendered voice.", "Beast quest-giver narration:" },
+    { "Updated translations", "expanded Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations across quests and lore.", "Updated translations:" },
+    { "Clearer voice-pack links in Options", "updated in-game Options text so players can find and manage full voice packs more easily.", "Clearer voice-pack links in Options:" },
+    { "", "Corrected lore in 21 entries.", "" },
   },
 }
