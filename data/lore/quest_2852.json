@@ -1,0 +1,64 @@
+{
+ "key": "quest:2852",
+ "type": "quest",
+ "name": "Wild Leather Leggings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2852
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pratt McGrubben in Feathermoon Stronghold needs leatherwork and wildvines. He asks you to bring him two Turtle Scale Helms, two Turtle Scale Bracers, and two Wildvines.",
+ "sections": [
+  {
+   "title": "Supplies for Pratt McGrubben",
+   "body": "Feathermoon Stronghold is where Pratt McGrubben waits for these supplies. Each item on his list comes in a pair, from turtle scale armor to wildvines.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking for these supplies?",
+   "aliases": [
+    "who gives this quest",
+    "who is pratt mcgrubben"
+   ],
+   "answer": "Pratt McGrubben is the one asking for the supplies. You can find him in Feathermoon Stronghold."
+  },
+  {
+   "q": "where do i bring the items?",
+   "aliases": [
+    "where is pratt mcgrubben",
+    "where to turn in"
+   ],
+   "answer": "Bring the items to Pratt McGrubben in Feathermoon Stronghold."
+  },
+  {
+   "q": "what does pratt mcgrubben want?",
+   "aliases": [
+    "what items are needed",
+    "wild leather leggings requirements"
+   ],
+   "answer": "He wants two Turtle Scale Helms, two Turtle Scale Bracers, and two Wildvines."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feathermoon stronghold",
+  "pratt mcgrubben",
+  "turtle scale bracers",
+  "turtle scale helm",
+  "wild leather leggings",
+  "wildvine"
+ ],
+ "related": [
+  "subzone:feathermoon-stronghold-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Leather Leggings"
+ ]
+}

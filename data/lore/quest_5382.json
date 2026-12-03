@@ -1,0 +1,70 @@
+{
+ "key": "quest:5382",
+ "type": "quest",
+ "name": "Doctor Theolen Krastinov, the Butcher",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5382
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eva Sarkhoff asks you to enter the Scholomance and destroy Doctor Theolen Krastinov. Once he falls, you are to burn the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff. When that is done, Eva Sarkhoff waits for your return.",
+ "sections": [
+  {
+   "title": "Inside the Scholomance",
+   "body": "Doctor Theolen Krastinov waits somewhere within the Scholomance, and Eva Sarkhoff wants him destroyed. After you bring him down, two sets of remains still need fire: the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff. Return to Eva Sarkhoff once both are burned.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Doctor Theolen Krastinov?",
+   "aliases": [
+    "where is krastinov",
+    "theolen krastinov",
+    "krastinov scholomance"
+   ],
+   "answer": "Doctor Theolen Krastinov is inside the Scholomance. Eva Sarkhoff wants him destroyed."
+  },
+  {
+   "q": "What do I do with the remains?",
+   "aliases": [
+    "remains of eva sarkhoff",
+    "remains of lucien sarkhoff",
+    "burn remains"
+   ],
+   "answer": "After you destroy Doctor Theolen Krastinov, you burn the Remains of Eva Sarkhoff and the Remains of Lucien Sarkhoff."
+  },
+  {
+   "q": "Who do I return to?",
+   "aliases": [
+    "who gives this",
+    "eva sarkhoff",
+    "who wants krastinov dead"
+   ],
+   "answer": "You return to Eva Sarkhoff once Doctor Theolen Krastinov is destroyed and both sets of remains are burned."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "doctor theolen krastinov",
+  "eva sarkhoff",
+  "krastinov",
+  "lucien sarkhoff",
+  "remains",
+  "scholomance",
+  "the butcher",
+  "theolen krastinov"
+ ],
+ "related": [
+  "npc:eva-sarkhoff",
+  "subzone:scholomance-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Doctor Theolen Krastinov, the Butcher"
+ ]
+}

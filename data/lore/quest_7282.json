@@ -1,0 +1,61 @@
+{
+ "key": "quest:7282",
+ "type": "quest",
+ "name": "Brotherly Love",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7282
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Karl Philips sends you into Frostwolf territory to slay Commander Louis Philips. Once the deed is done, you are to return to Karl Philips.",
+ "sections": [
+  {
+   "title": "Into Frostwolf Territory",
+   "body": "Commander Karl Philips has a grim charge for you. You are to travel into Frostwolf territory and bring down Commander Louis Philips. When he falls, report back to Karl Philips.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to do this?",
+   "aliases": [
+    "who gives this quest",
+    "who is karl philips"
+   ],
+   "answer": "Commander Karl Philips sends you on this hunt and expects you to return to him afterward."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is louis philips",
+    "where do i find him"
+   ],
+   "answer": "You must travel into Frostwolf territory to find Commander Louis Philips."
+  },
+  {
+   "q": "Who am I supposed to slay?",
+   "aliases": [
+    "who is the target",
+    "who is louis philips"
+   ],
+   "answer": "Your target in Frostwolf territory is Commander Louis Philips."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brotherly love",
+  "commander",
+  "frostwolf territory",
+  "karl philips",
+  "louis philips"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Brotherly Love"
+ ]
+}

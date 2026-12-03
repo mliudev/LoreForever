@@ -1,0 +1,66 @@
+{
+ "key": "quest:94287",
+ "type": "quest",
+ "name": "Craftsman's Writ: Fire Goggles",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94287
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks you to deliver one pair of Fire Goggles to a waiting customer. The note lists where to bring the goods and what payment awaits, and you must carry the writ with you to close the deal.",
+ "sections": [
+  {
+   "title": "The Faded Order",
+   "body": "Someone has penned a request in faded ink for a single pair of Fire Goggles. The writ names the delivery point and the payment, and a line at the bottom marks it as transferable. You need to gather the goggles, bring them to the marked place, and keep the writ on hand to finish the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "fire goggles writ items",
+    "what to deliver"
+   ],
+   "answer": "The writ asks for one pair of Fire Goggles. You need to bring them to the delivery point marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is this writ transferable",
+    "trade craftsman's writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, a line at the bottom of the note marks the writ as transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "need writ in bag",
+    "keep the note",
+    "how to complete transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the Fire Goggles to complete the exchange."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "fire goggles",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Fire Goggles"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "key": "quest:6569",
+ "type": "quest",
+ "name": "Oculus Illusions",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6569
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Myranda the Hag can weave an illusion to disguise you as one of the Black Flight. Crafting the illusion itself is simple, yet the divination requires rare reagents. Because Rexxar and the Warchief have entrusted this work to you, she expects you to gather twenty Black Dragonspawn Eyes from the upper citadel of Blackrock Spire.",
+ "sections": [
+  {
+   "title": "Eyes of the Black Flight",
+   "body": "Rexxar and the Warchief have placed their trust in you, so Myranda the Hag agrees to prepare the disguise. You must travel to the upper citadel of Blackrock Spire and slay the black dragonspawn there. Fill a pack with twenty Black Dragonspawn Eyes and bring them back to Myranda so she can complete the divination.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is myranda the hag?",
+   "aliases": [
+    "myranda",
+    "who is myranda",
+    "myranda the hag"
+   ],
+   "answer": "Myranda the Hag is the caster who can weave an illusion to disguise you as one of the Black Flight. She agrees to help because Rexxar and the Warchief have entrusted this work to you."
+  },
+  {
+   "q": "where do i find black dragonspawn eyes?",
+   "aliases": [
+    "dragonspawn eyes",
+    "black dragonspawn",
+    "where are the eyes"
+   ],
+   "answer": "You can gather Black Dragonspawn Eyes by slaying black dragonspawn in the upper citadel of Blackrock Spire."
+  },
+  {
+   "q": "how many eyes does myranda need?",
+   "aliases": [
+    "how many eyes",
+    "eyes needed",
+    "twenty eyes"
+   ],
+   "answer": "Myranda needs twenty Black Dragonspawn Eyes, enough to fill one of your packs, before she can perform the divination."
+  },
+  {
+   "q": "why do i need this illusion?",
+   "aliases": [
+    "why become black flight",
+    "what is the illusion for",
+    "oculus illusions"
+   ],
+   "answer": "The illusion disguises you as a member of the Black Flight, a step Rexxar and the Warchief have entrusted to you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black dragonspawn",
+  "black dragonspawn eyes",
+  "black flight",
+  "blackrock spire",
+  "divination",
+  "illusion",
+  "myranda",
+  "myranda the hag",
+  "oculus illusions",
+  "rexxar",
+  "warchief"
+ ],
+ "related": [
+  "quest:2992"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Oculus Illusions"
+ ]
+}

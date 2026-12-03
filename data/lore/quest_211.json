@@ -1,0 +1,64 @@
+{
+ "key": "quest:211",
+ "type": "quest",
+ "name": "Alas, Andorhal",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   211
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Ashlam Valorfist wants Araj's Phylactery Shard brought to him at Chillwind Camp. He waits in the Western Plaguelands for the shard to be delivered.",
+ "sections": [
+  {
+   "title": "A Shard for the Commander",
+   "body": "At Chillwind Camp in the Western Plaguelands, Commander Ashlam Valorfist seeks Araj's Phylactery Shard. You are asked to bring the shard to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Araj's Phylactery Shard?",
+   "aliases": [
+    "who is this quest for",
+    "who asks for the shard"
+   ],
+   "answer": "Commander Ashlam Valorfist asks for Araj's Phylactery Shard."
+  },
+  {
+   "q": "Where is Commander Ashlam Valorfist?",
+   "aliases": [
+    "where to bring the shard",
+    "ashlam valorfist location"
+   ],
+   "answer": "Commander Ashlam Valorfist is at Chillwind Camp in the Western Plaguelands."
+  },
+  {
+   "q": "What do I need to bring?",
+   "aliases": [
+    "what is the quest item",
+    "what does ashlam want"
+   ],
+   "answer": "You need to bring Araj's Phylactery Shard to Chillwind Camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alas andorhal",
+  "araj's phylactery shard",
+  "chillwind camp",
+  "commander ashlam valorfist",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Alas, Andorhal"
+ ]
+}

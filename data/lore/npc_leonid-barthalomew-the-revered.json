@@ -1,0 +1,151 @@
+{
+ "key": "npc:leonid-barthalomew-the-revered",
+ "type": "npc",
+ "name": "Leonid Barthalomew the Revered",
+ "era": "classic",
+ "zone": "easternplaguelands",
+ "meta": {
+  "wiki": "Leonid Barthalomew",
+  "refs": 4
+ },
+ "summary": "At Light's Hope Chapel, Leonid Barthalomew the Revered stands among the Argent Dawn against the Scourge. Raised into undeath after Lordaeron fell, the veteran warrior views his condition as an illness to treat and a weapon to turn back on the dead.",
+ "sections": [
+  {
+   "title": "A Malady Turned Against the Scourge",
+   "body": "Few in the Eastern Plaguelands earn the quiet respect shown to Leonid Barthalomew the Revered. Though undead, he walks freely inside Light's Hope Chapel and serves the Argent Dawn without seeking acclaim. He regards his affliction as a malady in need of treatment, yet turns that same curse against Kel'Thuzad's minions. From the chapel, he sends travelers into burning Stratholme to reclaim surplus holy water for the order.\n\nHis hatred for the Scourge is rooted in what he witnessed under its thrall. He watched Ras Frostwhisper pledge his soul to the Lich King and cut his own throat inside a pentagram to rise as a lich. That memory still shakes the old soldier, and he shares what he knows of Menethil's Gift with those sworn to end Frostwhisper.",
+   "spoiler": 0
+  },
+  {
+   "title": "Beneath the Shadow of Naxxramas",
+   "body": "Years earlier, the Argent Dawn sent Leonid to Tirisfal Glades to watch the Scarlet Crusade. When Scarlets attacked Brill, he defended the town beside Garek Bandarion and Dark Ranger Anya, then joined them to aid Sylvanas Windrunner against Scarlet forces. When Naxxramas later assaulted the Undercity, he fought alongside Danitha Morr, Garek and Glix Xizzix. He also boarded the necropolis with Garek and Anya, where Garek sacrificed himself to shatter its central crystal.\n\nDespite that shared fight, Leonid keeps outside the Undercity's gates today. Citing a colorful history with Lady Sylvanas Windrunner, he trusts a neutral courier to carry his letter to Glix Xizzix in the Trade Quarter instead.",
+   "spoiler": 0
+  },
+  {
+   "title": "Legacy at Bandarion Keep",
+   "body": "In western Tirisfal Glades, Leonid still visits the fortress the Argent Dawn once held against Scourge raids. After the order moved east, Danitha Morr and her Forsaken paladins claimed its walls and named it Bandarion Keep. Leonid believes Garek Bandarion may have been the first Forsaken to wield the Holy Light again as a paladin. After honoring his fallen comrade's legacy, the veteran returns to Light's Hope Chapel.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Leonid Barthalomew the Revered?",
+   "aliases": [
+    "who is leonid barthalomew",
+    "who is leonid bartholomew",
+    "leonid barthalomew lore",
+    "leonid bartholomew lore",
+    "leonid the revered"
+   ],
+   "answer": "Leonid Barthalomew the Revered is an undead warrior and respected member of the Argent Dawn. Raised into undeath after Lordaeron fell, he rejected the Scourge and now fights Kel'Thuzad's forces from Light's Hope Chapel while keeping ties to old comrades in Tirisfal Glades."
+  },
+  {
+   "q": "Where can Leonid Barthalomew be found?",
+   "aliases": [
+    "where is leonid barthalomew",
+    "where is leonid bartholomew",
+    "leonid location",
+    "leonid bandarion keep"
+   ],
+   "answer": "Leonid is stationed at Light's Hope Chapel in the Eastern Plaguelands. He also visits Bandarion Keep in western Tirisfal Glades to meet with Danitha Morr and honor their fallen comrade, Garek Bandarion."
+  },
+  {
+   "q": "What did Leonid Barthalomew do during the defense of the Undercity?",
+   "aliases": [
+    "leonid barthalomew forsaken kingdom",
+    "leonid bartholomew wc3",
+    "leonid naxxramas",
+    "leonid garek bandarion"
+   ],
+   "answer": "After defending Brill beside Garek Bandarion and Dark Ranger Anya against the Scarlet Crusade, Leonid fought alongside Danitha Morr, Garek and Glix Xizzix when Naxxramas assaulted the Undercity. He also boarded the necropolis with Garek and Anya, where Garek gave his life to destroy its central crystal."
+  },
+  {
+   "q": "Why does Leonid Barthalomew avoid the Undercity?",
+   "aliases": [
+    "leonid sylvanas",
+    "why wont leonid go to undercity",
+    "leonid dark lady",
+    "leonid letter glix"
+   ],
+   "answer": "Leonid cites a somewhat colorful history with Lady Sylvanas Windrunner that keeps him from entering the city himself. Rather than cross the Undercity's gates, he relies on a neutral traveler to deliver letters to his old friend Glix Xizzix in the Trade Quarter."
+  },
+  {
+   "q": "What does Leonid Barthalomew know about Ras Frostwhisper?",
+   "aliases": [
+    "leonid ras frostwhisper",
+    "ras frostwhisper lich",
+    "menethils gift leonid"
+   ],
+   "answer": "While bound to the Scourge, Leonid witnessed Ras Frostwhisper pledge his soul to the Lich King and slit his own throat inside a pentagram to be raised as a lich. He knows of Menethil's Gift, the Lich King's unholy ground in Stratholme tied to Frostwhisper."
+  },
+  {
+   "q": "Why is an undead fighting for the Argent Dawn?",
+   "aliases": [
+    "leonid undeath",
+    "leonid argent dawn"
+   ],
+   "answer": "Leonid sees his undeath as an illness that needs treatment, yet also as a blessing he can turn back against the Scourge. Unlike the Scarlet Crusade, the Argent Dawn welcomes any soul willing to stand against the dead."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Undead",
+   "text": "As an undead traveler, you see in Leonid a rare path beyond the Dark Lady's banner. He treats undeath as an illness needing treatment while standing beside old comrades at Bandarion Keep and fighting the Scourge from Light's Hope Chapel."
+  },
+  {
+   "target": "class:Warrior",
+   "text": "As a warrior, you recognize a veteran frontline soldier in Leonid. He fights the Scourge with steel and grit while encouraging Forsaken paladins like Danitha Morr to carry Garek Bandarion's legacy forward."
+  },
+  {
+   "target": "faction:Alliance",
+   "text": "Though Leonid bears the curse of undeath, his loyalty lies with the Argent Dawn and the defense of the living rather than with Sylvanas Windrunner."
+  },
+  {
+   "target": "faction:Horde",
+   "text": "Leonid fought beside Forsaken champions when Naxxramas struck the Undercity, yet he keeps his distance from Sylvanas and welcomes anyone willing to strike the Scourge."
+  }
+ ],
+ "keywords": [
+  "argent dawn",
+  "bandarion keep",
+  "brill",
+  "danitha morr",
+  "dark ranger anya",
+  "eastern plaguelands",
+  "garek bandarion",
+  "glix xizzix",
+  "leonid barthalomew",
+  "leonid barthalomew the revered",
+  "leonid bartholomew",
+  "light's hope chapel",
+  "naxxramas",
+  "ras frostwhisper",
+  "stratholme",
+  "sylvanas windrunner"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel",
+  "subzone:bandarion-keep",
+  "subzone:brill",
+  "zone:easternplaguelands",
+  "zone:tirisfal",
+  "topic:argent-dawn",
+  "topic:forsaken",
+  "topic:scourge",
+  "subzone:stratholme-classic",
+  "npc:lord-maxwell-tyrosus",
+  "npc:sylvanas-windrunner",
+  "quest:5243",
+  "quest:96896",
+  "quest:96899",
+  "quest:98545"
+ ],
+ "attribution": [
+  "Leonid Barthalomew",
+  "In-game quest text: Houses of the Holy",
+  "In-game quest text: Menethil's Gift",
+  "In-game quest text: A Righteous Cause",
+  "In-game quest text: Bandarion Keep",
+  "In-game quest text: Leonid's Letter"
+ ],
+ "style": 2
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:90865",
+ "type": "quest",
+ "name": "Eyes of the Watchers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   90865
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eluneth wants the Scourge driven from the old battleground ruins to the north. Mindless undead still linger there, and watchful eyes guard the approaches against anyone who enters. By taking eight eyes from those watchers, you can blind their vigil and help clear the remaining Scourge.",
+ "sections": [
+  {
+   "title": "Watchers in the Ruins",
+   "body": "North of Eluneth's post, the remnants of the Scourge still hold the ruins of past battles. The mindless undead are dangerous on their own, yet the watchers make matters worse by keeping a close eye on anyone who approaches. Eluneth asks you to strike at those watchers and bring back eight of their eyes, stripping them of what they prize most so the Scourge threat can be cleared.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Eluneth?",
+   "aliases": [
+    "who is eluneth",
+    "eluneth quest giver",
+    "who asks for watcher eyes"
+   ],
+   "answer": "Eluneth is the one asking you to clear the remaining Scourge from the ruins to the north. Eluneth wants eight Watcher's Eyes brought back."
+  },
+  {
+   "q": "What is in the ruins to the north?",
+   "aliases": [
+    "what is north of here",
+    "ruins of battles past",
+    "scourge in ruins"
+   ],
+   "answer": "The ruins of past battles lie just to the north, and a dwindling Scourge presence still holds them. Mindless undead and vigilant watchers guard the area."
+  },
+  {
+   "q": "Why does Eluneth want Watcher's Eyes?",
+   "aliases": [
+    "why collect watcher eyes",
+    "watchers eyes purpose",
+    "why blind the watchers"
+   ],
+   "answer": "The watchers keep a close eye on anyone entering the ruins, which makes clearing the Scourge much harder. Taking eight of their eyes removes what they value most and helps end the threat."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eluneth",
+  "eyes of the watchers",
+  "ruins",
+  "scourge",
+  "undead",
+  "watcher's eyes",
+  "watchers"
+ ],
+ "related": [
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Eyes of the Watchers"
+ ]
+}

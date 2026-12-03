@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Sergeant Durgen Stormpike needs the banner at an opposing tower or bunker torn down. Tearing down their standard breaks the enemy's hold on key fortifications in the mountains.",
+ "summary": "Sergeant Durgen Stormpike needs the banner at an opposing tower or bunker in Alterac Valley torn down. Pulling down their standard breaks the enemy hold on key fortifications across the frozen valley.",
  "sections": [
   {
    "title": "Striking the Fortifications",
-   "body": "In the Alterac Mountains, Sergeant Durgen Stormpike is directing assaults against fortified positions. He wants you to strike at an enemy tower or bunker and destroy the banner flying over it.",
+   "body": "From his post in the Alterac Mountains, Sergeant Durgen Stormpike directs assaults against fortified positions in Alterac Valley. He wants you to strike an enemy tower or bunker there and destroy the banner flying over it before reporting back.",
    "spoiler": 0
   }
  ],
@@ -36,7 +36,7 @@
     "towers and bunkers target",
     "banner location"
    ],
-   "answer": "You need to tear down the banner flying at an enemy tower or bunker."
+   "answer": "You need to tear down the banner flying at an enemy tower or bunker inside Alterac Valley."
   },
   {
    "q": "Where does Sergeant Durgen Stormpike wait?",
@@ -58,7 +58,8 @@
   "towers and bunkers"
  ],
  "related": [
-  "zone:alterac"
+  "zone:alterac",
+  "zone:alteracvalley"
  ],
  "style": 2,
  "attribution": [

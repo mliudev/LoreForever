@@ -1,0 +1,70 @@
+{
+ "key": "quest:5848",
+ "type": "quest",
+ "name": "Of Love and Family",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5848
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tirion Fordring asks you to recover a painting called Of Love and Family from Stratholme. The canvas lies hidden inside the Scarlet Bastion in the northern Plaguelands. You are to bring it back to Tirion once you find it.",
+ "sections": [
+  {
+   "title": "The Hidden Painting",
+   "body": "The Scarlet Bastion in Stratholme holds the painting Tirion Fordring seeks. Stratholme stands in the northern Plaguelands, and the canvas waits behind another work that shows the twin moons of this world. You are asked to travel there, uncover Of Love and Family, and return it to Tirion.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the painting Of Love and Family?",
+   "aliases": [
+    "where is painting",
+    "of love and family location",
+    "stratholme painting"
+   ],
+   "answer": "The painting is in the Scarlet Bastion inside Stratholme, in the northern Plaguelands. It is hidden behind another painting that depicts the twin moons of our world."
+  },
+  {
+   "q": "Who wants the painting?",
+   "aliases": [
+    "who gives of love and family",
+    "who to return painting to",
+    "tirion fordring painting"
+   ],
+   "answer": "Tirion Fordring asks you to find the painting and bring it back to him."
+  },
+  {
+   "q": "How do I find the painting in the Scarlet Bastion?",
+   "aliases": [
+    "how to find painting",
+    "twin moons painting",
+    "hidden painting stratholme"
+   ],
+   "answer": "Look for a painting depicting the twin moons of our world inside the Scarlet Bastion. Of Love and Family is hidden behind it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "of love and family",
+  "painting",
+  "plaguelands",
+  "scarlet bastion",
+  "stratholme",
+  "tirion fordring",
+  "twin moons"
+ ],
+ "related": [
+  "npc:tirion-fordring",
+  "subzone:stratholme-classic",
+  "quest:5846"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Of Love and Family"
+ ]
+}

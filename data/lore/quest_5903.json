@@ -1,0 +1,70 @@
+{
+ "key": "quest:5903",
+ "type": "quest",
+ "name": "A Plague Upon Thee",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5903
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathaniel Dumah at Chillwind Camp in Western Plaguelands sends you east for a hundred Plagueland Termites. You carry an Empty Termite Jar to use on the Termite Mounds in Eastern Plaguelands. Once the jar is full, you bring the termites back to him at Chillwind Camp.",
+ "sections": [
+  {
+   "title": "Gathering the Termites",
+   "body": "In Eastern Plaguelands, Termite Mounds hold the Plagueland Termites that Nathaniel Dumah wants. You have an Empty Termite Jar to collect them from the mounds. When you have gathered a hundred termites, you return to Nathaniel Dumah at Chillwind Camp in Western Plaguelands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends me for the termites?",
+   "aliases": [
+    "who gives this quest",
+    "who is nathaniel dumah",
+    "who wants termites"
+   ],
+   "answer": "Nathaniel Dumah at Chillwind Camp in Western Plaguelands asks you to gather the Plagueland Termites."
+  },
+  {
+   "q": "Where do I find Plagueland Termites?",
+   "aliases": [
+    "termite mounds location",
+    "where are the termites",
+    "where to use empty termite jar"
+   ],
+   "answer": "You find them in the Termite Mounds in Eastern Plaguelands, using the Empty Termite Jar."
+  },
+  {
+   "q": "How many termites do I need?",
+   "aliases": [
+    "how many plagueland termites",
+    "termites count"
+   ],
+   "answer": "You need a hundred Plagueland Termites before returning to Nathaniel Dumah at Chillwind Camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a plague upon thee",
+  "chillwind camp",
+  "eastern plaguelands",
+  "empty termite jar",
+  "nathaniel dumah",
+  "plagueland termites",
+  "termite mounds",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Plague Upon Thee"
+ ]
+}

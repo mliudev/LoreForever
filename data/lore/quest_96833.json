@@ -1,0 +1,77 @@
+{
+ "key": "quest:96833",
+ "type": "quest",
+ "name": "Venom Maws",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96833
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A wounded traveler on the mountain begs you to warn others about Ghansurok, a vicious fel chimaera. The beast snatched him into the air, and though he escaped, its corrosive venom is too vile to mend. Others on the mountain need to know the danger before it strikes again.",
+ "sections": [
+  {
+   "title": "Warning on the Mountain",
+   "body": "Ghansurok, a fel chimaera, has been hunting the mountain slopes. One lone traveler tried to brave the wilds and was snatched straight into the sky. He drove his dagger into the beast's eye and fell past the treetops, surviving the drop only to face something worse. The chimaera's venom is too vile for ordinary healing, and he asks you to carry his warning to the others on the mountain.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ghansurok?",
+   "aliases": [
+    "ghansurok",
+    "what is ghansurok",
+    "fel chimaera"
+   ],
+   "answer": "Ghansurok is an aggressive fel chimaera hunting on the mountain. It is bold enough to snatch a full-grown human into the air and carries a terribly corrosive venom."
+  },
+  {
+   "q": "What happened to the wounded man?",
+   "aliases": [
+    "who is the wounded guy",
+    "how did he get hurt",
+    "why is he dying"
+   ],
+   "answer": "He tried to travel the mountain alone and was carried into the air by Ghansurok. He stabbed the chimaera in the eye with his dagger and fell past the treetops, but its vile venom is what threatens his life."
+  },
+  {
+   "q": "Why is the chimaera's venom so bad?",
+   "aliases": [
+    "why is venom vile",
+    "corrosive venom",
+    "fel venom"
+   ],
+   "answer": "The chimaera has likely been feeding on the fel-tainted beasts of the mountain. That diet would explain why its bite carries such corrosive venom."
+  },
+  {
+   "q": "Why do I need to warn others?",
+   "aliases": [
+    "why pass on a warning",
+    "what is the warning for"
+   ],
+   "answer": "The chimaera on the mountain have grown more vicious with every season. Others on the slopes need to know that Ghansurok is bold enough to carry off a grown human."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chimaera",
+  "fel chimaera",
+  "fel-tainted",
+  "ghansurok",
+  "mountain",
+  "venom",
+  "venom maws",
+  "warning"
+ ],
+ "related": [
+  "topic:human"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Venom Maws"
+ ]
+}

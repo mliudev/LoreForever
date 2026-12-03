@@ -1,0 +1,63 @@
+{
+ "key": "quest:6501",
+ "type": "quest",
+ "name": "The Dragon's Eye",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6501
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Fragment of the Dragon's Eye has lost its power. You carry it into the wider world, searching for someone who can make it whole again. No clue points the way, save the certainty that such a being is out there.",
+ "sections": [
+  {
+   "title": "Search Without a Trail",
+   "body": "Your search spans the whole world, with no map or rumor to guide your steps. Somewhere out there lives a being with the skill to mend the Fragment of the Dragon's Eye. Until you find them, the shard remains dim in your pack.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I looking for in this quest?",
+   "aliases": [
+    "what to do for dragon's eye",
+    "dragon's eye objective",
+    "where to go"
+   ],
+   "answer": "You are looking for a being somewhere in the world who can restore power to the Fragment of the Dragon's Eye."
+  },
+  {
+   "q": "Where do I find the being who can restore the Fragment?",
+   "aliases": [
+    "who restores the dragon's eye",
+    "dragon's eye location",
+    "any clues"
+   ],
+   "answer": "There are no clues to their whereabouts. All you know is that such a being exists somewhere in the world."
+  },
+  {
+   "q": "What is wrong with the Fragment of the Dragon's Eye?",
+   "aliases": [
+    "why restore dragon's eye",
+    "fragment of the dragon's eye broken"
+   ],
+   "answer": "Its power is gone, and it needs someone capable of restoring it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dragon's eye",
+  "fragment of the dragon's eye",
+  "restore power",
+  "search the world",
+  "the dragon's eye"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Dragon's Eye"
+ ]
+}

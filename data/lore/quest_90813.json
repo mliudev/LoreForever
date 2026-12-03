@@ -1,0 +1,76 @@
+{
+ "key": "quest:90813",
+ "type": "quest",
+ "name": "Pay Dirt!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   90813
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are carrying a Humongous Crystal that is even heavier than it looks. It seems like a real prize, yet you do not know what it truly is. You need someone skilled in geology to appraise it.",
+ "sections": [
+  {
+   "title": "A heavy mystery",
+   "body": "The Humongous Crystal weighs heavily in your pack, and its true nature remains a mystery. Though it looks like a valuable find, you cannot tell what kind of stone it is on your own. Finding someone who knows geology will tell you what you have really uncovered.",
+   "spoiler": 0
+  },
+  {
+   "title": "The appraiser's verdict",
+   "body": "The Humongous Crystal turns out to be a chunk of raw Azsharite. It is a rare and valuable find, purer than the stone giants usually leave behind. Only the mightiest prospectors could ever hope to mine such a piece off a giant, and the appraiser is eager to trade a pretty penny for it.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I supposed to do with the Humongous Crystal?",
+   "aliases": [
+    "humongous crystal what to do",
+    "who appraises the crystal",
+    "pay dirt quest"
+   ],
+   "answer": "You need to find someone with knowledge in geology to appraise it. Right now, its true nature is unknown to you."
+  },
+  {
+   "q": "Why does the crystal need an appraiser?",
+   "aliases": [
+    "why appraise crystal",
+    "what is the crystal"
+   ],
+   "answer": "The Humongous Crystal looks like a prize, yet you cannot tell what it truly is on your own. A geology expert can identify what you have found."
+  },
+  {
+   "q": "How heavy is the Humongous Crystal?",
+   "aliases": [
+    "crystal weight",
+    "is the crystal heavy"
+   ],
+   "answer": "The Humongous Crystal is even heavier than it looks."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Mining",
+   "text": "As a miner, you know rare stone when you see it, and this heavy crystal calls for an expert in geology."
+  }
+ ],
+ "keywords": [
+  "azsharite",
+  "crystal",
+  "geology",
+  "giant",
+  "humongous crystal",
+  "mining",
+  "prospector"
+ ],
+ "related": [
+  "quest:3602"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Pay Dirt!"
+ ]
+}

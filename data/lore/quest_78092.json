@@ -1,0 +1,76 @@
+{
+ "key": "quest:78092",
+ "type": "quest",
+ "name": "It Must Be Destroyed",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   78092
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An experienced warlock asks you to destroy the Orb of Althalaxx. The orb reaches out with a will of its own, too strong for even a seasoned caster to hold for long. To shatter it, you must carry it to Ashenvale, where the pit lord Mannoroth fell.",
+ "sections": [
+  {
+   "title": "The Orb of Althalaxx",
+   "body": "The Orb of Althalaxx is nearly impossible to break. Its creeping sentience presses hard on the mind, and even a seasoned warlock cannot withstand it for long. Yet rumor tells of a demon lord's weapon in Ashenvale, at Demon Fall Canyon where Mannoroth was slain. You are asked to gather twelve motes of Mannoroth's essence from the demons there. With that fallen power, you can bring the orb down upon the Spear of Mannoroth and end its hold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the orb need to be destroyed?",
+   "aliases": [
+    "why destroy orb",
+    "what is wrong with the orb"
+   ],
+   "answer": "The Orb of Althalaxx reaches out with a creeping sentience that overwhelms the mind. Even an experienced warlock cannot withstand its pull for long."
+  },
+  {
+   "q": "How can the Orb of Althalaxx be broken?",
+   "aliases": [
+    "how to destroy the orb",
+    "what breaks the orb"
+   ],
+   "answer": "The orb is nearly impervious to harm, so it takes the weapon of a powerful demon lord to shatter it. You must gather twelve motes of Mannoroth's essence from demons in Ashenvale and strike the orb against the Spear of Mannoroth."
+  },
+  {
+   "q": "Where is the Spear of Mannoroth?",
+   "aliases": [
+    "spear of mannoroth location",
+    "where is demon fall canyon"
+   ],
+   "answer": "The Spear of Mannoroth stands in Demon Fall Canyon in Ashenvale, at the site where the pit lord Mannoroth was destroyed."
+  },
+  {
+   "q": "What happens when you approach the spear?",
+   "aliases": [
+    "demon fall canyon energy",
+    "spear of mannoroth effect"
+   ],
+   "answer": "Infernal energies surround Demon Fall Canyon, making your hair stand on end as you draw near."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ashenvale",
+  "demon fall canyon",
+  "demons",
+  "mannoroth",
+  "motes of mannoroth",
+  "orb of althalaxx",
+  "spear of mannoroth",
+  "warlock"
+ ],
+ "related": [
+  "subzone:demon-fall-canyon",
+  "zone:ashenvale",
+  "topic:warlock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: It Must Be Destroyed"
+ ]
+}

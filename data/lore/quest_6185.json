@@ -1,0 +1,71 @@
+{
+ "key": "quest:6185",
+ "type": "quest",
+ "name": "The Eastern Plagues",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6185
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Flint Shadowmore at Chillwind Camp needs word on missing SI:7 agents. He asks you to search the Eastern Plaguelands for clues about the Blightcaller and those lost operatives. Any SI:7 Insignias you recover are to be brought back to him.",
+ "sections": [
+  {
+   "title": "Search for the Missing Agents",
+   "body": "SI:7 agents have gone missing, and the trail points toward the Blightcaller. You are heading into the Eastern Plaguelands to look for any sign of what happened to them. If you come across SI:7 Insignias along the way, bring them back to Flint Shadowmore at Chillwind Camp.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help here?",
+   "aliases": [
+    "who gave this quest",
+    "who is flint shadowmore",
+    "who wants the insignias"
+   ],
+   "answer": "Flint Shadowmore at Chillwind Camp is asking you to look into the missing SI:7 agents and the Blightcaller."
+  },
+  {
+   "q": "Where am I supposed to search?",
+   "aliases": [
+    "where to look",
+    "where are the clues",
+    "where is this quest"
+   ],
+   "answer": "You are searching the Eastern Plaguelands for clues about the Blightcaller and the missing SI:7 agents."
+  },
+  {
+   "q": "What should I bring back to Chillwind Camp?",
+   "aliases": [
+    "what to return",
+    "what are si:7 insignias for",
+    "where do insignias go"
+   ],
+   "answer": "Any SI:7 Insignias you find in the Eastern Plaguelands go back to Flint Shadowmore at Chillwind Camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blightcaller",
+  "chillwind camp",
+  "eastern plaguelands",
+  "flint shadowmore",
+  "si:7",
+  "si:7 insignias",
+  "the eastern plagues"
+ ],
+ "related": [
+  "quest:6184",
+  "quest:2300",
+  "zone:easternplaguelands",
+  "subzone:chillwind-camp"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Eastern Plagues"
+ ]
+}

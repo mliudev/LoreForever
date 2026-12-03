@@ -1,0 +1,70 @@
+{
+ "key": "quest:98342",
+ "type": "quest",
+ "name": "The Great Cat Spirit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98342
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "To take the cat's shape, you must prove your cunning, stealth, and ferocity to the Great Cat Spirit. Three relics of its favor lie inside the Stormrage Barrow Den to the east, guarded by enraged spirits. You are asked to recover them and return.",
+ "sections": [
+  {
+   "title": "Trial of the Cat",
+   "body": "The Great Cat Spirit will not grant its form for mere words. Inside the Stormrage Barrow Den to the east, three relics of its favor await: the Relic of the Fang, the Relic of the Claw, and the Relic of the Silent Shadow. Enraged spirits guard the halls and attack on sight. A statue at the entrance offers a brief blessing of stealth to slip past them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these relics?",
+   "aliases": [
+    "who is the quest giver",
+    "great cat spirit",
+    "who gives this"
+   ],
+   "answer": "The Great Cat Spirit asks you to recover the relics. It tests whether you can embody cunning, stealth, and ferocity before granting its form."
+  },
+  {
+   "q": "Where are the relics?",
+   "aliases": [
+    "where to find relics",
+    "stormrage barrow den",
+    "relic locations"
+   ],
+   "answer": "The Relic of the Fang, the Relic of the Claw, and the Relic of the Silent Shadow lie inside the Stormrage Barrow Den, just east of the spirit."
+  },
+  {
+   "q": "How do I get past the enraged spirits?",
+   "aliases": [
+    "enraged spirits",
+    "how to stealth",
+    "statue at entrance"
+   ],
+   "answer": "A statue at the entrance to the Stormrage Barrow Den can bless you with temporary stealth, letting you slip past the enraged spirits that attack on sight."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cat form",
+  "enraged spirits",
+  "great cat spirit",
+  "relic of the claw",
+  "relic of the fang",
+  "relic of the silent shadow",
+  "stealth",
+  "stormrage barrow den"
+ ],
+ "related": [
+  "quest:1083",
+  "quest:98393"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Great Cat Spirit"
+ ]
+}

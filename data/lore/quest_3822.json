@@ -1,0 +1,67 @@
+{
+ "key": "quest:3822",
+ "type": "quest",
+ "name": "Krom'Grul",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3822
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thal'trak in Kargath needs Sha'ni's Nose-Ring recovered from Krom'Grul. You are asked to search the caves and mines of Dreadmaul Rock and bring the ring back to him.",
+ "sections": [
+  {
+   "title": "Searching Dreadmaul Rock",
+   "body": "The caves and mines of Dreadmaul Rock are where Krom'Grul is to be found. You head there to recover Sha'ni's Nose-Ring and carry it back to Thal'trak in Kargath.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Krom'Grul?",
+   "aliases": [
+    "krom'grul location",
+    "where is krom'grul",
+    "search dreadmaul rock"
+   ],
+   "answer": "You search the caves and mines in Dreadmaul Rock to find Krom'Grul."
+  },
+  {
+   "q": "Who wants Sha'ni's Nose-Ring?",
+   "aliases": [
+    "who gives this quest",
+    "who is thal'trak",
+    "return nose-ring"
+   ],
+   "answer": "Thal'trak in Kargath asks you to recover Sha'ni's Nose-Ring and bring it back to him."
+  },
+  {
+   "q": "What do I need to recover from Krom'Grul?",
+   "aliases": [
+    "what is sha'ni's nose-ring",
+    "krom'grul item",
+    "what am i looking for"
+   ],
+   "answer": "You are looking for Sha'ni's Nose-Ring, which must be taken from Krom'Grul and returned to Kargath."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dreadmaul rock",
+  "kargath",
+  "krom'grul",
+  "sha'ni's nose-ring",
+  "thal'trak"
+ ],
+ "related": [
+  "subzone:kargath",
+  "subzone:dreadmaul-rock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Krom'Grul"
+ ]
+}

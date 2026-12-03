@@ -1,0 +1,78 @@
+{
+ "key": "quest:3385",
+ "type": "quest",
+ "name": "The Undermarket",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3385
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nilith needs you to strike at a band of cutthroat traders in the Searing Gorge. Known as the Undermarket, they will sell or move anything for the right price, and they have set up a base in the Cauldron. Their leader, Trade Master Kovic, works closely with the local Dark Iron dwarves. You are asked to slay Kovic and his minion Clunk, and bring back Kovic's satchel to send a message.",
+ "sections": [
+  {
+   "title": "Traders in the Cauldron",
+   "body": "In the Searing Gorge, the Undermarket has established a base inside the Cauldron. These ruthless merchants trade in anything for coin, and Trade Master Kovic leads their operations there with close ties to the Dark Iron dwarves. Nilith wants to hit their leadership hard. You are sent into the Cauldron to slay Kovic and his minion Clunk, then return with Kovic's trader's satchel.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are the Undermarket?",
+   "aliases": [
+    "what is the undermarket",
+    "undermarket traders"
+   ],
+   "answer": "The Undermarket is a group of cutthroat traders who will sell, move, or do anything for the right price. They have set up a base of operations in the Cauldron within the Searing Gorge."
+  },
+  {
+   "q": "Who leads the Undermarket in the Searing Gorge?",
+   "aliases": [
+    "who is trade master kovic",
+    "kovic",
+    "undermarket leader"
+   ],
+   "answer": "Trade Master Kovic heads up the Undermarket's operation in the Searing Gorge. He works alongside his minion Clunk and has close ties with the Dark Iron dwarves of the region."
+  },
+  {
+   "q": "Why does Nilith want Kovic dead?",
+   "aliases": [
+    "why kill kovic",
+    "what does nilith want"
+   ],
+   "answer": "Nilith wants to strike hard against the Undermarket and send a message to their leadership. Slaying Trade Master Kovic and Clunk and taking Kovic's satchel deals a direct blow to their base in the Cauldron."
+  },
+  {
+   "q": "Where is the Undermarket's base?",
+   "aliases": [
+    "where is kovic",
+    "where to find undermarket"
+   ],
+   "answer": "The Undermarket has set up its base of operations in the Cauldron, in the Searing Gorge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cauldron",
+  "clunk",
+  "dark iron dwarves",
+  "kovic",
+  "nilith",
+  "searing gorge",
+  "the undermarket",
+  "trade master kovic",
+  "trader's satchel",
+  "undermarket"
+ ],
+ "related": [
+  "zone:searinggorge",
+  "subzone:cauldron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Undermarket"
+ ]
+}

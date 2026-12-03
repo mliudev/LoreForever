@@ -1,0 +1,70 @@
+{
+ "key": "quest:5245",
+ "type": "quest",
+ "name": "Troubled Spirits of Kel'Theril",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5245
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aurora Skycaller needs four Highborne Relic Fragments brought to her in the Eastern Plaguelands. You have Jaron's Pick to uncover the broken pieces.",
+ "sections": [
+  {
+   "title": "The Search for Fragments",
+   "body": "You carry Jaron's Pick to seek out four Highborne Relic Fragments. Once you gather them, you bring the fragments to Aurora Skycaller in the Eastern Plaguelands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Highborne Relic Fragments?",
+   "aliases": [
+    "who to bring fragments to",
+    "aurora skycaller",
+    "who asked for relics"
+   ],
+   "answer": "Aurora Skycaller is waiting for the fragments in the Eastern Plaguelands."
+  },
+  {
+   "q": "How do you find the fragments?",
+   "aliases": [
+    "jaron's pick",
+    "what is jaron's pick for",
+    "how to get relic fragments"
+   ],
+   "answer": "You use Jaron's Pick to locate the four Highborne Relic Fragments."
+  },
+  {
+   "q": "How many Highborne Relic Fragments are needed?",
+   "aliases": [
+    "how many fragments",
+    "relic count",
+    "number of fragments"
+   ],
+   "answer": "You need to gather four Highborne Relic Fragments."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aurora skycaller",
+  "eastern plaguelands",
+  "highborne",
+  "highborne relic fragments",
+  "jaron's pick",
+  "kel'theril",
+  "troubled spirits of kel'theril"
+ ],
+ "related": [
+  "zone:easternplaguelands",
+  "topic:highborne",
+  "item:highborne-relic-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Troubled Spirits of Kel'Theril"
+ ]
+}

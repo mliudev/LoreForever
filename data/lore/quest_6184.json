@@ -1,0 +1,67 @@
+{
+ "key": "quest:6184",
+ "type": "quest",
+ "name": "Flint Shadowmore",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6184
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your contact Flint Shadowmore is waiting for you at Chillwind Camp in the Western Plaguelands. You're heading out to meet him there.",
+ "sections": [
+  {
+   "title": "Meeting at Chillwind Camp",
+   "body": "Word has reached you to make the journey into the Western Plaguelands. At Chillwind Camp, a contact named Flint Shadowmore expects your arrival.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Flint Shadowmore?",
+   "aliases": [
+    "flint shadowmore location",
+    "where is flint shadowmore",
+    "chillwind camp contact"
+   ],
+   "answer": "Flint Shadowmore is at Chillwind Camp in the Western Plaguelands."
+  },
+  {
+   "q": "Who is Flint Shadowmore?",
+   "aliases": [
+    "who is flint",
+    "flint shadowmore",
+    "who am i meeting"
+   ],
+   "answer": "Flint Shadowmore is your contact waiting for you at Chillwind Camp."
+  },
+  {
+   "q": "What am I supposed to do for this quest?",
+   "aliases": [
+    "flint shadowmore quest",
+    "what to do",
+    "flint shadowmore objectives"
+   ],
+   "answer": "You need to travel to Chillwind Camp in the Western Plaguelands and meet with Flint Shadowmore."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind camp",
+  "contact",
+  "flint shadowmore",
+  "plaguelands",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Flint Shadowmore"
+ ]
+}

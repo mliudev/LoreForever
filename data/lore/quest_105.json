@@ -1,0 +1,67 @@
+{
+ "key": "quest:105",
+ "type": "quest",
+ "name": "Alas, Andorhal",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   105
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Executor Derrington waits at the Bulwark in the Western Plaguelands. You are asked to bring him Araj's Phylactery Shard.",
+ "sections": [
+  {
+   "title": "The Shard for Derrington",
+   "body": "At the Bulwark in the Western Plaguelands, High Executor Derrington needs Araj's Phylactery Shard. You carry the shard back to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is High Executor Derrington?",
+   "aliases": [
+    "derrington location",
+    "where is derrington",
+    "find high executor derrington"
+   ],
+   "answer": "High Executor Derrington is at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "What does High Executor Derrington want?",
+   "aliases": [
+    "what to bring derrington",
+    "alas andorhal item",
+    "derrington shard"
+   ],
+   "answer": "You need to bring Araj's Phylactery Shard to High Executor Derrington at the Bulwark."
+  },
+  {
+   "q": "Where is the Bulwark?",
+   "aliases": [
+    "bulwark location",
+    "where is the bulwark"
+   ],
+   "answer": "The Bulwark is in the Western Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alas andorhal",
+  "araj's phylactery shard",
+  "bulwark",
+  "high executor derrington",
+  "western plaguelands"
+ ],
+ "related": [
+  "npc:high-executor-derrington",
+  "subzone:bulwark",
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Alas, Andorhal"
+ ]
+}

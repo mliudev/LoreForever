@@ -1,0 +1,65 @@
+{
+ "key": "quest:3379",
+ "type": "quest",
+ "name": "Shadoweaver",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3379
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nilith in the Searing Gorge wants the Shadow Silk Poachers dealt with. Five of them wander the region, and she needs you to hunt them down and return to her once they are gone.",
+ "sections": [
+  {
+   "title": "Poachers in the Gorge",
+   "body": "Five Shadow Silk Poachers are roaming the Searing Gorge. Nilith believes all five must be eliminated, and she is waiting in the gorge for word that you have cleared them out.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking for help here?",
+   "aliases": [
+    "who gives this quest",
+    "who is nilith",
+    "quest giver"
+   ],
+   "answer": "Nilith, who is in the Searing Gorge, is the one looking for help against the poachers."
+  },
+  {
+   "q": "how many poachers are there?",
+   "aliases": [
+    "how many shadow silk poachers",
+    "poacher count"
+   ],
+   "answer": "Nilith believes there are five Shadow Silk Poachers wandering the Searing Gorge."
+  },
+  {
+   "q": "where are the poachers?",
+   "aliases": [
+    "where to find shadow silk poachers",
+    "poacher location"
+   ],
+   "answer": "The Shadow Silk Poachers wander the Searing Gorge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "nilith",
+  "poachers",
+  "searing gorge",
+  "shadow silk poachers",
+  "shadoweave",
+  "shadoweaver"
+ ],
+ "related": [
+  "zone:searinggorge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Shadoweaver"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:6402",
+ "type": "quest",
+ "name": "Stormwind Rendezvous",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6402
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marshal Windsor awaits word of your arrival at Stormwind City. You are heading to the city gates to find Squire Rowe. Once you speak with the squire, he will carry word to the marshal.",
+ "sections": [
+  {
+   "title": "At the City Gates",
+   "body": "Squire Rowe stands watch at the gates of Stormwind City. You are traveling there to announce yourself to him. When you speak with Squire Rowe, he will let Marshal Windsor know that you have arrived.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I speak to at Stormwind City?",
+   "aliases": [
+    "who at stormwind gates",
+    "squire rowe",
+    "who to talk to"
+   ],
+   "answer": "You need to speak with Squire Rowe at the gates of Stormwind City. He will let Marshal Windsor know that you have arrived."
+  },
+  {
+   "q": "Where do I go in Stormwind City?",
+   "aliases": [
+    "where in stormwind",
+    "stormwind rendezvous location",
+    "where is squire rowe"
+   ],
+   "answer": "Head to the gates of Stormwind City. Squire Rowe is waiting there to receive you."
+  },
+  {
+   "q": "Why am I meeting Squire Rowe?",
+   "aliases": [
+    "why squire rowe",
+    "what does squire rowe do",
+    "marshal windsor"
+   ],
+   "answer": "Squire Rowe will carry word of your arrival to Marshal Windsor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "city gates",
+  "marshal windsor",
+  "squire rowe",
+  "stormwind city",
+  "stormwind rendezvous"
+ ],
+ "related": [
+  "zone:stormwind",
+  "quest:4241"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Stormwind Rendezvous"
+ ]
+}

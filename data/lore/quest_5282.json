@@ -1,0 +1,68 @@
+{
+ "key": "quest:5282",
+ "type": "quest",
+ "name": "The Restless Souls",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5282
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Egan wants you to free the restless souls trapped in Stratholme. Ghostly and spectral citizens still wander the city, bound to their shells. You carry Egan's Blaster to break fifteen souls loose and set them free.",
+ "sections": [
+  {
+   "title": "Souls of Stratholme",
+   "body": "In Stratholme, the dead do not rest. Spectral citizens drift through the streets, their restless souls held fast inside ghostly shells. Egan has placed his blaster in your hands to end their torment. First you strike the shell to break the soul loose, and then you fire again to grant it freedom. Once fifteen souls are freed, Egan waits for your return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help in Stratholme?",
+   "aliases": [
+    "who is egan",
+    "quest giver stratholme",
+    "who wants the souls freed"
+   ],
+   "answer": "Egan is the one asking you to free the restless souls in Stratholme and return to him when it is done."
+  },
+  {
+   "q": "How does Egan's Blaster work?",
+   "aliases": [
+    "how to use egans blaster",
+    "how to free restless souls",
+    "blaster not working"
+   ],
+   "answer": "You use Egan's Blaster on a ghostly or spectral citizen of Stratholme to break the restless soul from its shell. Once it breaks free, you use the blaster a second time to set the soul free."
+  },
+  {
+   "q": "How many restless souls need to be freed?",
+   "aliases": [
+    "how many souls",
+    "restless souls count",
+    "how many for egan"
+   ],
+   "answer": "Egan asks you to free fifteen restless souls in Stratholme before returning to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "egan",
+  "egan's blaster",
+  "ghostly citizens",
+  "restless souls",
+  "spectral citizens",
+  "stratholme",
+  "the restless souls"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Restless Souls"
+ ]
+}

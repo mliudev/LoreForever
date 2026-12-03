@@ -1,0 +1,67 @@
+{
+ "key": "quest:94295",
+ "type": "quest",
+ "name": "Craftsman's Writ: Wild Leather Helmet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94295
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks you to bring one Wild Leather Helmet to a waiting customer. It names the delivery point and promises payment when you arrive with the writ in hand.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Someone has written out an order for a Wild Leather Helmet in faded ink. The note sets down where to bring the piece and what the buyer will pay for it. You can pass the writ along to another traveler if you choose, though whoever makes the trade must carry it to the marked spot.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is the writ for",
+    "what item do I need",
+    "craftsman writ wild leather helmet"
+   ],
+   "answer": "The writ asks for one Wild Leather Helmet, to be delivered to the location marked on your map."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can I trade this writ",
+    "pass writ to another"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "What do I need to complete the delivery?",
+   "aliases": [
+    "how to complete writ",
+    "do I need the writ",
+    "delivery requirements"
+   ],
+   "answer": "You must have both the Wild Leather Helmet and the writ itself in your possession when you reach the marked location."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "transferable",
+  "wild leather helmet",
+  "writ"
+ ],
+ "related": [
+  "quest:2857"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Wild Leather Helmet"
+ ]
+}

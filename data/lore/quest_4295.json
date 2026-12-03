@@ -1,0 +1,64 @@
+{
+ "key": "quest:4295",
+ "type": "quest",
+ "name": "Rocknot's Ale",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4295
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rocknot is sobering up, and he is desperate for Dark Iron ale. Without a drink, his vision blurs. He warns that you are starting to look like someone he slew last week.",
+ "sections": [
+  {
+   "title": "A Dangerous Thirst",
+   "body": "The longer Rocknot goes without Dark Iron ale, the worse his temper and eyesight grow. He claims he would kill for a mug right now. Bringing him the ale keeps his focus off you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Rocknot want?",
+   "aliases": [
+    "what is rocknot asking for",
+    "rocknot ale quest",
+    "what does rocknot need"
+   ],
+   "answer": "Rocknot wants Dark Iron ale. He is sobering up and claims he would kill for a drink."
+  },
+  {
+   "q": "Why is Rocknot so desperate for ale?",
+   "aliases": [
+    "why does rocknot need ale",
+    "why is rocknot angry",
+    "rocknot sober"
+   ],
+   "answer": "Sobriety is blurring his vision. As he sobers up, he says you are starting to look like someone he slew last week."
+  },
+  {
+   "q": "What kind of ale does Rocknot drink?",
+   "aliases": [
+    "what ale does rocknot want",
+    "rocknot drink",
+    "dark iron ale"
+   ],
+   "answer": "Rocknot is asking specifically for Dark Iron ale."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ale",
+  "dark iron ale",
+  "rocknot",
+  "rocknot's ale",
+  "sober"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rocknot's Ale"
+ ]
+}

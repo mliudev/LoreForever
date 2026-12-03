@@ -1,0 +1,65 @@
+{
+ "key": "quest:5251",
+ "type": "quest",
+ "name": "The Archivist",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5251
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Archivist Galford holds the Scarlet Archive inside Stratholme. You are sent to the city to slay him and put the archive to the torch.",
+ "sections": [
+  {
+   "title": "The Scarlet Archive",
+   "body": "Inside Stratholme, the Scarlet Crusade keeps its records under Archivist Galford. Your path leads into the city to find him, end his life, and burn the Scarlet Archive to ashes.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Archivist Galford?",
+   "aliases": [
+    "galford",
+    "who is galford"
+   ],
+   "answer": "Archivist Galford is a member of the Scarlet Crusade in Stratholme."
+  },
+  {
+   "q": "Where is Archivist Galford?",
+   "aliases": [
+    "where to find galford",
+    "stratholme archivist"
+   ],
+   "answer": "You can find Archivist Galford inside Stratholme."
+  },
+  {
+   "q": "What happens to the Scarlet Archive?",
+   "aliases": [
+    "scarlet archive",
+    "burn archive"
+   ],
+   "answer": "You are to burn down the Scarlet Archive after destroying Archivist Galford."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "archivist galford",
+  "scarlet archive",
+  "scarlet crusade",
+  "stratholme",
+  "the archivist"
+ ],
+ "related": [
+  "subzone:stratholme-classic",
+  "topic:scarlet-crusade",
+  "quest:381"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Archivist"
+ ]
+}

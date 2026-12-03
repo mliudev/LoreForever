@@ -1,0 +1,69 @@
+{
+ "key": "quest:93034",
+ "type": "quest",
+ "name": "Valley of Bones",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93034
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Gelkis centaur fear what their Magram rivals have uncovered in the Valley of Bones. A scout has returned to Gelkis Village with word of something evil in that cursed eastern land. You are asked to earn the Gelkis's trust and meet the scout Nerlokh at the southern entrance.",
+ "sections": [
+  {
+   "title": "Whispers from the East",
+   "body": "Word has reached Gelkis Village of trouble far to the east. Few centaur ever dare to enter the Valley of Bones, and fewer still come back. Yet the Magram have found something dark there, and the Gelkis need to know what it is. Before you can help, you must prove your worth to the Gelkis and seek out Nerlokh near the valley's southern edge.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are the Gelkis worried about the Valley of Bones?",
+   "aliases": [
+    "why valley of bones",
+    "gelkis magram valley of bones",
+    "what is happening in valley of bones"
+   ],
+   "answer": "A Gelkis scout reported that the Magram have found something evil in the Valley of Bones. Few centaur dare to enter that cursed land, and fewer ever return."
+  },
+  {
+   "q": "Who is Nerlokh?",
+   "aliases": [
+    "who is nerlokh",
+    "where is nerlokh",
+    "nerlokh location"
+   ],
+   "answer": "Nerlokh is a Gelkis scout waiting near the southern entrance to the Valley of Bones, far east of Gelkis Village."
+  },
+  {
+   "q": "Why do I need to prove myself to the Gelkis?",
+   "aliases": [
+    "gelkis reputation",
+    "why prove myself to gelkis",
+    "how to help gelkis"
+   ],
+   "answer": "The Gelkis need to know they can trust you before you seek out their scout Nerlokh at the Valley of Bones."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "centaur",
+  "gelkis",
+  "gelkis village",
+  "magram",
+  "nerlokh",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:valley-of-bones",
+  "subzone:gelkis-village",
+  "topic:centaur"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Valley of Bones"
+ ]
+}

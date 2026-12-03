@@ -88,6 +88,7 @@ local L = ns.L
 local T = ns.Theme
 
 local VOICES_URL = "loreforeverwow.com/downloads"
+local WILLO_SITE_URL = "loreforeverwow.com"
 local LANGUAGES_URL = "loreforeverwow.com/translate"
 
 -- Session-only tab memory: Audio opens on first entry; reopening Settings in the same play session returns to the
@@ -712,6 +713,21 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
   local status = makeNote(container, "", "GameFontHighlightSmall")
   local moreUrl = urlRow(container, L["Get more voices:"], VOICES_URL)
 
+  local function showWilloPacksTip(items)
+    if not (ns.Companion and ns.Companion.OFFER_WILLO) then return false end
+    if ns.lang and ns.lang.edition then return false end
+    if not (ns.Voice and ns.Voice.chain and ns.Voice.chain[1]) then return true end
+    for _, it in ipairs(items or {}) do
+      if it.lacking and #it.lacking > 0 then return true end
+    end
+    return false
+  end
+  local willoTipLabel = L["Get all voice packs in one click with Willo — type /lore willo or visit:"]
+  local audioWilloPacksUrl = urlRow(container, willoTipLabel, WILLO_SITE_URL)
+  local packsWilloUrl = urlRow(container, willoTipLabel, WILLO_SITE_URL)
+  audioWilloPacksUrl:Hide()
+  packsWilloUrl:Hide()
+
   local offersRow = CreateFrame("Frame", nil, container)
   local offers = CreateFrame("CheckButton", nil, offersRow, "UICheckButtonTemplate")
   offers:SetPoint("TOPLEFT", -4, 0)
@@ -914,6 +930,13 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
     offers:SetChecked(ns.VoiceOffer.Enabled())
     status:SetText(ns.Voice.Status(true))
     moreUrl.fill()
+    local showTip = showWilloPacksTip(items)
+    audioWilloPacksUrl:SetShown(showTip)
+    packsWilloUrl:SetShown(showTip)
+    if showTip then
+      audioWilloPacksUrl.fill()
+      packsWilloUrl.fill()
+    end
     section.items = items
   end
 
@@ -962,6 +985,10 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
     end
     box:SetHeight(math.max(listH, VROW))
     yl = yl + math.max(listH, VROW) + 8
+    if audioWilloPacksUrl:IsShown() then
+      put(audioWilloPacksUrl, 0, yl)
+      yl = yl + audioWilloPacksUrl.Layout(colW) + 8
+    end
 
     local yr = twoCol and 0 or (yl + 6)
     put(fillGenderRow, xR, yr); yr = yr + fillGenderRow.Layout(colW) + 6
@@ -989,10 +1016,12 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
   section.container = container
   section.rows, section.box, section.mode, section.modeList = rows, box, mode, modeList
   section.status, section.url, section.race = status, moreUrl.url, race
+  section.willoPacksTip, section.willoPacksUrl = audioWilloPacksUrl, audioWilloPacksUrl.url
+  section.packsWilloTip, section.packsWilloUrl = packsWilloUrl, packsWilloUrl.url
   section.fillGender, section.gender = fillGender, gender
   section.packHintsCb = packHintsCb
-  section.packsControls = { status = status, moreUrl = moreUrl, offersRow = offersRow,
-    packHintsRow = packHintsRow, hint = hint }
+  section.packsControls = { status = status, moreUrl = moreUrl, willoPacksUrl = packsWilloUrl,
+    offersRow = offersRow, packHintsRow = packHintsRow, hint = hint }
   return section, container
 end
 
@@ -1306,7 +1335,7 @@ end
 local function buildPacksTab(packsTab, voiceSection, packList)
   local pc = packsTab.child
   local d = voiceSection.packsControls
-  for _, f in ipairs({ d.status, d.moreUrl, d.offersRow, d.packHintsRow, d.hint }) do f:SetParent(pc) end
+  for _, f in ipairs({ d.status, d.moreUrl, d.willoPacksUrl, d.offersRow, d.packHintsRow, d.hint }) do f:SetParent(pc) end
   packsTab.layout = function(w)
     w = math.max(260, (type(w) == "number" and w > 0) and w or 580)
     pc:SetWidth(w)
@@ -1321,6 +1350,9 @@ local function buildPacksTab(packsTab, voiceSection, packList)
     local yl = 14
     put(d.status, pad, yl, colW); yl = yl + strHeight(d.status, 14) + 8
     put(d.moreUrl, pad, yl); yl = yl + d.moreUrl.Layout(colW) + 8
+    if d.willoPacksUrl and d.willoPacksUrl:IsShown() then
+      put(d.willoPacksUrl, pad, yl); yl = yl + d.willoPacksUrl.Layout(colW) + 8
+    end
     put(d.hint, pad, yl, colW); yl = yl + strHeight(d.hint, 14)
 
     local yr = twoCol and 14 or (yl + 12)

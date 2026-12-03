@@ -1,0 +1,64 @@
+{
+ "key": "quest:2851",
+ "type": "quest",
+ "name": "Wild Leather Boots",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2851
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pratt McGrubben in Feathermoon Stronghold asks you for Nightscape Pants, Nightscape Boots, and Wildvines. You're to gather two of each and bring them to him there.",
+ "sections": [
+  {
+   "title": "Supplies for Pratt McGrubben",
+   "body": "Out at Feathermoon Stronghold, Pratt McGrubben needs leatherwork and wildvines. He wants two pairs of Nightscape Pants, two pairs of Nightscape Boots, and two Wildvines brought to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for these supplies?",
+   "aliases": [
+    "who gives wild leather boots",
+    "pratt mcgrubben"
+   ],
+   "answer": "Pratt McGrubben in Feathermoon Stronghold is asking for the goods."
+  },
+  {
+   "q": "What does Pratt McGrubben need?",
+   "aliases": [
+    "what to bring pratt",
+    "wild leather boots items"
+   ],
+   "answer": "He asks for two Nightscape Pants, two Nightscape Boots, and two Wildvines."
+  },
+  {
+   "q": "Where is Pratt McGrubben?",
+   "aliases": [
+    "where to find pratt",
+    "feathermoon stronghold"
+   ],
+   "answer": "You can find him in Feathermoon Stronghold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feathermoon stronghold",
+  "nightscape boots",
+  "nightscape pants",
+  "pratt mcgrubben",
+  "wild leather boots",
+  "wildvines"
+ ],
+ "related": [
+  "subzone:feathermoon-stronghold-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Leather Boots"
+ ]
+}

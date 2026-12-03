@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Word has come to find Operative Bijou inside the smoking corridors of Blackrock Spire. No one knows whether she survived the mountain or fell to the dangers lurking within its depths.",
+ "summary": "Lexlort has caught Operative Bijou two-timing the Horde with a shady pet dealer named Kibler. She was last seen entering Blackrock Spire, and he wants you to find her and bring her back alive.",
  "sections": [
   {
    "title": "Into the Spire",
-   "body": "Someone needs to know whether Operative Bijou still draws breath within Blackrock Spire. The mountain halls are treacherous, and she has not reported back from the dark iron depths. You venture into the smoking citadel to track down her trail.",
+   "body": "The goblin scout has been spending Horde coin on private work for Kibler, an exotic pet dealer out of the Burning Steppes. Lexlort wants no excuses and warns you not to let her sweet talk you. You head into the treacherous halls of Blackrock Spire to track her down and haul her back.",
    "spoiler": 0
   },
   {
@@ -32,7 +32,7 @@
     "where is bijou",
     "bijou blackrock spire"
    ],
-   "answer": "Bijou is an operative sent deep into Blackrock Spire who has taken work from a goblin named Kibler."
+   "answer": "Bijou is a slippery goblin operative whom Lexlort caught working on the side for a Burning Steppes pet dealer named Kibler using Horde funds."
   },
   {
    "q": "Why are you searching for Bijou?",
@@ -40,7 +40,7 @@
     "who sent me to blackrock spire",
     "why go to blackrock spire"
    ],
-   "answer": "You head into the volcanic halls of Blackrock Spire to discover Bijou's fate and see if she survived."
+   "answer": "Lexlort sent you into Blackrock Spire to track Bijou down and bring her back alive after learning she was two-timing the Horde."
   },
   {
    "q": "Who is Kibler?",

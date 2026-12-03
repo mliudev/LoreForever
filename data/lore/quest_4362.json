@@ -1,0 +1,65 @@
+{
+ "key": "quest:4362",
+ "type": "quest",
+ "name": "The Fate of the Kingdom",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4362
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Princess Moira Bronzebeard is held captive in Blackrock Depths. Emperor Dagran Thaurissan keeps her there, and you are called to return and free her.",
+ "sections": [
+  {
+   "title": "Into Blackrock Depths",
+   "body": "Blackrock Depths holds Princess Moira Bronzebeard, and you are asked to return there. Emperor Dagran Thaurissan has her in his grasp, and the call is for you to rescue her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I rescuing here?",
+   "aliases": [
+    "who is the prisoner",
+    "who is moira bronzebeard",
+    "who needs saving"
+   ],
+   "answer": "You are going after Princess Moira Bronzebeard, who is being held in Blackrock Depths."
+  },
+  {
+   "q": "Who is holding Princess Moira Bronzebeard?",
+   "aliases": [
+    "who took moira",
+    "who is dagran thaurissan",
+    "who is the villain"
+   ],
+   "answer": "Emperor Dagran Thaurissan is holding Princess Moira Bronzebeard in Blackrock Depths."
+  },
+  {
+   "q": "Where do I need to go for this quest?",
+   "aliases": [
+    "where is moira",
+    "where to go",
+    "where is she held"
+   ],
+   "answer": "You need to return to Blackrock Depths to find and rescue Princess Moira Bronzebeard."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock depths",
+  "dagran thaurissan",
+  "emperor dagran thaurissan",
+  "moira bronzebeard",
+  "princess moira bronzebeard",
+  "rescue"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Fate of the Kingdom"
+ ]
+}
