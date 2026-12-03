@@ -7,6 +7,18 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.26.0 (2026-12-03)
+
+- **Four new troll voices:** added four new troll narrator voices for quest givers across Azeroth.
+
+- **Community lore & narration:** added 65 new entries and 294 community-contributed lines across six languages, plus new voice recordings.
+
+- **Updated translations:** expanded Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations across quests, lore, and interface text.
+
+- **Smoother audio & quest playback:** streamlined in-game audio queuing and playback controls for faster, cleaner responsiveness.
+
+- Corrected lore in 21 entries.
+
 ## 1.25.0 (2026-12-03)
 
 - **Community lore & narration:** added 68 new entries and 916 community-contributed lines across six languages, plus new voice recordings and pronunciation refinements.

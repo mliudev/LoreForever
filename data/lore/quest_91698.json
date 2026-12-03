@@ -1,0 +1,78 @@
+{
+ "key": "quest:91698",
+ "type": "quest",
+ "name": "Barkskin Breakout",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91698
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Barkskin furbolg mother and her cub are locked inside a sturdy cage. The Deadwood trapped them there, and a Deadwood Warden carries the key on its belt. If you take that key and open the latch, the Barkskin will know you are a true friend.",
+ "sections": [
+  {
+   "title": "Trapped in the Cage",
+   "body": "From behind the bars of the Barkskin Cage, a furbolg mother calls out to you for help. The Deadwood have fastened the crude latch tight, keeping both her and her cub prisoner. She asks you to hunt down a Deadwood Warden, claim the Deadwood Key from its belt, and return to set them free.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is inside the cage?",
+   "aliases": [
+    "who is trapped",
+    "who is the furbolg",
+    "barkskin mother"
+   ],
+   "answer": "A matriarchal Barkskin furbolg and her cub are trapped inside the Barkskin Cage."
+  },
+  {
+   "q": "Who locked the Barkskin furbolgs up?",
+   "aliases": [
+    "who trapped them",
+    "why are they in a cage",
+    "deadwood cage"
+   ],
+   "answer": "The Deadwood trapped the Barkskin mother and her cub in the cage and fastened the latch."
+  },
+  {
+   "q": "Where is the key to the Barkskin Cage?",
+   "aliases": [
+    "how to open cage",
+    "deadwood key",
+    "where is the key"
+   ],
+   "answer": "A Deadwood Warden carries the Deadwood Key hanging from its belt."
+  },
+  {
+   "q": "Why does the furbolg mother want you to free her?",
+   "aliases": [
+    "why help barkskin",
+    "what do barkskin want"
+   ],
+   "answer": "She and her cub are prisoners of the Deadwood, and freeing them will show the Barkskin that your heart is true."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin",
+  "barkskin breakout",
+  "barkskin cage",
+  "cage",
+  "cub",
+  "deadwood",
+  "deadwood key",
+  "deadwood warden",
+  "furbolg"
+ ],
+ "related": [
+  "topic:furbolg"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Barkskin Breakout"
+ ]
+}

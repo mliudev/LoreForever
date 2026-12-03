@@ -1,0 +1,65 @@
+{
+ "key": "quest:98096",
+ "type": "quest",
+ "name": "Sisters In Duty",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98096
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Sentinel fears for her elder sister, Keldara Sunblade, who has stopped answering letters from Azshara. You are asked to check on her at Talrendis Point.",
+ "sections": [
+  {
+   "title": "A Missing Sister",
+   "body": "Keldara Sunblade serves with the Sentinels at Talrendis Point in Azshara. Her younger sister joined the Sentinels after her, yet she has not seen Keldara for some time. Now Keldara has stopped answering letters, and her sister fears the worst. She asks you to seek out Commander Truesong at Talrendis Point, following the chain of command to learn where Keldara is.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Keldara Sunblade?",
+   "aliases": [
+    "who is keldara",
+    "keldara sunblade"
+   ],
+   "answer": "Keldara Sunblade is a Sentinel stationed at Talrendis Point in Azshara. Her younger sister joined the Sentinels after her and has not heard from her in some time."
+  },
+  {
+   "q": "Where is Talrendis Point?",
+   "aliases": [
+    "talrendis point location",
+    "where to find commander truesong"
+   ],
+   "answer": "Talrendis Point is in Azshara. Commander Truesong is stationed there, and Keldara Sunblade reports to her."
+  },
+  {
+   "q": "Why should I speak to Commander Truesong?",
+   "aliases": [
+    "why talk to truesong",
+    "commander truesong"
+   ],
+   "answer": "Keldara Sunblade reports to Commander Truesong at Talrendis Point. Speaking with the commander follows the chain of command and may reveal where Keldara is."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "commander truesong",
+  "keldara sunblade",
+  "sentinels",
+  "sisters in duty",
+  "talrendis point"
+ ],
+ "related": [
+  "zone:azshara",
+  "topic:sentinels"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Sisters In Duty"
+ ]
+}

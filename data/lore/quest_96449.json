@@ -1,0 +1,72 @@
+{
+ "key": "quest:96449",
+ "type": "quest",
+ "name": "Aeonas's Secret Refuge",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96449
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A friend in Menethil Harbor worries that Ol' Aeonas may be in trouble. You are asked to take an old dinghy south to a secluded spot called Newman's Landing and check on him.",
+ "sections": [
+  {
+   "title": "Searching for Aeonas",
+   "body": "At Menethil Harbor, a friend of Ol' Aeonas fears something has happened to him. You can borrow an old dinghy moored just past the northernmost dock to reach Newman's Landing, a secluded place far to the south. Taking the boat will get you there faster than swimming so you can see if Aeonas is safe.",
+   "spoiler": 0
+  },
+  {
+   "title": "At Newman's Landing",
+   "body": "When you reach Newman's Landing, you find the body of a slain Scarlet Crusader lying before you. As you bend down to look closer at the corpse, you sense movement behind you.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Newman's Landing?",
+   "aliases": [
+    "newman's landing location",
+    "where to find newman's landing",
+    "secluded spot south"
+   ],
+   "answer": "Newman's Landing is a secluded spot far to the south of Menethil Harbor. Even the locals there do not know who Newman was."
+  },
+  {
+   "q": "How do I get to Newman's Landing?",
+   "aliases": [
+    "how to reach newman's landing",
+    "old dingy menethil harbor",
+    "boat to aeonas"
+   ],
+   "answer": "You can use an old dinghy moored just past the northernmost dock at Menethil Harbor. It is not much to look at, but it will get you there faster than swimming."
+  },
+  {
+   "q": "Why am I looking for Aeonas?",
+   "aliases": [
+    "why find aeonas",
+    "who wants aeonas",
+    "aeonas trouble"
+   ],
+   "answer": "A friend of Ol' Aeonas at Menethil Harbor is worried that something may have happened to him. They will rest easier once you go and check on him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "menethil harbor",
+  "newman's landing",
+  "old dinghy",
+  "scarlet crusader",
+  "secret refuge"
+ ],
+ "related": [
+  "subzone:menethil-harbor"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Aeonas's Secret Refuge"
+ ]
+}

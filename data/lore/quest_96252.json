@@ -1,0 +1,78 @@
+{
+ "key": "quest:96252",
+ "type": "quest",
+ "name": "Tarnished Treasures",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96252
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A grieving harpy asks you to recover her fallen sisters' jewelry from Wormwing nests. The Wormwings ambushed and killed her sisters, then took their bangles as battle trophies. They hid the stolen pieces alongside their own unhatched eggs. She asks you to bring back eight Tarnished Highfeather Bangles, and to spare the eggs if you can.",
+ "sections": [
+  {
+   "title": "Stolen From the Fallen",
+   "body": "Wormwing harpies ambushed and slew a harpy's sisters, tearing their jewelry from their bodies. The killers carried the Tarnished Highfeather Bangles back to their nests as trophies of battle. Now those prized pieces sit beside the Wormwings' unborn young. The grieving sister wants you to gather eight of the bangles and bring them home. She would rather you leave the unhatched eggs alone, though she will not mourn if any break.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do the bangles matter to her?",
+   "aliases": [
+    "why bangles important",
+    "what are highfeather bangles",
+    "why does she want jewelry"
+   ],
+   "answer": "Each bangle is a treasured part of her people's history and a harpy's coming of age. Only adults may wear such ornamentations, and she hopes to pass these down to the next generation."
+  },
+  {
+   "q": "How did the Wormwings get the jewelry?",
+   "aliases": [
+    "how wormwings got bangles",
+    "what happened to her sisters"
+   ],
+   "answer": "The Wormwings ambushed and killed her sisters. They ripped the bangles from the fallen harpies' bodies as trophies of battle and hid them in their nests."
+  },
+  {
+   "q": "Do I have to spare the Wormwing eggs?",
+   "aliases": [
+    "wormwing eggs",
+    "can I break the eggs",
+    "what about the unhatched eggs"
+   ],
+   "answer": "She asks you to avoid harming the unhatched eggs if you can. Still, she admits she will lose no sleep if the eggs of her enemies are broken."
+  },
+  {
+   "q": "Where are the Tarnished Highfeather Bangles?",
+   "aliases": [
+    "where to find bangles",
+    "where are wormwing nests"
+   ],
+   "answer": "The Wormwings stashed the stolen bangles inside their nests alongside their unborn young."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bangles",
+  "coming of age",
+  "eggs",
+  "harpies",
+  "harpy",
+  "nests",
+  "tarnished highfeather bangles",
+  "tarnished treasures",
+  "wormwing"
+ ],
+ "related": [
+  "topic:harpy",
+  "quest:92460"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tarnished Treasures"
+ ]
+}

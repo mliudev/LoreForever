@@ -1,0 +1,71 @@
+{
+ "key": "quest:1047",
+ "type": "quest",
+ "name": "The New Frontier",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1047
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Cenarion Circle is calling for explorers to venture into the frontiers of Kalimdor. Arch Druid Fandral Staghelm awaits word in the Cenarion Enclave of Darnassus. You are asked to seek him out and hear what the circle needs.",
+ "sections": [
+  {
+   "title": "A Call from Darnassus",
+   "body": "Word has reached you of a new push into the wilds of Kalimdor. The Cenarion Circle seeks those willing to explore its frontiers, and Arch Druid Fandral Staghelm is gathering responders in Darnassus. You are to travel to the Cenarion Enclave and speak with him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I need to speak with?",
+   "aliases": [
+    "who is fandral staghelm",
+    "who do i talk to",
+    "where to go"
+   ],
+   "answer": "You need to speak with Arch Druid Fandral Staghelm. He is waiting at the Cenarion Enclave in Darnassus."
+  },
+  {
+   "q": "Where is the Cenarion Enclave?",
+   "aliases": [
+    "cenarion enclave location",
+    "where is fandral"
+   ],
+   "answer": "The Cenarion Enclave is in Darnassus, where Arch Druid Fandral Staghelm is waiting to speak with you."
+  },
+  {
+   "q": "What does the Cenarion Circle want?",
+   "aliases": [
+    "why go to kalimdor",
+    "cenarion circle call",
+    "what is this quest about"
+   ],
+   "answer": "The Cenarion Circle is calling for people to explore the frontiers of Kalimdor. Fandral Staghelm will tell you more when you speak with him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arch druid",
+  "cenarion circle",
+  "cenarion enclave",
+  "darnassus",
+  "fandral staghelm",
+  "kalimdor",
+  "new frontier"
+ ],
+ "related": [
+  "npc:fandral-staghelm",
+  "subzone:cenarion-enclave",
+  "zone:darnassus",
+  "topic:cenarion-circle",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The New Frontier"
+ ]
+}

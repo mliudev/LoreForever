@@ -1,0 +1,67 @@
+{
+ "key": "quest:86752",
+ "type": "quest",
+ "name": "Report to Rageroar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86752
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rageroar leads the Blackmaw furbolg while their chieftain is away, and he is waiting to meet you. You have already helped his tribe, and Ekkal has told you of the satyr threatening them. Rageroar welcomes your aid against that danger.",
+ "sections": [
+  {
+   "title": "The Blackmaw Leader",
+   "body": "The Blackmaw furbolg face a great threat from the satyr. Ekkal has already spoken to you of their plight, and word of your earlier help has reached Rageroar. He stands in for the tribe's absent chieftain and welcomes you if you will aid his people.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Rageroar?",
+   "aliases": [
+    "rageroar",
+    "who leads the blackmaw",
+    "blackmaw leader"
+   ],
+   "answer": "Rageroar is the furbolg leading the Blackmaw tribe until their chieftain returns. He has heard of the help you gave his people and welcomes your aid."
+  },
+  {
+   "q": "Why do the Blackmaw furbolg need help?",
+   "aliases": [
+    "why help blackmaw",
+    "blackmaw plight",
+    "satyr threat"
+   ],
+   "answer": "The satyr pose a great threat to the Blackmaw furbolg. Rageroar is grateful for your earlier help and hopes you will stand with his tribe."
+  },
+  {
+   "q": "Who is Ekkal?",
+   "aliases": [
+    "ekkal",
+    "who is ekkal"
+   ],
+   "answer": "Ekkal is the one who told you about the satyr threat facing the Blackmaw furbolg."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw",
+  "chieftain",
+  "ekkal",
+  "furbolg",
+  "rageroar",
+  "satyr"
+ ],
+ "related": [
+  "topic:furbolg",
+  "topic:satyr"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Report to Rageroar"
+ ]
+}

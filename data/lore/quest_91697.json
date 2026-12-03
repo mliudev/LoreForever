@@ -1,0 +1,65 @@
+{
+ "key": "quest:91697",
+ "type": "quest",
+ "name": "Meet the Elders",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91697
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Having helped gather bear berries, you carry the scent of berry resin. That aroma should help win a warmer welcome from the elders. You are asked to seek out Elder Mistpaw and Elder Pinespeaker inside Barkskin Burrow.",
+ "sections": [
+  {
+   "title": "Into Barkskin Burrow",
+   "body": "Small steps are how trust is earned here. With bear berries gathered and their resin clinging to you, the elders are more likely to hear you out. Inside Barkskin Burrow, Elder Mistpaw and Elder Pinespeaker await your visit.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are you supposed to meet in Barkskin Burrow?",
+   "aliases": [
+    "who to talk to",
+    "barkskin burrow elders",
+    "meet the elders quest"
+   ],
+   "answer": "You are sent to find and speak with Elder Mistpaw and Elder Pinespeaker inside Barkskin Burrow."
+  },
+  {
+   "q": "Why do the bear berries matter?",
+   "aliases": [
+    "why gather bear berries",
+    "berry resin smell",
+    "why berries"
+   ],
+   "answer": "The scent of berry resin on you helps make the elders more welcoming when you approach them."
+  },
+  {
+   "q": "Where are Elder Mistpaw and Elder Pinespeaker?",
+   "aliases": [
+    "where is elder mistpaw",
+    "elder pinespeaker location",
+    "barkskin burrow"
+   ],
+   "answer": "Both Elder Mistpaw and Elder Pinespeaker are inside Barkskin Burrow."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "bear berries",
+  "berry resin",
+  "elder mistpaw",
+  "elder pinespeaker",
+  "meet the elders"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Meet the Elders"
+ ]
+}

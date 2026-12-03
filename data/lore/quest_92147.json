@@ -1,0 +1,86 @@
+{
+ "key": "quest:92147",
+ "type": "quest",
+ "name": "Highfeather Helper",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92147
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Phoebe Highfeather needs help against the Wormwing harpies on Mount Hyjal. The Wormwings have overrun the plateau, rejected Aviana, and spilled blood across the land. Phoebe asks you to strike back and bring their feathers as proof.",
+ "sections": [
+  {
+   "title": "The Highfeathers of Mount Hyjal",
+   "body": "On a plateau of Mount Hyjal, Phoebe Highfeather stands among the last of her kind. The Highfeathers revere Aviana, the Matron of the Skies, and count the Druids of the Talon among their allies. Now the Wormwing harpies have overrun the plateau and despoiled the land around them. Blood has been spilled, and Phoebe means to see it repaid.\n\nWormwing nests cover the plateau, and their attacks show no sign of stopping. Phoebe asks you to slay eighteen of the harpies and bring her their feathers as proof of your strikes. Until the Wormwings submit to Aviana's judgment, the Highfeathers will not suffer them to live.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Phoebe Highfeather?",
+   "aliases": [
+    "who is phoebe",
+    "highfeathers",
+    "who are the highfeathers"
+   ],
+   "answer": "Phoebe Highfeather is one of the last of the Highfeathers on Mount Hyjal. Her people revere Aviana, the Matron of the Skies, and are allies of the Druids of the Talon."
+  },
+  {
+   "q": "Why are the Wormwing harpies a problem?",
+   "aliases": [
+    "wormwing harpies",
+    "why kill wormwings",
+    "what did wormwings do"
+   ],
+   "answer": "The Wormwing harpies have overrun a plateau on Mount Hyjal, spilling blood and despoiling the surrounding lands. They also reject Aviana, the protector the Highfeathers revere."
+  },
+  {
+   "q": "Why does Phoebe want their feathers?",
+   "aliases": [
+    "why collect feathers",
+    "wormwing feathers"
+   ],
+   "answer": "Phoebe asks for the feathers as proof that you have struck back against the Wormwing harpies. She wants their losses to make them think twice about their brazen attacks."
+  },
+  {
+   "q": "Who is Aviana?",
+   "aliases": [
+    "matron of the skies",
+    "aviana lore"
+   ],
+   "answer": "Aviana is the Matron of the Skies, revered by the Highfeathers as their protector. Phoebe hopes the Wormwings will submit to her judgment and atone for their crimes."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you share a bond with the Druids of the Talon, whom the Highfeathers count as allies in their stand against the Wormwings."
+  }
+ ],
+ "keywords": [
+  "aviana",
+  "druids of the talon",
+  "feathers",
+  "harpies",
+  "harpy",
+  "highfeather",
+  "hyjal",
+  "matron of the skies",
+  "mount hyjal",
+  "phoebe highfeather",
+  "wormwing"
+ ],
+ "related": [
+  "zone:hyjal",
+  "topic:harpy",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Highfeather Helper"
+ ]
+}

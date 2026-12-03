@@ -1,0 +1,64 @@
+{
+ "key": "quest:79970",
+ "type": "quest",
+ "name": "Aeonas the Vindicated",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   79970
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have rescued Aeonas, who now asks to meet you at the Cathedral of Light in Stormwind. He is no longer young and needs allies for what lies ahead. Once he recovers his strength, he plans to speak with you about the next steps.",
+ "sections": [
+  {
+   "title": "Meeting in Stormwind",
+   "body": "Aeonas is resting to recover his strength after you pulled him from danger. He can make his own way out, and he wants you to meet him at the Cathedral of Light in Stormwind. What comes next will not be easy, so he is gathering allies before the road ahead begins.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Aeonas?",
+   "aliases": [
+    "who is aeonas",
+    "aeonas"
+   ],
+   "answer": "Aeonas is an aging man you rescued from a dangerous place. He is now heading to the Cathedral of Light in Stormwind to recover and gather allies."
+  },
+  {
+   "q": "Where does Aeonas want to meet?",
+   "aliases": [
+    "where to meet aeonas",
+    "aeonas location",
+    "cathedral of light"
+   ],
+   "answer": "Aeonas asks you to meet him at the Cathedral of Light in Stormwind. He plans to speak with you there once he regains his strength."
+  },
+  {
+   "q": "Why does Aeonas need allies?",
+   "aliases": [
+    "why aeonas needs allies",
+    "what is to come aeonas"
+   ],
+   "answer": "Aeonas says he is not as young as he once was and fears that the journey ahead will not be easy. He wants to plan the next steps together at the Cathedral of Light."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "aeonas the vindicated",
+  "allies",
+  "cathedral of light",
+  "stormwind"
+ ],
+ "related": [
+  "subzone:cathedral-of-light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Aeonas the Vindicated"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "key": "quest:93826",
+ "type": "quest",
+ "name": "Deal Dread to Deadwood",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93826
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elder Pinespeaker calls on you, a friend of the furbolg, to answer the Deadwood's rage. The Deadwood have lost the old ways, and their sages twist fel and foul vines that shake the wilds. You are asked to enter their den, defeat eight Deadwood Totemics and eight Deadwood Fel-Tenders, and return.",
+ "sections": [
+  {
+   "title": "The Deadwood's Rage",
+   "body": "The Deadwood's claws rip the wood, and their hearts burn with rage as they strike at Elder Pinespeaker's kin. Their sages have turned away from the old ways, fouling the roots with fel and twisted vines.\n\nElder Pinespeaker asks you to go into the Deadwood den and end the threat of eight Totemics and eight Fel-Tenders. If you quiet their cries among the trees, the furbolg will speak to the spirits of your name.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help against the Deadwood?",
+   "aliases": [
+    "who gives this quest",
+    "who is elder pinespeaker",
+    "who wants deadwood slain"
+   ],
+   "answer": "Elder Pinespeaker asks for your help. He calls you a friend of the furbolg and promises to speak to the spirits of your name if you succeed."
+  },
+  {
+   "q": "What are the Deadwood doing to the woods?",
+   "aliases": [
+    "why fight the deadwood",
+    "what did deadwood do",
+    "deadwood problem"
+   ],
+   "answer": "The Deadwood have lost the old ways and strike at the furbolg in rage. Their claws rip the wood, and their sages twist fel and foul vines around the roots."
+  },
+  {
+   "q": "Who are the Deadwood sages?",
+   "aliases": [
+    "deadwood totemics",
+    "deadwood fel-tenders",
+    "who fouls the roots"
+   ],
+   "answer": "Elder Pinespeaker speaks of the Deadwood's wise but sad sages, who now twist fel and foul vines. You are sent to defeat eight Deadwood Totemics and eight Deadwood Fel-Tenders in their den."
+  },
+  {
+   "q": "What does Elder Pinespeaker promise in return?",
+   "aliases": [
+    "quest reward",
+    "what do i get",
+    "speak to the spirits"
+   ],
+   "answer": "If you defeat the Deadwood Totemics and Fel-Tenders and return, Elder Pinespeaker and his kin will speak to the spirits of your name."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deadwood",
+  "deadwood fel-tenders",
+  "deadwood totemics",
+  "deal dread to deadwood",
+  "elder pinespeaker",
+  "fel",
+  "furbolg",
+  "the old ways"
+ ],
+ "related": [
+  "topic:furbolg",
+  "quest:2756"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deal Dread to Deadwood"
+ ]
+}

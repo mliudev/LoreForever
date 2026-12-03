@@ -1,0 +1,73 @@
+{
+ "key": "quest:92317",
+ "type": "quest",
+ "name": "Stolen Life",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92317
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A hermit druid needs a force of death to balance the life in his magic. In the ruins on Mount Hyjal, the Scourge are animated by stolen power. You are asked to claim a Drop of Stolen Life from their skulls and bring it to Ketharas.",
+ "sections": [
+  {
+   "title": "Death to Balance Life",
+   "body": "The ruins on Mount Hyjal swarm with Scourge, kept moving even in death by a stolen power. That same force is what the hermit druid's spell requires to balance its magic of life. You are told to strike down the undead there and search their skulls for a coalesced Drop of Stolen Life, then carry it back to Ketharas.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the hermit druid need a Drop of Stolen Life?",
+   "aliases": [
+    "why need stolen life",
+    "druid spell death",
+    "hermit druid magic"
+   ],
+   "answer": "He needs a force of death to balance the life in his magic. The stolen power that animates the Scourge on Mount Hyjal fits his spell."
+  },
+  {
+   "q": "Where do I find the Drop of Stolen Life?",
+   "aliases": [
+    "where is stolen life",
+    "drop of stolen life location",
+    "hyjal scourge skulls"
+   ],
+   "answer": "You can find it in the ruins on Mount Hyjal. Kill the Scourge there and search through their skulls for it."
+  },
+  {
+   "q": "Who do I bring the Drop of Stolen Life to?",
+   "aliases": [
+    "who is ketharas",
+    "where to return stolen life",
+    "stolen life ketharas"
+   ],
+   "answer": "Once you have the Drop of Stolen Life, bring it to Ketharas."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "drop of stolen life",
+  "hermit druid",
+  "ketharas",
+  "mount hyjal",
+  "scourge",
+  "stolen life",
+  "stolen power",
+  "undead"
+ ],
+ "related": [
+  "zone:hyjal",
+  "topic:scourge",
+  "topic:druid",
+  "quest:165",
+  "quest:95006"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Stolen Life"
+ ]
+}

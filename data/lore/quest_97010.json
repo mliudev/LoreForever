@@ -1,0 +1,66 @@
+{
+ "key": "quest:97010",
+ "type": "quest",
+ "name": "Blind Vengeance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97010
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Maerion Thaelemaches has prepared rune-etched shards to strike at the demons below. You are to climb the Horde Mage Tower overlooking the wasteland and throw an Explosive Runeshard from the top. That first strike signals Maerion to launch his own assault from the shadows.",
+ "sections": [
+  {
+   "title": "Striking from Above",
+   "body": "The Horde Mage Tower rises above the wasteland, giving you the height needed for an assault. Maerion Thaelemaches keeps to the shadows to guard your flank while you make the climb. Once you reach the summit, you hurl an Explosive Runeshard down onto the demons. When the rune-etched shard shatters on impact, it tears through armor and flesh and signals Maerion to bring ruin down on them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Maerion Thaelemaches?",
+   "aliases": [
+    "who is maerion",
+    "maerion thaelemaches"
+   ],
+   "answer": "Maerion Thaelemaches fights the demons in the wasteland from the shadows. He plans to keep fighting until Hyjal is clear of demonic menace."
+  },
+  {
+   "q": "What do the Explosive Runeshards do?",
+   "aliases": [
+    "explosive runeshards",
+    "why throw runeshard"
+   ],
+   "answer": "When thrown from high enough, an Explosive Runeshard shatters on impact and rips through armor and demon flesh. Throwing the first one from the tower also signals Maerion Thaelemaches to begin his attack."
+  },
+  {
+   "q": "Why climb the Horde Mage Tower?",
+   "aliases": [
+    "why the tower",
+    "horde mage tower"
+   ],
+   "answer": "The Horde Mage Tower overlooks the wasteland and gives you the height needed for the rune-etched shards to shatter with full force. From the top, you can strike the demons below and signal Maerion Thaelemaches."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blind vengeance",
+  "demons",
+  "explosive runeshard",
+  "horde mage tower",
+  "hyjal",
+  "maerion thaelemaches",
+  "wasteland"
+ ],
+ "related": [
+  "topic:horde",
+  "topic:mage"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blind Vengeance"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "key": "quest:93547",
+ "type": "quest",
+ "name": "A Thorny Solution",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93547
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The loyalist druid camp in Hyjal faces constant danger from the Blackthorne Pact and wild beasts. You are asked to plant thorn seeds near the road to grow living barricades around the enclosure. With nature's help, those brambles will help keep the camp safe.",
+ "sections": [
+  {
+   "title": "Barricades of Thorn",
+   "body": "Hostile creatures of Hyjal and the Blackthorne Pact threaten the loyalist druid camp at every turn. To defend the enclosure, you are sent to plant thorn seeds along the road by the inn, the storage tower, and a nearby cluster of trees. Growing new thorn bushes there will form natural barricades to help protect the camp.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is threatening the camp?",
+   "aliases": [
+    "who is attacking",
+    "what threatens the druids",
+    "blackthorne pact"
+   ],
+   "answer": "Both the Blackthorne Pact and the hostile creatures of Hyjal pose a constant threat to the loyalist druid camp."
+  },
+  {
+   "q": "Where do the thorn seeds need to be planted?",
+   "aliases": [
+    "where to plant seeds",
+    "thorn seed locations",
+    "where are the barricades"
+   ],
+   "answer": "You need to plant the thorn seeds near the road at the loyalist druid camp, by the inn, the storage tower, and the grouping of trees."
+  },
+  {
+   "q": "Why use thorn seeds to protect the camp?",
+   "aliases": [
+    "why plant thorns",
+    "how do thorns help"
+   ],
+   "answer": "With the power of nature, the seeds grow into new thorn bushes that form barricades around the enclosure."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you understand how the power of nature can coax simple thorn seeds into growing into living barricades for the loyalist camp."
+  }
+ ],
+ "keywords": [
+  "a thorny solution",
+  "barricades",
+  "blackthorne pact",
+  "druid",
+  "hyjal",
+  "loyalist druid camp",
+  "thorn seeds"
+ ],
+ "related": [
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Thorny Solution"
+ ]
+}

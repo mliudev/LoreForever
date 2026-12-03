@@ -1,0 +1,66 @@
+{
+ "key": "quest:79963",
+ "type": "quest",
+ "name": "By The Light's Grace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   79963
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aeonas is dying and needs immediate healing. Katherine has sent you to call upon the Light and save his life. If you do not act quickly, he will not survive.",
+ "sections": [
+  {
+   "title": "A Life in Danger",
+   "body": "Katherine has sent you to aid Aeonas, who lies near death. Only the Light can mend his wounds and keep him from slipping away. Every moment counts if you are to save him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Aeonas?",
+   "aliases": [
+    "who is aeonas",
+    "aeonas",
+    "who needs healing"
+   ],
+   "answer": "Aeonas is a wounded man who needs immediate healing to survive. Katherine sent you to save him."
+  },
+  {
+   "q": "Who sent me to help Aeonas?",
+   "aliases": [
+    "who sent me",
+    "who is katherine",
+    "who asks for help"
+   ],
+   "answer": "Katherine sent you to find Aeonas and heal him before it is too late."
+  },
+  {
+   "q": "How do I save Aeonas?",
+   "aliases": [
+    "how to heal aeonas",
+    "save aeonas",
+    "how to help"
+   ],
+   "answer": "You must call upon the Light to heal Aeonas."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "heal aeonas",
+  "healing",
+  "katherine",
+  "light"
+ ],
+ "related": [
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: By The Light's Grace"
+ ]
+}

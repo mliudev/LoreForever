@@ -1,0 +1,81 @@
+{
+ "key": "quest:4122",
+ "type": "quest",
+ "name": "Grark Lorkrub",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4122
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lexlort needs you to bring in a traitor hiding with the Blackrock orcs. Grark Lorkrub gave them vital information about daily operations before fleeing into the Burning Steppes. Lexlort has given you Thorium Shackles to bind him and lead him back through Blackrock Mountain.",
+ "sections": [
+  {
+   "title": "Hunting the Traitor",
+   "body": "A traitor named Grark Lorkrub sits in a massive Blackrock fortress in the Burning Steppes. Lexlort tracked him across the Searing Gorge and through Blackrock Mountain after catching him giving the Blackrock orcs vital information. Now Grark believes he is safe under their protection.\n\nYou carry Thorium Shackles to place on Grark Lorkrub. Once he is bound, you are to lead him back through Blackrock Mountain to the Searing Gorge. Lexlort has men waiting on the other side to take him into custody.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Grark Lorkrub?",
+   "aliases": [
+    "who is grark",
+    "grark lorkrub",
+    "what did grark do"
+   ],
+   "answer": "Grark Lorkrub is a traitor who was caught giving the Blackrock orcs vital information about daily operations. He fled into the Burning Steppes to hide under their protection."
+  },
+  {
+   "q": "Where was Grark Lorkrub last seen?",
+   "aliases": [
+    "where is grark",
+    "find grark lorkrub",
+    "grark location"
+   ],
+   "answer": "Lexlort tracked Grark Lorkrub into the Burning Steppes, where he was last seen in a massive Blackrock fortress."
+  },
+  {
+   "q": "What are the Thorium Shackles for?",
+   "aliases": [
+    "thorium shackles",
+    "why shackles",
+    "what do i do with grark"
+   ],
+   "answer": "You use the Thorium Shackles to bind Grark Lorkrub once you find him. Then you lead him back through Blackrock Mountain to the Searing Gorge, where Lexlort has men waiting to take him into custody."
+  },
+  {
+   "q": "Who is Lexlort?",
+   "aliases": [
+    "who is lexlort",
+    "lexlort"
+   ],
+   "answer": "Lexlort is the one who tracked Grark Lorkrub across the Searing Gorge and through Blackrock Mountain. He has men waiting in the Searing Gorge to take Grark into custody."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "blackrock orcs",
+  "burning steppes",
+  "grark lorkrub",
+  "lexlort",
+  "searing gorge",
+  "thorium shackles",
+  "traitor"
+ ],
+ "related": [
+  "zone:burningsteppes",
+  "zone:searinggorge",
+  "subzone:blackrock-mountain",
+  "quest:4449",
+  "quest:95033"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Grark Lorkrub"
+ ]
+}

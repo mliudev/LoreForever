@@ -1,0 +1,69 @@
+{
+ "key": "quest:91696",
+ "type": "quest",
+ "name": "Open Season",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91696
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Barkskin Matriarch needs your help to escape Deadwood Den with her pup. Deadwood attacked her family, and the pup's sire died holding them off. Now she must reach Barkskin Burrow, though the path home is dangerous.",
+ "sections": [
+  {
+   "title": "Out of Deadwood Den",
+   "body": "Deep in Deadwood Den, the Barkskin Matriarch and her young pup are trapped far from home. Deadwood fell upon them, and the pup's sire fought to the death so they could survive. She asks you to stay close and fend off any threats while she leads the way back to Barkskin Burrow. If you can guard them through the dark, the matriarch and her cub will reach safety together.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help in Deadwood Den?",
+   "aliases": [
+    "who is the matriarch",
+    "barkskin matriarch",
+    "who gives open season"
+   ],
+   "answer": "A Barkskin Matriarch is trapped in Deadwood Den with her pup. She needs an escort to get back to Barkskin Burrow."
+  },
+  {
+   "q": "What happened to the pup's sire?",
+   "aliases": [
+    "where is the sire",
+    "what happened to the father",
+    "why is the matriarch alone"
+   ],
+   "answer": "Deadwood attacked the matriarch, her pup, and the sire. The sire stood his ground and died defending them."
+  },
+  {
+   "q": "Where does the Barkskin Matriarch need to go?",
+   "aliases": [
+    "where is barkskin burrow",
+    "where am i escorting her",
+    "open season destination"
+   ],
+   "answer": "She needs to leave Deadwood Den and return to Barkskin Burrow. She will lead the way while you guard her and her pup."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "barkskin matriarch",
+  "deadwood",
+  "deadwood den",
+  "escort",
+  "goma",
+  "open season",
+  "pup"
+ ],
+ "related": [
+  "quest:1089"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Open Season"
+ ]
+}

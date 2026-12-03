@@ -1,0 +1,64 @@
+{
+ "key": "quest:6042",
+ "type": "quest",
+ "name": "Un-Life's Little Annoyances",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6042
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller wants the plaguebats thinned out. You are asked to slay twenty Noxious Plaguebats and ten Monstrous Plaguebats. Once the beasts are dead, you return to him.",
+ "sections": [
+  {
+   "title": "Plaguebats in the wild",
+   "body": "Noxious Plaguebats and Monstrous Plaguebats are the target of Nathanos Blightcaller's demand. You are sent to hunt down twenty of the noxious kind and ten of the monstrous ones. When all thirty lie dead, you bring word back to Nathanos.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for the plaguebats to be slain?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking",
+    "who wants plaguebats dead"
+   ],
+   "answer": "Nathanos Blightcaller asks you to slay the plaguebats and return to him when you are finished."
+  },
+  {
+   "q": "How many Noxious Plaguebats do I need to slay?",
+   "aliases": [
+    "how many noxious plaguebats",
+    "noxious plaguebats count"
+   ],
+   "answer": "You need to slay twenty Noxious Plaguebats."
+  },
+  {
+   "q": "How many Monstrous Plaguebats do I need to slay?",
+   "aliases": [
+    "how many monstrous plaguebats",
+    "monstrous plaguebats count"
+   ],
+   "answer": "You need to slay ten Monstrous Plaguebats."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "monstrous plaguebats",
+  "nathanos blightcaller",
+  "noxious plaguebats",
+  "plaguebats",
+  "un-life's little annoyances"
+ ],
+ "related": [
+  "npc:nathanos-blightcaller"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Un-Life's Little Annoyances"
+ ]
+}

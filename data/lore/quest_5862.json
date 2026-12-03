@@ -1,0 +1,78 @@
+{
+ "key": "quest:5862",
+ "type": "quest",
+ "name": "Scarlet Subterfuge",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5862
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tirion's Gift needs to reach Highlord Taelan Fordring in Hearthglen. You can speak to Myranda to gain the Scarlet Illusion before traveling north. Under that disguise, you carry the gift into Mardenholde Keep.",
+ "sections": [
+  {
+   "title": "Into Hearthglen",
+   "body": "Hearthglen lies to the north, and Highlord Taelan Fordring should be inside Mardenholde Keep. Before you set out, Myranda can cloak you in the Scarlet Illusion. With that disguise in place, you can walk into Hearthglen and deliver Tirion's Gift to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Highlord Taelan Fordring?",
+   "aliases": [
+    "where is taelan",
+    "taelan fordring location",
+    "find taelan"
+   ],
+   "answer": "Highlord Taelan Fordring should be inside Mardenholde Keep in Hearthglen."
+  },
+  {
+   "q": "Where is Hearthglen?",
+   "aliases": [
+    "hearthglen location",
+    "how to get to hearthglen",
+    "which way to hearthglen"
+   ],
+   "answer": "Hearthglen lies to the north."
+  },
+  {
+   "q": "How do I get the Scarlet Illusion?",
+   "aliases": [
+    "scarlet illusion",
+    "where to get disguise",
+    "myranda"
+   ],
+   "answer": "You can speak to Myranda to gain the Scarlet Illusion before heading to Hearthglen."
+  },
+  {
+   "q": "What do I deliver to Taelan Fordring?",
+   "aliases": [
+    "what is the gift",
+    "tirions gift",
+    "deliver to taelan"
+   ],
+   "answer": "You are carrying Tirion's Gift to Highlord Taelan Fordring while under the Scarlet Illusion."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "hearthglen",
+  "mardenholde keep",
+  "myranda",
+  "scarlet illusion",
+  "scarlet subterfuge",
+  "taelan fordring",
+  "tirion's gift"
+ ],
+ "related": [
+  "subzone:hearthglen",
+  "subzone:mardenholde-keep"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Scarlet Subterfuge"
+ ]
+}

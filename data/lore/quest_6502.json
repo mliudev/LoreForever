@@ -1,0 +1,66 @@
+{
+ "key": "quest:6502",
+ "type": "quest",
+ "name": "Drakefire Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6502
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "General Drakkisath holds the Blood of the Black Dragon Champion deep inside Blackrock Spire. You are asked to claim that blood from the Blackrock commander.",
+ "sections": [
+  {
+   "title": "Into Blackrock Spire",
+   "body": "Behind the Halls of Ascension in Blackrock Spire lies General Drakkisath's throne room. You are sent there to take the Blood of the Black Dragon Champion from him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is General Drakkisath?",
+   "aliases": [
+    "drakkisath location",
+    "where to find drakkisath",
+    "where is the throne room"
+   ],
+   "answer": "General Drakkisath waits in his throne room behind the Halls of Ascension in Blackrock Spire."
+  },
+  {
+   "q": "What do you need from General Drakkisath?",
+   "aliases": [
+    "what to get from drakkisath",
+    "drakefire amulet quest",
+    "blood of the black dragon champion"
+   ],
+   "answer": "You need to retrieve the Blood of the Black Dragon Champion from General Drakkisath."
+  },
+  {
+   "q": "Where is the Blood of the Black Dragon Champion?",
+   "aliases": [
+    "blood of the black dragon champion location",
+    "where to find the blood"
+   ],
+   "answer": "General Drakkisath holds the Blood of the Black Dragon Champion in his throne room behind the Halls of Ascension in Blackrock Spire."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "blood of the black dragon champion",
+  "drakefire amulet",
+  "drakkisath",
+  "general drakkisath",
+  "halls of ascension"
+ ],
+ "related": [
+  "quest:6602"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Drakefire Amulet"
+ ]
+}

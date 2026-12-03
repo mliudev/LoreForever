@@ -1,0 +1,65 @@
+{
+ "key": "quest:4003",
+ "type": "quest",
+ "name": "The Royal Rescue",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4003
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Princess Moira Bronzebeard is held under an evil spell by Emperor Dagran Thaurissan. You are called upon to slay the emperor and break his hold over the princess. Until he falls, Moira remains in his power.",
+ "sections": [
+  {
+   "title": "Breaking the Dark Spell",
+   "body": "Emperor Dagran Thaurissan has bound Princess Moira Bronzebeard with dark magic. You are asked to confront the emperor and end his life to set her free. Only with Thaurissan slain can the princess be released from his spell.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is holding Princess Moira Bronzebeard?",
+   "aliases": [
+    "who took moira",
+    "who has princess moira",
+    "moira captor"
+   ],
+   "answer": "Emperor Dagran Thaurissan holds Princess Moira Bronzebeard under an evil spell."
+  },
+  {
+   "q": "What do you have to do to free Moira Bronzebeard?",
+   "aliases": [
+    "how to free moira",
+    "royal rescue quest",
+    "free princess moira"
+   ],
+   "answer": "You need to slay Emperor Dagran Thaurissan to break his evil spell over Princess Moira Bronzebeard."
+  },
+  {
+   "q": "Why is Princess Moira Bronzebeard in danger?",
+   "aliases": [
+    "what happened to moira",
+    "moira spell",
+    "why rescue moira"
+   ],
+   "answer": "Princess Moira Bronzebeard is trapped under an evil spell cast by Emperor Dagran Thaurissan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dagran thaurissan",
+  "emperor dagran thaurissan",
+  "evil spell",
+  "moira bronzebeard",
+  "princess moira bronzebeard",
+  "royal rescue"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Royal Rescue"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "key": "quest:92500",
+ "type": "quest",
+ "name": "A Bit of the Sky",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92500
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Wormwing harpies have raided Aviana's neglected shrine on Mount Hyjal and stolen its last druidic relics. Among them is the Jewel of the Horizon, a blue stone carrying the feathered goddess's blessing. Its magic may hold the power you need, if you can recover it from their nests and bring it to Ketharas.",
+ "sections": [
+  {
+   "title": "The Stolen Relic",
+   "body": "A sparkling blue stone blessed by Aviana herself is missing from Mount Hyjal. Because the goddess's shrine has fallen into disrepair, the Wormwing harpies slipped inside and carried off the last of the druidic relics. You are searching the harpy nests to recover the Jewel of the Horizon for Ketharas, hoping its magic will serve your purpose.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Jewel of the Horizon?",
+   "aliases": [
+    "jewel of the horizon",
+    "what is the blue stone",
+    "aviana stone"
+   ],
+   "answer": "It is a sparkling blue druidic relic blessed by the feathered goddess Aviana. Its magic may hold the power you need."
+  },
+  {
+   "q": "Where did the Wormwing harpies take the relic?",
+   "aliases": [
+    "where is the jewel",
+    "wormwing nests",
+    "where to find jewel of the horizon"
+   ],
+   "answer": "The Wormwing harpies stole it from Aviana's neglected shrine on Mount Hyjal. They have hidden it in or near one of their nests."
+  },
+  {
+   "q": "Why is the shrine of Aviana empty?",
+   "aliases": [
+    "shrine of aviana",
+    "why are relics gone",
+    "what happened to the shrine"
+   ],
+   "answer": "The shrine has fallen into disrepair. Taking advantage of its state, the Wormwing harpies snuck in and stole the last of the druidic relics."
+  },
+  {
+   "q": "Who wants the Jewel of the Horizon?",
+   "aliases": [
+    "who is ketharas",
+    "who do i bring it to",
+    "quest giver"
+   ],
+   "answer": "You are meant to bring the Jewel of the Horizon to Ketharas once you recover it from the Wormwing nests."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, the stolen relics from Aviana's shrine belong to your own traditions, and recovering the Jewel of the Horizon preserves a piece of that heritage."
+  }
+ ],
+ "keywords": [
+  "a bit of the sky",
+  "aviana",
+  "druidic relics",
+  "harpies",
+  "jewel of the horizon",
+  "ketharas",
+  "mount hyjal",
+  "shrine of aviana",
+  "wormwing"
+ ],
+ "related": [
+  "zone:hyjal",
+  "topic:harpy"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Bit of the Sky"
+ ]
+}

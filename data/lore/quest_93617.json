@@ -1,0 +1,69 @@
+{
+ "key": "quest:93617",
+ "type": "quest",
+ "name": "Prey and Predator",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93617
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The hierarchy of the Wild Gods is bent, and the stags have turned hunter. They refuse to suffer the fangs of predators any longer. You are called to dissuade the stags from preying on those who once devoured them.",
+ "sections": [
+  {
+   "title": "Hunters Among the Herd",
+   "body": "A bold stag declares that the nature of the world has grown as malleable as clay. His kin will no longer endure being hunted and slain. Instead, the stags mean to prey upon every creature that once fed on them, and they doubt you have the strength or speed to stop them.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Stags' Answer",
+   "body": "After you prove your strength against the herd, the stag leader yields to your brutality. He still claims the land as his own domain and warns you not to hunt his kin openly there. Even so, he tells you to return to your dark-feathered master with word that the stags will relent for now.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are the stags attacking other creatures?",
+   "aliases": [
+    "why stags hunting",
+    "why are stags predators",
+    "stags attacking"
+   ],
+   "answer": "The stags believe the hierarchy of the Wild Gods is bent and the world is changing. Tired of suffering the fangs of predators, they have decided to prey upon the creatures that once devoured them."
+  },
+  {
+   "q": "What are you supposed to do about the stags?",
+   "aliases": [
+    "what to do with stags",
+    "dissuade stags",
+    "prey and predator quest"
+   ],
+   "answer": "You must dissuade the stags from acting as predators. They boast that you lack the strength and speed to stop them."
+  },
+  {
+   "q": "Who do the stags blame for their past suffering?",
+   "aliases": [
+    "who hunted the stags",
+    "stag predators"
+   ],
+   "answer": "They speak against all the predators that have devoured their kin, vowing to turn the hunt around."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dark-feathered master",
+  "dissuade stags",
+  "predators",
+  "prey and predator",
+  "stags",
+  "wild gods"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Prey and Predator"
+ ]
+}

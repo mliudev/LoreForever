@@ -1,0 +1,66 @@
+{
+ "key": "quest:8253",
+ "type": "quest",
+ "name": "Destroy Morphaz",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8253
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Morphaz must be destroyed for an arcane crafter who seeks the drake's power. You are asked to bring down Morphaz so the crafter can restore their lost skill.",
+ "sections": [
+  {
+   "title": "The Drake Morphaz",
+   "body": "An arcane forger has sent you against the drake Morphaz. Their power to shape the arcane has been diminished, and they are relying on you to face the beast.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Shard Restored",
+   "body": "With Morphaz defeated, the shard returns having grown strong on the drake's energy over many years. That stored power restores the crafter's full ability to forge the arcane. Having nothing more to ask of you, they offer their first new creations as yours.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Morphaz?",
+   "aliases": [
+    "morphaz",
+    "what is morphaz"
+   ],
+   "answer": "Morphaz is a drake that an arcane crafter wants destroyed."
+  },
+  {
+   "q": "Why does the crafter want Morphaz destroyed?",
+   "aliases": [
+    "why kill morphaz",
+    "why destroy morphaz"
+   ],
+   "answer": "The crafter's ability to forge the arcane has been diminished, and they are relying on you to bring down the drake."
+  },
+  {
+   "q": "Is there more to do for the crafter?",
+   "aliases": [
+    "anything else after morphaz",
+    "last step"
+   ],
+   "answer": "This is the final request the arcane crafter has for you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcane",
+  "destroy morphaz",
+  "drake",
+  "morphaz",
+  "shard"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Destroy Morphaz"
+ ]
+}

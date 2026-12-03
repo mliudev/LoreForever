@@ -1,0 +1,71 @@
+{
+ "key": "quest:5001",
+ "type": "quest",
+ "name": "Bijou's Belongings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5001
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bijou needs your help recovering her missing belongings. She is working on behalf of the Horde, yet she has uncovered something about the Blackrock threat that concerns the Alliance too. If you find her things and bring them back, she will share what she knows.",
+ "sections": [
+  {
+   "title": "An Unlikely Bargain",
+   "body": "Caught in a tight spot, Bijou is willing to deal with an outsider from the Alliance. Her work serves the Horde, but the Blackrock danger she has uncovered reaches far beyond a band of orcs. She promises to pass that warning along to your people, if you track down her belongings first.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Bijou?",
+   "aliases": [
+    "who is bijou",
+    "bijou lore",
+    "bijou horde"
+   ],
+   "answer": "Bijou is an agent working for the Horde who has uncovered vital intelligence about the Blackrock threat. Though she is no friend to the Alliance, she is willing to trade what she knows for help recovering her belongings."
+  },
+  {
+   "q": "Why does Bijou help the Alliance?",
+   "aliases": [
+    "why bijou help alliance",
+    "bijou alliance",
+    "why deal with alliance"
+   ],
+   "answer": "Bijou is no friend to the Alliance, but she is in a difficult spot and needs help. The Blackrock threat she has uncovered affects the Alliance's well-being as well as the Horde's, so she offers to share her findings if you recover her belongings."
+  },
+  {
+   "q": "What is the Blackrock threat?",
+   "aliases": [
+    "blackrock threat",
+    "blackrock orcs",
+    "what did bijou find"
+   ],
+   "answer": "Bijou warns that the Blackrock danger is bigger than just a band of orcs, and it threatens both the Horde and the Alliance. She will only share the full details once her belongings are returned."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "bijou",
+  "bijou's belongings",
+  "blackrock",
+  "horde",
+  "orcs",
+  "troll"
+ ],
+ "related": [
+  "topic:horde",
+  "topic:alliance",
+  "topic:troll",
+  "quest:4982"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bijou's Belongings"
+ ]
+}

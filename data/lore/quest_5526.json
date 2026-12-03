@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "Into Dire Maul",
-   "body": "The Felvine lies within Dire Maul, guarded by Alzzin the Wildshaper. Rabine Saturna awaits in Nighthaven, Moonglade, with need of a shard from that growth. You carry the Reliquary of Purity to seal the piece safely inside before bringing it back to her.",
+   "body": "The Felvine lies within Dire Maul, guarded by Alzzin the Wildshaper. Rabine Saturna awaits in Nighthaven, Moonglade, with need of a shard from that growth. You carry the Reliquary of Purity to seal the piece safely inside before bringing it back to him.",
    "spoiler": 0
   }
  ],
@@ -63,7 +63,7 @@
   "subzone:dire-maul",
   "quest:1123",
   "subzone:nighthaven",
-  "quest:5921"
+  "zone:moonglade"
  ],
  "style": 2,
  "attribution": [

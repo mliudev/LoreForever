@@ -36,9 +36,12 @@
   <Script file="JourneyRecord.lua"/>
   <Script file="Companion.lua"/>
   <Script file="Strip.lua"/>
+  <Script file="Kills.lua"/>
+  <Script file="Skills.lua"/>
   <Script file="Sky.lua"/>
   <Script file="Options.lua"/>
   <Script file="Voice.lua"/>
+  <Script file="SpokenCompat.lua"/>
   <Script file="VoiceOffer.lua"/>
   <Script file="Moments.lua"/>
   <Script file="Hooks.lua"/>
@@ -53,6 +56,8 @@
   <Script file="Road.lua"/>
   <Script file="Slip.lua"/>
   <Script file="UI.lua"/>
+  <Script file="Playlist.lua"/>
+  <Script file="Player.lua"/>
   <Script file="ClipReport.lua"/>
   <Script file="Subtitles.lua"/>
   <Script file="Move.lua"/>

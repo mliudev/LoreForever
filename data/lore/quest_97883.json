@@ -1,0 +1,71 @@
+{
+ "key": "quest:97883",
+ "type": "quest",
+ "name": "End of the Dark Horde",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97883
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Major Mattingly waits at the gates of Stormwind for the head of Rend Blackhand. You carry proof of a great victory over the Dark Horde. When you bring it to him, he and his men will proclaim the triumph to inspire the Alliance.",
+ "sections": [
+  {
+   "title": "Victory at the Gates",
+   "body": "The head of Rend Blackhand rests in your hands, won from the Dark Horde. Stormwind's gates stand ahead, where Major Mattingly keeps watch with his men. They mean to cry this triumph aloud so the whole Alliance takes heart. Every enemy will remember the justice done this day.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Major Mattingly?",
+   "aliases": [
+    "major mattingly",
+    "who is mattingly"
+   ],
+   "answer": "Major Mattingly is an officer stationed at the gates of Stormwind. He and his men stand ready to proclaim your victory over Rend Blackhand to the city."
+  },
+  {
+   "q": "Why does Major Mattingly want Blackhand's head?",
+   "aliases": [
+    "why bring blackhands head",
+    "rend blackhand head"
+   ],
+   "answer": "Major Mattingly wants to display the head of Rend Blackhand at Stormwind's gates. He believes the triumph will inspire the rest of the Alliance and serve as a warning to its enemies."
+  },
+  {
+   "q": "Where do I find Major Mattingly?",
+   "aliases": [
+    "where is mattingly",
+    "mattingly location"
+   ],
+   "answer": "Major Mattingly waits at the gates of Stormwind."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As a champion of the Alliance, your victory over Rend Blackhand is meant to rally the entire faction and remind its enemies of Stormwind's strength."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "blackhand",
+  "dark horde",
+  "end of the dark horde",
+  "major mattingly",
+  "rend blackhand",
+  "stormwind"
+ ],
+ "related": [
+  "npc:major-mattingly",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: End of the Dark Horde"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "key": "quest:5803",
+ "type": "quest",
+ "name": "Araj's Scarab",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5803
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Alchemist Arbington at Chillwind Point seeks Araj's Scarab. To claim it for him, you must destroy Araj the Summoner in the Western Plaguelands and bring the scarab back.",
+ "sections": [
+  {
+   "title": "The Summoner's Scarab",
+   "body": "Araj the Summoner holds Araj's Scarab, and Alchemist Arbington wants it brought to him. You are asked to destroy the summoner and carry the scarab back to Chillwind Point in the Western Plaguelands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Araj's Scarab?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking for the scarab"
+   ],
+   "answer": "Alchemist Arbington at Chillwind Point in the Western Plaguelands wants Araj's Scarab brought to him."
+  },
+  {
+   "q": "Where do I bring Araj's Scarab?",
+   "aliases": [
+    "where is alchemist arbington",
+    "where to turn in"
+   ],
+   "answer": "You bring Araj's Scarab to Alchemist Arbington at Chillwind Point in the Western Plaguelands."
+  },
+  {
+   "q": "Who do I need to destroy for the scarab?",
+   "aliases": [
+    "who has araj's scarab",
+    "who is araj"
+   ],
+   "answer": "You must destroy Araj the Summoner to take Araj's Scarab."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alchemist arbington",
+  "araj the summoner",
+  "araj's scarab",
+  "chillwind point",
+  "scarab",
+  "western plaguelands"
+ ],
+ "related": [
+  "zone:westernplaguelands",
+  "subzone:chillwind-point"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Araj's Scarab"
+ ]
+}

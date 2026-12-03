@@ -1,0 +1,63 @@
+{
+ "key": "quest:5102",
+ "type": "quest",
+ "name": "General Drakkisath's Demise",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5102
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marshal Maxwell wants General Drakkisath dead. You are asked to make the journey to Blackrock Spire and slay the general. Once Drakkisath falls, you return to Marshal Maxwell to report.",
+ "sections": [
+  {
+   "title": "Orders for Blackrock Spire",
+   "body": "Blackrock Spire holds General Drakkisath, and Marshal Maxwell has called on you to end him. You head into the spire to face the general and bring about his downfall. When the deed is done, Marshal Maxwell awaits your return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you after General Drakkisath?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking for drakkisath"
+   ],
+   "answer": "Marshal Maxwell sends you to deal with General Drakkisath. You report back to him once the general is slain."
+  },
+  {
+   "q": "Where is General Drakkisath?",
+   "aliases": [
+    "where to find drakkisath",
+    "drakkisath location"
+   ],
+   "answer": "General Drakkisath is in Blackrock Spire. You must travel there to confront him."
+  },
+  {
+   "q": "Who do you return to after slaying General Drakkisath?",
+   "aliases": [
+    "who to turn in",
+    "where to report after drakkisath"
+   ],
+   "answer": "You return to Marshal Maxwell once General Drakkisath has been destroyed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "demise",
+  "drakkisath",
+  "general drakkisath",
+  "marshal maxwell"
+ ],
+ "related": [
+  "npc:marshal-maxwell"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: General Drakkisath's Demise"
+ ]
+}

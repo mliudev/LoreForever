@@ -1,0 +1,65 @@
+{
+ "key": "quest:8250",
+ "type": "quest",
+ "name": "Magecraft",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8250
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent to find Sanath Lim-yo and gain passage to Archmage Xylem. Reaching the archmage means getting past Sanath first.",
+ "sections": [
+  {
+   "title": "Passage to the Archmage",
+   "body": "Archmage Xylem is waiting for you, and the way to him goes through Sanath Lim-yo. You need to find Sanath and earn passage to meet the archmage.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I need to see?",
+   "aliases": [
+    "who to find",
+    "who is sanath lim-yo",
+    "who is xylem"
+   ],
+   "answer": "You are looking for Sanath Lim-yo, who can grant you passage to Archmage Xylem."
+  },
+  {
+   "q": "Why am I looking for Sanath Lim-yo?",
+   "aliases": [
+    "why find sanath",
+    "what does sanath do"
+   ],
+   "answer": "Sanath Lim-yo controls the passage you need in order to reach Archmage Xylem."
+  },
+  {
+   "q": "How does Sanath Lim-yo react to me?",
+   "aliases": [
+    "sanath reaction",
+    "what does sanath say"
+   ],
+   "answer": "Sanath sneers at you before letting you know that Archmage Xylem is waiting."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "archmage xylem",
+  "magecraft",
+  "passage",
+  "sanath",
+  "sanath lim-yo",
+  "xylem"
+ ],
+ "related": [
+  "npc:archmage-xylem"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Magecraft"
+ ]
+}

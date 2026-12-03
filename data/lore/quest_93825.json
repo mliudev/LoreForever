@@ -1,0 +1,75 @@
+{
+ "key": "quest:93825",
+ "type": "quest",
+ "name": "Barkbound Blessings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93825
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Suma Mossmane seeks your help among the trees of Hyjal. Something pains her people, and they need Moonveil Moss to heal their hurt and bless the roots. You are asked to gather twelve clumps of this moss from the old trees and bring them back to her.",
+ "sections": [
+  {
+   "title": "Moss of the Old Trees",
+   "body": "The trees of Hyjal speak to Suma Mossmane and her people. On their bark grows Moonveil Moss, a soft green growth strong with the soul of the mountain. Suma Mossmane needs twelve clumps of it to mend what pains them and bless the roots. She sends you to the old trees where the mist clings and the sun stays hidden, so you can gather the moss from their bark and bring it back to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the moss?",
+   "aliases": [
+    "who is suma mossmane",
+    "who gives this quest",
+    "suma mossmane"
+   ],
+   "answer": "Suma Mossmane is the one asking for your help in Hyjal. She wants to learn if you are willing to aid her people and mend what pains them."
+  },
+  {
+   "q": "What is Moonveil Moss?",
+   "aliases": [
+    "moonveil moss",
+    "what does the moss do",
+    "why moonveil"
+   ],
+   "answer": "Moonveil Moss is a soft, green moss that grows on the bark of Hyjal's trees. It carries the strength of the mountain's soul."
+  },
+  {
+   "q": "Where can I find Moonveil Moss?",
+   "aliases": [
+    "where is moonveil moss",
+    "where to look for the moss",
+    "old trees hyjal"
+   ],
+   "answer": "It grows on the bark of the old trees in Hyjal, in places where the mist clings and the sun is hidden."
+  },
+  {
+   "q": "Why does Suma Mossmane need Moonveil Moss?",
+   "aliases": [
+    "why does she want moss",
+    "what is the moss for",
+    "bless roots"
+   ],
+   "answer": "Suma Mossmane and her people need twelve clumps of Moonveil Moss to heal their hurt, mend what pains them, and bless the roots."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkbound blessings",
+  "hyjal",
+  "moonveil moss",
+  "moss",
+  "old trees",
+  "roots",
+  "suma mossmane"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Barkbound Blessings"
+ ]
+}

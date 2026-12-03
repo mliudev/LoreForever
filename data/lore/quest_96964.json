@@ -1,0 +1,68 @@
+{
+ "key": "quest:96964",
+ "type": "quest",
+ "name": "A Clever Creature",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96964
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jereman needs a lasting power source for the hermit's plan. She sends you north into Dae'gun to find the fox Wild God, Renalard. With demons prowling that land, you must reach him and ask for his counsel.",
+ "sections": [
+  {
+   "title": "Seeking the Fox God",
+   "body": "The hermit's scheme cannot hold together without a strong, steady source of power. Jereman believes one creature holds the answer to that puzzle. She points you north to Dae'gun, a land troubled by demons, where the fox Wild God Renalard dwells. You are to seek him out and hear what he proposes.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Jereman sending me to see?",
+   "aliases": [
+    "who is renalard",
+    "fox wild god",
+    "who to speak to"
+   ],
+   "answer": "Jereman sends you to speak with Renalard, a fox Wild God. She believes he can solve the problem of finding a lasting power source for the hermit."
+  },
+  {
+   "q": "Where is Renalard?",
+   "aliases": [
+    "renalard location",
+    "where is dae'gun",
+    "where to go"
+   ],
+   "answer": "Renalard is to the north, in the demon-haunted area mortals call Dae'gun."
+  },
+  {
+   "q": "Why does Jereman want me to find Renalard?",
+   "aliases": [
+    "why find renalard",
+    "what does jereman want",
+    "hermit energy source"
+   ],
+   "answer": "The hermit's plan needs a potent energy source that will not collapse. Jereman hopes Renalard has a solution to that puzzle."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dae'gun",
+  "demons",
+  "fox",
+  "hermit",
+  "jereman",
+  "renalard",
+  "wild god"
+ ],
+ "related": [
+  "quest:165"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Clever Creature"
+ ]
+}

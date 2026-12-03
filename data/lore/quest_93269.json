@@ -1,0 +1,67 @@
+{
+ "key": "quest:93269",
+ "type": "quest",
+ "name": "Top of the Post",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93269
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have recovered the mail in Everlook and now need to carry it up to Mount Hyjal. Innkeeper Sebelia waits on the summit for word from abroad. Folks on the mountain have been too busy with their own troubles to handle everyday deliveries.",
+ "sections": [
+  {
+   "title": "Mail for the Summit",
+   "body": "The long climb from Everlook to the summit of Mount Hyjal lies ahead of you. With the recovered mail in hand, you are the one bringing news from abroad to those who wait above. Innkeeper Sebelia will see that every letter reaches the right hands once you arrive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for the mail on Mount Hyjal?",
+   "aliases": [
+    "who wants the mail",
+    "who is innkeeper sebelia",
+    "sebelia hyjal"
+   ],
+   "answer": "Innkeeper Sebelia is waiting on the summit of Mount Hyjal. She plans to distribute the mail from abroad to the right people."
+  },
+  {
+   "q": "Where did the mail come from?",
+   "aliases": [
+    "where is the mail from",
+    "everlook mail",
+    "top of the post location"
+   ],
+   "answer": "You recovered the mail in Everlook before setting out for Mount Hyjal."
+  },
+  {
+   "q": "Why hasn't anyone on Mount Hyjal handled the mail?",
+   "aliases": [
+    "why deliver mail",
+    "why are they busy on hyjal"
+   ],
+   "answer": "Everyone on the mountain has been so busy dealing with other problems that no one has had time for everyday details."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "everlook",
+  "innkeeper sebelia",
+  "mail",
+  "mount hyjal",
+  "sebelia",
+  "top of the post"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:everlook"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Top of the Post"
+ ]
+}

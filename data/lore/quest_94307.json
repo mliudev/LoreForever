@@ -1,0 +1,65 @@
+{
+ "key": "quest:94307",
+ "type": "quest",
+ "name": "Craftsman's Writ: Shadoweave Robe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94307
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Shadoweave Robe. The note lists the delivery place and the payment waiting for whoever brings it. Since the writ is transferable, any traveler who carries it can settle the deal.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "The Craftsman's Writ: Shadoweave Robe is written in faded ink and passes freely from hand to hand. A customer is waiting for one Shadoweave Robe at the marked delivery spot. You need to bring both the robe and the writ itself to finish the trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is requested",
+    "craftsman writ shadoweave robe",
+    "what do i need"
+   ],
+   "answer": "The writ asks for one Shadoweave Robe, delivered to the place marked on your map."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "keep writ in bag",
+    "need writ to turn in",
+    "complete the transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the robe to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "shadoweave robe",
+  "trade",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Shadoweave Robe"
+ ]
+}

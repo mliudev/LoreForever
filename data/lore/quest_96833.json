@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "A wounded traveler on the mountain begs you to warn others about Ghansurok, a vicious fel chimaera. The beast snatched him into the air, and though he escaped, its corrosive venom is too vile to mend. Others on the mountain need to know the danger before it strikes again.",
+ "summary": "A wounded traveler on the mountain begs you to warn others about Ghansurok, a vicious fel chimaera. The beast snatched him into the air, and though he escaped, its venom is too vile to mend. Others on the mountain need to know the danger before it strikes again.",
  "sections": [
   {
    "title": "Warning on the Mountain",
@@ -27,7 +27,7 @@
     "what is ghansurok",
     "fel chimaera"
    ],
-   "answer": "Ghansurok is an aggressive fel chimaera hunting on the mountain. It is bold enough to snatch a full-grown human into the air and carries a terribly corrosive venom."
+   "answer": "Ghansurok is an aggressive fel chimaera hunting on the mountain. It snatched a lone traveler into the air and left him with venom too vile to mend."
   },
   {
    "q": "What happened to the wounded man?",
@@ -53,7 +53,7 @@
     "why pass on a warning",
     "what is the warning for"
    ],
-   "answer": "The chimaera on the mountain have grown more vicious with every season. Others on the slopes need to know that Ghansurok is bold enough to carry off a grown human."
+   "answer": "Ghansurok nearly killed a lone traveler on the slopes with its vile bite. Passing along his warning gives others on the mountain a chance to stay clear of the beast."
   }
  ],
  "angles": [],
@@ -67,9 +67,7 @@
   "venom maws",
   "warning"
  ],
- "related": [
-  "topic:human"
- ],
+ "related": [],
  "style": 2,
  "attribution": [
   "In-game quest text: Venom Maws"

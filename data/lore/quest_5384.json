@@ -1,0 +1,70 @@
+{
+ "key": "quest:5384",
+ "type": "quest",
+ "name": "Kirtonos the Herald",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5384
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eva Sarkhoff sends you back into the Scholomance to face Kirtonos. You carry the Blood of Innocents to a brazier on the porch, where Kirtonos will appear to claim your soul. Only by destroying Kirtonos can you return to Eva Sarkhoff.",
+ "sections": [
+  {
+   "title": "Calling Forth Kirtonos",
+   "body": "A brazier waits on the porch inside the Scholomance. Eva Sarkhoff asks you to place the Blood of Innocents into it to draw Kirtonos out. Once summoned, the creature will come straight for your soul, so you have to hold your ground until Kirtonos is destroyed and you can return to Eva Sarkhoff.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks me to destroy Kirtonos?",
+   "aliases": [
+    "who gives this quest",
+    "who is eva sarkhoff",
+    "eva sarkhoff"
+   ],
+   "answer": "Eva Sarkhoff asks you to return to the Scholomance and destroy Kirtonos."
+  },
+  {
+   "q": "How do I summon Kirtonos?",
+   "aliases": [
+    "where is kirtonos",
+    "brazier location",
+    "blood of innocents"
+   ],
+   "answer": "Find the porch inside the Scholomance and place the Blood of Innocents in the brazier there. Kirtonos will come to claim your soul."
+  },
+  {
+   "q": "What happens after Kirtonos is destroyed?",
+   "aliases": [
+    "what do i do after",
+    "where to return",
+    "after killing kirtonos"
+   ],
+   "answer": "Once you destroy Kirtonos, return to Eva Sarkhoff."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blood of innocents",
+  "brazier",
+  "eva sarkhoff",
+  "kirtonos",
+  "kirtonos the herald",
+  "porch",
+  "scholomance"
+ ],
+ "related": [
+  "npc:eva-sarkhoff",
+  "subzone:scholomance-classic",
+  "quest:1066"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Kirtonos the Herald"
+ ]
+}
