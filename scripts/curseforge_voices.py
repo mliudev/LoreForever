@@ -206,6 +206,36 @@ def load_config(path: Path | None = None) -> list[dict]:
             raise Failure(f"{path.name}: {name}'s 'paused' is true or false")
         if p["paused"] and p["live"]:
             raise Failure(f"{path.name}: {name} is paused, so it isn't live (the add-on's file mustn't name it)")
+        has_r2_version = "r2_version" in p
+        if has_r2_version:
+            r2_ver = p["r2_version"]
+            if not isinstance(r2_ver, str) or not r2_ver.strip() or r2_ver != r2_ver.strip():
+                raise Failure(f"{path.name}: {name}'s 'r2_version' must be a non-empty string")
+            if r2_ver in (".", "..") or "/" in r2_ver or "\\" in r2_ver or "{v}" in r2_ver or any(c.isspace() for c in r2_ver):
+                raise Failure(f"{path.name}: {name}'s 'r2_version' is invalid: {r2_ver!r}")
+            if p["bundle"] or language_project(p):
+                raise Failure(f"{path.name}: {name}: 'r2_version' is only for narration projects, not bundles or translations")
+            from_names = [src] if isinstance(src, str) else list(src)
+            if any("{v}" in s for s in from_names):
+                raise Failure(f"{path.name}: {name}: 'r2_version' requires literal 'from' filenames without {{v}}")
+        if "sha256" in p:
+            if not has_r2_version:
+                raise Failure(f"{path.name}: {name}'s 'sha256' requires 'r2_version'")
+            from_names = [src] if isinstance(src, str) else list(src)
+            sha = p["sha256"]
+            if isinstance(sha, str):
+                if len(from_names) != 1:
+                    raise Failure(f"{path.name}: {name} has multiple 'from' zips, so 'sha256' must map each filename to its digest")
+                if not re.fullmatch(r"[0-9a-fA-F]{64}", sha):
+                    raise Failure(f"{path.name}: {name}'s 'sha256' must be a 64-char hex digest")
+            elif isinstance(sha, dict):
+                if set(sha.keys()) != set(from_names):
+                    raise Failure(f"{path.name}: {name}'s 'sha256' keys must match 'from' filenames")
+                for fname, digest in sha.items():
+                    if not isinstance(digest, str) or not re.fullmatch(r"[0-9a-fA-F]{64}", digest):
+                        raise Failure(f"{path.name}: {name}'s 'sha256' for {fname} must be a 64-char hex digest")
+            else:
+                raise Failure(f"{path.name}: {name}'s 'sha256' must be a 64-char hex string or a filename->digest map")
     for k in ("key", "name", "id", "slug"):
         seen = [p[k] for p in projects if p.get(k) is not None]
         if len(seen) != len(set(seen)):
@@ -933,13 +963,70 @@ def _manifest_project_fingerprint(project: dict, zips: dict[str, dict]) -> str |
     return fp
 
 
+def _expected_sha256(project: dict, source_name: str) -> str | None:
+    """Expected SHA-256 hex digest for a literal R2 source archive, if configured on the project."""
+    sha = project.get("sha256")
+    if isinstance(sha, str):
+        return sha
+    if isinstance(sha, dict):
+        return sha.get(source_name)
+    return None
+
+
+def _source_sha256_map(project: dict) -> dict[str, str] | None:
+    """Normalized {source_filename: sha256_hex} map when r2_version + sha256 cover every source."""
+    if not project.get("r2_version") or "sha256" not in project:
+        return None
+    srcs = sources(project)
+    if not srcs:
+        return None
+    out = {}
+    for s in srcs:
+        sha = _expected_sha256(project, s)
+        if not sha:
+            return None
+        out[s] = sha.lower()
+    return out
+
+
+def _r2_project_unchanged(project: dict, version: str, last: dict | None) -> bool:
+    """True when last state proves an r2_version project's uploaded file, version, folders, and source sha256 match."""
+    expected_map = _source_sha256_map(project)
+    return bool(
+        expected_map is not None
+        and isinstance(last, dict)
+        and type(last.get("file")) is int
+        and last["file"] > 0
+        and last.get("version") == version
+        and isinstance(last.get("fingerprint"), str)
+        and bool(last.get("fingerprint"))
+        and last.get("source_sha256") == expected_map
+        and last.get("folders") == sorted(project["folders"])
+    )
+
+
+def _file_sha256(path: Path) -> str:
+    """Compute SHA-256 hex digest of a file in streaming chunks."""
+    h = hashlib.sha256()
+    with path.open("rb") as fh:
+        while True:
+            chunk = fh.read(1 << 20)
+            if not chunk:
+                break
+            h.update(chunk)
+    return h.hexdigest()
+
+
 def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *, now: datetime | None = None) -> int:
     """Narration projects from the narration's own R2 release (scripts/release-narration.sh) or --dir:
     narration-latest.json points at the newest narration-<version>.json naming each download's newest file
     (<name>-<version>.zip, version <add-on>.<n>), and each project goes up at its newest source's or manifest's
-    version. One none of whose downloads is there yet is absent; one whose files match what was last sent is skipped."""
+    version (or its configured literal r2_version in R2 voices/). One none of whose downloads is there yet is absent;
+    one whose files match what was last sent is skipped."""
     now = now or datetime.now(timezone.utc)
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state(STATE_FILE)
+    has_r2_version = any(p.get("r2_version") for p in todo)
+    newest = "narration-manifest"
     with tempfile.TemporaryDirectory() as tmp:
         source_dir = Path(args.dir) if args.dir else Path(tmp, "release")
         source_dir.mkdir(parents=True, exist_ok=True)
@@ -948,56 +1035,74 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
                 latest_path = fetch_public(_public_url(NARRATION_TAG, "narration-latest.json"),
                                            source_dir / "narration-latest.json")
             except FileNotFoundError:
-                print(f"No narration-latest.json in R2 {NARRATION_TAG}/ yet; nothing to upload here.")
-                return 0
-            latest = json.loads(latest_path.read_text(encoding="utf-8"))
-            newest = latest.get("manifest") if isinstance(latest, dict) else None
-            if not isinstance(newest, str) or not re.fullmatch(r"narration-[\d.]+\.json", newest):
-                raise Failure(f"invalid narration-latest.json manifest pointer: {newest!r}")
-            fetch_public(_public_url(NARRATION_TAG, newest, latest.get("url")), source_dir / newest,
-                         expected_sha256=latest.get("sha256"))
-            try:
-                doc = json.loads((source_dir / newest).read_text(encoding="utf-8"))
-                zips = doc.get("zips") if isinstance(doc, dict) else None
-            except (OSError, ValueError, AttributeError):
-                doc, zips = None, None
-            if not isinstance(zips, dict):
-                raise Failure(f"{newest} in R2 {NARRATION_TAG}/ is invalid")
-        else:
-            have = {f.name for f in source_dir.iterdir()}
-            dated = [n for n in have if re.fullmatch(r"narration-[\d.]+\.json", n)]
-            if not dated:
-                print(f"No narration-<version>.json on the {NARRATION_TAG} release yet: narration still goes up with the "
-                      "add-on's releases; nothing to upload here.")
-                return 0
-            doc, zips = None, None   # the newest manifest that reads whole (one cut off halfway is passed over)
-            for newest in sorted(dated, key=lambda n: tuple(int(x) for x in re.findall(r"\d+", n)), reverse=True):
+                if not has_r2_version:
+                    print(f"No narration-latest.json in R2 {NARRATION_TAG}/ yet; nothing to upload here.")
+                    return 0
+                doc, zips = {}, {}
+            else:
+                latest = json.loads(latest_path.read_text(encoding="utf-8"))
+                newest = latest.get("manifest") if isinstance(latest, dict) else None
+                if not isinstance(newest, str) or not re.fullmatch(r"narration-[\d.]+\.json", newest):
+                    raise Failure(f"invalid narration-latest.json manifest pointer: {newest!r}")
+                fetch_public(_public_url(NARRATION_TAG, newest, latest.get("url")), source_dir / newest,
+                             expected_sha256=latest.get("sha256"))
                 try:
                     doc = json.loads((source_dir / newest).read_text(encoding="utf-8"))
                     zips = doc.get("zips") if isinstance(doc, dict) else None
                 except (OSError, ValueError, AttributeError):
                     doc, zips = None, None
-                if isinstance(zips, dict):
-                    break
-            if not isinstance(zips, dict):
-                raise Failure(f"no narration-<version>.json in {source_dir} reads whole")
-        manifest_ver = doc.get("version") if parse_version(doc.get("version")) else newest[len("narration-"):-len(".json")]
+                if not isinstance(zips, dict):
+                    raise Failure(f"{newest} in R2 {NARRATION_TAG}/ is invalid")
+        else:
+            have = {f.name for f in source_dir.iterdir()}
+            dated = [n for n in have if re.fullmatch(r"narration-[\d.]+\.json", n)]
+            if not dated:
+                if not has_r2_version:
+                    print(f"No narration-<version>.json on the {NARRATION_TAG} release yet: narration still goes up with the "
+                          "add-on's releases; nothing to upload here.")
+                    return 0
+                doc, zips = {}, {}
+            else:
+                doc, zips = None, None   # the newest manifest that reads whole (one cut off halfway is passed over)
+                for newest in sorted(dated, key=lambda n: tuple(int(x) for x in re.findall(r"\d+", n)), reverse=True):
+                    try:
+                        doc = json.loads((source_dir / newest).read_text(encoding="utf-8"))
+                        zips = doc.get("zips") if isinstance(doc, dict) else None
+                    except (OSError, ValueError, AttributeError):
+                        doc, zips = None, None
+                    if isinstance(zips, dict):
+                        break
+                if not isinstance(zips, dict):
+                    raise Failure(f"no narration-<version>.json in {source_dir} reads whole")
+        manifest_ver = doc.get("version") if parse_version(doc.get("version")) else (
+            newest[len("narration-"):-len(".json")] if newest.startswith("narration-") and newest.endswith(".json") else ""
+        )
         groups, pre_steps, absent, want, want_meta, project_versions = {}, {}, [], {}, {}, {}
         for p in todo:
             if p.get("bundle"):
                 continue
-            mine = [zips[s] for s in sources(p) if s in zips]
-            if len(mine) < len(sources(p)):   # a file from some of its downloads would drop the others' narration
-                absent.append({"project": p, "absent": f"{', '.join(s for s in sources(p) if s not in zips)} not in "
-                               f"{newest} (it still ships with the add-on's releases)", "action": "absent"})
-                continue
-            version = max((e["version"] for e in mine), key=parse_version)
+            r2_ver = p.get("r2_version")
+            if r2_ver:
+                version = r2_ver
+                known_fp = None
+            else:
+                mine = [zips[s] for s in sources(p) if s in zips]
+                if len(mine) < len(sources(p)):   # a file from some of its downloads would drop the others' narration
+                    absent.append({"project": p, "absent": f"{', '.join(s for s in sources(p) if s not in zips)} not in "
+                                   f"{newest} (it still ships with the add-on's releases)", "action": "absent"})
+                    continue
+                version = max((e["version"] for e in mine), key=parse_version)
+                known_fp = _manifest_project_fingerprint(p, zips)
             project_versions[p["key"]] = version
             last = state.get(str(p.get("id") or ""))
             if is_older_version(version, last):
                 pre_steps.setdefault(version, []).append({"project": p, "action": "older", "last": last})
                 continue
-            known_fp = _manifest_project_fingerprint(p, zips)
+            if r2_ver and _r2_project_unchanged(p, version, last):
+                pre_steps.setdefault(version, []).append({
+                    "project": p, "action": "unchanged", "last": last, "fingerprint": last["fingerprint"],
+                })
+                continue
             if known_fp is not None and last and last.get("fingerprint") == known_fp:
                 pre_steps.setdefault(version, []).append({
                     "project": p, "action": "unchanged", "last": last, "fingerprint": known_fp,
@@ -1011,7 +1116,17 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
                 continue
             groups.setdefault(version, []).append(p)
             for s in sources(p):
-                if s in zips:
+                if r2_ver:
+                    sha = _expected_sha256(p, s)
+                    prev_meta = want_meta.get(s)
+                    if s in want and (want[s] != s or (
+                            sha and prev_meta and prev_meta.get("sha256")
+                            and prev_meta["sha256"].lower() != sha.lower())):
+                        raise Failure(f"conflicting source expectations for {s}")
+                    want[s] = s
+                    want_meta[s] = {"file": s, **({"sha256": sha} if sha else (
+                        {"sha256": prev_meta["sha256"]} if prev_meta and prev_meta.get("sha256") else {}))}
+                elif s in zips:
                     want[s] = zips[s]["file"]
                     want_meta[s] = zips[s]
         for p in todo:
@@ -1047,11 +1162,23 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
                     futures = [pool.submit(fetch_public, url, dest, expected_sha256=sha) for url, dest, sha in to_fetch]
                     for fut in futures:
                         fut.result()
+        else:
+            for group in groups.values():
+                for p in group:
+                    if not p.get("r2_version"):
+                        continue
+                    for s in sources(p):
+                        expected = _expected_sha256(p, s)
+                        path = source_dir / s
+                        if expected and path.is_file():
+                            got = _file_sha256(path)
+                            if got != expected.lower():
+                                raise Failure(f"sha256 mismatch for {path}: got {got[:12]}, expected {expected.lower()[:12]}")
         for base, file in want.items():   # prepare() reads each source by its plain name
             if (source_dir / file).is_file() and file != base:
                 (source_dir / file).replace(source_dir / base)
         failed = send(absent, projects, state, "", token, args.dry_run, source=NARRATION_TAG)
-        for version in sorted(set(pre_steps) | set(groups), key=lambda v: parse_version(v) or ()):
+        for version in sorted(set(pre_steps) | set(groups), key=lambda v: (parse_version(v) or (), v)):
             steps = list(pre_steps.get(version, []))
             if version in groups:
                 steps.extend(plan(prepare(groups[version], source_dir, Path(tmp, "files", version), version, projects),
@@ -1172,6 +1299,10 @@ def send(steps: list[dict], projects: list[dict], state: dict, version: str, tok
                 entry = {"key": p["key"], "version": version, "file": file_id,
                          "fingerprint": s["fingerprint"], "counts": {f: n for f, _, n in parts},
                          "at": datetime.now(timezone.utc).isoformat(timespec="seconds")}
+                expected_map = _source_sha256_map(p)
+                if expected_map is not None:
+                    entry["source_sha256"] = expected_map
+                    entry["folders"] = sorted(p["folders"])
                 state[str(p["id"])] = entry
                 uploaded_entries[str(p["id"])] = entry
                 where = f"https://www.curseforge.com/wow/addons/{p['slug']}" if p.get("slug") else f"project {p['id']}"
