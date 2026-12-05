@@ -1,0 +1,64 @@
+{
+ "key": "quest:90750",
+ "type": "quest",
+ "name": "More Work?",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   90750
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Daythor wants you to thank a peasant who kept his camp fed and tended. The fighting is over, yet the man's name was never learned. Speak with him nearby and let him know his work is done.",
+ "sections": [
+  {
+   "title": "An Overlooked Hand",
+   "body": "Nearby, a peasant has spent the whole stay keeping Daythor and his companions tended and nourished. Battles draw the eye, yet those who feed and care for the camp are easily forgotten. Daythor realizes he does not even know the man's name. He asks you to walk over and tell the peasant that the job is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is the peasant?",
+   "aliases": [
+    "peasant name",
+    "who is he",
+    "unnamed peasant"
+   ],
+   "answer": "He is a worker who kept Daythor and his companions tended and nourished throughout their stay. Daythor admits he does not even know the man's name."
+  },
+  {
+   "q": "Why does Daythor want you to speak with him?",
+   "aliases": [
+    "why talk to peasant",
+    "what is this quest",
+    "daythor request"
+   ],
+   "answer": "Daythor feels that people like the peasant are often overlooked after a battle. He wants you to let the man know that the job is done."
+  },
+  {
+   "q": "What did the peasant do?",
+   "aliases": [
+    "peasant role",
+    "what did he do",
+    "why thank him"
+   ],
+   "answer": "He kept Daythor and the others well-tended and nourished during their stay."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "camp",
+  "daythor",
+  "more work",
+  "nourished",
+  "peasant"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: More Work?"
+ ]
+}

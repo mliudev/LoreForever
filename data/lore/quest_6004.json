@@ -1,0 +1,65 @@
+{
+ "key": "quest:6004",
+ "type": "quest",
+ "name": "Unfinished Business",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6004
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kirsta Deepshadow waits in the Western Plaguelands for word of Scarlet Crusade forces. She needs you to strike down two each of their medics, hunters, magi and knights before you return to her.",
+ "sections": [
+  {
+   "title": "The Scarlet Forces",
+   "body": "In the Western Plaguelands, Scarlet Medics, Scarlet Hunters, Scarlet Magi and Scarlet Knights hold the field. Kirsta Deepshadow has sent you out against all four ranks of the Scarlet Crusade. Once two of each have fallen by your hand, you are to make your way back to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends me on this quest?",
+   "aliases": [
+    "who gives unfinished business",
+    "who is kirsta deepshadow"
+   ],
+   "answer": "Kirsta Deepshadow, who waits in the Western Plaguelands, sends you out."
+  },
+  {
+   "q": "Which Scarlet forces do I need to kill?",
+   "aliases": [
+    "what to kill",
+    "scarlet targets"
+   ],
+   "answer": "You need to kill two Scarlet Medics, two Scarlet Hunters, two Scarlet Magi and two Scarlet Knights."
+  },
+  {
+   "q": "Where do I return when the work is done?",
+   "aliases": [
+    "where to go back",
+    "who to return to"
+   ],
+   "answer": "You return to Kirsta Deepshadow in the Western Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "kirsta deepshadow",
+  "scarlet hunters",
+  "scarlet knights",
+  "scarlet magi",
+  "scarlet medics",
+  "unfinished business",
+  "western plaguelands"
+ ],
+ "related": [
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unfinished Business"
+ ]
+}

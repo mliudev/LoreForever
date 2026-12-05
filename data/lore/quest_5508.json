@@ -1,0 +1,68 @@
+{
+ "key": "quest:5508",
+ "type": "quest",
+ "name": "Corruptor's Scourgestones",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5508
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Argent Dawn stands against the Scourge, and bringing down their leaders strikes them a crushing blow. Those who bring Corruptor's Scourgestones to the Dawn earn an Argent Dawn valor token. It marks you as a true hero in the cause of good.",
+ "sections": [
+  {
+   "title": "A Blow Against Leaders",
+   "body": "Every effort against the Scourge matters to the Argent Dawn. Yet taking down one of their leaders delivers a crushing defeat to the enemy. When you prove such a victory with Corruptor's Scourgestones, the Dawn awards you a valor token. Only true heroes in the cause of good earn that mark.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is an Argent Dawn valor token?",
+   "aliases": [
+    "valor token",
+    "argent dawn valor token",
+    "what does valor token mean"
+   ],
+   "answer": "An Argent Dawn valor token is a mark awarded by the Argent Dawn to true heroes in the cause of good. You earn one by proving you have taken down one of the Scourge's leaders."
+  },
+  {
+   "q": "Why does the Argent Dawn want Corruptor's Scourgestones?",
+   "aliases": [
+    "why corruptor scourgestones",
+    "scourgestones meaning",
+    "why they want these"
+   ],
+   "answer": "The Argent Dawn values every effort against the Scourge, but defeating one of their leaders deals them a crushing blow. Corruptor's Scourgestones prove you have struck that kind of victory."
+  },
+  {
+   "q": "Who are the Argent Dawn fighting here?",
+   "aliases": [
+    "who is the enemy",
+    "who are we fighting",
+    "scourge leaders"
+   ],
+   "answer": "The Argent Dawn fights against the Scourge and their leaders. Striking down those leaders is one of the strongest ways to weaken them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "corruptor's scourgestones",
+  "scourge",
+  "scourge leaders",
+  "scourgestones",
+  "valor token"
+ ],
+ "related": [
+  "topic:argent-dawn",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corruptor's Scourgestones"
+ ]
+}

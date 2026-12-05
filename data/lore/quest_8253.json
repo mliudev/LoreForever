@@ -11,16 +11,16 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Morphaz must be destroyed for an arcane crafter who seeks the drake's power. You are asked to bring down Morphaz so the crafter can restore their lost skill.",
+ "summary": "Archmage Xylem sends you after the green drake Morphaz in the Sunken Temple of Atal'Hakkar. Years ago, Morphaz ambushed Xylem and swallowed his apprentice, who carried a rare Arcane Shard.",
  "sections": [
   {
    "title": "The Drake Morphaz",
-   "body": "An arcane forger has sent you against the drake Morphaz. Their power to shape the arcane has been diminished, and they are relying on you to face the beast.",
+   "body": "Deep inside the sunken temple, Morphaz guards the chamber where he once devoured Xylem's apprentice whole. Xylem asks you to gather strong allies, face the drake, and cut the Arcane Shard free from its belly.",
    "spoiler": 0
   },
   {
    "title": "The Shard Restored",
-   "body": "With Morphaz defeated, the shard returns having grown strong on the drake's energy over many years. That stored power restores the crafter's full ability to forge the arcane. Having nothing more to ask of you, they offer their first new creations as yours.",
+   "body": "With Morphaz defeated, the shard returns having grown strong on the drake's energy over many years. That stored power restores Archmage Xylem's full ability to forge the arcane. Having nothing more to ask of you, he offers his first new creations as yours.",
    "spoiler": 1
   }
  ],
@@ -31,7 +31,7 @@
     "morphaz",
     "what is morphaz"
    ],
-   "answer": "Morphaz is a drake that an arcane crafter wants destroyed."
+   "answer": "Morphaz is a green drake lurking inside the Sunken Temple of Atal'Hakkar that Archmage Xylem wants destroyed."
   },
   {
    "q": "Why does the crafter want Morphaz destroyed?",
@@ -39,7 +39,7 @@
     "why kill morphaz",
     "why destroy morphaz"
    ],
-   "answer": "The crafter's ability to forge the arcane has been diminished, and they are relying on you to bring down the drake."
+   "answer": "Years ago, Morphaz ambushed Archmage Xylem and swallowed his apprentice along with a rare Arcane Shard that Xylem wants recovered."
   },
   {
    "q": "Is there more to do for the crafter?",
@@ -47,7 +47,7 @@
     "anything else after morphaz",
     "last step"
    ],
-   "answer": "This is the final request the arcane crafter has for you."
+   "answer": "This is the final request Archmage Xylem has for you."
   }
  ],
  "angles": [],

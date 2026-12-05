@@ -974,7 +974,8 @@ function sched.onSkyUp()
 end
 
 local function owing()
-  return ((ns.Own and ns.Own.Pending()) or (ns.Down and ns.Down.Pending())) and Strip.Asking and Strip.Asking()
+  if ns.Down and ns.Down.Pending() then return true end
+  return ns.Own and ns.Own.Pending()
 end
 
 local function idlePage(payload)
@@ -1171,9 +1172,15 @@ local function paint()
     ns.Sky.Paint({})
   end
   lastPaint, stale, sched.soon = now(), sched.soon, false
+  if showing and not Strip.Showing() then Strip.Update() end
 end
 
 function Strip.Touch() stale = true end
+
+function Strip.Wake()
+  stale = true
+  if Strip.Showing() ~= showing then Strip.Update() end
+end
 
 function Strip.SetRing(bytes)
   sched.ring = type(bytes) == "table" and bytes or nil
@@ -1517,7 +1524,9 @@ end
 function Strip.Showing()
   if ns.Sky.Moving() then return true end
   if not Strip.On() then return false end
-  return (Strip.Always() or asking() or moment ~= nil or sched.ring ~= nil or arr.glance ~= nil) and true or false
+  local downPending = ns.Down and ns.Down.Pending and ns.Down.Pending()
+  local ownPending = ns.Own and ns.Own.Pending and ns.Own.Pending()
+  return (Strip.Always() or asking() or moment ~= nil or sched.ring ~= nil or arr.glance ~= nil or downPending or ownPending) and true or false
 end
 
 function Strip.ToggleSky()

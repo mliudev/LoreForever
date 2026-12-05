@@ -1,0 +1,75 @@
+{
+ "key": "quest:92833",
+ "type": "quest",
+ "name": "Ve'han's Fall",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92833
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ve'han Talongrasp has claimed the Nordrassil Lodge beneath the great tree as his lair. Shielded by stolen power, he holds the place against those who would bring him to justice. You are sent with the Staff of the Mountain to strip away his magic and destroy him.",
+ "sections": [
+  {
+   "title": "Beneath the Great Tree",
+   "body": "Under the boughs of Nordrassil, the Nordrassil Lodge has fallen into the hands of Ve'han Talongrasp. Stolen power shields him there, keeping his enemies at bay. You carry the Staff of the Mountain to put its magic to the test. Only by dispelling his ward can you strip away his protection and end his hold on the lodge.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Summit's Threat",
+   "body": "With Ve'han Talongrasp defeated, his cult falls into disarray. The defenders on Mount Hyjal can bolster their lines and hope to retake part of the summit. Yet Ve'han answered to a far greater master, the Wild King. If the Blackthorne Pact harms more of the Wild Gods, the balance of nature on the mountain could be damaged forever.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ve'han Talongrasp?",
+   "aliases": [
+    "who is vehan",
+    "vehan talongrasp"
+   ],
+   "answer": "Ve'han Talongrasp is a wielder of stolen power who has made the Nordrassil Lodge his lair. He relies on magic to shield himself from anyone who tries to bring him to justice."
+  },
+  {
+   "q": "Where is Ve'han hiding?",
+   "aliases": [
+    "where is vehan",
+    "nordrassil lodge"
+   ],
+   "answer": "Ve'han has claimed the Nordrassil Lodge as his lair. It stands beneath the boughs of the great tree, Nordrassil, on Mount Hyjal."
+  },
+  {
+   "q": "What is the Staff of the Mountain for?",
+   "aliases": [
+    "staff of the mountain",
+    "how to dispel vehan"
+   ],
+   "answer": "The Staff of the Mountain holds magic meant to strip Ve'han Talongrasp of his stolen power. You use it to dispel the ward protecting him so he can be destroyed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackthorne pact",
+  "mount hyjal",
+  "nordrassil",
+  "nordrassil lodge",
+  "staff of the mountain",
+  "ve'han",
+  "ve'han talongrasp",
+  "wild king"
+ ],
+ "related": [
+  "quest:90647",
+  "topic:nordrassil",
+  "zone:hyjal",
+  "quest:95006",
+  "quest:456"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ve'han's Fall"
+ ]
+}

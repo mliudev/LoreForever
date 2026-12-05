@@ -3,13 +3,13 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.26.0",
-  released = "2026-12-03",
+  version = "1.27.0",
+  released = "2026-12-05",
   items = {
-    { "Four new troll voices", "added four new troll narrator voices for quest givers across Azeroth.", "Four new troll voices:" },
-    { "Community lore & narration", "added 65 new entries and 294 community-contributed lines across six languages, plus new voice recordings.", "Community lore & narration:" },
-    { "Updated translations", "expanded Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations across quests, lore, and interface text.", "Updated translations:" },
-    { "Smoother audio & quest playback", "streamlined in-game audio queuing and playback controls for faster, cleaner responsiveness.", "Smoother audio & quest playback:" },
-    { "", "Corrected lore in 21 entries.", "" },
+    { "Faster companion sync", "moved live bag, gear, quest, and talent sync to passive background updates, eliminating voice-button delay and keeping bag updates current.", "Faster companion sync:" },
+    { "Live dungeon party tracking", "added real-time party position and instance tracking for in-dungeon map views.", "Live dungeon party tracking:" },
+    { "Polish font & translation support", "bundled Polish/Latin-Extended Alegreya fonts and expanded Polish, Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations.", "Polish font & translation support:" },
+    { "New Orc voices & community lore", "added new Orc quest-giver narration voices and 64 new community-contributed lore entries (108 lines).", "New Orc voices & community lore:" },
+    { "", "Corrected lore in 19 entries.", "" },
   },
 }

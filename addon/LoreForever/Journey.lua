@@ -1760,7 +1760,7 @@ do
     mapButton:Hide()
     Journey.mapButton = mapButton
 
-    local who = T.Ink(view:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "inkNote")
+    local who = T.Ink(view:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
     who:SetPoint("TOPLEFT", head, "BOTTOMLEFT", 0, -4)
     who:SetPoint("RIGHT", view, "RIGHT", -10, 0)
     who:SetJustifyH("LEFT")
@@ -1771,7 +1771,7 @@ do
     numbers:SetPoint("TOPLEFT", who, "BOTTOMLEFT", 0, -2)
     numbers:SetPoint("RIGHT", view, "RIGHT", -10, 0)
     numbers:SetHeight(20)
-    local stats = T.Ink(numbers:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "ink")
+    local stats = T.Ink(numbers:CreateFontString(nil, "OVERLAY", T.font.small), "ink")
     stats:SetPoint("TOPLEFT", 0, -4)
     stats:SetPoint("RIGHT")
     stats:SetJustifyH("LEFT")
@@ -1807,7 +1807,7 @@ do
     if ns.JourneyRecord then
       Journey.copyButton = ns.JourneyRecord.Attach(view, sync)
     end
-    local note = T.Ink(view:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "inkNote")
+    local note = T.Ink(view:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
     note:SetPoint("BOTTOMLEFT", 10, 36)
     note:SetPoint("RIGHT", view, "RIGHT", -10, 0)
     note:SetJustifyH("LEFT")
@@ -1842,7 +1842,7 @@ do
       Journey.card = Journey.CreateCard(view, Journey.map)
     end
 
-    local empty = T.Ink(view:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "inkNote")
+    local empty = T.Ink(view:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
     empty:SetPoint("TOPLEFT", 10, -(LIST_TOP + 6))
     empty:SetPoint("RIGHT", view, "RIGHT", -10, 0)
     empty:SetJustifyH("LEFT")
@@ -2264,10 +2264,10 @@ do
       c.lines[#c.lines + 1] = fs
       return T.Ink(fs, muted and "inkNote" or "ink")
     end
-    c.title = text("GameFontHighlight", 0)
-    c.sub = text("GameFontHighlightSmall", -17, true)
-    c.when = text("GameFontHighlightSmall", -31, true)
-    c.rel = text("GameFontHighlightSmall", -45, true)
+    c.title = text(T.font.body, 0)
+    c.sub = text(T.font.small, -17, true)
+    c.when = text(T.font.small, -31, true)
+    c.rel = text(T.font.small, -45, true)
     -- The lines run to the card's right edge, less `right` (the picture's room when there is one).
     function c.Fit(right)
       if c.right == right then return end
@@ -2493,8 +2493,8 @@ do
         return muted and T.Muted(fs) or fs
       end
       win.where = text(T.font.control, win.pic, 10)
-      win.when = text("GameFontHighlightSmall", win.where, 4, true)
-      win.cap = text("GameFontHighlight", win.when, 8)
+      win.when = text(T.font.small, win.where, 4, true)
+      win.cap = text(T.font.body, win.when, 8)
       win.closeButton:SetScript("OnClick", function() win:Hide() end)
       win:SetScript("OnShow", function() panelEscapes(false) end)
       -- The panel takes Escape again a frame later (as after the large map), unless the large map is open.
@@ -2553,10 +2553,10 @@ do
     local r = Journey.rows[i]
     if r then return r end
     local UI = ns.UI
-    r = UI.TextButton(Journey.content, 200, ROW_H - 2, "GameFontHighlight", T.color.inkRow, true)
+    r = UI.TextButton(Journey.content, 200, ROW_H - 2, T.font.body, T.color.inkRow, true)
     r.text:SetJustifyH("LEFT")
     if r.text.SetWordWrap then r.text:SetWordWrap(false) end
-    r.sub = T.Ink(r:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "inkNote")
+    r.sub = T.Ink(r:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
     r.sub:SetJustifyH("LEFT")
     if r.sub.SetWordWrap then r.sub:SetWordWrap(false) end
     r.dot = r:CreateTexture(nil, "OVERLAY")

@@ -1,0 +1,66 @@
+{
+ "key": "quest:92591",
+ "type": "quest",
+ "name": "Final Death",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92591
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Survivors on the mountain cannot escape while the Scourge blocks their way. A powerful lich raises the fallen skeletons again and sends them back into battle. You are asked to burn its bone pile in the ruins with a torch and bring back its amulet.",
+ "sections": [
+  {
+   "title": "Trapped on the Mountain",
+   "body": "The Scourge has cut off every attempt to flee the mountain. Whenever the survivors strike down the dead, a lich raises their remains to fight once more. In the ruins, the lich keeps a pile of bones to rebuild its skeletons. Burning that pile with the Survivor's Torch will draw the lich out so you can claim the Reanimator's Amulet and end its threat.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why can't the survivors leave the mountain?",
+   "aliases": [
+    "why trapped on mountain",
+    "why can't they escape"
+   ],
+   "answer": "The Scourge blocks their escape, and a powerful lich keeps raising the dead they destroy. Until that lich is gone, they cannot get away safely."
+  },
+  {
+   "q": "What does the torch do?",
+   "aliases": [
+    "survivor's torch",
+    "why burn the bone pile"
+   ],
+   "answer": "You use the Survivor's Torch to set fire to the lich's bone pile in the ruins. The lich uses those bones to rebuild skeletons, so burning them will force it to respond."
+  },
+  {
+   "q": "Why do they want the Reanimator's Amulet?",
+   "aliases": [
+    "reanimator's amulet",
+    "why bring the amulet"
+   ],
+   "answer": "The survivors want to destroy the Reanimator's Amulet so they can be rid of the lich for good."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bone pile",
+  "final death",
+  "lich",
+  "mountain",
+  "reanimator's amulet",
+  "ruins",
+  "scourge",
+  "survivor's torch"
+ ],
+ "related": [
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Final Death"
+ ]
+}

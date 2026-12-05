@@ -341,12 +341,13 @@ local function gradient(tex, orient, from, to) return T.Gradient(tex, orient, fr
 
 local function subtitleFont()
   local name = "LoreForeverFontSubtitle"
-  local base = _G.GameFontHighlight
-  if not (CreateFont and base and base.GetFont) then return "GameFontHighlightLarge" end
+  local base = (T and T.font and _G[T.font.body]) or _G.GameFontHighlight
+  local fallback = (T and T.font and T.font.bodyLarge) or "GameFontHighlightLarge"
+  if not (CreateFont and base and base.GetFont) then return fallback end
   local f = _G[name] or CreateFont(name)
   if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
   local file, _, flags = base:GetFont()
-  if not file then return "GameFontHighlightLarge" end
+  if not file then return fallback end
   f:SetFont(file, FONT_SIZE, flags or "")
   f:SetTextColor(1, 1, 1, 1)
   f:SetShadowColor(0, 0, 0, 1)

@@ -1,0 +1,86 @@
+{
+ "key": "quest:92169",
+ "type": "quest",
+ "name": "Paying Back the Pact",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92169
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Apostate druids calling themselves the Blackthorne Pact have seized Hyjal Summit. They blame Malfurion Stormrage for costing them their immortality and mean to take back that power. With the Staff of the Mountain in hand, you are sent to strip away their protective wards and stop them.",
+ "sections": [
+  {
+   "title": "Apostates on the Summit",
+   "body": "On the Summit of Eternity, the Blackthorne Pact holds the high ground. These violent druids turned away from their old path after losing their immortality, and they lay that loss at Malfurion Stormrage's feet. Now they shield themselves with wards of strange magic. You carry the Staff of the Mountain to break those wards on ten of their members and cut their hold on Hyjal Summit short.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are the Blackthorne Pact?",
+   "aliases": [
+    "blackthorne pact",
+    "who are these druids",
+    "apostate druids"
+   ],
+   "answer": "The Blackthorne Pact is a violent group of apostate druids who have taken over Hyjal Summit. They blame Malfurion Stormrage for robbing them of their immortality and have sworn to reclaim that lost power."
+  },
+  {
+   "q": "Why do they blame Malfurion Stormrage?",
+   "aliases": [
+    "why mad at malfurion",
+    "malfurion immortality",
+    "blackthorne motive"
+   ],
+   "answer": "They hold Malfurion Stormrage responsible for forcing them to give up their immortality. Now they seek to take back the power they lost."
+  },
+  {
+   "q": "What does the Staff of the Mountain do?",
+   "aliases": [
+    "staff of the mountain",
+    "how to remove wards",
+    "blackthorne wards"
+   ],
+   "answer": "The Staff of the Mountain responds to the magic shielding the Blackthorne druids and dispels their protective wards. Once their wards are gone, they can be slain."
+  },
+  {
+   "q": "Where are the Blackthorne druids?",
+   "aliases": [
+    "where is blackthorne pact",
+    "summit of eternity",
+    "hyjal summit"
+   ],
+   "answer": "They are gathered around Hyjal Summit, on the Summit of Eternity."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you face apostates who have turned against Malfurion Stormrage and their own former path. They seek to reclaim the immortality that was given up, and you are called to stop them."
+  }
+ ],
+ "keywords": [
+  "apostate druids",
+  "blackthorne pact",
+  "hyjal summit",
+  "immortality",
+  "malfurion stormrage",
+  "paying back the pact",
+  "staff of the mountain",
+  "summit of eternity",
+  "wards"
+ ],
+ "related": [
+  "quest:90647",
+  "npc:malfurion-stormrage",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Paying Back the Pact"
+ ]
+}

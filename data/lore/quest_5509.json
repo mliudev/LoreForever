@@ -1,0 +1,65 @@
+{
+ "key": "quest:5509",
+ "type": "quest",
+ "name": "Invader's Scourgestones",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5509
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Argent Dawn grants you a valor token for bringing in Invader's Scourgestones. Each token marks another step in turning the tide against the Scourge. With more heroes fighting in their own lands, the Argent Dawn prepares to stand at the forefront when the time comes to face the Scourge's greatest evil.",
+ "sections": [
+  {
+   "title": "Turning the Tide",
+   "body": "Every Argent Dawn valor token handed out shows that the fight against the Scourge is gaining ground. By proving your courage to earn one for Invader's Scourgestones, you strengthen the ranks of those who stand against the undead. When the time comes to wage war on the ultimate evil of the Scourge, the Argent Dawn means to lead the charge, and they hope your valor will carry the day.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I get for Invader's Scourgestones?",
+   "aliases": [
+    "invader scourgestones",
+    "valor token",
+    "argent dawn token"
+   ],
+   "answer": "The Argent Dawn grants you an Argent Dawn valor token. Each token is a sign of the tide turning against the Scourge."
+  },
+  {
+   "q": "Why does the Argent Dawn want Invader's Scourgestones?",
+   "aliases": [
+    "why argent dawn wants scourgestones",
+    "scourgestones purpose"
+   ],
+   "answer": "They use the valor tokens they hand out to mark the growing strength of heroes fighting the Scourge in their own lands. The Argent Dawn intends to stand at the forefront when the time comes to wage war on the Scourge's ultimate evil."
+  },
+  {
+   "q": "Who are the Argent Dawn preparing to fight?",
+   "aliases": [
+    "who is argent dawn fighting",
+    "argent dawn enemy"
+   ],
+   "answer": "The Argent Dawn is rallying heroes to fight the Scourge. They aim to lead the charge when the time comes to confront the Scourge's greatest evil."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "invader's scourgestones",
+  "scourge",
+  "scourgestones",
+  "valor token"
+ ],
+ "related": [
+  "topic:argent-dawn",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Invader's Scourgestones"
+ ]
+}

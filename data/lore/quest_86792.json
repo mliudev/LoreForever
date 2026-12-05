@@ -1,0 +1,75 @@
+{
+ "key": "quest:86792",
+ "type": "quest",
+ "name": "Thinning Their Forces",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86792
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Outside Legashi Stronghold, Korsa needs help against the satyr within. After his party was discovered and overwhelmed, he was the only one to escape. He cannot face the Legashi alone or return to Rageroar in shame, so he asks you to strike their stronghold and thin their ranks.",
+ "sections": [
+  {
+   "title": "Outside Legashi Stronghold",
+   "body": "Korsa stands outside Legashi Stronghold with a bitter loss behind him. When the satyr discovered his party inside, the Legashi proved far fiercer than those in the outer camps. One companion fell, another was captured, and Korsa alone made it back alive.\n\nHe refuses to return to Rageroar in defeat, yet he cannot take on the stronghold by himself. He asks you to enter the Legashi stronghold and cut down their Hellraisers, Soulstealers, and Blackguards. If their numbers drop, Korsa hopes to strike while the satyr are still reeling.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Korsa?",
+   "aliases": [
+    "who is korsa",
+    "korsa outside stronghold"
+   ],
+   "answer": "Korsa is a survivor waiting outside Legashi Stronghold. He escaped when his party was overwhelmed by the satyr inside, and he refuses to return to Rageroar in shame."
+  },
+  {
+   "q": "What happened to Korsa's party?",
+   "aliases": [
+    "what happened to his party",
+    "korsa companions"
+   ],
+   "answer": "The satyr inside Legashi Stronghold discovered Korsa's party and overwhelmed them. One companion was slain, another was captured, and only Korsa managed to retreat."
+  },
+  {
+   "q": "Why does Korsa want the Legashi satyr killed?",
+   "aliases": [
+    "why kill legashi",
+    "why thin their forces"
+   ],
+   "answer": "Korsa cannot fight the stronghold alone, nor can he face Rageroar after his defeat. Weakening the Legashi forces gives him a chance to strike while the satyr are depleted."
+  },
+  {
+   "q": "Which satyr does Korsa want slain?",
+   "aliases": [
+    "which satyr to kill",
+    "legashi targets"
+   ],
+   "answer": "He asks you to slay six Legashi Hellraisers, four Legashi Soulstealers, and two Legashi Blackguards inside the stronghold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "korsa",
+  "legashi blackguards",
+  "legashi hellraisers",
+  "legashi soulstealers",
+  "legashi stronghold",
+  "rageroar",
+  "satyr",
+  "thinning their forces"
+ ],
+ "related": [
+  "topic:satyr",
+  "quest:86797"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Thinning Their Forces"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:92015",
+ "type": "quest",
+ "name": "Area Denial Skunks",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92015
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A family of skunks has settled behind Johun's equipment crates. He cannot reach his gear without risking a vile stench. Drive the skunks away gently, and he may share what he has.",
+ "sections": [
+  {
+   "title": "Stink Around the Crates",
+   "body": "Johun needs his tools, yet a family of skunks blocks the way. They have made their home right behind his equipment crates. Attacking them is out of the question, since a frightened skunk will spray everything nearby. You are asked to drive them off gently so Johun can reach his gear.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help with the skunks?",
+   "aliases": [
+    "who is johun",
+    "who gives this quest"
+   ],
+   "answer": "Johun is the one asking for help. A family of skunks has nested behind his equipment crates and keeps him from his gear."
+  },
+  {
+   "q": "Why not just kill the skunks?",
+   "aliases": [
+    "why not attack skunks",
+    "can i kill the skunks"
+   ],
+   "answer": "If you attack the skunks, they will spray you. Their stench lingers on everything nearby, so Johun wants them driven off gently instead."
+  },
+  {
+   "q": "What does Johun want from his crates?",
+   "aliases": [
+    "johun equipment",
+    "what is in the crates"
+   ],
+   "answer": "Johun needs to reach his equipment and tools. Once the skunks are gone, he plans to put together a few things that could help you both."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crates",
+  "equipment",
+  "gear",
+  "johun",
+  "skunks",
+  "spray",
+  "stench",
+  "tools"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Area Denial Skunks"
+ ]
+}

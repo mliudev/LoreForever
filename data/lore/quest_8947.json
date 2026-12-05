@@ -1,0 +1,64 @@
+{
+ "key": "quest:8947",
+ "type": "quest",
+ "name": "Anthion's Strange Request",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8947
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion Harmon is looking for fine crafting goods in the Eastern Plaguelands. He asks you to gather three Dark Iron Bars, twenty Enchanted Leather, three Mooncloth, and four Cured Rugged Hides. Bring these supplies to him there.",
+ "sections": [
+  {
+   "title": "Materials for Anthion Harmon",
+   "body": "In the Eastern Plaguelands, Anthion Harmon has put out a call for specific supplies. You are asked to collect twenty Enchanted Leather and four Cured Rugged Hides, along with three Dark Iron Bars and three Mooncloth. Once you have gathered everything, deliver the goods to Anthion Harmon.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these materials?",
+   "aliases": [
+    "who is anthion harmon",
+    "who wants the goods"
+   ],
+   "answer": "Anthion Harmon is the one seeking these supplies in the Eastern Plaguelands."
+  },
+  {
+   "q": "Where do I find Anthion Harmon?",
+   "aliases": [
+    "anthion harmon location",
+    "where to go"
+   ],
+   "answer": "Anthion Harmon is in the Eastern Plaguelands."
+  },
+  {
+   "q": "What materials does Anthion Harmon want?",
+   "aliases": [
+    "what to bring anthion",
+    "anthion strange request items"
+   ],
+   "answer": "He asks for three Dark Iron Bars, twenty Enchanted Leather, three Mooncloth, and four Cured Rugged Hides."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anthion harmon",
+  "cured rugged hides",
+  "dark iron bars",
+  "eastern plaguelands",
+  "enchanted leather",
+  "mooncloth"
+ ],
+ "related": [
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Strange Request"
+ ]
+}

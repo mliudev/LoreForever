@@ -1,0 +1,67 @@
+{
+ "key": "quest:6025",
+ "type": "quest",
+ "name": "Unfinished Business",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6025
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kirsta Deepshadow needs eyes on Hearthglen in the Western Plaguelands. She wants you to slip into the town, find high ground, and gauge the Scarlet Crusade's strength. Once you have seen their forces, you are to bring word back to her.",
+ "sections": [
+  {
+   "title": "Eyes on Hearthglen",
+   "body": "In the Western Plaguelands, Kirsta Deepshadow is watching the Scarlet Crusade. She sends you into Hearthglen to find a high vantage point overlooking the town. From there, you can take the measure of the Crusade's forces and report what you see back to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for this?",
+   "aliases": [
+    "who gives this quest",
+    "who is kirsta deepshadow"
+   ],
+   "answer": "Kirsta Deepshadow, who is in the Western Plaguelands, asks you to scout Hearthglen."
+  },
+  {
+   "q": "What am I supposed to do in Hearthglen?",
+   "aliases": [
+    "what do i do",
+    "hearthglen quest"
+   ],
+   "answer": "You need to enter Hearthglen, reach a high vantage point to see the town, and gauge the Scarlet Crusade's forces."
+  },
+  {
+   "q": "Who do I report back to?",
+   "aliases": [
+    "where to turn in",
+    "who to return to"
+   ],
+   "answer": "Once you have seen the Scarlet Crusade's forces from high ground, you return to Kirsta Deepshadow in the Western Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "hearthglen",
+  "kirsta deepshadow",
+  "scarlet crusade",
+  "unfinished business",
+  "vantage point",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:hearthglen",
+  "topic:scarlet-crusade",
+  "zone:westernplaguelands",
+  "quest:381"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unfinished Business"
+ ]
+}

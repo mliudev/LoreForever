@@ -1,0 +1,66 @@
+{
+ "key": "quest:92064",
+ "type": "quest",
+ "name": "Tree Free",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92064
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fenwick Togglespring is tangled in a tree by his ropes and needs your help to get down. He points to a branch above his head and asks you to break it, trusting the other ropes to hold him. You are asked to step back and swing carefully so he can be freed without a bad fall.",
+ "sections": [
+  {
+   "title": "A Tangled Pilot",
+   "body": "A branch hangs above Fenwick Togglespring while he dangles from tangled ropes. He wants you to take a few careful swings at that branch to break it and set him free. Other ropes are caught elsewhere, so he hopes they will keep him from falling hard. Still, he urges you to step back and be careful as you swing.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help here?",
+   "aliases": [
+    "who is fenwick",
+    "fenwick togglespring",
+    "who is this guy"
+   ],
+   "answer": "Fenwick Togglespring is a pilot tangled in ropes up in a tree. He needs someone on the ground to break a branch above him so he can get free."
+  },
+  {
+   "q": "What does Fenwick want me to do?",
+   "aliases": [
+    "what do i do",
+    "break the branch",
+    "how to free fenwick"
+   ],
+   "answer": "Fenwick asks you to step back and take a few careful swings at the branch above his head. Breaking it is meant to free him from the ropes."
+  },
+  {
+   "q": "Is it safe to break the branch?",
+   "aliases": [
+    "will he fall",
+    "is it safe",
+    "other ropes"
+   ],
+   "answer": "Fenwick has other ropes tangled elsewhere, and he hopes they will prevent a bad fall. Even so, he asks you to be careful when you swing."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "branch",
+  "fenwick",
+  "fenwick togglespring",
+  "pilot",
+  "ropes",
+  "tangled",
+  "tree free"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tree Free"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:94832",
+ "type": "quest",
+ "name": "Belle's Ring",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94832
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An unidentified ring still waits to be returned to its owner's family. You are asked to bring it to Daythor Brellan, who knew the regiment well and may recognize the name.",
+ "sections": [
+  {
+   "title": "Seeking Daythor's Help",
+   "body": "Whoever holds the ring has had no luck tracing it back to the family it belongs to. They hope Daythor Brellan can help, since he knew the other members of their regiment well. There is only the worry that asking him might stir up painful memories.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Name Remembered",
+   "body": "When Daythor Brellan hears the name T Belle, it rings a bell. He recalls the owner as Thomas Belle.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Daythor Brellan?",
+   "aliases": [
+    "who is daythor",
+    "daythor brellan"
+   ],
+   "answer": "Daythor Brellan is someone who knew the members of the regiment well and may be able to identify the ring's owner."
+  },
+  {
+   "q": "Why does the ring need to be identified?",
+   "aliases": [
+    "why identify the ring",
+    "what is this ring for"
+   ],
+   "answer": "The ring's owner is unknown, and identifying it would bring closure to their family."
+  },
+  {
+   "q": "Why is there worry about asking Daythor?",
+   "aliases": [
+    "why unpleasant memories",
+    "daythor memories"
+   ],
+   "answer": "Showing him the ring and asking about the regiment might bring back unpleasant memories for him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "belle's ring",
+  "daythor brellan",
+  "regiment",
+  "ring",
+  "thomas belle"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Belle's Ring"
+ ]
+}

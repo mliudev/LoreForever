@@ -301,7 +301,7 @@ function UI.RestorePlayback()
         if it.byItself then it.at = GetTime and GetTime() or 0 end   -- (its waits count from now: turnCheck)
       end
     end
-    pos = pos or #items
+    if not pos then items, pos = {}, 0 end
     if ns.lang and ns.lang.edition then
       items, pos = {}, nil
       for i = 1, n do
@@ -314,7 +314,7 @@ function UI.RestorePlayback()
           if i >= saved.pos and not pos then pos = #items end
         end
       end
-      pos = pos or (#items > 0 and 1 or 0)
+      if not pos then items, pos = {}, 0 end
     end
     UI.pl.items, UI.pl.pos, UI.pl.state = items, pos, "paused"
     UI.PlaylistVoiceChanged()
@@ -433,8 +433,9 @@ local function startTarget(target, fromPlaylist, keepProgress)
   -- A story heard from its start opens with its title, when the voice telling the story has it: the title's recording
   -- plays first, then the story's (watchPlayback), as one story to the player.
   local served = ns.Voice.servedBy or {}
-  local lead = fresh and target.title and ns.Voice.CanPlay(target.title.id)
+  local lead = fresh and not target.skipTitle and target.title and ns.Voice.CanPlay(target.title.id)
     and served[target.title.id] ~= nil and served[target.title.id] == served[target.key] and target.title or nil
+  target.skipTitle = nil
   -- ... then the story from its section 1 (UI.StoryFrom), right away or once its title has been said.
   if fresh then
     target.afterTitle = lead and sectionOne(target) or nil
@@ -677,7 +678,7 @@ local function bookLine(it) return it ~= nil and it.how == "book" end
 -- few seconds (only for what the player didn't just do themselves: Design Lead, 11/11).
 local function retire(it, outcome, why, note)
   local e = UI.pl.earlier
-  it.outcome, it.why, it.paused, it.resume = outcome, why, nil, nil
+  it.outcome, it.why, it.paused, it.resume, it.resumePassage, it.resumeAfterLead = outcome, why, nil, nil, nil, nil
   for i = #e, 1, -1 do
     if e[i].id == it.id then table.remove(e, i) end
   end
@@ -842,17 +843,32 @@ local function questObjectiveText(qid)
   return nil
 end
 
+-- Restore paused segment state (skipping an already-heard title or stepping to the paused passage).
+local function applyResumeTarget(t, it)
+  if not t then return nil end
+  if it.resumeAfterLead then t.skipTitle = true end
+  local p = it.resumePassage
+  if p and p > 0 then
+    local step = t
+    while step and (step.passage or 0) < p do step = nextPassage(step) end
+    if step then return step end
+    it.resumePassage = nil
+    return nil
+  end
+  return t
+end
+
 local function itemTarget(it, byHand)
   if it.target then   -- a quest giver's page that came by itself: as the window had it (Voice.OnQuestFrame)
     if not ns.Voice.HasAudio(it.target.key) then return nil end
     local t = {}
     for k, v in pairs(it.target) do t[k] = v end
     if t.passages and not ns.Voice.QuestObjectives() then t.passages = nil end
-    return t
+    return applyResumeTarget(t, it)
   end
   if not it.pages then
     if not ns.Voice.HasAudio(it.id) or not UI.CanQueue(it.key, it.idx) then return nil end
-    return it.idx and UI.FaqTarget(it.key, it.idx) or UI.EntryTarget(it.key)
+    return applyResumeTarget(it.idx and UI.FaqTarget(it.key, it.idx) or UI.EntryTarget(it.key), it)
   end
   for p = it.page or 1, #it.pages do
     local clip = itemPageClip(it, p)
@@ -864,8 +880,9 @@ local function itemTarget(it, byHand)
       end
       local kind = it.pages[p]
       local passages = kind == "detail" and ns.Voice.QuestObjectivesPassage(it.quest, clip, questObjectiveText(it.quest), it.asked) or nil
-      return { id = it.id, key = clip, label = ns.Voice.questTitles[clip] or it.label,   -- (its language's, Voice.QuestClip)
-        text = UI.QuestPageText(it.quest, kind), story = it.key, passages = passages }
+      local res = applyResumeTarget({ id = it.id, key = clip, label = ns.Voice.questTitles[clip] or it.label,   -- (its language's, Voice.QuestClip)
+        text = UI.QuestPageText(it.quest, kind), story = it.key, passages = passages }, it)
+      if res then return res end
     end
   end
 end
@@ -882,18 +899,21 @@ end
 
 -- Go to item i, from its start (a quest from its first page). fade: what plays fades out (Next; rule 13).
 local function goTo(i, replacing, fade)
+  local pl = UI.pl
   if replacing then
+    local prev = pl.items[pl.pos]
+    if prev then prev.resume, prev.resumePassage, prev.resumeAfterLead = nil, nil, nil end
     UI.RememberProgress()
     ns.Voice.Stop(fade)
     UI.speaking, UI.playingId, UI.playToken, UI.activeTarget = false, nil, nil, nil
   end
-  local pl = UI.pl
   pl.pos = i
   if pl.items[i] then
     local it = pl.items[i]
     it.page = nil
     -- A story a quest giver or a hold paused carries on from its piece (it.resume, once); anything else from its start.
-    if it.resume then it.resume = nil return end
+    if it.resume and not replacing then it.resume = nil return end
+    it.resume, it.resumePassage, it.resumeAfterLead = nil, nil, nil
     UI.progress[it.id] = nil
     if it.pages then
       for p = 1, #it.pages do
@@ -967,10 +987,7 @@ local function playCurrent(byHand)
   -- on a stopped list, a hand-in cut in, and the story left "you left").
   if byHand and it.byItself then it.kept = true end
   -- Recorded narrations only (the voice may have changed since it was queued: then it has nothing to play).
-  local target = itemTarget(it, byHand)
-  if not target and not byHand and it.started and restHeard(it, it.page or 1) then
-    -- What's left of a quest row you added was heard while it waited: it's done, and the list goes on (fix 2: it
-    -- stopped here).
+  local function advanceCompleted()
     if pl.pos >= #pl.items then return UI.PlaylistClear() end
     if pl.items[pl.pos + 1] == pl.holdAt then
       pl.pos, pl.state, pl.holdAt = pl.pos + 1, "paused", nil
@@ -979,6 +996,17 @@ local function playCurrent(byHand)
     goTo(pl.pos + 1)
     return playCurrent(byHand)
   end
+  local hadResume = it.resumePassage ~= nil
+  local target = itemTarget(it, byHand)
+  if not target and not byHand and it.started and restHeard(it, it.page or 1) then
+    -- What's left of a quest row you added was heard while it waited: it's done, and the list goes on (fix 2: it
+    -- stopped here).
+    return advanceCompleted()
+  end
+  if not target and hadResume and not it.resumePassage then
+    it.resume, it.resumeAfterLead = nil, nil
+    if byHand then target = itemTarget(it, true) else return advanceCompleted() end
+  end
   if not target then
     pl.state = "paused"
     return UI.UpdateListen()
@@ -986,6 +1014,7 @@ local function playCurrent(byHand)
   -- State first: if the clip ends at once, its end handler must see the playlist as playing.
   pl.state = "playing"
   if startTarget(target, true) then
+    it.resume, it.resumePassage, it.resumeAfterLead = nil, nil, nil
     local first = not it.started
     it.started = true
     if it.byItself and it.quest and target.key then   -- (a quest giver's page: heard by the rows of it waiting now)
@@ -1126,7 +1155,7 @@ local function addItem(it, quiet, deferStart)
   local played = UI.PlaylistIndex(it.id)
   if played then   -- played already, behind the current row: it joins again at the end (one row per id)
     table.remove(pl.items, played)
-    pl.pos = pl.pos - 1
+    if played < pl.pos then pl.pos = pl.pos - 1 end
   end
   pl.items[#pl.items + 1] = it
   UI.miniClosed = nil   -- the floating player's X put it away until something joins the queue (UI.ClosePlayer)
@@ -1137,7 +1166,10 @@ local function addItem(it, quiet, deferStart)
   end
   if #pl.items == 1 then
     pl.pos = 1
-    if it.flight and held() then pl.state, pl.heldFrom = "held", pl.heldFrom or "playing"
+    if pl.state == "held" or ((it.flight or it.byItself) and held()) then
+      pl.state = "held"
+      pl.heldFrom = (deferStart or (not pl.heldSolo and UI.PlayerSolo())) and (pl.heldFrom or "paused")
+        or (pl.heldFrom == "playing" and "playing" or "waiting")
     elseif UI.speaking then pl.state = "waiting"
     elseif deferStart or UI.PlayerSolo() then pl.state = "paused"
     else return playCurrent() or true end
@@ -1232,10 +1264,12 @@ function UI.Admit(it)
   if quest and speakingHere and cur and (cur.byItself or cur.flight) and not questLine(cur) then
     -- A story that came by itself makes way for the quest giver (it fades: rule 13), and carries on after the run, as
     -- often as a run comes (no count: cleanup 11/15, item 14).
+    local t = UI.activeTarget
     UI.RememberProgress()
     ns.Voice.Stop(true)
     UI.speaking, UI.playingId, UI.playToken = false, nil, nil
     cur.paused, cur.resume = true, true
+    if t and t.passage then cur.resumePassage = t.passage end
     table.insert(pl.items, pl.pos, it)
     goTo(pl.pos)
     if held() then pl.state, pl.heldFrom = "held", "playing" else playCurrent() end
@@ -1329,17 +1363,31 @@ function UI.Hold(why, onlyByItself)
     if onlyByItself and not ns.Voice.AutoPlayingNow() then return end
     local fromList = pl.state == "playing"
     local cur = fromList and pl.items[pl.pos]
-    local t, share = UI.activeTarget, ns.Voice.HeardShare and ns.Voice.HeardShare(UI.playingKey)
+    local t = UI.activeTarget
+    local clipKey = (t and t.leading and t.title and t.title.id) or UI.playingKey
+    local share = ns.Voice.HeardShare and ns.Voice.HeardShare(clipKey)
     UI.RememberProgress()
     ns.Voice.Stop(true)   -- (it fades: rule 13)
     UI.speaking, UI.playingId, UI.playToken = false, nil, nil
     if cur then
-      if share and share >= 0.9 then   -- heard all but the end: done
+      local more = share and share >= 0.9 and t and not t.leading and nextPassage(t) or nil
+      if share and share >= 0.9 and t and t.leading then
+        cur.resume, cur.resumeAfterLead = true, true
+      elseif more then
+        UI.progress[t.key] = nil
+        cur.resume, cur.resumePassage = true, more.passage
+      elseif share and share >= 0.9 and cur.pages and (cur.page or 1) < #cur.pages then
+        cur.page = (cur.page or 1) + 1
+        cur.resume, cur.resumePassage = true, nil
+      elseif share and share >= 0.9 then   -- heard all but the end: done
         if pl.pos >= #pl.items then UI.PlaylistClear(); UI.UpdateListen(); return end
         goTo(pl.pos + 1)
       else
         cur.resume = true
-        if not (t and UI.progress[t.key]) then cur.holdRestarts = (cur.holdRestarts or 0) + 1 end
+        if t and t.passage then cur.resumePassage = t.passage end
+        if not (t and UI.progress[t.key]) and why ~= "spoken" and why ~= "othervoice" then
+          cur.holdRestarts = (cur.holdRestarts or 0) + 1
+        end
         -- A dungeon pull ends a story that came by itself: it doesn't start over at the next calm (playCurrent sends it
         -- to Earlier, where Play plays it). Pulls come every few seconds, and on stream the Crag of the Everliving's story
         -- started and stopped three times, then Shadowfang Keep's was told again from the top (Mike, 11/10). A quest
@@ -1348,7 +1396,17 @@ function UI.Hold(why, onlyByItself)
       end
       pl.heldFrom = "playing"
     else
-      pl.heldSolo, pl.heldFrom = (not (share and share >= 0.9)) and t or nil, pl.state
+      local solo = t
+      if share and share >= 0.9 then
+        if t and t.leading then
+          solo = {}
+          for k, v in pairs(t) do solo[k] = v end
+          solo.leading, solo.skipTitle = nil, true
+        else
+          solo = t and nextPassage(t) or nil
+        end
+      end
+      pl.heldSolo, pl.heldFrom = solo, pl.state
     end
     pl.state = "held"
   elseif pl.state == "playing" or pl.state == "waiting" then   -- between two lines
@@ -1441,7 +1499,8 @@ function UI.PlayEarlier(k)
   local it = {}
   for key, v in pairs(old) do it[key] = v end
   it.outcome, it.why, it.byItself, it.at, it.how, it.started, it.pauses, it.holdRestarts = nil, nil, nil, nil, nil, nil, nil, nil
-  it.declined, it.taken, it.next, it.resume, it.paused, it.fightCut = nil, nil, nil, nil, nil, nil
+  it.declined, it.taken, it.next, it.resume, it.resumePassage, it.resumeAfterLead, it.paused, it.fightCut =
+    nil, nil, nil, nil, nil, nil, nil, nil
   local pl = UI.pl
   local at = UI.PlaylistIndex(it.id)
   if at then table.remove(pl.items, at); if at < pl.pos then pl.pos = pl.pos - 1 end end

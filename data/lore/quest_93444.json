@@ -1,0 +1,75 @@
+{
+ "key": "quest:93444",
+ "type": "quest",
+ "name": "Bait the Beast",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93444
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A vicious fel chimaera named Ghansurok preys on wildlife in Hyjal and threatens hippogryph travel. You are asked to lure the beast out with Nightsaber meat and slay it on the northern ridge. Marn hopes to study Ghansurok's heart to help heal the mountain.",
+ "sections": [
+  {
+   "title": "Terror on the Northern Ridge",
+   "body": "The skies and hills of Hyjal are no longer safe while Ghansurok hunts there. The noxious chimaera swoops down on animals caught outside their burrows and makes hippogryph flights in and out of the mountain perilous. To draw the beast into the open, you are sent into the Summit's shadows to hunt a Nightsaber Guardian. Placing the fallen cat's haunch on the northern ridge where chimaeras feed will bring Ghansurok within reach, and Marn awaits its heart to help heal Hyjal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ghansurok?",
+   "aliases": [
+    "ghansurok",
+    "what is ghansurok",
+    "fel chimaera hyjal"
+   ],
+   "answer": "Ghansurok is the most vicious fel chimaera in Hyjal. It preys on wildlife caught out of their burrows and threatens hippogryph travel in and out of the mountain."
+  },
+  {
+   "q": "Why does Marn want Ghansurok's heart?",
+   "aliases": [
+    "why kill ghansurok",
+    "marn heart",
+    "heal hyjal"
+   ],
+   "answer": "Marn plans to study the chimaera's heart to help heal Hyjal. Slaying Ghansurok also rids the skies and hills of its poisonous venom."
+  },
+  {
+   "q": "How do I lure out Ghansurok?",
+   "aliases": [
+    "how to bait ghansurok",
+    "where to use nightsaber haunch",
+    "northern ridge"
+   ],
+   "answer": "You hunt a Nightsaber Guardian in the Summit's shadows and take its haunch. Placing the meat on the northern ridge where chimaeras feed draws Ghansurok out."
+  },
+  {
+   "q": "Why are hippogryphs in danger?",
+   "aliases": [
+    "hippogryph travel hyjal",
+    "why hippogryphs stressed"
+   ],
+   "answer": "Ghansurok's presence makes hippogryph flights in and out of Hyjal far more dangerous than usual."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fel chimaera",
+  "ghansurok",
+  "hippogryph",
+  "hyjal",
+  "marn",
+  "nightsaber guardian",
+  "northern ridge",
+  "summit"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bait the Beast"
+ ]
+}

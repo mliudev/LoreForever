@@ -1,0 +1,68 @@
+{
+ "key": "quest:95218",
+ "type": "quest",
+ "name": "More of the Same",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95218
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Daythor feels the Light has abandoned him after his battles against demons and the Scourge. He sits without purpose, waiting to see if his commander has one last call to action. You are asked to speak with Sefira Everbright about his state.",
+ "sections": [
+  {
+   "title": "A Soldier Without Purpose",
+   "body": "A veteran named Daythor fought fiercely against demons and the Scourge, wielding the Light with a strength he never knew it held. Now that the fighting has passed for him, he feels empty and forsaken, unsure how to reclaim his purpose. He waits to hear whether the commander will call on him once more, and you are sent to speak with Sefira Everbright.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Daythor?",
+   "aliases": [
+    "who is daythor",
+    "daythor backstory"
+   ],
+   "answer": "Daythor is a veteran who fought against demons and the Scourge using the Light. Now he feels abandoned by the Light and struggles to find his purpose after the fighting."
+  },
+  {
+   "q": "Why does Daythor feel forsaken by the Light?",
+   "aliases": [
+    "why daythor sad",
+    "daythor lost purpose"
+   ],
+   "answer": "After fighting fiercely against demons and the Scourge, Daythor feels his purpose is gone. He worries it is only a matter of time until the light turns to darkness."
+  },
+  {
+   "q": "Who is Sefira Everbright?",
+   "aliases": [
+    "who is sefira",
+    "sefira everbright"
+   ],
+   "answer": "Sefira Everbright is someone who knows Daythor and understands the torment left behind by endless battles. She hopes to find a way to put his mind at ease, even for a moment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "daythor",
+  "demons",
+  "light",
+  "more of the same",
+  "purpose",
+  "scourge",
+  "sefira everbright"
+ ],
+ "related": [
+  "topic:light",
+  "topic:scourge",
+  "quest:93090",
+  "quest:4971"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: More of the Same"
+ ]
+}

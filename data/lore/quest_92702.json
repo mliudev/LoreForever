@@ -1,0 +1,73 @@
+{
+ "key": "quest:92702",
+ "type": "quest",
+ "name": "Branch Out",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92702
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fenwick Togglespring hangs from a tree, his parachute tangled in the branches. After a rocket launch went wrong, the gnome is stuck out of reach. He asks you to find a sturdy branch to help him down.",
+ "sections": [
+  {
+   "title": "Stuck in the Branches",
+   "body": "A rocket launch has gone badly wrong for Fenwick Togglespring. His brother back at the launch pad miscalculated, and now the gnome swings helplessly from a tree. His parachute is tangled high in the limbs, and he has been stuck there so long his suspenders are chafing. He calls out to you for a sturdy branch long enough to reach him, promising great things if you can get him down.",
+   "spoiler": 0
+  },
+  {
+   "title": "Reaching for the Branch",
+   "body": "Fenwick Togglespring reaches out for the sturdy branch you hold up to him. His oversized gloves catch on the jagged wood and tear right off his hands. As he swings the other way, he gives up on grabbing it. Pulling any harder, he warns, will only yank him out of his harness.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Fenwick Togglespring?",
+   "aliases": [
+    "who is fenwick",
+    "fenwick togglespring",
+    "who is this gnome"
+   ],
+   "answer": "Fenwick Togglespring is a gnome whose parachute is tangled in the branches of a tree. He blames his brother back at the launch pad for miscalculating their rocket launch."
+  },
+  {
+   "q": "Why is Fenwick stuck in a tree?",
+   "aliases": [
+    "how did he get stuck",
+    "why is he in a tree",
+    "what happened to fenwick"
+   ],
+   "answer": "Fenwick's brother miscalculated their rocket launch capabilities at the launch pad. The flight ended with Fenwick's parachute badly tangled in the tree's branches."
+  },
+  {
+   "q": "What does Fenwick want?",
+   "aliases": [
+    "what do i do",
+    "branch out quest",
+    "how to help fenwick"
+   ],
+   "answer": "Fenwick asks you to find a sturdy branch long enough to reach him in the tree. He hopes to grab onto it so he can get down."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "branch out",
+  "fenwick togglespring",
+  "gnome",
+  "launch pad",
+  "parachute",
+  "rocket launch",
+  "tree branch"
+ ],
+ "related": [
+  "topic:gnome"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Branch Out"
+ ]
+}

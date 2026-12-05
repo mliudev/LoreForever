@@ -1,0 +1,81 @@
+{
+ "key": "quest:86777",
+ "type": "quest",
+ "name": "Master Feardred",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86777
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Korsa asks you to slay Master Feardred, a Legashi satyr overseeing a camp south of Ursolan. The Legashi have driven Korsa's people from their homes, and Ursolan itself is in danger. Bringing Feardred's amulet back to Korsa will help weaken the satyr forces.",
+ "sections": [
+  {
+   "title": "The Legashi Threat",
+   "body": "In northern Azshara, the Legashi satyr have driven Korsa's people from their homes. Under Varrox Bleakhoof's command, their camps now fill the peninsula, and Korsa fears Ursolan will be ransacked next. Just to the south, within sight of Ursolan, Master Feardred commands one of those camps. Slaying him and taking his amulet to Korsa will strike a blow against Varrox's forces.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Master Feardred?",
+   "aliases": [
+    "who is feardred",
+    "master feardred",
+    "feardred satyr"
+   ],
+   "answer": "Master Feardred is a satyr who serves Varrox Bleakhoof. He oversees a Legashi camp just south of Ursolan in Azshara."
+  },
+  {
+   "q": "Why does Korsa want Master Feardred dead?",
+   "aliases": [
+    "why kill feardred",
+    "why korsa wants amulet",
+    "feardred quest"
+   ],
+   "answer": "The Legashi satyr have driven Korsa's people from their homes and threaten to ransack Ursolan. Killing Master Feardred and taking his amulet helps weaken Varrox Bleakhoof's forces."
+  },
+  {
+   "q": "Where is Master Feardred's camp?",
+   "aliases": [
+    "where is feardred",
+    "feardred location",
+    "legashi camp location"
+   ],
+   "answer": "His camp lies just to the south of Ursolan in northern Azshara, close enough to be seen from the settlement."
+  },
+  {
+   "q": "Who leads the Legashi satyr?",
+   "aliases": [
+    "who is varrox bleakhoof",
+    "legashi leader",
+    "varrox"
+   ],
+   "answer": "Varrox Bleakhoof leads the Legashi satyr, whose camps fill the northern peninsula of Azshara."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "azshara",
+  "feardred",
+  "korsa",
+  "legashi",
+  "master feardred",
+  "satyr",
+  "ursolan",
+  "varrox bleakhoof"
+ ],
+ "related": [
+  "subzone:ursolan",
+  "topic:satyr",
+  "zone:azshara"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Master Feardred"
+ ]
+}

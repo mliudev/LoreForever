@@ -74,7 +74,7 @@ PACKS = ["LoreForever_Voice_Default", "LoreForever_Voice_Default_Alliance", "Lor
 # separate pack").
 RELEASE_PACKS = ["LoreForever_Lang_deDE", "LoreForever_Lang_esES", "LoreForever_Lang_frFR", "LoreForever_Lang_ptBR",
                  "LoreForever_Lang_ruRU", "LoreForever_Lang_ukUA", "LoreForever_Lang_itIT", "LoreForever_Lang_zhCN",
-                 "LoreForever_Lang_roRO", "LoreForever_Lang_svSE",
+                 "LoreForever_Lang_roRO", "LoreForever_Lang_svSE", "LoreForever_Lang_plPL",
                  "LoreForever_Voice_Default_ukUA",
                  "LoreForever_Voice_Default_Quests", "LoreForever_Voice_Female",
                  "LoreForever_Voice_Female_Alliance", "LoreForever_Voice_Female_Horde",
@@ -146,6 +146,7 @@ if sys.argv[2:]:
              "there's no --complete build any more)")
 AUDIO = {".mp3", ".ogg"}
 ART = {".tga", ".blp"}    # textures the add-on draws by path (Media/: Willo's sky), never in a .toc
+FONTS = {".ttf", ".txt"}  # bundled fonts and SIL OFL notice (Fonts/: Latin-Extended locales)
 MAX_ZIP = 480 * 1024**2   # CurseForge's per-file upload limit
 
 def fail(msg):
@@ -182,6 +183,8 @@ ship[CORE] += [(src / "Bindings.xml", "Bindings.xml"), (root / "release" / "CRED
                (src / "THIRD_PARTY.txt", "THIRD_PARTY.txt")]   # licence notices for Data/Vectors_*.lua
 ship[CORE] += [(p, p.relative_to(src).as_posix()) for p in sorted((src / "Media").rglob("*"))
                if p.suffix.lower() in ART]   # our own art (scripts/sky_textures.py)
+ship[CORE] += [(p, p.relative_to(src).as_posix()) for p in sorted((src / "Fonts").rglob("*"))
+               if p.suffix.lower() in FONTS]  # bundled SIL OFL fonts for Latin-Extended locales
 # The lore data's version (ns.DB = { version = "..." } in Data/Index.lua); bundled language packs must match it.
 index = (src / "Data" / "Index.lua").read_text(encoding="utf-8")
 m = re.search(r'ns\.DB\s*=\s*\{\s*version\s*=\s*"([^"]+)"', index)

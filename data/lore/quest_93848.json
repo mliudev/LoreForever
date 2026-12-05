@@ -1,0 +1,74 @@
+{
+ "key": "quest:93848",
+ "type": "quest",
+ "name": "Work Well Done",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93848
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The magic Ketharas crafted proved vital at the Summit of Eternity. Now the druids can copy his work to break the Blackthorne Pact's wards. You are sent back to tell Ketharas what happened and bring him the thanks of the Guardians of Hyjal and the Cenarion Circle.",
+ "sections": [
+  {
+   "title": "Word for Ketharas",
+   "body": "At the Summit of Eternity, Ketharas's magic helped secure a crucial victory. With that power in hand, the druids of the Cenarion Circle can now replicate it to dispel the Blackthorne Pact's wards on a larger scale.\n\nYou are asked to return to Ketharas and tell him what took place. Bring him the thanks of the Guardians of Hyjal and the Cenarion Circle, and let him know he is always welcome back among his fellow druids.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ketharas?",
+   "aliases": [
+    "who ketharas",
+    "ketharas druid"
+   ],
+   "answer": "Ketharas is a druid who crafted the magic needed to counter the threat at the Summit of Eternity. He is not currently with the Cenarion Circle, though they welcome him back."
+  },
+  {
+   "q": "What is the Blackthorne Pact?",
+   "aliases": [
+    "blackthorne pact",
+    "blackthorne wards"
+   ],
+   "answer": "The Blackthorne Pact is a threat empowered by wards. The druids plan to copy Ketharas's magic to dispel those wards at scale."
+  },
+  {
+   "q": "Why do the Guardians of Hyjal thank Ketharas?",
+   "aliases": [
+    "why thank ketharas",
+    "guardians of hyjal"
+   ],
+   "answer": "Ketharas crafted magic that proved vital to the victory at the Summit of Eternity. Both the Guardians of Hyjal and the Cenarion Circle want him to know they are grateful."
+  },
+  {
+   "q": "Where did the victory happen?",
+   "aliases": [
+    "summit of eternity",
+    "where victory"
+   ],
+   "answer": "The victory took place at the Summit of Eternity. You are returning from there to tell Ketharas what transpired."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackthorne pact",
+  "cenarion circle",
+  "druids",
+  "guardians of hyjal",
+  "ketharas",
+  "summit of eternity",
+  "wards"
+ ],
+ "related": [
+  "topic:cenarion-circle",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Work Well Done"
+ ]
+}

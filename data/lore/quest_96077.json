@@ -1,0 +1,72 @@
+{
+ "key": "quest:96077",
+ "type": "quest",
+ "name": "Belle's Ring",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96077
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Daythor holds a ring from a fallen comrade, killed in a Scourge siege. He asks you to carry Thomas Belle's ring to Goldshire, in Elwynn Forest. There, at the Lion's Pride Inn, his beloved Michelle waits without word of his fate.",
+ "sections": [
+  {
+   "title": "A Ring for Goldshire",
+   "body": "Thomas Belle was among the first to fall when the Scourge attacked the outpost. Daythor did not learn of his death until the battle ended. Now Daythor wants the ring returned to Michelle Belle, the woman Thomas spoke of so often. You must carry it to the Lion's Pride Inn in Goldshire and place it in her hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who was Thomas Belle?",
+   "aliases": [
+    "who is thomas",
+    "thomas belle",
+    "who died"
+   ],
+   "answer": "Thomas Belle was a promising young man who fought at Daythor's outpost. He was one of the first to fall when the Scourge laid siege to it."
+  },
+  {
+   "q": "Who is Michelle Belle?",
+   "aliases": [
+    "who is michelle",
+    "michelle belle",
+    "where is michelle"
+   ],
+   "answer": "Michelle Belle is Thomas's beloved, whom he spoke of often. She stays at the Lion's Pride Inn in Goldshire, in Elwynn Forest."
+  },
+  {
+   "q": "Why does Daythor want the ring delivered?",
+   "aliases": [
+    "why deliver ring",
+    "daythor ring",
+    "why goldshire"
+   ],
+   "answer": "Daythor remembers Thomas fondly and feels it is only right that his ring goes to Michelle. She has had no word of what happened to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "belle's ring",
+  "daythor",
+  "elwynn forest",
+  "goldshire",
+  "lion's pride inn",
+  "michelle belle",
+  "scourge",
+  "thomas belle"
+ ],
+ "related": [
+  "subzone:lion-s-pride-inn",
+  "subzone:goldshire",
+  "zone:elwynn",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Belle's Ring"
+ ]
+}

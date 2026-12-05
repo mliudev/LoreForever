@@ -1,0 +1,84 @@
+{
+ "key": "quest:93422",
+ "type": "quest",
+ "name": "Blackthorne Blackout",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93422
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Wild King's scouts are moving through sacred lands, stirred by Horde and Alliance advances. The Blackthorne Pact grows more crazed each day under the pressure of resistance. Now a Blackthorne Courier travels between camps with vital word for her master. You are asked to intercept her and bring that message back before she delivers it.",
+ "sections": [
+  {
+   "title": "Stopping the Courier",
+   "body": "Shadows older than Hyjal itself serve the Wild King, and his Blackthorne druids seek to extend his reach. As both the Horde and the Alliance push into these sacred lands, the Blackthorne Pact feels the weight of resistance. Their courier now moves between camps, carrying information meant for her master. You are needed to watch her path, strike her down, and bring her message back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are the Blackthorne Pact?",
+   "aliases": [
+    "blackthorne pact",
+    "who is blackthorne",
+    "blackthorne druids"
+   ],
+   "answer": "The Blackthorne Pact are druids who serve the Wild King and seek to extend his reach. Under the pressure of resistance in these sacred lands, they have grown more crazed each day."
+  },
+  {
+   "q": "Who is the Wild King?",
+   "aliases": [
+    "wild king",
+    "who is the wild king"
+   ],
+   "answer": "The Wild King is the master behind the Blackthorne Pact, listening through shadows older than Hyjal itself. His scouts have begun moving with purpose as both the Horde and the Alliance advance."
+  },
+  {
+   "q": "What is the Blackthorne Courier doing?",
+   "aliases": [
+    "blackthorne courier",
+    "where is the courier",
+    "what does the courier carry"
+   ],
+   "answer": "She moves between camps carrying important information back to her master. Stopping her keeps that word from reaching the Wild King."
+  },
+  {
+   "q": "Why are the Wild King's scouts active now?",
+   "aliases": [
+    "why scouts moving",
+    "horde and alliance advances"
+   ],
+   "answer": "His scouts have been stirred by the renewed advances of both the Horde and the Alliance in these sacred lands."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, stopping the Blackthorne druids from extending the Wild King's reach matters directly to your order, and any word taken from the courier will be shared with friendly druids."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "blackthorne blackout",
+  "blackthorne courier",
+  "blackthorne druids",
+  "blackthorne pact",
+  "druid",
+  "horde",
+  "hyjal",
+  "wild king"
+ ],
+ "related": [
+  "topic:druid",
+  "topic:horde",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blackthorne Blackout"
+ ]
+}

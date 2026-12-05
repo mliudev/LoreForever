@@ -1,0 +1,68 @@
+{
+ "key": "quest:7806",
+ "type": "quest",
+ "name": "Additional Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7806
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ironforge's need for runecloth never slows, and the city is asking for more. If you can spare twenty runecloth, your ongoing support will be recognized.",
+ "sections": [
+  {
+   "title": "More Cloth for Ironforge",
+   "body": "The city's demand for runecloth remains steady, and Ironforge welcomes any extra supplies you are willing to give. Bringing another bundle of twenty runecloth earns you further recognition for your continued service.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Ironforge want?",
+   "aliases": [
+    "what do they need",
+    "how much runecloth",
+    "ironforge runecloth"
+   ],
+   "answer": "Ironforge is asking for another twenty runecloth to help meet its ongoing need for supplies."
+  },
+  {
+   "q": "What do you get for bringing more runecloth?",
+   "aliases": [
+    "what do i get",
+    "why give runecloth",
+    "why bring runecloth"
+   ],
+   "answer": "You earn recognition for your continued efforts on behalf of Ironforge."
+  },
+  {
+   "q": "Can you bring runecloth more than once?",
+   "aliases": [
+    "can i do this again",
+    "more runecloth",
+    "bring more cloth"
+   ],
+   "answer": "Yes, Ironforge welcomes additional bundles of twenty runecloth whenever you are ready to part with them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "additional runecloth",
+  "ironforge",
+  "recognition",
+  "runecloth",
+  "supplies",
+  "twenty runecloth"
+ ],
+ "related": [
+  "zone:ironforge",
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Additional Runecloth"
+ ]
+}

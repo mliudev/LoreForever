@@ -7,6 +7,18 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.27.0 (2026-12-05)
+
+- **Faster companion sync:** moved live bag, gear, quest, and talent sync to passive background updates, eliminating voice-button delay and keeping bag updates current.
+
+- **Live dungeon party tracking:** added real-time party position and instance tracking for in-dungeon map views.
+
+- **Polish font & translation support:** bundled Polish/Latin-Extended Alegreya fonts and expanded Polish, Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations.
+
+- **New Orc voices & community lore:** added new Orc quest-giver narration voices and 64 new community-contributed lore entries (108 lines).
+
+- Corrected lore in 19 entries.
+
 ## 1.26.0 (2026-12-03)
 
 - **Four new troll voices:** added four new troll narrator voices for quest givers across Azeroth.

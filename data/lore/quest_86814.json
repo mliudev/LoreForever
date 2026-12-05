@@ -1,0 +1,76 @@
+{
+ "key": "quest:86814",
+ "type": "quest",
+ "name": "Blackmaw Counter-Offensive",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86814
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Reinforcements are marching to Ursolan as the Timbermaw prepare to strike at Prince Halanox. You carry the Timbermaw War Banner to the Legashi Stronghold in Azshara to draw him out. Gatekeeper Rageroar awaits word at Ursolan once the demon falls.",
+ "sections": [
+  {
+   "title": "The Banner at Legashi Stronghold",
+   "body": "At the Legashi Stronghold in Azshara, Prince Halanox commands from a demonic summoning circle. You bear the Timbermaw War Banner while reinforcements head for Ursolan. Planting the banner in that circle will provoke Halanox and signal the Timbermaw warriors to attack. Once he is defeated, Gatekeeper Rageroar at Ursolan needs to hear of the victory.",
+   "spoiler": 0
+  },
+  {
+   "title": "After the Battle",
+   "body": "Prince Halanox lies slain, and the Legashi leaders who terrorized Azshara have fallen. Yet the fight is not quite finished, for the fiend Varrox still remains.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I plant the Timbermaw War Banner?",
+   "aliases": [
+    "where to use banner",
+    "halanox summoning circle",
+    "legashi stronghold banner"
+   ],
+   "answer": "You plant the Timbermaw War Banner inside Prince Halanox's demonic summoning circle at the Legashi Stronghold in Azshara."
+  },
+  {
+   "q": "What happens when the banner is planted?",
+   "aliases": [
+    "what does banner do",
+    "how to summon halanox",
+    "signal warriors"
+   ],
+   "answer": "Planting the banner provokes Prince Halanox and signals the Timbermaw warriors to launch their attack."
+  },
+  {
+   "q": "Who do I report to after facing Halanox?",
+   "aliases": [
+    "who to talk to",
+    "gatekeeper rageroar location",
+    "where is rageroar"
+   ],
+   "answer": "You report your victory to Gatekeeper Rageroar at Ursolan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "blackmaw counter-offensive",
+  "gatekeeper rageroar",
+  "halanox",
+  "legashi stronghold",
+  "prince halanox",
+  "timbermaw war banner",
+  "ursolan",
+  "varrox"
+ ],
+ "related": [
+  "zone:azshara",
+  "subzone:ursolan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blackmaw Counter-Offensive"
+ ]
+}

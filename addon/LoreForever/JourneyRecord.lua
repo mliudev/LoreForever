@@ -359,7 +359,7 @@ local function createBox()
   ns.Theme.Movable(f, "journeyRecord")
   table.insert(UISpecialFrames, "LoreForeverJourneyRecordBox")
   if type(f.TitleText) == "table" and f.TitleText.SetText then f.TitleText:SetText(L["Your journey record"]) end
-  local hint = f:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+  local hint = f:CreateFontString(nil, "OVERLAY", ns.Theme.font.body)
   hint:SetPoint("TOPLEFT", 16, -32)
   hint:SetPoint("RIGHT", f, "RIGHT", -16, 0)
   hint:SetJustifyH("LEFT")
@@ -369,7 +369,7 @@ local function createBox()
   sf:SetPoint("BOTTOMRIGHT", -34, 42)
   local eb = CreateFrame("EditBox", nil, sf)
   eb:SetMultiLine(true)
-  eb:SetFontObject(ChatFontNormal)
+  ns.Theme.SetChatFont(eb)
   eb:SetWidth(480)
   eb:SetAutoFocus(false)
   if eb.SetMaxLetters then eb:SetMaxLetters(0) end
@@ -454,7 +454,7 @@ function JR.WebLine(view)
   icon:SetPoint("LEFT", 4, 0)
   local tex = "Interface\\Icons\\INV_Misc_Note_01"
   if T.HasTexture(tex) then icon:SetTexture(tex) else icon:Hide() end
-  local text = T.Ink(b:CreateFontString(nil, "OVERLAY", "GameFontHighlightSmall"), "ink")   -- on the journey page's parchment
+  local text = T.Ink(b:CreateFontString(nil, "OVERLAY", T.font.small), "ink")   -- on the journey page's parchment
   text:SetPoint("LEFT", icon, "RIGHT", 6, 0)
   text:SetPoint("RIGHT", -2, 0)
   text:SetJustifyH("LEFT")

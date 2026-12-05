@@ -33,9 +33,11 @@ local function now() return (GetTime and GetTime()) or 0 end
 
 local base = nil          -- the save: { bags = { [id] = count }, gear = { [slot] = id } }, nil until Stock.Take
 local bagsSeen = {}       -- the last count of the bags, { [id] = count }
+local lastGear = {}       -- the last worn gear, { [slot] = id }
 local changedAt = {}      -- { [id] = GetTime() } of each kind's last change since the save
 local carried = {}        -- { [id] = changedAt[id] } as last carried round the ring
 local queue, pos = nil, 0 -- this ask's pages and the place of the one up now
+local passive, ppos = {}, 0 -- passive bag/gear delta pages trickled between asks (LOR-1769 Wave A1b)
 
 -- Whether the Willo on this PC reads these pages (LoreForeverJourneyData.skyOwn, written by Willo).
 function Own.FromWillo()
@@ -74,14 +76,15 @@ function Own.Baseline(stock)
       gear[slot] = type(v) == "table" and tonumber(v[1]) or 0
     end
   end
-  base, changedAt, carried, queue, pos = { bags = bags, gear = gear }, {}, {}, nil, 0
+  base, changedAt, carried, queue, pos, passive, ppos = { bags = bags, gear = gear }, {}, {}, nil, 0, {}, 0
   bagsSeen = bagCounts()
+  lastGear = worn()
   local t = now()
   for id, n in pairs(bagsSeen) do if n ~= (bags[id] or 0) then changedAt[id] = t end end
   for id in pairs(bags) do if not bagsSeen[id] then changedAt[id] = t end end
 end
 
--- Which kinds changed since the last look, and when: at each press of the talk key (Own.Start), no event.
+-- Which kinds changed since the last look, and when.
 function Own.BagsChanged()
   if not base then return end
   local seen, t = bagCounts(), now()
@@ -127,11 +130,12 @@ end
 
 -- A new ask: its pages in order, the header, then cooldowns, slots and bags. None before there's a save to compare to.
 function Own.Start()
-  queue, pos = nil, 0
+  queue, pos, passive, ppos = nil, 0, {}, 0
   if not base then return end
   Own.BagsChanged()
   local ready, slots, kinds, seen = {}, {}, {}, {}
   local gear = worn()
+  lastGear = gear
   for slot = 1, 19 do
     local id = gear[slot]
     if id > 0 and id <= ID_MAX and not seen[id] then
@@ -164,18 +168,97 @@ function Own.Start()
   end
 end
 
--- The next page of this ask, or nil when it has none left. The one before has been up its time: a bag page counts as
--- carried then, so the next ask starts with what hasn't been.
-function Own.Next()
-  if not queue then return nil end
-  local done = queue[pos]
-  if done and done.kind then carried[done.kind[1]] = done.kind[2] end
-  pos = pos + 1
-  local item = queue[pos]
-  if not item then queue = nil; return nil end
-  local p = item.page
-  return { p[1], p[2], p[3], p[4], p[5] }
+local function queuePassive(key, item)
+  local cur = passive[ppos]
+  if cur and cur.key == key then
+    if cur.kind and item.kind and cur.kind[2] == item.kind[2] then return end
+    if not cur.kind and not item.kind and cur.page[2] == item.page[2] and cur.page[3] == item.page[3]
+       and cur.page[4] == item.page[4] and cur.page[5] == item.page[5] then return end
+  end
+  for i = ppos + 1, #passive do
+    if passive[i].key == key then
+      passive[i] = item
+      return
+    end
+  end
+  passive[#passive + 1] = item
 end
 
--- Whether this ask still has pages to carry.
-function Own.Pending() return queue ~= nil end
+local function wakeStrip()
+  if ns.Strip and ns.Strip.Wake then ns.Strip.Wake()
+  elseif ns.Strip and ns.Strip.Touch then ns.Strip.Touch() end
+end
+
+-- Passive bag deltas on BAG_UPDATE_DELAYED (matches Down.Emit): trickles only newly changed item kinds.
+function Own.EmitBags()
+  if queue or not base or not (ns.Strip and ns.Strip.On and ns.Strip.On()) or not Own.FromWillo() then return end
+  Own.BagsChanged()
+  local added = false
+  for id, at in pairs(changedAt) do
+    if id <= ID_MAX and carried[id] ~= at then
+      local cur = passive[ppos]
+      if not (cur and cur.kind and cur.kind[1] == id and cur.kind[2] == at) then
+        queuePassive("b:" .. id, {
+          key = "b:" .. id,
+          page = page(24, id * 4096 + math.min(COUNT_MAX, bagsSeen[id] or 0)),
+          kind = { id, at },
+        })
+        added = true
+      end
+    end
+  end
+  if added then wakeStrip() end
+end
+
+-- Passive gear deltas on PLAYER_EQUIPMENT_CHANGED: trickles only changed equipment slots.
+function Own.EmitGear()
+  if not base or not (ns.Strip and ns.Strip.On and ns.Strip.On()) or not Own.FromWillo() then return end
+  local gear, added = worn(), false
+  for slot = 1, 19 do
+    local id = gear[slot] or 0
+    if id ~= (lastGear[slot] or 0) then
+      lastGear[slot] = id
+      if id <= ID_MAX then
+        queuePassive("g:" .. slot, { key = "g:" .. slot, page = page(25, slot * 134217728 + id * 128) })
+        added = true
+      end
+    end
+  end
+  if added then wakeStrip() end
+end
+
+if ns.World and ns.World.Listen then
+  ns.World.Listen("BAG_UPDATE_DELAYED", function() pcall(Own.EmitBags) end)
+  ns.World.Listen("PLAYER_EQUIPMENT_CHANGED", function() pcall(Own.EmitGear) end)
+end
+
+-- The next page of this ask (or passive delta), or nil when none left. The one before has been up its time: a bag page
+-- counts as carried then, so the next ask starts with what hasn't been.
+function Own.Next()
+  if queue then
+    local done = queue[pos]
+    if done and done.kind then carried[done.kind[1]] = done.kind[2] end
+    pos = pos + 1
+    local item = queue[pos]
+    if item then
+      local p = item.page
+      return { p[1], p[2], p[3], p[4], p[5] }
+    end
+    queue, pos = nil, 0
+  end
+  if #passive > 0 then
+    local done = passive[ppos]
+    if done and done.kind then carried[done.kind[1]] = done.kind[2] end
+    ppos = ppos + 1
+    local item = passive[ppos]
+    if item then
+      local p = item.page
+      return { p[1], p[2], p[3], p[4], p[5] }
+    end
+    passive, ppos = {}, 0
+  end
+  return nil
+end
+
+-- Whether an ask or passive delta still has pages to carry.
+function Own.Pending() return queue ~= nil or #passive > 0 end

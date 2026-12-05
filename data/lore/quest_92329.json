@@ -1,0 +1,77 @@
+{
+ "key": "quest:92329",
+ "type": "quest",
+ "name": "Drum Up Trouble",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92329
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A fel chimaera named Ghansurok is terrorizing beasts and travelers in the hills of Hyjal. Kaylaena needs you to draw the beast into range of her glaive thrower. If you can lure it to the ridge south of her workshop, she can drive it from the mountain.",
+ "sections": [
+  {
+   "title": "Luring the Beast",
+   "body": "South of Kaylaena's workshop, a drum sits by the cliff side on the ridge. Kaylaena plans to aim and fire a glaive thrower at Ghansurok, the fel chimaera the Cenarion Circle knows. She cannot hit the beast unless you make a loud commotion to draw its attention. Once Ghansurok comes to the ridge, you will need to find a place to hide.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ghansurok?",
+   "aliases": [
+    "ghansurok",
+    "what is ghansurok",
+    "fel chimaera hyjal"
+   ],
+   "answer": "Ghansurok is a fel chimaera terrorizing beasts and travelers along the hills of Hyjal. The Cenarion Circle knows the beast by that name."
+  },
+  {
+   "q": "How does Kaylaena plan to stop Ghansurok?",
+   "aliases": [
+    "glaive thrower",
+    "how to beat ghansurok",
+    "kaylaena plan"
+   ],
+   "answer": "Kaylaena intends to aim and fire a glaive thrower at Ghansurok. She needs someone to draw the chimaera to the ridge south of her workshop so she has a clear shot."
+  },
+  {
+   "q": "What is the drum by the cliff side for?",
+   "aliases": [
+    "drum by cliff",
+    "why use the drum",
+    "make commotion"
+   ],
+   "answer": "The drum sits on the ridge south of Kaylaena's workshop. Making a loud commotion there is meant to draw Ghansurok's attention into range of the glaive thrower."
+  },
+  {
+   "q": "Why does Kaylaena mention maple seeds?",
+   "aliases": [
+    "maple seeds",
+    "bag of maple seeds"
+   ],
+   "answer": "Kaylaena promises she has a full bag of maple seeds ready. She brings it up as she sends you out to lure Ghansurok to the ridge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion circle",
+  "drum up trouble",
+  "fel chimaera",
+  "ghansurok",
+  "glaive thrower",
+  "hyjal",
+  "kaylaena",
+  "maple seeds"
+ ],
+ "related": [
+  "topic:cenarion-circle"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Drum Up Trouble"
+ ]
+}

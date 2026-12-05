@@ -1,0 +1,75 @@
+{
+ "key": "quest:97264",
+ "type": "quest",
+ "name": "Shardtooth Pulling",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97264
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sarna Brownhorn needs help thinning the Shardtooth bears before hunger drives them to worse attacks. The bears are growing more rabid each season in the bitter cold, fighting one another and other predators for scarce food. She asks you to cull twelve of the elder bears nearby so the remaining families can survive and grow stronger.",
+ "sections": [
+  {
+   "title": "The Hungry Shardtooth",
+   "body": "In the bitter cold, the Shardtooth bears have grown too numerous for the land to feed. They fight each other and the wild predators for whatever food they can reach, and hunger has begun to drive them against Sarna Brownhorn's people. She asks you to cull twelve Elder Shardtooth from the nearby areas. With fewer mouths to feed, the bears that remain will have enough to eat and recover stronger than before.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Sarna Brownhorn?",
+   "aliases": [
+    "who is sarna",
+    "sarna brownhorn",
+    "who asks for this"
+   ],
+   "answer": "Sarna Brownhorn is asking for help with the Shardtooth bears near her people's future encampment. She wants the eldest bears culled so the remaining families can recover."
+  },
+  {
+   "q": "Why are the Shardtooth bears attacking?",
+   "aliases": [
+    "why bears rabid",
+    "shardtooth aggressive",
+    "why are they attacking"
+   ],
+   "answer": "The Shardtooth have grown too numerous for the limited food in the bitter cold. They compete with one another and with wild predators, and hunger drives them to attack more often each season."
+  },
+  {
+   "q": "Why does Sarna Brownhorn want the elder bears culled?",
+   "aliases": [
+    "why kill elder shardtooth",
+    "why cull bears",
+    "how does this help"
+   ],
+   "answer": "With twelve Elder Shardtooth removed, the surviving bears will have more food to share. Sarna Brownhorn believes the remaining families will recover twofold and grow stronger."
+  },
+  {
+   "q": "What happens after the bears are culled?",
+   "aliases": [
+    "what do i get",
+    "sarna reward",
+    "future encampment"
+   ],
+   "answer": "Once the count is reduced and the surviving Shardtooth have more food, Sarna Brownhorn welcomes you to her people's future encampment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bears",
+  "cull",
+  "elder shardtooth",
+  "encampment",
+  "sarna brownhorn",
+  "shardtooth",
+  "shardtooth pulling"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Shardtooth Pulling"
+ ]
+}

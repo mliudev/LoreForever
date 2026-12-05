@@ -1,0 +1,66 @@
+{
+ "key": "quest:96301",
+ "type": "quest",
+ "name": "Power Wash",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96301
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You're asked to test the Venom-dripping Heart of the chimaera Ghansurok in the Well of Eternity. By soaking in the ancient waters with the heart, you can watch how they react to its poison. Afterward, you'll bring the organ back so the signs it bears can be read, revealing whether balance can still be restored or if the wound runs too deep.",
+ "sections": [
+  {
+   "title": "Testing the Chimaera Heart",
+   "body": "The ancient waters of the Well of Eternity hold the key to reading the corruption in Ghansurok's heart. You've been sent to enter the well with the Venom-dripping Heart and watch closely how the waters respond to its taint. Once you've seen how nature reacts to what corruption has tried to undo, you'll return the organ so its signs can be studied and the chance of restoring balance judged.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I supposed to do with the Venom-dripping Heart?",
+   "aliases": [
+    "what to do with heart",
+    "ghansurok heart",
+    "power wash quest"
+   ],
+   "answer": "You need to enter the Well of Eternity while carrying the Venom-dripping Heart of Ghansurok and watch how the ancient waters react to its corruption. Afterward, bring the heart back so its signs can be read."
+  },
+  {
+   "q": "Why soak the heart in the Well of Eternity?",
+   "aliases": [
+    "why well of eternity",
+    "purpose of soaking heart"
+   ],
+   "answer": "Watching how the ancient waters react to the heart's poison reveals how nature responds to systemic corruption. Studying the signs the organ bears afterward will show whether balance can still be restored or if the wound runs too deep."
+  },
+  {
+   "q": "Who is Ghansurok?",
+   "aliases": [
+    "who is ghansurok",
+    "ghansurok lore"
+   ],
+   "answer": "Ghansurok is a chimaera whose venomous, poisonous heart you carry into the Well of Eternity."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "balance",
+  "chimaera",
+  "corruption",
+  "ghansurok",
+  "power wash",
+  "venom-dripping heart",
+  "well of eternity"
+ ],
+ "related": [
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Power Wash"
+ ]
+}

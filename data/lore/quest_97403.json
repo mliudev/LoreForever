@@ -1,0 +1,69 @@
+{
+ "key": "quest:97403",
+ "type": "quest",
+ "name": "Two-Headed Ravagers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97403
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rilan Howard is trying to hold a small clearing in northern Winterspring. Two-headed Chillwind Ravagers keep circling the camp, forcing his people to fight instead of build. He wants you to thin out the beasts so the settlers can finally make a lasting home in the frozen waste.",
+ "sections": [
+  {
+   "title": "Holding the Frozen Clearing",
+   "body": "Storms already batter the camp in northern Winterspring before any real shelter can go up. Now, hungry two-headed chimaeras prowl the edges of the clearing and drain the settlers' time. Rilan Howard asks you to drive back the Chillwind Ravagers and break their hold on the area. With fewer beasts circling the camp, his people may finally build something that lasts.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Rilan Howard?",
+   "aliases": [
+    "rilan howard",
+    "who gives this quest",
+    "who is asking"
+   ],
+   "answer": "Rilan Howard is a settler trying to establish a camp in a clearing in northern Winterspring. He is asking for help clearing out the nearby chimaeras so his people can build."
+  },
+  {
+   "q": "What are Chillwind Ravagers?",
+   "aliases": [
+    "chillwind ravagers",
+    "two-headed ravagers",
+    "what are the beasts"
+   ],
+   "answer": "Chillwind Ravagers are hungry, two-headed chimaeras that prowl northern Winterspring. They circle Rilan Howard's clearing and force the settlers to spend their time fighting instead of building."
+  },
+  {
+   "q": "Why does Rilan Howard want the chimaeras killed?",
+   "aliases": [
+    "why kill ravagers",
+    "why does rilan want them dead",
+    "what is the problem"
+   ],
+   "answer": "The settlers spend more time driving off the Chillwind Ravagers than building anything of worth. Thinning out the beasts gives the camp a chance to carve out something lasting in the frozen waste."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind ravagers",
+  "chimaeras",
+  "clearing",
+  "northern winterspring",
+  "rilan howard",
+  "two-headed ravagers",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring",
+  "quest:1124"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Two-Headed Ravagers"
+ ]
+}

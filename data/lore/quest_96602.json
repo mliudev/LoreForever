@@ -1,0 +1,66 @@
+{
+ "key": "quest:96602",
+ "type": "quest",
+ "name": "More Unstable Magic",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96602
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Kirin Tor seeks more motes of unstable magic from your travels. Any knowledge drawn from these fragments proves invaluable to their work.",
+ "sections": [
+  {
+   "title": "Fragments for the Kirin Tor",
+   "body": "Whenever your travels bring you across more motes of unstable magic, the Kirin Tor wants them brought back. Even small fragments hold details the mages can study, and every piece adds to what they know.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the motes of unstable magic?",
+   "aliases": [
+    "who wants unstable magic",
+    "who is asking for motes",
+    "kirin tor quest"
+   ],
+   "answer": "The Kirin Tor seeks any additional motes of unstable magic you find during your travels."
+  },
+  {
+   "q": "Why does the Kirin Tor want these fragments?",
+   "aliases": [
+    "why collect unstable magic",
+    "what do they do with motes",
+    "why kirin tor"
+   ],
+   "answer": "They study the fragments to gather information that is invaluable to their work."
+  },
+  {
+   "q": "What am I supposed to bring back?",
+   "aliases": [
+    "what to collect",
+    "what motes",
+    "more unstable magic objective"
+   ],
+   "answer": "Bring back any additional motes of unstable magic you encounter while traveling."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fragments",
+  "kirin tor",
+  "more unstable magic",
+  "motes",
+  "unstable magic"
+ ],
+ "related": [
+  "quest:98477"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: More Unstable Magic"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "key": "quest:86796",
+ "type": "quest",
+ "name": "Later, Satyr",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86796
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Graal, a scout, sits locked in a cage inside Legashi Stronghold. Satyrs ambushed his scouting party and took him captive. He is outnumbered and needs your help to break free and reach Korsa outside.",
+ "sections": [
+  {
+   "title": "Trapped in the Stronghold",
+   "body": "Satyrs fell upon Graal's scouting party and carried him off to Legashi Stronghold. He does not know what his captors have planned, and he refuses to wait and find out. Graal wants to return to Ursolan, where Korsa is surely worried about him. With your help, he can break out of the stronghold so you can bring word to Korsa waiting outside.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Graal?",
+   "aliases": [
+    "who is captive",
+    "graal who"
+   ],
+   "answer": "Graal is a scout whose party was ambushed by satyrs. He is currently held in a cage inside Legashi Stronghold."
+  },
+  {
+   "q": "Why is Graal in a cage?",
+   "aliases": [
+    "how did graal get captured",
+    "why is he trapped"
+   ],
+   "answer": "Satyrs ambushed Graal's scouting party and took him captive at Legashi Stronghold. He is outnumbered and cannot break out on his own."
+  },
+  {
+   "q": "Who is Korsa?",
+   "aliases": [
+    "where is korsa",
+    "korsa who"
+   ],
+   "answer": "Korsa is waiting outside Legashi Stronghold for word of Graal. Graal expects Korsa is worried about him and wants to return to Ursolan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "captive",
+  "graal",
+  "korsa",
+  "legashi stronghold",
+  "satyr",
+  "ursolan"
+ ],
+ "related": [
+  "subzone:ursolan",
+  "topic:satyr"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Later, Satyr"
+ ]
+}

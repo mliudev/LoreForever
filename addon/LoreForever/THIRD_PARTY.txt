@@ -24,3 +24,9 @@ Data/Vectors_*.lua: word-piece vectors derived from the Model2Vec model "potion-
 The word-piece vocabulary in Data/Vectors_1.lua comes from BERT (bert-base-uncased), Copyright 2018 Google LLC,
 licensed under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0). It is distributed on
 an "AS IS" basis, without warranties or conditions of any kind.
+
+Fonts/Alegreya-Bold.ttf and Fonts/AlegreyaSans-Regular.ttf: Alegreya and Alegreya Sans by Juan Pablo del Peral /
+Huerta Tipografica (https://github.com/huertatipografica/Alegreya and
+https://github.com/huertatipografica/Alegreya-Sans). Copyright 2011 The Alegreya Project Authors; Copyright 2013 The
+Alegreya Sans Project Authors. Licensed under the SIL Open Font License, Version 1.1; the full license text is in
+Fonts/OFL.txt.

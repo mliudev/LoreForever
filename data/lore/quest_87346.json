@@ -1,0 +1,84 @@
+{
+ "key": "quest:87346",
+ "type": "quest",
+ "name": "Chieftain Bloodmaw",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   87346
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gorn One Eye wants to help the Blackmaw refugees, yet the Timbermaw have few warriors to spare. The Deadwood threaten Timbermaw Hold, just as the Legashi satyr threaten the Blackmaw. If you slay Chieftain Bloodmaw in Felpaw Village and bring back his mace, the Timbermaw will join your fight.",
+ "sections": [
+  {
+   "title": "A Bargain in the Hold",
+   "body": "When the Legashi overran the Blackmaw, the Timbermaw sealed the passage to their hold to keep the satyr out. Gorn One Eye never knew his brethren survived as refugees. Now the Deadwood press the Timbermaw hard, leaving too few warriors to send to the Blackmaw's aid.\n\nChieftain Bloodmaw leads those Deadwood from Felpaw Village to the south. Gorn One Eye offers a clear bargain for his people's help. Bring him Bloodmaw's mace, and the Timbermaw warriors will fight beside you against the Legashi.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Chieftain Bloodmaw?",
+   "aliases": [
+    "who is bloodmaw",
+    "chieftain bloodmaw",
+    "deadwood chieftain"
+   ],
+   "answer": "Chieftain Bloodmaw leads the Deadwood who are fighting the Timbermaw. He can be found in Felpaw Village, south of Timbermaw Hold."
+  },
+  {
+   "q": "Why won't the Timbermaw help the Blackmaw right away?",
+   "aliases": [
+    "why no timbermaw help",
+    "timbermaw warriors",
+    "gorn one eye help"
+   ],
+   "answer": "The Timbermaw are fighting their own battle against the Deadwood and do not have many warriors to spare. Gorn One Eye will only send aid once Chieftain Bloodmaw is dealt with."
+  },
+  {
+   "q": "Why did the Timbermaw seal their passage?",
+   "aliases": [
+    "sealed passage",
+    "timbermaw hold sealed",
+    "blackmaw refugees"
+   ],
+   "answer": "They sealed the passage to Timbermaw Hold to keep out the Legashi satyr after the Blackmaw were overrun. Until now, they had no idea any Blackmaw lived on as refugees."
+  },
+  {
+   "q": "What does Gorn One Eye want?",
+   "aliases": [
+    "bloodmaw mace",
+    "what to bring gorn",
+    "gorn one eye quest"
+   ],
+   "answer": "Gorn One Eye wants you to kill Chieftain Bloodmaw in Felpaw Village and bring him Bloodmaw's mace. In return, Timbermaw warriors will fight with you against the Legashi."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw",
+  "bloodmaw",
+  "chieftain bloodmaw",
+  "deadwood",
+  "felpaw village",
+  "gorn one eye",
+  "legashi",
+  "mace",
+  "satyr",
+  "timbermaw hold"
+ ],
+ "related": [
+  "subzone:timbermaw-hold",
+  "subzone:felpaw-village",
+  "topic:satyr",
+  "topic:refugee",
+  "topic:warrior"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Chieftain Bloodmaw"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:95027",
+ "type": "quest",
+ "name": "Feathers in Flight",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95027
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The fletcher needs more arrows for hunting and fighting, and only the white feathers of the Hyjal owl will do. You are asked to head south into the valley and gather a bundle of feathers from the owls' nests. Once you bring them back, they will be stiffened with a special mixture for fletching.",
+ "sections": [
+  {
+   "title": "Arrows for the Hunt",
+   "body": "South of the camp, Hyjal owls leave their soft white feathers behind in nests scattered through the valley. You can gather a bundle from those nests without having to hunt the birds themselves. The feathers are naturally fluffy, yet a stiffening mixture turns them into sturdy fletching for arrows.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "why do they need owl feathers?",
+   "aliases": [
+    "why owl feathers",
+    "what are the feathers for",
+    "fletching feathers"
+   ],
+   "answer": "The white feathers of the Hyjal owl are used to fletch arrows for hunting and fighting. Although they are naturally soft and fluffy, a special mixture stiffens them so they work well on arrows."
+  },
+  {
+   "q": "where are the owl nests?",
+   "aliases": [
+    "owl nests location",
+    "where to find feathers",
+    "hyjal owl nests"
+   ],
+   "answer": "You can find the Hyjal owls' nests scattered throughout the valley to the south."
+  },
+  {
+   "q": "do i have to fight the owls for feathers?",
+   "aliases": [
+    "kill owls for feathers",
+    "get feathers without fighting",
+    "owl feathers from nests"
+   ],
+   "answer": "You can get feathers directly from the owls, but they also leave feathers behind in their nests in the valley to the south."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arrows",
+  "feathers in flight",
+  "fletching",
+  "hyjal owl",
+  "owl feathers",
+  "owl nests",
+  "valley"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Feathers in Flight"
+ ]
+}

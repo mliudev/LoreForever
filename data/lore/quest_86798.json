@@ -1,0 +1,65 @@
+{
+ "key": "quest:86798",
+ "type": "quest",
+ "name": "Timbermaw Reinforcements",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86798
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Blackmaw of Azshara need help, and you are sent to Timbermaw Hold to find it. You are to speak with Gorn One Eye and ask him to send reinforcements.",
+ "sections": [
+  {
+   "title": "Word to Timbermaw Hold",
+   "body": "You travel to Timbermaw Hold carrying an urgent request from Azshara. Gorn One Eye waits there, and you are asked to seek his aid. The Blackmaw need reinforcements, and it falls to you to ask him for them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Gorn One Eye?",
+   "aliases": [
+    "who is gorn",
+    "gorn one eye"
+   ],
+   "answer": "Gorn One Eye is in Timbermaw Hold. You are sent to ask him to provide reinforcements."
+  },
+  {
+   "q": "Where do you go for this quest?",
+   "aliases": [
+    "where is gorn one eye",
+    "timbermaw reinforcements location"
+   ],
+   "answer": "You go to Timbermaw Hold to speak with Gorn One Eye."
+  },
+  {
+   "q": "Who needs reinforcements?",
+   "aliases": [
+    "who are the reinforcements for",
+    "why ask gorn one eye"
+   ],
+   "answer": "The reinforcements are for the Blackmaw of Azshara."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "blackmaw",
+  "gorn one eye",
+  "reinforcements",
+  "timbermaw hold",
+  "timbermaw reinforcements"
+ ],
+ "related": [
+  "subzone:timbermaw-hold",
+  "zone:azshara"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Timbermaw Reinforcements"
+ ]
+}
