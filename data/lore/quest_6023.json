@@ -1,0 +1,66 @@
+{
+ "key": "quest:6023",
+ "type": "quest",
+ "name": "Unfinished Business",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6023
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kirsta Deepshadow wants two foes dead in the Western Plaguelands. She sends you after Huntsman Radley and Cavalier Durgen, and she expects you back once both have fallen.",
+ "sections": [
+  {
+   "title": "Two Targets in the Plaguelands",
+   "body": "In the Western Plaguelands, Kirsta Deepshadow has unfinished business to settle. She asks you to slay Huntsman Radley and Cavalier Durgen. Once both of them are dead, you are to return to her there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you after Huntsman Radley and Cavalier Durgen?",
+   "aliases": [
+    "who gives unfinished business",
+    "who is kirsta deepshadow",
+    "quest giver"
+   ],
+   "answer": "Kirsta Deepshadow, who waits in the Western Plaguelands, sends you to kill both Huntsman Radley and Cavalier Durgen."
+  },
+  {
+   "q": "Who are you supposed to kill?",
+   "aliases": [
+    "who are the targets",
+    "unfinished business targets",
+    "who to slay"
+   ],
+   "answer": "Kirsta Deepshadow wants you to slay Huntsman Radley and Cavalier Durgen before returning to her."
+  },
+  {
+   "q": "Where do you return when the work is done?",
+   "aliases": [
+    "where is kirsta deepshadow",
+    "where to go after",
+    "western plaguelands"
+   ],
+   "answer": "You return to Kirsta Deepshadow in the Western Plaguelands once Huntsman Radley and Cavalier Durgen are dead."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cavalier durgen",
+  "huntsman radley",
+  "kirsta deepshadow",
+  "unfinished business",
+  "western plaguelands"
+ ],
+ "related": [
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unfinished Business"
+ ]
+}

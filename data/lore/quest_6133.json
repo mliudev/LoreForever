@@ -1,0 +1,69 @@
+{
+ "key": "quest:6133",
+ "type": "quest",
+ "name": "The Ranger Lord's Behest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6133
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Quel'Thalas Registry lies inside Quel'Lithien Lodge on the northern borders of the Eastern Plaguelands. You are sent north to recover the registry and cut down the Rangers, Pathstriders, and Woodsmen holding the lodge.",
+ "sections": [
+  {
+   "title": "The Lodge in the North",
+   "body": "Rangers, Pathstriders, and Woodsmen guard the grounds of Quel'Lithien Lodge in the northern Eastern Plaguelands. Eight of each stand in your way as you search the lodge for the Quel'Thalas Registry. Until the registry is recovered and its defenders are cleared, the northern border remains in their hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the Quel'Thalas Registry?",
+   "aliases": [
+    "where is registry",
+    "quel'thalas registry location",
+    "where to find registry"
+   ],
+   "answer": "The Quel'Thalas Registry is somewhere inside Quel'Lithien Lodge, on the northern borders of the Eastern Plaguelands."
+  },
+  {
+   "q": "Who guards Quel'Lithien Lodge?",
+   "aliases": [
+    "who is at quel'lithien",
+    "enemies at the lodge",
+    "who do i fight"
+   ],
+   "answer": "Rangers, Pathstriders, and Woodsmen hold the lodge. You are sent to slay eight of each."
+  },
+  {
+   "q": "Where is Quel'Lithien Lodge?",
+   "aliases": [
+    "quel'lithien lodge location",
+    "where is the lodge",
+    "eastern plaguelands lodge"
+   ],
+   "answer": "Quel'Lithien Lodge sits on the northern borders of the Eastern Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eastern plaguelands",
+  "pathstriders",
+  "quel'lithien lodge",
+  "quel'thalas registry",
+  "ranger lord",
+  "rangers",
+  "woodsmen"
+ ],
+ "related": [
+  "subzone:quel-lithien-lodge",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Ranger Lord's Behest"
+ ]
+}

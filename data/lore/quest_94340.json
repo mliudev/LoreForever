@@ -1,0 +1,79 @@
+{
+ "key": "quest:94340",
+ "type": "quest",
+ "name": "Craftsman's Writ: Truesilver Transformer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94340
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for a Truesilver Transformer to be delivered to Cenarion Hold. The order is transferable, and you must carry the writ itself to settle the payment.",
+ "sections": [
+  {
+   "title": "An Order for Parts",
+   "body": "Written in faded ink, this transferable writ requests a single Truesilver Transformer. It lists both the payment and the delivery site at Cenarion Hold. To complete the exchange, you need to bring the part along with the writ in hand.",
+   "spoiler": 0
+  },
+  {
+   "title": "Stockpiles at Cenarion Hold",
+   "body": "At Cenarion Hold, Khur oversees the inventory of reagents and now engineering parts. He has never seen a Truesilver Transformer before, yet the outpost is gathering all kinds of goods. Something is stirring beneath the sands, and Khur warns that they are not ready for it.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is needed",
+    "truesilver transformer writ",
+    "what to deliver"
+   ],
+   "answer": "The faded note asks for one Truesilver Transformer, with the delivery location and payment noted on the page."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ",
+    "give writ to friend"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable."
+  },
+  {
+   "q": "What do I need to complete the delivery?",
+   "aliases": [
+    "how to turn in writ",
+    "delivery requirements",
+    "do i need the writ"
+   ],
+   "answer": "You must have both the Truesilver Transformer and the writ itself in your possession when you reach the marked location."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, your craft is in demand, as Cenarion Hold has begun stockpiling engineering parts alongside its usual reagents."
+  }
+ ],
+ "keywords": [
+  "cenarion hold",
+  "craftsman's writ",
+  "engineering",
+  "khur",
+  "reagents",
+  "sands",
+  "truesilver transformer",
+  "writ"
+ ],
+ "related": [
+  "subzone:cenarion-hold"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Truesilver Transformer"
+ ]
+}

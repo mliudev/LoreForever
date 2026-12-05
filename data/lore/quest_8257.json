@@ -1,0 +1,69 @@
+{
+ "key": "quest:8257",
+ "type": "quest",
+ "name": "Blood of Morphaz",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8257
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Greta Mosshoof in Felwood asks you to slay Morphaz and bring back his blood. Morphaz dwells within the sunken temple of Atal'Hakkar, whose entrance lies in the Swamp of Sorrows.",
+ "sections": [
+  {
+   "title": "Blood for Felwood",
+   "body": "Far from Felwood, the sunken temple of Atal'Hakkar waits in the Swamp of Sorrows. Greta Mosshoof wants you to enter those halls and kill Morphaz. Once the creature falls, you are to carry his blood back to her in Felwood.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who wants morphaz killed?",
+   "aliases": [
+    "who gives blood of morphaz",
+    "who is asking for morphaz blood"
+   ],
+   "answer": "Greta Mosshoof in Felwood is asking for the blood of Morphaz."
+  },
+  {
+   "q": "where is morphaz?",
+   "aliases": [
+    "where to find morphaz",
+    "morphaz location"
+   ],
+   "answer": "Morphaz is inside the sunken temple of Atal'Hakkar."
+  },
+  {
+   "q": "where is the sunken temple of atal'hakkar?",
+   "aliases": [
+    "sunken temple entrance",
+    "where is atal'hakkar"
+   ],
+   "answer": "The entrance to the sunken temple of Atal'Hakkar is in the Swamp of Sorrows."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blood of morphaz",
+  "felwood",
+  "greta mosshoof",
+  "morphaz",
+  "sunken temple",
+  "swamp of sorrows",
+  "temple of atal'hakkar"
+ ],
+ "related": [
+  "npc:greta-mosshoof",
+  "subzone:temple-of-atal-hakkar",
+  "zone:felwood",
+  "zone:swampofsorrows",
+  "quest:3445"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blood of Morphaz"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "key": "quest:96971",
+ "type": "quest",
+ "name": "To Outfox a Demon",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96971
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Renalard wants the supplies armies left behind after the war. Demons guard the crates, so he hands you a tuft of fox fur to draw their eyes away while you gather what his kits need.",
+ "sections": [
+  {
+   "title": "Supplies Among the Demons",
+   "body": "When the armies marched away after the war, they left crates of gear scattered across the land. Renalard, who has kits to look after, sees a use for those abandoned tools. Demons prowl near the piles, so you carry a tuft of fox fur to distract them while you collect eight bundles.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Renalard?",
+   "aliases": [
+    "who is this guy",
+    "renalard",
+    "who wants the supplies"
+   ],
+   "answer": "Renalard is a sharp-toothed figure who lives in these lands with his kits. He watches from afar and delights in seeing demons tricked."
+  },
+  {
+   "q": "Where did the abandoned supplies come from?",
+   "aliases": [
+    "why are supplies here",
+    "abandoned supplies",
+    "who left the crates"
+   ],
+   "answer": "Armies left them behind after the war ended, either because they did not care to carry them or because their owners died."
+  },
+  {
+   "q": "Why does Renalard give me fox fur?",
+   "aliases": [
+    "what is the fur for",
+    "how to distract demons",
+    "fox fur"
+   ],
+   "answer": "You use the tuft of fox fur to distract the demons nearby so you can gather the supplies safely."
+  },
+  {
+   "q": "What does Renalard want with the supplies?",
+   "aliases": [
+    "why does he want supplies",
+    "what are supplies for"
+   ],
+   "answer": "He says the tools and gear are useful to him and his kits, though he keeps his exact plans to himself."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abandoned supplies",
+  "after the war",
+  "demons",
+  "fox fur",
+  "kits",
+  "outfox",
+  "renalard"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: To Outfox a Demon"
+ ]
+}

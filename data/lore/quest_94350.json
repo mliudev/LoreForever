@@ -1,0 +1,71 @@
+{
+ "key": "quest:94350",
+ "type": "quest",
+ "name": "Craftsman's Writ: Runic Leather Bracers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94350
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded-ink writ asks for a pair of Runic Leather Bracers. The note names a delivery site and promises payment, and it states that anyone holding the paper can fill the order. You just need to gather the bracers and bring them, along with the writ itself, to the marked spot.",
+ "sections": [
+  {
+   "title": "The faded order",
+   "body": "Someone wrote this order for Runic Leather Bracers in ink that has already begun to fade. The note sets out where to bring the goods and what they will pay, and a line at the bottom marks the writ as transferable. To settle the deal, you must carry both the bracers and the writ to the place shown on your map.",
+   "spoiler": 0
+  },
+  {
+   "title": "At the delivery site",
+   "body": "When you reach the marked spot with the Runic Leather Bracers, only a motionless body waits there. She has clearly been dead for quite some time, so you could never have arrived in time to save her. Still, you have no use for the bracers yourself, and survival sometimes calls for taking the earnings you were promised.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what items do i need",
+    "runic leather bracers writ",
+    "what is the order for"
+   ],
+   "answer": "The note asks for one pair of Runic Leather Bracers. It also lists where to deliver them and what the payment will be."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ",
+    "transferable note"
+   ],
+   "answer": "Yes, a line at the bottom of the note states that the writ is transferable. Anyone who holds it can complete the delivery."
+  },
+  {
+   "q": "Do I need to keep the writ on me?",
+   "aliases": [
+    "do i need the paper",
+    "must i carry the writ",
+    "deliver without writ"
+   ],
+   "answer": "You must have the writ in your possession when you make the delivery. Without it, you cannot complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bracers",
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "runic leather bracers",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Runic Leather Bracers"
+ ]
+}

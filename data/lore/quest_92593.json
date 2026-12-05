@@ -1,0 +1,68 @@
+{
+ "key": "quest:92593",
+ "type": "quest",
+ "name": "Avalanche of Corruption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92593
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Johun is setting up an intelligence station and needs to know if you can handle greater threats. He wants you to scout Dae'gun, the remains of a Horde base, for a high vantage point. What you report back will help lay the groundwork for a proper briefing.",
+ "sections": [
+  {
+   "title": "Scouting Dae'gun",
+   "body": "You have proven you can handle routine work, so Johun is ready to test you with more serious danger. Establishing an intelligence post is only the beginning of what lies ahead. He asks you to slip into Dae'gun, the ruins of the Horde base, and search for a high spot suited for a lookout. Once you have surveyed the ground, bring those details back to Johun so you can receive a full briefing.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Johun?",
+   "aliases": [
+    "who is johun",
+    "johun",
+    "who gives this quest"
+   ],
+   "answer": "Johun is the one setting up the intelligence station and testing whether you are ready for greater threats. Once you scout Dae'gun and report back, he will see about giving you a proper briefing."
+  },
+  {
+   "q": "What is Dae'gun?",
+   "aliases": [
+    "what is dae'gun",
+    "daegun",
+    "dae'gun"
+   ],
+   "answer": "Dae'gun is the remains of a Horde base. Johun wants you to enter it carefully and find a high point that would work for a lookout."
+  },
+  {
+   "q": "What am I supposed to do in Dae'gun?",
+   "aliases": [
+    "what to do in dae'gun",
+    "daegun objective",
+    "avalanche of corruption"
+   ],
+   "answer": "You need to enter Dae'gun carefully and locate a high vantage point suitable for an outlook's post. Afterward, report the details of the area back to Johun."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "avalanche of corruption",
+  "dae'gun",
+  "daegun",
+  "horde",
+  "intelligence station",
+  "johun",
+  "outlook"
+ ],
+ "related": [
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Avalanche of Corruption"
+ ]
+}

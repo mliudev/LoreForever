@@ -1,0 +1,66 @@
+{
+ "key": "quest:7637",
+ "type": "quest",
+ "name": "Emphasis on Sacrifice",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7637
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priest Rohan in Ironforge holds an Exorcism Censer you are sent to secure. You will need to travel to the city and make a donation of one hundred and fifty gold to obtain it.",
+ "sections": [
+  {
+   "title": "The Censer in Ironforge",
+   "body": "Your journey takes you to Ironforge, where High Priest Rohan keeps the Exorcism Censer. Securing it requires more than simply asking, as a donation of one hundred and fifty gold is needed before he will part with it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I get the Exorcism Censer?",
+   "aliases": [
+    "where is the exorcism censer",
+    "exorcism censer location"
+   ],
+   "answer": "You travel to Ironforge to get the Exorcism Censer from High Priest Rohan."
+  },
+  {
+   "q": "Who has the Exorcism Censer?",
+   "aliases": [
+    "who holds the censer",
+    "high priest rohan censer"
+   ],
+   "answer": "High Priest Rohan in Ironforge holds the Exorcism Censer."
+  },
+  {
+   "q": "How much gold do I need for the censer?",
+   "aliases": [
+    "how much is the donation",
+    "exorcism censer cost"
+   ],
+   "answer": "You need to make a donation of one hundred and fifty gold to secure High Priest Rohan's Exorcism Censer."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "donation",
+  "emphasis on sacrifice",
+  "exorcism censer",
+  "gold",
+  "high priest rohan",
+  "ironforge"
+ ],
+ "related": [
+  "npc:high-priest-rohan",
+  "zone:ironforge",
+  "topic:priest"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Emphasis on Sacrifice"
+ ]
+}

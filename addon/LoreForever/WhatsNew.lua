@@ -182,7 +182,7 @@ end
 
 -- A small gold "New" on `parent`, anchored with `point` to `relPoint` of `anchor`; hidden until shown.
 function WN.Tag(parent, anchor, point, relPoint, x, y)
-  local t = parent:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall")
+  local t = parent:CreateFontString(nil, "OVERLAY", T.font.label)
   t:SetText(L["New"])
   t:SetTextColor(NEW_COLOR[1], NEW_COLOR[2], NEW_COLOR[3], NEW_COLOR[4])
   t:SetPoint(point, anchor, relPoint, x or 0, y or 0)

@@ -164,12 +164,12 @@ function Page.Create(f)
   back:SetScript("OnClick", function() Page.Back() end)
   Page.backButton = back
 
-  local title = ink(lp:CreateFontString(nil, "OVERLAY", "QuestTitleFont"), ACCENT)
+  local title = ink(lp:CreateFontString(nil, "OVERLAY", T.font.place), ACCENT)
   title:SetPoint("TOPLEFT", PAD, -14)
   title:SetPoint("RIGHT", back, "LEFT", -8, 0)
   if title.SetMaxLines then title:SetMaxLines(2) end
   Page.title = title
-  local sub = ink(lp:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  local sub = ink(lp:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   sub:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -4)
   sub:SetPoint("RIGHT", lp, "RIGHT", -PAD - 8, 0)
   Page.sub = sub
@@ -203,10 +203,10 @@ function Page.Create(f)
   listen.play.onLeave = function() GameTooltip:Hide() end
   listen.add.onLeave = listen.play.onLeave
   Page.listen = listen
-  local length = ink(lp:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  local length = ink(lp:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   length:SetPoint("LEFT", listen, "RIGHT", 8, 0)
   Page.length = length
-  local unvoiced = ink(lp:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  local unvoiced = ink(lp:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   unvoiced:SetPoint("TOPLEFT", sub, "BOTTOMLEFT", 0, -10)
   unvoiced:SetPoint("RIGHT", lp, "RIGHT", -PAD - 8, 0)
   Page.unvoiced = unvoiced
@@ -237,7 +237,7 @@ function Page.Create(f)
   fitWidth(nxt, 60)
   nxt:SetPoint("BOTTOMRIGHT", 0, 0)
   nxt:SetScript("OnClick", function() Page.Step(1) end)
-  local at = ink(foot:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  local at = ink(foot:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   if at.SetWordWrap then at:SetWordWrap(false) end
   at:SetPoint("RIGHT", nxt, "LEFT", -8, 0)
   local prev = T.Button(foot, "\226\128\185 " .. L["Previous"], "paper")
@@ -427,7 +427,7 @@ local function roadCard(content)
   end)
   t:SetScript("OnLeave", function() GameTooltip:Hide() end)
   r.tile = t
-  r.name = ink(r:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), INK)
+  r.name = ink(r:CreateFontString(nil, "OVERLAY", T.font.label), INK)
   r.name:SetWidth(CELL - 4)
   r.name:SetJustifyH("CENTER")
   if r.name.SetMaxLines then r.name:SetMaxLines(2) end
@@ -481,7 +481,7 @@ local function story(content, width, y, key, e)
       -- A seal: never the passage's title, only that it waits, and a way to read it anyway.
       local row = take(content, "seal", function(c)
         local r = CreateFrame("Frame", nil, c)
-        r.text = ink(r:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+        r.text = ink(r:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
         r.text:SetPoint("TOPLEFT", 20, 0)
         r.wax = T.Seal(r, "wax", 14)
         r.wax:SetPoint("TOPLEFT", 0, 0)
@@ -541,7 +541,7 @@ local function read(content, width, y, key, e)
     y = y - 20 - GAP + 2
   end
   for _, part in ipairs(kept or {}) do
-    y = textLine(content, width, y, part.label, "GameFontNormalSmall", NOTE) + GAP - 4
+    y = textLine(content, width, y, part.label, T.font.label, NOTE) + GAP - 4
     y = textLine(content, width, y, esc(part.text), T.font.body, INK)
   end
   return y
@@ -559,7 +559,7 @@ local function yours(content, width, y, key, e)
   y = read(content, width, y, key, e)
   local related, line = Page.Related(key), Page.Storyline(key)
   if #related > 0 or line then
-    y = textLine(content, width, y, L["On the same road"], "GameFontNormalSmall", NOTE) + GAP - 4
+    y = textLine(content, width, y, L["On the same road"], T.font.label, NOTE) + GAP - 4
     local x, rowH = 0, 26
     local function chip(icon, text, onClick, tip)
       local b = take(content, "storyline", function(c)

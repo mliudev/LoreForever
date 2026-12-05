@@ -3516,7 +3516,7 @@ local function heardShare(key)
     if finite(duration) and type(offset) == "number" then return offset / duration end
   end
   local t = ns.UI and ns.UI.activeTarget
-  local length = c.duration or (t and t.key == key and type(t.text) == "string" and #Voice.Plain(t.text) / 15)
+  local length = c.duration or c.length or (t and t.key == key and type(t.text) == "string" and #Voice.Plain(t.text) / 15)
   if not (finite(length) and c.started) then return nil end
   return (now() - c.started) / length
 end

@@ -1,0 +1,68 @@
+{
+ "key": "quest:4864",
+ "type": "quest",
+ "name": "Enraged Wildkin",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4864
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jaron Stoneshaper needs his supplies and a stolen amulet back in Winterspring. His belongings lie out in the snow, and a wildkin has made off with the Blue-feathered Amulet. You are asked to recover both and bring them to him at the lodge.",
+ "sections": [
+  {
+   "title": "Lost in the Snow",
+   "body": "Out in Winterspring, Jaron Stoneshaper has lost both his supplies and an amulet. His gear sits in the snow, while a wildkin holds the Blue-feathered Amulet it took from him. Jaron waits at the lodge for you to gather his supplies, track down the wildkin, and return what belongs to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help here?",
+   "aliases": [
+    "who is Jaron Stoneshaper",
+    "who gives this quest",
+    "who needs help"
+   ],
+   "answer": "Jaron Stoneshaper is waiting at the lodge in Winterspring. He needs you to recover his lost supplies and a stolen amulet."
+  },
+  {
+   "q": "What did the wildkin take?",
+   "aliases": [
+    "what was stolen",
+    "what amulet",
+    "blue-feathered amulet"
+   ],
+   "answer": "A wildkin stole the Blue-feathered Amulet that Jaron spoke of. You need to find that wildkin and bring the amulet back to him."
+  },
+  {
+   "q": "Where are Jaron's Supplies?",
+   "aliases": [
+    "where are the supplies",
+    "find Jaron's Supplies",
+    "supplies in the snow"
+   ],
+   "answer": "Jaron's Supplies are lying out in the snow. Once you pick them up and recover the amulet, you bring both to Jaron Stoneshaper at the lodge in Winterspring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blue-feathered amulet",
+  "enraged wildkin",
+  "jaron stoneshaper",
+  "jaron's supplies",
+  "lodge",
+  "wildkin",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Enraged Wildkin"
+ ]
+}

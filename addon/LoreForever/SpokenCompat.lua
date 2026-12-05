@@ -31,12 +31,13 @@ local function addOnLoaded(match)
 end
 
 local function addOnEnableState(name)
+  local who = _G.UnitName and _G.UnitName("player") or nil
+  if type(who) ~= "string" or who == "" or who == _G.UNKNOWNOBJECT then who = nil end
   local C = _G.C_AddOns
   if C and C.GetAddOnEnableState then
-    local ok, st = pcall(C.GetAddOnEnableState, name)
+    local ok, st = pcall(C.GetAddOnEnableState, name, who)
     if ok and type(st) == "number" then return st > 0 end
   elseif _G.GetAddOnEnableState then
-    local who = _G.UnitName and _G.UnitName("player") or nil
     local ok, st = pcall(_G.GetAddOnEnableState, who, name)
     if ok and type(st) == "number" then return st > 0 end
   end
@@ -83,10 +84,11 @@ function Voice.SpokenModules()
         local okL, isLoaded = pcall(loaded, name)
         local isL = (okL and isLoaded) and true or false
         local en = addOnEnableState(name)
-        if en == nil then en = (reason ~= "DISABLED") and (loadable == true or isL) end
+        if en == nil then en = (reason ~= "DISABLED") and (loadable == true or reason == "DEMAND_LOADED" or isL) end
         slot.installed = true
         slot.loaded = slot.loaded or isL
         slot.enabled = slot.enabled or en or isL
+        slot.loadable = slot.loadable or ((loadable ~= false or reason == "DEMAND_LOADED") and reason ~= "DISABLED" and reason ~= "DEP_DISABLED") or isL
         slot.name = slot.name or name
       end
     end
@@ -122,6 +124,17 @@ local function spokenSourceActive(part)
   if not sp or type(sp.GetSource) ~= "function" then return false end
   local ok, src = pcall(sp.GetSource, sp, part)
   if not (ok and src ~= nil) then return false end
+  if type(src) == "table" and (src.enabled == false or src.active == false or src.loaded == false) then
+    return false
+  end
+  if part == "quests" or part == "gossip" then
+    local mod = Voice.SpokenModules()
+    local q, c = mod.quests, mod.core
+    if (q and q.installed and not q.loaded and (not q.enabled or q.loadable == false))
+        or (c and c.installed and not c.loaded and (not c.enabled or c.loadable == false)) then
+      return false
+    end
+  end
   return spokenPartOn(part) ~= false
 end
 
@@ -146,7 +159,8 @@ function Voice.SpokenSpeaking()
 end
 
 function Voice.InSpokenGrace()
-  return Voice.spokenGraceToken ~= nil and now() < (Voice.spokenGraceUntil or 0)
+  return (Voice.spokenGraceToken ~= nil or Voice.spokenSawNpcWindow ~= nil)
+    and now() < (Voice.spokenGraceUntil or 0)
 end
 
 function Voice.RefreshWaitingUI()
@@ -155,9 +169,9 @@ function Voice.RefreshWaitingUI()
 end
 
 local function spokenQuestsActive()
-  if Voice.otherVoice == "Spoken Quests" then return true end
   if addOnLoaded(spokenQuests) and spokenPartOn("quests") ~= false then return true end
-  return Voice.SpokenTimingAvailable() and spokenSourceActive("quests") or false
+  if Voice.SpokenTimingAvailable() then return spokenSourceActive("quests") end
+  return Voice.otherVoice == "Spoken Quests"
 end
 
 local function spokenGossipActive()
@@ -476,7 +490,8 @@ function Voice.QuestDialogueStatus()
   end
 
   local copy
-  if mod.quests and mod.quests.installed and not mod.quests.loaded and not mod.quests.enabled then
+  local coreDisabled = mod.core and mod.core.installed and not mod.core.enabled
+  if mod.quests and mod.quests.installed and not mod.quests.loaded and (not mod.quests.enabled or coreDisabled) then
     copy = effective and L["Spoken Quests is disabled in AddOns; Lore Forever reads quest dialogue automatically."]
       or manual and L["Spoken Quests is disabled in AddOns; quest dialogue uses your setting when Automatic playback is on."]
       or L["Spoken Quests is disabled in AddOns, and Lore Forever quest dialogue is off."]
@@ -524,14 +539,17 @@ function Voice.OnOtherVoice(sourceKind)
       local part = sourceKind == "gossip" and "gossip" or "quests"
       if spokenPartOn(part) == false then return end
       Voice.spokenSawNpcWindow = part
+      Voice.spokenGraceToken = nil
       Voice.spokenGraceUntil = math.max(Voice.spokenGraceUntil or 0, now() + SPOKEN_DISPATCH_GRACE)
     end
+    Voice.talkToken = nil
     Voice.spokenReleaseToken = nil
     UI.Hold("spoken", true)
     Voice.autoStarted = nil
     Voice.RefreshWaitingUI()
     return
   end
+  Voice.talkToken = nil
   UI.Hold("othervoice", true)
   Voice.autoStarted = nil
 end

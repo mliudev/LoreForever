@@ -1,0 +1,66 @@
+{
+ "key": "quest:94315",
+ "type": "quest",
+ "name": "Craftsman's Writ: Earthen Silk Belt",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94315
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ requests one Earthen Silk Belt for a waiting customer. It names the delivery point and the payment on offer, and it can pass from hand to hand. You only need to bring the belt and the writ together to settle the deal.",
+ "sections": [
+  {
+   "title": "A Transferable Writ",
+   "body": "The note in your hands is written in faded ink, asking for one Earthen Silk Belt. It marks where the buyer expects delivery and sets out the payment waiting at the end. Because the writ is transferable, anyone who holds it may step in to fill the order. Keep the paper with you when you bring the belt, or the customer will not close the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is requested",
+    "earthen silk belt writ",
+    "what do i need"
+   ],
+   "answer": "The writ asks for one Earthen Silk Belt. You must also carry the writ itself when you deliver the belt to complete the exchange."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is it transferable",
+    "trade writ",
+    "pass writ to another"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Whoever holds it may acquire the Earthen Silk Belt and make the delivery."
+  },
+  {
+   "q": "Where do I deliver the belt?",
+   "aliases": [
+    "delivery location",
+    "where to go",
+    "where is the customer"
+   ],
+   "answer": "The writ lists the delivery point and marks it on your map. Bring both the Earthen Silk Belt and the writ there to finish the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "earthen silk belt",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Earthen Silk Belt"
+ ]
+}

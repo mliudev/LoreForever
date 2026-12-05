@@ -162,67 +162,189 @@ for role, code in pairs({ ink = "ink", inkAccent = "inkAccent", inkNote = "inkNo
 end
 
 -- Font objects by role. Headings are Morpheus, the game's quest-title face, made from QuestTitleFontBlackShadow so
--- clients in other alphabets get their own version of it; everything else stays Friz Quadrata (GameFont*).
-local function morpheus(name, size, fallback)
+-- clients in other alphabets get their own version of it; UI/body roles are private copies of GameFont* / ChatFont* /
+-- QuestFont* so language font overrides (SetLanguageFonts) never mutate Blizzard globals.
+local fontSpecs = {}
+
+local function morpheus(name, size, fallback, role)
   local base = _G.QuestTitleFontBlackShadow or _G.QuestTitleFont
   if not (CreateFont and base and base.GetFont) then return fallback end
-  local f = _G[name] or CreateFont(name)
-  if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
   local file, _, flags = base:GetFont()
   if not file then return fallback end
+  local f = _G[name] or CreateFont(name)
+  if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
   f:SetFont(file, size, flags or "")
   f:SetTextColor(rgba(T.color.gold))
   f:SetShadowColor(0, 0, 0, 1)
   f:SetShadowOffset(1, -1)
+  fontSpecs[name] = { file = file, size = size, flags = flags or "", role = role }
+  return name
+end
+
+local function cloneFont(name, baseNames, role, sizeOverride)
+  local bases = type(baseNames) == "table" and baseNames or { baseNames }
+  local fallback = bases[1]
+  local base
+  for _, bn in ipairs(bases) do
+    local candidate = _G[bn]
+    if candidate and candidate.GetFont then
+      base, fallback = candidate, bn
+      break
+    end
+  end
+  if not (CreateFont and base) then
+    if not base then
+      for _, bn in ipairs(bases) do
+        if _G[bn] then fallback = bn break end
+      end
+    end
+    return fallback
+  end
+  local file, size, flags = base:GetFont()
+  if not file then return fallback end
+  local f = _G[name] or CreateFont(name)
+  if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
+  local targetSize = sizeOverride or size or 12
+  if sizeOverride or size then f:SetFont(file, targetSize, flags or "") end
+  fontSpecs[name] = { file = file, size = targetSize, flags = flags or "", role = role }
   return name
 end
 
 T.font = {
-  title = morpheus("LoreForeverFontTitle", 15, "GameFontNormal"),         -- the window's name in its banner
-  place = morpheus("LoreForeverFontPlace", 18, "GameFontNormalLarge"),    -- where you are
-  heading = morpheus("LoreForeverFontHeading", 15, "GameFontNormal"),     -- section headers, tabs
-  answerTitle = morpheus("LoreForeverFontAnswer", 15, "GameFontNormal"),  -- an answer's first line
-  initial = morpheus("LoreForeverFontInitial", 34, "GameFontNormalHuge"),  -- a paragraph's illuminated first letter
-  control = "GameFontNormal",        -- gold labels that aren't headings (the player's title)
-  body = "GameFontHighlight",
-  small = "GameFontHighlightSmall",
-  label = "GameFontNormalSmall",
-  hint = "GameFontDisable",          -- the message box placeholder only
+  title = morpheus("LoreForeverFontTitle", 15, "GameFontNormal", "title"),         -- the window's name in its banner
+  place = morpheus("LoreForeverFontPlace", 18, "GameFontNormalLarge", "place"),    -- where you are
+  heading = morpheus("LoreForeverFontHeading", 15, "GameFontNormal", "heading"),     -- section headers, tabs
+  answerTitle = morpheus("LoreForeverFontAnswer", 15, "GameFontNormal", "answerTitle"),  -- an answer's first line
+  initial = morpheus("LoreForeverFontInitial", 34, "GameFontNormalHuge", "initial"),  -- a paragraph's illuminated first letter
+  control = cloneFont("LoreForeverFontControl", "GameFontNormal", "control"),        -- gold labels that aren't headings
+  body = cloneFont("LoreForeverFontBody", "GameFontHighlight", "body"),
+  small = cloneFont("LoreForeverFontSmall", "GameFontHighlightSmall", "small"),
+  label = cloneFont("LoreForeverFontLabel", "GameFontNormalSmall", "label"),
+  hint = cloneFont("LoreForeverFontHint", "GameFontDisable", "hint"),                -- the message box placeholder only
+  hintSmall = cloneFont("LoreForeverFontHintSmall", "GameFontDisableSmall", "hintSmall"),
+  large = cloneFont("LoreForeverFontLarge", "GameFontNormalLarge", "large"),
+  bodyLarge = cloneFont("LoreForeverFontBodyLarge", "GameFontHighlightLarge", "bodyLarge"),
+  chat = cloneFont("LoreForeverFontChat", "ChatFontNormal", "chat"),
+  quest = cloneFont("LoreForeverFontQuest", "QuestFont", "quest"),
+  questSmall = cloneFont("LoreForeverFontQuestSmall", { "QuestFontNormalSmall", "QuestFont" }, "questSmall"),
+  -- The "10" inside the player's 10-second jumps: the game's small face, smaller (it sits inside a 26-unit ring).
+  digits = cloneFont("LoreForeverFontDigits", "GameFontNormalSmall", "digits", 8),
 }
--- The "10" inside the player's 10-second jumps: the game's small face, smaller (it sits inside a 26-unit ring).
-do
-  local base = _G.GameFontNormalSmall
-  if CreateFont and base and base.GetFont then
-    local file, _, flags = base:GetFont()
-    if file then
-      local f = _G.LoreForeverFontDigits or CreateFont("LoreForeverFontDigits")
-      if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
-      f:SetFont(file, 8, flags or "")
-      T.font.digits = "LoreForeverFontDigits"
+
+local ALEGREYA_BOLD = "Interface\\AddOns\\LoreForever\\Fonts\\Alegreya-Bold.ttf"
+local ALEGREYA_SANS = "Interface\\AddOns\\LoreForever\\Fonts\\AlegreyaSans-Regular.ttf"
+local LATIN_EXT_LOCALES = { plPL = true, huHU = true, trTR = true }
+local HEADING_ROLES = { "title", "place", "heading", "answerTitle", "initial" }
+local UI_ROLES = { "control", "body", "small", "label", "hint", "hintSmall", "large", "bodyLarge", "chat", "quest", "questSmall", "digits" }
+-- Alegreya Sans has a smaller x-height (458/1000 vs Friz/DejaVu) and cap-height (641/1000); +1 pt on small/body/UI
+-- roles preserves readability while keeping digits (8pt inside 26px ring), headings, and large roles untouched.
+local BUMP_ROLES = { small = true, label = true, hintSmall = true, body = true, control = true, hint = true, chat = true,
+  quest = true, questSmall = true }
+local activeFontOverride = false
+
+local function applyPlainFont(f, scratchName, file, size, flags)
+  if not (f and f.GetFont) then return end
+  local _, curSize, curFlags = f:GetFont()
+  local targetSize = size or curSize or 12
+  local targetFlags = flags ~= nil and flags or (curFlags or "")
+  local plain = _G[scratchName] or CreateFont(scratchName)
+  if plain:SetFont(file, targetSize, targetFlags) == false then return end
+  if f.GetTextColor and plain.SetTextColor then plain:SetTextColor(f:GetTextColor()) end
+  if f.GetShadowColor and plain.SetShadowColor then
+    local sr, sg, sb, sa = f:GetShadowColor()
+    local sx, sy = 0, 0
+    if f.GetShadowOffset then sx, sy = f:GetShadowOffset() end
+    if (sa and sa > 0) or (sx and sx ~= 0) or (sy and sy ~= 0) then
+      plain:SetShadowColor(sr, sg, sb, sa)
+      if plain.SetShadowOffset then plain:SetShadowOffset(sx, sy) end
     end
   end
-  T.font.digits = T.font.digits or "GameFontNormalSmall"
+  if f.GetSpacing and plain.SetSpacing then plain:SetSpacing(f:GetSpacing()) end
+  if f.GetJustifyH and plain.SetJustifyH then
+    local jh = f:GetJustifyH()
+    if jh then plain:SetJustifyH(jh) end
+  end
+  if f.GetJustifyV and plain.SetJustifyV then
+    local jv = f:GetJustifyV()
+    if jv then plain:SetJustifyV(jv) end
+  end
+  -- A plain font object replaces any FontFamily variants inherited from Blizzard globals before SetFont locks the file.
+  if f.CopyFontObject then f:CopyFontObject(plain) end
+  f:SetFont(file, targetSize, targetFlags)
 end
 
--- The client's Morpheus Cyrillic face lacks Ukrainian і ї є ґ. Choose its Friz face after the reading language
--- loads; a plain font object also replaces the family variants that CopyFontObject inherited from Morpheus.
+local function fontObj(name)
+  return type(name) == "string" and name:find("^LoreForever") and _G[name] or nil
+end
+
+local function restoreAllFonts()
+  for name, spec in pairs(fontSpecs) do
+    local f = _G[name]
+    if f and spec.file then applyPlainFont(f, name .. "Restore", spec.file, spec.size, spec.flags) end
+  end
+end
+
+-- Choose language-appropriate fonts on our private LoreForeverFont* objects only (never mutate Blizzard globals).
+-- ukUA: swap Morpheus headings to Cyrillic Friz (Morpheus lacks і ї є ґ).
+-- plPL / huHU / trTR: swap headings to Alegreya-Bold and UI/body/subtitles/paper buttons to AlegreyaSans-Regular.
 function T.SetLanguageFonts(locale)
-  if locale ~= "ukUA" or not CreateFont then return end
-  for _, role in ipairs({ "title", "place", "heading", "answerTitle", "initial" }) do
-    local name = T.font[role]
-    local f = name:find("^LoreForeverFont") and _G[name]
-    if f and f.GetFont then
-      local _, size, flags = f:GetFont()
-      local plain = _G[name .. "Ukrainian"] or CreateFont(name .. "Ukrainian")
-      if plain:SetFont("Fonts\\FRIZQT___CYR.TTF", size or 15, flags or "") ~= false then
-        plain:SetTextColor(f:GetTextColor())
-        plain:SetShadowColor(f:GetShadowColor())
-        plain:SetShadowOffset(f:GetShadowOffset())
-        if f.CopyFontObject then f:CopyFontObject(plain) end
-        f:SetFont("Fonts\\FRIZQT___CYR.TTF", size or 15, flags or "")
+  if not CreateFont then return end
+  if locale == "ukUA" then
+    if activeFontOverride then restoreAllFonts() end
+    activeFontOverride = true
+    for _, role in ipairs(HEADING_ROLES) do
+      local name = T.font[role]
+      local f = fontObj(name)
+      local spec = fontSpecs[name]
+      if f then applyPlainFont(f, name .. "Ukrainian", "Fonts\\FRIZQT___CYR.TTF", (spec and spec.size) or 15, spec and spec.flags) end
+    end
+    return
+  end
+  if LATIN_EXT_LOCALES[locale] then
+    activeFontOverride = true
+    for _, role in ipairs(HEADING_ROLES) do
+      local name = T.font[role]
+      local f = fontObj(name)
+      local spec = fontSpecs[name]
+      if f then applyPlainFont(f, name .. "LatinExt", ALEGREYA_BOLD, (spec and spec.size) or 15, spec and spec.flags) end
+    end
+    for _, role in ipairs(UI_ROLES) do
+      local name = T.font[role]
+      local f = fontObj(name)
+      local spec = fontSpecs[name]
+      if f and f.GetFont then
+        local _, curSize, curFlags = f:GetFont()
+        local baseSize = (spec and spec.size) or curSize or 12
+        local targetSize = baseSize + (BUMP_ROLES[role] and 1 or 0)
+        applyPlainFont(f, name .. "LatinExt", ALEGREYA_SANS, targetSize, (spec and spec.flags) or curFlags)
       end
     end
+    local sub = _G.LoreForeverFontSubtitle
+    if sub and sub.GetFont then
+      if not fontSpecs.LoreForeverFontSubtitle then
+        local sf, ss, sfl = sub:GetFont()
+        fontSpecs.LoreForeverFontSubtitle = { file = sf, size = ss or 16, flags = sfl or "" }
+      end
+      local sspec = fontSpecs.LoreForeverFontSubtitle
+      applyPlainFont(sub, "LoreForeverFontSubtitleLatinExt", ALEGREYA_SANS, sspec.size, sspec.flags)
+    end
+    local ctrlSpec = fontSpecs[T.font.control]
+    local paperSize = ((ctrlSpec and ctrlSpec.size) or 12) + (BUMP_ROLES.control and 1 or 0)
+    for _, pname in ipairs({ "LoreForeverPaperButton", "LoreForeverPaperButtonOff" }) do
+      local pf = _G[pname]
+      if pf and pf.GetFont then
+        if not fontSpecs[pname] then
+          local pfile, psize, pflags = pf:GetFont()
+          fontSpecs[pname] = { file = pfile, size = psize or 12, flags = pflags or "" }
+        end
+        applyPlainFont(pf, pname .. "LatinExt", ALEGREYA_SANS, paperSize, fontSpecs[pname].flags)
+      end
+    end
+    return
   end
+  if not activeFontOverride then return end
+  activeFontOverride = false
+  restoreAllFonts()
 end
 
 -- Whether the client has a texture (GetFileIDFromPath where it exists; otherwise assume it does).
@@ -493,18 +615,43 @@ local function setRim(b, c)
   for _, t in ipairs(b.rim or {}) do t:SetColorTexture(rgba(c)) end
 end
 
--- A paper button's label: the game's button font in oxblood, no shadow; faded when it can't be pressed.
+-- A paper button's label: our private control font in oxblood, no shadow; faded when it can't be pressed.
 function T.PaperButtonFont()
-  if T.paperFont or not (CreateFont and GameFontNormal) then return T.paperFont end
+  local base = _G[T.font.control] or GameFontNormal
+  if T.paperFont or not (CreateFont and base) then return T.paperFont end
   local function font(name, role)
-    local f = CreateFont(name)
-    f:CopyFontObject(GameFontNormal)
+    local f = _G[name] or CreateFont(name)
+    if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
+    if f.GetFont and not fontSpecs[name] then
+      local pfile, psize, pflags = f:GetFont()
+      local ctrlSpec = fontSpecs[T.font.control]
+      fontSpecs[name] = { file = (ctrlSpec and ctrlSpec.file) or pfile, size = (ctrlSpec and ctrlSpec.size) or psize or 12,
+        flags = (ctrlSpec and ctrlSpec.flags) or pflags or "" }
+    end
     f:SetTextColor(rgba(T.color[role]))
     if f.SetShadowColor then f:SetShadowColor(0, 0, 0, 0) end
     return f
   end
   T.paperFont, T.paperFontOff = font("LoreForeverPaperButton", "inkAccent"), font("LoreForeverPaperButtonOff", "inkHint")
   return T.paperFont
+end
+
+function T.SetChatFont(eb)
+  if not (eb and eb.SetFontObject) then return eb end
+  local f = _G[T.font.chat] or _G.ChatFontNormal
+  if f then eb:SetFontObject(f) end
+  return eb
+end
+
+function T.ApplyButtonFonts(b)
+  if not (b and b.SetNormalFontObject) then return b end
+  local normal = _G[T.font.control] or GameFontNormal
+  local highlight = _G[T.font.body] or GameFontHighlight
+  local disabled = _G[T.font.hint] or GameFontDisable
+  if normal then b:SetNormalFontObject(normal) end
+  if highlight and b.SetHighlightFontObject then b:SetHighlightFontObject(highlight) end
+  if disabled and b.SetDisabledFontObject then b:SetDisabledFontObject(disabled) end
+  return b
 end
 
 -- kind: nil (a dark stone button), "primary" (the raised one), or "paper" (a button with words on the book's page:
@@ -553,11 +700,14 @@ function T.SkinButton(b, kind)
   local ox = T.color.inkAccent
   if paper then hl:SetColorTexture(ox[1], ox[2], ox[3], 0.08) else T.Fill(hl, "hover") end
   if b.SetHighlightTexture then b:SetHighlightTexture(hl) end
-  -- (the label's font objects, so the game's hover and disabled fonts don't turn it gold or white again)
+  -- (the label's font objects, so the game's hover and disabled fonts don't turn it gold or white again, and
+  -- non-paper buttons also use our private language-aware font objects instead of raw Blizzard globals)
   if paper and b.SetNormalFontObject and T.PaperButtonFont() then
     b:SetNormalFontObject(T.paperFont)
     if b.SetHighlightFontObject then b:SetHighlightFontObject(T.paperFont) end
     if b.SetDisabledFontObject then b:SetDisabledFontObject(T.paperFontOff) end
+  elseif not paper then
+    T.ApplyButtonFonts(b)
   end
   if b.HookScript then
     b:HookScript("OnEnable", function(self) setRim(self, on) end)

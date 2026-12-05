@@ -23,7 +23,8 @@ ns.Down = Down
 local MAX = 8
 local run = { inst = nil, known = false, kills = {} }   -- this run: the instance's map id, known, encounter ids in order
 local blind = true                                       -- logged in or reloaded since they were last in an instance
-local queue, pos = nil, 0                                 -- this ask's pages and the place of the one up now
+local lastSubCrc = nil                                   -- last subzone CRC emitted inside this instance
+local queue, pos = nil, 0                                -- this ask/sync's pages and the place of the one up now
 
 local function try(fn, ...)
   if type(fn) ~= "function" then return nil end
@@ -71,21 +72,63 @@ local function grouped()
   return (tonumber(try(GetNumGroupMembers)) or 0) > 0
 end
 
+local function inRaidGroup()
+  if try(IsInRaid) then return true end
+  return (tonumber(try(GetNumGroupMembers)) or 0) > 5
+end
+
+local function subzoneCrc()
+  if not (ns.Strip and ns.Strip.CRC) then return 0 end
+  local text = try(GetSubZoneText)
+  if not (ns.Context and ns.Context.Usable(text)) or type(text) ~= "string" or text == "" then return 0 end
+  return ns.Strip.CRC(text) or 0
+end
+
+function Down.Emit()
+  if not (ns.Strip and ns.Strip.On and ns.Strip.On()) then return end
+  if not Down.FromWillo() then return end
+  Down.Start()
+  if queue and ns.Strip.Update then
+    ns.Strip.Touch()
+    ns.Strip.Update()
+  end
+end
+
+local function onSubzoneChange()
+  if not here() then return end
+  local crc = subzoneCrc()
+  if crc ~= lastSubCrc then
+    lastSubCrc = crc
+    Down.Emit()
+  end
+end
+
 local handlers = {
   PLAYER_ENTERING_WORLD = function(isLogin, isReload)
     local inst, kind, name = here()
     if not inst then                                      -- outside (a corpse run keeps the run's kills)
-      if isLogin or isReload then blind = true end
+      queue, pos, lastSubCrc = nil, 0, nil
+      if isReload then blind = true elseif isLogin then blind = false end
       return
     end
-    if isLogin or isReload then blind = false; return fresh(inst, false) end
+    lastSubCrc = subzoneCrc()
+    if isLogin or isReload then
+      blind = false
+      fresh(inst, false)
+      Down.Emit()
+      return
+    end
     if inst ~= run.inst then
-      fresh(inst, not blind and not grouped() and not (kind == "raid" and lockedWithKills(name)))
+      local mayKnow = not blind and not inRaidGroup() and not (kind == "raid" and (grouped() or lockedWithKills(name)))
+      fresh(inst, mayKnow)
     else
       run.known = false                                   -- back in from outside: kills may have happened meanwhile
     end
     blind = false
+    Down.Emit()
   end,
+  ZONE_CHANGED = onSubzoneChange,
+  ZONE_CHANGED_INDOORS = onSubzoneChange,
   ENCOUNTER_END = function(encounter, _, _, _, success)
     local id = ns.Context.Usable(encounter) and tonumber(encounter)
     if not ((success == 1 or success == true) and id and id > 0 and id <= 0xFFFFFF) then return end
@@ -99,12 +142,17 @@ local handlers = {
     if again then fresh(inst, false) end                  -- down already: a new run, unsure until the next kill
     run.kills[#run.kills + 1] = id
     if not again then run.known = true end                -- seen: the next is the first after this one
+    lastSubCrc = subzoneCrc()
+    Down.Emit()
   end,
   CHAT_MSG_SYSTEM = function(msg)
     local fmt = _G.INSTANCE_RESET_SUCCESS
     if type(msg) ~= "string" or not ns.Context.Usable(msg) or type(fmt) ~= "string" then return end
     local pattern = "^" .. fmt:gsub("%%%d%$", "%%"):gsub("%p", "%%%0"):gsub("%%%%s", ".+") .. "$"
-    if msg:match(pattern) then fresh(nil, false) end      -- the next time in is a new run, seen from its start
+    if msg:match(pattern) then
+      queue, pos, lastSubCrc = nil, 0, nil
+      fresh(nil, false)                                   -- the next time in is a new run, seen from its start
+    end
   end,
 }
 if ns.World and ns.World.Listen then

@@ -1,0 +1,68 @@
+{
+ "key": "quest:92328",
+ "type": "quest",
+ "name": "Siegecraft",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92328
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kaylaena needs a second pair of hands to finish repairing her Glaive Thrower. With the extra supplies you brought back, she has enough materials to complete Yaely's original plans. The driving system and energy cells are nearly ready, and she wants your help to get the machine running.",
+ "sections": [
+  {
+   "title": "Finishing the Glaive Thrower",
+   "body": "Kaylaena has been fixing her Glaive Thrower for what feels like forever. Now that you have brought back extra supplies, she can finally finish Yaely's original plans. She believes most of the hard work is already behind her, though she crosses her fingers as she asks for help. The driving system and its energy cells are nearly set up, and she needs you to turn the two gears and connect the two battery terminals on both sides.",
+   "spoiler": 0
+  },
+  {
+   "title": "An Unexpected Outcome",
+   "body": "The Glaive Thrower does not run quite as Kaylaena hoped when you give it a crank. Even so, only a few parts turn out to be faulty rather than the whole engine. Plenty of the machine is still working, and Kaylaena already has an idea for how to put the stationary artillery to use.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Kaylaena?",
+   "aliases": [
+    "who is kaylaena",
+    "kaylaena glaive thrower"
+   ],
+   "answer": "Kaylaena is the one working to repair a Glaive Thrower using Yaely's original plans. She has been fixing the machine for a long time and asks for a second pair of hands to finish the job."
+  },
+  {
+   "q": "What are Yaely's plans?",
+   "aliases": [
+    "yaely plans",
+    "who is yaely"
+   ],
+   "answer": "Yaely's original plans are the design Kaylaena is following to finish her Glaive Thrower. With the extra supplies you brought back, Kaylaena finally has enough materials on hand to complete them."
+  },
+  {
+   "q": "What needs to be done on the Glaive Thrower?",
+   "aliases": [
+    "how to fix glaive thrower",
+    "siegecraft quest"
+   ],
+   "answer": "The driving system and the energy cells powering it are nearly set up. Kaylaena needs you to turn the two gears and connect the two battery terminals on both sides of the machine."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "artillery",
+  "battery terminals",
+  "gears",
+  "glaive thrower",
+  "kaylaena",
+  "siegecraft",
+  "yaely"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Siegecraft"
+ ]
+}

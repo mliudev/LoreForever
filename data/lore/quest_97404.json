@@ -1,0 +1,67 @@
+{
+ "key": "quest:97404",
+ "type": "quest",
+ "name": "Too Bad to Bear",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97404
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sarna Brownhorn cannot safely set up camp in Winterspring while two old shardtooth bears roam nearby. Kuroma and Kamuro are aging matriarchs, yet they still defend their ground with fierce strength. She asks you to end their lives swiftly and bring back their heads.",
+ "sections": [
+  {
+   "title": "Two Old Matriarchs",
+   "body": "In the cold wilds of Winterspring, Sarna Brownhorn's camp faces trouble from two grizzled shardtooths. Kuroma and Kamuro have lived long past their cub-rearing years, yet they remain fiercely territorial. Winterspring shows no mercy to the weak, and Sarna believes dying slowly of cold is no noble end. If you grant them a swift, skillful death, her people can settle their camp in peace.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is sarna brownhorn?",
+   "aliases": [
+    "sarna brownhorn",
+    "who gives this quest"
+   ],
+   "answer": "Sarna Brownhorn is trying to establish a camp in Winterspring. She asks you to deal with two old shardtooth bears that have been making it difficult for her group to settle there."
+  },
+  {
+   "q": "who are kuroma and kamuro?",
+   "aliases": [
+    "kuroma and kamuro",
+    "who are the bears",
+    "shardtooth matriarchs"
+   ],
+   "answer": "Kuroma and Kamuro are two elderly shardtooth matriarchs in Winterspring. They are long past their cub-rearing years, and may be sisters or simply kindred bears who have shared many seasons together."
+  },
+  {
+   "q": "why does sarna want the bears killed?",
+   "aliases": [
+    "why kill the bears",
+    "why end kuroma and kamuro"
+   ],
+   "answer": "The two grizzled shardtooths are fiercely territorial and make it hard for Sarna's group to set up their camp. She also believes a swift death is more merciful than letting them grow feeble and die of cold in Winterspring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bears",
+  "kamuro",
+  "kuroma",
+  "matriarchs",
+  "sarna brownhorn",
+  "shardtooth",
+  "too bad to bear",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Too Bad to Bear"
+ ]
+}

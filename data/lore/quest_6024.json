@@ -1,0 +1,64 @@
+{
+ "key": "quest:6024",
+ "type": "quest",
+ "name": "Hameya's Plea",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6024
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Infiltrator Hameya holds a key sought near the Undercroft. You are sent to slay him and use that key on the Mound of Dirt behind the Undercroft.",
+ "sections": [
+  {
+   "title": "Behind the Undercroft",
+   "body": "Behind the Undercroft lies a Mound of Dirt that opens with Infiltrator Hameya's key. Slaying Hameya puts that key in your hands, letting you unlock the mound.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Infiltrator Hameya?",
+   "aliases": [
+    "hameya",
+    "infiltrator hameya"
+   ],
+   "answer": "Infiltrator Hameya carries the key needed to open the Mound of Dirt behind the Undercroft."
+  },
+  {
+   "q": "Where is the Mound of Dirt?",
+   "aliases": [
+    "mound of dirt location",
+    "where mound of dirt"
+   ],
+   "answer": "The Mound of Dirt is located behind the Undercroft."
+  },
+  {
+   "q": "How do I open the Mound of Dirt?",
+   "aliases": [
+    "open mound of dirt",
+    "hameya's key"
+   ],
+   "answer": "You need Infiltrator Hameya's key, which you can take after slaying him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "hameya",
+  "hameya's plea",
+  "infiltrator hameya",
+  "key",
+  "mound of dirt",
+  "undercroft"
+ ],
+ "related": [
+  "subzone:undercroft"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Hameya's Plea"
+ ]
+}

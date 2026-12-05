@@ -1,0 +1,66 @@
+{
+ "key": "quest:96559",
+ "type": "quest",
+ "name": "Supply Drop",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96559
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fenwick Togglespring, a Gnomish test pilot, lost his survival kit in the skies. He asks you to find the pack wherever it fell and open it right away. Its beacon will radio his position home, and you may keep the supplies inside.",
+ "sections": [
+  {
+   "title": "The Lost Survival Kit",
+   "body": "Gnomish test pilots never leave the hangar without a survival kit for the worst. Fenwick Togglespring lost his pack somewhere below, and he needs it opened. A beacon inside will send his position back home the moment the kit is unsealed. You are welcome to whatever supplies are packed within.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Fenwick Togglespring?",
+   "aliases": [
+    "fenwick togglespring",
+    "who is fenwick",
+    "who lost the kit"
+   ],
+   "answer": "Fenwick Togglespring is a Gnomish test pilot who lost his survival kit while flying. He wants you to track down the pack and open it."
+  },
+  {
+   "q": "Why does Fenwick want the kit opened?",
+   "aliases": [
+    "why open the kit",
+    "what does the beacon do",
+    "why does he need it opened"
+   ],
+   "answer": "The pilot survival kit carries a beacon that activates on its own when opened. It will radio his position back home."
+  },
+  {
+   "q": "What is inside the survival kit?",
+   "aliases": [
+    "what is in the pack",
+    "survival kit contents",
+    "can i keep the supplies"
+   ],
+   "answer": "The pack holds useful supplies along with its beacon. Fenwick invites you to help yourself to everything inside once you open it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beacon",
+  "fenwick togglespring",
+  "gnome",
+  "pilot survival kit",
+  "supply drop",
+  "survival kit",
+  "test pilot"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Supply Drop"
+ ]
+}

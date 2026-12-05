@@ -1,0 +1,81 @@
+{
+ "key": "quest:92066",
+ "type": "quest",
+ "name": "The Twin Bears",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92066
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lorekeeper Nok at Ursolan asks for your help to recover two sacred totems from Blackmaw Hold. When the Legashi satyrs invaded, the Blackmaw left behind the Totem of Ursoc and the Totem of Ursol. Survival comes first, yet Nok wants to save his people's history before it is lost.",
+ "sections": [
+  {
+   "title": "Sacred Relics of the Blackmaw",
+   "body": "The Legashi drove the Blackmaw from their former hold, and many precious things were left behind in the flight. Among them are two totems that depict legends of the twin gods, Ursoc and Ursol. Lorekeeper Nok waits at Ursolan, hoping the satyrs have not defaced them. If you venture into Blackmaw Hold to bring them back, the stories of his people can live on.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Lorekeeper Nok?",
+   "aliases": [
+    "who is nok",
+    "lorekeeper nok",
+    "who gives this quest"
+   ],
+   "answer": "Lorekeeper Nok is a Blackmaw at Ursolan who seeks to preserve his people's history. He is asking for help to recover two totems left behind in Blackmaw Hold."
+  },
+  {
+   "q": "What are the Totem of Ursoc and the Totem of Ursol?",
+   "aliases": [
+    "what are the totems",
+    "ursoc and ursol",
+    "twin bears totems"
+   ],
+   "answer": "They are two precious totems that depict legends of the Blackmaw's twin gods, Ursoc and Ursol. Nok fears the Legashi satyrs may deface them."
+  },
+  {
+   "q": "Why were the totems left in Blackmaw Hold?",
+   "aliases": [
+    "why left behind",
+    "what happened at blackmaw hold",
+    "legashi invasion"
+   ],
+   "answer": "The Blackmaw left the totems behind in the commotion when the Legashi invaded their former hold. Immediate survival was their greatest concern."
+  },
+  {
+   "q": "Where is Lorekeeper Nok?",
+   "aliases": [
+    "where is nok",
+    "where to return totems",
+    "ursolan"
+   ],
+   "answer": "Lorekeeper Nok is at Ursolan, waiting for the totems to be brought back from Blackmaw Hold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw",
+  "blackmaw hold",
+  "legashi",
+  "lorekeeper nok",
+  "satyr",
+  "the twin bears",
+  "totem",
+  "ursoc",
+  "ursol",
+  "ursolan"
+ ],
+ "related": [
+  "subzone:ursolan",
+  "topic:satyr"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Twin Bears"
+ ]
+}

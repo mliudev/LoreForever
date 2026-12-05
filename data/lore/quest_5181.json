@@ -1,0 +1,68 @@
+{
+ "key": "quest:5181",
+ "type": "quest",
+ "name": "Villains of Darrowshire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5181
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Carlin Redpath is asking you to recover two relics of Darrowshire's villains. You need to bring him the Skull of Horgus and the Shattered Sword of Marduk. Carlin waits for both at Light's Hope Chapel.",
+ "sections": [
+  {
+   "title": "Relics of Darrowshire",
+   "body": "At Light's Hope Chapel, Carlin Redpath seeks the Skull of Horgus and the Shattered Sword of Marduk. You are to track down both remnants of Darrowshire's villains and carry them back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Skull of Horgus?",
+   "aliases": [
+    "who asks for skull of horgus",
+    "who wants villains of darrowshire",
+    "carlin redpath quest"
+   ],
+   "answer": "Carlin Redpath is looking for the Skull of Horgus. He also wants the Shattered Sword of Marduk."
+  },
+  {
+   "q": "Where do I bring the Shattered Sword of Marduk?",
+   "aliases": [
+    "where to bring shattered sword of marduk",
+    "where is carlin redpath",
+    "where to go for villains of darrowshire"
+   ],
+   "answer": "You bring the Shattered Sword of Marduk to Carlin Redpath at Light's Hope Chapel."
+  },
+  {
+   "q": "What relics does Carlin Redpath want?",
+   "aliases": [
+    "what does carlin redpath want",
+    "villains of darrowshire items",
+    "relics for carlin redpath"
+   ],
+   "answer": "Carlin Redpath asks you to bring him the Skull of Horgus and the Shattered Sword of Marduk."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "carlin redpath",
+  "darrowshire",
+  "light's hope chapel",
+  "shattered sword of marduk",
+  "skull of horgus",
+  "villains of darrowshire"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Villains of Darrowshire"
+ ]
+}

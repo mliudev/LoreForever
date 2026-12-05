@@ -208,26 +208,35 @@ local function clipIds()
   return ids
 end
 
+local function targetOf(id)
+  if type(id) ~= "string" then return nil end
+  local base, fi = id:match("^(.-)#faq(%d+)$")
+  if base then
+    local idx = ns.Lang.FaqIndex(base, fi)
+    return idx and ns.UI.FaqTarget(base, idx) or nil
+  end
+  return ns.UI.EntryTarget(id)
+end
+
 local function pickClip()
   local V = ns.Voice
   local zone = GetRealZoneText and GetRealZoneText()
   local zk = zone and zone ~= "" and ns.engine:ZoneKey(zone)
   if zk then
     for i = 1, 9 do
-      if V.HasAudio("zone:" .. zk .. "#faq" .. i) then return "zone:" .. zk .. "#faq" .. i, "here" end
+      local id = "zone:" .. zk .. "#faq" .. i
+      if V.HasAudio(id) and V.CanPlay(id) and targetOf(id) then return id, "here" end
     end
-    if V.HasAudio("zone:" .. zk) then return "zone:" .. zk, "here" end
+    local id = "zone:" .. zk
+    if V.HasAudio(id) and V.CanPlay(id) and targetOf(id) then return id, "here" end
   end
   local ids = clipIds()
   for _, id in ipairs(ids) do
-    if id:find("#faq", 1, true) then return id, "elsewhere" end
+    if id:find("#faq", 1, true) and V.CanPlay(id) and targetOf(id) then return id, "elsewhere" end
   end
-  return ids[1], "elsewhere"
-end
-
-local function targetOf(id)
-  local key, idx = ns.UI.QueueRef({ key = id })
-  return idx and ns.UI.FaqTarget(key, idx) or ns.UI.EntryTarget(key)
+  for _, id in ipairs(ids) do
+    if V.CanPlay(id) and targetOf(id) then return id, "elsewhere" end
+  end
 end
 
 -- A narration to queue that isn't `other` and isn't in the playlist yet.
@@ -828,6 +837,10 @@ check("narration", {
     -- Recordings only (nothing else plays): a file that won't play leaves nothing playing.
     if UI.IsBusy() then UI.StopAll() end
     local target = targetOf(id)
+    if not target then
+      fail("narration plays", "no playable target for " .. tostring(id))
+      return false
+    end
     UI.ListenTo(target)
     c.clip, c.target, c.handle = id, target, V.handle
     local ok = UI.speaking and UI.playingId == target.id and V.handle ~= nil
@@ -959,10 +972,11 @@ local function pauseResume(name, story, what)
           local pack = type(r) == "table" and r.chain == true and (r.fullHash ~= nil) == story and V.HasAudio(key)
             and V.CanPlay(key) and V.PackOf((V.active[key] or {})[1])
           local row = pack and V.Transport(key, pack, story)
+          local target = row and row.chain and targetOf(key)
           -- (a complete story plays from its section 1, UI.StoryFrom; it needs a piece after that one)
-          local from = row and row.chain and UI.StoryFrom(targetOf(key), row) or 0
+          local from = target and UI.StoryFrom(target, row) or 0
           local index
-          for i, part in ipairs(row and row.chain and row.rates[1] or {}) do
+          for i, part in ipairs(target and row.rates[1] or {}) do
             if part.start == from and i < #row.rates[1] then index = i end
           end
           local first = index and row.rates[1][index]
@@ -975,8 +989,13 @@ local function pauseResume(name, story, what)
         skip(name, "no " .. what .. " ships in pieces in this build")
         return false
       end
+      local target = targetOf(best.key)
+      if not target then
+        skip(name, "no " .. what .. " ships in pieces in this build")
+        return false
+      end
       if UI.IsBusy() then UI.StopAll() end
-      c.key, c.target = best.key, targetOf(best.key)
+      c.key, c.target = best.key, target
       -- Test the segmented Transport handoff directly without playing a separate #title prelude clip first.
       c.target.title = nil
       c.saved, c.resume = UI.progress[best.key], UI.resumeTarget

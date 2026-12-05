@@ -1,0 +1,78 @@
+{
+ "key": "quest:92016",
+ "type": "quest",
+ "name": "Rootwork",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92016
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The roots of Nordrassil reach deep beneath Hyjal, where demonic venom now fouls the soil. You are asked to descend into the Well of Eternity and examine those roots. What you find will show whether the World Tree can still endure.",
+ "sections": [
+  {
+   "title": "Beneath the World Tree",
+   "body": "Nordrassil feeds on both decay and renewal through its vast roots. In healthy times, that hunger draws strength from the natural cycle. Now Hyjal bears a wound, and demonic venom taints the earth around it. You must go down into the depths of the Well of Eternity to study the roots closely. Whether the World Tree can survive this corruption hangs in the balance.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are Nordrassil's roots in danger?",
+   "aliases": [
+    "nordrassil roots danger",
+    "why roots corrupted",
+    "hyjal soil"
+   ],
+   "answer": "Hyjal has been wounded, and demonic venom now fouls its soil. Because Nordrassil's roots draw deeply from the earth, they risk taking in too much corruption."
+  },
+  {
+   "q": "Where do I need to go to check the roots?",
+   "aliases": [
+    "where are the roots",
+    "well of eternity roots",
+    "where to go"
+   ],
+   "answer": "You need to descend into the deepest depths of the Well of Eternity. There you can examine the roots of Nordrassil up close."
+  },
+  {
+   "q": "How do Nordrassil's roots normally work?",
+   "aliases": [
+    "how world tree roots work",
+    "nordrassil natural cycle"
+   ],
+   "answer": "In healthy times, the roots of the World Tree drink in both decay and renewal. That constant cycle is what gives Nordrassil its strength."
+  },
+  {
+   "q": "What is at stake if the roots are corrupted?",
+   "aliases": [
+    "will nordrassil survive",
+    "world tree endure",
+    "why check roots"
+   ],
+   "answer": "Studying the roots will reveal whether Nordrassil has absorbed too much corruption. It will show if the World Tree can still endure."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corruption",
+  "demonic venom",
+  "hyjal",
+  "nordrassil",
+  "roots",
+  "rootwork",
+  "well of eternity",
+  "world tree"
+ ],
+ "related": [
+  "topic:nordrassil",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rootwork"
+ ]
+}

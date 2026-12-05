@@ -1,0 +1,76 @@
+{
+ "key": "quest:92065",
+ "type": "quest",
+ "name": "Blackmaw Reclamation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92065
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gatekeeper Rageroar at Ursolan asks for your help in the Blackmaw's final battle against a demon. Varrox Bleakhoof leads the Legashi from Blackmaw Hold and lays waste to the Blackmaw burrows. To secure peace for his people, Rageroar wants you to strike Varrox down and bring back his head.",
+ "sections": [
+  {
+   "title": "The Bane of Blackmaw Hold",
+   "body": "At Ursolan, Gatekeeper Rageroar watches his people's burrows fall to corruption. The demon Varrox Bleakhoof rules the Legashi from Blackmaw Hold, and his underlings destroy everything they touch. The Blackmaw have fought hard against the Legashi, yet they have no future while Varrox lives. Rageroar asks you to end that reign and bring Varrox's head back to Ursolan.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Varrox Bleakhoof?",
+   "aliases": [
+    "who is varrox",
+    "varrox bleakhoof lore"
+   ],
+   "answer": "Varrox Bleakhoof is a demon who rules the Legashi from Blackmaw Hold. His corruption consumes everything it touches, and he and his underlings have been destroying the Blackmaw's burrows."
+  },
+  {
+   "q": "Who gives this quest and where are they?",
+   "aliases": [
+    "quest giver",
+    "where is gatekeeper rageroar"
+   ],
+   "answer": "Gatekeeper Rageroar sends you into this fight. He waits at Ursolan for you to return with proof that Varrox Bleakhoof has fallen."
+  },
+  {
+   "q": "Why do the Blackmaw need Varrox dead?",
+   "aliases": [
+    "why kill varrox",
+    "blackmaw legashi"
+   ],
+   "answer": "The Blackmaw have suffered greatly under Varrox Bleakhoof and his Legashi. Even though they have come far in their fight, they cannot have peace or a future while he still lives."
+  },
+  {
+   "q": "Where can Varrox Bleakhoof be found?",
+   "aliases": [
+    "where is varrox",
+    "blackmaw hold"
+   ],
+   "answer": "Varrox Bleakhoof holds out in Blackmaw Hold. Gatekeeper Rageroar asks you to strike him down there and bring his head back to Ursolan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw",
+  "blackmaw hold",
+  "blackmaw reclamation",
+  "corruption",
+  "demon",
+  "gatekeeper rageroar",
+  "legashi",
+  "ursolan",
+  "varrox bleakhoof"
+ ],
+ "related": [
+  "subzone:ursolan",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blackmaw Reclamation"
+ ]
+}

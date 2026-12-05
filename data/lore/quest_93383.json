@@ -1,0 +1,69 @@
+{
+ "key": "quest:93383",
+ "type": "quest",
+ "name": "Contents Under Pressure",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93383
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A sturdy backpack with a flashing radio sits between prickly bushes. When you reach for the survival pack, the radio wakes and begins a gnomish positioning check. Its security mechanism must discharge safely before you can open the Aviator's Survival Kit inside.",
+ "sections": [
+  {
+   "title": "A Gnomish Survival Pack",
+   "body": "Between prickly bushes, a Personal Survival Pack holds survival gear and radio receivers. A light flashes on one of the radios, and reaching for the bag brings it to life. The device announces that a pilot is present and works to establish an uplink. Before the pack can be opened, you must wait for its security mechanism to discharge.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is inside the Personal Survival Pack?",
+   "aliases": [
+    "whats in the survival pack",
+    "aviator survival kit",
+    "backpack contents"
+   ],
+   "answer": "The backpack holds survival equipment and radio receivers, including an Aviator's Survival Kit."
+  },
+  {
+   "q": "Why won't the backpack open right away?",
+   "aliases": [
+    "why wait to open bag",
+    "security mechanism",
+    "cant open survival pack"
+   ],
+   "answer": "A security mechanism on the pack must discharge safely before you can open it."
+  },
+  {
+   "q": "What is the radio doing?",
+   "aliases": [
+    "gnomal positioning system",
+    "flashing radio",
+    "why is the radio talking"
+   ],
+   "answer": "The radio uses a Gnomal Positioning System to establish an uplink when you reach for the bag."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aviator's survival kit",
+  "backpack",
+  "contents under pressure",
+  "gnomal positioning system",
+  "gnome",
+  "personal survival pack",
+  "radio",
+  "uplink"
+ ],
+ "related": [
+  "topic:gnome"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Contents Under Pressure"
+ ]
+}

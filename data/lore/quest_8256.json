@@ -1,0 +1,68 @@
+{
+ "key": "quest:8256",
+ "type": "quest",
+ "name": "The Ichor of Undeath",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8256
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ogtinc in Azshara needs an Ichor of Undeath. He waits atop the cliffs northeast of the Ruins of Eldarath for someone to bring it to him.",
+ "sections": [
+  {
+   "title": "The Cliffs of Azshara",
+   "body": "High above the Ruins of Eldarath, Ogtinc makes his home on the northeastern cliffs of Azshara. He is looking for an Ichor of Undeath, and he counts on you to acquire one and bring it to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Ichor of Undeath?",
+   "aliases": [
+    "who gives this quest",
+    "who is ogtinc",
+    "ogtinc"
+   ],
+   "answer": "Ogtinc is the one asking for an Ichor of Undeath in Azshara."
+  },
+  {
+   "q": "Where is Ogtinc?",
+   "aliases": [
+    "where to find ogtinc",
+    "ogtinc location",
+    "where is this quest"
+   ],
+   "answer": "Ogtinc resides atop the cliffs northeast of the Ruins of Eldarath in Azshara."
+  },
+  {
+   "q": "What does Ogtinc need?",
+   "aliases": [
+    "what is the objective",
+    "ichor of undeath",
+    "what to bring ogtinc"
+   ],
+   "answer": "Ogtinc needs you to acquire an Ichor of Undeath."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "cliffs",
+  "ichor of undeath",
+  "ogtinc",
+  "ruins of eldarath"
+ ],
+ "related": [
+  "npc:ogtinc",
+  "zone:azshara",
+  "subzone:ruins-of-eldarath"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Ichor of Undeath"
+ ]
+}

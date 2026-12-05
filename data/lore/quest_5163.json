@@ -1,0 +1,77 @@
+{
+ "key": "quest:5163",
+ "type": "quest",
+ "name": "Are We There, Yeti?",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5163
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Umi wants you to take her Mechanical Yeti and scare three of her friends across Kalimdor. You will carry the construct to Legacki in Everlook, Sprinkle in Gadgetzan, and Quixxil in Marshal's Refuge. Once all three have been frightened, Umi expects the Mechanical Yeti brought back to her.",
+ "sections": [
+  {
+   "title": "Frightening Umi's Friends",
+   "body": "Umi has entrusted you with her Mechanical Yeti for a round of pranks. Her friends are scattered far apart, from Legacki in Winterspring's Everlook to Sprinkle in Tanaris's Gadgetzan. You also need to reach Quixxil at Marshal's Refuge in Un'Goro Crater. After you scare all three with the yeti, Umi is waiting for you to return it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who does Umi want me to scare?",
+   "aliases": [
+    "who to scare",
+    "umi friends",
+    "who are the friends"
+   ],
+   "answer": "Umi wants you to scare Legacki in Everlook, Sprinkle in Gadgetzan, and Quixxil in Marshal's Refuge."
+  },
+  {
+   "q": "Where do I take the Mechanical Yeti?",
+   "aliases": [
+    "where to go",
+    "mechanical yeti locations",
+    "yeti quest locations"
+   ],
+   "answer": "You take the Mechanical Yeti to Everlook in Winterspring, Gadgetzan in Tanaris, and Marshal's Refuge in Un'Goro Crater."
+  },
+  {
+   "q": "What do I do after scaring Umi's friends?",
+   "aliases": [
+    "what next",
+    "after scaring friends",
+    "return mechanical yeti"
+   ],
+   "answer": "Once you have scared Legacki, Sprinkle, and Quixxil, you bring the Mechanical Yeti back to Umi."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "everlook",
+  "gadgetzan",
+  "legacki",
+  "marshal's refuge",
+  "mechanical yeti",
+  "quixxil",
+  "sprinkle",
+  "tanaris",
+  "umi",
+  "un'goro crater",
+  "winterspring"
+ ],
+ "related": [
+  "subzone:everlook",
+  "zone:winterspring",
+  "subzone:gadgetzan",
+  "zone:tanaris",
+  "subzone:marshal-s-refuge",
+  "zone:ungoro"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Are We There, Yeti?"
+ ]
+}

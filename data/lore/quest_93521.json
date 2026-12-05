@@ -1,0 +1,75 @@
+{
+ "key": "quest:93521",
+ "type": "quest",
+ "name": "Challenger of the Gods",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93521
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry Ve'han's Research Notes to Tiala Whitemane. She has not yet seen the book, and its pages hold answers she needs to read.",
+ "sections": [
+  {
+   "title": "Notes for Tiala Whitemane",
+   "body": "Tiala Whitemane is waiting to see what you have brought her. You have Ve'han's Research Notes in hand, and she asks what the book is. Until she reads it, the meaning behind Ve'han's work remains unclear.",
+   "spoiler": 0
+  },
+  {
+   "title": "What the Pages Hold",
+   "body": "Ve'han's notes describe a deal between the Wild King and the warlocks of the Ashen Reign. Together, they combined warlock soul-prisons with the Wild King's druidic magic to trap and siphon the Wild Gods. Ve'han tried to copy that magic for himself, leaving Tiala Whitemane to fear what its true maker can do.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are you taking to Tiala Whitemane?",
+   "aliases": [
+    "what is the book",
+    "ve'han's research notes",
+    "what am i carrying"
+   ],
+   "answer": "You are bringing Ve'han's Research Notes to Tiala Whitemane. She asks what the book is when you arrive."
+  },
+  {
+   "q": "Who needs to see Ve'han's Research Notes?",
+   "aliases": [
+    "who is tiala whitemane",
+    "where do the notes go",
+    "who wants the book"
+   ],
+   "answer": "Tiala Whitemane is the one waiting to examine Ve'han's Research Notes."
+  },
+  {
+   "q": "Why do Ve'han's Research Notes matter?",
+   "aliases": [
+    "why bring the notes",
+    "why does tiala want the book"
+   ],
+   "answer": "The notes hold the details of Ve'han's research, which Tiala Whitemane needs to read to understand what has been happening."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ashen reign",
+  "challenger of the gods",
+  "druidic magic",
+  "soul-prisons",
+  "tiala whitemane",
+  "ve'han",
+  "ve'han's research notes",
+  "warlock",
+  "wild gods",
+  "wild king"
+ ],
+ "related": [
+  "topic:warlock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Challenger of the Gods"
+ ]
+}

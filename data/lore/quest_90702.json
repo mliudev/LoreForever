@@ -1,0 +1,70 @@
+{
+ "key": "quest:90702",
+ "type": "quest",
+ "name": "Disturbed Grave",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   90702
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Someone has dug up a grave here, leaving bone fragments scattered across the cold, wet dirt. An odd hollow leads deeper into the earth, and whatever caused the trouble may still be nearby. You are looking through the area for what was taken from the grave.",
+ "sections": [
+  {
+   "title": "The Broken Earth",
+   "body": "Fragments of bone lie scattered around a freshly dug hollow in the wet ground. Something in the area disturbed the burial and carried off what rested inside. Searching the surroundings may turn up the missing contents.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Familiar Name",
+   "body": "When you bring what you found to someone nearby, they can barely make out the name Belle on it. Years have dulled their memory, though the name stirs something familiar. They keep the recovered piece for now, hoping the rest will come back to them.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "what happened to this grave?",
+   "aliases": [
+    "why is the grave dug up",
+    "disturbed grave",
+    "what's wrong with the grave"
+   ],
+   "answer": "Someone or something has rummaged through the dirt, leaving bone fragments scattered around an odd hollow in the wet ground."
+  },
+  {
+   "q": "what am i looking for?",
+   "aliases": [
+    "what is missing from the grave",
+    "what do i need to find",
+    "grave contents"
+   ],
+   "answer": "You are searching the area for the grave's missing contents, which were carried off when the burial was disturbed."
+  },
+  {
+   "q": "what caused the grave to be disturbed?",
+   "aliases": [
+    "who dug up the grave",
+    "what made the hole",
+    "who took the grave contents"
+   ],
+   "answer": "Whatever disrupted the grave left an oddly shaped hollow in the dirt and may still be somewhere in the area."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "belle",
+  "bone fragments",
+  "disturbed grave",
+  "grave",
+  "missing contents",
+  "wet dirt"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Disturbed Grave"
+ ]
+}

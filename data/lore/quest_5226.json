@@ -1,0 +1,65 @@
+{
+ "key": "quest:5226",
+ "type": "quest",
+ "name": "Return to Chillwind Camp",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5226
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priestess MacDonnell waits at Chillwind Camp in the Western Plaguelands. You hold the Filled Gahrron's Withering Bottle, ready to be carried back to her.",
+ "sections": [
+  {
+   "title": "To High Priestess MacDonnell",
+   "body": "The Filled Gahrron's Withering Bottle belongs in the hands of High Priestess MacDonnell. You carry it across the Western Plaguelands to Chillwind Camp, where she awaits your return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I bring the bottle to?",
+   "aliases": [
+    "who wants the bottle",
+    "where is high priestess macdonnell"
+   ],
+   "answer": "You bring the Filled Gahrron's Withering Bottle to High Priestess MacDonnell at Chillwind Camp."
+  },
+  {
+   "q": "Where is Chillwind Camp?",
+   "aliases": [
+    "chillwind camp location",
+    "where to go"
+   ],
+   "answer": "Chillwind Camp lies in the Western Plaguelands."
+  },
+  {
+   "q": "What am I carrying?",
+   "aliases": [
+    "what is the bottle",
+    "what do i bring"
+   ],
+   "answer": "You are carrying the Filled Gahrron's Withering Bottle."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind camp",
+  "filled gahrron's withering bottle",
+  "gahrron's withering",
+  "high priestess macdonnell",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands",
+  "subzone:gahrron-s-withering"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Chillwind Camp"
+ ]
+}

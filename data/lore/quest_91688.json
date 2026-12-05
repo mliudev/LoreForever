@@ -1,0 +1,80 @@
+{
+ "key": "quest:91688",
+ "type": "quest",
+ "name": "To the Summit of Eternity",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91688
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "For five years, undead have trapped a village of survivors on the mountain. You have cleared a path through the dead, and now a villager asks you to reach the Summit of Eternity. The druids guarding Nordrassil and the Well of Eternity above never came to their aid, and the survivors want them to know they are still alive.",
+ "sections": [
+  {
+   "title": "A Plea from the Village",
+   "body": "A survivor in the village turns to you after you cut through the undead holding them there. For five years, no help has reached them from the Summit of Eternity, where druids watch over Nordrassil and the Well of Eternity. They ask you to climb to the summit and speak with the druids so someone knows they are still alive.",
+   "spoiler": 0
+  },
+  {
+   "title": "Word from the Summit",
+   "body": "At the Summit of Eternity, a druid admits they already know about the survivor village below. Fandral has forbidden the druids from speaking with the villagers or helping them off the mountain, saying he does not want them interfering. The druid does not know Fandral's plans and admits to leaving food outside the village in secret.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help?",
+   "aliases": [
+    "who gives this quest",
+    "who are the survivors"
+   ],
+   "answer": "A villager among the survivors trapped on the mountain asks you to carry word to the summit. They have been cut off by the undead for five years."
+  },
+  {
+   "q": "Why are the villagers trapped?",
+   "aliases": [
+    "why can't they leave",
+    "what trapped the village"
+   ],
+   "answer": "The undead have surrounded the village for five years, keeping the survivors from escaping the mountain."
+  },
+  {
+   "q": "Who is at the Summit of Eternity?",
+   "aliases": [
+    "who guards nordrassil",
+    "who are at the summit"
+   ],
+   "answer": "Druids watch over Nordrassil and the Well of Eternity at the Summit of Eternity."
+  },
+  {
+   "q": "What do the survivors want you to do?",
+   "aliases": [
+    "what is the objective",
+    "why go to the summit"
+   ],
+   "answer": "They want you to travel to the Summit of Eternity and tell the druids there that the village is still alive."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "druids",
+  "fandral",
+  "nordrassil",
+  "summit of eternity",
+  "survivor village",
+  "undead",
+  "well of eternity"
+ ],
+ "related": [
+  "topic:nordrassil",
+  "topic:druid",
+  "quest:95248"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: To the Summit of Eternity"
+ ]
+}

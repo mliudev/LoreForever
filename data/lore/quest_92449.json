@@ -1,0 +1,68 @@
+{
+ "key": "quest:92449",
+ "type": "quest",
+ "name": "Blight No More",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92449
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "what undead are there",
+    "forgotten soldiers",
+    "fleshflay raveners"
+   ],
+   "answer": "The holdout to the east is overrun by Scourge, including Forgotten Soldiers and Fleshflay Raveners. Without their commanders, they wander mindlessly, though they are still dangerous.",
+   "q": "Who are the enemies in the old holdout?"
+  },
+  {
+   "aliases": [
+    "why mindless",
+    "scourge without leaders",
+    "lost undead"
+   ],
+   "answer": "They are a remnant of the war who have lost their commanders' guidance. Even so, they remain a deadly threat to the survivors nearby.",
+   "q": "Why are these Scourge wandering without commanders?"
+  },
+  {
+   "aliases": [
+    "why this quest",
+    "why clear the holdout",
+    "safety"
+   ],
+   "answer": "Since escaping the war, the survivors have been surrounded by foes and have failed to clear the holdout on their own. Pushing the undead back will help secure their safety for now.",
+   "q": "Why do the survivors need help now?"
+  }
+ ],
+ "keywords": [
+  "blight no more",
+  "fleshflay raveners",
+  "forgotten soldiers",
+  "old holdout",
+  "scourge",
+  "undead"
+ ],
+ "related": [
+  "topic:scourge",
+  "quest:567"
+ ],
+ "sections": [
+  {
+   "body": "An old holdout to the east has fallen to wandering Scourge. Without their commanders to guide them, these undead roam mindlessly, yet they remain a deadly threat. Past efforts to clear them out have failed. With your help, the survivors hope to push back the Forgotten Soldiers and Fleshflay Raveners and buy themselves some safety.",
+   "spoiler": 0,
+   "title": "The Undead to the East"
+  }
+ ],
+ "summary": "Survivors of the war face constant danger from foes on every side. Undead Scourge now overrun their old holdout to the east. You are asked to thin their ranks so the survivors can hold their ground.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blight No More"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "key": "quest:96674",
+ "type": "quest",
+ "name": "Ewe Wandered Off",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96674
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A boy named Mirt has lost six sheep while playing in the mud, and he needs your help to bring them back. His mother forbade him from crossing to the far side, so he is counting on you before she finds out.",
+ "sections": [
+  {
+   "title": "Mirt and the Lost Sheep",
+   "body": "Mirt was supposed to be watching the flock, yet he slipped away to make mud dragons instead. Six sheep wandered off to the far side where his mother says it is not safe for him to go. She has already told him that you fought the Scourge, so the boy hopes you are strong enough to round them up. If you bring the sheep back in time, he can keep his mistake hidden.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mirt?",
+   "aliases": [
+    "who is this kid",
+    "mirt",
+    "who is asking for help"
+   ],
+   "answer": "Mirt is a young boy who was supposed to be watching a flock of sheep. He finds the chore boring and would rather play with mud dragons or a sword stick he found."
+  },
+  {
+   "q": "Why can't Mirt get the sheep himself?",
+   "aliases": [
+    "why doesnt mirt go",
+    "why cant he get them",
+    "why is he afraid"
+   ],
+   "answer": "The sheep wandered onto the far side, where Mirt is not allowed to go. His mother warned him that he might get hurt over there."
+  },
+  {
+   "q": "How did the sheep get away?",
+   "aliases": [
+    "why are the sheep loose",
+    "what happened to the sheep"
+   ],
+   "answer": "Mirt got distracted making mud dragons instead of keeping watch. While he was playing, six of the sheep slipped away."
+  },
+  {
+   "q": "Why did Mirt ask you for help?",
+   "aliases": [
+    "how does mirt know me",
+    "why me"
+   ],
+   "answer": "Mirt's mother told him that a strong newcomer who has fought the Scourge had arrived. Hearing that, Mirt hoped you could round up the sheep before his mother finds out."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "escaped sheep",
+  "ewe wandered off",
+  "mirt",
+  "mud dragons",
+  "scourge",
+  "sheep"
+ ],
+ "related": [
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ewe Wandered Off"
+ ]
+}

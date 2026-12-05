@@ -1,0 +1,64 @@
+{
+ "key": "quest:86797",
+ "type": "quest",
+ "name": "Return to Rageroar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86797
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Legashi stronghold is weakened, and word must reach Ursolan. Korsa asks you to go ahead and inform Gatekeeper Rageroar of how things stand. With the stronghold shaken, the defenders at Ursolan are waiting for news.",
+ "sections": [
+  {
+   "title": "Word for Ursolan",
+   "body": "You are sent ahead to Ursolan while Korsa prepares to return in honor. Gatekeeper Rageroar needs to hear that the Legashi stronghold has been weakened. Bringing this news lets the gatekeeper know the situation at the stronghold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Gatekeeper Rageroar?",
+   "aliases": [
+    "rageroar",
+    "who is rageroar"
+   ],
+   "answer": "Gatekeeper Rageroar holds Ursolan and awaits word on the fight against the Legashi."
+  },
+  {
+   "q": "Why am I going back to Ursolan?",
+   "aliases": [
+    "why return to ursolan",
+    "why go to rageroar"
+   ],
+   "answer": "Korsa asks you to go ahead and inform Gatekeeper Rageroar that the Legashi stronghold has been weakened."
+  },
+  {
+   "q": "Where is Gatekeeper Rageroar?",
+   "aliases": [
+    "rageroar location",
+    "where is rageroar"
+   ],
+   "answer": "Gatekeeper Rageroar is at Ursolan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "gatekeeper rageroar",
+  "korsa",
+  "legashi",
+  "rageroar",
+  "return to rageroar",
+  "ursolan"
+ ],
+ "related": [
+  "subzone:ursolan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Rageroar"
+ ]
+}

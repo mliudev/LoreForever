@@ -1,0 +1,77 @@
+{
+ "key": "quest:92335",
+ "type": "quest",
+ "name": "Ashes of the Legion Ascent",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92335
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A pinch of Azgalor's Ashes is needed on Mount Hyjal to anchor wild magic. The ash comes from Archimonde's chief lieutenant, who fell alongside his master. You are sent into the ruins of Dae'gun to gather just enough for Ketharas.",
+ "sections": [
+  {
+   "title": "Ashes in the Ruins",
+   "body": "Complex magic demands a steady source of energy, and Ketharas needs a rare reagent to make it hold. When Archimonde fell on Mount Hyjal, many of his followers died with him. Mortals slew his chief lieutenant, Azgalor, in the fighting. What remains of the demon now lies in the middle of the ruins of Dae'gun, waiting for you to bring back a single pinch.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who was Azgalor?",
+   "aliases": [
+    "azgalor lore",
+    "who is azgalor",
+    "archimonde lieutenant"
+   ],
+   "answer": "Azgalor was Archimonde's chief lieutenant. Mortals slew him on Mount Hyjal when Archimonde met his end."
+  },
+  {
+   "q": "Where are Azgalor's Ashes?",
+   "aliases": [
+    "where to find azgalor ashes",
+    "ruins of dae'gun",
+    "azgalor remains location"
+   ],
+   "answer": "The last physical remains of Azgalor lie in the middle of the ruins of Dae'gun on Mount Hyjal."
+  },
+  {
+   "q": "Why does Ketharas need the ashes?",
+   "aliases": [
+    "why ketharas wants ash",
+    "what is the ash for",
+    "demonic reagent"
+   ],
+   "answer": "The wild magic you seek needs a reagent that can provide a stable source of continual energy. Only a pinch of Azgalor's Ashes is needed for his work."
+  },
+  {
+   "q": "Why only a pinch of ash?",
+   "aliases": [
+    "how much ash",
+    "why just a pinch"
+   ],
+   "answer": "A single pinch is enough for Ketharas's needs, so there is no reason to carry all of the demon's remains back."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "archimonde",
+  "ashes of the legion ascent",
+  "azgalor",
+  "azgalor's ashes",
+  "dae'gun",
+  "ketharas",
+  "legion",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ashes of the Legion Ascent"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:92014",
+ "type": "quest",
+ "name": "Fox Hole",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92014
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Johun \"Punchy\" Dillas has hauled supplies up to Hyjal, and local foxes keep raiding them. The Rustleaf foxes have dug a burrow under nearby boulders. He wants you to bring him nine of their tails so he can hang them around his camp and keep the thieves away.",
+ "sections": [
+  {
+   "title": "Thieves in the Boulders",
+   "body": "Up in Hyjal, Johun \"Punchy\" Dillas cannot turn his back on his gear for a moment. Whenever he looks away, Rustleaf foxes slip in and rummage through everything he carried up the mountain. They even took a cue from his own digging and made a burrow beneath the boulders nearby. He is asking you to bring him nine fox tails so he can hang them around the edge of his camp and warn the rest of the pack off.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Johun \"Punchy\" Dillas?",
+   "aliases": [
+    "who is punchy dillas",
+    "who is johun dillas",
+    "who asks for fox tails"
+   ],
+   "answer": "Johun \"Punchy\" Dillas is a traveler camped in Hyjal with a pile of supplies he hauled up himself. He has been digging out a hole there and trying to keep the local wildlife out of his gear."
+  },
+  {
+   "q": "Why does he want fox tails?",
+   "aliases": [
+    "why collect fox tails",
+    "what are the tails for",
+    "why hunt rustleaf foxes"
+   ],
+   "answer": "He plans to hang the tails around the perimeter of his camp. He hopes the sight will scare the other Rustleaf foxes away from his supplies."
+  },
+  {
+   "q": "Where are the foxes coming from?",
+   "aliases": [
+    "where is the fox burrow",
+    "where are rustleaf foxes",
+    "foxes in hyjal"
+   ],
+   "answer": "The Rustleaf foxes have dug a burrow beneath the boulders near Johun's camp in Hyjal. They slip out to raid his supplies whenever he looks away."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "burrow",
+  "fox hole",
+  "fox tails",
+  "hyjal",
+  "johun dillas",
+  "punchy dillas",
+  "rustleaf fox",
+  "supplies"
+ ],
+ "related": [
+  "quest:376"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fox Hole"
+ ]
+}

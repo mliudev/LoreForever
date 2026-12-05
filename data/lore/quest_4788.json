@@ -1,0 +1,67 @@
+{
+ "key": "quest:4788",
+ "type": "quest",
+ "name": "The Final Tablets",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4788
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Prospector Ironboot in Tanaris is waiting for the Fifth and Sixth Mosh'aru Tablets. You are asked to bring both tablets back to him from the spire.",
+ "sections": [
+  {
+   "title": "Tablets from the spire",
+   "body": "The Fifth and Sixth Mosh'aru Tablets are what Prospector Ironboot wants in Tanaris. He asks if you have been to the spire to recover them, and he is waiting for you to bring both tablets to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the tablets?",
+   "aliases": [
+    "who is this for",
+    "who asks for the tablets",
+    "quest giver"
+   ],
+   "answer": "Prospector Ironboot in Tanaris is the one asking for the tablets."
+  },
+  {
+   "q": "Which tablets does Prospector Ironboot need?",
+   "aliases": [
+    "what tablets",
+    "which mosh'aru tablets",
+    "what am i looking for"
+   ],
+   "answer": "He is looking for the Fifth and Sixth Mosh'aru Tablets."
+  },
+  {
+   "q": "Where do the tablets come from?",
+   "aliases": [
+    "where to go",
+    "where are the tablets",
+    "spire"
+   ],
+   "answer": "Prospector Ironboot asks if you have been to the spire to find them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fifth and sixth mosh'aru tablets",
+  "mosh'aru tablets",
+  "prospector ironboot",
+  "spire",
+  "tanaris",
+  "the final tablets"
+ ],
+ "related": [
+  "zone:tanaris"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Final Tablets"
+ ]
+}

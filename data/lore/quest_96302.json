@@ -1,0 +1,64 @@
+{
+ "key": "quest:96302",
+ "type": "quest",
+ "name": "Arch Absolution",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96302
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marn has prepared a pungent resin incense to ward the air around Archimonde's remains. Even in defeat, The Defiler's fallen form still stirs fear in those who linger nearby. You are asked to stand before the remains, let the smoke rise, and speak an incantation to steady the spirit. The ward calms the mind against dread, so those who walk there remember the victory rather than the horror.",
+ "sections": [
+  {
+   "title": "Incense Before The Defiler",
+   "body": "The fallen form of Archimonde still carries the memory of terror. Those who linger near The Defiler's remains feel dread creeping into their minds. Marn has compacted a potent resin into incense to counter that lingering fear. You are to bring the incense to the remains and speak an incantation as the smoke rises. The smoke is not meant to banish what is left, but to bring calm and resolve to all who walk that ground.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives this quest?",
+   "aliases": [
+    "who asks for arch absolution",
+    "who is marn"
+   ],
+   "answer": "Marn prepares the incense and asks you to carry it to Archimonde's remains."
+  },
+  {
+   "q": "Why does Marn want incense burned near Archimonde's remains?",
+   "aliases": [
+    "why burn incense",
+    "what is the incense for"
+   ],
+   "answer": "The Defiler's fallen form still stirs fear in those who linger nearby. The smoke and incantation ward the mind against dread so visitors remember the victory instead of the horror."
+  },
+  {
+   "q": "Does the incantation banish Archimonde's remains?",
+   "aliases": [
+    "does it destroy the remains",
+    "what does the incantation do"
+   ],
+   "answer": "No, the incantation is not meant to banish what remains. It steadies the spirit and brings calm and resolve to the air around the site."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arch absolution",
+  "archimonde",
+  "dread",
+  "incense",
+  "marn",
+  "remains",
+  "resin",
+  "the defiler"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Arch Absolution"
+ ]
+}

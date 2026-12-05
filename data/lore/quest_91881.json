@@ -1,0 +1,66 @@
+{
+ "key": "quest:91881",
+ "type": "quest",
+ "name": "The Western Post",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91881
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "With the warlocks handled, a crow sends you northwest to an old tern outpost. An old friend, Sefira Everbright, waits there for help. Other lands still need aid beyond these roads.",
+ "sections": [
+  {
+   "title": "The Road Northwest",
+   "body": "The crow's work with the warlocks is finished, yet trouble remains elsewhere. You are asked to follow the road northwest toward the old tern outpost. There, Sefira Everbright awaits an outsider who can brave the mountain.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is sending me to the outpost?",
+   "aliases": [
+    "who gives this quest",
+    "who is the crow",
+    "who sent me"
+   ],
+   "answer": "A crow who calls you an underwing sends you north along the road. With the warlocks nearby under control, the crow wants you to help other areas."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is the outpost",
+    "where is Sefira Everbright",
+    "western post location"
+   ],
+   "answer": "Follow the path northwest up the road to the old tern outpost. Sefira Everbright is waiting there."
+  },
+  {
+   "q": "Why are the warlocks mentioned?",
+   "aliases": [
+    "what warlocks",
+    "warlocks under control"
+   ],
+   "answer": "The warlocks in the area have already been dealt with. Because that trouble is over, the crow is sending you on to help elsewhere."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crow",
+  "elderwild",
+  "sefira everbright",
+  "tern outpost",
+  "warlocks",
+  "western post"
+ ],
+ "related": [
+  "topic:warlock"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Western Post"
+ ]
+}

@@ -979,7 +979,7 @@ local function shareWindow()
   link:SetPoint("TOPLEFT", 22, -160)
   link:SetAutoFocus(false)
   if link.SetMaxLetters then link:SetMaxLetters(0) end
-  if link.SetFontObject and _G.ChatFontNormal then link:SetFontObject(ChatFontNormal) end
+  T.SetChatFont(link)
   -- The link can't be edited: typing puts it back, so a stray key never breaks the code.
   local function fill()
     link:SetText(f.link or "")

@@ -649,7 +649,7 @@ function Book.Create(f)
       Book.RefreshPage()
     end)
   end
-  Book.sortLabel = ink(p:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  Book.sortLabel = ink(p:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   Book.sortLabel:SetPoint("TOPRIGHT", -8, -14)   -- (the title ends at it: placed before the first layout, and in Storylines)
 
   -- Play these: the found pages listed (as filtered) join the playlist and it plays from the first of them. Play
@@ -687,12 +687,12 @@ function Book.Create(f)
     return b
   end
 
-  local title = ink(p:CreateFontString(nil, "OVERLAY", "QuestTitleFont"), ACCENT)
+  local title = ink(p:CreateFontString(nil, "OVERLAY", T.font.place), ACCENT)
   title:SetPoint("TOPLEFT", PAD, -12)
   title:SetPoint("RIGHT", Book.sortLabel, "LEFT", -8, 0)
   if title.SetWordWrap then title:SetWordWrap(false) end
   Book.title = title
-  local sub = ink(p:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  local sub = ink(p:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   sub:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -4)
   sub:SetPoint("RIGHT", p, "RIGHT", -PAD, 0)
   Book.sub = sub
@@ -705,7 +705,7 @@ function Book.Create(f)
   Book.chips, Book.filterChips, Book.filterLabels = chips, {}, {}
   for _, row in ipairs(FILTERS) do
     local group = row[1]
-    Book.filterLabels[group] = ink(chips:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+    Book.filterLabels[group] = ink(chips:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
     Book.filterChips[group] = {}
     for _, v in ipairs(row[2]) do
       Book.filterChips[group][v] = chip(chips, function() Book.SetFilter(group, v) end)
@@ -746,7 +746,7 @@ function Book.Create(f)
     if Book.frame and Book.frame:IsShown() and Book.layout and renderVisible then renderVisible() end
   end)
   -- The line at the foot of the page: how to read the cards, and the name of the card under the mouse.
-  local foot = ink(p:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  local foot = ink(p:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   foot:SetPoint("BOTTOMLEFT", PAD, 10)
   foot:SetPoint("RIGHT", p, "RIGHT", -44, 0)
   if foot.SetWordWrap then foot:SetWordWrap(false) end
@@ -920,7 +920,7 @@ local function setTile(b, it, done)
 end
 
 local function makeHead(i)
-  local fs = ink(Book.content:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  local fs = ink(Book.content:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   if fs.SetWordWrap then fs:SetWordWrap(false) end
   Book.heads[i] = fs
   return fs
@@ -1278,7 +1278,7 @@ local function storyRow(i)
   r.text:SetPoint("TOPLEFT", 44, -5)
   r.text:SetPoint("RIGHT", -54, 0)
   if r.text.SetWordWrap then r.text:SetWordWrap(false) end
-  r.sub = ink(r:CreateFontString(nil, "OVERLAY", "GameFontNormalSmall"), NOTE)
+  r.sub = ink(r:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   r.sub:SetPoint("TOPLEFT", 44, -23)
   r.sub:SetPoint("RIGHT", -54, 0)
   if r.sub.SetWordWrap then r.sub:SetWordWrap(false) end

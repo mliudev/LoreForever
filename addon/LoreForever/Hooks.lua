@@ -807,6 +807,7 @@ end
 -- UpdateQuestLogButton). drag: the quest window's, which Shift-drag moves.
 local function loreButton(parent, name, drag)
   local b = CreateFrame("Button", name, parent, "UIPanelButtonTemplate")
+  ns.Theme.ApplyButtonFonts(b)
   b:SetSize(60, 20)
   b:SetText(L["Lore"])
   b:SetFrameLevel((parent:GetFrameLevel() or 1) + 5)
@@ -996,7 +997,7 @@ local function placeStory(parent, title, id)
     return
   end
   if not s.fs then
-    s.fs = parent:CreateFontString(nil, "ARTWORK", _G.QuestFontNormalSmall and "QuestFontNormalSmall" or "QuestFont")
+    s.fs = parent:CreateFontString(nil, "ARTWORK", ns.Theme.font.questSmall)
     s.fs:SetJustifyH("LEFT")
     if s.fs.SetWordWrap then s.fs:SetWordWrap(true) end
   end
@@ -1503,7 +1504,7 @@ function Hooks.KeyPrompt(which)
   bg:SetPoint("TOPLEFT", 2, -2)
   bg:SetPoint("BOTTOMRIGHT", -2, 2)
   T.Backdrop(f, "dock")
-  local text = f:CreateFontString(nil, "OVERLAY", "GameFontHighlight")
+  local text = f:CreateFontString(nil, "OVERLAY", T.font.body)
   text:SetPoint("TOPLEFT", 18, -18)
   text:SetPoint("TOPRIGHT", -18, -18)
   text:SetJustifyH("LEFT")
