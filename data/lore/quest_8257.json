@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Greta Mosshoof in Felwood asks you to slay Morphaz and bring back his blood. Morphaz dwells within the sunken temple of Atal'Hakkar, whose entrance lies in the Swamp of Sorrows.",
+ "summary": "Ogtinc in Azshara sends you to slay Morphaz and carry his blood to Greta Mosshoof in Felwood. The green drake dwells within the sunken temple of Atal'Hakkar, whose entrance lies in the Swamp of Sorrows.",
  "sections": [
   {
    "title": "Blood for Felwood",
-   "body": "Far from Felwood, the sunken temple of Atal'Hakkar waits in the Swamp of Sorrows. Greta Mosshoof wants you to enter those halls and kill Morphaz. Once the creature falls, you are to carry his blood back to her in Felwood.",
+   "body": "Far from Azshara and Felwood, the sunken temple of Atal'Hakkar waits in the Swamp of Sorrows. Ogtinc calls on you to enter those halls and bring down Morphaz for the final piece of the cure. Once the drake falls, you carry his blood to Greta Mosshoof in Felwood.",
    "spoiler": 0
   }
  ],
@@ -26,7 +26,7 @@
     "who gives blood of morphaz",
     "who is asking for morphaz blood"
    ],
-   "answer": "Greta Mosshoof in Felwood is asking for the blood of Morphaz."
+   "answer": "Ogtinc in Azshara sends you to slay the green drake and deliver his blood to Greta Mosshoof in Felwood."
   },
   {
    "q": "where is morphaz?",
@@ -47,20 +47,22 @@
  ],
  "angles": [],
  "keywords": [
+  "azshara",
   "blood of morphaz",
   "felwood",
   "greta mosshoof",
   "morphaz",
+  "ogtinc",
   "sunken temple",
   "swamp of sorrows",
   "temple of atal'hakkar"
  ],
  "related": [
+  "npc:ogtinc",
   "npc:greta-mosshoof",
   "subzone:temple-of-atal-hakkar",
   "zone:felwood",
-  "zone:swampofsorrows",
-  "quest:3445"
+  "zone:swampofsorrows"
  ],
  "style": 2,
  "attribution": [

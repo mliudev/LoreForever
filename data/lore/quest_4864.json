@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Jaron Stoneshaper needs his supplies and a stolen amulet back in Winterspring. His belongings lie out in the snow, and a wildkin has made off with the Blue-feathered Amulet. You are asked to recover both and bring them to him at the lodge.",
+ "summary": "Inspecting Jaron's Wagon in the snow reveals his scattered tools and supplies, though the amulet is missing. A wildkin has made off with the Blue-feathered Amulet, and you set out to recover both for Jaron Stoneshaper at the lodge in Winterspring.",
  "sections": [
   {
    "title": "Lost in the Snow",
-   "body": "Out in Winterspring, Jaron Stoneshaper has lost both his supplies and an amulet. His gear sits in the snow, while a wildkin holds the Blue-feathered Amulet it took from him. Jaron waits at the lodge for you to gather his supplies, track down the wildkin, and return what belongs to him.",
+   "body": "Out in Winterspring, Jaron Stoneshaper's gear lies unattended beside his wagon in the snow. While his tools can still be salvaged from the box, wildkin to the north and east hold the Blue-feathered Amulet he spoke of. You decide to gather his supplies, track down the wildkin, and return both to Jaron at the lodge.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "who gives this quest",
     "who needs help"
    ],
-   "answer": "Jaron Stoneshaper is waiting at the lodge in Winterspring. He needs you to recover his lost supplies and a stolen amulet."
+   "answer": "No one sends you directly; after inspecting Jaron's Wagon in the snow, you decide to recover his lost supplies and stolen amulet for Jaron Stoneshaper at the lodge in Winterspring."
   },
   {
    "q": "What did the wildkin take?",

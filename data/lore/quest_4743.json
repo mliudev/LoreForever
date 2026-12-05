@@ -1,0 +1,78 @@
+{
+ "key": "quest:4743",
+ "type": "quest",
+ "name": "Seal of Ascension",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4743
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Unforged Seal of Ascension needs the fire of a black drake. You are sent to the Wyrmbog in Dustwallow Marsh to find Emberstrife, an ancient drake. Once his will is broken, the Orb of Draconic Energy can bend his mind so his flames forge the seal.",
+ "sections": [
+  {
+   "title": "Forging the Seal",
+   "body": "In the Wyrmbog of Dustwallow Marsh, the ancient drake Emberstrife awaits. You carry the Unforged Seal of Ascension and the Orb of Draconic Energy into his territory. Only by wearing down the great beast until his will breaks can you set the unforged seal before him. Then the orb takes hold of his mind, turning the Flames of the Black Dragonflight onto the metal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Emberstrife?",
+   "aliases": [
+    "where is emberstrife",
+    "emberstrife location",
+    "wyrmbog location"
+   ],
+   "answer": "Emberstrife is an ancient drake in the Wyrmbog, within Dustwallow Marsh."
+  },
+  {
+   "q": "How is the Unforged Seal of Ascension forged?",
+   "aliases": [
+    "how to forge seal of ascension",
+    "unforged seal of ascension",
+    "forging the seal"
+   ],
+   "answer": "You break Emberstrife's will, place the Unforged Seal of Ascension before him, and use the Orb of Draconic Energy to bend his mind so his flames strike the seal."
+  },
+  {
+   "q": "What does the Orb of Draconic Energy do?",
+   "aliases": [
+    "orb of draconic energy",
+    "what is the orb for"
+   ],
+   "answer": "The Orb of Draconic Energy claims control over Emberstrife's mind once he is weakened, allowing you to direct his flames onto the unforged seal."
+  },
+  {
+   "q": "What kind of creature is Emberstrife?",
+   "aliases": [
+    "who is emberstrife",
+    "emberstrife"
+   ],
+   "answer": "Emberstrife is an ancient drake of the Black dragonflight."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black dragonflight",
+  "dustwallow marsh",
+  "emberstrife",
+  "orb of draconic energy",
+  "seal of ascension",
+  "unforged seal of ascension",
+  "wyrmbog"
+ ],
+ "related": [
+  "subzone:wyrmbog",
+  "zone:dustwallow",
+  "topic:black-dragonflight",
+  "quest:4742"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Seal of Ascension"
+ ]
+}
