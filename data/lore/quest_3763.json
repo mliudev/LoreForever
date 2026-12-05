@@ -1,0 +1,72 @@
+{
+ "key": "quest:3763",
+ "type": "quest",
+ "name": "Assisting Arch Druid Staghelm",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3763
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Cenarion Circle in Darnassus is seeking seasoned adventurers for a vital research project. Arch Druid Fandral Staghelm leads the effort from the Cenarion Enclave. You are asked to go there and speak with him directly.",
+ "sections": [
+  {
+   "title": "Call to the Enclave",
+   "body": "Word has gone out from Darnassus that the Cenarion Circle needs capable hands. Arch Druid Fandral Staghelm is leading a vital research effort there, though the details are not shared. If you are willing to help, you can make your way to the Cenarion Enclave and speak with him in person.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is leading the research in darnassus?",
+   "aliases": [
+    "who is fandral staghelm",
+    "who leads the cenarion research",
+    "who am i meeting"
+   ],
+   "answer": "Arch Druid Fandral Staghelm is leading the research project for the Cenarion Circle. You can find him in the Cenarion Enclave."
+  },
+  {
+   "q": "where do i find arch druid fandral staghelm?",
+   "aliases": [
+    "where is fandral staghelm",
+    "cenarion enclave location",
+    "where to go in darnassus"
+   ],
+   "answer": "Arch Druid Fandral Staghelm is in the Cenarion Enclave within Darnassus proper. Speak with him directly there if you wish to offer your aid."
+  },
+  {
+   "q": "what is the cenarion circle's research project about?",
+   "aliases": [
+    "what is the research",
+    "why does the cenarion circle need help",
+    "details of the project"
+   ],
+   "answer": "The specifics of the vital research project are not shared beforehand. You will need to speak with Arch Druid Fandral Staghelm in Darnassus to learn more."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arch druid",
+  "assisting arch druid staghelm",
+  "cenarion circle",
+  "cenarion enclave",
+  "darnassus",
+  "fandral staghelm",
+  "research"
+ ],
+ "related": [
+  "npc:fandral-staghelm",
+  "topic:cenarion-circle",
+  "subzone:cenarion-enclave",
+  "zone:darnassus",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Assisting Arch Druid Staghelm"
+ ]
+}

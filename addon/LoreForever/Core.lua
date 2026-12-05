@@ -941,7 +941,7 @@ SlashCmdList.LOREFOREVER = function(msg)
         ns.COMPANION_NAME, ns.COMPANION_NAME))
     end
     say(L["/lore found - your chronicle: every page you've found, by chapter (/lore library opens it too)"])
-    say(L["/lore journey - what your character has done so far; /lore sync - save it now (reloads)"])
+    say(L["/lore journey - what your character has done so far; /lore recap - your Journey Recap link; /lore sync - save it now (reloads)"])
     say(L["/lore picture - take a journey picture"])
     say(L["/lore quests - every quest you've completed, by zone; click one to read its quest text again"])
     if ns.Companion.Installed() then
@@ -979,6 +979,8 @@ SlashCmdList.LOREFOREVER = function(msg)
   elseif cmd == "journey" then
     if not ns.UI.frame:IsShown() then ns.UI.frame:Show() end
     ns.Journey.Show()
+  elseif cmd == "recap" then
+    ns.Journey.WebRecap()
   elseif cmd == "quests" or cmd == "completed" then
     if not ns.UI.frame:IsShown() then ns.UI.frame:Show() end
     ns.Journey.SetFilter("done")

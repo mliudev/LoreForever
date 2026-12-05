@@ -7,6 +7,18 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.28.0 (2026-12-05)
+
+- **Live equipped-gear sync:** keeps your equipped gear continuously up to date in the background after swapping items.
+
+- **Journey Recap tracking:** tracks key adventure moments, travel distance, peak days, and milestones for your Journey Recap.
+
+- **Community lore & narration:** added 94 new community-contributed lore entries (194 lines), 13 new ForeverDB entries, and new quest voice recordings.
+
+- **Updated translations:** expanded Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations across quests and lore.
+
+- Corrected lore in 20 entries.
+
 ## 1.27.0 (2026-12-05)
 
 - **Faster companion sync:** moved live bag, gear, quest, and talent sync to passive background updates, eliminating voice-button delay and keeping bag updates current.

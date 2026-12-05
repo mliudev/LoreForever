@@ -120,6 +120,7 @@ local takeStock      -- note standings and profession ranks, to see them change 
 local onlineFrom     -- time() the online count was last brought up to date (The tally, below)
 local titles = {}    -- questID -> title, for quests that have left the log
 local turnedIn = {}  -- questID -> GetTime() it was turned in, this session: QUEST_REMOVED without one is abandoned
+local P2 = {}        -- Phase 2 recap counters (gearTenure, npcTalks, levelTime, zone-time cache), kept in do..end blocks
 
 -- The realm as GetNormalizedRealmName has it ("ClassicBetaPvE"), even when only GetRealmName answers ("Classic Beta PvE":
 -- early in a login, or on some clients): spaces and hyphens out. A key made from the other spelling split a character's
@@ -218,6 +219,7 @@ local function foldRecord(into, old, entry)
       if k == "kills" or k == "tally" then foldCounts(set[k], old[k]) else foldSeen(set[k], old[k]) end
     end
   end
+  if P2.foldGear then P2.foldGear(set, into, old) end
   -- The day of the rename was counted under both names.
   local newFirst, oldFirst = tonumber(into.first), tonumber(old.first)
   local t = set.tally
@@ -683,7 +685,7 @@ do
   end
 
   local TALLY_V = 2
-  local MAPS = { "walk", "kinds", "ranks", "flights", "inns", "patrons", "time" }   -- the tally's { name = n } tables
+  local MAPS = { "walk", "kinds", "ranks", "flights", "inns", "patrons", "time", "npcTalks", "levelTime" }   -- the tally's { name = n } tables
   local PATRONS = 250   -- quest givers kept; past it, the ones handed a single quest go
 
   function day(t) return date("%Y-%m-%d", t) end
@@ -791,6 +793,244 @@ do
     if type(total) ~= "number" or not ns.Context.Usable(total) or total <= 0 then return end
     local t = tally()
     t.played, t.playedAt = math.floor(total), math.floor(Journey.Online())
+  end
+end
+
+-- Phase 2 recap counters (LOR-1767): gear tenure, NPC talk frequency, played time per level, and cached zone time
+-- (uses cached in-world snapshots so PLAYER_LOGOUT never zeroes worn gear or loses the last zone when APIs return nil).
+do
+  local GEAR_CAP, SLOTS = 40, 19
+  local NPC_TALKS_CAP, NPC_TALKS_KEEP, TALK_DEBOUNCE = 200, 150, 15
+  local LEVEL_CAP = 60
+  local inWorldGear, gearReady, loggingOut = {}, false, false
+  local lastNpc, lastNpcAt = nil, 0
+  local levelAtOnline = nil
+  local timeAt, cachedZone = nil, nil
+
+  local function readSlot(slot)
+    local id = tonumber(try(GetInventoryItemID, "player", slot))
+    if not id or id <= 0 or not ns.Context.Usable(id) then return nil end
+    local link = try(GetInventoryItemLink, "player", slot)
+    local name = (_G.C_Item and try(C_Item.GetItemNameByID, id)) or try(GetItemInfo, id)
+    if not usable(name) and type(link) == "string" then name = link:match("%[(.-)%]") end
+    return { id = id, n = usable(name) and name or ("Item " .. id) }
+  end
+
+  local function ensureGT()
+    if type(char.gearTenure) ~= "table" then char.gearTenure = {} end
+    local gt = char.gearTenure
+    gt.active = type(gt.active) == "table" and gt.active or {}
+    gt.items = type(gt.items) == "table" and gt.items or {}
+    return gt
+  end
+
+  local function pruneGear(gt)
+    local protected, list = {}, {}
+    for _, act in pairs(gt.active) do
+      if type(act) == "table" and act.id then protected[tostring(act.id)] = true end
+    end
+    local total = 0
+    for k, it in pairs(gt.items) do
+      if type(it) == "table" then
+        total = total + 1
+        if not protected[tostring(k)] then list[#list + 1] = { k = k, secs = tonumber(it.secs) or 0 } end
+      else
+        gt.items[k] = nil
+      end
+    end
+    if total <= GEAR_CAP or #list == 0 then return end
+    table.sort(list, function(a, b)
+      if a.secs ~= b.secs then return a.secs < b.secs end
+      return tostring(a.k) < tostring(b.k)
+    end)
+    local drop = total - GEAR_CAP
+    for i = 1, math.min(drop, #list) do gt.items[list[i].k] = nil end
+  end
+
+  local function flushAct(gt, sk, act, nowOn, nowT, lv)
+    if type(act) ~= "table" or not act.id then gt.active[sk] = nil return end
+    local base = tonumber(act.atOnline) or nowOn
+    local delta = math.max(0, math.floor(nowOn - base))
+    act.atOnline = nowOn
+    local ik = tostring(act.id)
+    local it = type(gt.items[ik]) == "table" and gt.items[ik] or nil
+    if not it then
+      it = { id = act.id, n = act.n, slot = tonumber(sk) or 0, secs = 0,
+             lvFrom = act.lvFrom or lv, lvTo = lv, tFrom = act.atT or nowT, tTo = nowT }
+      gt.items[ik] = it
+    end
+    if delta > 0 then it.secs = math.floor((tonumber(it.secs) or 0) + delta) end
+    if usable(act.n) and (not usable(it.n) or tostring(it.n):match("^Item %d+$")) then it.n = act.n end
+    if lv then it.lvTo = math.max(tonumber(it.lvTo) or lv, lv) end
+    it.tTo = nowT
+  end
+
+  local function reconcileSlot(slot, live, nowOn, nowT, lv)
+    local gt = ensureGT()
+    local sk = tostring(slot)
+    local act = gt.active[sk]
+    if type(act) == "table" and (not live or act.id ~= live.id) then
+      flushAct(gt, sk, act, nowOn, nowT, lv)
+      gt.active[sk] = nil
+      act = nil
+    end
+    if live then
+      if type(act) == "table" then
+        act.n = live.n or act.n
+        local it = gt.items[tostring(live.id)]
+        if type(it) == "table" then
+          it.slot = slot
+          if usable(live.n) then it.n = live.n end
+        end
+      else
+        local ik = tostring(live.id)
+        gt.active[sk] = { id = live.id, n = live.n, atOnline = nowOn, atT = nowT, lvFrom = lv }
+        local it = type(gt.items[ik]) == "table" and gt.items[ik] or nil
+        if not it then
+          gt.items[ik] = { id = live.id, n = live.n, slot = slot, secs = 0,
+                           lvFrom = lv, lvTo = lv, tFrom = nowT, tTo = nowT }
+        else
+          it.slot = slot
+          if usable(live.n) then it.n = live.n end
+          it.tTo = nowT
+          if lv then it.lvTo = math.max(tonumber(it.lvTo) or lv, lv) end
+        end
+        pruneGear(gt)
+      end
+    end
+  end
+
+  function P2.initGear(mode)
+    if mode == "retry" then gearReady = true end
+    loggingOut = false
+    if not (char and Journey.On()) then return end
+    local snap, any = {}, false
+    for slot = 1, SLOTS do
+      local item = readSlot(slot)
+      if item then snap[slot] = item; any = true end
+    end
+    if not (any or gearReady) then return end
+    gearReady = true
+    inWorldGear = snap
+    local nowOn, nowT, lv = Journey.Online(), time(), tonumber(char.level)
+    local gt = ensureGT()
+    -- Reset session baseline without crediting offline or crashed intervals.
+    for _, act in pairs(gt.active) do
+      if type(act) == "table" then act.atOnline = nowOn end
+    end
+    for slot = 1, SLOTS do reconcileSlot(slot, snap[slot], nowOn, nowT, lv) end
+  end
+
+  function P2.onGearChanged(slot, isEmpty)
+    if loggingOut or not (char and Journey.On()) then return end
+    slot = tonumber(slot)
+    if not slot or slot < 1 or slot > SLOTS then return end
+    local live = (not isEmpty) and readSlot(slot) or nil
+    inWorldGear[slot] = live
+    reconcileSlot(slot, live, Journey.Online(), time(), tonumber(char.level))
+  end
+
+  function P2.flushGear(leaving, force)
+    if leaving then loggingOut = true end
+    if not (char and (Journey.On() or force)) then return end
+    local gt = ensureGT()
+    local nowOn, nowT, lv = Journey.Online(), time(), tonumber(char.level)
+    for sk, act in pairs(gt.active) do flushAct(gt, sk, act, nowOn, nowT, lv) end
+    pruneGear(gt)
+  end
+
+  function P2.foldGear(set, into, old)
+    if type(old.gearTenure) ~= "table" then return end
+    local dst = type(into.gearTenure) == "table" and copyOf(into.gearTenure) or { active = {}, items = {} }
+    dst.active = type(dst.active) == "table" and dst.active or {}
+    dst.items = type(dst.items) == "table" and dst.items or {}
+    if next(dst.active) == nil and type(old.gearTenure.active) == "table" then
+      dst.active = copyOf(old.gearTenure.active)
+    end
+    for k, v in pairs(type(old.gearTenure.items) == "table" and old.gearTenure.items or {}) do
+      if type(v) == "table" then
+        local cur = dst.items[k]
+        if type(cur) ~= "table" then
+          dst.items[k] = copyOf(v)
+        else
+          cur.secs = (tonumber(cur.secs) or 0) + (tonumber(v.secs) or 0)
+          if v.lvFrom and (not cur.lvFrom or v.lvFrom < cur.lvFrom) then cur.lvFrom = v.lvFrom end
+          if v.lvTo and (not cur.lvTo or v.lvTo > cur.lvTo) then cur.lvTo = v.lvTo end
+          if v.tFrom and (not cur.tFrom or v.tFrom < cur.tFrom) then cur.tFrom = v.tFrom end
+          if v.tTo and (not cur.tTo or v.tTo > cur.tTo) then cur.tTo = v.tTo end
+        end
+      end
+    end
+    pruneGear(dst)
+    set.gearTenure = dst
+  end
+
+  function P2.noteNpcTalk(name)
+    if not (char and Journey.On() and usable(name)) then return end
+    local now = clock()
+    if name == lastNpc and (now - lastNpcAt) < TALK_DEBOUNCE then return end
+    lastNpc, lastNpcAt = name, now
+    bump("npcTalks", name)
+    local tbl, n = tally().npcTalks, 0
+    for _ in pairs(tbl) do n = n + 1 end
+    if n <= NPC_TALKS_CAP then return end
+    for k, v in pairs(tbl) do
+      if (tonumber(v) or 0) <= 1 and k ~= name then tbl[k] = nil; n = n - 1 end
+    end
+    if n <= NPC_TALKS_CAP then return end
+    local list = {}
+    for k, v in pairs(tbl) do
+      if k ~= name then list[#list + 1] = { k = k, n = tonumber(v) or 0 } end
+    end
+    table.sort(list, function(a, b) if a.n ~= b.n then return a.n > b.n end return a.k < b.k end)
+    local keep = math.max(0, NPC_TALKS_KEEP - 1)
+    for i = keep + 1, #list do tbl[list[i].k] = nil end
+  end
+
+  function P2.initLevelTime()
+    levelAtOnline = char and Journey.Online() or nil
+  end
+
+  function P2.flushLevelTime(lv, force)
+    if not (char and (Journey.On() or force)) then return end
+    local nowOn = Journey.Online()
+    local base = levelAtOnline or nowOn
+    levelAtOnline = nowOn
+    local secs = math.floor(math.max(0, nowOn - base))
+    lv = tonumber(lv) or tonumber(char.level)
+    if secs <= 0 or not lv or lv < 1 or lv > 100 then return end
+    local lt = tally().levelTime
+    local key = tostring(math.floor(lv))
+    lt[key] = math.floor((tonumber(lt[key]) or 0) + secs)
+    local n = 0
+    for _ in pairs(lt) do n = n + 1 end
+    if n > LEVEL_CAP then
+      local keys = {}
+      for k in pairs(lt) do keys[#keys + 1] = k end
+      table.sort(keys, function(a, b) return (tonumber(a) or 0) < (tonumber(b) or 0) end)
+      for i = 1, #keys - LEVEL_CAP do lt[keys[i]] = nil end
+    end
+  end
+
+  function P2.resetTime(z)
+    timeAt = time()
+    if usable(z) then cachedZone = z end
+  end
+
+  function P2.noteZone(z)
+    if usable(z) then cachedZone = z end
+  end
+
+  function P2.countTime(leaving, force)
+    local now = time()
+    local last = timeAt
+    timeAt = now
+    local live = not leaving and try(GetRealZoneText) or nil
+    if usable(live) then cachedZone = live end
+    local zone = usable(live) and live or cachedZone
+    if not (char and (Journey.On() or force) and last) then return end
+    local secs = math.min(math.max(0, now - last), 2 * TRAIL_EVERY)
+    if secs > 0 and usable(zone) then bump("time", zone, secs) end
   end
 end
 
@@ -911,6 +1151,9 @@ function Journey.Init()
     loginAt = time()
     onlineFrom = loginAt
     pcall(countDay)
+    pcall(P2.resetTime, z)
+    pcall(P2.initLevelTime)
+    pcall(P2.initGear)
     takeStock()
     if ns.Stock then pcall(ns.Stock.Take, char) end   -- what Willo's goals count (Stock.lua)
   else
@@ -953,7 +1196,13 @@ function Journey.OnToggle()
     open()
     takeStock(true)   -- what changed while it was off isn't a moment
     onlineFrom = onlineFrom or time()
+    pcall(P2.resetTime, (here()))
+    pcall(P2.initLevelTime)
+    pcall(P2.initGear, "retry")
   else
+    pcall(P2.countTime, true, true)
+    pcall(P2.flushLevelTime, char and char.level, true)
+    pcall(P2.flushGear, true, true)
     pcall(countOnline)   -- switched off: the time so far counts, the rest doesn't
   end
   Journey.Refresh()
@@ -1807,6 +2056,22 @@ do
     if ns.JourneyRecord then
       Journey.copyButton = ns.JourneyRecord.Attach(view, sync)
     end
+    local recapBtn = ns.Theme.SkinButton(CreateFrame("Button", "LoreForeverJourneyRecap", view, "UIPanelButtonTemplate"), "paper")
+    recapBtn:SetHeight(22)
+    recapBtn:SetPoint("BOTTOMLEFT", 8, 8)
+    recapBtn:SetText(L["Web Recap"])
+    local rw = T.TextWidth and T.TextWidth(recapBtn:GetFontString())
+    recapBtn.wantW = math.max(84, math.floor((rw or 68) + 20))
+    recapBtn:SetWidth(recapBtn.wantW)
+    recapBtn:SetScript("OnClick", function() if Journey.WebRecap then Journey.WebRecap() end end)
+    recapBtn:SetScript("OnEnter", function(self)
+      GameTooltip:SetOwner(self, "ANCHOR_TOP")
+      GameTooltip:AddLine(L["Web Recap"])
+      T.Tip(L["See your Journey Recap summary and link to loreforeverwow.com/u/me/recap."], "tipText", true)
+      GameTooltip:Show()
+    end)
+    recapBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    Journey.recapButton = recapBtn
     local note = T.Ink(view:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
     note:SetPoint("BOTTOMLEFT", 10, 36)
     note:SetPoint("RIGHT", view, "RIGHT", -10, 0)
@@ -1874,8 +2139,8 @@ do
   function Journey.HideTimeline()
     if Journey.timelineHidden or not Journey.page then return end
     local parts = { Journey.head, Journey.head and Journey.head.rule, Journey.closeButton, Journey.search,
-      Journey.mapButton, Journey.whoLine, Journey.numbersHit, Journey.syncButton, Journey.copyButton, Journey.note,
-      Journey.archiveNote, Journey.webLine, Journey.scroll, Journey.map, Journey.card, Journey.empty }
+      Journey.mapButton, Journey.whoLine, Journey.numbersHit, Journey.syncButton, Journey.copyButton, Journey.recapButton,
+      Journey.note, Journey.archiveNote, Journey.webLine, Journey.scroll, Journey.map, Journey.card, Journey.empty }
     for _, chip in ipairs(Journey.chips or {}) do parts[#parts + 1] = chip end
     local hidden = {}
     for _, o in pairs(parts) do
@@ -2796,6 +3061,15 @@ do
       Journey.archiveNote:SetScript("OnLeave", function() GameTooltip:Hide() end)
     end
     if Journey.webLine then Journey.webLine:Update(char ~= nil) end
+    if Journey.recapButton then
+      local rightW = (Journey.syncButton and Journey.syncButton:GetWidth() or 150) + 18
+      if Journey.copyButton and Journey.copyButton:IsShown() then
+        rightW = rightW + (Journey.copyButton:GetWidth() or 174) + 6
+      end
+      local wantW = Journey.recapButton.wantW or 96
+      local maxW = math.max(88, pw - rightW - 22)
+      Journey.recapButton:SetWidth(math.min(wantW, maxW))
+    end
   end
 
   -- Welcome back ------------------------------------------------------------------------------------------------------
@@ -2900,6 +3174,7 @@ local function onPlace()
   if flying then return land() end   -- landed without PLAYER_CONTROL_GAINED
   local z, s, p = here()
   if not usable(z) then return end
+  P2.noteZone(z)
   if placeless then placeless.z, placeless.s, placeless = z, s, nil end
   local key = z .. "|" .. (s or "")
   if key == route.place then return end
@@ -2930,6 +3205,7 @@ end
 local function onNPC()
   local name = try(UnitName, "npc")
   if not usable(name) or try(UnitIsPlayer, "npc") then return end
+  pcall(P2.noteNpcTalk, name)
   if char.seen.npc[name] then return end
   char.seen.npc[name] = time()
   local z, s = here()
@@ -3590,20 +3866,7 @@ end
 
 -- Time per zone (The tally): the seconds since the last tick go to the zone you're in now (at most two ticks' worth,
 -- so a long loading screen or a stalled timer doesn't count).
--- Time per zone, in a block of its own.
-local countTime
-do
-  local timeAt
-  function countTime()
-    local now = time()
-    local last = timeAt
-    timeAt = now
-    if not (char and Journey.On() and last) then return end
-    local zone = try(GetRealZoneText)
-    local secs = math.min(now - last, 2 * TRAIL_EVERY)
-    if secs > 0 then bump("time", zone, secs) end
-  end
-end
+local countTime = P2.countTime
 
 local function trailTick()
   C_Timer.After(TRAIL_EVERY, trailTick)   -- first, so nothing in sample() can stop the trail
@@ -3617,6 +3880,7 @@ end
 function startTrail()
   if sessionStart then return end
   sessionStart = time()
+  P2.resetTime((here()))
   C_Timer.After(TRAIL_EVERY, trailTick)
 end
 
@@ -3895,13 +4159,15 @@ local handlers = {
   PLAYER_ENTERING_WORLD = function(isLogin, isReload)
     if isLogin or isReload then route, reloaded = {}, isReload and true or false else loaded = true end
     if try(UnitOnTaxi, "player") and not flying then takeOff() end
-    later(1, function() onPlace(); loaded, pending = nil, nil end)
+    pcall(P2.initGear)
+    later(1, function() onPlace(); pcall(P2.initGear, "retry"); loaded, pending = nil, nil end)
     later(2, function() if ns.Stock and char then pcall(ns.Stock.Talents, char) end end)
   end,
+  PLAYER_EQUIPMENT_CHANGED = function(slot, isEmpty) pcall(P2.onGearChanged, slot, isEmpty) end,
   TRAIT_CONFIG_UPDATED = function() if ns.Stock and char then pcall(ns.Stock.Talents, char) end end,
   PLAYER_CONTROL_LOST = function() later(1, takeOff) end,
   PLAYER_CONTROL_GAINED = function() later(0.5, land) end,
-  TAXIMAP_OPENED = Journey.OnTaxiMap,
+  TAXIMAP_OPENED = function() onNPC(); Journey.OnTaxiMap() end,
   UNIT_SPELLCAST_SUCCEEDED = onSpell,
   HEARTHSTONE_BOUND = function()
     local z, s = here()
@@ -3957,9 +4223,18 @@ local handlers = {
     end
   end,
   PLAYER_LEVEL_UP = function(lv)
+    local prevLv = tonumber(char and char.level)
+    if prevLv and prevLv < lv then pcall(P2.flushLevelTime, prevLv) end
     char.level = bestLevel(lv, char and char.level) or lv
     local z, s = here()
     add("lvl", { lv = lv, z = z, s = s })
+    if lv == 60 then
+      say(GOLD .. L["Level 60!"] .. "|r " .. L["You've reached the top of Azeroth. Type /lf recap or visit loreforeverwow.com/u/me/recap for your Level 60 Journey Recap."])
+      if not char.recap60Toasted then
+        if try(UnitAffectingCombat, "player") then P2.pendingToast60 = true
+        elseif P2.showRecapToast then pcall(P2.showRecapToast) end
+      end
+    end
   end,
   GOSSIP_SHOW = function() onNPC(); onGossip() end,
   QUEST_DETAIL = onNPC, QUEST_GREETING = onNPC, MERCHANT_SHOW = onNPC, TRAINER_SHOW = onNPC,
@@ -4008,6 +4283,9 @@ local handlers = {
     -- one of them: back in a place they know, nothing else says they're there, and an event would be read as a moment.
     local z, s = here()
     if char and usable(z) then char.lastPlace = { z = z, s = s, t = time() } end
+    pcall(P2.countTime, true)
+    pcall(P2.flushLevelTime, char and char.level)
+    pcall(P2.flushGear, true)
     countOnline()
     pcall(countStory)
     if ns.HistoryArchive then ns.HistoryArchive.Save() end
@@ -4032,7 +4310,13 @@ local handlers = {
   SCREENSHOT_SUCCEEDED = onShot,
   SCREENSHOT_FAILED = function() pictureDone() end,
   PLAYER_REGEN_DISABLED = function() pictureBack() end,   -- before combat's lockdown: the last moment it can come back
-  PLAYER_REGEN_ENABLED = function() pictureBack() end,
+  PLAYER_REGEN_ENABLED = function()
+    pictureBack()
+    if P2.pendingToast60 and P2.showRecapToast then
+      P2.pendingToast60 = nil
+      pcall(P2.showRecapToast)
+    end
+  end,
 }
 -- The windows items come through that aren't finds (fromWindow), noted before what an event already does (a vendor is a
 -- meeting too).
@@ -4067,6 +4351,58 @@ local ALWAYS = { GOSSIP_SHOW = onGossip, ITEM_TEXT_BEGIN = true, ITEM_TEXT_READY
     if type(id) ~= "number" then return end
     later(1, function() if not turnedIn[id] then ns.Strip.QuestPage(3, id) end end)
   end }
+
+function P2.showRecapToast()
+  P2.pendingToast60 = nil
+  if char then char.recap60Toasted = true end
+  local f = _G.LoreForeverRecapToast
+  if not f then
+    local T = ns.Theme
+    f = CreateFrame("Button", "LoreForeverRecapToast", UIParent)
+    f:SetSize(380, 44)
+    f:SetPoint("TOP", UIParent, "TOP", 0, -90)
+    f:SetFrameStrata("DIALOG")
+    if T and T.Paper then T.Paper(f) end
+    local msg = f:CreateFontString(nil, "OVERLAY", T.font.small)
+    msg:SetPoint("LEFT", 12, 0)
+    msg:SetPoint("RIGHT", -30, 0)
+    msg:SetJustifyH("LEFT")
+    msg:SetText(GOLD .. L["Level 60! Your chronicle is waiting — open it anytime with /lf recap."] .. "|r")
+    f.msg = msg
+    local x = CreateFrame("Button", "LoreForeverRecapToastClose", f)
+    x:SetSize(20, 20)
+    x:SetPoint("TOPRIGHT", -6, -6)
+    local xt = x:CreateFontString(nil, "OVERLAY", T.font.small)
+    xt:SetAllPoints()
+    xt:SetText("×")
+    x:SetScript("OnClick", function() f:Hide() end)
+    f:SetScript("OnClick", function() f:Hide(); Journey.WebRecap() end)
+  end
+  if f.Show then f:Show() end
+  C_Timer.After(14, function() if f and f.IsShown and f:IsShown() then f:Hide() end end)
+end
+
+-- /lf recap & Journey tab button: print a quick summary and direct link to loreforeverwow.com/u/me/recap.
+function Journey.WebRecap()
+  if not char then
+    say(L["There's no journey record for this character yet."])
+    return
+  end
+  local JR = ns.JourneyRecord
+  local n = JR and JR.Numbers and JR.Numbers(char) or {}
+  local steps = JR and JR.Steps and JR.Steps(n.yards or 0) or 0
+  local quests = #(type(char.completed) == "table" and char.completed or {})
+  local lv = tonumber(char.level) or 0
+  local title = lv >= 60 and L["Level 60 Journey Recap"] or string.format(L["Your Journey So Far (Level %d)"], lv)
+  say(GOLD .. title .. "|r: " .. string.format(L["%d quests, %d steps walked, %d foes slain, %d deaths."],
+    quests, steps, tonumber(n.slain) or 0, tonumber(n.deaths) or 0))
+  if Journey.PictureBookOn() then
+    say(L["Open your Journey Recap at loreforeverwow.com/u/me/recap (synced automatically by Willo)."])
+  else
+    say(L["See your Journey Recap at loreforeverwow.com/u/me/recap (or copy your record below and paste it at loreforeverwow.com/account)."])
+    if JR and JR.Copy then JR.Copy() end
+  end
+end
 
 local frame = CreateFrame("Frame")
 for event in pairs(handlers) do

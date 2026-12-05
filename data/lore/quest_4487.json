@@ -1,0 +1,70 @@
+{
+ "key": "quest:4487",
+ "type": "quest",
+ "name": "Summon Felsteed",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4487
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word of your growing power has reached an ally who believes you deserve a blessing. They are sending you to speak with Strahad Farsan above Ratchet in the Barrens, a man you have crossed paths with before.",
+ "sections": [
+  {
+   "title": "A Summons to Ratchet",
+   "body": "Someone has been watching your rise in strength and sent a demon to fetch you, though you arrived before it could find you. They have decided you have proven yourself worthy of a blessing. To claim it, you are to travel to the Barrens and seek out Strahad Farsan above Ratchet.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I being sent to Ratchet?",
+   "aliases": [
+    "why go to ratchet",
+    "what is in ratchet",
+    "why strahad"
+   ],
+   "answer": "You have proven yourself through your growing power, and you are being sent to receive a blessing of sorts from Strahad Farsan."
+  },
+  {
+   "q": "Who is Strahad Farsan?",
+   "aliases": [
+    "who is strahad",
+    "strahad farsan location",
+    "where is strahad"
+   ],
+   "answer": "Strahad Farsan is a man you have crossed paths with before, found above Ratchet in the Barrens."
+  },
+  {
+   "q": "How did they try to get my attention?",
+   "aliases": [
+    "succubus or infernal",
+    "who sent a demon after me"
+   ],
+   "answer": "They sent a succubus or an infernal to find you, though you arrived before the creature reached you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrens",
+  "blessing",
+  "infernal",
+  "ratchet",
+  "strahad farsan",
+  "succubus",
+  "summon felsteed",
+  "the barrens"
+ ],
+ "related": [
+  "npc:strahad-farsan",
+  "subzone:ratchet",
+  "zone:barrens"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Summon Felsteed"
+ ]
+}

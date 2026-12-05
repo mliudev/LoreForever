@@ -3,13 +3,13 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.27.0",
+  version = "1.28.0",
   released = "2026-12-05",
   items = {
-    { "Faster companion sync", "moved live bag, gear, quest, and talent sync to passive background updates, eliminating voice-button delay and keeping bag updates current.", "Faster companion sync:" },
-    { "Live dungeon party tracking", "added real-time party position and instance tracking for in-dungeon map views.", "Live dungeon party tracking:" },
-    { "Polish font & translation support", "bundled Polish/Latin-Extended Alegreya fonts and expanded Polish, Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations.", "Polish font & translation support:" },
-    { "New Orc voices & community lore", "added new Orc quest-giver narration voices and 64 new community-contributed lore entries (108 lines).", "New Orc voices & community lore:" },
-    { "", "Corrected lore in 19 entries.", "" },
+    { "Live equipped-gear sync", "keeps your equipped gear continuously up to date in the background after swapping items.", "Live equipped-gear sync:" },
+    { "Journey Recap tracking", "tracks key adventure moments, travel distance, peak days, and milestones for your Journey Recap.", "Journey Recap tracking:" },
+    { "Community lore & narration", "added 94 new community-contributed lore entries (194 lines), 13 new ForeverDB entries, and new quest voice recordings.", "Community lore & narration:" },
+    { "Updated translations", "expanded Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations across quests and lore.", "Updated translations:" },
+    { "", "Corrected lore in 20 entries.", "" },
   },
 }

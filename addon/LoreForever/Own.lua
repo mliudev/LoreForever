@@ -10,8 +10,9 @@
 --      read at that ask is whole when she has read that many of each.
 --   26 "ready": 32 bits, the item id (20 bits) and its time left in 10 s steps, rounded up (12 bits; 4095 that or more):
 --      every item in the bags or worn whose own cooldown is running.
---   25 "worn": 32 bits, the slot (5 bits, 1-19), the item id (20 bits; 0 the slot is empty), 7 bits 0: every slot that
---      changed since the save.
+--   25 "worn": 32 bits, either a slot (5 bits, 1-19), the item id (20 bits; 0 the slot is empty), 7 bits 0 (every slot
+--      that changed since the save), or a passive gear-sweep header ("own_gear_head": 5 bits 0, 8-bit count <= 19,
+--      12-bit gen > 0, 7 bits 1).
 --   24 "bag": 32 bits, the item id (20 bits) and how many they carry now (12 bits; 4095 that or more, 0 none left): every
 --      kind whose count changed since the save, those not carried since their last change first, then the newest.
 -- "The save" is what Stock.Take read at login or the /reload (Own.Baseline), which is what Willo's copy of the save
@@ -23,6 +24,7 @@ ns.Own = Own
 
 local ID_MAX, COUNT_MAX, STEPS_MAX = 0xFFFFF, 0xFFF, 0xFFF
 local GCD = 1.5   -- seconds: a cooldown this short is the global one, not the item's own
+local GEAR_SYNC_EVERY, GEAR_GEN_MAX = 30, 4095
 
 local function try(fn, ...)
   if type(fn) ~= "function" then return nil end
@@ -38,6 +40,7 @@ local changedAt = {}      -- { [id] = GetTime() } of each kind's last change sin
 local carried = {}        -- { [id] = changedAt[id] } as last carried round the ring
 local queue, pos = nil, 0 -- this ask's pages and the place of the one up now
 local passive, ppos = {}, 0 -- passive bag/gear delta pages trickled between asks (LOR-1769 Wave A1b)
+local lastGearSync, gearGen = -math.huge, 0
 
 -- Whether the Willo on this PC reads these pages (LoreForeverJourneyData.skyOwn, written by Willo).
 function Own.FromWillo()
@@ -63,6 +66,20 @@ local function worn()
   return out
 end
 
+local function page(low, v)
+  return { 0xC0 + low, math.floor(v / 16777216) % 256, math.floor(v / 65536) % 256, math.floor(v / 256) % 256, v % 256 }
+end
+
+local function headPage(count, gen) return page(25, count * 524288 + gen * 128 + 1) end
+
+local function hasGearDiff(gear)
+  if not base then return false end
+  for slot = 1, 19 do
+    if (gear[slot] or 0) ~= (base.gear[slot] or 0) then return true end
+  end
+  return false
+end
+
 -- The save Willo holds, as Stock.Take has just read it at login or a /reload (stock: char.stock): changes count from
 -- here.
 function Own.Baseline(stock)
@@ -77,11 +94,13 @@ function Own.Baseline(stock)
     end
   end
   base, changedAt, carried, queue, pos, passive, ppos = { bags = bags, gear = gear }, {}, {}, nil, 0, {}, 0
+  lastGearSync, gearGen = -math.huge, 0
   bagsSeen = bagCounts()
   lastGear = worn()
   local t = now()
   for id, n in pairs(bagsSeen) do if n ~= (bags[id] or 0) then changedAt[id] = t end end
   for id in pairs(bags) do if not bagsSeen[id] then changedAt[id] = t end end
+  if hasGearDiff(lastGear) then pcall(Own.SyncGear, { wake = true }) end
 end
 
 -- Which kinds changed since the last look, and when.
@@ -91,10 +110,6 @@ function Own.BagsChanged()
   for id, n in pairs(seen) do if n ~= bagsSeen[id] then changedAt[id] = t end end
   for id in pairs(bagsSeen) do if not seen[id] then changedAt[id] = t end end
   bagsSeen = seen
-end
-
-local function page(low, v)
-  return { 0xC0 + low, math.floor(v / 16777216) % 256, math.floor(v / 65536) % 256, math.floor(v / 256) % 256, v % 256 }
 end
 
 -- An item's own cooldown left in seconds, or nil when none runs. C_Container.GetItemCooldown: the plain
@@ -136,6 +151,7 @@ function Own.Start()
   local ready, slots, kinds, seen = {}, {}, {}, {}
   local gear = worn()
   lastGear = gear
+  lastGearSync = now()
   for slot = 1, 19 do
     local id = gear[slot]
     if id > 0 and id <= ID_MAX and not seen[id] then
@@ -168,8 +184,8 @@ function Own.Start()
   end
 end
 
-local function queuePassive(key, item)
-  local cur = passive[ppos]
+local function queuePassive(key, item, force)
+  local cur = not force and passive[ppos]
   if cur and cur.key == key then
     if cur.kind and item.kind and cur.kind[2] == item.kind[2] then return end
     if not cur.kind and not item.kind and cur.page[2] == item.page[2] and cur.page[3] == item.page[3]
@@ -210,26 +226,63 @@ function Own.EmitBags()
   if added then wakeStrip() end
 end
 
--- Passive gear deltas on PLAYER_EQUIPMENT_CHANGED: trickles only changed equipment slots.
-function Own.EmitGear()
-  if not base or not (ns.Strip and ns.Strip.On and ns.Strip.On()) or not Own.FromWillo() then return end
-  local gear, added = worn(), false
+-- Passive gear sweep: emits own_gear_head + every slot differing from baseline so the companion converges atomically.
+function Own.SyncGear(opts)
+  if queue or not base or not (ns.Strip and ns.Strip.On and ns.Strip.On()) or not Own.FromWillo() then return false end
+  local gear = worn()
+  lastGear = gear
+  local changed = {}
   for slot = 1, 19 do
     local id = gear[slot] or 0
-    if id ~= (lastGear[slot] or 0) then
-      lastGear[slot] = id
-      if id <= ID_MAX then
-        queuePassive("g:" .. slot, { key = "g:" .. slot, page = page(25, slot * 134217728 + id * 128) })
-        added = true
+    if id ~= (base.gear[slot] or 0) and id <= ID_MAX then
+      changed[#changed + 1] = { slot, id }
+    end
+  end
+  for i = #passive, ppos + 1, -1 do
+    if passive[i].key:sub(1, 2) == "g:" then table.remove(passive, i) end
+  end
+  if ppos >= #passive and #passive == 0 then ppos = 0 end
+  gearGen = (gearGen % GEAR_GEN_MAX) + 1
+  queuePassive("g:head", { key = "g:head", page = headPage(#changed, gearGen) }, true)
+  for _, item in ipairs(changed) do
+    local slot, id = item[1], item[2]
+    queuePassive("g:" .. slot, { key = "g:" .. slot, page = page(25, slot * 134217728 + id * 128) }, true)
+  end
+  lastGearSync = now()
+  if opts and opts.wake then wakeStrip() end
+  return true
+end
+
+-- Passive gear deltas on PLAYER_EQUIPMENT_CHANGED: emits a full changed-gear sweep with header.
+function Own.EmitGear()
+  if not base or not (ns.Strip and ns.Strip.On and ns.Strip.On()) or not Own.FromWillo() then return end
+  local gear = worn()
+  local diff = lastGearSync == -math.huge and hasGearDiff(gear)
+  if not diff then
+    for slot = 1, 19 do
+      if (gear[slot] or 0) ~= (lastGear[slot] or 0) then
+        diff = true
+        break
       end
     end
   end
-  if added then wakeStrip() end
+  if diff then Own.SyncGear({ wake = true }) end
+end
+
+-- Periodic passive gear convergence while the sky is already showing (called from Strip's scheduler, never wakes a hidden sky).
+function Own.Tick()
+  if not queue and base and not Own.Pending() and now() - lastGearSync >= GEAR_SYNC_EVERY then
+    Own.SyncGear({ wake = false })
+  end
 end
 
 if ns.World and ns.World.Listen then
   ns.World.Listen("BAG_UPDATE_DELAYED", function() pcall(Own.EmitBags) end)
   ns.World.Listen("PLAYER_EQUIPMENT_CHANGED", function() pcall(Own.EmitGear) end)
+  ns.World.Listen("PLAYER_ENTERING_WORLD", function()
+    lastGearSync = -math.huge
+    if base and hasGearDiff(worn()) then pcall(Own.SyncGear, { wake = true }) end
+  end)
 end
 
 -- The next page of this ask (or passive delta), or nil when none left. The one before has been up its time: a bag page

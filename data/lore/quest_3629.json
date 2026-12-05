@@ -1,0 +1,71 @@
+{
+ "key": "quest:3629",
+ "type": "quest",
+ "name": "Goblin Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3629
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The path of Goblin Engineering leads to Gadgetzan. You carry the Manual of Engineering Disciplines to Nixx Sprocketspring, who can teach you more of this craft.",
+ "sections": [
+  {
+   "title": "A Manual for Gadgetzan",
+   "body": "Nixx Sprocketspring waits in Gadgetzan for engineers eager to study Goblin Engineering. You are sent to bring him the Manual of Engineering Disciplines so your training can continue.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nixx Sprocketspring?",
+   "aliases": [
+    "who is nixx",
+    "nixx sprocketspring"
+   ],
+   "answer": "Nixx Sprocketspring is an engineer in Gadgetzan. He is the one you seek out to learn more about Goblin Engineering."
+  },
+  {
+   "q": "Where do I take the Manual of Engineering Disciplines?",
+   "aliases": [
+    "where to take manual",
+    "manual of engineering disciplines"
+   ],
+   "answer": "You bring the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan."
+  },
+  {
+   "q": "What is this about?",
+   "aliases": [
+    "goblin engineering quest",
+    "what do i do"
+   ],
+   "answer": "You are delivering the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan to further your study of Goblin Engineering."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, bringing the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan opens the way to learning more about Goblin Engineering."
+  }
+ ],
+ "keywords": [
+  "engineering",
+  "gadgetzan",
+  "goblin engineering",
+  "manual of engineering disciplines",
+  "nixx sprocketspring"
+ ],
+ "related": [
+  "subzone:gadgetzan",
+  "topic:goblin",
+  "quest:99134",
+  "quest:3633"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Goblin Engineering"
+ ]
+}

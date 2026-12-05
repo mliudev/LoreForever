@@ -1091,6 +1091,7 @@ local function selectMultiplexed(payload, t, kind)
   if npage then return npage end
   local ipage = nextIdentityOrSheet()
   if ipage then return ipage end
+  if sched.ring == nil and Strip.Showing() and ns.Own and ns.Own.Tick then pcall(ns.Own.Tick) end
   if sched.ring == nil and owing() then
     local tr = sched.turns
     tr.own = (tr.own + 1) % 3
