@@ -1,0 +1,64 @@
+{
+ "key": "quest:6145",
+ "type": "quest",
+ "name": "The Crimson Courier",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6145
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller wants the Crimson Courier hunted down in the Eastern Plaguelands. The Courier carries the Grand Crusader's Command, and Nathanos needs it in his hands. Once you recover the command, you are to bring it back to him for further instruction.",
+ "sections": [
+  {
+   "title": "Hunting the Courier",
+   "body": "Your path leads back into the Eastern Plaguelands, where the Crimson Courier is on the move. You are to track the Courier down, slay them, and seize the Grand Crusader's Command. Nathanos Blightcaller is waiting for that command, and he will tell you what comes next once you bring it to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Crimson Courier dead?",
+   "aliases": [
+    "who gives crimson courier",
+    "who wants the courier"
+   ],
+   "answer": "Nathanos Blightcaller sends you to track down and kill the Crimson Courier."
+  },
+  {
+   "q": "Where is the Crimson Courier?",
+   "aliases": [
+    "crimson courier location",
+    "where to find crimson courier"
+   ],
+   "answer": "The Crimson Courier is in the Eastern Plaguelands."
+  },
+  {
+   "q": "What do I need to take from the Crimson Courier?",
+   "aliases": [
+    "grand crusader's command",
+    "what does the courier carry"
+   ],
+   "answer": "You need to recover the Grand Crusader's Command and bring it to Nathanos Blightcaller."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "courier",
+  "crimson courier",
+  "eastern plaguelands",
+  "grand crusader's command",
+  "nathanos blightcaller"
+ ],
+ "related": [
+  "npc:nathanos-blightcaller",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Crimson Courier"
+ ]
+}

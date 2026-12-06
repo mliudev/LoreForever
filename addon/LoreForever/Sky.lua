@@ -284,7 +284,7 @@ function Sky.Place()
 end
 
 local frame, cores, dims, sockets, halos, guides, mists, wisp, motes = nil, {}, {}, {}, {}, {}, {}, {}, {}
-local placed, shown, lit = nil, {}, {}
+local placed, shown, lit, clock = nil, {}, {}, 0
 local moving, outline = false, nil   -- being moved (Sky.Move), and its outline
 local dragging = false                            -- held by the mouse right now (OnDragStart until it's let go)
 local hiddenNow, fade = false, 1                  -- Sky.SetHidden, Sky.SetFade
@@ -380,13 +380,15 @@ local function create()
   frame:SetScript("OnDragStop", letGo)
   frame:SetScript("OnMouseUp", letGo)
   frame:SetScript("OnHide", function(self) if dragging then dragging = false; self:StopMovingOrSizing() end end)
-  local acc, clock = 0, 0
+  local acc = 0
   frame:SetScript("OnUpdate", function(_, elapsed)
     acc, clock = acc + (elapsed or 0), clock + (elapsed or 0)
     if acc < 1 / FPS then return end
     acc = 0
     Sky.Animate(clock)
   end)
+  frame:Hide()
+  alpha()
 end
 
 -- A star core's drawn size in pixels: the decoder reads all of it at 2 pixels a unit (a square), the middle pixel at 3,
@@ -416,6 +418,15 @@ local function placeCore(t, xy, unit, px, r, g, b)
   end
 end
 
+-- Size and twinkle a star's halo for unit size `u` at animation clock `t`.
+local function sizeHalo(h, u, t)
+  local tw = 0.5 + 0.5 * math.sin(t * h.speed + h.phase)
+  -- At most 2.8 units across: the halo (which fades out to nothing at its edge) is gone before the next core.
+  local size = (STAR.halo + 0.7 * h.size + 0.5 * tw) * u
+  h:SetSize(size, size)
+  h:SetAlpha(STAR.haloA * (0.55 + 0.45 * tw))
+end
+
 -- Lay the sky out at (left, top) pixels with `unit` pixels a unit; px is UIParent units a pixel. Cores and guides on
 -- whole pixels; the rest is animated round them (Sky.Animate).
 local function layout(left, top, unit, px)
@@ -437,6 +448,7 @@ local function layout(left, top, unit, px)
       t:SetPoint("CENTER", frame, "TOPLEFT", cx, cy)
     end
     sockets[s]:SetSize(STAR.socket * u, STAR.socket * u)
+    sizeHalo(halos[s], u, clock)
   end
   for g, xy in ipairs(Sky.GUIDES) do
     local parts = guides[g]
@@ -452,7 +464,7 @@ local function layout(left, top, unit, px)
       t:SetPoint("CENTER", frame, "TOPLEFT", (xy[1] + 1.5) * u, -(xy[2] + 1.5) * u)
     end
   end
-  Sky.Animate(0)
+  Sky.Animate(clock)
 end
 
 -- The moving parts at time t (seconds): the mist drifts round, the wisp breathes and bobs with its motes circling,
@@ -478,19 +490,14 @@ function Sky.Animate(t)
     at(m, orbit * math.cos(a), bob + orbit * 0.7 * math.sin(a))
   end
   for s in pairs(lit) do
-    local h = halos[s]
-    local tw = 0.5 + 0.5 * math.sin(t * h.speed + h.phase)
-    -- At most 2.8 units across: the halo (which fades out to nothing at its edge) is gone before the next core.
-    local size = (STAR.halo + 0.7 * h.size + 0.5 * tw) * u
-    h:SetSize(size, size)
-    h:SetAlpha(STAR.haloA * (0.55 + 0.45 * tw))
+    sizeHalo(halos[s], u, t)
   end
 end
 
 -- Paint these 45 bytes (Strip.Payload) into the stars, and the outer ring's 5 (Strip.SetRing; nil: nothing), and put
 -- the sky where it goes now.
 function Sky.Paint(bytes, ring)
-  if not frame then create(); alpha() end
+  if not frame then create() end
   local left, top, unit, px = Sky.Place()
   if not left then return false end
   if not dragging then
@@ -502,6 +509,7 @@ function Sky.Paint(bytes, ring)
     if shown[s] ~= bit then
       shown[s] = bit
       local on = bit == 1
+      if on then sizeHalo(halos[s], frame.u, clock) end
       cores[s]:SetShown(on); halos[s]:SetShown(on); dims[s]:SetShown(not on); sockets[s]:SetShown(not on)
       lit[s] = on or nil
     end
@@ -524,7 +532,6 @@ function Sky.SetFade(a) fade = math.max(0, math.min(1, a or 1)); alpha() end
 function Sky.Prepare()
   if frame or (InCombatLockdown and InCombatLockdown()) then return end
   create()
-  frame:Hide()
 end
 
 -- The screen or the interface changed size: lay out again at the next paint.

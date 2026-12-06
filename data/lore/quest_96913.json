@@ -1,0 +1,76 @@
+{
+ "key": "quest:96913",
+ "type": "quest",
+ "name": "Field of Honor: Week 2",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96913
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A familiar challenger has another test for you, and this one calls for blood. You are sent into Warsong Gulch to fight through three battles. Make the enemy bleed first, and see the clashes through.",
+ "sections": [
+  {
+   "title": "Three Battles Ahead",
+   "body": "Warsong Gulch awaits, and the fighting there leaves no room for the squeamish. Your challenger expects you to see three battles through to the end. Hold your ground, strike hard, and come back standing.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to fight?",
+   "aliases": [
+    "who gives this quest",
+    "who is the challenger",
+    "who wants me to fight"
+   ],
+   "answer": "A challenger you have met before is putting you through a second test."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is the fight",
+    "where do i go for field of honor",
+    "which battleground"
+   ],
+   "answer": "You are sent to Warsong Gulch to fight."
+  },
+  {
+   "q": "How many battles do I need to finish?",
+   "aliases": [
+    "how many warsong gulch",
+    "how many matches",
+    "how many battles"
+   ],
+   "answer": "You must complete three battles in Warsong Gulch."
+  },
+  {
+   "q": "What does the challenger expect of me?",
+   "aliases": [
+    "what do i have to do",
+    "what is the test",
+    "why bleed"
+   ],
+   "answer": "They expect you to hold your nerve and make the other side bleed first."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battles",
+  "challenger",
+  "field of honor",
+  "test",
+  "three battles",
+  "warsong gulch"
+ ],
+ "related": [
+  "zone:warsonggulch"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Field of Honor: Week 2"
+ ]
+}

@@ -1,0 +1,75 @@
+{
+ "key": "quest:93041",
+ "type": "quest",
+ "name": "Facing the Truth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93041
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A member of the Gelkis Clan has uncovered troubling signs of necromancy. You are asked to keep the matter quiet and bring proof to Uthek the Wise in Gelkis Village. She needs to see both Gelkis Necromantic Garb and a recently cursed skull.",
+ "sections": [
+  {
+   "title": "Proof for Uthek",
+   "body": "Word of this discovery cannot spread beyond those who need to know. You are carrying Gelkis Necromantic Garb to Uthek the Wise in Gelkis Village, and you must also find an Accursed Skull as proof of the necromancy. Such skulls may be hidden inside the maws of one of the goliath's skeletons. All the while, you need to keep your standing with the Gelkis Clan.",
+   "spoiler": 0
+  },
+  {
+   "title": "Uthek's Response",
+   "body": "Uthek the Wise doubts your account at first, until you lay the skull and garb before her. She has noticed the Gelkis Clan's dwindling numbers, yet she never expected her own people to be mixed up in necromancy alongside the Magram. Angered by the truth, she vows to speak with the Khan. For now, she tells you to prepare to return to the front lines.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Uthek the Wise?",
+   "aliases": [
+    "who is uthek",
+    "uthek the wise",
+    "where is uthek"
+   ],
+   "answer": "Uthek the Wise is a leader in Gelkis Village who needs to know about the necromancy troubling the clan. She is expected to know how the Gelkis should respond."
+  },
+  {
+   "q": "Where can I find the Accursed Skull?",
+   "aliases": [
+    "accursed skull location",
+    "where is the skull",
+    "goliath skeletons"
+   ],
+   "answer": "Look for a recently cursed skull inside the maws of one of the goliath's skeletons. It is thought they are being hoarded there."
+  },
+  {
+   "q": "Why must this be kept quiet?",
+   "aliases": [
+    "why keep it secret",
+    "why only uthek"
+   ],
+   "answer": "The discovery is devastating for the Gelkis Clan, so it is in their best interest to share it only with those who need to know."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "accursed skull",
+  "facing the truth",
+  "gelkis clan",
+  "gelkis necromantic garb",
+  "gelkis village",
+  "goliath",
+  "magram",
+  "necromancy",
+  "uthek the wise"
+ ],
+ "related": [
+  "subzone:gelkis-village",
+  "quest:4001"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Facing the Truth"
+ ]
+}

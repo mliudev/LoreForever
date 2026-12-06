@@ -138,14 +138,28 @@ local function forMe(e, class, race)
 end
 
 local index   -- { db, chapters = { [chapter] = { keys } } }, built the first time Found opens
+local bookRev = 0
+local countCache, countIdx, countStore, countStamp = {}, nil, nil, nil
+local chaptersCache, chaptersIdx, chaptersStore, chaptersStamp, chaptersHere, chaptersNew = nil, nil, nil, nil, nil, nil
+local tilesCache, tilesIdx, tilesStore, tilesStamp = {}, nil, nil, nil
+
+local function tableCount(t)
+  local n = 0
+  if type(t) == "table" then for _ in pairs(t) do n = n + 1 end end
+  return n
+end
+
 function Book.Index()
   local db = ns.DB and ns.DB.entries
-  if index and index.db == db then return index end
+  local who = (ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()) or "?"
   local mine = try(UnitFactionGroup, "player")
   mine = type(mine) == "string" and mine:lower() or nil
   local _, class = try(UnitClass, "player")
   local _, race = try(UnitRace, "player")
   class, race = type(class) == "string" and class or nil, type(race) == "string" and race or nil
+  if index and index.db == db and index.who == who and index.mine == mine and index.class == class and index.race == race then
+    return index
+  end
   local chapters, zs = {}, zones()
   -- A place page no name the game reports leads to (e.nf: a second page for one place, a place Forever's client
   -- doesn't name) can't be found by travelling, so it stays out of the totals and the zone's places seal until found
@@ -160,11 +174,31 @@ function Book.Index()
       c.keys[#c.keys + 1] = key
     end
   end
-  index = { db = db, chapters = chapters }
+  index = { db = db, who = who, mine = mine, class = class, race = race, chapters = chapters }
   return index
 end
 -- Build the index again on next use (Collection.Find, when a page the counts left out is found).
-function Book.Forget() index = nil end
+function Book.Forget()
+  index = nil
+  bookRev = bookRev + 1
+end
+
+function Book.DataStamp()
+  local idx = Book.Index()
+  local C, V = ns.Collection, ns.Voice
+  local store = C and C.Store and C.Store() or nil
+  local who = (ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()) or "?"
+  local heardAll = type(LoreForeverDB) == "table" and LoreForeverDB.heard or nil
+  local heardTbl = type(heardAll) == "table" and heardAll[who] or nil
+  local cRev = C and C.Revision and C.Revision() or 0
+  local hRev = V and V.HeardRevision and V.HeardRevision() or 0
+  local vRev = V and V.Revision and V.Revision() or 0
+  local fN = tableCount(store and store.found)
+  local hN = tableCount(heardTbl)
+  local sp = LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.showSpoilers and 1 or 0
+  local loc = ns.readingLocale or ""
+  return idx, store, table.concat({ bookRev, cRev, hRev, vRev, fN, hN, sp, loc, who }, "|")
+end
 
 local function found() local r = ns.Collection.Store(); return r and r.found or {} end
 local function foundTime(s) return tonumber(type(s) == "string" and s:match("^(%d+)") or "") or 0 end
@@ -198,8 +232,14 @@ local function chapterKeys(ck)
   return idx.all
 end
 
-function Book.Count(ck)
-  local db, have, out = entries(), found(), { found = 0, total = 0, heard = 0, kinds = {} }
+function Book.Count(ck, stampIdx, stampStore, stampStr)
+  local idx, store, stamp = stampIdx, stampStore, stampStr
+  if not idx then idx, store, stamp = Book.DataStamp() end
+  if countIdx ~= idx or countStore ~= store or countStamp ~= stamp then
+    countCache, countIdx, countStore, countStamp = {}, idx, store, stamp
+  end
+  if countCache[ck] then return countCache[ck] end
+  local db, have, out = entries(), store and store.found or {}, { found = 0, total = 0, heard = 0, kinds = {} }
   for _, k in ipairs(chapterKeys(ck)) do
     local e = db[k]
     local kind = e and KIND[e.t]
@@ -216,6 +256,7 @@ function Book.Count(ck)
       end
     end
   end
+  countCache[ck] = out
   return out
 end
 
@@ -281,25 +322,47 @@ end
 -- The sidebar's rows: { ck, label, count, here }. Everywhere (every page you've found), where you are, then New pages
 -- (when there are any), then the chapters you've found pages in, in the order you reached them, and Of Azeroth last.
 function Book.Chapters()
-  local out, here, list = {}, hereChapter(), {}
-  for ck in pairs(Book.Index().chapters) do
-    if ck ~= AZEROTH and ck ~= here then
-      local n = Book.Count(ck)
-      if n.found > 0 then list[#list + 1] = { ck = ck, label = Book.ChapterName(ck), count = n } end
+  local idx, store, stamp = Book.DataStamp()
+  local here = hereChapter()
+  local new = ns.Collection.NewCount()
+  if chaptersCache and chaptersIdx == idx and chaptersStore == store and chaptersStamp == stamp
+      and chaptersHere == here and chaptersNew == new then
+    return chaptersCache
+  end
+  local out, list = {}, {}
+  local every = { found = 0, total = 0, heard = 0, kinds = {} }
+  local function accum(n)
+    if not n then return end
+    every.found = every.found + n.found
+    every.total = every.total + n.total
+    every.heard = every.heard + n.heard
+    if n.first and (not every.first or n.first < every.first) then every.first = n.first end
+    for kind, kc in pairs(n.kinds) do
+      local ek = every.kinds[kind]
+      if not ek then ek = { found = 0, total = 0 }; every.kinds[kind] = ek end
+      ek.found = ek.found + kc.found
+      ek.total = ek.total + kc.total
     end
   end
+  for ck in pairs(idx.chapters) do
+    local n = Book.Count(ck, idx, store, stamp)
+    accum(n)
+    if ck ~= AZEROTH and ck ~= here and n.found > 0 then
+      list[#list + 1] = { ck = ck, label = Book.ChapterName(ck), count = n }
+    end
+  end
+  countCache[ALL] = every
   table.sort(list, function(a, b)
     if a.count.first ~= b.count.first then return a.count.first < b.count.first end
     return a.label < b.label
   end)
-  local every = Book.Count(ALL)
   if every.found > 0 then out[1] = { ck = ALL, label = L["Everywhere"], count = every } end
-  if here then out[#out + 1] = { ck = here, label = Book.ChapterName(here), count = Book.Count(here), here = true } end
-  local new = ns.Collection.NewCount()
+  if here then out[#out + 1] = { ck = here, label = Book.ChapterName(here), count = Book.Count(here, idx, store, stamp), here = true } end
   if new > 0 then out[#out + 1] = { ck = NEW, label = L["New pages"], new = new } end
   for _, row in ipairs(list) do out[#out + 1] = row end
-  local az = Book.Count(AZEROTH)
+  local az = Book.Count(AZEROTH, idx, store, stamp)
   if az.found > 0 then out[#out + 1] = { ck = AZEROTH, label = L["Of Azeroth"], count = az } end
+  chaptersCache, chaptersIdx, chaptersStore, chaptersStamp, chaptersHere, chaptersNew = out, idx, store, stamp, here, new
   return out
 end
 
@@ -310,6 +373,18 @@ function Book.Tiles(ck, f)
   f = f or Book.Filters()
   local kindF, pages, storyF = f.kind, f.pages or "all", f.story or "any"
   local rarity, sort = tonumber(f.rarity), f.sort or "found"
+  local idx, store, stamp, tKey
+  if ck ~= SEARCH then
+    idx, store, stamp = Book.DataStamp()
+    if tilesIdx ~= idx or tilesStore ~= store or tilesStamp ~= stamp then
+      tilesCache, tilesIdx, tilesStore, tilesStamp = {}, idx, store, stamp
+    end
+    local extra = Book.extra[ck]
+    local newN = (ck == NEW or pages == "new") and tableCount(store and store.new) or 0
+    tKey = table.concat({ tostring(ck), tostring(kindF or ""), pages, storyF, tostring(rarity or ""), sort,
+      tostring(extra or ""), tostring(newN) }, "\0")
+    if tilesCache[tKey] then return tilesCache[tKey] end
+  end
   local have, db, zs, out = found(), entries(), zones(), {}
   local Collection, UI = ns.Collection, ns.UI
   local keys
@@ -365,6 +440,7 @@ function Book.Tiles(ck, f)
   if ck == SEARCH and #out > SEARCH_CAP then
     for i = #out, SEARCH_CAP + 1, -1 do out[i] = nil end
   end
+  if tKey then tilesCache[tKey] = out end
   return out
 end
 
@@ -491,8 +567,9 @@ local function sideRow(i)
     Book.backTo = nil
     if Book.backButton then Book.backButton:Hide() end
     scrollToTop()
+    if Book.frame and not Book.frame:IsShown() then Book.frame:Show() end
+    ns.Page.Hide()
     Book.Refresh()
-    Book.ShowPage()
   end)
   row:SetScript("OnEnter", function(self)
     if not self.c then return end
@@ -517,6 +594,18 @@ end
 
 function Book.RefreshSide()
   if not Book.sideContent then return end
+  local idx, store, stamp = Book.DataStamp()
+  local here, newN = hereChapter(), ns.Collection.NewCount()
+  local sig = table.concat({ tostring(idx), tostring(store), stamp, tostring(here or ""), newN }, "|")
+  if Book.sideSig == sig and Book.sideRows and Book.sideRowsCount then
+    for i = 1, Book.sideRowsCount do
+      local row = Book.sideRows[i]
+      T.ShowMark(row.sel, row.ck == Book.chapter)
+      T.ShowMark(row.mark, row.here and row.ck ~= Book.chapter)
+    end
+    Book.UpdateBadge()
+    return Book.sideCounts
+  end
   if Book.sideScroll then Book.sideScroll.layoutHint() end
   local rows, y, counts = Book.Chapters(), 0, {}
   for i, it in ipairs(rows) do
@@ -539,7 +628,7 @@ function Book.RefreshSide()
     else
       local n = it.count
       counts[it.ck] = n
-      local seals = ns.Road and try(ns.Road.Seals, it.ck)   -- (Road.lua: the zone's gold and wax seals)
+      local seals = ns.Road and try(ns.Road.Seals, it.ck, idx, store, stamp)   -- (Road.lua: the zone's gold and wax seals)
       row.seals = seals
       row.text:SetText(T.code.ink .. esc(it.label) .. "|r")
       row.count:SetText(n.found .. "/" .. n.total)
@@ -558,6 +647,7 @@ function Book.RefreshSide()
   end
   for i = #rows + 1, #Book.sideRows do Book.sideRows[i]:Hide() end
   Book.sideContent:SetHeight(math.max(10, y))
+  Book.sideSig, Book.sideCounts, Book.sideRowsCount = sig, counts, #rows
   Book.UpdateBadge()
   return counts
 end
@@ -1137,11 +1227,20 @@ local function kindsIn(ck)
 end
 
 -- The filter rows and the sort, laid out for the chapter: a row's label, then its chips, flowing on when narrow.
-local function layoutFilters(ck)
+local function layoutFilters(ck, cachedCounts)
   local width = math.max(200, (Book.chips:GetWidth() or 300))
   local plainList = ck == NEW or ck == SEARCH or ck == ALL or Book.extra[ck] or ck == Book.NONE
   local storyline = Book.extra[ck] or ck == Book.NONE
-  local present = kindsIn(ck)
+  local present
+  if cachedCounts and cachedCounts.kinds then
+    local blanks = ck ~= ALL and ck ~= NEW and ck ~= SEARCH and not Book.extra[ck]
+    present = {}
+    for kind, kc in pairs(cachedCounts.kinds) do
+      if (blanks and kc.total > 0) or (not blanks and kc.found > 0) then present[kind] = true end
+    end
+  else
+    present = kindsIn(ck)
+  end
   local labelW = 0
   for _, row in ipairs(FILTERS) do
     local fs = Book.filterLabels[row[1]]
@@ -1242,13 +1341,15 @@ end
 -- A storyline's quests you've taken, in the order you took them (`playable`: only those that can play).
 function Book.StoryKeys(playable)
   local x = Book.extra[Book.chapter]
-  local have, out = found(), {}
-  for _, k in ipairs(x and x.keys or {}) do
+  local have, out, order = found(), {}, {}
+  for i, k in ipairs(x and x.keys or {}) do
+    order[k] = i
     if not playable or ns.UI.CanQueue(k) then out[#out + 1] = k end
   end
   table.sort(out, function(a, b)
     local ta, tb = foundTime(have[a]), foundTime(have[b])
     if ta ~= tb then return ta < tb end
+    if order[a] ~= order[b] then return order[a] < order[b] end
     return a < b
   end)
   return out
@@ -1312,21 +1413,27 @@ end
 local function refreshStoryline(ck)
   clearRendered()
   Book.count = nil
-  for _, b in ipairs(Book.tiles) do b.key, b.x, b.y = nil, nil, nil; b:Hide() end
-  for _, h in ipairs(Book.heads) do h:Hide() end
-  for _, row in ipairs(FILTERS) do
-    Book.filterLabels[row[1]]:Hide()
-    for _, b in pairs(Book.filterChips[row[1]]) do b:Hide() end
+  if not Book.storyMode then
+    Book.storyMode = true
+    for _, b in ipairs(Book.tiles) do b.key, b.x, b.y = nil, nil, nil; b:Hide() end
+    for _, h in ipairs(Book.heads) do h:Hide() end
+    for _, row in ipairs(FILTERS) do
+      Book.filterLabels[row[1]]:Hide()
+      for _, b in pairs(Book.filterChips[row[1]]) do b:Hide() end
+    end
+    for _, b in pairs(Book.sortChips) do b:Hide() end
+    Book.sortLabel:SetText("")
+    Book.playThese:Hide()
+    Book.playNew:Hide()
   end
-  for _, b in pairs(Book.sortChips) do b:Hide() end
-  Book.sortLabel:SetText("")
-  Book.playThese:Hide()
-  Book.playNew:Hide()
   local keys = ck ~= Book.NONE and Book.StoryKeys() or {}
   Book.listed = {}
-  for i, k in ipairs(keys) do Book.listed[i] = { key = k, kind = "quests", found = true } end
+  local playable = false
+  for i, k in ipairs(keys) do
+    Book.listed[i] = { key = k, kind = "quests", found = true }
+    if not playable and ns.UI.CanQueue(k) then playable = true end
+  end
   Book.sub:SetText(#keys > 0 and L["Quests you take from this story are written here, in order."] or "")
-  local playable = #Book.StoryKeys(true) > 0
   Book.playStory:SetShown(playable)
   if playable then
     Book.playStory:ClearAllPoints()
@@ -1381,6 +1488,7 @@ function Book.RefreshPage(cachedCount)
   local storyline = Book.extra[ck] or ck == Book.NONE
   Book.playStory:SetShown(false)
   if storyline then return refreshStoryline(ck) end
+  Book.storyMode = false
   for _, r in ipairs(Book.storyRows) do r:Hide() end
   footHint(nil)
   local tiles = Book.Tiles(ck)
@@ -1405,7 +1513,7 @@ function Book.RefreshPage(cachedCount)
     Book.sub:SetText(string.format(L["%d of %d pages found"], counts.found, counts.total)
       .. (counts.heard > 0 and (ns.Lang.Dotted(" · ") .. string.format(L["%d heard"], counts.heard)) or ""))
   end
-  layoutFilters(ck)
+  layoutFilters(ck, counts)
   -- The cards, a row for each kind of page and as many to a line as fit.
   local cw = math.max(TILE_SIZE + 2 * EDGE, (Book.scroll:GetWidth() or 300) - 4)
   local cols = math.max(1, math.floor((cw - 2 * EDGE + GAP) / (TILE_SIZE + GAP)))

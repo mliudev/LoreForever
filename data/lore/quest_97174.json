@@ -1,0 +1,81 @@
+{
+ "key": "quest:97174",
+ "type": "quest",
+ "name": "A Worthy Endeavor",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97174
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Forsaken paladin is not complete without a charger. You are sent to Bandarion Keep in Tirisfal Glades to seek Danitha Morr. She will guide you toward bonding with a powerful spirit of retribution.",
+ "sections": [
+  {
+   "title": "The Call to Bandarion Keep",
+   "body": "Danitha Morr waits at Bandarion Keep in Tirisfal Glades. Just as in life, a paladin of the Forsaken must bond with a steed of retribution. The road ahead will be hard, yet she holds the knowledge to set you on it. Seek her out to learn what trials await.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do Forsaken paladins seek a charger?",
+   "aliases": [
+    "forsaken paladin mount",
+    "why bond with a charger"
+   ],
+   "answer": "As in life, a paladin of the Forsaken is not complete without a charger. This steed is no ordinary beast, but a powerful spirit of retribution."
+  },
+  {
+   "q": "Who is Danitha Morr?",
+   "aliases": [
+    "where is danitha morr",
+    "who do i speak to at bandarion keep"
+   ],
+   "answer": "Danitha Morr is at Bandarion Keep in Tirisfal Glades. She guides Forsaken paladins on how to bond with a charger."
+  },
+  {
+   "q": "Why is the charger in need of help?",
+   "aliases": [
+    "why are there trials for the charger",
+    "what happened to the charger"
+   ],
+   "answer": "The companion you seek is held by a great evil and needs liberation. You must face trials to break its bonds, just as the Forsaken once broke free from the Lich King."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin of the Forsaken, your bond with a charger completes your calling just as it did in life."
+  },
+  {
+   "target": "race:Undead",
+   "text": "Just as the Forsaken broke their own bonds to the Lich King, you are called to free a noble spirit of retribution."
+  }
+ ],
+ "keywords": [
+  "a worthy endeavor",
+  "bandarion keep",
+  "charger",
+  "danitha morr",
+  "forsaken",
+  "lich king",
+  "paladin",
+  "spirit of retribution",
+  "tirisfal glades"
+ ],
+ "related": [
+  "subzone:bandarion-keep",
+  "zone:tirisfal",
+  "topic:paladin",
+  "topic:forsaken",
+  "topic:lich-king",
+  "quest:98325"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Worthy Endeavor"
+ ]
+}

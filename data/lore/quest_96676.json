@@ -1,0 +1,75 @@
+{
+ "key": "quest:96676",
+ "type": "quest",
+ "name": "Unsealing Blackthorne Pact",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96676
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Alliance is promoting you as an informant and sending you to Hyjal. You are carrying updated orders and extra supplies to Johun Dillas at his base camp. Your help matters to the Alliance's wider plans across Kalimdor.",
+ "sections": [
+  {
+   "title": "Orders for Hyjal",
+   "body": "Your work as an informant has earned you a promotion within the Alliance. Johun Dillas, known as Punchy, is waiting at his base camp in Hyjal for fresh orders and Alliance equipment. He needs those supplies for ongoing operations in the Summit, and your part in delivering them supports the Alliance's broader strategy in Kalimdor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Johun Dillas?",
+   "aliases": [
+    "who is johun",
+    "punchy dillas",
+    "where is johun"
+   ],
+   "answer": "Johun Dillas, also called Punchy, is an Alliance contact stationed at a base camp in Hyjal. He is running operations in the Summit and waiting for updated orders and equipment."
+  },
+  {
+   "q": "What am I supposed to bring to Hyjal?",
+   "aliases": [
+    "what do i deliver",
+    "what is in the package",
+    "alliance equipment"
+   ],
+   "answer": "You are carrying updated orders and Alliance equipment to Johun Dillas. He needs the extra supplies for operations in the Summit."
+  },
+  {
+   "q": "Why does this delivery matter to the Alliance?",
+   "aliases": [
+    "why go to hyjal",
+    "why is this important",
+    "kalimdor strategy"
+   ],
+   "answer": "Your work as an informant and your delivery of these supplies support the Alliance's broader strategy in Kalimdor."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As a member of the Alliance, your promotion as an informant puts you in charge of delivering vital orders and equipment to Hyjal for operations in the Summit."
+  }
+ ],
+ "keywords": [
+  "alliance equipment",
+  "blackthorne pact",
+  "hyjal",
+  "informant",
+  "johun dillas",
+  "kalimdor",
+  "punchy",
+  "summit",
+  "unsealing blackthorne pact"
+ ],
+ "related": [
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unsealing Blackthorne Pact"
+ ]
+}

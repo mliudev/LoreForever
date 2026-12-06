@@ -1,0 +1,68 @@
+{
+ "key": "quest:90854",
+ "type": "quest",
+ "name": "Leather for Inclement Weather",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   90854
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Zet'gan in Elderwild needs leatherworking supplies to keep his camp standing. Five years in the wilds of Mount Hyjal have worn down their tents, buildings, and armor. If you bring him two Rugged Armor Kits and a Cured Rugged Hide, he will help you craft something special in return.",
+ "sections": [
+  {
+   "title": "Supplies for Elderwild",
+   "body": "Living in the wilds of Mount Hyjal for five years has taken a heavy toll on Elderwild. Zet'gan and his people built the camp from nothing, and now their tents and buildings need repair. Their armor is wearing thin as well. Zet'gan is asking skilled leatherworkers for two Rugged Armor Kits and a Cured Rugged Hide, promising to help turn those materials into something special.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Zet'gan?",
+   "aliases": [
+    "zet'gan",
+    "who is zetgan",
+    "elderwild quest giver"
+   ],
+   "answer": "Zet'gan is a leatherworker in Elderwild on Mount Hyjal. He is looking for supplies to repair the camp's tents, buildings, and armor."
+  },
+  {
+   "q": "Why does Elderwild need leather?",
+   "aliases": [
+    "why need rugged armor kits",
+    "elderwild repairs",
+    "why leatherworking"
+   ],
+   "answer": "Zet'gan and his people have lived in the wilds of Mount Hyjal for five years and built Elderwild from nothing. All that time has worn down their tents, buildings, and armor."
+  },
+  {
+   "q": "What does Zet'gan want?",
+   "aliases": [
+    "what to bring zet'gan",
+    "rugged armor kits",
+    "cured rugged hide"
+   ],
+   "answer": "He is asking for two Rugged Armor Kits and one Cured Rugged Hide. In return, he offers to help you turn them into something special."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cured rugged hide",
+  "elderwild",
+  "leather for inclement weather",
+  "leatherworking",
+  "mount hyjal",
+  "rugged armor kit",
+  "zet'gan"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Leather for Inclement Weather"
+ ]
+}

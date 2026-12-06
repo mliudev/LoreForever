@@ -220,6 +220,7 @@ local function foldRecord(into, old, entry)
     end
   end
   if P2.foldGear then P2.foldGear(set, into, old) end
+  if P2.foldRecap then P2.foldRecap(set, into, old) end
   -- The day of the rename was counted under both names.
   local newFirst, oldFirst = tonumber(into.first), tonumber(old.first)
   local t = set.tally
@@ -470,6 +471,7 @@ local function add(kind, fields, made)
   if e.at == false then e.at = nil elseif kind ~= "logout" and kind ~= "sync" then e.at = e.at or spot() end
   if ns.HistoryArchive then e.archiveId = ns.HistoryArchive.Record((Journey.CharKey()), "event", e, e.t) end
   char.events[#char.events + 1] = e
+  Journey.eventRev = (Journey.eventRev or 0) + 1
   trim(char)
   if (kind == "lvl" or kind == "boss") and Journey.MilestonePicture then Journey.MilestonePicture() end
   if Journey.OnAdded and not made then pcall(Journey.OnAdded, kind, e) end
@@ -1032,6 +1034,99 @@ do
     local secs = math.min(math.max(0, now - last), 2 * TRAIL_EVERY)
     if secs > 0 and usable(zone) then bump("time", zone, secs) end
   end
+
+  function P2.inCombat()
+    return (InCombatLockdown and try(InCombatLockdown) and true)
+      or (try(UnitAffectingCombat, "player") and true) or false
+  end
+
+  function P2.hasSeenToast(c, tier)
+    if type(c) ~= "table" then return false end
+    if tier == 60 and c.recap60Toasted then return true end
+    return type(c.recapToastSeen) == "table" and c.recapToastSeen[tier] == true
+  end
+
+  function P2.markToastSeen(c, tier)
+    if type(c) ~= "table" then return end
+    c.recapToastSeen = type(c.recapToastSeen) == "table" and c.recapToastSeen or {}
+    c.recapToastSeen[tier] = true
+    if tier == 60 then c.recap60Toasted = true end
+  end
+
+  function P2.foldRecap(set, into, old)
+    local seen, any = {}, false
+    local function mergeSeen(src)
+      if type(src) ~= "table" then return end
+      for k, v in pairs(src) do
+        if v then seen[k] = true; any = true end
+      end
+    end
+    mergeSeen(old and old.recapToastSeen)
+    mergeSeen(into and into.recapToastSeen)
+    if (old and old.recap60Toasted) or (into and into.recap60Toasted) or seen[60] then
+      seen[60] = true
+      any = true
+      set.recap60Toasted = true
+    end
+    if any then set.recapToastSeen = seen end
+    local d = math.max(tonumber(old and old.recapBannerDismissedTier) or 0,
+      tonumber(into and into.recapBannerDismissedTier) or 0)
+    if d > 0 then set.recapBannerDismissedTier = d end
+  end
+
+  function P2.shouldShowBanner(c)
+    if type(c) ~= "table" then return false end
+    local lv = tonumber(c.level) or 0
+    if lv < 10 then return false end
+    local tier = lv >= 60 and 60 or 10
+    return (tonumber(c.recapBannerDismissedTier) or 0) < tier
+  end
+
+  function P2.recapStatsText(c, limit, nums)
+    if type(c) ~= "table" then return "" end
+    local JR = ns.JourneyRecord
+    local n = nums or (JR and JR.Numbers and JR.Numbers(c)) or {}
+    local parts = {}
+    local quests = #(type(c.completed) == "table" and c.completed or {})
+    if quests > 0 then
+      parts[#parts + 1] = string.format(quests == 1 and L["%d quest done"] or L["%d quests done"], quests)
+    end
+    local yards = tonumber(n.yards) or 0
+    if yards >= 1 then
+      local dist = Journey.Km() and (yards * 0.9144 / 1000) or (yards / 1760)
+      parts[#parts + 1] = dist >= 0.1 and Journey.Distance(yards) or Journey.StepsText(yards)
+    end
+    local slain = tonumber(n.slain) or 0
+    if slain > 0 then
+      parts[#parts + 1] = string.format(slain == 1 and L["%d foe"] or L["%d foes"], slain)
+    end
+    local places = 0
+    for _ in pairs(type(c.seen) == "table" and type(c.seen.place) == "table" and c.seen.place or {}) do
+      places = places + 1
+    end
+    if places > 0 and #parts < (limit or 3) then
+      parts[#parts + 1] = string.format(places == 1 and L["%d place"] or L["%d places"], places)
+    end
+    while #parts > (limit or 3) do parts[#parts] = nil end
+    return table.concat(parts, ns.Lang.Dotted(" · "))
+  end
+
+  function P2.queueRecapToast(tier)
+    if not (char and tier) or P2.hasSeenToast(char, tier) then return end
+    if P2.inCombat() then
+      P2.pendingToastTier = math.max(tonumber(P2.pendingToastTier) or 0, tier)
+    elseif P2.showRecapToast then
+      pcall(P2.showRecapToast, tier)
+    end
+  end
+
+  function P2.maybeCatchUpToast()
+    if not char then return end
+    local lv = tonumber(char.level) or 0
+    if lv >= 60 and not P2.hasSeenToast(char, 60) and (tonumber(P2.pendingToastTier) or 0) < 60 then
+      P2.queueRecapToast(60)
+    end
+  end
 end
 
 -- The character's guild, for Willo's friends (LOR-511: friends in the same guild; Willo sends it only while the player
@@ -1123,6 +1218,7 @@ local bossKeys = {}   -- entry key -> true for every dungeon boss the add-on has
 
 -- At login, before the panel is set up.
 function Journey.Init()
+  Journey.eventRev = (Journey.eventRev or 0) + 1
   local db = LoreForeverDB
   db.journey = type(db.journey) == "table" and db.journey or {}
   db.journey.chars = type(db.journey.chars) == "table" and db.journey.chars or {}
@@ -1238,7 +1334,7 @@ function Journey.Data()
   if type(archive) == "table" and type(archive.install) == "string" and type(installs) == "table" then
     local chars = installs[archive.install]
     local mine = Journey.WilloChar(chars)
-    return type(mine) == "table" and mine or nil
+    if type(mine) == "table" then return mine end
   end
   local mine = Journey.WilloChar(data.chars)
   return type(mine) == "table" and mine or nil
@@ -1565,7 +1661,8 @@ do
   local FILTER_MOMENTS = 200          -- moments on a filtered timeline (All shows MOMENTS)
   local EARLIER = 200                 -- earlier quests listed by name
   local MAP_FROM = 470                -- the narrowest page that has the map beside the list
-  local LIST_TOP, LIST_BOTTOM = 94, 70   -- the footer: the web line, the note, then the buttons
+  local CHIPS_TOP, LIST_TOP, LIST_BOTTOM = -66, 94, 70   -- the footer: the web line, the note, then the buttons
+  local BANNER_H, BANNER_GAP = 48, 6
 
   -- Each event kind's filter, and each filter's colour (its chip's dot, the row's dot and the map's).
   local FILTER_OF = { qa = "quest", qt = "quest", qx = "quest", boss = "fight", kill = "fight", death = "fight",
@@ -1653,7 +1750,7 @@ do
   -- With `match` (the page's search: match(title, sub, zone) -> true to keep), only matching rows are listed, headings
   -- only over rows that are, and All looks back through every session (up to FILTER_MOMENTS matches), not just the last
   -- few.
-  function Journey.List(filter, match)
+  function Journey.List(filter, match, limit)
     filter = filter or "all"
     local items = {}
     local function keep(title, sub, zone) return not match or match(title, sub, zone) end
@@ -1685,7 +1782,7 @@ do
         end
       end
     end
-    local cap = (filter == "all" and not match) and MOMENTS or FILTER_MOMENTS
+    local cap = limit or ((filter == "all" and not match) and MOMENTS or FILTER_MOMENTS)
     local list, n, shown = sessions(char), 0, 0
     for si = #list, 1, -1 do
       if (filter == "all" and not match and shown >= SESSIONS) or n >= cap then break end
@@ -1935,6 +2032,7 @@ do
         w = w + 10
       end
       b:SetWidth(w)
+      b.chipX = x
       b:SetPoint("TOPLEFT", x, y)
       x = x + w + 4
       b.filter = key
@@ -2033,8 +2131,59 @@ do
     numbers:SetScript("OnLeave", function() GameTooltip:Hide() end)
     Journey.numbersHit = numbers
 
+    -- Native parchment Journey Recap discovery banner (LOR-1780 3A): hidden < Lv 10, dismissible per char-tier via ×.
+    local banner = T.Backdrop(CreateFrame("Frame", "LoreForeverJourneyRecapBanner", view, T.BACKDROP_TEMPLATE), "paper")
+    banner:SetPoint("TOPLEFT", numbers, "BOTTOMLEFT", 0, -4)
+    banner:SetPoint("RIGHT", view, "RIGHT", -10, 0)
+    banner:SetHeight(BANNER_H)
+    local bannerBg = T.Fill(banner:CreateTexture(nil, "BACKGROUND"), "cardFill")
+    bannerBg:SetPoint("TOPLEFT", 2, -2)
+    bannerBg:SetPoint("BOTTOMRIGHT", -2, 2)
+    banner.bg = bannerBg
+    local bannerClose = T.InkClose(banner, 20)
+    bannerClose:SetPoint("TOPRIGHT", -6, -6)
+    bannerClose:SetScript("OnClick", function()
+      if char then
+        local lv = tonumber(char.level) or 0
+        char.recapBannerDismissedTier = lv >= 60 and 60 or 10
+      end
+      Journey.Refresh()
+    end)
+    bannerClose:SetScript("OnEnter", function(self)
+      GameTooltip:SetOwner(self, "ANCHOR_TOP")
+      GameTooltip:AddLine(L["Close"])
+      GameTooltip:Show()
+    end)
+    bannerClose:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    banner.close = bannerClose
+    local bannerCta = T.Button(banner, nil, "paper")
+    bannerCta:SetHeight(22)
+    bannerCta:SetPoint("RIGHT", banner, "RIGHT", -32, 0)
+    bannerCta:SetScript("OnClick", function()
+      if Journey.PictureBookOn() then
+        if Journey.WebRecap then Journey.WebRecap() end
+      elseif ns.JourneyRecord and ns.JourneyRecord.Copy then
+        ns.JourneyRecord.Copy()
+      end
+    end)
+    banner.cta = bannerCta
+    local bannerTitle = T.Ink(banner:CreateFontString(nil, "OVERLAY", T.font.label), "inkAccent")
+    bannerTitle:SetPoint("TOPLEFT", 10, -7)
+    bannerTitle:SetPoint("RIGHT", bannerCta, "LEFT", -8, 0)
+    bannerTitle:SetJustifyH("LEFT")
+    if bannerTitle.SetWordWrap then bannerTitle:SetWordWrap(false) end
+    banner.title = bannerTitle
+    local bannerSub = T.Ink(banner:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
+    bannerSub:SetPoint("TOPLEFT", bannerTitle, "BOTTOMLEFT", 0, -3)
+    bannerSub:SetPoint("RIGHT", bannerCta, "LEFT", -8, 0)
+    bannerSub:SetJustifyH("LEFT")
+    if bannerSub.SetWordWrap then bannerSub:SetWordWrap(false) end
+    banner.sub = bannerSub
+    banner:Hide()
+    Journey.recapBanner = banner
+
     -- The filters: chips, each with its colour's dot (All has none).
-    Journey.chips = chipRow(view, 10, -66, FILTERS, true)
+    Journey.chips = chipRow(view, 10, CHIPS_TOP, FILTERS, true)
 
     -- The footer: when it was saved, then Copy my journey record (JourneyRecord.lua) and Update my journey, each as
     -- wide as its label, clear of the panel's resize grip (it sits over this corner and takes clicks 28 in from it).
@@ -2056,22 +2205,6 @@ do
     if ns.JourneyRecord then
       Journey.copyButton = ns.JourneyRecord.Attach(view, sync)
     end
-    local recapBtn = ns.Theme.SkinButton(CreateFrame("Button", "LoreForeverJourneyRecap", view, "UIPanelButtonTemplate"), "paper")
-    recapBtn:SetHeight(22)
-    recapBtn:SetPoint("BOTTOMLEFT", 8, 8)
-    recapBtn:SetText(L["Web Recap"])
-    local rw = T.TextWidth and T.TextWidth(recapBtn:GetFontString())
-    recapBtn.wantW = math.max(84, math.floor((rw or 68) + 20))
-    recapBtn:SetWidth(recapBtn.wantW)
-    recapBtn:SetScript("OnClick", function() if Journey.WebRecap then Journey.WebRecap() end end)
-    recapBtn:SetScript("OnEnter", function(self)
-      GameTooltip:SetOwner(self, "ANCHOR_TOP")
-      GameTooltip:AddLine(L["Web Recap"])
-      T.Tip(L["See your Journey Recap summary and link to loreforeverwow.com/u/me/recap."], "tipText", true)
-      GameTooltip:Show()
-    end)
-    recapBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
-    Journey.recapButton = recapBtn
     local note = T.Ink(view:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
     note:SetPoint("BOTTOMLEFT", 10, 36)
     note:SetPoint("RIGHT", view, "RIGHT", -10, 0)
@@ -2139,7 +2272,7 @@ do
   function Journey.HideTimeline()
     if Journey.timelineHidden or not Journey.page then return end
     local parts = { Journey.head, Journey.head and Journey.head.rule, Journey.closeButton, Journey.search,
-      Journey.mapButton, Journey.whoLine, Journey.numbersHit, Journey.syncButton, Journey.copyButton, Journey.recapButton,
+      Journey.mapButton, Journey.whoLine, Journey.numbersHit, Journey.recapBanner, Journey.syncButton, Journey.copyButton,
       Journey.note, Journey.archiveNote, Journey.webLine, Journey.scroll, Journey.map, Journey.card, Journey.empty }
     for _, chip in ipairs(Journey.chips or {}) do parts[#parts + 1] = chip end
     local hidden = {}
@@ -2188,23 +2321,36 @@ do
   local pinsOf, pinsList, pinsCleared
   function Journey.Pins()
     local data = Journey.Data()
+    local root = _G.LoreForeverJourneyData
     local pins = type(data) == "table" and type(data.pins) == "table" and data.pins or nil
+    local acct = type(root) == "table" and type(root.accountPins) == "table" and root.accountPins or nil
     local cleared = Journey.PinsCleared()
-    if pins == pinsOf and pinsList and cleared.n == pinsCleared then return pinsList end
-    pinsOf, pinsList, pinsCleared = pins, {}, cleared.n
     local Map = ns.JourneyMap
-    for _, p in ipairs(pins or {}) do
-      local x, y = tonumber(type(p) == "table" and p.x), tonumber(type(p) == "table" and p.y)
-      local m = x and y and Map and type(p.z) == "string" and Map.ZoneNamed(p.z)
-      local spot = m and x >= 0 and x <= 100 and y >= 0 and y <= 100 and Map.Place(m, x / 100, y / 100) or nil
-      local key = spot and Journey.PinKey(p)
-      if spot and type(p.n) == "string" and p.n ~= "" and not cleared.keys[key] then
-        local place = (type(p.s) == "string" and p.s ~= "" and p.s ~= p.z) and (p.s .. ", " .. p.z) or p.z
-        local pinned = string.format(L["Pinned with %s"], ns.COMPANION_NAME or "Willo")
-        local when = type(p.d) == "string" and p.d ~= "" and (pinned .. ", " .. p.d) or pinned
-        local note = type(p.note) == "string" and p.note ~= "" and p.note or nil
-        pinsList[#pinsList + 1] = { spot = spot, title = p.n, sub = note, foot = place .. " · " .. when, key = key,
-          place = type(p.s) == "string" and p.s ~= "" and p.s or nil, note = note, line = p }
+    local curRev = Map and Map.IndexVersion and Map.IndexVersion() or 0
+    local hasRaw = (type(pins) == "table" and #pins > 0) or (type(acct) == "table" and #acct > 0)
+    if pinsOf and pinsOf.pins == pins and pinsOf.acct == acct and pinsOf.rev == curRev
+        and not (curRev == 0 and hasRaw) and pinsList and cleared.n == pinsCleared then
+      return pinsList
+    end
+    pinsOf, pinsList, pinsCleared = { pins = pins, acct = acct, rev = curRev }, {}, cleared.n
+    local seen = {}
+    for _, list in ipairs({ pins or false, acct or false }) do
+      if type(list) == "table" then
+        for _, p in ipairs(list) do
+          local x, y = tonumber(type(p) == "table" and p.x), tonumber(type(p) == "table" and p.y)
+          local m = x and y and Map and type(p.z) == "string" and Map.ZoneNamed(p.z)
+          local spot = m and x >= 0 and x <= 100 and y >= 0 and y <= 100 and Map.Place(m, x / 100, y / 100) or nil
+          local key = spot and Journey.PinKey(p)
+          if spot and type(p.n) == "string" and p.n ~= "" and not cleared.keys[key] and not seen[key] then
+            seen[key] = true
+            local place = (type(p.s) == "string" and p.s ~= "" and p.s ~= p.z) and (p.s .. ", " .. p.z) or p.z
+            local pinned = string.format(L["Pinned with %s"], ns.COMPANION_NAME or "Willo")
+            local when = type(p.d) == "string" and p.d ~= "" and (pinned .. ", " .. p.d) or pinned
+            local note = type(p.note) == "string" and p.note ~= "" and p.note or nil
+            pinsList[#pinsList + 1] = { spot = spot, title = p.n, sub = note, foot = place .. " · " .. when, key = key,
+              place = type(p.s) == "string" and p.s ~= "" and p.s or nil, note = note, line = p }
+          end
+        end
       end
     end
     return pinsList
@@ -2266,9 +2412,13 @@ do
     local who = Journey.CharKey()
     local mine = all and all[who]
     if type(mine) ~= "table" or not tonumber(at) then return end
+    local root = _G.LoreForeverJourneyData
     local data = Journey.Data()
     local have = {}
     for _, p in ipairs(type(data) == "table" and type(data.pins) == "table" and data.pins or {}) do
+      have[Journey.PinKey(p)] = true
+    end
+    for _, p in ipairs(type(root) == "table" and type(root.accountPins) == "table" and root.accountPins or {}) do
       have[Journey.PinKey(p)] = true
     end
     for k, c in pairs(mine) do
@@ -2362,8 +2512,18 @@ do
   end
 
   -- The map trail's points, every session's, oldest first: { m, x, y, t }.
+  local trailCache, trailChar, trailCount, trailLastT
   function Journey.TrailPoints(c)
     c = c or char
+    local count, lastT = 0, 0
+    for _, pts in pairs(type(c) == "table" and type(c.trail) == "table" and c.trail or {}) do
+      if type(pts) == "table" then
+        count = count + #pts
+        local tail = pts[#pts]
+        if type(tail) == "table" and tonumber(tail.t) and tail.t > lastT then lastT = tail.t end
+      end
+    end
+    if trailCache and trailChar == c and trailCount == count and trailLastT == lastT then return trailCache end
     local out = {}
     for _, pts in pairs(type(c) == "table" and type(c.trail) == "table" and c.trail or {}) do
       for _, p in ipairs(type(pts) == "table" and pts or {}) do
@@ -2373,6 +2533,7 @@ do
       end
     end
     table.sort(out, function(a, b) return a.t < b.t end)
+    trailCache, trailChar, trailCount, trailLastT = out, c, count, lastT
     return out
   end
 
@@ -2380,11 +2541,17 @@ do
   -- t0, t1 = when you first and last had a moment there, spots = { [place key] = Map.Place(...) } }. A place's spot is
   -- where its first moment was recorded (a moment in it with a spot on the zone's map); places with none aren't in it.
   local CHAPTER_PLACES = { zone = true, city = true, dungeon = true, subzone = true }
+  local cmapCache, cmapChar, cmapEventsN, cmapRev, cmapDb, cmapMap, cmapLocale
   function Journey.ChapterMap(ck)
-    local out = { spots = {} }
     local eng, Map = ns.UI and ns.UI.engine, ns.JourneyMap
-    if not (char and type(char.events) == "table" and eng and ck) then return out end
-    local db, mine = ns.DB and ns.DB.entries or {}, {}
+    if not (char and type(char.events) == "table" and eng and ck) then return { spots = {} } end
+    local n, rev, db, loc = #char.events, Journey.eventRev or 0, ns.DB, ns.readingLocale or ""
+    if cmapChar ~= char or cmapEventsN ~= n or cmapRev ~= rev or cmapDb ~= db or cmapMap ~= Map or cmapLocale ~= loc then
+      cmapCache, cmapChar, cmapEventsN, cmapRev, cmapDb, cmapMap, cmapLocale = {}, char, n, rev, db, Map, loc
+    end
+    if cmapCache[ck] then return cmapCache[ck] end
+    local out = { spots = {} }
+    local entriesTbl, mine = db and db.entries or {}, {}
     for _, e in ipairs(char.events) do
       local z = type(e) == "table" and type(e.z) == "string" and e.k ~= "logout" and e.k ~= "sync" and e.z
       if z then
@@ -2394,7 +2561,7 @@ do
           if t then out.t0, out.t1 = math.min(out.t0 or t, t), math.max(out.t1 or t, t) end
           out.zone = out.zone or z
           local key = Map and e.s and e.s ~= z and placeNamed(e.s, z)
-          local entry = key and db[key]
+          local entry = key and entriesTbl[key]
           if entry and CHAPTER_PLACES[entry.t] and entry.z == ck and not out.spots[key] then
             local m, x, y = Journey.Spot(e)
             local sp = m and Map.Place(m, x, y)
@@ -2403,6 +2570,7 @@ do
         end
       end
     end
+    cmapCache[ck] = out
     return out
   end
 
@@ -2915,6 +3083,63 @@ do
     return ROW_H
   end
 
+  local function updateBanner(pw, nums)
+    local b = Journey.recapBanner
+    local show = (b and P2.shouldShowBanner and P2.shouldShowBanner(char)) and true or false
+    if b then
+      b:SetShown(show)
+      if show then
+        local lv = tonumber(char.level) or 0
+        local willo = Journey.PictureBookOn()
+        b.title:SetText(lv >= 60 and L["Level 60 Journey Recap"]
+          or string.format(L["Your Journey So Far (Level %d)"], lv))
+        b.cta:SetText(willo and L["View Web Recap"] or L["Copy & Open Recap"])
+        local bw = T.TextWidth and T.TextWidth(b.cta:GetFontString())
+        local ctaW = math.max(110, math.floor((bw or 110) + 22))
+        b.cta:SetWidth(ctaW)
+        local modeText = willo and L["Synced automatically by Willo"]
+          or ((ns.Lang and ns.Lang.Keys and ns.Lang.Keys(L["1-step Ctrl+C · loreforeverwow.com/account"]))
+            or L["1-step Ctrl+C · loreforeverwow.com/account"])
+        local subW = b.sub.GetWidth and tonumber(b.sub:GetWidth())
+        local room = (pw and pw > 0) and math.max(80, pw - ctaW - 72) or (subW and subW > 0 and subW) or nil
+        local dot = ns.Lang.Dotted(" · ")
+        local picked = modeText
+        for limit = 3, 1, -1 do
+          local stats = P2.recapStatsText and P2.recapStatsText(char, limit, nums) or ""
+          if stats ~= "" then
+            local cand = stats .. dot .. modeText
+            b.sub:SetText(cand)
+            local tw = T.TextWidth and T.TextWidth(b.sub)
+            if not (tw and room and room > 0 and tw > room) then
+              picked = cand
+              break
+            end
+          end
+        end
+        b.sub:SetText(picked)
+      end
+    end
+    local shift = show and (BANNER_H + BANNER_GAP) or 0
+    local chipsY = CHIPS_TOP - shift
+    local listTop = LIST_TOP + shift
+    for _, chip in ipairs(Journey.chips or {}) do
+      if chip.chipX then
+        chip:ClearAllPoints()
+        chip:SetPoint("TOPLEFT", chip.chipX, chipsY)
+      end
+    end
+    if Journey.map then
+      Journey.map:ClearAllPoints()
+      Journey.map:SetPoint("TOPRIGHT", -10, -listTop)
+    end
+    if Journey.empty then
+      Journey.empty:ClearAllPoints()
+      Journey.empty:SetPoint("TOPLEFT", 10, -(listTop + 6))
+      if Journey.page then Journey.empty:SetPoint("RIGHT", Journey.page, "RIGHT", -10, 0) end
+    end
+    return listTop
+  end
+
   function Journey.Refresh()
     if not Journey.content then return end
     -- A zone's chapter page (Road.lua) covers the timeline and its map: it refreshes itself, and they wait.
@@ -2948,15 +3173,19 @@ do
     for _, b in ipairs(Journey.chips) do ns.Theme.SetTabSelected(b, b.filter == filter) end
     for _, b in ipairs(Journey.bigWin and Journey.bigWin.chips or {}) do T.SetTabSelected(b, b.filter == filter) end
 
-    -- The map takes the right side when the page is wide enough (its height follows the art's shape).
     local pw, ph = pageSize()
+    local listTop = updateBanner(pw, nums)
+
+    -- The map takes the right side when the page is wide enough (its height follows the art's shape).
     local mapW = 0
     if Journey.map and char and filter ~= "done" and pw >= MAP_FROM then
       mapW = math.min(420, math.max(200, math.floor(pw * 0.5)))
-      local room = ph - LIST_TOP - LIST_BOTTOM
+      local room = ph - listTop - LIST_BOTTOM
       if mapW * 668 / 1002 > room then mapW = math.floor(room * 1002 / 668) end
     end
     local w = pw - 36 - (mapW > 0 and mapW + 10 or 0)
+    Journey.scroll:ClearAllPoints()
+    Journey.scroll:SetPoint("TOPLEFT", 6, -listTop)
     Journey.scroll:SetPoint("BOTTOMRIGHT", -28 - (mapW > 0 and mapW + 10 or 0), LIST_BOTTOM)
     Journey.content:SetWidth(w)
 
@@ -3015,7 +3244,7 @@ do
       end
     end
     if Journey.card then
-      local below = ph - LIST_TOP - LIST_BOTTOM - math.floor(mapW * ASPECT) - 10
+      local below = ph - listTop - LIST_BOTTOM - math.floor(mapW * ASPECT) - 10
       Journey.card:SetShown((small and below >= CARD_H) and true or false)
     end
     -- The large map stays open with the new list (it closes when there's nothing to show: no moments).
@@ -3061,15 +3290,6 @@ do
       Journey.archiveNote:SetScript("OnLeave", function() GameTooltip:Hide() end)
     end
     if Journey.webLine then Journey.webLine:Update(char ~= nil) end
-    if Journey.recapButton then
-      local rightW = (Journey.syncButton and Journey.syncButton:GetWidth() or 150) + 18
-      if Journey.copyButton and Journey.copyButton:IsShown() then
-        rightW = rightW + (Journey.copyButton:GetWidth() or 174) + 6
-      end
-      local wantW = Journey.recapButton.wantW or 96
-      local maxW = math.max(88, pw - rightW - 22)
-      Journey.recapButton:SetWidth(math.min(wantW, maxW))
-    end
   end
 
   -- Welcome back ------------------------------------------------------------------------------------------------------
@@ -4160,11 +4380,16 @@ local handlers = {
     if isLogin or isReload then route, reloaded = {}, isReload and true or false else loaded = true end
     if try(UnitOnTaxi, "player") and not flying then takeOff() end
     pcall(P2.initGear)
+    if char then char.level = bestLevel(try(UnitLevel, "player"), char.level) or char.level end
+    pcall(P2.maybeCatchUpToast)
     later(1, function() onPlace(); pcall(P2.initGear, "retry"); loaded, pending = nil, nil end)
     later(2, function() if ns.Stock and char then pcall(ns.Stock.Talents, char) end end)
   end,
   PLAYER_EQUIPMENT_CHANGED = function(slot, isEmpty) pcall(P2.onGearChanged, slot, isEmpty) end,
   TRAIT_CONFIG_UPDATED = function() if ns.Stock and char then pcall(ns.Stock.Talents, char) end end,
+  CHARACTER_POINTS_CHANGED = function() if ns.Stock and char then pcall(ns.Stock.Talents, char) end end,
+  PLAYER_TALENT_UPDATE = function() if ns.Stock and char then pcall(ns.Stock.Talents, char) end end,
+  ACTIVE_TALENT_GROUP_CHANGED = function() if ns.Stock and char then pcall(ns.Stock.Talents, char) end end,
   PLAYER_CONTROL_LOST = function() later(1, takeOff) end,
   PLAYER_CONTROL_GAINED = function() later(0.5, land) end,
   TAXIMAP_OPENED = function() onNPC(); Journey.OnTaxiMap() end,
@@ -4230,11 +4455,11 @@ local handlers = {
     add("lvl", { lv = lv, z = z, s = s })
     if lv == 60 then
       say(GOLD .. L["Level 60!"] .. "|r " .. L["You've reached the top of Azeroth. Type /lf recap or visit loreforeverwow.com/u/me/recap for your Level 60 Journey Recap."])
-      if not char.recap60Toasted then
-        if try(UnitAffectingCombat, "player") then P2.pendingToast60 = true
-        elseif P2.showRecapToast then pcall(P2.showRecapToast) end
-      end
+      P2.queueRecapToast(60)
+    elseif lv == 20 or lv == 40 then
+      P2.queueRecapToast(lv)
     end
+    if Journey.content and Journey.IsShown() then Journey.Refresh() end
   end,
   GOSSIP_SHOW = function() onNPC(); onGossip() end,
   QUEST_DETAIL = onNPC, QUEST_GREETING = onNPC, MERCHANT_SHOW = onNPC, TRAINER_SHOW = onNPC,
@@ -4312,9 +4537,10 @@ local handlers = {
   PLAYER_REGEN_DISABLED = function() pictureBack() end,   -- before combat's lockdown: the last moment it can come back
   PLAYER_REGEN_ENABLED = function()
     pictureBack()
-    if P2.pendingToast60 and P2.showRecapToast then
-      P2.pendingToast60 = nil
-      pcall(P2.showRecapToast)
+    if P2.pendingToastTier and not P2.inCombat() and P2.showRecapToast then
+      local tier = P2.pendingToastTier
+      P2.pendingToastTier = nil
+      pcall(P2.showRecapToast, tier)
     end
   end,
 }
@@ -4352,34 +4578,110 @@ local ALWAYS = { GOSSIP_SHOW = onGossip, ITEM_TEXT_BEGIN = true, ITEM_TEXT_READY
     later(1, function() if not turnedIn[id] then ns.Strip.QuestPage(3, id) end end)
   end }
 
-function P2.showRecapToast()
-  P2.pendingToast60 = nil
-  if char then char.recap60Toasted = true end
+function P2.showRecapToast(tier)
+  tier = tonumber(tier) or 60
+  P2.pendingToastTier = nil
+  if char then P2.markToastSeen(char, tier) end
   local f = _G.LoreForeverRecapToast
+  local T = ns.Theme
   if not f then
-    local T = ns.Theme
-    f = CreateFrame("Button", "LoreForeverRecapToast", UIParent)
-    f:SetSize(380, 44)
+    f = CreateFrame("Button", "LoreForeverRecapToast", UIParent, T and T.BACKDROP_TEMPLATE or nil)
+    f:SetSize(420, 84)
     f:SetPoint("TOP", UIParent, "TOP", 0, -90)
     f:SetFrameStrata("DIALOG")
-    if T and T.Paper then T.Paper(f) end
-    local msg = f:CreateFontString(nil, "OVERLAY", T.font.small)
-    msg:SetPoint("LEFT", 12, 0)
-    msg:SetPoint("RIGHT", -30, 0)
-    msg:SetJustifyH("LEFT")
-    msg:SetText(GOLD .. L["Level 60! Your chronicle is waiting — open it anytime with /lf recap."] .. "|r")
-    f.msg = msg
+    if T and T.Backdrop then T.Backdrop(f, "popup") end
+    if f.SetBackdropColor and T and T.color and T.color.toast then
+      f:SetBackdropColor(T.rgba(T.color.toast))
+    end
+    local crest = CreateFrame("Frame", nil, f, T and T.BACKDROP_TEMPLATE or nil)
+    crest:SetSize(46, 46)
+    crest:SetPoint("LEFT", 14, 0)
+    if T and T.Backdrop then T.Backdrop(crest, "dock") end
+    if T and T.Fill and T.color and T.color.window then
+      local crestBg = T.Fill(crest:CreateTexture(nil, "BACKGROUND"), "window")
+      crestBg:SetPoint("TOPLEFT", 2, -2)
+      crestBg:SetPoint("BOTTOMRIGHT", -2, 2)
+    end
+    local crestText = crest:CreateFontString(nil, "OVERLAY", T.font.large)
+    crestText:SetAllPoints()
+    crestText:SetJustifyH("CENTER")
+    if T.color and T.color.gold then crestText:SetTextColor(T.rgba(T.color.gold)) end
+    f.crest, f.crestText = crest, crestText
+
     local x = CreateFrame("Button", "LoreForeverRecapToastClose", f)
     x:SetSize(20, 20)
     x:SetPoint("TOPRIGHT", -6, -6)
     local xt = x:CreateFontString(nil, "OVERLAY", T.font.small)
     xt:SetAllPoints()
     xt:SetText("×")
+    if T.Muted then T.Muted(xt) end
     x:SetScript("OnClick", function() f:Hide() end)
-    f:SetScript("OnClick", function() f:Hide(); Journey.WebRecap() end)
+    f.close = x
+
+    local cta = T.Button(f, L["See Full Recap"], "primary")
+    cta:SetHeight(22)
+    cta:SetPoint("BOTTOMRIGHT", -12, 10)
+    f.cta = cta
+
+    local title = f:CreateFontString(nil, "OVERLAY", T.font.control)
+    title:SetPoint("TOPLEFT", crest, "TOPRIGHT", 12, 2)
+    title:SetPoint("RIGHT", x, "LEFT", -6, 0)
+    title:SetJustifyH("LEFT")
+    if title.SetWordWrap then title:SetWordWrap(false) end
+    f.title = title
+
+    local stats = f:CreateFontString(nil, "OVERLAY", T.font.small)
+    stats:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -6)
+    stats:SetPoint("RIGHT", cta, "LEFT", -10, 0)
+    stats:SetJustifyH("LEFT")
+    if stats.SetWordWrap then stats:SetWordWrap(false) end
+    if T and T.Muted then T.Muted(stats) end
+    f.stats = stats
+
+    local function openRecap()
+      f:Hide()
+      if Journey.PictureBookOn() then
+        Journey.WebRecap()
+      elseif ns.JourneyRecord and ns.JourneyRecord.Copy then
+        ns.JourneyRecord.Copy()
+      end
+    end
+    cta:SetScript("OnClick", openRecap)
+    f:SetScript("OnClick", openRecap)
   end
+  local is60 = tier >= 60
+  f:SetSize(420, is60 and 84 or 72)
+  if f.SetBackdropBorderColor and T and T.color then
+    f:SetBackdropBorderColor(T.rgba(is60 and T.color.gold or T.color.rim))
+  end
+  if f.crest and f.crest.SetBackdropBorderColor and T and T.color then
+    f.crest:SetBackdropBorderColor(T.rgba(is60 and T.color.gold or T.color.rim))
+  end
+  if f.crestText then f.crestText:SetText(tostring(tier)) end
+  local heading = is60 and L["Level 60! Your Journey Recap is ready"]
+    or (tier == 40 and L["Chapter III · Level 40"] or L["Chapter II · Level 20"])
+  if f.title then
+    f.title:ClearAllPoints()
+    f.title:SetPoint("TOPLEFT", f.crest, "TOPRIGHT", 12, is60 and 2 or 0)
+    f.title:SetPoint("RIGHT", f.close, "LEFT", -6, 0)
+    f.title:SetText(GOLD .. heading .. "|r")
+  end
+  local summary = P2.recapStatsText and P2.recapStatsText(char, is60 and 3 or 2) or ""
+  if summary == "" then
+    summary = is60 and L["Your chronicle is waiting"] or L["Your journey continues"]
+  end
+  if f.stats then f.stats:SetText(summary) end
+  if f.cta then
+    f.cta:SetText(L["See Full Recap"])
+    local bw = T and T.TextWidth and T.TextWidth(f.cta:GetFontString())
+    f.cta:SetWidth(math.max(110, math.floor((bw or 90) + 22)))
+  end
+  f.toastToken = (f.toastToken or 0) + 1
+  local tok = f.toastToken
   if f.Show then f:Show() end
-  C_Timer.After(14, function() if f and f.IsShown and f:IsShown() then f:Hide() end end)
+  C_Timer.After(14, function()
+    if f and f.toastToken == tok and f.IsShown and f:IsShown() then f:Hide() end
+  end)
 end
 
 -- /lf recap & Journey tab button: print a quick summary and direct link to loreforeverwow.com/u/me/recap.
@@ -4397,7 +4699,15 @@ function Journey.WebRecap()
   say(GOLD .. title .. "|r: " .. string.format(L["%d quests, %d steps walked, %d foes slain, %d deaths."],
     quests, steps, tonumber(n.slain) or 0, tonumber(n.deaths) or 0))
   if Journey.PictureBookOn() then
+    local url = "https://loreforeverwow.com/u/me/recap"
+    local ckey = Journey.CharKey and Journey.CharKey()
+    if type(ckey) == "string" and ckey ~= "" and ckey:sub(1, 2) ~= "?-" then
+      url = url .. "?c=" .. ckey:gsub("([^%w%-_%.~])", function(c)
+        return string.format("%%%02X", string.byte(c))
+      end)
+    end
     say(L["Open your Journey Recap at loreforeverwow.com/u/me/recap (synced automatically by Willo)."])
+    if JR and JR.CopyURL then JR.CopyURL(url, title) end
   else
     say(L["See your Journey Recap at loreforeverwow.com/u/me/recap (or copy your record below and paste it at loreforeverwow.com/account)."])
     if JR and JR.Copy then JR.Copy() end

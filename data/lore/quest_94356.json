@@ -1,0 +1,66 @@
+{
+ "key": "quest:94356",
+ "type": "quest",
+ "name": "Craftsman's Writ: Felcloth Boots",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94356
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded craftsman's writ asks for one pair of Felcloth Boots. The note sets out the delivery place and the payment waiting for whoever fills it. Since the writ is transferable, you can pass it along or carry it yourself to settle the trade.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "Someone has written out an order in faded ink for Felcloth Boots. To complete the sale, you need to gather the boots and bring them to the place marked on your map. Keep the writ with you when you go, because the buyer will not close the deal without it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "felcloth boots writ",
+    "craftsman writ"
+   ],
+   "answer": "The writ asks for one pair of Felcloth Boots, along with delivery to the marked place."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is it transferable",
+    "trade writ",
+    "pass writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "What do I need to finish the trade?",
+   "aliases": [
+    "how to complete",
+    "delivery",
+    "do i need the writ"
+   ],
+   "answer": "You need both the Felcloth Boots and the writ itself in your possession when you reach the delivery spot."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "felcloth boots",
+  "order",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Felcloth Boots"
+ ]
+}

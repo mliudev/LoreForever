@@ -7,6 +7,18 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.29.0 (2026-12-06)
+
+- **Journey Recap discovery & sharing:** added an in-game Journey Recap banner, discovery notification, and one-step copy dialog to view your chronicle.
+
+- **Smoother Journey map & pins:** upgraded world and dungeon Journey map tracking with live pin updates and cleaner map opening, and fixed star halos flashing on first draw.
+
+- **Active quest log & bag sync:** expanded live bag, bank, and active quest log syncing across Classic and TBC realms.
+
+- **Community lore & translations:** added 61 new community-contributed lore entries (243 lines), expanded Simplified Chinese, Italian, German, and French translations, and updated interface text across six languages.
+
+- Corrected lore in 1 entry.
+
 ## 1.28.0 (2026-12-05)
 
 - **Live equipped-gear sync:** keeps your equipped gear continuously up to date in the background after swapping items.

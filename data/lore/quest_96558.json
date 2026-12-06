@@ -1,0 +1,64 @@
+{
+ "key": "quest:96558",
+ "type": "quest",
+ "name": "Soldier's Solace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96558
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A fading spirit asks you to claim a Battle Cache buried on Mount Hyjal. They hid it beneath the shattered stones of a watchtower when the world was starting to burn. Now you have helped them remember who they were, and they wish to rest in peace.",
+ "sections": [
+  {
+   "title": "The Buried Cache",
+   "body": "Long ago, soldiers carried what little they could from Mount Hyjal and hid it in haste beneath a watchtower's broken stones. The spirit who speaks to you feels the mountain's pull growing stronger and doubts you will speak again. By recovering the Battle Cache, you honor their memory and let them finally find peace.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the Battle Cache buried?",
+   "aliases": [
+    "where is the cache",
+    "battle cache location",
+    "watchtower cache"
+   ],
+   "answer": "It lies beneath the shattered stones of a watchtower on Mount Hyjal."
+  },
+  {
+   "q": "Why was the cache buried there?",
+   "aliases": [
+    "why hide the cache",
+    "when was it buried"
+   ],
+   "answer": "It was buried in haste when the world was starting to burn, holding what little the soldiers carried from Mount Hyjal."
+  },
+  {
+   "q": "Who is asking you to recover the cache?",
+   "aliases": [
+    "who is the spirit",
+    "who gives soldier's solace"
+   ],
+   "answer": "A spirit on Mount Hyjal who has remembered who they were and now seeks peace."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battle cache",
+  "mount hyjal",
+  "soldier's solace",
+  "spirit",
+  "watchtower"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Soldier's Solace"
+ ]
+}

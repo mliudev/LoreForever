@@ -1,0 +1,69 @@
+{
+ "key": "quest:8255",
+ "type": "quest",
+ "name": "Of Coursers We Know",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8255
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ogtinc in Azshara wants four Healthy Courser Glands. You are asked to gather them and bring them to him atop the cliffs northeast of the Ruins of Eldarath.",
+ "sections": [
+  {
+   "title": "Ogtinc on the Cliffs",
+   "body": "High above the Ruins of Eldarath, Ogtinc waits on the northeastern cliffs of Azshara. He is looking for four Healthy Courser Glands, and you have agreed to track them down and deliver them to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Ogtinc?",
+   "aliases": [
+    "ogtinc location",
+    "where to find ogtinc",
+    "ogtinc azshara"
+   ],
+   "answer": "Ogtinc lives atop the cliffs northeast of the Ruins of Eldarath in Azshara."
+  },
+  {
+   "q": "What does Ogtinc want?",
+   "aliases": [
+    "courser glands",
+    "what to bring ogtinc",
+    "of coursers we know"
+   ],
+   "answer": "Ogtinc wants you to bring him four Healthy Courser Glands."
+  },
+  {
+   "q": "Where does this take place?",
+   "aliases": [
+    "which zone",
+    "ruins of eldarath zone",
+    "where is this quest"
+   ],
+   "answer": "You are searching in Azshara, near the Ruins of Eldarath."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "cliffs",
+  "courser",
+  "healthy courser glands",
+  "ogtinc",
+  "ruins of eldarath"
+ ],
+ "related": [
+  "npc:ogtinc",
+  "zone:azshara",
+  "subzone:ruins-of-eldarath"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Of Coursers We Know"
+ ]
+}

@@ -78,7 +78,7 @@ local world = { beads = {}, mapID = nil, scale = nil, w = nil, h = nil }
 local function canvas()
   local f = _G.WorldMapFrame
   if not f then return nil end
-  local c = f.GetCanvas and try(f.GetCanvas, f) or (f.ScrollContainer and f.ScrollContainer.Child)
+  local c = f.GetCanvas and try(f.GetCanvas, f) or (type(f.ScrollContainer) == "table" and f.ScrollContainer.Child) or nil
   return c, f
 end
 
@@ -143,9 +143,22 @@ function WorldPins.RefreshWorld()
   return n
 end
 
+local watchWorld
+local function hookWorldMap()
+  local f = _G.WorldMapFrame
+  if f and f.HookScript and not world.hooked then
+    world.hooked = true
+    f:HookScript("OnShow", function()
+      watchWorld()
+      if #pins() > 0 then WorldPins.Start() end
+    end)
+  end
+end
+
 -- The world map changes its map and zoom without telling an add-on that has no provider of the client's kind, so a
 -- small frame on its canvas looks each frame it's open, and redraws only when the map, the zoom or the size changed.
-local function watchWorld()
+watchWorld = function()
+  hookWorldMap()
   local c, f = canvas()
   if not c or world.driver then return end
   world.driver = CreateFrame("Frame", nil, c)
@@ -299,6 +312,7 @@ function WorldPins.Shown() return { world = world.shown or 0, minimap = mini.sho
 
 -- Once the game has the character (Journey.Pins reads their pins by it): watch both maps.
 function WorldPins.Start()
+  hookWorldMap()
   if #pins() == 0 then return end
   watchWorld()
   watchMinimap()
@@ -316,7 +330,17 @@ end
 
 local starter = CreateFrame("Frame")
 starter:RegisterEvent("PLAYER_ENTERING_WORLD")
-starter:SetScript("OnEvent", function()
+starter:RegisterEvent("ADDON_LOADED")
+starter:SetScript("OnEvent", function(_, event, arg1)
+  if event == "ADDON_LOADED" then
+    if world.hooked and world.driver then return end
+    if arg1 == "Blizzard_WorldMap" or _G.WorldMapFrame then
+      watchWorld()
+      if world.entered and #pins() > 0 then WorldPins.Start() end
+    end
+    return
+  end
+  world.entered = true
   -- Pins cleared here that Willo has since taken out (her Data.lua written after the clear) aren't kept any longer.
   local data = _G.LoreForeverJourneyData
   if ns.Journey and ns.Journey.PrunePinsCleared and type(data) == "table" then

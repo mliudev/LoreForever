@@ -1,0 +1,76 @@
+{
+ "key": "quest:84156",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84156
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers to trade a rare piece of armor for an ordinary set of bracers. To earn the exchange, you must bring him venom from Silithus along with some gold.",
+ "sections": [
+  {
+   "title": "Mokvar's Bargain",
+   "body": "In Orgrimmar, Mokvar claims he holds a piece of armor unlike anything you have seen. He is willing to part with it if you help him first. You need to gather fifteen Silithus Venom Samples from the spiders and scorpions of Silithus. Bring those to him with twenty gold and a set of Beaststalker's Bindings to complete the trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "mokvar",
+    "who wants the venom"
+   ],
+   "answer": "Mokvar is a trader in Orgrimmar who offers a rare piece of armor in exchange for venom, gold, and bracers."
+  },
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "what do i need to bring",
+    "mokvar items"
+   ],
+   "answer": "You need fifteen Silithus Venom Samples, twenty gold, and a set of Beaststalker's Bindings."
+  },
+  {
+   "q": "Where do I get the venom?",
+   "aliases": [
+    "silithus venom samples",
+    "where are the spiders and scorpions"
+   ],
+   "answer": "The venom comes from the spiders and scorpions that live in Silithus."
+  },
+  {
+   "q": "What do I get for the trade?",
+   "aliases": [
+    "what is the armor",
+    "why do this quest"
+   ],
+   "answer": "Mokvar promises a piece of armor unlike anything you have seen in exchange for your ordinary bracers."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "beaststalker's bindings",
+  "bracers",
+  "mokvar",
+  "orgrimmar",
+  "silithus",
+  "silithus venom samples",
+  "venom"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

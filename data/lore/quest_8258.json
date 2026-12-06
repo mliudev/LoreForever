@@ -1,0 +1,72 @@
+{
+ "key": "quest:8258",
+ "type": "quest",
+ "name": "The Darkreaver Menace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8258
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sagorne Creststrider in Orgrimmar's Valley of Wisdom wants Death Knight Darkreaver dead. You carry the Divination Scryer into the Scholomance to draw him out. Deep in the Great Ossuary's basement, the scryer will call up spirits before Darkreaver himself appears.",
+ "sections": [
+  {
+   "title": "Calling Forth Darkreaver",
+   "body": "Deep inside the Scholomance, the Great Ossuary holds a basement where the Divination Scryer is used. Activating it rouses spirits that stand in your way. Once those spirits fall, Death Knight Darkreaver answers the call. Slay him and carry his head back to Sagorne Creststrider in the Valley of Wisdom.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who wants Darkreaver dead?",
+   "aliases": [
+    "who gives this quest",
+    "who is Sagorne Creststrider",
+    "where to turn in"
+   ],
+   "answer": "Sagorne Creststrider in the Valley of Wisdom in Orgrimmar asks for Darkreaver's Head."
+  },
+  {
+   "q": "where do I use the Divination Scryer?",
+   "aliases": [
+    "divination scryer location",
+    "where is darkreaver",
+    "great ossuary basement"
+   ],
+   "answer": "You use the Divination Scryer in the heart of the Great Ossuary's basement inside the Scholomance."
+  },
+  {
+   "q": "how does Death Knight Darkreaver appear?",
+   "aliases": [
+    "summon darkreaver",
+    "how to fight darkreaver",
+    "spirits in great ossuary"
+   ],
+   "answer": "Using the Divination Scryer calls forth spirits first. Defeating those spirits summons Death Knight Darkreaver."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "darkreaver",
+  "death knight darkreaver",
+  "divination scryer",
+  "great ossuary",
+  "orgrimmar",
+  "sagorne creststrider",
+  "scholomance",
+  "valley of wisdom"
+ ],
+ "related": [
+  "subzone:scholomance-classic",
+  "zone:orgrimmar",
+  "quest:7646",
+  "quest:2992"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Darkreaver Menace"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:5057",
+ "type": "quest",
+ "name": "Past Endeavors",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5057
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An acquaintance marks your Past Endeavors and the strength you have gained since you first met. They offer a token of respect to honor the hard trials you have overcome.",
+ "sections": [
+  {
+   "title": "A Token of Remembrance",
+   "body": "Those who knew you early on can see how far you have come. Every trial you faced has left you wiser and more capable than before. Now, a token is offered in memory of those hard-won deeds, carrying lasting admiration for your path.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I being given this?",
+   "aliases": [
+    "why this gift",
+    "what is this for",
+    "why the remembrance"
+   ],
+   "answer": "It is given in remembrance of the difficult trials you have overcome and the growth you have shown."
+  },
+  {
+   "q": "What does the giver think of my progress?",
+   "aliases": [
+    "how do they see me",
+    "do they respect me",
+    "what do they say about me"
+   ],
+   "answer": "They see that you have grown stronger and wiser since you first spoke, and they hold lasting respect and admiration for you."
+  },
+  {
+   "q": "What is the purpose of looking back on past deeds?",
+   "aliases": [
+    "why remember past endeavors",
+    "why look back"
+   ],
+   "answer": "People learn from their life experiences, and those hard trials are what shaped your strength."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "admiration",
+  "experience",
+  "past endeavors",
+  "remembrance",
+  "respect",
+  "trials"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Past Endeavors"
+ ]
+}

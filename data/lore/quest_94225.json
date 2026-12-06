@@ -1,0 +1,74 @@
+{
+ "key": "quest:94225",
+ "type": "quest",
+ "name": "Craftsman's Writ: Rough Bronze Leggings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94225
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded Craftsman's Writ asks for a pair of Rough Bronze Leggings. The note lists a delivery point and promises payment on arrival. The writ is transferable, so you can bring the leggings yourself as long as you keep the note.",
+ "sections": [
+  {
+   "title": "A Faded Order",
+   "body": "Ink on this old Craftsman's Writ has nearly faded away, yet the order is plain. Someone wants one pair of Rough Bronze Leggings brought to the spot marked on your map. Anyone holding the paper may fill the order, so you must keep the writ with you to collect the pay.",
+   "spoiler": 0
+  },
+  {
+   "title": "At the Delivery Point",
+   "body": "When you hand over the Rough Bronze Leggings, the customer grumbles that the order took months instead of days. They placed the request while working for The Venture Co., and that partnership has since ended. Even though they call the order expired, they still pay you to be rid of you.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "craftsman writ items",
+    "rough bronze leggings writ"
+   ],
+   "answer": "The writ asks for one pair of Rough Bronze Leggings delivered to the location marked on your map."
+  },
+  {
+   "q": "Can anyone fulfill this Craftsman's Writ?",
+   "aliases": [
+    "is the writ transferable",
+    "who can do this quest",
+    "transferable writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "keep the note",
+    "need writ in bag",
+    "complete transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the leggings to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "leggings",
+  "rough bronze leggings",
+  "the venture co",
+  "transferable",
+  "venture co",
+  "writ"
+ ],
+ "related": [
+  "quest:764"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Rough Bronze Leggings"
+ ]
+}

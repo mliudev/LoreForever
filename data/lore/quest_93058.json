@@ -1,0 +1,65 @@
+{
+ "key": "quest:93058",
+ "type": "quest",
+ "name": "Saving Our Own",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93058
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nerlokh has spotted Gelkis held prisoner inside the Valley of Bones. Not every missing member of the clan turned traitor, and a charging Magram brute kept him from reaching them. He asks you to head back into the valley and bring five captives out alive.",
+ "sections": [
+  {
+   "title": "Captives in the Valley",
+   "body": "Near the entrance to the Valley of Bones, Nerlokh watched a brief clash between necromancers. The distraction let him look deeper inside, where he saw Gelkis prisoners. A hulking Magram brute charged his way before he could learn more, though the brute soon lost interest. Now Nerlokh needs you to return to the valley, keep your standing with the Gelkis clan, and free five of their captives.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nerlokh?",
+   "aliases": [
+    "who is nerlokh",
+    "nerlokh gelkis"
+   ],
+   "answer": "Nerlokh stands near the entrance to the Valley of Bones and watches over the Gelkis clan's efforts there. He sends you into the valley to rescue five Gelkis captives."
+  },
+  {
+   "q": "Why are there Gelkis captives in the Valley of Bones?",
+   "aliases": [
+    "why gelkis captured",
+    "gelkis prisoners valley of bones"
+   ],
+   "answer": "Nerlokh learned that not all of the clan's recent losses were defectors, as some Gelkis are being held inside the valley. A Magram brute charged him before he could investigate their situation further."
+  },
+  {
+   "q": "Why do I need to keep my standing with the Gelkis?",
+   "aliases": [
+    "gelkis reputation",
+    "keep gelkis standing"
+   ],
+   "answer": "Nerlokh expects you to maintain your standing with the Gelkis clan while rescuing their five captives. The Gelkis stand together, and your standing with them matters to the clan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "captives",
+  "gelkis",
+  "magram",
+  "necromancers",
+  "nerlokh",
+  "saving our own",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:valley-of-bones"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving Our Own"
+ ]
+}

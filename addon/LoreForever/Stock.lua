@@ -70,6 +70,7 @@ local PROFESSION_NAMES = {
   ["Cooking"] = { "Kochkunst", "Cuisine", "Cocina", "Culinária", "Кулинария", "Cucina" },
   ["First Aid"] = { "Erste Hilfe", "Secourisme", "Primeros auxilios", "Primeiros Socorros", "Первая помощь", "Primo Soccorso" },
   ["Fishing"] = { "Angeln", "Pêche", "Pesca", "Рыбная ловля" },
+  ["Jewelcrafting"] = { "Juwelenschleifen", "Joaillerie", "Joyería", "Joalheria", "Ювелирное дело", "Oreficeria" },
 }
 local ENGLISH_NAME = {}
 for english, names in pairs(PROFESSION_NAMES) do
@@ -79,7 +80,7 @@ end
 
 -- Canonical 1-based profession IDs for live skill pages (0xDE, LOR-1359); must match companion and site.
 Stock.PROFESSIONS = { "Alchemy", "Blacksmithing", "Enchanting", "Engineering", "Herbalism", "Leatherworking",
-  "Mining", "Skinning", "Tailoring", "Cooking", "First Aid", "Fishing" }
+  "Mining", "Skinning", "Tailoring", "Cooking", "First Aid", "Fishing", "Jewelcrafting" }
 local SKILL_IDS = {}
 for id, english in ipairs(Stock.PROFESSIONS) do SKILL_IDS[english] = id end
 
@@ -153,17 +154,19 @@ local function spellName(id)
   return type(name) == "string" and ns.Context.Usable(name) and name or nil
 end
 
--- The talents taken, as talents() has them; nil when this client has no Trait talents to read yet.
+-- The talents taken, as talents() has them, plus whether the Trait API was ready (so an in-world 0-point respec
+-- returns {}, true while an uninitialized config returns nil, false).
 local function traitTalents()
   local traits, class = _G.C_Traits, _G.C_ClassTalents
-  if not (traits and class) then return nil end
+  if not (traits and class) then return nil, false end
   local config = try(class.GetActiveConfigID)
   local info = config and try(traits.GetConfigInfo, config)
-  if type(info) ~= "table" or type(info.treeIDs) ~= "table" then return nil end
-  local trees = {}
+  if type(info) ~= "table" or type(info.treeIDs) ~= "table" then return nil, false end
+  local trees, ready = {}, false
   for _, treeID in ipairs(info.treeIDs) do
     local nodes = try(traits.GetTreeNodes, treeID)
     if type(nodes) == "table" and #nodes >= CLASS_TREE_NODES then
+      ready = true
       for _, nodeID in ipairs(nodes) do
         local node = try(traits.GetNodeInfo, config, nodeID)
         local rank = type(node) == "table" and number(node.ranksPurchased) or 0
@@ -184,16 +187,19 @@ local function traitTalents()
   end
   local out = {}
   for column = 1, 3 do out[#out + 1] = trees[column] end
-  return out[1] and out or nil
+  if out[1] then return out, true end
+  if ready then return {}, true end
+  return nil, false
 end
 
 -- Each tree by its name (the first word the game gives for it: older clients start with the name, newer with an id),
--- its points counted from its talents' ranks.
+-- its points counted from its talents' ranks. Second return is true when the client talent API was ready.
 local function talents()
-  local fromTraits = traitTalents()
-  if fromTraits then return fromTraits end
+  local fromTraits, traitReady = traitTalents()
+  if traitReady then return fromTraits, true end
+  local numTabs = number(try(GetNumTalentTabs)) or 0
   local out = {}
-  for tab = 1, number(try(GetNumTalentTabs)) or 0 do
+  for tab = 1, numTabs do
     local name
     for _, v in ipairs({ all(GetTalentTabInfo, tab) }) do
       if type(v) == "string" and ns.Context.Usable(v) then name = v break end
@@ -210,7 +216,15 @@ local function talents()
       out[#out + 1] = tree
     end
   end
-  return out
+  return out, numTabs > 0
+end
+
+local function hasSpentTalents(read)
+  if type(read) ~= "table" then return false end
+  for _, t in ipairs(read) do
+    if type(t) == "table" and ((number(t.points) or 0) > 0 or next(t.ranks or {}) ~= nil) then return true end
+  end
+  return false
 end
 
 local function addItem(out, kinds, maxKinds, id, count, link, fallbackName)
@@ -322,8 +336,11 @@ local function actionBars()
 end
 
 -- The level with the bar's fraction: 36.6 at 60% of the way to 37 (the cap's bar means nothing).
+local function maxPlayerLevel()
+  return (_G.GetMaxPlayerLevel and number(try(GetMaxPlayerLevel))) or number(_G.MAX_PLAYER_LEVEL) or 60
+end
 local function levelNow(level, xp, xpMax)
-  if level and xp and xpMax and xpMax > 0 and level < 60 then return level + math.min(0.99, xp / xpMax) end
+  if level and xp and xpMax and xpMax > 0 and level < maxPlayerLevel() then return level + math.min(0.99, xp / xpMax) end
   return level
 end
 
@@ -336,8 +353,8 @@ end
 -- Their talents again, once the game has them (entering the world) and when they change: Willo reads this save.
 function Stock.Talents(char)
   if type(char) ~= "table" or type(char.stock) ~= "table" then return end
-  local read = talents()
-  if #read > 0 then
+  local read, ready = talents()
+  if hasSpentTalents(read) or ready then
     local now = time()
     char.stock.talents, char.stock.talents_t, char.stock.t = read, now, now
   end
@@ -349,7 +366,7 @@ end
 -- the world still up), so the save Willo reads said they carried nothing, and "What's in my bag?" went to the picture.
 -- Read again a second after any of these changes while they play; the leaving save takes a part from here when the game
 -- no longer gives it.
-local inWorld = nil       -- { money, xp, xpMax, riding, skills, gear, bags, ready, bars }, nil until the first read in the world
+local inWorld = nil       -- { money, xp, xpMax, riding, skills, gear, bags, ready, bars, questLog }, nil until the first read in the world
 local readDue = false
 local function some(t) return type(t) == "table" and next(t) ~= nil end
 local function readyNow()
@@ -360,9 +377,28 @@ local function readyNow()
   end
   return out
 end
+local function questLog()
+  if not (ns.Context and type(ns.Context.Quests) == "function") then return nil end
+  local raw = try(ns.Context.Quests)
+  if type(raw) ~= "table" then return nil end
+  local out = {}
+  for _, q in ipairs(raw) do
+    if type(q) == "table" then
+      local id = number(q.id)
+      local title = type(q.title) == "string" and ns.Context.Usable(q.title) and q.title or nil
+      if id and id > 0 and title and title ~= "" then
+        local complete
+        if q.complete == true then complete = true elseif q.complete == false then complete = false end
+        out[#out + 1] = { id = id, title = title, complete = complete }
+      end
+    end
+  end
+  return out
+end
 local function partsNow()
   return { money = number(try(GetMoney)), xp = number(try(UnitXP, "player")), xpMax = number(try(UnitXPMax, "player")),
-    riding = riding(), skills = skills(), gear = gear(), bags = bags(), ready = readyNow(), bars = actionBars() }
+    riding = riding(), skills = skills(), gear = gear(), bags = bags(), ready = readyNow(), bars = actionBars(),
+    questLog = questLog() }
 end
 local function readLater()
   if readDue or not (C_Timer and C_Timer.After) then return end
@@ -370,7 +406,7 @@ local function readLater()
   C_Timer.After(1, function() readDue = false; local ok, parts = pcall(partsNow); if ok then inWorld = parts end end)
 end
 local currentChar = nil
-local bankOpen, mailOpen = false, false
+local bankOpen, mailOpen, inboxSeen = false, false, false
 local bankSnap, mailSnap = nil, nil
 
 local function syncBank()
@@ -393,7 +429,7 @@ end
 local watch = CreateFrame and CreateFrame("Frame")
 if watch then
   for _, e in ipairs({ "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_MONEY", "PLAYER_XP_UPDATE",
-    "PLAYER_LEVEL_UP", "SKILL_LINES_CHANGED", "BAG_UPDATE_COOLDOWN", "ACTIONBAR_SLOT_CHANGED",
+    "PLAYER_LEVEL_UP", "SKILL_LINES_CHANGED", "BAG_UPDATE_COOLDOWN", "ACTIONBAR_SLOT_CHANGED", "QUEST_LOG_UPDATE",
     "BANKFRAME_OPENED", "BANKFRAME_CLOSED", "PLAYERBANKSLOTS_CHANGED", "BAG_UPDATE",
     "MAIL_SHOW", "MAIL_INBOX_UPDATE", "MAIL_CLOSED", "PLAYER_ENTERING_WORLD" }) do pcall(watch.RegisterEvent, watch, e) end
   watch:SetScript("OnEvent", function(_, event, arg1)
@@ -413,13 +449,16 @@ if watch then
       end
     elseif event == "MAIL_SHOW" then
       mailOpen = true
-      if (number(try(GetInboxNumItems)) or 0) > 0 then pcall(syncMail) end
+      if inboxSeen or (number(try(GetInboxNumItems)) or 0) > 0 then pcall(syncMail) end
     elseif event == "MAIL_INBOX_UPDATE" then
-      if mailOpen then pcall(syncMail) end
+      if mailOpen then
+        inboxSeen = true
+        pcall(syncMail)
+      end
     elseif event == "MAIL_CLOSED" then
       mailOpen = false
     elseif event == "PLAYER_ENTERING_WORLD" then
-      bankOpen, mailOpen = false, false
+      bankOpen, mailOpen, inboxSeen = false, false, false
     elseif inWorld then
       readLater()
     end
@@ -431,10 +470,11 @@ end
 function Stock.Take(char, leaving)
   if type(char) ~= "table" then return end
   if currentChar ~= nil and currentChar ~= char then
-    bankOpen, mailOpen, bankSnap, mailSnap = false, false, nil, nil
+    bankOpen, mailOpen, inboxSeen, bankSnap, mailSnap = false, false, false, nil, nil
   end
   currentChar = char
   local level = number(try(UnitLevel, "player")) or number(char.level)
+  local atCap = level and level >= maxPlayerLevel()
   local parts = partsNow()
   if leaving and inWorld then
     -- What the logout no longer gives comes from the last read in the world (a /reload's own read wins: it's newer).
@@ -443,27 +483,31 @@ function Stock.Take(char, leaving)
     if not ((parts.riding or 0) > 0) and inWorld.riding then parts.riding = inWorld.riding end
     -- Their cooldowns went with their bags: an empty read of both is the logout's, not nothing running.
     if not some(parts.bags) and inWorld.ready then parts.ready = inWorld.ready end
-    for _, k in ipairs({ "skills", "gear", "bags", "bars" }) do
+    for _, k in ipairs({ "skills", "gear", "bags", "bars", "questLog" }) do
       if not some(parts[k]) and inWorld[k] then parts[k] = inWorld[k] end
     end
   elseif not leaving then
     inWorld = parts
   end
-  local xp, xpMax, money = parts.xp, parts.xpMax, parts.money
+  local xp = not atCap and parts.xp or nil
+  local xpMax = not atCap and parts.xpMax or nil
+  local money = parts.money
   local now = time()
   -- The game can have no talents to give yet at login and none left at logout: keep what was last read.
   local had = type(char.stock) == "table" and char.stock.talents
-  local hadT = type(char.stock) == "table" and (char.stock.talents_t or char.stock.t) or nil
+  local hadValid = hasSpentTalents(had) or (type(had) == "table" and number(char.stock.talents_t) ~= nil)
+  local hadT = type(char.stock) == "table" and (number(char.stock.talents_t) or (hasSpentTalents(had) and number(char.stock.t) or nil)) or nil
   -- The save as it reached the disk, which is what Willo holds of this character (none for a new one).
   local held = char.stock
   local heldBank = type(held) == "table" and type(held.bank) == "table" and held.bank or nil
   local heldMail = type(held) == "table" and type(held.mail) == "table" and held.mail or nil
-  local read = talents()
+  local read, talentsReady = talents()
+  local keepTalents = hasSpentTalents(read) or (talentsReady and not leaving)
   char.stock = { t = now, level = level, xp = xp, xpMax = xpMax, money = money, riding = parts.riding,
     skills = parts.skills, rep = reputations(), gear = parts.gear,
-    talents = #read > 0 and read or type(had) == "table" and had or read,
-    talents_t = #read > 0 and now or type(had) == "table" and hadT or nil,
-    bags = parts.bags, ready = parts.ready, bars = parts.bars,
+    talents = keepTalents and read or (hadValid and had or nil),
+    talents_t = keepTalents and now or (hadValid and hadT or nil),
+    bags = parts.bags, ready = parts.ready, bars = parts.bars, questLog = parts.questLog,
     bank = bankSnap and bankSnap.items or heldBank,
     bank_t = bankSnap and bankSnap.t or (heldBank and number(held.bank_t)) or nil,
     mail = mailSnap and mailSnap.items or heldMail,

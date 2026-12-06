@@ -1,0 +1,67 @@
+{
+ "key": "quest:93044",
+ "type": "quest",
+ "name": "A Cleansing Cry",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93044
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Uthek the Wise needs Tears of Theradras to fight the Magram's necromancy in Gelkis Village. He sends you into the cave at the heart of the village to ask Mulara for the crystals. With them, Uthek plans a ritual to forge a weapon that can disrupt Magram spells before Nerlokh is left unguarded too long.",
+ "sections": [
+  {
+   "title": "Crystals for the Ritual",
+   "body": "In Gelkis Village, Uthek the Wise is preparing a ritual against the Magram. Their necromancy threatens the Valley of Bones, where Nerlokh cannot stay unguarded for long. You must keep your standing with the Gelkis and seek out Mulara inside the village cave. Her Tears of Theradras are running low, yet they remain the best hope for a weapon to break the Magram's spells.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Uthek want Tears of Theradras?",
+   "aliases": [
+    "why tears of theradras",
+    "what are the crystals for"
+   ],
+   "answer": "Uthek the Wise plans to use the Tears of Theradras in a ritual. He hopes to create a weapon that can disrupt the Magram's necromancy."
+  },
+  {
+   "q": "Where is Mulara?",
+   "aliases": [
+    "mulara location",
+    "where to find mulara"
+   ],
+   "answer": "Mulara is inside the cave at the heart of Gelkis Village. Uthek the Wise sends you there to ask for the crystals on his behalf."
+  },
+  {
+   "q": "Who is Nerlokh?",
+   "aliases": [
+    "where is nerlokh",
+    "nerlokh valley of bones"
+   ],
+   "answer": "Nerlokh is in the Valley of Bones. Uthek the Wise warns that Nerlokh should not be left unguarded for long while you gather the crystals."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a cleansing cry",
+  "gelkis village",
+  "magram",
+  "mulara",
+  "nerlokh",
+  "tears of theradras",
+  "uthek the wise",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:gelkis-village",
+  "subzone:valley-of-bones"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Cleansing Cry"
+ ]
+}

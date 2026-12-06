@@ -1,0 +1,67 @@
+{
+ "key": "quest:93567",
+ "type": "quest",
+ "name": "Ends Meet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93567
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Veteran of the Third War lingers at Mourning's Rest, haunted by the defeat he suffered there. He asks you to walk with him to the broken cannon and hear his story. Listening may help ease the heavy burden on his spirit.",
+ "sections": [
+  {
+   "title": "Memories of the Cliff",
+   "body": "Near the southeastern mountain cliff, the ruins of a tower still weigh on the Veteran of the Third War. The cries of those who fell there remain sharp in his memory, and he cannot find peace. He wants you to meet him at the broken cannon in Mourning's Rest so he can finally speak of his defeat. There is still much to settle before his spirit can rest.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help at Mourning's Rest?",
+   "aliases": [
+    "who is the veteran",
+    "veteran of the third war",
+    "who is this spirit"
+   ],
+   "answer": "A Veteran of the Third War lingers at Mourning's Rest. He is a spirit still troubled by the defeat he suffered there."
+  },
+  {
+   "q": "Where does the Veteran want to speak?",
+   "aliases": [
+    "where do i go",
+    "broken cannon location",
+    "where to listen"
+   ],
+   "answer": "He asks you to hear his story at the broken cannon in Mourning's Rest, near the southeastern mountain cliff and the ruins of a tower."
+  },
+  {
+   "q": "Why does the Veteran want to tell his story?",
+   "aliases": [
+    "why does he want to talk",
+    "what is wrong with him",
+    "why is he haunted"
+   ],
+   "answer": "The memories of his defeat and the cries of those lost at the tower still weigh on him. Sharing his burden helps him begin to put the past to rest."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "broken cannon",
+  "ends meet",
+  "mourning's rest",
+  "third war",
+  "tower",
+  "veteran of the third war"
+ ],
+ "related": [
+  "topic:third-war"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ends Meet"
+ ]
+}

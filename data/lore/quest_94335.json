@@ -1,0 +1,66 @@
+{
+ "key": "quest:94335",
+ "type": "quest",
+ "name": "Craftsman's Writ: Green Lens",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94335
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks you to procure one Green Lens for a waiting customer. The writ names the delivery point and promises payment once the goods arrive. Anyone holding the paper can carry out the order, so you must keep it with you until the trade is done.",
+ "sections": [
+  {
+   "title": "An Order in Faded Ink",
+   "body": "A customer has sent a transferable writ calling for a single Green Lens. The paper lists where to bring the item and what the buyer will pay for it. You need to gather the lens and travel to the marked spot on your map. Keep the writ in your pack, since you cannot finish the exchange without it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "green lens writ",
+    "what do i need for this writ",
+    "craftsman writ green lens"
+   ],
+   "answer": "The note asks for one Green Lens. You must bring it to the delivery spot marked on your map."
+  },
+  {
+   "q": "Can someone else complete this order?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the note states that the writ is transferable. Whoever holds it can deliver the Green Lens and collect the payment."
+  },
+  {
+   "q": "Do I need to keep the note with me?",
+   "aliases": [
+    "keep the writ",
+    "can i destroy the note",
+    "need writ to complete"
+   ],
+   "answer": "You must have the writ in your possession when you arrive at the delivery point. Without the paper, you cannot complete the exchange."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "green lens",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Green Lens"
+ ]
+}

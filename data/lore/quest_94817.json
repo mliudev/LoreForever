@@ -1,0 +1,63 @@
+{
+ "key": "quest:94817",
+ "type": "quest",
+ "name": "Confounding Flash",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94817
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A teacher of the Light has been waiting for you to arrive. Your long service to the Light excuses the delay, and a new lesson is ready to begin.",
+ "sections": [
+  {
+   "title": "A Lesson in the Light",
+   "body": "You have been called to attend a lesson in the Light. Though you arrive late, your devotion to the Light has earned you patience, and your teacher asks for your full attention now.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I excused for arriving late?",
+   "aliases": [
+    "why excused late",
+    "late for lesson"
+   ],
+   "answer": "Your dedicated service to the Light excuses your late arrival."
+  },
+  {
+   "q": "What am I here to do?",
+   "aliases": [
+    "what is this quest",
+    "what is the lesson"
+   ],
+   "answer": "You are here to pay close attention to a lesson in the Light."
+  },
+  {
+   "q": "Who is this lesson for?",
+   "aliases": [
+    "who is this for",
+    "who takes this quest"
+   ],
+   "answer": "It is for an adventurer who has given dedicated service to the Light."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "confounding flash",
+  "devotion",
+  "lesson",
+  "light",
+  "service"
+ ],
+ "related": [
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Confounding Flash"
+ ]
+}

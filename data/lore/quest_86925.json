@@ -1,0 +1,66 @@
+{
+ "key": "quest:86925",
+ "type": "quest",
+ "name": "Toil and Trouble",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86925
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elder Bramblesnap wants firewater brewed, and a cauldron nearby looks suited for the work. Without a recipe, though, you cannot begin. One of the satyrs in the Legashi Encampment should carry the instructions you need.",
+ "sections": [
+  {
+   "title": "Brewing at the Cauldron",
+   "body": "A cauldron stands ready to brew the firewater Elder Bramblesnap seeks. Yet you have no way to know the proper method on your own. The satyrs of the Legashi Encampment are likely to hold a recipe, so you set out to claim their Legashi Firewater Recipe.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the firewater brewed?",
+   "aliases": [
+    "who asks for firewater",
+    "elder bramblesnap"
+   ],
+   "answer": "Elder Bramblesnap is looking for the firewater that can be brewed in the cauldron."
+  },
+  {
+   "q": "Where can I find the recipe?",
+   "aliases": [
+    "where is the recipe",
+    "legashi firewater recipe"
+   ],
+   "answer": "You can find the Legashi Firewater Recipe on one of the satyrs in the Legashi Encampment."
+  },
+  {
+   "q": "What do I need to use the cauldron?",
+   "aliases": [
+    "how to brew firewater",
+    "cauldron instructions"
+   ],
+   "answer": "You need the satyrs' written instructions before you can make sense of how to brew the firewater in the cauldron."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cauldron",
+  "elder bramblesnap",
+  "firewater",
+  "legashi encampment",
+  "legashi firewater recipe",
+  "satyr",
+  "toil and trouble"
+ ],
+ "related": [
+  "subzone:cauldron",
+  "topic:satyr"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Toil and Trouble"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:96916",
+ "type": "quest",
+ "name": "Field of Honor: Week 5",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96916
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Arathi Basin, a fresh test of your consistency awaits. You are asked to prove yourself in battle against foes of the opposing faction.",
+ "sections": [
+  {
+   "title": "A Test in Arathi Basin",
+   "body": "The scenery has changed to Arathi Basin, yet the work remains the same. You are called upon to slay twenty-five enemies of the rival faction to show that your earlier success was no fluke. Until now, you have only faced the easier challenges, and harder trials lie ahead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where does this battle take place?",
+   "aliases": [
+    "where to go",
+    "field of honor week 5 location",
+    "where is this"
+   ],
+   "answer": "The fighting takes place in Arathi Basin."
+  },
+  {
+   "q": "How many enemies must I defeat?",
+   "aliases": [
+    "how many kills",
+    "what is the objective",
+    "how many foes"
+   ],
+   "answer": "You need to slay twenty-five foes of the opposing faction."
+  },
+  {
+   "q": "Why am I being sent to Arathi Basin?",
+   "aliases": [
+    "why arathi basin",
+    "what is the point of this",
+    "why do this"
+   ],
+   "answer": "You are being tested for consistency in battle before facing harder challenges in a new place."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi basin",
+  "consistency",
+  "enemy faction",
+  "field of honor",
+  "week 5"
+ ],
+ "related": [
+  "zone:arathibasin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Field of Honor: Week 5"
+ ]
+}

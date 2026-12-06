@@ -1,0 +1,77 @@
+{
+ "key": "quest:6602",
+ "type": "quest",
+ "name": "Blood of the Black Dragon Champion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6602
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rexxar sends you to Blackrock Spire to slay General Drakkisath. The commander has slain thousands, and his blood is needed. You must bring that blood back to Rexxar.",
+ "sections": [
+  {
+   "title": "The Hunt in Blackrock Spire",
+   "body": "Rexxar points you toward the halls of Blackrock Spire. General Drakkisath commands there, and he is responsible for the deaths of thousands. You are sent to bring the champion down and return with his blood.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Amulet's Purpose",
+   "body": "When you return with General Drakkisath's blood, Rexxar reveals the Drakefire Amulet. That amulet is the key to the lair of Onyxia. Rexxar urges you to gather your forces and conquer in the name of the Horde.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is General Drakkisath?",
+   "aliases": [
+    "drakkisath",
+    "who is drakkisath"
+   ],
+   "answer": "General Drakkisath is a champion inside Blackrock Spire. He is responsible for the deaths of thousands."
+  },
+  {
+   "q": "Where do I find General Drakkisath?",
+   "aliases": [
+    "where is drakkisath",
+    "drakkisath location"
+   ],
+   "answer": "General Drakkisath is in Blackrock Spire."
+  },
+  {
+   "q": "Who asks for Drakkisath's blood?",
+   "aliases": [
+    "who gives this quest",
+    "rexxar quest"
+   ],
+   "answer": "Rexxar sends you to slay General Drakkisath and bring back his blood."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a champion of the Horde, you are called to slay General Drakkisath and carry the fight forward in the Horde's name."
+  }
+ ],
+ "keywords": [
+  "blackrock spire",
+  "blood of the black dragon champion",
+  "drakefire amulet",
+  "general drakkisath",
+  "horde",
+  "onyxia",
+  "rexxar"
+ ],
+ "related": [
+  "npc:onyxia",
+  "topic:horde",
+  "quest:6502"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blood of the Black Dragon Champion"
+ ]
+}

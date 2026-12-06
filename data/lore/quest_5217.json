@@ -1,0 +1,66 @@
+{
+ "key": "quest:5217",
+ "type": "quest",
+ "name": "Return to Chillwind Camp",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5217
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priestess MacDonnell waits at Chillwind Camp in the Western Plaguelands for the Filled Felstone Field Bottle. You have the bottle and now need to bring it back to her.",
+ "sections": [
+  {
+   "title": "Back to Chillwind Camp",
+   "body": "The Filled Felstone Field Bottle is ready to go back to Chillwind Camp. High Priestess MacDonnell is waiting for it there in the Western Plaguelands. Bring the bottle to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who wants the Filled Felstone Field Bottle?",
+   "aliases": [
+    "who do I bring the bottle to",
+    "who is at Chillwind Camp"
+   ],
+   "answer": "High Priestess MacDonnell wants the Filled Felstone Field Bottle. She is at Chillwind Camp in the Western Plaguelands."
+  },
+  {
+   "q": "where is High Priestess MacDonnell?",
+   "aliases": [
+    "where is chillwind camp",
+    "macdonnell location"
+   ],
+   "answer": "High Priestess MacDonnell is at Chillwind Camp in the Western Plaguelands."
+  },
+  {
+   "q": "what do I do with the Filled Felstone Field Bottle?",
+   "aliases": [
+    "return to chillwind camp quest",
+    "where does the bottle go"
+   ],
+   "answer": "You bring the Filled Felstone Field Bottle to High Priestess MacDonnell at Chillwind Camp in the Western Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind camp",
+  "felstone field",
+  "filled felstone field bottle",
+  "high priestess macdonnell",
+  "return to chillwind camp",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands",
+  "subzone:felstone-field"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Chillwind Camp"
+ ]
+}

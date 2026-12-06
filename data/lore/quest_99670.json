@@ -1,0 +1,69 @@
+{
+ "key": "quest:99670",
+ "type": "quest",
+ "name": "Return to Jereman",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99670
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jereman is fortunate to be alive after fleeing the lodge in a hurry. Now that she has been freed from her predicament, she waits at the Cradle of Tranquility and wishes to speak with you.",
+ "sections": [
+  {
+   "title": "A Hasty Flight",
+   "body": "Word has reached you that Jereman escaped the lodge and made her way to the Cradle of Tranquility. She is eager to see the one who helped free her from her predicament. Go to her there and hear what she has to say.",
+   "spoiler": 0
+  },
+  {
+   "title": "Silence on the Summit",
+   "body": "At the Cradle of Tranquility, Jereman thanks you and admits she got in over her wings. Though the Wild Gods are immortal spirits of the wilds, what happened to Velician has shown her the danger close at hand. She now fears the worst for the other demigods at Hyjal's summit, who have grown too silent, and means to account for them.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Jereman now?",
+   "aliases": [
+    "where to find jereman",
+    "jereman location",
+    "cradle of tranquility jereman"
+   ],
+   "answer": "Jereman is at the Cradle of Tranquility, waiting to speak with you."
+  },
+  {
+   "q": "Why did Jereman leave the lodge?",
+   "aliases": [
+    "what happened to jereman",
+    "why did jereman flee"
+   ],
+   "answer": "She fled the lodge in a hurry after being freed from her predicament."
+  },
+  {
+   "q": "Who is Jereman?",
+   "aliases": [
+    "jereman lore",
+    "what is jereman"
+   ],
+   "answer": "Jereman is one of the Wild Gods, an immortal spirit of the wilds."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cradle of tranquility",
+  "demigods",
+  "hyjal",
+  "jereman",
+  "lodge",
+  "velician",
+  "wild gods"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Jereman"
+ ]
+}

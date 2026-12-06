@@ -30,10 +30,14 @@ end
 -- Emit a 5-byte live profession skill page (0xDE): { 0xDE, profId, w_hi, (w_lo<<4)|r_hi, r_lo }.
 -- Skills.Scan only calls this on strict profession rank increases / newly learned professions, so waking a hidden
 -- sky on every call ensures live skill reminders set mid-session fire immediately without /reload.
+local function maxProfId()
+  return (ns.Stock and ns.Stock.PROFESSIONS and #ns.Stock.PROFESSIONS) or 13
+end
+
 function Skills.Page(profId, rank, prevRank)
   if not (Strip.On() and Skills.FromWillo()) then return nil end
   profId, rank = tonumber(profId), tonumber(rank)
-  if not (profId and profId >= 1 and profId <= 12 and math.floor(profId) == profId) then return nil end
+  if not (profId and profId >= 1 and profId <= maxProfId() and math.floor(profId) == profId) then return nil end
   if not (rank and rank >= 1 and rank <= 4095) then return nil end
   local charKey = validCharKey()
   if not charKey then return nil end
@@ -82,7 +86,7 @@ function Skills.Scan(baseline)
     end
     prev = {}
   end
-  for profId = 1, 12 do
+  for profId = 1, maxProfId() do
     local rank = seen[profId]
     if rank then
       local old = prev[profId]

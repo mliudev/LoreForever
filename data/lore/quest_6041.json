@@ -1,0 +1,68 @@
+{
+ "key": "quest:6041",
+ "type": "quest",
+ "name": "When Smokey Sings, I Get Violent",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6041
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Smokey wants the Scourge structures in Plaguewood brought down. Northwest of Light's Hope, Ziggurats and Slaughterhouses have already been marked for demolition. You are sent to plant his unstable compound inside eight of them and clear out before they blow.",
+ "sections": [
+  {
+   "title": "Marks in the Plaguewood",
+   "body": "Northwest of Light's Hope, the Scourge holds buildings across Plaguewood. Smokey has already had the Ziggurats and Slaughterhouses marked with a Mark of Detonation inside each one. You carry Smokey's Special Compound to those marks and set the charge. The compound is unstable, so you need to get clear of each building once the bomb is planted.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "where is Plaguewood?",
+   "aliases": [
+    "plaguewood location",
+    "where to go"
+   ],
+   "answer": "Plaguewood lies northwest of Light's Hope."
+  },
+  {
+   "q": "which buildings need to be destroyed?",
+   "aliases": [
+    "what structures to blow up",
+    "ziggurats and slaughterhouses"
+   ],
+   "answer": "You need to destroy eight Scourge structures, specifically Ziggurats and Slaughterhouses that have a Mark of Detonation inside."
+  },
+  {
+   "q": "how does Smokey's Special Compound work?",
+   "aliases": [
+    "smokey's special compound",
+    "how to plant the bomb"
+   ],
+   "answer": "You use Smokey's Special Compound at the Mark of Detonation inside each marked building, then leave the building right away because the compound is unstable."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "light's hope",
+  "mark of detonation",
+  "plaguewood",
+  "scourge",
+  "slaughterhouses",
+  "smokey",
+  "smokey's special compound",
+  "ziggurats"
+ ],
+ "related": [
+  "subzone:plaguewood",
+  "topic:scourge",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: When Smokey Sings, I Get Violent"
+ ]
+}

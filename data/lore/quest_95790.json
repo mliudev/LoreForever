@@ -1,0 +1,69 @@
+{
+ "key": "quest:95790",
+ "type": "quest",
+ "name": "Digestible Research",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95790
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have found the shredded field journal of an Explorers' League adventurer at the Shaper's Terrace. Chew marks on the cover point to raptors, and the missing pages are scattered nearby. Gathering those fifteen pages could piece the lost record back together for Curator Thorius.",
+ "sections": [
+  {
+   "title": "A Torn Field Journal",
+   "body": "Raptors at the Shaper's Terrace have made a meal of an Explorers' League expeditioner's notes. All that remains is a chewed cover and fifteen partially digested pages. Curator Thorius at the museum thought that journal was lost for good when its owner never returned. If you gather the scattered pages, he can still salvage the knowledge inside, smell and all.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who lost the field journal?",
+   "aliases": [
+    "whose journal is this",
+    "who wrote the journal",
+    "explorers league adventurer"
+   ],
+   "answer": "An Explorers' League expeditioner carried the journal into the Shaper's Terrace and never came back. Curator Thorius at the museum believed the record was lost."
+  },
+  {
+   "q": "What happened to the journal?",
+   "aliases": [
+    "why is the journal torn",
+    "raptor chew marks",
+    "why are pages digested"
+   ],
+   "answer": "Chew marks on the cover suggest raptors tore the journal apart. Fifteen partially digested pages are all that remain to be gathered from the Shaper's Terrace."
+  },
+  {
+   "q": "Who wants the journal pages?",
+   "aliases": [
+    "where to bring the pages",
+    "who is curator thorius",
+    "quest giver"
+   ],
+   "answer": "Curator Thorius at the museum takes the reassembled journal. Even though it smells terrible, he values the knowledge inside and plans to let it air out in a corner."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "curator thorius",
+  "digestible research",
+  "explorers league",
+  "field journal",
+  "journal pages",
+  "raptors",
+  "shaper's terrace"
+ ],
+ "related": [
+  "subzone:shaper-s-terrace",
+  "topic:explorers-league"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Digestible Research"
+ ]
+}

@@ -50,7 +50,7 @@
     "thundris windweaver location",
     "auberdine delivery"
    ],
-   "answer": "Carry Nord'el across the sea to Elder Thundris Windweaver in Auberdine, on the coast of Darkshore. A boat sails directly from Menethil Harbor to Auberdine.",
+   "answer": "Carry Nord'el across the sea to Elder Thundris Windweaver in Auberdine, on the coast of Darkshore. From Menethil Harbor's northern pier, a ship sails by way of Southshore to Auberdine.",
    "q": "Where does Nord'el need to be delivered?"
   },
   {
@@ -77,7 +77,7 @@
     "menethil boat to auberdine",
     "boat to darkshore"
    ],
-   "answer": "Take the boat from Menethil Harbor in the Wetlands across the Great Sea to Auberdine in Darkshore.",
+   "answer": "Board the ship at Menethil Harbor's northern pier in the Wetlands; it calls at Southshore in the Hillsbrad Foothills before crossing the Great Sea to Auberdine in Darkshore.",
    "q": "How do you travel from Menethil Harbor to Auberdine?"
   }
  ],

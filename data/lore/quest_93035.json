@@ -1,0 +1,75 @@
+{
+ "key": "quest:93035",
+ "type": "quest",
+ "name": "Ravaging Ravagers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93035
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nerlokh watches the southern entrance to the Valley of Bones, where two-legged skeletons shamble across Desolace. He believes the Magram Clan has turned from Mother Theradras to raise corpses that have rested for centuries. You are asked to put six Undead Ravagers back to rest while keeping faith with the Gelkis Clan.",
+ "sections": [
+  {
+   "title": "Two-Legged Dead",
+   "body": "At the southern edge of the Valley of Bones in Desolace, Nerlokh points out the strange dead walking on two legs. These skeletons are not fallen centaur, and they have lain in the earth since long before the clans claimed this land. Nerlokh blames the Magram Clan for turning their backs on Mother Theradras to defile ancient graves. Standing with the Gelkis Clan, you step into the valley to strike down six Undead Ravagers.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nerlokh?",
+   "aliases": [
+    "nerlokh location",
+    "who gives ravaging ravagers"
+   ],
+   "answer": "Nerlokh stands at the southern entrance to the Valley of Bones in Desolace. He is watching the undead in the valley and asks you to put them down."
+  },
+  {
+   "q": "What are the Undead Ravagers?",
+   "aliases": [
+    "undead ravagers",
+    "two legged skeletons desolace"
+   ],
+   "answer": "They are two-legged skeletons shambling through the Valley of Bones. Unlike fallen centaur, these corpses belong to people who died long before the clans came to Desolace."
+  },
+  {
+   "q": "Why does Nerlokh blame the Magram Clan?",
+   "aliases": [
+    "magram clan undead",
+    "why magram raising skeletons"
+   ],
+   "answer": "Nerlokh believes the Magram have turned their backs on Mother Theradras. He thinks they are defiling ancient corpses that have rested in the valley for centuries."
+  },
+  {
+   "q": "Which centaur clan do I need to stay friendly with?",
+   "aliases": [
+    "gelkis clan reputation",
+    "gelkis or magram"
+   ],
+   "answer": "You must keep your good standing with the Gelkis Clan while you slay the Undead Ravagers for Nerlokh."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "desolace",
+  "gelkis clan",
+  "magram clan",
+  "mother theradras",
+  "nerlokh",
+  "ravaging ravagers",
+  "undead ravagers",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:valley-of-bones",
+  "zone:desolace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ravaging Ravagers"
+ ]
+}

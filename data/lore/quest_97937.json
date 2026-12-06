@@ -1,0 +1,90 @@
+{
+ "key": "quest:97937",
+ "type": "quest",
+ "name": "Camping 101: Tailoring",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97937
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Vhan in Thunder Bluff can teach skilled tailors how to craft a Faction Banner for a camp. Inspiration and morale matter on any battlefield, and a banner helps keep you energized. Once you have proven your skill with needle and thread, you can seek Vhan out to learn the craft.",
+ "sections": [
+  {
+   "title": "A Banner for Camp",
+   "body": "Tailoring serves an adventurer well beyond mending cloth and stitching robes. In Thunder Bluff, Vhan knows how to craft a Rallying Banner that lifts morale and keeps you energized in the field. You will need to show real proficiency in your craft before Vhan shares the technique.",
+   "spoiler": 0
+  },
+  {
+   "title": "Setting Up in the Wild",
+   "body": "Townsfolk rarely welcome camps pitched in the middle of town, so you will need to head into the wilderness to test your banner. No camp is complete without a campfire either. Most cooks can teach you to build a fire, so a visit to a culinary trainer may be worth your while.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches the tailoring camp banner?",
+   "aliases": [
+    "where to learn faction banner",
+    "vhan thunder bluff",
+    "tailoring camp item"
+   ],
+   "answer": "Vhan in Thunder Bluff can teach you how to craft a Faction Banner for your camp once you have shown enough skill in tailoring."
+  },
+  {
+   "q": "Why would I want a banner for my camp?",
+   "aliases": [
+    "what does rallying banner do",
+    "why craft faction banner"
+   ],
+   "answer": "A banner brings inspiration and morale, which helps keep you energized on the battlefield."
+  },
+  {
+   "q": "Where can I set up my camp?",
+   "aliases": [
+    "can i camp in town",
+    "where to test rallying banner"
+   ],
+   "answer": "You will need to head into the wilderness, since most folk do not care for camps being set up in the center of town."
+  },
+  {
+   "q": "What else do I need for a camp?",
+   "aliases": [
+    "do i need a campfire",
+    "how to make a campfire"
+   ],
+   "answer": "Every camp needs a campfire before you can start it up. Most cooks can teach you how to make one."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Tailoring",
+   "text": "As a tailor, your craft goes beyond cloth armor, letting you stitch a Rallying Banner to keep your morale high in the field."
+  },
+  {
+   "target": "profession:Cooking",
+   "text": "You will need a campfire to complete any camp, and most cooks can teach you the basics of building one."
+  }
+ ],
+ "keywords": [
+  "campfire",
+  "camping",
+  "cooking",
+  "faction banner",
+  "morale",
+  "rallying banner",
+  "tailoring",
+  "thunder bluff",
+  "vhan"
+ ],
+ "related": [
+  "zone:thunderbluff"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Camping 101: Tailoring"
+ ]
+}

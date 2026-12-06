@@ -1,0 +1,75 @@
+{
+ "key": "quest:6067",
+ "type": "quest",
+ "name": "The Hunter's Path",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6067
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A fellow hunter sees that you have the skill to train a beast as your companion. You are sent to Bloodhoof Village to meet Yaw Sharpmane. He can help you earn a pet of your own.",
+ "sections": [
+  {
+   "title": "Meeting Yaw Sharpmane",
+   "body": "Yaw Sharpmane awaits in Bloodhoof Village for hunters ready to take the next step. Those who have proven their skill are sent to him to learn how to bond with a beast. Speak with him there to begin earning your own animal companion.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Yaw Sharpmane?",
+   "aliases": [
+    "yaw sharpmane",
+    "who is yaw",
+    "where is yaw sharpmane"
+   ],
+   "answer": "Yaw Sharpmane is in Bloodhoof Village. He guides skilled hunters who are ready to earn a beast companion of their own."
+  },
+  {
+   "q": "Where do I need to go for this quest?",
+   "aliases": [
+    "where to go",
+    "bloodhoof village",
+    "where is yaw"
+   ],
+   "answer": "You need to travel to Bloodhoof Village and speak with Yaw Sharpmane."
+  },
+  {
+   "q": "Why am I being sent to Bloodhoof Village?",
+   "aliases": [
+    "why go to bloodhoof village",
+    "what is this quest for",
+    "pet quest"
+   ],
+   "answer": "You have shown enough skill to handle and train a beast. Yaw Sharpmane can set you on the path to earning a pet of your own."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Hunter",
+   "text": "As a hunter, you are ready to train a beast as your companion. Yaw Sharpmane in Bloodhoof Village can put you on the path to earning a pet of your own."
+  }
+ ],
+ "keywords": [
+  "beast",
+  "bloodhoof village",
+  "companion",
+  "hunter",
+  "pet",
+  "the hunter's path",
+  "yaw sharpmane"
+ ],
+ "related": [
+  "npc:yaw-sharpmane",
+  "subzone:bloodhoof-village",
+  "topic:hunter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Hunter's Path"
+ ]
+}

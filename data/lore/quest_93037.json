@@ -1,0 +1,81 @@
+{
+ "key": "quest:93037",
+ "type": "quest",
+ "name": "Outing Outcasts",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93037
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "nerlokh",
+    "who is asking",
+    "who is at valley of bones"
+   ],
+   "answer": "Nerlokh is a member of the Gelkis Clan watching the entrance of the Valley of Bones. He is waiting there for help to confirm something troubling he saw between the arches.",
+   "q": "Who is Nerlokh?"
+  },
+  {
+   "aliases": [
+    "what does nerlokh want",
+    "necromantic garb",
+    "why kill necromancers"
+   ],
+   "answer": "He wants you to slay the weaker necromancers in the valley and bring him their ritual garb. He needs to inspect the cloth himself before he will speak his suspicion aloud.",
+   "q": "What does Nerlokh want from the Valley of Bones?"
+  },
+  {
+   "aliases": [
+    "nerlokh suspicion",
+    "what did nerlokh see",
+    "why so secretive"
+   ],
+   "answer": "Nerlokh cannot bear to say his suspicion aloud until it is proven true. For the sake of the Gelkis Clan, he hopes his eyes were only playing tricks on him.",
+   "q": "Why won't Nerlokh say what he saw?"
+  },
+  {
+   "aliases": [
+    "gelkis reputation",
+    "gelkis standing"
+   ],
+   "answer": "You must maintain your reputation with the Gelkis Clan while gathering the necromantic garb in the Valley of Bones.",
+   "q": "What happens to your standing with the Gelkis Clan?"
+  }
+ ],
+ "keywords": [
+  "gelkis clan",
+  "magram",
+  "necromancers",
+  "necromantic garb",
+  "nerlokh",
+  "outing outcasts",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:valley-of-bones"
+ ],
+ "sections": [
+  {
+   "body": "While waiting at the entrance of the Valley of Bones, Nerlokh peered past the arches and saw something that shook him. He hopes his eyes were playing tricks on him, for the sake of the Gelkis Clan. You are to keep your standing with the Gelkis while you get your bearings in the valley, take the ritual cloth from the lesser necromancers, and bring it back so he can be sure of what he saw.",
+   "spoiler": 0,
+   "title": "A troubled watch"
+  },
+  {
+   "body": "Nerlokh examines only a few pieces of the necromantic garb before his expression grows cold. The lesser necromancers in the valley are Gelkis. He realizes now why the clan has been losing more members than their skirmishes explain, as some among them are defecting to impress the Magram. For the Gelkis Clan, the war is slipping away.",
+   "spoiler": 1,
+   "title": "What the cloth shows"
+  }
+ ],
+ "summary": "Nerlokh stands at the entrance of the Valley of Bones, troubled by something he glimpsed between the arches. He refuses to speak his suspicion aloud until you bring him proof from the valley. He asks you to slay the weaker necromancers there and return with their ritual garb.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Outing Outcasts"
+ ]
+}
