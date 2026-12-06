@@ -1,0 +1,78 @@
+{
+ "key": "quest:94778",
+ "type": "quest",
+ "name": "Divine Grace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94778
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priestess Laurena has called for you in Stormwind. She believes you are ready to prove yourself worthy of the next step in your training. Your path leads to the Cathedral of Light at the heart of the city.",
+ "sections": [
+  {
+   "title": "Calling to the Cathedral",
+   "body": "A summons awaits you in Stormwind, where High Priestess Laurena watches over the faithful. She stands within the Cathedral of Light, ready to judge whether you can bear a deeper calling. Speak with her there to begin the lessons all servants of the Light must learn.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is High Priestess Laurena?",
+   "aliases": [
+    "laurena",
+    "who is laurena",
+    "high priestess stormwind"
+   ],
+   "answer": "High Priestess Laurena is a leader of the faithful in Stormwind. She oversees training in the ways of the Light from the Cathedral of Light."
+  },
+  {
+   "q": "Where do I find High Priestess Laurena?",
+   "aliases": [
+    "where is laurena",
+    "cathedral of light location",
+    "find laurena"
+   ],
+   "answer": "You can find High Priestess Laurena inside the Cathedral of Light, which stands in the center of Stormwind."
+  },
+  {
+   "q": "Why am I being sent to Stormwind?",
+   "aliases": [
+    "why go to stormwind",
+    "divine grace quest",
+    "what is this training"
+   ],
+   "answer": "High Priestess Laurena says it is time for you to prove you are worthy of the next stage of your training in the Light. She has lessons to share with you."
+  },
+  {
+   "q": "What happens when I speak to Laurena?",
+   "aliases": [
+    "laurena dialogue",
+    "what does laurena want"
+   ],
+   "answer": "High Priestess Laurena welcomes you and prepares to begin teaching you the lessons all servants of the Light must learn."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cathedral of light",
+  "divine grace",
+  "high priestess laurena",
+  "laurena",
+  "light",
+  "stormwind",
+  "training"
+ ],
+ "related": [
+  "npc:high-priestess-laurena",
+  "subzone:cathedral-of-light",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Divine Grace"
+ ]
+}

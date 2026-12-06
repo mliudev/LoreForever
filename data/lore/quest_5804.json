@@ -1,0 +1,68 @@
+{
+ "key": "quest:5804",
+ "type": "quest",
+ "name": "Araj's Scarab",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5804
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Apothecary Dithers wants Araj's Scarab. He waits at the Bulwark in the Western Plaguelands for you to destroy Araj the Summoner and bring it to him.",
+ "sections": [
+  {
+   "title": "At the Bulwark",
+   "body": "At the Bulwark in the Western Plaguelands, Apothecary Dithers has need of Araj's Scarab. Araj the Summoner holds it, and Dithers asks you to destroy him and return with the scarab.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Araj's Scarab?",
+   "aliases": [
+    "who gives this quest",
+    "who is apothecary dithers",
+    "where do i turn this in"
+   ],
+   "answer": "Apothecary Dithers wants Araj's Scarab. He waits for it at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "Where is Apothecary Dithers?",
+   "aliases": [
+    "dithers location",
+    "where is the bulwark",
+    "find apothecary dithers"
+   ],
+   "answer": "Apothecary Dithers is at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "How do you get Araj's Scarab?",
+   "aliases": [
+    "where to find araj's scarab",
+    "araj the summoner",
+    "how to get the scarab"
+   ],
+   "answer": "You must destroy Araj the Summoner to take Araj's Scarab and bring it to Apothecary Dithers."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "apothecary dithers",
+  "araj the summoner",
+  "araj's scarab",
+  "bulwark",
+  "western plaguelands"
+ ],
+ "related": [
+  "zone:westernplaguelands",
+  "subzone:bulwark",
+  "quest:5803"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Araj's Scarab"
+ ]
+}

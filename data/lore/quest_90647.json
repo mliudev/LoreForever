@@ -1,0 +1,67 @@
+{
+ "key": "quest:90647",
+ "type": "quest",
+ "name": "The Staff of the Mountain",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   90647
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ve'han has stolen the magic of the Wild Gods, and your ally has infused a recovered staff to counter it. The Staff of the Mountain still needs to be tested before it can be turned against that stolen power. You are asked to carry it to the druid Tiala Whitemane at the Summit of Eternity.",
+ "sections": [
+  {
+   "title": "Testing the Infused Staff",
+   "body": "With the ingredients you gathered, the staff you recovered now holds a new magic meant to undo what Ve'han took from the Wild Gods. Before it can be used, someone skilled must test its strength. At the Summit of Eternity, the druid Tiala Whitemane may be able to help you prove what the Staff of the Mountain can do.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why was the Staff of the Mountain infused with new magic?",
+   "aliases": [
+    "why infuse staff",
+    "staff of the mountain purpose",
+    "what is this staff for"
+   ],
+   "answer": "It was infused with new magic so you can use it to counteract the magic of the Wild Gods that Ve'han stole."
+  },
+  {
+   "q": "Who is Tiala Whitemane?",
+   "aliases": [
+    "who is tiala",
+    "tiala whitemane",
+    "where is tiala whitemane"
+   ],
+   "answer": "Tiala Whitemane is a druid at the Summit of Eternity who may be able to help test the Staff of the Mountain."
+  },
+  {
+   "q": "Why do you need to bring the staff to the Summit of Eternity?",
+   "aliases": [
+    "why summit of eternity",
+    "why test the staff",
+    "what happens at summit of eternity"
+   ],
+   "answer": "The infused staff still needs to be tested, and Tiala Whitemane at the Summit of Eternity may be able to help."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "druid",
+  "staff of the mountain",
+  "summit of eternity",
+  "tiala whitemane",
+  "ve'han",
+  "wild gods"
+ ],
+ "related": [
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Staff of the Mountain"
+ ]
+}

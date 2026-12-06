@@ -353,23 +353,32 @@ end
 -- The copy box -------------------------------------------------------------------------------------------------------
 
 local function createBox()
-  local f = ns.Theme.Window("LoreForeverJourneyRecordBox", UIParent)
-  f:SetSize(540, 420)
+  local T, Lang = ns.Theme, ns.Lang
+  local function keys(s) return Lang and Lang.Keys and Lang.Keys(s) or s end
+  local f = T.Window("LoreForeverJourneyRecordBox", UIParent, L["Your journey record"])
+  f:SetSize(540, 440)
   f:SetFrameStrata("DIALOG")
-  ns.Theme.Movable(f, "journeyRecord")
+  f:ClearAllPoints()
+  f:SetPoint("CENTER", UIParent, "CENTER", 0, 0)
+  T.Movable(f, "journeyRecord")
   table.insert(UISpecialFrames, "LoreForeverJourneyRecordBox")
   if type(f.TitleText) == "table" and f.TitleText.SetText then f.TitleText:SetText(L["Your journey record"]) end
-  local hint = f:CreateFontString(nil, "OVERLAY", ns.Theme.font.body)
-  hint:SetPoint("TOPLEFT", 16, -32)
-  hint:SetPoint("RIGHT", f, "RIGHT", -16, 0)
-  hint:SetJustifyH("LEFT")
-  hint:SetText(L["Press Ctrl+C to copy it, then paste it at loreforeverwow.com/account to see your page."])
+  local step1 = f:CreateFontString(nil, "OVERLAY", T.font.body)
+  step1:SetPoint("TOPLEFT", 16, -34)
+  step1:SetPoint("RIGHT", f, "RIGHT", -16, 0)
+  step1:SetJustifyH("LEFT")
+  step1:SetText(T.code.gold .. "1." .. "|r " .. keys(L["Press Ctrl+C to copy (already highlighted)"]))
+  local step2 = f:CreateFontString(nil, "OVERLAY", T.font.small)
+  step2:SetPoint("TOPLEFT", step1, "BOTTOMLEFT", 0, -4)
+  step2:SetPoint("RIGHT", f, "RIGHT", -16, 0)
+  step2:SetJustifyH("LEFT")
+  step2:SetText(T.code.gold .. "2." .. "|r " .. keys(L["Paste at loreforeverwow.com/account to open your Journey Recap"]))
   local sf = CreateFrame("ScrollFrame", nil, f, "UIPanelScrollFrameTemplate")
-  sf:SetPoint("TOPLEFT", 14, -56)
-  sf:SetPoint("BOTTOMRIGHT", -34, 42)
+  sf:SetPoint("TOPLEFT", 14, -74)
+  sf:SetPoint("BOTTOMRIGHT", -34, 44)
   local eb = CreateFrame("EditBox", nil, sf)
   eb:SetMultiLine(true)
-  ns.Theme.SetChatFont(eb)
+  T.SetChatFont(eb)
   eb:SetWidth(480)
   eb:SetAutoFocus(false)
   if eb.SetMaxLetters then eb:SetMaxLetters(0) end
@@ -384,25 +393,50 @@ local function createBox()
   end
   eb:SetScript("OnTextChanged", function(_, userInput) if userInput then fill() end end)
   eb:SetScript("OnEditFocusGained", function(self) self:HighlightText() end)
+  eb:SetScript("OnMouseUp", function(self) self:HighlightText() end)
   eb:SetScript("OnEscapePressed", function() f:Hide() end)
-  -- Ctrl+C copies the selection; then the box closes by itself and the chat says where it makes a page, with what's
-  -- on it (loreforeverwow.com/account, LOR-181).
+  -- Ctrl+C (Cmd+C on Mac) copies the selection; show in-dialog confirmation and chat guidance (loreforeverwow.com/account, LOR-181 / LOR-1780).
   eb:SetScript("OnKeyDown", function(_, key)
-    if key == "C" and IsControlKeyDown() then
-      C_Timer.After(0.2, function()
+    local ctrl = (_G.IsControlKeyDown and IsControlKeyDown()) or (_G.IsMetaKeyDown and IsMetaKeyDown())
+    if key == "C" and ctrl and not f.copied then
+      f.copied = true
+      C_Timer.After(0.15, function()
         if f:IsShown() then
-          f:Hide()
-          JR.Copied()
+          if f.urlMode then JR.CopiedURL() else JR.Copied() end
         end
       end)
     end
   end)
-  local done = ns.Theme.Button(f)
-  done:SetSize(90, 22)
-  done:SetPoint("BOTTOMRIGHT", -14, 12)
+  local done = T.Button(f)
   done:SetText(L["Done"])
+  done:SetSize(math.max(90, math.floor((T.TextWidth and T.TextWidth(done:GetFontString()) or 66) + 24)), 22)
+  done:SetPoint("BOTTOMRIGHT", -14, 12)
   done:SetScript("OnClick", function() f:Hide() end)
-  f.eb, f.fill, f.done = eb, fill, done
+  local status = f:CreateFontString(nil, "OVERLAY", T.font.small)
+  status:SetPoint("LEFT", f, "BOTTOMLEFT", 16, 23)
+  status:SetPoint("RIGHT", done, "LEFT", -10, 0)
+  status:SetJustifyH("LEFT")
+  status:SetText("")
+  f.step1, f.step2, f.status, f.eb, f.fill, f.done = step1, step2, status, eb, fill, done
+  return f
+end
+
+local function openBox(opts)
+  local f = LoreForeverJourneyRecordBox or createBox()
+  local T, Lang = ns.Theme, ns.Lang
+  local function keys(s) return Lang and Lang.Keys and Lang.Keys(s) or s end
+  f.copied = nil
+  f.urlMode = opts.urlMode and true or nil
+  f:SetSize(opts.w, opts.h)
+  if type(f.TitleText) == "table" and f.TitleText.SetText then f.TitleText:SetText(opts.title) end
+  if f.step1 and T then f.step1:SetText(T.code.gold .. "1." .. "|r " .. keys(L["Press Ctrl+C to copy (already highlighted)"])) end
+  if f.step2 and T then f.step2:SetText(T.code.gold .. "2." .. "|r " .. keys(opts.step2)) end
+  if f.status then f.status:SetText("") end
+  f.text = opts.text
+  f.fill()
+  f:Show()
+  f.fill()
+  f.eb:SetFocus()
   return f
 end
 
@@ -414,19 +448,46 @@ function JR.Copy()
     say(L["There's no journey record for this character yet."])
     return nil
   end
-  local f = LoreForeverJourneyRecordBox or createBox()
-  f.text = (JR.Text(char):gsub("|", "/"))   -- | starts a WoW escape code; the copy shows / instead
-  f.fill()
-  f:Show()
-  f.fill()
-  f.eb:SetFocus()
-  return f
+  return openBox({
+    w = 540, h = 440,
+    title = L["Your journey record"],
+    step2 = L["Paste at loreforeverwow.com/account to open your Journey Recap"],
+    text = (JR.Text(char):gsub("|", "/")),   -- | starts a WoW escape code; the copy shows / instead
+  })
+end
+
+-- Shows a 1-step copyable Web Recap URL modal (for Willo-synced players whose journey is already on the web).
+function JR.CopyURL(url, title)
+  return openBox({
+    w = 520, h = 175,
+    urlMode = true,
+    title = title or L["Your Journey Recap"],
+    step2 = L["Paste into your browser to open your Journey Recap"],
+    text = tostring(url or ""),
+  })
+end
+
+function JR.CopiedURL()
+  local f = _G.LoreForeverJourneyRecordBox
+  if f and f.status then
+    local T = ns.Theme
+    local green = T and T.code and T.code.green or ""
+    local stop = green ~= "" and "|r" or ""
+    f.status:SetText(green .. L["Copied! Paste into your browser to open your Journey Recap."] .. stop)
+  end
 end
 
 -- The record was copied: say where it becomes a page, and what the page will show ("166 quests done, 5 bosses and
 -- the road you took"). Remembered, so the web line then talks about updating the page.
 function JR.Copied()
   if LoreForeverDB and LoreForeverDB.settings then LoreForeverDB.settings.recordCopied = true end
+  local f = _G.LoreForeverJourneyRecordBox
+  if f and f.status then
+    local T = ns.Theme
+    local green = T and T.code and T.code.green or ""
+    local stop = green ~= "" and "|r" or ""
+    f.status:SetText(green .. L["Copied! Paste at loreforeverwow.com/account to open your Journey Recap."] .. stop)
+  end
   local s = ns.Journey and ns.Journey.Stats and ns.Journey.Stats() or {}
   local function n(count, one, many) return string.format(count == 1 and one or many, count) end
   local quests, bosses = tonumber(s.quests) or 0, tonumber(s.bosses) or 0

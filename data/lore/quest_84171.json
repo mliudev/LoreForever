@@ -1,0 +1,66 @@
+{
+ "key": "quest:84171",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84171
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar, a figure in Orgrimmar, is ready to trade with you for your help. You have proven reliable so far, and he offers to exchange your Wildheart Belt and Wildheart Gloves. Freeing him from his cursed fate promises even greater items ahead.",
+ "sections": [
+  {
+   "title": "A Trade in Orgrimmar",
+   "body": "In Orgrimmar, Mokvar holds to his side of the bargain. He trusts your help in his predicament, yet he prefers to pay you according to what you have shown. Bring him a Wildheart Belt and a set of Wildheart Gloves, and he will make the exchange. See his trouble through to the end, and he promises the rest of the pieces and items of great power.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Wildheart pieces?",
+   "aliases": [
+    "who is mokvar",
+    "where do i go for this quest"
+   ],
+   "answer": "Mokvar in Orgrimmar is asking for the pieces. He is looking for someone reliable to help him through his predicament."
+  },
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "what items does mokvar need",
+    "wildheart belt and gloves"
+   ],
+   "answer": "He asks you to bring him a Wildheart Belt and a set of Wildheart Gloves."
+  },
+  {
+   "q": "What does Mokvar offer in return?",
+   "aliases": [
+    "what do i get from mokvar",
+    "why help mokvar"
+   ],
+   "answer": "He will exchange your belt and gloves now. If you see things through and free him from his cursed fate, he promises to make the rest of the pieces and items of great power available to you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cursed fate",
+  "exchange",
+  "just compensation",
+  "mokvar",
+  "orgrimmar",
+  "wildheart",
+  "wildheart belt",
+  "wildheart gloves"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

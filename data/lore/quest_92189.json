@@ -1,0 +1,71 @@
+{
+ "key": "quest:92189",
+ "type": "quest",
+ "name": "Back to the Grind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92189
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Trigg Ironhand is short on supplies in Elderwild on Mount Hyjal. The village was built from scavenged scraps after the war, and the fighting has worn down both weapons and tools. He asks you to craft two Dense Sharpening Stones and two Dense Grinding Stones so the settlement can keep its gear in shape.",
+ "sections": [
+  {
+   "title": "Supplies for Elderwild",
+   "body": "In Elderwild on Mount Hyjal, Trigg Ironhand and the villagers are still rebuilding after the war. They raised the settlement from whatever they could find, and constant fighting has left their blades dull and their tools worn. Recognizing a fellow blacksmith, Trigg asks you to spare the materials and forge two Dense Sharpening Stones and two Dense Grinding Stones for them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Trigg Ironhand?",
+   "aliases": [
+    "who is trigg",
+    "trigg ironhand"
+   ],
+   "answer": "Trigg Ironhand is a blacksmith in Elderwild on Mount Hyjal. He is helping the village keep its weapons and tools in working order after the war."
+  },
+  {
+   "q": "Why does Elderwild need sharpening and grinding stones?",
+   "aliases": [
+    "why dense stones",
+    "why does he need stones",
+    "what happened to elderwild"
+   ],
+   "answer": "The villagers built Elderwild from scavenged materials after the war, and the fighting has taken a heavy toll on their weapons and tools. They need the stones to maintain their gear."
+  },
+  {
+   "q": "What does Trigg Ironhand want me to bring?",
+   "aliases": [
+    "what do i need to bring",
+    "back to the grind items",
+    "how many stones"
+   ],
+   "answer": "Trigg asks you to craft and bring him two Dense Sharpening Stones and two Dense Grinding Stones."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "Trigg Ironhand recognizes you as a fellow blacksmith, and he counts on your craft to forge the Dense Sharpening Stones and Dense Grinding Stones Elderwild needs."
+  }
+ ],
+ "keywords": [
+  "blacksmithing",
+  "dense grinding stone",
+  "dense sharpening stone",
+  "elderwild",
+  "mount hyjal",
+  "trigg ironhand"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Back to the Grind"
+ ]
+}

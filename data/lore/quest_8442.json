@@ -1,0 +1,65 @@
+{
+ "key": "quest:8442",
+ "type": "quest",
+ "name": "Conquering Arathi Basin",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8442
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Control of Arathi Basin keeps your side's supplies full. Holding the basin matters for the effort ahead, and you are called to help secure it.",
+ "sections": [
+  {
+   "title": "Holding the Basin",
+   "body": "Arathi Basin is contested ground where steady supplies depend on who holds the field. You are asked to help take control of the basin and keep it in friendly hands. If your side holds the ground, the stores stay full.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Arathi Basin matter?",
+   "aliases": [
+    "why arathi basin",
+    "arathi basin supplies",
+    "why fight in arathi basin"
+   ],
+   "answer": "Holding Arathi Basin keeps your side's supplies well stocked."
+  },
+  {
+   "q": "What is being asked here?",
+   "aliases": [
+    "what do i do",
+    "conquering arathi basin quest",
+    "what is this about"
+   ],
+   "answer": "You are called to help secure Arathi Basin and keep it under your side's control."
+  },
+  {
+   "q": "What happens when Arathi Basin is held?",
+   "aliases": [
+    "what if we win arathi basin",
+    "arathi basin control"
+   ],
+   "answer": "As long as your side holds Arathi Basin, your supplies remain stocked."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi basin",
+  "basin",
+  "conquering arathi basin",
+  "control",
+  "supplies"
+ ],
+ "related": [
+  "zone:arathibasin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conquering Arathi Basin"
+ ]
+}

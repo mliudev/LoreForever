@@ -162,14 +162,21 @@ Moments.Held = held
 local pending   -- { kind, id, tag, at, after }: the one waiting to go
 local frame
 
+local function currentZone()
+  local p = ns.Context and ns.Context.Place and ns.Context.Place()
+  return type(p) == "table" and p.zone or nil
+end
+
 -- Something happened: it waits to go (the biggest of those waiting).
-function Moments.Queue(kind, id)
+function Moments.Queue(kind, id, zone)
   if not (RANK[kind] and type(id) == "number" and wants(kind)) then return end
   local tag = whose()
   if not tag then return end
   local t = now()
   if pending and RANK[pending.kind] <= RANK[kind] then return end
-  pending = { kind = kind, id = math.floor(id) % 4294967296, tag = tag, at = t, after = pending and pending.after or t + GATHER }
+  if kind == "zone" and type(zone) ~= "string" then zone = currentZone() end
+  pending = { kind = kind, id = math.floor(id) % 4294967296, tag = tag, at = t,
+    after = pending and pending.after or t + GATHER, zone = kind == "zone" and zone or nil }
   if frame then frame:Show() end
 end
 
@@ -194,6 +201,10 @@ local function look()
   local last = big[#big]
   if field == "small" and (small[#small] or 0) > (last or 0) then last = small[#small] end
   if (last and wall - last < GAP) or p.why then return end
+  if p.kind == "zone" and p.zone and currentZone() ~= p.zone then
+    pending = nil
+    return
+  end
   pending = nil
   recent[#recent + 1] = wall
   -- Stopped part way (a fight came): not counted, and it goes again when it can.
@@ -234,9 +245,9 @@ local arrived    -- { z }: a first zone, waiting
 local function settled()
   local a = arrived
   arrived = nil
-  if not a or ns.Context.Place().zone ~= a.z or try(IsResting) or try(UnitOnTaxi, "player")
+  if not a or currentZone() ~= a.z or try(IsResting) or try(UnitOnTaxi, "player")
     or try(UnitIsDeadOrGhost, "player") then return end
-  Moments.Queue("zone", ns.Strip.CRC32(a.z) % 16777216)
+  Moments.Queue("zone", ns.Strip.CRC32(a.z) % 16777216, a.z)
 end
 local function firstZone(e)
   if not (e.fz and e.how and not e.inst and type(e.z) == "string") or try(IsResting) then return end

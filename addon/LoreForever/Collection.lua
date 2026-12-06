@@ -61,23 +61,28 @@ local listeners = {}
 -- fn(key, record) for every new page (the new-page moment, slice 4).
 function Collection.OnFound(fn) listeners[#listeners + 1] = fn end
 
-local store   -- this character's record, once logged in
+local store, storeChar   -- this character's record, once logged in
+local rev = 0
+function Collection.Revision() return rev end
 function Collection.Store()
-  if store then return store end
   if type(LoreForeverDB) ~= "table" or not (ns.Journey and ns.Journey.CharKey) then return nil end
+  local who = ns.Journey.CharKey()
+  if not usable(who) then return nil end
   local c = LoreForeverDB.collection
+  if store and storeChar == who and type(c) == "table" and type(c.chars) == "table" and c.chars[who] == store then
+    return store
+  end
   if type(c) ~= "table" or type(c.chars) ~= "table" then
     c = { v = V, chars = {} }
     LoreForeverDB.collection = c
   end
   c.v = V
-  local who = ns.Journey.CharKey()
-  if not usable(who) then return nil end
   local r = c.chars[who]
   if type(r) ~= "table" then r = {}; c.chars[who] = r end
   if type(r.found) ~= "table" then r.found = {} end
   if type(r.new) ~= "table" then r.new = {} end
-  store = r
+  store, storeChar = r, who
+  rev = rev + 1
   return r
 end
 
@@ -140,7 +145,10 @@ function Collection.Find(key, how, t, lv, place, quest)
     -- Already found. The fill-in may know an earlier time (a page found live in the seconds before it ran).
     local had = Collection.Found(key)
     t = tonumber(t)
-    if not live and had and t and t > 0 and (had.t == 0 or t < had.t) then r.found[key] = pack(t, how, lv, place) end
+    if not live and had and t and t > 0 and (had.t == 0 or t < had.t) then
+      r.found[key] = pack(t, how, lv, place)
+      rev = rev + 1
+    end
     return false
   end
   if live then
@@ -148,6 +156,7 @@ function Collection.Find(key, how, t, lv, place, quest)
     quest = questHere(how)
   end
   r.found[key] = pack(t, how, lv, place, quest)
+  rev = rev + 1
   -- A page the counts leave out until found (e.nf; a quest for only some classes or races, m.cl and m.ra) joins its
   -- chapter now, before the new-page slip reads the counts.
   local e = entries()[key]
@@ -166,7 +175,7 @@ end
 function Collection.IsNew(key)
   local r = Collection.Store()
   if not (r and key and r.new[key]) then return false end
-  if ns.Voice.Heard(key) then r.new[key] = nil; return false end
+  if ns.Voice.Heard(key) then r.new[key] = nil; rev = rev + 1; return false end
   return true
 end
 
@@ -175,6 +184,7 @@ function Collection.Read(key)
   local r = Collection.Store()
   if not (r and key and r.new[key]) then return false end
   r.new[key] = nil
+  rev = rev + 1
   return true
 end
 
@@ -359,7 +369,7 @@ function Collection.NoteQuality(key, q)
   local r = key and q and q >= 0 and q <= 7 and Collection.Store()
   if not r then return end
   if type(r.q) ~= "table" then r.q = {} end
-  if r.q[key] == nil then r.q[key] = q end
+  if r.q[key] == nil then r.q[key] = q; rev = rev + 1 end
 end
 
 function Collection.Quality(key)

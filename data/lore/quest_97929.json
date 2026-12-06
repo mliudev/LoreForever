@@ -1,0 +1,74 @@
+{
+ "key": "quest:97929",
+ "type": "quest",
+ "name": "Camping 101: Enchanting",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97929
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An Enchanted Lute can bring welcome music to any camp in the wilds. Mot Dawnstrider in Thunder Bluff knows how to craft one for skilled enchanters. That bit of magic helps travelers rest well before facing the road again.",
+ "sections": [
+  {
+   "title": "Music for the Campfire",
+   "body": "Enchanters are always welcome around a campfire far from town. A little entertainment during quiet hours helps you weather whatever waits on the trail ahead. If you have shown real skill in your craft, Mot Dawnstrider in Thunder Bluff can teach you to make an Enchanted Lute.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches the Enchanted Lute?",
+   "aliases": [
+    "who to talk to",
+    "enchanted lute trainer",
+    "mot dawnstrider"
+   ],
+   "answer": "Mot Dawnstrider in Thunder Bluff can teach you how to craft an Enchanted Lute."
+  },
+  {
+   "q": "Where do I go for this?",
+   "aliases": [
+    "where is mot dawnstrider",
+    "camping enchanting location"
+   ],
+   "answer": "You need to travel to Thunder Bluff and speak with Mot Dawnstrider."
+  },
+  {
+   "q": "What is the Enchanted Lute for?",
+   "aliases": [
+    "why make enchanted lute",
+    "what does enchanted lute do"
+   ],
+   "answer": "It brings entertainment to your camp during downtime and helps you prepare for challenges back on the trail."
+  },
+  {
+   "q": "Can any enchanter learn this right away?",
+   "aliases": [
+    "enchanting skill requirement",
+    "do i need skill"
+   ],
+   "answer": "You must first show proficiency in your enchanting skill before Mot Dawnstrider will teach you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "camp",
+  "camping",
+  "enchanted lute",
+  "enchanting",
+  "lute",
+  "mot dawnstrider",
+  "thunder bluff"
+ ],
+ "related": [
+  "zone:thunderbluff"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Camping 101: Enchanting"
+ ]
+}

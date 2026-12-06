@@ -1,0 +1,68 @@
+{
+ "key": "quest:7485",
+ "type": "quest",
+ "name": "Libram of Protection",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7485
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lorekeeper Lydros in Dire Maul offers an Arcanum of Protection for a Libram of Protection. He asks you to bring him the libram along with rare reagents.",
+ "sections": [
+  {
+   "title": "The Lorekeeper's Bargain",
+   "body": "To claim an Arcanum of Protection, you must gather what Lorekeeper Lydros asks for in Dire Maul. He requires a Libram of Protection, one Pristine Black Diamond, two Large Brilliant Shards, and one Frayed Abomination Stitching. Bring all of these to the Lorekeeper to receive the arcanum.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Libram of Protection?",
+   "aliases": [
+    "who wants libram of protection",
+    "who is lorekeeper lydros",
+    "where to bring libram"
+   ],
+   "answer": "Lorekeeper Lydros in Dire Maul asks for the Libram of Protection."
+  },
+  {
+   "q": "What does Lorekeeper Lydros ask for?",
+   "aliases": [
+    "what materials needed",
+    "libram of protection reagents",
+    "what to bring lydros"
+   ],
+   "answer": "He asks for a Libram of Protection, one Pristine Black Diamond, two Large Brilliant Shards, and one Frayed Abomination Stitching."
+  },
+  {
+   "q": "What do you get for the Libram of Protection?",
+   "aliases": [
+    "libram of protection outcome",
+    "what does lydros give",
+    "arcanum of protection"
+   ],
+   "answer": "Lorekeeper Lydros gives you an Arcanum of Protection in exchange for the libram and the other reagents."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanum of protection",
+  "dire maul",
+  "frayed abomination stitching",
+  "large brilliant shard",
+  "libram of protection",
+  "lorekeeper lydros",
+  "pristine black diamond"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Libram of Protection"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:96914",
+ "type": "quest",
+ "name": "Field of Honor: Week 3",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96914
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A call to arms sends you into the contested battleground of Warsong Gulch. The challenger sees promise in your past deeds and now asks for fiercer proof. You are to strike down twenty-five foes of the rival faction on the field.",
+ "sections": [
+  {
+   "title": "Proof in Warsong Gulch",
+   "body": "In Warsong Gulch, words of promise are not enough. Your challenger expects you to wade into the thick of the fighting and get your hands dirty. Only by felling twenty-five enemies of the opposing side will you show that you are ready for what comes next.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I need to fight for this challenge?",
+   "aliases": [
+    "where to go",
+    "warsong gulch quest",
+    "where do i kill enemies"
+   ],
+   "answer": "You must head into Warsong Gulch and fight there. Only foes slain on that battleground count toward the challenge."
+  },
+  {
+   "q": "How many enemies do I need to defeat?",
+   "aliases": [
+    "how many kills",
+    "how many foes",
+    "kill count"
+   ],
+   "answer": "You need to strike down twenty-five foes of the rival faction in Warsong Gulch."
+  },
+  {
+   "q": "Why is the challenger asking for this?",
+   "aliases": [
+    "why do this",
+    "what does the challenger want"
+   ],
+   "answer": "The challenger sees potential in you and wants proof that you can handle fiercer fighting."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battleground",
+  "enemy faction",
+  "field of honor",
+  "honor",
+  "twenty-five",
+  "warsong gulch"
+ ],
+ "related": [
+  "zone:warsonggulch"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Field of Honor: Week 3"
+ ]
+}

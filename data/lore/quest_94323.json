@@ -1,0 +1,65 @@
+{
+ "key": "quest:94323",
+ "type": "quest",
+ "name": "Craftsman's Writ: Major Rejuvenation Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94323
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Major Rejuvenation Potion to be delivered for payment. The note names the delivery spot and marks the order as transferable, so anyone holding the paper can fulfill it.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Written in faded ink, this Craftsman's Writ asks for a single Major Rejuvenation Potion. The paper sets out where to bring the potion and what the customer will pay for it. Because the writ is transferable, you can pass it along or carry it yourself to the marked spot. You will need the note in hand when you arrive to settle the deal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is needed",
+    "what item does it want",
+    "major rejuvenation potion writ"
+   ],
+   "answer": "The writ requests one Major Rejuvenation Potion, to be brought to the customer's chosen delivery spot."
+  },
+  {
+   "q": "Can someone else complete this writ?",
+   "aliases": [
+    "is it transferable",
+    "can i trade the writ",
+    "who can do this"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable, so another traveler can carry it and fulfill the order."
+  },
+  {
+   "q": "What do I need to bring when delivering the potion?",
+   "aliases": [
+    "how do i finish the writ",
+    "do i need the paper",
+    "delivery requirements"
+   ],
+   "answer": "You must have both the Major Rejuvenation Potion and the writ itself in your possession to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "major rejuvenation potion",
+  "potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Major Rejuvenation Potion"
+ ]
+}

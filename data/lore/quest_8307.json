@@ -1,0 +1,70 @@
+{
+ "key": "quest:8307",
+ "type": "quest",
+ "name": "Desert Recipe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8307
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "West of Cenarion Hold, a Twilight's Hammer camp holds word on cooking Sandworm Meat. You are headed there to search for how the meat is prepared.",
+ "sections": [
+  {
+   "title": "The Camp in the West",
+   "body": "The Twilight's Hammer keeps a camp to the west of Cenarion Hold. Somewhere among their grounds lies what you need to know about cooking Sandworm Meat. You are setting out to look through the camp and uncover the recipe.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I look for the recipe?",
+   "aliases": [
+    "desert recipe quest",
+    "where is sandworm meat recipe",
+    "where to look"
+   ],
+   "answer": "Search the Twilight's Hammer camp west of Cenarion Hold for information on cooking Sandworm Meat."
+  },
+  {
+   "q": "What kind of meat is this for?",
+   "aliases": [
+    "what meat",
+    "sandworm meat"
+   ],
+   "answer": "You are looking for how to cook Sandworm Meat."
+  },
+  {
+   "q": "Who holds the camp west of Cenarion Hold?",
+   "aliases": [
+    "who is at the camp",
+    "twilight's hammer camp"
+   ],
+   "answer": "The camp west of Cenarion Hold belongs to the Twilight's Hammer."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Cooking",
+   "text": "As a cook, you are seeking out how to prepare Sandworm Meat at the Twilight's Hammer camp."
+  }
+ ],
+ "keywords": [
+  "cenarion hold",
+  "cooking",
+  "desert recipe",
+  "sandworm meat",
+  "twilight's hammer"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "topic:twilight-s-hammer"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Desert Recipe"
+ ]
+}

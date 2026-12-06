@@ -1,0 +1,67 @@
+{
+ "key": "quest:96915",
+ "type": "quest",
+ "name": "Field of Honor: Week 4",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96915
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A new test of battle awaits you in Arathi Basin. Strength with a blade or spell is not enough on its own. You are asked to complete three battles there and prove you can read the field and shift your tactics.",
+ "sections": [
+  {
+   "title": "Testing Tactics in Arathi Basin",
+   "body": "Raw power alone does not make a true fighter. You are challenged to fight through three battles in Arathi Basin and show you can adapt as the fight turns. Holding your ground and changing your approach on the move will matter just as much as your weapons or spells. Those who prove themselves well-rounded will be ready for harder trials ahead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I need to do for this challenge?",
+   "aliases": [
+    "what is the objective",
+    "how many battles",
+    "arathi basin week 4"
+   ],
+   "answer": "You need to complete three battles in Arathi Basin."
+  },
+  {
+   "q": "Why does Arathi Basin test more than strength?",
+   "aliases": [
+    "why tactics matter",
+    "what is being tested",
+    "field of honor week 4"
+   ],
+   "answer": "A fighter is measured not only by how hard they strike or cast, but by how well they read the battlefield and change tactics."
+  },
+  {
+   "q": "What happens if I prove myself in Arathi Basin?",
+   "aliases": [
+    "what comes next",
+    "stiffer challenge",
+    "after completing battles"
+   ],
+   "answer": "Showing that you are a well-rounded fighter prepares you for a stiffer challenge going forward."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi basin",
+  "battlefield",
+  "blacksmith",
+  "field of honor",
+  "tactics",
+  "week 4"
+ ],
+ "related": [
+  "zone:arathibasin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Field of Honor: Week 4"
+ ]
+}

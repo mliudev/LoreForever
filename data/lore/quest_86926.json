@@ -1,0 +1,68 @@
+{
+ "key": "quest:86926",
+ "type": "quest",
+ "name": "Felfire Burn, Cauldron Bubble",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86926
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A recipe at the Legashi Encampment calls for Satyrweed and a Fel Mote to be brought to the Legashi Cauldron. The cauldron bubbles fiercely, waiting for the ingredients that will brew firewater.",
+ "sections": [
+  {
+   "title": "The Cauldron's Recipe",
+   "body": "At the Legashi Encampment, a bubbling cauldron awaits a strange brew. The recipe asks for five Satyrweed and a single Fel Mote, a mix of hellish sprout and demon power meant to usher in their final hour. Once you gather those ingredients and bring them to the Legashi Cauldron, all that remains is to brew the firewater.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the recipe ask for?",
+   "aliases": [
+    "felfire burn cauldron bubble ingredients",
+    "what do I need for the cauldron",
+    "satyrweed fel mote"
+   ],
+   "answer": "The recipe calls for five Satyrweed and a Fel Mote. You bring them to the Legashi Cauldron in the Legashi Encampment."
+  },
+  {
+   "q": "Where is the Legashi Cauldron?",
+   "aliases": [
+    "cauldron location",
+    "where to bring satyrweed",
+    "legashi encampment cauldron"
+   ],
+   "answer": "The Legashi Cauldron sits in the Legashi Encampment, bubbling fiercely as it awaits the ingredients."
+  },
+  {
+   "q": "What is being brewed in the cauldron?",
+   "aliases": [
+    "what does the cauldron make",
+    "legashi cauldron brew",
+    "firewater recipe"
+   ],
+   "answer": "The ingredients are used to brew firewater once you bring them to the Legashi Cauldron."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fel mote",
+  "felfire burn cauldron bubble",
+  "firewater",
+  "legashi cauldron",
+  "legashi encampment",
+  "satyrweed"
+ ],
+ "related": [
+  "quest:94858",
+  "subzone:cauldron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Felfire Burn, Cauldron Bubble"
+ ]
+}

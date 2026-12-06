@@ -1,0 +1,70 @@
+{
+ "key": "quest:9015",
+ "type": "quest",
+ "name": "The Challenge",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   9015
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion Harmon in the Eastern Plaguelands wants the first piece of Lord Valthalak's amulet. To claim it, you head to the Ring of the Law inside Blackrock Depths. There you plant the Banner of Provocation during High Justice Grimstone's sentencing and defeat Theldren and his gladiators.",
+ "sections": [
+  {
+   "title": "A Trial in the Depths",
+   "body": "Deep in Blackrock Depths lies the Ring of the Law, where High Justice Grimstone passes judgment. As he sentences you, you place the Banner of Provocation at the center of the arena. Theldren and his gladiators stand between you and the first piece of Lord Valthalak's amulet. Once they fall, Anthion Harmon awaits your return in the Eastern Plaguelands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for Lord Valthalak's amulet?",
+   "aliases": [
+    "who gives this quest",
+    "who is anthion harmon",
+    "where is anthion harmon"
+   ],
+   "answer": "Anthion Harmon is in the Eastern Plaguelands, and he is looking for the first piece of Lord Valthalak's amulet."
+  },
+  {
+   "q": "Where do I use the Banner of Provocation?",
+   "aliases": [
+    "banner of provocation",
+    "ring of the law",
+    "where to place banner"
+   ],
+   "answer": "You place the Banner of Provocation in the center of the Ring of the Law in Blackrock Depths, right as High Justice Grimstone sentences you."
+  },
+  {
+   "q": "Who do I have to fight in the Ring of the Law?",
+   "aliases": [
+    "who is theldren",
+    "gladiators",
+    "who do i slay"
+   ],
+   "answer": "You face Theldren and his gladiators after placing the Banner of Provocation."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anthion harmon",
+  "banner of provocation",
+  "blackrock depths",
+  "eastern plaguelands",
+  "high justice grimstone",
+  "lord valthalak",
+  "ring of the law",
+  "the challenge",
+  "theldren"
+ ],
+ "related": [
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Challenge"
+ ]
+}

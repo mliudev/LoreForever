@@ -1,0 +1,65 @@
+{
+ "key": "quest:6163",
+ "type": "quest",
+ "name": "Ramstein",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6163
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos wants Ramstein the Gorger dead in Stratholme. He is sending you into the city to bring back the beast's head as a trophy.",
+ "sections": [
+  {
+   "title": "A Trophy from Stratholme",
+   "body": "You are to travel to Stratholme and hunt down Ramstein the Gorger. Nathanos asks for the creature's head as a souvenir.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Ramstein dead?",
+   "aliases": [
+    "who gives ramstein quest",
+    "who is asking for ramstein's head"
+   ],
+   "answer": "Nathanos wants Ramstein the Gorger slain and his head brought back."
+  },
+  {
+   "q": "Where is Ramstein the Gorger?",
+   "aliases": [
+    "where to find ramstein",
+    "ramstein location"
+   ],
+   "answer": "Ramstein the Gorger is in Stratholme."
+  },
+  {
+   "q": "What does Nathanos want with Ramstein's head?",
+   "aliases": [
+    "why does nathanos want ramstein's head",
+    "ramstein souvenir"
+   ],
+   "answer": "Nathanos wants Ramstein's head as a souvenir to hang upon his wall."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "gorger",
+  "head",
+  "nathanos",
+  "ramstein",
+  "ramstein the gorger",
+  "souvenir",
+  "stratholme"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ramstein"
+ ]
+}

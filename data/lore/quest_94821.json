@@ -1,0 +1,73 @@
+{
+ "key": "quest:94821",
+ "type": "quest",
+ "name": "Confounding Flash",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94821
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A priest has been searching for you with word from Ironforge. High Priestess Mims awaits you in the Hall of Mysteries to share a lesson in the Light.",
+ "sections": [
+  {
+   "title": "A Summons to Ironforge",
+   "body": "Word has reached your halls that a priest came looking for you. He carried a summons calling you back to Ironforge as soon as you can travel. High Priestess Mims is waiting in the Hall of Mysteries to speak with you in person. She has a lesson to share, and your service to the Light has earned you her attention.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is looking for me?",
+   "aliases": [
+    "who wants me in ironforge",
+    "who is high priestess mims"
+   ],
+   "answer": "High Priestess Mims is waiting to speak with you in Ironforge. A priest recently visited your halls looking for you so he could pass along her summons."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is high priestess mims",
+    "where is hall of mysteries"
+   ],
+   "answer": "You need to travel to the Hall of Mysteries in Ironforge. High Priestess Mims is there waiting to speak with you."
+  },
+  {
+   "q": "Why does High Priestess Mims want to see me?",
+   "aliases": [
+    "why did mims summon me",
+    "what does mims want"
+   ],
+   "answer": "She has a lesson to share with you. Your dedicated service to the Light has brought you to her attention."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Priest",
+   "text": "As a priest, you are summoned back to the Hall of Mysteries in Ironforge for a lesson from High Priestess Mims."
+  }
+ ],
+ "keywords": [
+  "confounding flash",
+  "hall of mysteries",
+  "high priestess mims",
+  "ironforge",
+  "light",
+  "mims",
+  "priest"
+ ],
+ "related": [
+  "subzone:hall-of-mysteries",
+  "zone:ironforge",
+  "topic:priest",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Confounding Flash"
+ ]
+}

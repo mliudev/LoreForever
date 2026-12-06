@@ -1,0 +1,65 @@
+{
+ "key": "quest:94213",
+ "type": "quest",
+ "name": "Craftsman's Writ: Lesser Mana Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94213
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Lesser Mana Potion, with a delivery point and payment noted on the parchment. Whoever holds the transferable note may bring the vial to the customer. The buyer waits at the marked spot to settle the order.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "An elven woman has placed an order for a single Lesser Mana Potion. Her note lists where to bring the vial and what she will pay for it. Because the writ is transferable, any traveler who carries it can step in to fill the request. She has little time for idle talk until you arrive with the potion and the parchment in hand.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Lesser Mana Potion?",
+   "aliases": [
+    "who wants the potion",
+    "who is the customer",
+    "potion buyer"
+   ],
+   "answer": "An elven woman is waiting for the Lesser Mana Potion. She offers a small token of gratitude when you bring the vial."
+  },
+  {
+   "q": "Can anyone fulfill this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can someone else do this",
+    "transferable writ"
+   ],
+   "answer": "Yes, the note is transferable. Any traveler who carries the writ can deliver the potion and complete the trade."
+  },
+  {
+   "q": "What do I need to bring to the buyer?",
+   "aliases": [
+    "what do i need to deliver",
+    "how to complete the writ",
+    "writ requirements"
+   ],
+   "answer": "You need one Lesser Mana Potion and the writ itself. Both must be in your possession when you meet the customer at the marked location."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "elven woman",
+  "lesser mana potion",
+  "mana potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Lesser Mana Potion"
+ ]
+}

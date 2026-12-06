@@ -1,0 +1,79 @@
+{
+ "key": "quest:86799",
+ "type": "quest",
+ "name": "Encroaching Corruption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86799
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Furze is coughing and too weak to move, stricken by a strange sickness. His blood feels as if it is burning, and he cannot fetch help on his own. He asks you to find Elder Bramblesnap at her tent to the northwest, hoping she will know what to do.",
+ "sections": [
+  {
+   "title": "A Sudden Sickness",
+   "body": "A severe illness has struck Furze, leaving him barely able to speak. He feels his very essence coming apart, and he has no strength to travel. Just northwest of his resting place stands the tent of Elder Bramblesnap. You are sent to reach her and tell her what has befallen him.",
+   "spoiler": 0
+  },
+  {
+   "title": "Word from the Elder",
+   "body": "Elder Bramblesnap listens to your account of Furze's vicious sickness. She recognizes the signs at once and confirms her worst fear. The satyr's corruption is upon them.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help?",
+   "aliases": [
+    "who is furze",
+    "who gives this quest"
+   ],
+   "answer": "Furze is asking for help because a sudden sickness has left him too weak to move."
+  },
+  {
+   "q": "What is wrong with Furze?",
+   "aliases": [
+    "furze symptoms",
+    "why is furze coughing"
+   ],
+   "answer": "Furze is coughing badly and feels as if his blood is burning and his essence is coming apart."
+  },
+  {
+   "q": "Where is Elder Bramblesnap?",
+   "aliases": [
+    "elder bramblesnap location",
+    "where to find bramblesnap"
+   ],
+   "answer": "Elder Bramblesnap's tent is just northwest of where Furze is resting."
+  },
+  {
+   "q": "Why does Furze want you to find Elder Bramblesnap?",
+   "aliases": [
+    "why go to bramblesnap",
+    "what does bramblesnap do"
+   ],
+   "answer": "Furze is too weak to fetch help himself and believes Elder Bramblesnap will know what to do about his illness."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corruption",
+  "elder bramblesnap",
+  "encroaching corruption",
+  "furze",
+  "illness",
+  "satyr",
+  "sickness"
+ ],
+ "related": [
+  "topic:satyr",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Encroaching Corruption"
+ ]
+}

@@ -850,7 +850,10 @@ end
 -- that won't play. Voice.servedBy[id] is the voice that plays a clip; Voice.stats[voice] = {have, stale, plays}.
 -- Voice.provided marks every clip some pack in the chain has (current or not), for the "narrated in a pack you
 -- don't have" hint. `sameClips`: only the list or its settings changed, so what each voice has is reused (voiceClips).
+local voiceRev = 0
+function Voice.Revision() return voiceRev end
 function Voice.Refresh(sameClips)
+  voiceRev = voiceRev + 1
   if not (sameClips and Voice.ready) then voiceMemo, questMemo, countMemo, packMemo = {}, {}, {}, {} end
   local edition = ns.lang and ns.lang.edition
   if edition then
@@ -1776,11 +1779,17 @@ end
 -- Heard: every narration this character has played, so arriving somewhere again doesn't replay it. Kept per
 -- character in LoreForeverDB.heard = { ["Name-Realm"] = { [clip id] = time first heard } }. Quest dialogue isn't
 -- kept: a quest giver speaks each time you open the page (Voice.OnQuestFrame).
+local heardRev = 0
+local heardCacheAll, heardCacheWho, heardCacheTbl
+function Voice.HeardRevision() return heardRev end
 local function heardStore()
   if type(LoreForeverDB) ~= "table" then return nil end
   if type(LoreForeverDB.heard) ~= "table" then LoreForeverDB.heard = {} end
   local all = LoreForeverDB.heard
   local who = (ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()) or "?"
+  if heardCacheTbl and heardCacheAll == all and heardCacheWho == who and all[who] == heardCacheTbl then
+    return heardCacheTbl
+  end
   local t = all[who]
   if type(t) ~= "table" then
     t = {}
@@ -1797,6 +1806,8 @@ local function heardStore()
     end
     all[other] = nil
   end
+  heardCacheAll, heardCacheWho, heardCacheTbl = all, who, t
+  heardRev = heardRev + 1
   return t
 end
 
@@ -1811,7 +1822,10 @@ end
 function Voice.MarkHeard(id)
   if partOfStory(id) then return end
   local t = id and heardStore()
-  if t and t[id] == nil then t[id] = (time and time()) or 0 end
+  if t and t[id] == nil then
+    t[id] = (time and time()) or 0
+    heardRev = heardRev + 1
+  end
 end
 
 -- Quest pages that 0.7.0 kept as heard ("questtext:176:detail", "quest:176#detail") go, every character's: they
@@ -1825,6 +1839,7 @@ function Voice.ForgetQuestPages()
       end
     end
   end
+  heardRev = heardRev + 1
 end
 
 -- Forget what this character has heard (Options' "Reset heard narrations"). Returns count forgotten and an undo snapshot.
@@ -1841,6 +1856,7 @@ function Voice.ResetHeard()
     if at and old[id] == nil then n = n + 1 end
   end
   Voice.autoSession = {}
+  heardRev = heardRev + 1
   return n, { heard = old, autoSession = oldAuto }
 end
 
@@ -1857,6 +1873,7 @@ function Voice.RestoreHeard(snap)
       restored = restored + 1
     end
   end
+  heardRev = heardRev + 1
   Voice.autoSession = Voice.autoSession or {}
   for id, v in pairs(snap.autoSession or {}) do
     if Voice.autoSession[id] == nil then

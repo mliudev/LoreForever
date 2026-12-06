@@ -1,0 +1,78 @@
+{
+ "key": "quest:93062",
+ "type": "quest",
+ "name": "Bone Burying",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93062
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Gelkis ally asks you to lay restless skeletons to rest in the Valley of Bones. Further into the valley, failed summons from the Outcast Necromancers lie trapped beneath the rocky soil. Your staff, forged with Theradras' Tears and a Draenethyst Crystal, can dispel the dark magic binding them. Freeing these spirits will ease their torment and aid the Gelkis Clan's cause.",
+ "sections": [
+  {
+   "title": "Restless Dead Below",
+   "body": "Further into the Valley of Bones, skeletons lie smothered beneath the rocky soil. The Outcast Necromancers left these failed summons trapped in the dirt. You carry one of Uthek's staffs, augmented with a Draenethyst Crystal, which can dispel dark magic. A Gelkis ally asks you to break the curses on eight of these bodies. Restoring peace to the dead aids the Gelkis Clan and frees the spirits.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "where do these skeletons come from?",
+   "aliases": [
+    "why are there skeletons in the dirt",
+    "who summoned the skeletons"
+   ],
+   "answer": "They are failed summons left behind by the Outcast Necromancers. Their dark magic trapped the skeletons just beneath the rocky soil of the Valley of Bones."
+  },
+  {
+   "q": "how can my staff dispel the curses?",
+   "aliases": [
+    "what is special about uthek's staff",
+    "why does the staff work"
+   ],
+   "answer": "It is one of Uthek's staffs, constructed with Theradras' Tears and augmented with a Draenethyst Crystal. That combination gives it the power to dispel dark magic."
+  },
+  {
+   "q": "why do the Gelkis care about these bodies?",
+   "aliases": [
+    "why lay them to rest",
+    "gelkis clan motive"
+   ],
+   "answer": "Laying the trapped skeletons to rest eases the torment of their spirits. It also helps the Gelkis Clan's own cause in the Valley of Bones."
+  },
+  {
+   "q": "what happens if I lose standing with the Gelkis?",
+   "aliases": [
+    "gelkis reputation",
+    "do I need to stay friendly with gelkis"
+   ],
+   "answer": "You must maintain your standing with the Gelkis Clan while you dispel the curses. Without their trust, you cannot aid their cause in the valley."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bone burying",
+  "dark magic",
+  "draenethyst crystal",
+  "failed summons",
+  "gelkis clan",
+  "outcast necromancers",
+  "skeletons",
+  "theradras' tears",
+  "uthek",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:valley-of-bones",
+  "quest:92846",
+  "item:draenethyst-crystal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bone Burying"
+ ]
+}

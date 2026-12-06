@@ -50,7 +50,8 @@ ns.PinsLive = PinsLive
 -- SOON: the first look on a map opened after the talk. Mike, 11/11, opened it 17 s after his talk and closed it 4 s
 -- later; a look only at 25 s never ran and he /reloaded. LAND and EXPECT: 1.7.0's second look and how long it kept a
 -- talk open, for a Willo without pinLook.
-local SOON, WAIT, LAND, EXPECT, GAP, QUIET = 6, 12, 25, 40, 3, 3600
+local SOON, WAIT, LAND, EXPECT, GAP = 6, 12, 25, 40, 3
+local QUIET_SHORT, QUIET_MED, QUIET_LONG = 15, 120, 600
 -- LADDER: a talk's looks, in seconds from its key, with a Willo that stamps the talks she has answered (pinLook 3) and
 -- doesn't write her own (pinLadder, addon_writer.PIN_LADDER: hers wins). A talk waits until a look settles it, however
 -- long the map stays shut (the Architect's hold on #4543: one forgotten after 5 minutes lost a pin she'd made).
@@ -158,6 +159,20 @@ function PinsLive.Slots()
   return out
 end
 
+-- Adaptive MapShown cooldown: fast (15 s) while plenty of live slots remain, tapering to 120 s / 600 s near exhaustion.
+local function quietCooldown()
+  local slots = PinsLive.Slots()
+  local total = #slots
+  if total == 0 then return QUIET_LONG end
+  local avail = 0
+  for _, name in ipairs(slots) do
+    if not used[name] then avail = avail + 1 end
+  end
+  if avail > 10 or (total <= 12 and avail > math.ceil(total * 0.5)) then return QUIET_SHORT end
+  if avail > 3 or (total <= 12 and avail > math.ceil(total * 0.2)) then return QUIET_MED end
+  return QUIET_LONG
+end
+
 -- The next slot the game can still load this session, or nil.
 local function nextSlot()
   local info, loaded = api("GetAddOnInfo"), api("IsAddOnLoaded")
@@ -166,12 +181,13 @@ local function nextSlot()
   for _, name in ipairs(PinsLive.Slots()) do
     if not used[name] then
       local ok, present, _, _, loadable, reason = pcall(info, name)
-      local isLoaded = loaded and select(2, pcall(loaded, name))
-      if ok and present and not isLoaded and reason ~= "DISABLED" and reason ~= "MISSING"
+      local lok, isLoaded = false, false
+      if loaded then lok, isLoaded = pcall(loaded, name) end
+      if lok and isLoaded then
+        used[name] = true
+      elseif ok and present and reason ~= "DISABLED" and reason ~= "MISSING"
           and (loadable or reason == "DEMAND_LOADED") then
         open[#open + 1] = name
-      else
-        used[name] = true   -- gone, turned off or loaded already: never asked again
       end
     end
   end
@@ -195,6 +211,9 @@ function PinsLive.Take(live)
   if type(d) ~= "table" or not at or at <= (tonumber(d.pinsAt) or tonumber(d.generated) or 0) then return false end
   d.chars = type(d.chars) == "table" and d.chars or {}
   replace(d.chars, live.chars)
+  if type(live.accountPins) == "table" then
+    d.accountPins = next(live.accountPins) ~= nil and live.accountPins or nil
+  end
   if type(d.historyChars) == "table" or type(live.historyChars) == "table" then
     d.historyChars = type(d.historyChars) == "table" and d.historyChars or {}
     for install, chars in pairs(d.historyChars) do
@@ -222,7 +241,7 @@ function PinsLive.Look()
   local load = api("LoadAddOn")
   if not (name and load) then
     -- Every slot used, with a talk's pin maybe waiting: say once where it will show.
-    if load and #talks > 0 and not toldSpent and _G.DEFAULT_CHAT_FRAME then
+    if load and (#talks > 0 or next(used) ~= nil) and not toldSpent and _G.DEFAULT_CHAT_FRAME then
       toldSpent = true
       DEFAULT_CHAT_FRAME:AddMessage(ns.Theme.CHAT_PREFIX .. L["To see Willo's newest pins on your map, type /reload."])
     end
@@ -320,11 +339,11 @@ function PinsLive.Talked()
   if mapOpen() then plan(false) end
 end
 
--- The world map opened: a look for the talks waiting, or when none has been for QUIET.
+-- The world map opened: a look for the talks waiting, or when none has been for quietCooldown().
 function PinsLive.MapShown()
   if #PinsLive.Slots() == 0 then return end
   if #talks > 0 then return plan(true) end
-  if not lastLook or now() - lastLook >= QUIET then PinsLive.Look() end
+  if not lastLook or now() - lastLook >= quietCooldown() then PinsLive.Look() end
 end
 
 -- What the self-test and the sims read: {slots, used = how many loaded this session}.
@@ -337,7 +356,8 @@ end
 local events = CreateFrame("Frame")
 events:RegisterEvent("PLAYER_ENTERING_WORLD")
 events:RegisterEvent("PLAYER_REGEN_ENABLED")
-events:SetScript("OnEvent", function(self, event)
+events:RegisterEvent("ADDON_LOADED")
+events:SetScript("OnEvent", function(self, event, arg1)
   if event == "PLAYER_REGEN_ENABLED" then
     if inCombatWait then
       inCombatWait = false
@@ -345,9 +365,11 @@ events:SetScript("OnEvent", function(self, event)
     end
     return
   end
+  if event == "ADDON_LOADED" and arg1 ~= "Blizzard_WorldMap" and not _G.WorldMapFrame then return end
   local map = _G.WorldMapFrame
   if map and map.HookScript and not self.hooked then
     self.hooked = true
     map:HookScript("OnShow", function() PinsLive.MapShown() end)
+    if mapOpen() then PinsLive.MapShown() end
   end
 end)

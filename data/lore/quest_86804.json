@@ -1,0 +1,69 @@
+{
+ "key": "quest:86804",
+ "type": "quest",
+ "name": "An Unlikely Source",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86804
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Many Blackmaw have fallen ill since the Legashi began attacking them, much like Furze. The sickness drives them to corruption, leaving them mindless and destructive. A healer among them hopes to brew a cure from the Legashi's own firewater, and you are asked to search the Legashi Encampment to the east.",
+ "sections": [
+  {
+   "title": "Sickness Among the Blackmaw",
+   "body": "The Blackmaw face a spreading affliction that turns their kin mindless and destructive. Furze is only the latest to suffer from it since the Legashi raids began. Studies suggest that transmuting Legashi firewater could yield a cure, yet no one here can reach the enemy's stores. You are needed to head east to the Legashi Encampment and find either the firewater or a way to brew it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is wrong with Furze and the Blackmaw?",
+   "aliases": [
+    "blackmaw illness",
+    "what happened to furze",
+    "why are blackmaw sick"
+   ],
+   "answer": "Furze and other Blackmaw have come down with an illness since the Legashi began attacking them. Those who fall to it eventually succumb to corruption, becoming mindless and destructive."
+  },
+  {
+   "q": "Why do they need Legashi firewater?",
+   "aliases": [
+    "why legashi firewater",
+    "firewater cure",
+    "what is the firewater for"
+   ],
+   "answer": "Studies show that transmuting the Legashi's own firewater might produce a cure for the affliction."
+  },
+  {
+   "q": "Where can I find the firewater?",
+   "aliases": [
+    "where is legashi firewater",
+    "legashi encampment location",
+    "where to brew firewater"
+   ],
+   "answer": "You can search the Legashi Encampment to the east for the firewater itself or for a way to brew it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an unlikely source",
+  "blackmaw",
+  "corruption",
+  "cure",
+  "furze",
+  "legashi",
+  "legashi encampment",
+  "legashi firewater"
+ ],
+ "related": [
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Unlikely Source"
+ ]
+}

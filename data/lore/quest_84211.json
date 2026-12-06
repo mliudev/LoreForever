@@ -1,0 +1,65 @@
+{
+ "key": "quest:84211",
+ "type": "quest",
+ "name": "Poacher's Den",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84211
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The bag you picked up at the camp is nearly empty, and Nami in Everlook will not trade her book for it alone. The camp around you is far from deserted. You need to gather the rest of the materials here and bring them back to Nami.",
+ "sections": [
+  {
+   "title": "An Empty Bag",
+   "body": "Nami in Everlook expects more than a nearly empty bag before she parts with her book. The camp holds the rest of the materials you need, though it is not empty of danger. Keep watch as you search the camp, gather what is missing, and return to Nami.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nami?",
+   "aliases": [
+    "who is nami",
+    "nami everlook"
+   ],
+   "answer": "Nami is in Everlook and has a book she will trade for the right materials."
+  },
+  {
+   "q": "Why isn't the bag enough for Nami?",
+   "aliases": [
+    "why bag not enough",
+    "empty bag"
+   ],
+   "answer": "The bag you picked up is nearly empty, so Nami will not trade her book for it by itself."
+  },
+  {
+   "q": "Where do I bring the materials?",
+   "aliases": [
+    "where to return",
+    "where is nami"
+   ],
+   "answer": "Once you recover the rest of the materials from the camp, bring them back to Nami in Everlook."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bag",
+  "book",
+  "camp",
+  "everlook",
+  "materials",
+  "nami",
+  "poacher's den"
+ ],
+ "related": [
+  "subzone:everlook"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Poacher's Den"
+ ]
+}

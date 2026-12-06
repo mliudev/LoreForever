@@ -1,0 +1,67 @@
+{
+ "key": "quest:93030",
+ "type": "quest",
+ "name": "The Knight of Mourning",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93030
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A fallen knight of the Light lingers here, bound by an unfulfilled oath. He once served as you do, before death claimed him. Now he asks you to hear the tale of his failure and his unfinished charge.",
+ "sections": [
+  {
+   "title": "An Unfulfilled Oath",
+   "body": "The Knight of Mourning remains tethered to this place long after his death. He once rode in service to the Light, much as you do now. An unbroken oath keeps him from rest, and he seeks someone willing to listen to his story.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is the Knight of Mourning?",
+   "aliases": [
+    "knight of mourning",
+    "who is this knight",
+    "knight backstory"
+   ],
+   "answer": "He is a fallen knight who once served the Light. After his death, an unfulfilled oath kept him bound to this place."
+  },
+  {
+   "q": "Why is he still here after dying?",
+   "aliases": [
+    "why is he bound here",
+    "unfinished oath",
+    "why does he linger"
+   ],
+   "answer": "He cannot rest because of an unfinished purpose and an oath he failed to keep in life. He lingers here hoping someone will hear his tale."
+  },
+  {
+   "q": "What does he want from me?",
+   "aliases": [
+    "what does he want",
+    "knight of mourning quest",
+    "what to do"
+   ],
+   "answer": "He wants you to listen to the story of his failure. Once you have heard him out, he asks if you will take up his charge and finish what he began."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "charge",
+  "fallen knight",
+  "knight of mourning",
+  "light",
+  "oath",
+  "unfinished purpose"
+ ],
+ "related": [
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Knight of Mourning"
+ ]
+}

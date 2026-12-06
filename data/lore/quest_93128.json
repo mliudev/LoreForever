@@ -1,0 +1,85 @@
+{
+ "key": "quest:93128",
+ "type": "quest",
+ "name": "Khan Jehn",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93128
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "At the Valley of Bones, Nerlokh sees a brief chance to strike Khan Jehn of the Magram. With trouble unfolding nearby, the Magram have left their leader lightly guarded at Magram Village. You are asked to act swiftly before that opening closes, then report to Uthek the Wise at Gelkis Village.",
+ "sections": [
+  {
+   "title": "A Brief Opening",
+   "body": "Nerlokh believes the trouble at the Valley of Bones has drawn the Magram away from Magram Village. In his eyes, Khan Jehn has never been more exposed, and waiting for Uthek the Wise or Khan Shaka at Gelkis Village would waste the moment. He warns you not to underestimate a Khan, especially Jehn, and urges you to strike quickly while keeping your standing with the Gelkis.",
+   "spoiler": 0
+  },
+  {
+   "title": "Word at Gelkis Village",
+   "body": "Uthek the Wise is stunned to hear that Khan Jehn is dead. Nerlokh had no authority to call for such a brazen attack. Even so, Uthek admits the defeat bodes well for the Gelkis, giving them time to prepare their next move before a new Magram Khan takes his place.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to go after Khan Jehn?",
+   "aliases": [
+    "who gives this quest",
+    "who is nerlokh"
+   ],
+   "answer": "Nerlokh makes the call from the Valley of Bones. He acts on his own without consulting Uthek the Wise or Khan Shaka at Gelkis Village."
+  },
+  {
+   "q": "Where is Khan Jehn?",
+   "aliases": [
+    "khan jehn location",
+    "where do i find khan jehn"
+   ],
+   "answer": "Khan Jehn is at Magram Village in Desolace. Nerlokh believes his defenses there are thin because of the situation at the Valley of Bones."
+  },
+  {
+   "q": "Why not wait for Uthek or Khan Shaka?",
+   "aliases": [
+    "why not ask gelkis village",
+    "why rush the attack"
+   ],
+   "answer": "Nerlokh fears the window of opportunity is too short to consult the leaders at Gelkis Village. He thinks the Magram will not leave Khan Jehn lightly guarded for long."
+  },
+  {
+   "q": "Who do I report to afterward?",
+   "aliases": [
+    "who do i talk to after",
+    "where is uthek the wise"
+   ],
+   "answer": "Once Khan Jehn falls, you report to Uthek the Wise at Gelkis Village in Desolace. You also need to keep your reputation with the Gelkis intact."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "desolace",
+  "gelkis",
+  "gelkis village",
+  "khan jehn",
+  "khan shaka",
+  "magram",
+  "magram village",
+  "nerlokh",
+  "uthek the wise",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:magram-village",
+  "subzone:gelkis-village",
+  "subzone:valley-of-bones",
+  "zone:desolace",
+  "quest:1375"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Khan Jehn"
+ ]
+}

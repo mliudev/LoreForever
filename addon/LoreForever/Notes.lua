@@ -3,13 +3,13 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.28.0",
-  released = "2026-12-05",
+  version = "1.29.0",
+  released = "2026-12-06",
   items = {
-    { "Live equipped-gear sync", "keeps your equipped gear continuously up to date in the background after swapping items.", "Live equipped-gear sync:" },
-    { "Journey Recap tracking", "tracks key adventure moments, travel distance, peak days, and milestones for your Journey Recap.", "Journey Recap tracking:" },
-    { "Community lore & narration", "added 94 new community-contributed lore entries (194 lines), 13 new ForeverDB entries, and new quest voice recordings.", "Community lore & narration:" },
-    { "Updated translations", "expanded Italian, Simplified Chinese, German, Portuguese, French, and Spanish translations across quests and lore.", "Updated translations:" },
-    { "", "Corrected lore in 20 entries.", "" },
+    { "Journey Recap discovery & sharing", "added an in-game Journey Recap banner, discovery notification, and one-step copy dialog to view your chronicle.", "Journey Recap discovery & sharing:" },
+    { "Smoother Journey map & pins", "upgraded world and dungeon Journey map tracking with live pin updates and cleaner map opening, and fixed star halos flashing on first draw.", "Smoother Journey map & pins:" },
+    { "Active quest log & bag sync", "expanded live bag, bank, and active quest log syncing across Classic and TBC realms.", "Active quest log & bag sync:" },
+    { "Community lore & translations", "added 61 new community-contributed lore entries (243 lines), expanded Simplified Chinese, Italian, German, and French translations, and updated interface text across six languages.", "Community lore & translations:" },
+    { "", "Corrected lore in 1 entry.", "" },
   },
 }

@@ -1,0 +1,82 @@
+{
+ "key": "quest:93045",
+ "type": "quest",
+ "name": "Test Your Theory",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93045
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A sickly light spreads from the Accursed Skull, claiming old bones beside it. You've brought the skull from Gelkis Village, and now a draenethyst crystal may hold the key to breaking its necromantic curse. You need to carry out the ritual by the pond east of the village and report back to Nerlokh near the Valley of Bones.",
+ "sections": [
+  {
+   "title": "The Accursed Skull",
+   "body": "Near the Valley of Bones, Nerlokh has been watching the Accursed Skull you brought him. When he set it beside some stray bones, a sickly light crept out and claimed them. He now believes a draenethyst crystal can channel Theradras' power to break the necromantic grip. The ritual site waits by the pond just east of Gelkis Village, where you must keep your standing with the Gelkis intact.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking for help here?",
+   "aliases": [
+    "who is nerlokh",
+    "who gives this quest",
+    "who wants the skull cleansed"
+   ],
+   "answer": "Nerlokh, who waits near the Valley of Bones, is the one looking for a way to break the curse. He has been studying the Accursed Skull since you brought it to him."
+  },
+  {
+   "q": "where is the ritual site?",
+   "aliases": [
+    "where do i dispel the curse",
+    "ritual site location",
+    "pond east of village"
+   ],
+   "answer": "The ritual site sits by the pond just east of Gelkis Village. You can use the draenethyst crystal there to try dispelling the curse."
+  },
+  {
+   "q": "what does the draenethyst crystal do?",
+   "aliases": [
+    "why use draenethyst",
+    "theradras power crystal",
+    "what is the crystal for"
+   ],
+   "answer": "Nerlokh believes the draenethyst crystal can channel the power of Theradras. With it, you may be able to break the necromantic curse on the Accursed Skull."
+  },
+  {
+   "q": "why do i need to stay on good terms with the gelkis?",
+   "aliases": [
+    "gelkis reputation",
+    "do i need gelkis",
+    "uthek gelkis village"
+   ],
+   "answer": "You must maintain your standing with the Gelkis while you carry out the ritual near their village. Nerlokh also expects you to have sought insight from Uthek in Gelkis Village."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "accursed skull",
+  "draenethyst",
+  "gelkis village",
+  "necromancy",
+  "nerlokh",
+  "test your theory",
+  "theradras",
+  "uthek",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:gelkis-village",
+  "subzone:valley-of-bones",
+  "quest:81885",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Test Your Theory"
+ ]
+}

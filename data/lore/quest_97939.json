@@ -1,0 +1,100 @@
+{
+ "key": "quest:97939",
+ "type": "quest",
+ "name": "Camping 101: Blacksmithing",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97939
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A skilled smith can keep blades sharp far from any forge. You are sent to Elisa Steelhand in Auberdine, in Darkshore, to learn how to craft a Sharpening Wheel for your camp. Warriors and rogues in the wild will gladly line up to hone their weapons on it.",
+ "sections": [
+  {
+   "title": "A Wheel for the Camp",
+   "body": "Elisa Steelhand waits in Auberdine on the coast of Darkshore. Once you have proven your skill at the anvil, she can teach you to build a Sharpening Wheel for life on the road. Townfolk rarely welcome camps in the middle of the street, so you will need to head into the wilderness to set it up. Every camp also needs a campfire first, which any cook can teach you to light.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches the Sharpening Wheel?",
+   "aliases": [
+    "who teaches sharpening wheel",
+    "where is elisa steelhand",
+    "blacksmithing camp trainer"
+   ],
+   "answer": "Elisa Steelhand in Auberdine, in Darkshore, teaches blacksmiths how to craft a Sharpening Wheel once they have shown enough skill in their trade."
+  },
+  {
+   "q": "What is a Sharpening Wheel used for?",
+   "aliases": [
+    "sharpening wheel use",
+    "why make sharpening wheel",
+    "who uses sharpening wheel"
+   ],
+   "answer": "When you set a Sharpening Wheel out at your camp, nearby warriors and rogues can use it to hone their weapons."
+  },
+  {
+   "q": "Where can I set up my camp?",
+   "aliases": [
+    "where to place camp",
+    "can i camp in town",
+    "sharpening wheel wilderness"
+   ],
+   "answer": "You need to head out into the wilderness to set up your camp, as most townfolk do not want camps pitched in the center of town."
+  },
+  {
+   "q": "Do I need anything else to start a camp?",
+   "aliases": [
+    "campfire needed",
+    "how to make campfire",
+    "cooking for camp"
+   ],
+   "answer": "Yes, you need a campfire before you can start up your camp. Most cooks can teach you how to make a fire if you have not learned the basics of cooking yet."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, learning to craft a Sharpening Wheel lets you keep blades keen out in the wilds, far from any town forge."
+  },
+  {
+   "target": "profession:Cooking",
+   "text": "You need a campfire before you can set up a Sharpening Wheel, and a cook can teach you how to build one."
+  },
+  {
+   "target": "class:Warrior",
+   "text": "As a warrior, you can hone your weapons at a Sharpening Wheel whenever a blacksmith sets one up at camp."
+  },
+  {
+   "target": "class:Rogue",
+   "text": "As a rogue, you can use a blacksmith's Sharpening Wheel at camp to keep your blades sharp in the field."
+  }
+ ],
+ "keywords": [
+  "auberdine",
+  "blacksmithing",
+  "campfire",
+  "camping",
+  "cooking",
+  "darkshore",
+  "elisa steelhand",
+  "rogue",
+  "sharpening wheel",
+  "warrior"
+ ],
+ "related": [
+  "subzone:auberdine",
+  "zone:darkshore",
+  "topic:warrior",
+  "topic:rogue"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Camping 101: Blacksmithing"
+ ]
+}

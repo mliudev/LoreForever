@@ -1,0 +1,87 @@
+{
+ "key": "quest:86812",
+ "type": "quest",
+ "name": "Transmuted Tincture",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86812
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Blackmaw ally has brewed a Satyrweed Tincture to undo the Legashi's corruption. Before it can help their people, you are needed to test it on afflicted beasts east of Ursolan. Weakening the creatures first will let you administer the cure.",
+ "sections": [
+  {
+   "title": "A Cure in Waiting",
+   "body": "East of Ursolan, the satyr's corruption has struck the local Mosshoof Coursers and Thunderhead Skystormers. One of the Blackmaw has transmuted firewater into a Satyrweed Tincture, hoping to ease their people's suffering from the Legashi. You are asked to test this cure on three of the afflicted beasts. Each creature must be weakened first so the tincture can be given with little resistance.",
+   "spoiler": 0
+  },
+  {
+   "title": "Results of the Trial",
+   "body": "The Satyrweed Tincture heals the afflicted coursers and skystormers. With the cure proven, your Blackmaw ally plans to visit Furze and put an end to their people's suffering.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Satyrweed Tincture made from?",
+   "aliases": [
+    "satyrweed tincture",
+    "what is the tincture",
+    "transmuted firewater"
+   ],
+   "answer": "It is made from transmuted firewater. Your Blackmaw ally brewed it to undo the Legashi's corruption."
+  },
+  {
+   "q": "Where are the afflicted beasts?",
+   "aliases": [
+    "where to test tincture",
+    "coursers and skystormers location",
+    "east of ursolan"
+   ],
+   "answer": "The afflicted Mosshoof Coursers and Thunderhead Skystormers roam east of Ursolan."
+  },
+  {
+   "q": "Why must the beasts be weakened first?",
+   "aliases": [
+    "why weaken beasts",
+    "how to use tincture",
+    "weakened beasts"
+   ],
+   "answer": "Weakening an afflicted beast ensures you can administer the Satyrweed Tincture with little resistance."
+  },
+  {
+   "q": "Who is the tincture meant to help?",
+   "aliases": [
+    "who are the blackmaw",
+    "why test on beasts",
+    "legashi corruption"
+   ],
+   "answer": "The tincture is meant to ease the suffering of the Blackmaw, who are afflicted by the Legashi's corruption."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw",
+  "corruption",
+  "furze",
+  "legashi",
+  "mosshoof courser",
+  "satyr",
+  "satyrweed tincture",
+  "thunderhead skystormer",
+  "transmuted tincture",
+  "ursolan"
+ ],
+ "related": [
+  "subzone:ursolan",
+  "topic:satyr",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Transmuted Tincture"
+ ]
+}

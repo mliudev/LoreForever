@@ -25,9 +25,17 @@ local function foundTime(s) return tonumber(type(s) == "string" and s:match("^(%
 
 -- A zone's two seals: { places = { found, total }, stories = { heard, total } }. Stories counts the pages with a
 -- recording this character can play (a page with none can't be heard, so it never holds a seal back).
-function Road.Seals(ck)
-  local c = ns.Book.Index().chapters[ck]
-  local have = (ns.Collection.Store() or {}).found or {}
+local sealsCache, sealsIdx, sealsStore, sealsStamp = {}, nil, nil, nil
+function Road.Seals(ck, stampIdx, stampStore, stampStr)
+  local B = ns.Book
+  local idx, store, stamp = stampIdx, stampStore, stampStr
+  if not idx then idx, store, stamp = B.DataStamp() end
+  if sealsIdx ~= idx or sealsStore ~= store or sealsStamp ~= stamp then
+    sealsCache, sealsIdx, sealsStore, sealsStamp = {}, idx, store, stamp
+  end
+  if sealsCache[ck] then return sealsCache[ck] end
+  local c = idx.chapters[ck]
+  local have = (store and store.found) or {}
   local out = { places = { found = 0, total = 0 }, stories = { heard = 0, total = 0 } }
   for _, k in ipairs(c and c.keys or {}) do
     local e = entries()[k]
@@ -43,13 +51,17 @@ function Road.Seals(ck)
   end
   out.places.done = out.places.total > 0 and out.places.found == out.places.total
   out.stories.done = out.stories.total > 0 and out.stories.heard == out.stories.total
+  sealsCache[ck] = out
   return out
 end
 
 -- The Road's chapters: the zones you've found pages in, in the order you reached them (Of Azeroth isn't a place).
+local roadChaptersOut, roadChaptersSrc, roadChaptersHere
 function Road.Chapters()
+  local raw = ns.Book.Chapters()
+  if roadChaptersOut and roadChaptersSrc == raw then return roadChaptersOut, roadChaptersHere end
   local out, here = {}, nil
-  for _, row in ipairs(ns.Book.Chapters()) do
+  for _, row in ipairs(raw) do
     if row.count and row.ck:sub(1, 1) ~= "*" then out[#out + 1] = row end
     if row.here then here = row.ck end
   end
@@ -59,6 +71,7 @@ function Road.Chapters()
     if fa ~= fb then return fa < fb end
     return a.label < b.label
   end)
+  roadChaptersOut, roadChaptersSrc, roadChaptersHere = out, raw, here
   return out, here
 end
 
@@ -66,33 +79,92 @@ end
 -- you were on last first. { id, name, keys = { quest page keys found, in the storyline's order, then its side steps },
 -- last }. A side step counts: Forever's camping intro has a version per start zone and class, and a player takes only
 -- theirs (lore.storylines camping, LOR-1233).
+local storyCache, storyKey
+local function activeQuestsSig()
+  local active = ns.Hooks and ns.Hooks.activeQuests
+  if type(active) ~= "table" then return "" end
+  local ids = {}
+  for id in pairs(active) do ids[#ids + 1] = tostring(id) end
+  if #ids == 0 then return "" end
+  table.sort(ids)
+  return table.concat(ids, ",")
+end
+
 function Road.Storylines()
   local db = ns.DB
-  local have = (ns.Collection.Store() or {}).found or {}
+  local storylines = db and db.storylines
+  local qidx = db and db.index and db.index.quest
+  if not (storylines and qidx) then return {} end
+  local store = ns.Collection.Store and ns.Collection.Store() or nil
+  local have = (store and store.found) or {}
   local mine = try(UnitFactionGroup, "player")
   mine = (mine == "Alliance" and "A") or (mine == "Horde" and "H") or nil
-  local out = {}
-  for id, sl in pairs(db and db.storylines or {}) do
+  local done = try(ns.Context.Done)
+  local cRev = ns.Collection.Revision and ns.Collection.Revision() or 0
+  local fN = 0
+  for _ in pairs(have) do fN = fN + 1 end
+  local sp = LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.showSpoilers and 1 or 0
+  local loc = ns.readingLocale or ""
+  local who = (ns.Journey and ns.Journey.CharKey and ns.Journey.CharKey()) or "?"
+  local sig = table.concat({ tostring(storylines), tostring(store), tostring(done), cRev, fN, sp, loc,
+    tostring(mine or ""), who, activeQuestsSig() }, "|")
+  if storyCache and storyKey == sig then return storyCache end
+
+  local ids = {}
+  for id, sl in pairs(storylines) do
     if type(sl) == "table" and sl.c and (not sl.f or not mine or sl.f == mine) then
-      local keys, last, seen = {}, 0, {}
-      local function add(q)
-        local k = db.index.quest[q]
-        if k and have[k] and not seen[k] then
-          seen[k] = true
-          keys[#keys + 1] = k
-          last = math.max(last, foundTime(have[k]))
-        end
-      end
-      for _, q in ipairs(sl.c) do add(q) end
-      for _, q in ipairs(sl.s or {}) do add(q) end
-      local name = #keys > 0 and ns.Storyline.Name(sl)
-      if name then out[#out + 1] = { id = id, name = name, keys = keys, last = last } end
+      ids[#ids + 1] = id
     end
   end
+  table.sort(ids, function(a, b)
+    local na, nb = tonumber(a), tonumber(b)
+    if na and nb and na ~= nb then return na < nb end
+    return tostring(a) < tostring(b)
+  end)
+
+  local out, byName = {}, {}
+  for _, id in ipairs(ids) do
+    local sl = storylines[id]
+    local keys, last, seen = {}, 0, {}
+    local function add(q)
+      local k = qidx[q]
+      if k and have[k] and not seen[k] then
+        seen[k] = true
+        keys[#keys + 1] = k
+        last = math.max(last, foundTime(have[k]))
+      end
+    end
+    for _, q in ipairs(sl.c) do add(q) end
+    for _, q in ipairs(sl.s or {}) do add(q) end
+    local name = #keys > 0 and ns.Storyline.Name(sl)
+    if name then
+      -- Merge split chains that resolve to the exact same (name, faction, zone) for this character so the sidebar
+      -- never shows duplicate identical splits (e.g., The Missing Diplomat 406+409) without merging unrelated
+      -- cross-faction/cross-zone chains (e.g., Taming the Beast 185 vs 571, or neutral nil-faction chains).
+      local coalesceKey = name .. "\0" .. tostring(sl.f or "") .. "\0" .. tostring(sl.z or "")
+      local prev = byName[coalesceKey]
+      if prev then
+        for _, k in ipairs(keys) do
+          if not prev._seen[k] then
+            prev._seen[k] = true
+            prev.keys[#prev.keys + 1] = k
+          end
+        end
+        prev.last = math.max(prev.last, last)
+      else
+        local entry = { id = id, name = name, keys = keys, last = last, _seen = seen }
+        byName[coalesceKey] = entry
+        out[#out + 1] = entry
+      end
+    end
+  end
+  for _, entry in ipairs(out) do entry._seen = nil end
   table.sort(out, function(a, b)
     if a.last ~= b.last then return a.last > b.last end
-    return a.name < b.name
+    if a.name ~= b.name then return a.name < b.name end
+    return tostring(a.id) < tostring(b.id)
   end)
+  storyCache, storyKey = out, sig
   return out
 end
 
@@ -182,7 +254,17 @@ end
 function Road.RefreshSide()
   local l = Road.side
   if not l then return end
+  local idx, store, stamp = ns.Book.DataStamp()
   local chapters, here = Road.Chapters()
+  local sig = table.concat({ tostring(idx), tostring(store), stamp, tostring(here or "") }, "|")
+  if l.sig == sig and l.rowCount then
+    for i = 1, l.rowCount do
+      local r = l.rows[i]
+      T.ShowMark(r.sel, r.ck == Road.chapter)
+      T.ShowMark(r.mark, r.here and r.ck ~= Road.chapter)
+    end
+    return
+  end
   local y, n = 0, 0
   local function add(ck, label, seals, isHere)
     n = n + 1
@@ -224,13 +306,14 @@ function Road.RefreshSide()
     y = y + ROW_H + 2
   end
   add(nil, L["The whole road"], nil, false)
-  for _, c in ipairs(chapters) do add(c.ck, c.label, Road.Seals(c.ck), c.ck == here) end
+  for _, c in ipairs(chapters) do add(c.ck, c.label, Road.Seals(c.ck, idx, store, stamp), c.ck == here) end
   -- What the rings mean, directly under the last zone: where you're looking at them (Design Lead, 11/4).
   local note = l.note
   note:ClearAllPoints()
   note:SetPoint("TOPLEFT", l.content, "TOPLEFT", 6, -(y + 4))
   note:SetShown(chapters[1] ~= nil)
   finish(l, n, chapters[1] and y + 4 + (tonumber(note:GetStringHeight()) or 28) + 6 or y)
+  l.sig, l.rowCount = sig, n
 end
 
 -- A zone's chapter page ------------------------------------------------------------------------------------------------
@@ -579,9 +662,14 @@ function Road.RefreshChapter()
   J.HideTimeline()
   local pw, ph = J.PageSize()
   local inner = pw - 2 * PAD
+  local _, _, stamp = ns.Book.DataStamp()
   local d = Road.Chapter(ck)
   local ch = J.Char()
-  c.sig = table.concat({ ck, ch and ch.events and #ch.events or 0, d.count.found, d.count.heard }, "|")
+  local trailPts = J.TrailPoints and J.TrailPoints(ch) or {}
+  local trailLastT = trailPts[#trailPts] and trailPts[#trailPts].t or 0
+  c.sig = table.concat({ ck, ch and ch.events and #ch.events or 0, J.eventRev or 0, #trailPts, trailLastT,
+    d.n or 0, d.count.found, d.count.heard, stamp }, "|")
+  if c.renderedSig == c.sig and c.renderedW == pw and c.renderedH == ph then return end
 
   -- The header: the zone, where it comes in your road.
   put(c.title, p, PAD, 14, inner)
@@ -673,6 +761,7 @@ function Road.RefreshChapter()
   if wide then rx, ry, rw = PAD + lw + GAP, top, inner - lw - GAP end
   local mapW = math.min(rw, MAP_MAX, math.floor((ph - ry - LEGEND_H - PAD) / ASPECT))
   local drawn = mapW >= MAP_MIN and ns.JourneyMap and showMap(c, d, mapW)
+  c.renderedSig, c.renderedW, c.renderedH = c.sig, pw, ph
   if c.map then c.map:SetShown(drawn and true or false) end
   for _, s in ipairs(c.legend.swatches) do s.dot:Hide(); s.text:Hide() end
   c.legend.note:SetShown(drawn and true or false)
@@ -717,14 +806,23 @@ end
 function Road.LayoutMoments(c, ck, zoneName, y, w)
   local p, J = c.frame, ns.Journey
   local engine = ns.UI.engine
-  local list = J.List and try(J.List, "all", function(_, _, zone)
-    return zone ~= nil and engine and engine:ZoneKey(zone) == ck
-  end) or {}
   local most, room = MOMENTS, tonumber(p:GetHeight())
   if room and room > 0 then most = math.max(1, math.min(MOMENTS, math.floor((room - y - 19 - 26 - 8) / 34))) end
-  local shown = {}
-  for _, it in ipairs(list) do
-    if it.ev and #shown < most then shown[#shown + 1] = it end
+  local ch = J.Char and J.Char() or nil
+  local mSig = table.concat({ tostring(ck), tostring(ch), ch and ch.events and #ch.events or 0,
+    J.eventRev or 0, most, tostring(ns.readingLocale or "") }, "|")
+  local shown
+  if c.momentsSig == mSig and c.momentsShown then
+    shown = c.momentsShown
+  else
+    local list = J.List and try(J.List, "all", function(_, _, zone)
+      return zone ~= nil and engine and engine:ZoneKey(zone) == ck
+    end, most) or {}
+    shown = {}
+    for _, it in ipairs(list) do
+      if it.ev and #shown < most then shown[#shown + 1] = it end
+    end
+    c.momentsSig, c.momentsShown = mSig, shown
   end
   c.momentHead:SetShown(#shown > 0)
   if #shown > 0 then
@@ -774,10 +872,7 @@ function Road.Open(ck)
   local J = ns.Journey
   Road.chapter, Road.moments = ck, false
   J.zoneOnly, J.zoneTitle = nil, nil
-  if Road.view then
-    Road.view.mapSig = nil   -- (you may have explored more, walked more)
-    if not ck then Road.view.frame:Hide() end
-  end
+  if Road.view and not ck then Road.view.frame:Hide() end
   if J.scroll and J.scroll.SetVerticalScroll then J.scroll:SetVerticalScroll(0) end
   if J.IsShown() then J.Refresh() else J.Show() end
   Road.RefreshSide()
@@ -794,6 +889,14 @@ function Road.RefreshStories()
   local l = Road.storySide
   if not l then return end
   local lines = Road.Storylines()
+  if l.lines == lines and l.rowCount then
+    for i = 1, l.rowCount do
+      local r = l.rows[i]
+      T.ShowMark(r.sel, r.ck == Road.story)
+      T.ShowMark(r.mark, false)
+    end
+    return lines
+  end
   local extra = ns.Book.extra
   for ck in pairs(extra) do if ck:sub(1, #STORY) == STORY then extra[ck] = nil end end
   local y = 0
@@ -828,14 +931,18 @@ function Road.RefreshStories()
     y = y + ROW_H + 2
   end
   finish(l, #lines, y)
+  l.lines, l.rowCount = lines, #lines
   Road.storyEmpty = #lines == 0
   return lines
 end
 
 -- The Storylines bookmark was opened: the one picked last, else the newest, on Found's page.
 function Road.ShowStories()
-  local lines = Road.RefreshStories()
-  local keep = Road.story and ns.Book.extra[Road.story]
+  local lines = Road.Storylines()
+  local keep = false
+  for _, sl in ipairs(lines) do
+    if STORY .. sl.id == Road.story then keep = true break end
+  end
   Road.story = keep and Road.story or (lines[1] and (STORY .. lines[1].id)) or nil
   Road.RefreshStories()
   ns.Book.chapter = Road.story or ns.Book.NONE

@@ -1,0 +1,73 @@
+{
+ "key": "quest:97918",
+ "type": "quest",
+ "name": "Camping 101: Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97918
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An engineer in Stormwind can teach you to build a Reagent Bot for your camp. You need to prove your skill in the craft before Sprite Jumpsprocket will share the plans. With this automaton, you and your allies can stay stocked with the supplies your spells demand.",
+ "sections": [
+  {
+   "title": "A Bot for Camp",
+   "body": "Sprite Jumpsprocket works in Stormwind and knows how to assemble a Reagent Bot. Once you have shown enough skill as an engineer, you can seek her out to learn the craft. The automaton keeps a camp supplied so you and your allies do not run short on spell materials. Townsfolk dislike camps in the streets, so you must head into the wilds to try it out. You will also need a campfire from a cook before you can set up.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches the Reagent Bot?",
+   "aliases": [
+    "who is sprite jumpsprocket",
+    "where to learn reagent bot",
+    "reagent bot trainer"
+   ],
+   "answer": "Sprite Jumpsprocket in Stormwind teaches engineers how to build a Reagent Bot once they have shown enough skill."
+  },
+  {
+   "q": "What does a Reagent Bot do?",
+   "aliases": [
+    "reagent bot purpose",
+    "why craft reagent bot",
+    "what is a reagent bot"
+   ],
+   "answer": "The automaton keeps your camp supplied so that you and your allies do not run out of the materials needed for spells."
+  },
+  {
+   "q": "Why can't I test my camp in Stormwind?",
+   "aliases": [
+    "camp in town",
+    "where to set up camp",
+    "campfire requirement"
+   ],
+   "answer": "Townsfolk do not like camps being set up in the middle of town, so you have to go out into the wilderness. You also need to learn how to make a campfire from a cook before you can start a camp."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, you can learn to build the Reagent Bot from Sprite Jumpsprocket in Stormwind once you have proven your skill."
+  }
+ ],
+ "keywords": [
+  "camp",
+  "campfire",
+  "camping 101",
+  "engineering",
+  "reagent bot",
+  "sprite jumpsprocket",
+  "stormwind"
+ ],
+ "related": [
+  "npc:sprite-jumpsprocket"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Camping 101: Engineering"
+ ]
+}

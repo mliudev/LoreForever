@@ -23,7 +23,7 @@ ns.JourneyMap = Map
 local L = ns.L
 local T = ns.Theme
 
-local WORLD, CONTINENT, ZONE = 1, 2, 3   -- UI map types
+local WORLD, CONTINENT, ZONE, DUNGEON = 1, 2, 3, 4   -- UI map types
 local ASPECT = 668 / 1002                -- height / width of the game's map art
 local ART_W = 1002                       -- the art's own width in pixels
 local DOT, DOT_FOCUS, HIT = 9, 12, 16    -- a bead, the one you're looking at, and the area that takes the mouse
@@ -127,6 +127,15 @@ function Map.Place(m, x, y)
       local r = rect(m, p.zone)
       if r then p.zx, p.zy = r[1] + x * (r[2] - r[1]), r[3] + y * (r[4] - r[3]) end
     end
+    if not p.zx then
+      local d = ancestor(m, DUNGEON)
+      if d == m then
+        p.zone, p.zx, p.zy = d, x, y
+      elseif d then
+        local r = rect(m, d)
+        if r then p.zone, p.zx, p.zy = d, r[1] + x * (r[2] - r[1]), r[3] + y * (r[4] - r[3]) end
+      end
+    end
     p.cont = ancestor(m, CONTINENT)
     local r = p.cont and rect(m, p.cont)
     if r then p.cx, p.cy = r[1] + x * (r[2] - r[1]), r[3] + y * (r[4] - r[3]) end
@@ -163,19 +172,54 @@ local function placeOf(m, x, y)
   return placed[k] or nil
 end
 
--- A zone's map by its name (for moments with no spot): every zone in the world, looked up once.
-local byName
-function Map.ZoneNamed(name)
-  if type(name) ~= "string" then return nil end
-  if not byName then
-    byName = {}
-    local here = try(api("GetBestMapForUnit"), "player")
-    local world = ancestor(here, WORLD) or 947
-    for _, z in ipairs(try(api("GetMapChildrenInfo"), world, ZONE, true) or {}) do
-      if type(z.name) == "string" and not byName[z.name] then byName[z.name] = z.mapID end
+-- A zone's (or dungeon's) map by its name (for moments and pins): every zone and dungeon across worlds, cached once populated.
+local byName, indexedWorlds
+local nameRev = 0
+local function ensureIndexed()
+  local here = try(api("GetBestMapForUnit"), "player")
+  local world = ancestor(here, WORLD)
+  if not byName or (world and indexedWorlds and not indexedWorlds[world]) then
+    local built = byName or {}
+    local seen = indexedWorlds or {}
+    local added, roots = {}, {}
+    for _, r in ipairs({ world or false, 947, 946 }) do
+      if r and not seen[r] and not added[r] then
+        added[r] = true
+        roots[#roots + 1] = r
+      end
+    end
+    local zoneType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.Zone) or ZONE
+    local dungeonType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.Dungeon) or DUNGEON
+    local before = next(built) ~= nil
+    local expanded = false
+    for _, t in ipairs({ zoneType, dungeonType }) do
+      for _, root in ipairs(roots) do
+        for _, z in ipairs(try(api("GetMapChildrenInfo"), root, t, true) or {}) do
+          if type(z.name) == "string" and not built[z.name] then
+            built[z.name] = z.mapID
+            expanded = true
+          end
+        end
+      end
+    end
+    if next(built) ~= nil then
+      for _, root in ipairs(roots) do seen[root] = true end
+      byName = built
+      indexedWorlds = seen
+      if not before or expanded then nameRev = nameRev + 1 end
     end
   end
-  return byName[name]
+end
+
+function Map.IndexVersion()
+  ensureIndexed()
+  return byName and nameRev or 0
+end
+
+function Map.ZoneNamed(name)
+  if type(name) ~= "string" then return nil end
+  ensureIndexed()
+  return byName and byName[name] or nil
 end
 
 function Map.Name(m) local i = info(m) return i and i.name end
@@ -1206,4 +1250,4 @@ function Map.Focus(f, moments, focus, whole, animate)
 end
 
 -- For the sim: forget cached map info (a test changes C_Map).
-function Map.Reset() infos, rects, zonesOf, byName, placed = {}, {}, {}, nil, {} end
+function Map.Reset() infos, rects, zonesOf, byName, indexedWorlds, nameRev, placed = {}, {}, {}, nil, nil, nameRev + 1, {} end

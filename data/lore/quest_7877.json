@@ -1,0 +1,55 @@
+{
+ "key": "quest:7877",
+ "type": "quest",
+ "name": "The Treasure of the Shen'dralar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7877
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In the Athenaeum, the Treasure of the Shen'dralar waits to be found. You are called back to those halls to seek it out and claim what is yours.",
+ "sections": [
+  {
+   "title": "Back to the Athenaeum",
+   "body": "Your path leads back to the Athenaeum. Somewhere within those halls lies the Treasure of the Shen'dralar, and it is yours to claim once you find it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I need to go for this quest?",
+   "aliases": [
+    "where to go",
+    "where is the treasure",
+    "athenaeum"
+   ],
+   "answer": "You need to return to the Athenaeum to find the Treasure of the Shen'dralar."
+  },
+  {
+   "q": "What am I looking for in the Athenaeum?",
+   "aliases": [
+    "what to find",
+    "shen'dralar treasure",
+    "what is the goal"
+   ],
+   "answer": "You are looking for the Treasure of the Shen'dralar, which waits there for you to claim."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "athenaeum",
+  "claim",
+  "shen'dralar",
+  "treasure",
+  "treasure of the shen'dralar"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Treasure of the Shen'dralar"
+ ]
+}

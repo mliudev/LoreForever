@@ -1,0 +1,77 @@
+{
+ "key": "quest:94240",
+ "type": "quest",
+ "name": "Craftsman's Writ: Herbalist's Gloves",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94240
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded-ink writ calls for a pair of Herbalist's Gloves. The note names a delivery spot and promises payment, and it can be passed along to another carrier. You must keep the writ in hand to settle the order.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Someone has penned an order for Herbalist's Gloves in fading ink. The note sets out where to bring the goods and what they will pay. Anyone may carry the paper, since its terms allow it to change hands. You will need the writ itself with you when you meet the buyer.",
+   "spoiler": 0
+  },
+  {
+   "title": "By the Lake",
+   "body": "Murache waits on a hillside above a lake full of monstrous plant creatures. He has watched the beasts for days, hoping to learn new ways of herbalism and farming. Handling them barehanded left his fingers full of thorns for hours, so the gloves are meant to keep him safe.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Can someone else take this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, the note states that it is transferable. Another carrier can take it and make the delivery."
+  },
+  {
+   "q": "What do I need to bring for the delivery?",
+   "aliases": [
+    "what does the writ ask for",
+    "what items do i need",
+    "herbalist's gloves writ"
+   ],
+   "answer": "You need a pair of Herbalist's Gloves. You must also have the writ in your possession when you arrive."
+  },
+  {
+   "q": "Where do I deliver the gloves?",
+   "aliases": [
+    "delivery location",
+    "where is the buyer",
+    "where to go"
+   ],
+   "answer": "The writ lists the delivery location, which is marked on your map."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Herbalism",
+   "text": "As an herbalist, you know the value of sturdy gloves when dealing with thorny plants. This writ puts a pair of Herbalist's Gloves into the hands of someone studying strange flora."
+  }
+ ],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "gloves",
+  "herbalism",
+  "herbalist's gloves",
+  "murache",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Herbalist's Gloves"
+ ]
+}

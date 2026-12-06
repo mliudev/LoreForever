@@ -31,14 +31,15 @@
    "answer": "The Horde sacked Stormwind during the First War, leaving the city and its waterways in ruins. The Canals were restored when the capital was rebuilt after the Second War."
   },
   {
-   "q": "Is there really a monster in the Stormwind canals?",
+   "q": "Is it safe to swim in the Stormwind canals?",
    "aliases": [
     "stormwind crocodile",
     "canal alligator",
     "sewer beast",
-    "white crocolisk"
+    "white crocolisk",
+    "safe to swim in canals"
    ],
-   "answer": "No one can say for certain. Rumors tell of a massive white crocolisk lurking in the waterways, though guards and residents often dismiss the tales as tavern gossip. Reports continue, and adventurers are warned not to fall in."
+   "answer": "Mostly, yes—the Stormwind City Guard patrols the waterways—but watch for the Sewer Beast, a rare level 50 white crocolisk that occasionally prowls the canals and is dangerous to lower-level swimmers."
   },
   {
    "q": "Where is the entrance to the Stockade located?",
