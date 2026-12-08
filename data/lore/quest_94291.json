@@ -1,0 +1,62 @@
+{
+ "key": "quest:94291",
+ "type": "quest",
+ "name": "Craftsman's Writ: Dark Iron Bomb",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94291
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks you to deliver one Dark Iron Bomb to a waiting customer. The note sets out the delivery spot and the payment. You must keep the writ with you to close the deal.",
+ "sections": [
+  {
+   "title": "A Faded Delivery Note",
+   "body": "The customer's ink has faded, yet the terms on the parchment are plain. You are to bring one Dark Iron Bomb to the spot marked on your map. Anyone holding this transferable writ can make the handoff, so keep it in your pack until payment is settled.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "what does this writ ask for?",
+   "aliases": [
+    "dark iron bomb writ",
+    "what do i need to deliver"
+   ],
+   "answer": "The note calls for one Dark Iron Bomb. You must bring it to the delivery spot marked on your map."
+  },
+  {
+   "q": "can someone else deliver this?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable. Whoever holds it can complete the delivery and collect the payment."
+  },
+  {
+   "q": "do i need to keep the note?",
+   "aliases": [
+    "keep the writ",
+    "need writ in bag"
+   ],
+   "answer": "You must have the writ in your possession when you hand over the Dark Iron Bomb. Without the paper, the transaction cannot be finished."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "dark iron bomb",
+  "delivery",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Dark Iron Bomb"
+ ]
+}

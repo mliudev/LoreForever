@@ -1,0 +1,66 @@
+{
+ "key": "quest:94230",
+ "type": "quest",
+ "name": "Craftsman's Writ: Explosive Sheep",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94230
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks you to deliver one Explosive Sheep to a waiting customer. The writ names the delivery spot and the payment offered, and it can be passed on to another hand. You must carry the note with you to settle the deal.",
+ "sections": [
+  {
+   "title": "A Faded Craftsman's Note",
+   "body": "Someone has written out an order in faded ink for a single Explosive Sheep. The paper sets out where the delivery must go and what the buyer will pay for it, and a line at the bottom notes that the writ itself is transferable. To close the trade, you need to bring both the requested sheep and the writ to the marked spot.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is requested",
+    "explosive sheep writ",
+    "what do I need"
+   ],
+   "answer": "The faded note asks for one Explosive Sheep, delivered to the spot marked for you."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade craftsman's writ",
+    "give writ away"
+   ],
+   "answer": "Yes, a note at the bottom of the paper states that the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the note with me?",
+   "aliases": [
+    "keep writ in bag",
+    "need writ to finish",
+    "deliver without writ"
+   ],
+   "answer": "You must have the writ in your possession when you make the delivery to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "explosive sheep",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Explosive Sheep"
+ ]
+}

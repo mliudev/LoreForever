@@ -1,0 +1,43 @@
+{
+ "key": "subzone:malorne-s-retreat",
+ "type": "subzone",
+ "name": "Malorne's Retreat",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "High in Mount Hyjal, Malorne's Retreat bears the name of the ancient stag Wild God. Demons struck down Malorne's shrine monuments during the Third War, leaving quiet ground watched by mountain spirits.",
+ "sections": [
+  {
+   "title": "Remembering the White Stag",
+   "body": "Mount Hyjal holds deep ties to Azeroth's Wild Gods and the druids who revere them. During the Burning Legion's assault in the Third War, demons toppled a statue of Malorne from its mountain shrine and cast its crystal bauble down toward Felwood. Peaceful glades such as Malorne's Retreat preserve his name amid the mountain's slow healing.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who was Malorne?",
+   "aliases": [
+    "malorne stag",
+    "malorne hyjal"
+   ],
+   "answer": "Malorne is the ancient white stag among the Wild Gods, honored with a shrine on Mount Hyjal whose statue demons toppled during the Third War."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "malorne",
+  "malorne's retreat",
+  "mount hyjal",
+  "wild gods"
+ ],
+ "related": [
+  "zone:hyjal",
+  "npc:jereman"
+ ],
+ "attribution": [
+  "In-game lore: Malorne's Retreat"
+ ],
+ "style": 2
+}

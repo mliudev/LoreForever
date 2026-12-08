@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Memory Mist",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    96303
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "60",
+  "faction": null,
+  "start": "Thisalee Crow",
+  "end": "Thisalee Crow"
  },
  "summary": "Around Nordrassil, ancestral spirits from the great battle at Hyjal still linger. These wisps remain caught in the root canopy above the well, unable to pass on. You are asked to take an enchanted branch, free five of their wills, and bring the branch back.",
  "sections": [

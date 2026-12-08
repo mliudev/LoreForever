@@ -1,0 +1,66 @@
+{
+ "key": "quest:95771",
+ "type": "quest",
+ "name": "A Taste of Darkness",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95771
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Someone who has turned from the Light sees promise in your strength. They offer you a taste of shadow and the damned, hoping it will change how you see the world.",
+ "sections": [
+  {
+   "title": "A Different Path",
+   "body": "A speaker who doubts the Light watches your strength as a fighter. They say the brothers in the cathedral cannot show you everything. Beyond their teachings lie the powers of shadow and the damned. They pass something on to you, just as it was once passed to them, hoping a taste of that power will shift your view.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the speaker reject the Light?",
+   "aliases": [
+    "why not the light",
+    "cathedral brothers",
+    "powers beyond light"
+   ],
+   "answer": "They believe serving the Light wastes a great fighter's strength. In their eyes, the brothers in the cathedral cannot show you the powers of shadow and the damned."
+  },
+  {
+   "q": "What are they offering you?",
+   "aliases": [
+    "what is passed to me",
+    "taste of power",
+    "shadow power"
+   ],
+   "answer": "They pass along a token of shadow and the damned, just as it was once passed to them. They hope a taste of that power will change your perspective."
+  },
+  {
+   "q": "Why do they think you will understand?",
+   "aliases": [
+    "why me",
+    "change my perspective"
+   ],
+   "answer": "They see you as a great fighter. They believe that after you have seen enough of the world, you will come to understand these powers as they have."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cathedral",
+  "light",
+  "shadow",
+  "taste of darkness",
+  "the damned"
+ ],
+ "related": [
+  "topic:light",
+  "quest:376"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Taste of Darkness"
+ ]
+}

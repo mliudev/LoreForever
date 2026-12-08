@@ -1,0 +1,61 @@
+{
+ "key": "npc:jereman",
+ "type": "npc",
+ "name": "Jereman",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "Known to mortals as the Queen of Corvids, Jereman is a sharp-witted Wild God of Mount Hyjal. She takes crow form, shuns solemn duties, and watches quietly over the mountain's shifting dangers.",
+ "sections": [
+  {
+   "title": "The Queen of Corvids",
+   "body": "Capable of wearing many shapes, Jereman delights in mortal nicknames and speaks of herself with playful pride. Though she fought both when the world was sundered and in the Battle of Mount Hyjal, she prefers staying in the footnotes of history. Around the mountain, she enjoys following Shalla'kal's mischievous kittens.\n\nAt the Cradle of Tranquility, touching a crow effigy on the old bridge calls her forth.",
+   "spoiler": 0
+  },
+  {
+   "title": "Shadow Over the Wild Gods",
+   "body": "When the owl demigod Velician falls, Jereman recognizes how grave a threat stalks Mount Hyjal. She guides travelers to fellow Wild Gods such as Marrosis, Renalard, and Kala'th so Ketharas can counter stolen divine magic.\n\nEven after barely escaping captivity at Nordrassil Lodge, she turns her gaze back to the summit to account for her silent kin.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Jereman?",
+   "aliases": [
+    "queen of corvids",
+    "who is jereman"
+   ],
+   "answer": "Jereman is a Wild God on Mount Hyjal who often appears as a crow and is called the Queen of Corvids by mortals."
+  },
+  {
+   "q": "Where can travelers meet Jereman?",
+   "aliases": [
+    "find jereman",
+    "where is jereman"
+   ],
+   "answer": "Touch the crow effigy on the old bridge overlooking the Cradle of Tranquility to call Jereman."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cradle of tranquility",
+  "jereman",
+  "mount hyjal",
+  "queen of corvids",
+  "wild gods"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:cradle-of-tranquility",
+  "npc:ketharas",
+  "quest:96931",
+  "quest:99670"
+ ],
+ "attribution": [
+  "In-game lore: Jereman"
+ ],
+ "style": 2
+}

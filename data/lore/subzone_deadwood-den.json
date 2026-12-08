@@ -1,0 +1,57 @@
+{
+ "key": "subzone:deadwood-den",
+ "type": "subzone",
+ "name": "Deadwood Den",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "Inside Deadwood Den, corrupted furbolgs brew foul magic and hold Barkskin captives. Chieftain Deeproar commands wardens and death mystics from dark tunnels around a tainted pool, while a pure snowmelt pond lies outside.",
+ "sections": [
+  {
+   "title": "Rot Beneath the Trees",
+   "body": "Unlike the Barkskin tribe, the Deadwood gave way to rage and fel corruption. Inside their den, Deadwood Death Mystics tend bubbling cauldrons and foul the water flowing from the cavern depths. Heavily armed wardens guard iron cages holding Barkskin mothers and cubs.\n\nBarkskin warriors call on travelers to strike at the den's heart. Slaying the mystics, purifying the water, and bringing down Chieftain Deeproar eases the pressure on the mountain's true guardians.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who rules Deadwood Den?",
+   "aliases": [
+    "deadwood leader",
+    "chieftain deeproar"
+   ],
+   "answer": "Chieftain Deeproar leads the corrupted Deadwood furbolgs inside Deadwood Den, backed by wardens, totemics, and death mystics."
+  },
+  {
+   "q": "Why do the Barkskin fight the Deadwood?",
+   "aliases": [
+    "barkskin vs deadwood",
+    "deadwood prisoners"
+   ],
+   "answer": "The corrupted Deadwood foul the mountain's waters and trap Barkskin furbolgs in cages inside their den."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin",
+  "chieftain deeproar",
+  "deadwood",
+  "deadwood den",
+  "furbolg",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:barkskin-burrow",
+  "npc:brerufa",
+  "npc:elder-mistpaw",
+  "quest:91696",
+  "quest:91698"
+ ],
+ "attribution": [
+  "In-game lore: Deadwood Den"
+ ],
+ "style": 2
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:97204",
+ "type": "quest",
+ "name": "Learning to Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97204
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kar Stormsinger offers to teach you how to ride a kodo in Mulgore. Once you pay his fee and finish the training, Harb will give you a mount of your own. Different beasts across the world each call for their own riding skill and trainer.",
+ "sections": [
+  {
+   "title": "Training with Kar Stormsinger",
+   "body": "You have grown seasoned enough as an adventurer to learn kodo riding in Mulgore. Kar Stormsinger is ready to instruct you, though you must bring enough coin to pay his fee. Afterward, Harb will provide a mount without charge, and you can buy more later if you wish. Other creatures in the wider world require their own trainers, yet Kar is known as the finest riding teacher in all of Mulgore.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches kodo riding in Mulgore?",
+   "aliases": [
+    "kodo riding trainer",
+    "who is kar stormsinger",
+    "riding teacher mulgore"
+   ],
+   "answer": "Kar Stormsinger teaches kodo riding in Mulgore. He is known as the finest riding teacher in the land, and he trains seasoned adventurers for a fee."
+  },
+  {
+   "q": "How do I get a kodo mount?",
+   "aliases": [
+    "free kodo mount",
+    "where to get kodo",
+    "who is harb"
+   ],
+   "answer": "Once you pay Kar Stormsinger and finish your training with him, Harb will give you a mount at no charge. After that, you can also buy additional mounts whenever you like."
+  },
+  {
+   "q": "Can I ride other creatures with this training?",
+   "aliases": [
+    "other mounts",
+    "different riding skills",
+    "ride other animals"
+   ],
+   "answer": "No, kodo training only covers kodos. Other creatures across the world each require their own riding skill, and you will need to find a separate trainer for each one."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "apprentice riding",
+  "earthmother",
+  "harb",
+  "kar stormsinger",
+  "kodo",
+  "mount",
+  "mulgore",
+  "riding"
+ ],
+ "related": [
+  "zone:mulgore"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Learning to Ride"
+ ]
+}

@@ -1,0 +1,96 @@
+{
+ "key": "dungeon:the-barrow-deeps",
+ "type": "dungeon",
+ "name": "The Barrow Deeps",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": [
+   "Barrow Deeps",
+   "Barrow Deeps (instance)"
+  ],
+  "levels": "60",
+  "aliases": [
+   "Barrow Deeps"
+  ],
+  "bosses": [
+   "Amethrax",
+   "Chillhowl",
+   "Deepscar Matriarch",
+   "Del'lynar Songwood",
+   "Elder Tangleclaw",
+   "Khalith the Dreadspinner",
+   "Ravus and Darlissa",
+   "Sonya Darkhallow"
+  ]
+ },
+ "summary": "Beneath Mount Hyjal, The Barrow Deeps wind through ancient prisons where madness now stirs. Ten champions gather to face eight formidable foes while the Watchers outside ask for help restoring order below.",
+ "sections": [
+  {
+   "title": "Prisons Beneath the Mountain",
+   "body": "For ten thousand years, Illidan Stormrage lay chained in these subterranean halls until Tyrande Whisperwind freed him during the Third War. Generations of Druids of the Claw also slumbered here in bear form, bound to the Emerald Dream.\n\nToday, the Watchers guard the approach under Nelanna Keeneye. She grants shelter to newcomers yet withholds full aid unless they brave the caverns to restore order.",
+   "spoiler": 0
+  },
+  {
+   "title": "Eight Trials in the Dark",
+   "body": "Only well-armed bands of ten heroes survive the warrens deep beneath the mountain. Amethrax and Chillhowl prowl the lower passages. Deepscar Matriarch and Khalith the Dreadspinner lurk alongside corrupted spirits and beasts.\n\nDeeper still wait Del'lynar Songwood and Elder Tangleclaw. Sonya Darkhallow guards the inner depths beside the twin threat of Ravus and Darlissa. Those who defeat all eight earn the title Conqueror of the Deeps.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who guards the entrance to The Barrow Deeps?",
+   "aliases": [
+    "nelanna keeneye",
+    "barrow deeps watchers"
+   ],
+   "answer": "Nelanna Keeneye and the Watchers offer shelter outside The Barrow Deeps and aid those who help restore order inside."
+  },
+  {
+   "q": "Who are the bosses in The Barrow Deeps?",
+   "aliases": [
+    "barrow deeps bosses",
+    "conqueror of the deeps"
+   ],
+   "answer": "Eight foes rule the depths: Amethrax, Chillhowl, Deepscar Matriarch, Del'lynar Songwood, Elder Tangleclaw, Khalith the Dreadspinner, Ravus and Darlissa, and Sonya Darkhallow. Defeating all eight fulfills Conqueror of the Deeps."
+  },
+  {
+   "q": "How large a war band enters The Barrow Deeps?",
+   "aliases": [
+    "barrow deeps size",
+    "how many players barrow deeps"
+   ],
+   "answer": "The Barrow Deeps calls for a seasoned war band of ten champions."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you walk halls where Druids of the Claw slept for millennia and where Illidan Stormrage waited out ten thousand years of captivity."
+  }
+ ],
+ "keywords": [
+  "amethrax",
+  "barrow deeps",
+  "chillhowl",
+  "conqueror of the deeps",
+  "deepscar matriarch",
+  "del'lynar songwood",
+  "elder tangleclaw",
+  "khalith the dreadspinner",
+  "mount hyjal",
+  "nelanna keeneye",
+  "ravus and darlissa",
+  "sonya darkhallow",
+  "the barrow deeps"
+ ],
+ "related": [
+  "zone:hyjal",
+  "dungeon:hyjal-summit"
+ ],
+ "attribution": [
+  "Barrow Deeps",
+  "In-game lore: The Barrow Deeps"
+ ],
+ "style": 2
+}

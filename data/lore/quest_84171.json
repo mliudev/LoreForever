@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Mokvar, a figure in Orgrimmar, is ready to trade with you for your help. You have proven reliable so far, and he offers to exchange your Wildheart Belt and Wildheart Gloves. Freeing him from his cursed fate promises even greater items ahead.",
+ "summary": "Mokvar, a figure in Orgrimmar, is ready to trade with you for your help. You have proven reliable so far, and he offers to exchange your Wildheart Belt and Wildheart Gloves. If you both see his predicament through, he promises to make the rest of the pieces available.",
  "sections": [
   {
    "title": "A Trade in Orgrimmar",
-   "body": "In Orgrimmar, Mokvar holds to his side of the bargain. He trusts your help in his predicament, yet he prefers to pay you according to what you have shown. Bring him a Wildheart Belt and a set of Wildheart Gloves, and he will make the exchange. See his trouble through to the end, and he promises the rest of the pieces and items of great power.",
+   "body": "In Orgrimmar, Mokvar holds to his side of the bargain. He trusts your help in his predicament, yet he prefers to pay you according to what you have shown. Bring him a Wildheart Belt and a set of Wildheart Gloves, and he will make the exchange. Stay the course with him, and the remaining pieces will follow.",
    "spoiler": 0
   }
  ],
@@ -42,7 +42,7 @@
     "what do i get from mokvar",
     "why help mokvar"
    ],
-   "answer": "He will exchange your belt and gloves now. If you see things through and free him from his cursed fate, he promises to make the rest of the pieces and items of great power available to you."
+   "answer": "He will exchange your belt and gloves now, and he promises the remaining pieces once you see his predicament through."
   }
  ],
  "angles": [],

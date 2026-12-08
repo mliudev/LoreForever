@@ -56,10 +56,11 @@ local function try(fn, ...)
   if ok then return a, b, c, d end
 end
 local function api(name) return _G.C_Map and _G.C_Map[name] end
+local function lower(s) return ns.Engine and ns.Engine.lower and ns.Engine.lower(s) or string.lower(s) end
 
 -- Places ---------------------------------------------------------------------------------------------------------------
 
-local infos, rects = {}, {}
+local infos, rects, arts = {}, {}, {}
 local function info(m)
   if not m then return nil end
   if infos[m] == nil then infos[m] = try(api("GetMapInfo"), m) or false end
@@ -225,6 +226,161 @@ end
 function Map.Name(m) local i = info(m) return i and i.name end
 function Map.Continent(m) return ancestor(m, CONTINENT) end
 
+local function validLayer(L1)
+  return type(L1) == "table" and (L1.layerWidth or 0) > 0 and (L1.layerHeight or 0) > 0
+    and (L1.tileWidth or 0) > 0 and (L1.tileHeight or 0) > 0
+end
+
+-- True when the client has at least one map art layer and texture for map m.
+local function hasArt(m)
+  if not m then return false end
+  if arts[m] == nil then
+    local layers = try(api("GetMapArtLayers"), m)
+    local L1 = type(layers) == "table" and layers[1]
+    local tex = validLayer(L1) and try(api("GetMapArtLayerTextures"), m, 1)
+    arts[m] = type(tex) == "table" and #tex > 0
+  end
+  return arts[m]
+end
+
+local function parentZoneMap(m)
+  local cur = info(m) and info(m).parentMapID
+  for _ = 1, 8 do
+    local i = info(cur)
+    if not i then return nil end
+    if i.mapType == ZONE and hasArt(cur) then return cur end
+    if (i.mapType or 0) < ZONE then return nil end
+    cur = i.parentMapID
+  end
+end
+
+local function lookupSpot(tbl, raw)
+  if type(raw) ~= "string" or raw == "" then return nil end
+  local k = lower(raw)
+  if tbl[k] then return tbl[k] end
+  local noThe = k:gsub("^the%s+", "")
+  if tbl[noThe] then return tbl[noThe] end
+  local base = k:match("^(.-)%s*:%s+.+$") or k:match("^(.-)%s+%-%s+.+$")
+  if base then
+    return tbl[base] or tbl[(base:gsub("^the%s+", ""))]
+  end
+end
+
+local function dungeonSpot(name)
+  local tbl = ns.DungeonSpots
+  if type(name) ~= "string" or name == "" or type(tbl) ~= "table" then return nil end
+  local direct = lookupSpot(tbl, name)
+  if direct then return direct end
+  local db = ns.DB
+  local idx = db and db.index
+  if not idx then return nil end
+  local k = lower(name)
+  local noThe = k:gsub("^the%s+", "")
+  local base = k:match("^(.-)%s*:%s+.+$") or k:match("^(.-)%s+%-%s+.+$")
+  if type(idx.name) == "table" and type(db.entries) == "table" then
+    for _, probe in ipairs({ k, noThe, base or false }) do
+      local ek = probe and idx.name[probe]
+      local e = ek and db.entries[ek]
+      if e then
+        local hit = lookupSpot(tbl, e.en or e.n)
+        if hit then return hit end
+      end
+    end
+  end
+  if type(idx.areaClash) == "table" then
+    for _, probe in ipairs({ k, noThe, base or false }) do
+      local list = probe and idx.areaClash[probe]
+      if type(list) == "table" then
+        for _, en in ipairs(list) do
+          local hit = lookupSpot(tbl, en)
+          if hit then return hit end
+        end
+      end
+    end
+  end
+  local getArea = api("GetAreaInfo")
+  if type(getArea) == "function" and type(idx.areaName) == "table" then
+    for id, english in pairs(idx.areaName) do
+      local ok, loc = pcall(getArea, id)
+      if ok and type(loc) == "string" and loc ~= "" then
+        local ln = lower(loc)
+        if ln == k or ln == noThe or (base and ln == base) then
+          local hit = lookupSpot(tbl, english)
+          if hit then return hit end
+        end
+      end
+    end
+  end
+end
+
+local function zoneMapNamed(enName)
+  if type(enName) ~= "string" or enName == "" then return nil end
+  local zm = Map.ZoneNamed(enName)
+  if zm and hasArt(zm) then return zm end
+  local db = ns.DB
+  local idx = db and db.index
+  local getArea = api("GetAreaInfo")
+  if idx and type(idx.areaName) == "table" and type(getArea) == "function" then
+    local want = lower(enName)
+    for id, english in pairs(idx.areaName) do
+      if lower(english) == want then
+        local ok, loc = pcall(getArea, id)
+        if ok and type(loc) == "string" and loc ~= "" then
+          local lm = Map.ZoneNamed(loc)
+          if lm and hasArt(lm) then return lm end
+        end
+      end
+    end
+  end
+end
+
+local function dbParentZone(name, focus)
+  local db = ns.DB
+  if not (db and db.entries and db.zones) then return nil end
+  local function zoneOfKey(k)
+    local e = k and db.entries[k]
+    local z = e and e.z and db.zones[e.z]
+    if z and z.t ~= "dungeon" then
+      local pm = type(z.n) == "string" and Map.ZoneNamed(z.n) or nil
+      if pm and hasArt(pm) then return pm end
+      if db.index and type(db.index.mapId) == "table" then
+        local zk = "zone:" .. e.z
+        for mid, v in pairs(db.index.mapId) do
+          if v == zk and hasArt(mid) then return mid end
+        end
+      end
+    end
+  end
+  if type(name) == "string" and name ~= "" and db.index and db.index.name then
+    local k = lower(name)
+    local pm = zoneOfKey(db.index.name[k]) or zoneOfKey(db.index.name[(k:gsub("^the%s+", ""))])
+    if pm then return pm end
+  end
+  return (focus and (zoneOfKey(focus.place) or zoneOfKey(focus.key))) or nil
+end
+
+-- Resolve a focus moment to a renderable map ID, optional entrance spot on its overworld parent zone, and whether a
+-- parent fallback was used (e.g. Classic dungeons that lack interior map art).
+local function resolveZone(focus)
+  local name = focus.zoneName
+  local m = Map.ZoneNamed(name)
+  if m and hasArt(m) then return m, nil, false end
+  local ds = dungeonSpot(name)
+  local dsZone = ds and ((ds.m and hasArt(ds.m) and ds.m) or zoneMapNamed(ds.z))
+  if dsZone and not hasArt(dsZone) then dsZone = nil end
+  local pm = (m and parentZoneMap(m)) or dsZone or dbParentZone(name, focus)
+  if pm then
+    local ent = ds and ds.x and ds.y and (pm == dsZone or (ds.m and pm == ds.m) or Map.Name(pm) == ds.z)
+      and Map.Place(pm, ds.x / 100, ds.y / 100) or nil
+    return pm, ent, true
+  end
+  if m then
+    local cont = ancestor(m, CONTINENT)
+    if cont and hasArt(cont) then return cont, nil, true end
+  end
+  return m, nil, false
+end
+
 -- Art --------------------------------------------------------------------------------------------------------------------
 
 local have = {}
@@ -313,7 +469,7 @@ local function art(f, m, W, H)
   local L1 = type(layers) == "table" and layers[1]
   local tex = L1 and try(api("GetMapArtLayerTextures"), m, 1)
   local n, pieces = 0, 0
-  if L1 and type(tex) == "table" and (L1.layerWidth or 0) > 0 and (L1.tileWidth or 0) > 0 then
+  if validLayer(L1) and type(tex) == "table" then
     local sx, sy = W / L1.layerWidth, H / L1.layerHeight
     local cols = math.ceil(L1.layerWidth / L1.tileWidth)
     for i, id in ipairs(tex) do
@@ -727,15 +883,24 @@ local function place(t, f, x, y)
   t:Show()
 end
 
-local function placeFocus(f)
+local function focusPoint(f)
   local c = f.focus and f.clusterOf and f.clusterOf[f.focus]
+  if c then return c.x, c.y, c end
+  if f.focusSpot then
+    local ex, ey = onMap(f, f.focusSpot)
+    if ex then return ex * f.w * (f.zoom or 1), ey * f.h * (f.zoom or 1), nil end
+  end
+end
+
+local function placeFocus(f)
+  local fx, fy, c = focusPoint(f)
   if f.focusMarker and f.focusMarker.cluster then look(f, f.focusMarker, false) end
   f.focusMarker = c and c.button or nil
-  if c then
-    look(f, c.button, true)
-    local col = f.focus.color or ROAD
+  if c then look(f, c.button, true) end
+  if fx then
+    local col = (f.focus and f.focus.color) or ROAD
     for _, t in ipairs({ f.glow, f.ring, f.pulseRing }) do
-      place(t, f, c.x, c.y)
+      place(t, f, fx, fy)
       t:SetVertexColor(col[1], col[2], col[3], 1)
     end
     f.ring:SetVertexColor(T.rgba(T.color.mapRing))
@@ -763,36 +928,15 @@ local function placeFocus(f)
   hideFrom(f.links, n)
 end
 
--- Spots pinned with Willo (LOR-672, Map.SetPins): a blue bead in a white ring each, over the moments, on the map shown
--- (a pin on another zone waits until that zone, or the whole journey, is shown). The mouse names it; a right-click
--- takes it off (PinArrive.PinMouseUp), and a left-click does nothing (a pin has no lore of its own).
-local PIN = 11
+-- Spots pinned with Willo (LOR-672 / LOR-1813, Map.SetPins): the Moonwell Wisp Medallion over the moments, on the map
+-- shown (a pin on another zone waits until that zone, or the whole journey, is shown). Hovering scales up and lights
+-- a warm moonwell rim; a right-click takes it off (PinArrive.PinMouseUp).
+local PIN, PIN_HOVER, PIN_HIT = 22, 28, 26
 local function pinMarker(f, i)
   local b = f.pinMarkers[i]
   if b then return b end
-  b = CreateFrame("Button", nil, f.pins)
-  b:SetSize(HIT, HIT)
+  b = T.CreateWilloPin(f.pins, { kind = "Button", size = PIN, hoverSize = PIN_HOVER, hitSize = PIN_HIT })
   b:SetFrameLevel((tonumber(f.pins:GetFrameLevel()) or 1) + 3)
-  b.ring = smooth(texture(b, "BACKGROUND", 0, DISC, WHITE))
-  b.ring:SetPoint("CENTER")
-  b.ring:SetSize(PIN + 4, PIN + 4)
-  b.ring:SetVertexColor(T.rgba(T.color.mapRing))
-  b.dot = smooth(texture(b, "ARTWORK", 0, DISC, WHITE))
-  b.dot:SetPoint("CENTER")
-  b.dot:SetSize(PIN, PIN)
-  b.dot:SetVertexColor(T.rgba(T.color.mapPin))
-  b:SetScript("OnEnter", function(self)
-    local pin = self.pin
-    if not pin then return end
-    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    GameTooltip:AddLine(pin.title or "")
-    if pin.sub and pin.sub ~= "" then T.Tip(pin.sub, "tipText", true) end
-    if pin.foot and pin.foot ~= "" then T.Tip(pin.foot, "tipDim", true) end
-    T.Tip(L["Right-click to remove"], "tipDim", true)
-    GameTooltip:Show()
-  end)
-  b:SetScript("OnLeave", function() GameTooltip:Hide() end)
-  b:SetScript("OnMouseUp", function(self, button) if ns.PinArrive then ns.PinArrive.PinMouseUp(self, button) end end)
   f.pinMarkers[i] = b
   return b
 end
@@ -1195,9 +1339,16 @@ function Map.Focus(f, moments, focus, whole, animate)
   f.wholeButton:SetText(whole and L["This zone"] or L["Whole journey"])
   fit(f.wholeButton, 60)
   local sp = focus.spot
-  local cont = whole and (sp and sp.cont or Map.Continent(Map.ZoneNamed(focus.zoneName)))
+  local zoneMap, fbSpot, fallback
+  if sp and sp.zone and hasArt(sp.zone) then
+    zoneMap, fbSpot, fallback = sp.zone, nil, false
+  else
+    zoneMap, fbSpot, fallback = resolveZone(focus)
+    if not zoneMap and sp and sp.zone then zoneMap, fallback = sp.zone, false end
+  end
+  local cont = whole and ((sp and sp.cont and hasArt(sp.cont) and sp.cont) or Map.Continent(zoneMap))
   whole = cont and true or false   -- no continent to show: the zone, as it is
-  local target = cont or (sp and sp.zone or Map.ZoneNamed(focus.zoneName))
+  local target = cont or zoneMap
   local fresh = target ~= f.target or (whole and true or false) ~= (f.whole and true or false)
   if fresh then
     f.zoom, f.ox, f.oy, f.progress, f.anim, f.drawing, f.drag = 1, 0, 0, nil, nil, nil, nil
@@ -1205,14 +1356,27 @@ function Map.Focus(f, moments, focus, whole, animate)
   if fresh or moments ~= f.moments or f.dirty then
     f.target, f.whole, f.moments, f.dirty = target, whole and true or false, moments, nil
     build(f)
-    f.focus = nil
+    f.focus, f.focusSpot = nil, nil
     layout(f)
   end
   -- Another moment (not the same one again after the page refreshed as you play).
   local moved = fresh or focus.ev ~= f.focusEv or (focus.ev == nil and focus ~= f.focus)
-  f.focus, f.focusEv = focus, focus.ev
-  local c = f.clusterOf[focus]
-  local place = tostring(Map.Name(target) or focus.zoneName or ""):gsub("|", "||")
+  f.focus, f.focusEv, f.focusSpot = focus, focus.ev, fbSpot
+  local fx, fy, c = focusPoint(f)
+  local targetName = Map.Name(target)
+  if (not targetName or targetName == "") and not whole and fallback then
+    local ds = dungeonSpot(focus.zoneName)
+    if ds and type(ds.z) == "string" and ds.z ~= "" then targetName = ds.z end
+  end
+  local origName = focus.zoneName
+  local place
+  if not whole and fallback and type(origName) == "string" and origName ~= ""
+      and type(targetName) == "string" and targetName ~= "" and origName ~= targetName then
+    place = origName .. " (" .. targetName .. ")"
+  else
+    place = targetName or origName or ""
+  end
+  place = tostring(place):gsub("|", "||")
   local what = c and tostring(focus.title or ""):gsub("|", "||") or L["No exact spot recorded"]
   f.caption:SetText(T.code.gold .. place .. "|r  " .. what)
   -- The road reaches the focus, or the last point before it when it has no spot here.
@@ -1224,7 +1388,7 @@ function Map.Focus(f, moments, focus, whole, animate)
   end
   f.related = f.opts.related and f.opts.related(focus) or nil
   placeFocus(f)
-  if c and f.pulse then
+  if fx and f.pulse then
     if moved or not (f.pulse.IsPlaying and f.pulse:IsPlaying()) then
       f.pulse:Stop()
       f.pulse:Play()
@@ -1244,10 +1408,10 @@ function Map.Focus(f, moments, focus, whole, animate)
     f.drawing, f.drawTo, f.progress = nil, nil, to
     drawRoad(f)
   end
-  if c and moved and not (f.anim and f.anim.zoom) then follow(f, c.x, c.y) end
+  if fx and moved and not (f.anim and f.anim.zoom) then follow(f, fx, fy) end
   zoomButtons(f)
   return target
 end
 
 -- For the sim: forget cached map info (a test changes C_Map).
-function Map.Reset() infos, rects, zonesOf, byName, indexedWorlds, nameRev, placed = {}, {}, {}, nil, nil, nameRev + 1, {} end
+function Map.Reset() infos, rects, arts, zonesOf, byName, indexedWorlds, nameRev, placed = {}, {}, {}, {}, nil, nil, nameRev + 1, {} end

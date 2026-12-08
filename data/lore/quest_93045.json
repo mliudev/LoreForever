@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "A sickly light spreads from the Accursed Skull, claiming old bones beside it. You've brought the skull from Gelkis Village, and now a draenethyst crystal may hold the key to breaking its necromantic curse. You need to carry out the ritual by the pond east of the village and report back to Nerlokh near the Valley of Bones.",
+ "summary": "A sickly light spreads from the Accursed Skull you brought to Uthek the Wise in Gelkis Village, claiming old bones beside it. She gives you a draenethyst crystal that may channel Theradras' power to break its necromantic curse. You need to carry out the ritual by the pond east of the village and report back to Nerlokh near the Valley of Bones.",
  "sections": [
   {
    "title": "The Accursed Skull",
-   "body": "Near the Valley of Bones, Nerlokh has been watching the Accursed Skull you brought him. When he set it beside some stray bones, a sickly light crept out and claimed them. He now believes a draenethyst crystal can channel Theradras' power to break the necromantic grip. The ritual site waits by the pond just east of Gelkis Village, where you must keep your standing with the Gelkis intact.",
+   "body": "In Gelkis Village, Uthek the Wise set the Accursed Skull beside stray bones while waiting for you, only to watch dark magic claim them at once. Hoping Theradras' power can undo the grip, she sends you to the pond just east of the village with a draenethyst crystal. Keep your standing with the Gelkis intact as you dispel the curse, then carry word back to Nerlokh near the Valley of Bones.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "who gives this quest",
     "who wants the skull cleansed"
    ],
-   "answer": "Nerlokh, who waits near the Valley of Bones, is the one looking for a way to break the curse. He has been studying the Accursed Skull since you brought it to him."
+   "answer": "Uthek the Wise in Gelkis Village sends you out after studying the Accursed Skull, and Nerlokh awaits your report near the Valley of Bones."
   },
   {
    "q": "where is the ritual site?",
@@ -45,7 +45,7 @@
     "theradras power crystal",
     "what is the crystal for"
    ],
-   "answer": "Nerlokh believes the draenethyst crystal can channel the power of Theradras. With it, you may be able to break the necromantic curse on the Accursed Skull."
+   "answer": "Uthek the Wise believes the draenethyst crystal can channel the power of Theradras to break the necromantic curse on the Accursed Skull."
   },
   {
    "q": "why do i need to stay on good terms with the gelkis?",
@@ -71,9 +71,7 @@
  ],
  "related": [
   "subzone:gelkis-village",
-  "subzone:valley-of-bones",
-  "quest:81885",
-  "topic:light"
+  "subzone:valley-of-bones"
  ],
  "style": 2,
  "attribution": [

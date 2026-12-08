@@ -1,0 +1,78 @@
+{
+ "key": "quest:96015",
+ "type": "quest",
+ "name": "A Miner Problem",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96015
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Riftan sees a chance to strike the Twilight's Hammer while their forces are divided. The cult has put an army of ogres to work in a cave near the Twilight's Shroud, far from the fighting. He wants you to hit the mine and sow chaos among their ranks.",
+ "sections": [
+  {
+   "title": "Chaos in the Mines",
+   "body": "The Twilight's Hammer holds an army of ogres, yet the cult keeps them laboring in a cave near the Twilight's Shroud. Sergeant Riftan cannot tell if the choice comes from poor leadership or an internal struggle. Either way, the cultists and their ogre miners are poorly placed to defend themselves. You are asked to strike the mine, defeat the Ogre Miners and Twilight Subjugators, and keep the enemy off balance.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are the ogres working in the mines?",
+   "aliases": [
+    "why ogre miners",
+    "ogres in cave",
+    "twilight's hammer ogres"
+   ],
+   "answer": "Sergeant Riftan is unsure whether it is mismanagement or an internal struggle within the Twilight's Hammer. Either way, the cult has placed its ogres in the mines far from the fighting."
+  },
+  {
+   "q": "Who is Sergeant Riftan fighting?",
+   "aliases": [
+    "who is the enemy",
+    "sergeant riftan",
+    "twilight's shroud enemy"
+   ],
+   "answer": "Sergeant Riftan is fighting the Twilight's Hammer and the ogres under their command. He aims to keep them off balance so they cannot recuperate."
+  },
+  {
+   "q": "Where are the ogre miners located?",
+   "aliases": [
+    "where is the mine",
+    "ogre miners location",
+    "twilight subjugators location"
+   ],
+   "answer": "The Ogre Miners and Twilight Subjugators are in a cave near the Twilight's Shroud."
+  },
+  {
+   "q": "Why strike the mine now?",
+   "aliases": [
+    "why attack the mine",
+    "why sow chaos",
+    "a miner problem"
+   ],
+   "answer": "With the cult's focus divided, the miners and their overseers are in no position to defend themselves. Striking now splits their ranks further and denies them time to recover."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a miner problem",
+  "mines",
+  "ogre miners",
+  "ogres",
+  "sergeant riftan",
+  "twilight subjugators",
+  "twilight's hammer",
+  "twilight's shroud"
+ ],
+ "related": [
+  "topic:twilight-s-hammer"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Miner Problem"
+ ]
+}

@@ -1615,9 +1615,9 @@
     "topic:argent-dawn": {
       "1": [
         {
-          "duration": 133.74693877551022,
-          "file": "Audio/Transport/full_topic_argent-dawn-d47c1df9f0c746d2fd28/1-0000.mp3",
-          "sha256": "ad06ff91ed3347ba5e26db75b0bdcde7c7ed7de69872f0d1ab0dced3f7114b68",
+          "duration": 150.72653061224491,
+          "file": "Audio/Transport/full_topic_argent-dawn-c0c9284d00c7ea0ac05b/1-0000.mp3",
+          "sha256": "6513d986506771eeebabf2b8342c21a5cf915f58f5fd4a4ad32b797a2708490e",
           "start": 0
         }
       ],
@@ -1629,12 +1629,12 @@
         ]
       },
       "fullHash": "5853e4",
-      "generation": "4e0a3886430ca139316a",
+      "generation": "c741b17fc101c61e2d16",
       "hash": "5853e4",
       "source": {
-        "duration": 133.746939,
+        "duration": 150.752653,
         "file": null,
-        "sha256": "d47c1df9f0c746d2fd28ae639ac33ee42b3d57f9f96102672b91be87df5c97e7"
+        "sha256": "c0c9284d00c7ea0ac05b8601cba634d86affb7c52480ebad84c8c6ad730016dc"
       },
       "text": "Argent Dawn. Across Azeroth, the Argent Dawn holds its ground against the Scourge and the Burning Legion. Survivors of the Silver Hand formed the order after rejecting the Scarlet Crusade's zealotry. They welcome champions of any race or faction who honor the Light, from Light's Hope Chapel to outposts across Kalimdor. After Highlord Alexandros Mograine fell and Lordaeron collapsed, the Knights of the Silver Hand split over what to do. Grief and paranoia drove many survivors into the xenophobic Scarlet Crusade.\n\nLord Maxwell Tyrosus and other veterans saw that their former comrades had forsaken the true tenets of the Holy Light. They would neither yield to madness nor abandon the dead kingdom. So they formed the Argent Dawn, ready to defend Azeroth beside any fighter from the Alliance or the Horde. Light's Hope Chapel, in the blighted Eastern Plaguelands, is the Argent Dawn's chief stronghold. From there, the order directs its war against Kel'Thuzad's necromancers and skeletal legions. Its forward camps include Chillwind Camp and a camp outside the Bulwark in Tirisfal Glades.\n\nArgent officers give adventurers enchanted commissions and pay bounties for Scourgestones taken from fallen undead. The Dawn has fewer fighters than the Scarlet Crusade, yet perseverance, unity, and discipline keep it holding the line. Lordaeron remains the Argent Dawn's main battleground, but its watch reaches across Kalimdor and the world's capitals. The order keeps diplomatic presences in Stormwind City, Darnassus, and the goblin trade town of Everlook. In Darkshore and Ashenvale, operatives such as Delgren the Purifier contest demonic cults. Scouts in Desolace and the flooded ruins of Blackfathom Deeps investigate threats involving the Shadow Council and the Twilight's Hammer cult."
     },
@@ -1875,9 +1875,9 @@
     "topic:cult-of-the-damned": {
       "1": [
         {
-          "duration": 118.70040816326531,
-          "file": "Audio/Transport/full_topic_cult-of-the-damned-0641f7111acb151a1098/1-0000.mp3",
-          "sha256": "718bdfc2c82aa8d034db48fb351b4b5495bfd1ba3bbc56dcd0b89c7781b768e3",
+          "duration": 134.00816326530614,
+          "file": "Audio/Transport/full_topic_cult-of-the-damned-65ed025a91c403bbd3aa/1-0000.mp3",
+          "sha256": "87494d0ea833d4904540f019514baf6c4480cdb77531771b0c7d4009833733bd",
           "start": 0
         }
       ],
@@ -1889,12 +1889,12 @@
         ]
       },
       "fullHash": "336e74",
-      "generation": "82d193bf0d436b869931",
+      "generation": "14bb07d68b7de2388604",
       "hash": "336e74",
       "source": {
-        "duration": 118.726531,
+        "duration": 134.034286,
         "file": null,
-        "sha256": "0641f7111acb151a1098f4b0c83fc6953e873c8c4d40df640d521ad050476a2b"
+        "sha256": "65ed025a91c403bbd3aa88099fab626557685f21d12455ba6cfbcf326817310f"
       },
       "text": "Cult of the Damned. Across Lordaeron, the Cult of the Damned still serves the Lich King. Before the Third War, its poisoned grain spread the Scourge and helped bring down humanity's greatest kingdom. Now cultists tend plague cauldrons and necromantic academies in the Plaguelands, while living agents infiltrate the cities of the living. Kel'Thuzad founded the cult after hearing the Lich King's whispers from the Frozen Throne. Exiled from the Kirin Tor, the archmage returned to Lordaeron with great wealth and forbidden arts. To the desperate poor, he promised equality and freedom from misery. To wealthy landowners such as House of Barov, he promised eternal life and lasting power over their domains. Both were drawn into a death cult meant to betray their homeland from within. Beneath Caer Darrow, cultists practiced necromancy in secret. They built abominations and perfected the Plague of Undeath brought from Northrend. Then they contaminated grain stores in Andorhal, Lordaeron's breadbasket.\n\nFlour traveled along merchant routes to homes across the Eastweald. Within days, commoners sickened and died, then rose as thralls under the Lich King's command. When Prince Arthas killed Kel'Thuzad in Andorhal, the cult had already spread too far to stop the kingdom's fall. The Cult of the Damned still threatens northern Lordaeron under the resurrected archlich Kel'Thuzad. Living cultists operate from the ruins of Stratholme and Scholomance. They perform dark rites, tend plague cauldrons among ruined farms, and try to kill Scarlet Crusaders and Forsaken. Their agents pass unnoticed through settlements, poison wells, disrupt supplies, and recruit others for the Scourge."
     },
@@ -2421,9 +2421,9 @@
     "topic:knights-of-the-silver-hand": {
       "1": [
         {
-          "duration": 143.0987755102041,
-          "file": "Audio/Transport/full_topic_knights-of-the-silver-hand-b9327b6ed94b17a8f64c/1-0000.mp3",
-          "sha256": "3b9b9cc6c50a9fcd9c6e03868e69a06a2ecd2842759515b4d9f73cc06d9b018c",
+          "duration": 162.5861224489796,
+          "file": "Audio/Transport/full_topic_knights-of-the-silver-hand-0efc814f126df74459fd/1-0000.mp3",
+          "sha256": "7f25a62cb77086a6fc22115ab83c997abca6047a428adba4d563cfc7b49666a0",
           "start": 0
         }
       ],
@@ -2435,12 +2435,12 @@
         ]
       },
       "fullHash": "34eec9",
-      "generation": "97abf92426091917d697",
+      "generation": "88cd26bb773bccaa6d34",
       "hash": "34eec9",
       "source": {
-        "duration": 143.124898,
+        "duration": 162.586122,
         "file": null,
-        "sha256": "b9327b6ed94b17a8f64cb8536d2a5f5a684ed6bd6886ce6ba840531b6a54f742"
+        "sha256": "0efc814f126df74459fd1c0cdd7fb38a55f7eadff09e443811e4430f7797ef05"
       },
       "text": "Knights of the Silver Hand. Across Stormwind, Ironforge, and the Plaguelands, the Knights of the Silver Hand still keep their vows. Founded after the First War, the order joined martial skill with the healing and smiting power of the Holy Light. Its northern chapter fell with Lordaeron, but knights still serve in the south and fight the undead in the north. After Stormwind fell in the First War, Archbishop Alonsus Faol saw that the Alliance needed holy warriors fit for battle. The clerics of Northshire could heal, but lacked the martial training to hold the front lines.\n\nSo Faol and his foremost student, Uther the Lightbringer, founded the Knights of the Silver Hand, training holy warriors to endure the Second War. They joined battle-hardened knights ready to learn devotion to the Light with devout clerics willing to wear plate armor and wield warhammers. Under Uther the Lightbringer, the first paladins became vital to the Alliance of Lordaeron. They rode into battle, lifted the spirits of weary soldiers, and faced the Horde's death knights and their sinister necromancy.\n\nDuring the war, the Silver Hand put down peasant rebellions, reclaimed Caer Darrow, and helped defend Capital City from the orc siege. In the peace that followed, paladins guarded Lordaeron's borders, settled civil disputes, and upheld honor, humility, and justice. The Third War fractured the order. Outside Stratholme, Prince Arthas Menethil, a decorated Silver Hand knight, clashed with his mentor Uther. Uther refused to butcher the infected citizens, so Arthas unlawfully suspended the paladins. Later, Arthas fell to corruption and led the Scourge against Lordaeron. Uther was slain, and the order lost its central leadership.\n\nThe surviving northern knights split over doctrine, giving rise to the zealous Scarlet Crusade and the vigilant Argent Dawn. In Stormwind and Ironforge, surviving chapters still train paladins under the Silver Hand's banner."
     },
@@ -2525,9 +2525,9 @@
     "topic:lordaeron": {
       "1": [
         {
-          "duration": 116.00979591836735,
-          "file": "Audio/Transport/full_topic_lordaeron-c7c18d52babe3e23d6fc/1-0000.mp3",
-          "sha256": "c90efd49af894cc887c860ab9990b6abb55fd219cfc7753b68cb2945a496246a",
+          "duration": 131.03020408163266,
+          "file": "Audio/Transport/full_topic_lordaeron-b8eb2e394f5835000173/1-0000.mp3",
+          "sha256": "bdb30b22403337a63f670bcfead1e4be9caeab383840b85bf2e510034901dabf",
           "start": 0
         }
       ],
@@ -2539,12 +2539,12 @@
         ]
       },
       "fullHash": "1b7329",
-      "generation": "e4ce4b072aaece49f641",
+      "generation": "dd05a84d6bc9f957078b",
       "hash": "1b7329",
       "source": {
-        "duration": 116.035918,
+        "duration": 131.056327,
         "file": null,
-        "sha256": "c7c18d52babe3e23d6fc4ad983807c78c42df8487e12c3ea6508eddb4c4884f9"
+        "sha256": "b8eb2e394f58350001733a4b1f8cc170b0111b5d3e7ddf7f0c9ca5b5c4aa9166"
       },
       "text": "Lordaeron. Across Lordaeron, the Scourge, Sylvanas Windrunner’s Forsaken, and desperate survivors contest the ruined kingdoms. Once the heart of human civilization and the Alliance, the northern subcontinent was laid waste in the Third War. Lordaeron takes its name from the human city-state that rose in the north after the ancient Empire of Arathor. In time, it became the most powerful of the human kingdoms. The region runs from the rugged Arathi Highlands in the south, across forests and waterways, toward Quel'Thalas.\n\nIt nurtured kingdoms such as Lordaeron, Dalaran, Gilneas, and Alterac. Tirisfal and Hillsbrad were known for fertile farmland, while mountains held strongholds. The land was also a sacred cradle of the Holy Light. During the Third War, the Lich King's invasion struck Lordaeron first. The Cult of the Damned used tainted grain to turn countless northern citizens into mindless undead. Prince Arthas Menethil fell to darkness, then returned from Northrend and killed his father, King Terenas Menethil II. He orchestrated the slaughter of the Capital City. The thriving heartland soon rotted into the blighted Plaguelands. Lordaeron is now a brutal battleground of fractured loyalties. Beneath the Capital City's ruins, Lady Sylvanas Windrunner and the Forsaken have made the Undercity, a sovereign realm of free-willed undead aligned with the Horde. In the east, the Lich King's mindless Scourge hold corrupted keeps and strongholds. Human zealots of the Scarlet Crusade, surviving Alliance settlements in Hillsbrad, and wild forest trolls clash over what remains."
     },
@@ -2837,9 +2837,9 @@
     "topic:plague-of-undeath": {
       "1": [
         {
-          "duration": 127.32081632653062,
-          "file": "Audio/Transport/full_topic_plague-of-undeath-632a5187f6d37d40d295/1-0000.mp3",
-          "sha256": "e7d32e5f0281799d11c8076d598afc7349fa4611caf64e3babb58451fe0485a5",
+          "duration": 124.99591836734695,
+          "file": "Audio/Transport/full_topic_plague-of-undeath-f04e61fe88e799d23206/1-0000.mp3",
+          "sha256": "430a325cfcaddefb437eb2bf64ea311d01fd0eb0283596904e382f85958f0ae5",
           "start": 0
         }
       ],
@@ -2851,12 +2851,12 @@
         ]
       },
       "fullHash": "9f7515",
-      "generation": "09491517d76ec4efb217",
+      "generation": "eb0cc1de2d2eb2684572",
       "hash": "9f7515",
       "source": {
-        "duration": 127.346939,
+        "duration": 125.022041,
         "file": null,
-        "sha256": "632a5187f6d37d40d29547da69aa1342d2f7d38db6537f60f44ea1e23d78d444"
+        "sha256": "f04e61fe88e799d23206bf6849692576e42323143f834fda5d9d3c4ea37f59bd"
       },
       "text": "Plague of Undeath. Across the northern Eastern Kingdoms, the Plague of Undeath spreads at the Burning Legion's command. The Lich King fashioned it to scour the region, and tainted grain, airborne cauldrons, and poisoned waterways carry it to the living. The sickness kills mortals swiftly and raises them as thralls bound to the Scourge. After Kil'jaeden transformed the fallen shaman Ner'zhul into the Lich King, Ner'zhul devised the plague. From the Frozen Throne in Northrend, he perfected it as a weapon for the Burning Legion's invasion. He tested it on isolated human villages across Northrend, learning how to extinguish life and command the corpses that soon rose.\n\nHis summons crossed the Great Sea and reached Kel'Thuzad, a Kirin Tor mage who left Dalaran to serve him. Kel'Thuzad formed the secretive Cult of the Damned. Its mortal members infiltrated Lordaeron and prepared to poison the kingdom from within. The blight reaches beyond humanity, and the land bears its demonic and necromantic decay. Non-human wildlife usually suffers fever or rot instead of rising as undead thralls. Across the Plaguelands, massive plague cauldrons send alchemical and magical vapors into the air, corrupting the land around them. Carrion grubs and colossal mushrooms choked with spores thrive there.\n\nThe Argent Dawn sabotages the cauldrons, reversing their mixtures so they burn the Scourge instead of feeding it. In the Undercity, the Royal Apothecary Society keeps experimenting to refine a New Plague meant to kill both the living and the undead."
     },
@@ -3097,9 +3097,9 @@
     "topic:scourge": {
       "1": [
         {
-          "duration": 191.6865306122449,
-          "file": "Audio/Transport/full_topic_scourge-cbb165891c489830018d/1-0000.mp3",
-          "sha256": "c462b8878cc80192c86817aa39d54cf98cb07f5e747d96ca8321a1908312d091",
+          "duration": 188.4995918367347,
+          "file": "Audio/Transport/full_topic_scourge-0adba7deca9b6964fced/1-0000.mp3",
+          "sha256": "928f89753510f3f131e78af31b2dddfc1488fd1e22d109c1577e24524a660bfc",
           "start": 0
         }
       ],
@@ -3111,12 +3111,12 @@
         ]
       },
       "fullHash": "182df3",
-      "generation": "9608156259c19fdc164b",
+      "generation": "2d64e6df5bd0bdffd174",
       "hash": "182df3",
       "source": {
-        "duration": 191.712653,
+        "duration": 188.525714,
         "file": null,
-        "sha256": "cbb165891c489830018d1da183f5abeda32625f4cdd1594f5cb7a12c63ef1b8d"
+        "sha256": "0adba7deca9b6964fced52fa1411c3dd786470f395733398d8f8597f8b35f043"
       },
       "text": "Scourge. Across Lordaeron and Quel'Thalas, the Scourge leaves kingdoms in ruin. The Burning Legion made it to weaken Azeroth before the Third War. Its undead, necromancers, and enslaved spirits broke free of demonic control. Now it wages war from Northrend and the corrupted Plaguelands. The Burning Legion made the Scourge to destroy Azeroth. The demon lords bound the spirit of fallen orc shaman Ner'zhul to the Frozen Throne in Northrend and made him the Lich King. His terrifying telepathic power was meant to prepare the world for conquest. He sent the Plague of Undeath south into Lordaeron, where mortal traitors in the Cult of the Damned poisoned the grain. Those who died rose again as twisted thralls bound to his will. Prince Arthas Menethil heeded the Lich King's whispers, and the Scourge brought ruin to the north. Seeking vengeance in Northrend, Arthas claimed Frostmourne and lost his soul. He became the Scourge's foremost death knight. Returning home, he slew his father, King Terenas, butchered Capital City, and sent the undead across Lordaeron.\n\nThey swept through Darrowshire and Andorhal, slaughtered the Silver Hand paladins, and destroyed Dalaran to summon Archimonde. Across Quel'Thalas, they cut a dead scar to raise Kel'Thuzad as a lich. Ner'zhul never meant to serve the Burning Legion forever. Through Arthas, he secretly brought about the Legion's defeat by urging Illidan Stormrage to kill the dreadlord Tichondrius in Felwood. Enraged, Kil'jaeden later ordered Illidan to destroy the Frozen Throne. Illidan's attack cracked the icy prison and weakened the Lich King's hold over his minions.\n\nLed by the resurrected banshee Sylvanas Windrunner, a faction of free-willed undead broke away and took the name Forsaken. They seized the ruins of Lordaeron. Even after the Frozen Throne was damaged and the Forsaken rebelled, the Scourge remains the deadliest force in the northern world. The lich Kel'Thuzad leads its forces in the field. Abominations, crypt fiends, and necromancers rule the corrupted Eastweald and Westweald, now called the Plaguelands.\n\nFrom grim strongholds and blighted fields, the Scourge wages war against the Forsaken of the Undercity, the fanatics of the Scarlet Crusade, and the Alliance's remaining enclaves."
     },
@@ -3383,9 +3383,9 @@
     "topic:third-war": {
       "1": [
         {
-          "duration": 167.6538775510204,
-          "file": "Audio/Transport/full_topic_third-war-3d69faab8fd3a33686fc/1-0000.mp3",
-          "sha256": "b0001d90bdd2653129e52dfdeb0b0f3c22c5378389e36ec0f7570c4f7ecd5a37",
+          "duration": 192.0,
+          "file": "Audio/Transport/full_topic_third-war-9853f5761bffdfd0fc41/1-0000.mp3",
+          "sha256": "84b64dcdabd40595891ec75a05ce49b17af8bed8ad48873c770fbd9c97da1ea2",
           "start": 0
         }
       ],
@@ -3397,12 +3397,12 @@
         ]
       },
       "fullHash": "47d901",
-      "generation": "c07916a4903d673d8599",
+      "generation": "c4c14af8a865eb486e37",
       "hash": "47d901",
       "source": {
-        "duration": 167.68,
+        "duration": 192.026122,
         "file": null,
-        "sha256": "3d69faab8fd3a33686fc59d9e5129e27a687a9063e34ddc35f49eae06d4e1e9e"
+        "sha256": "9853f5761bffdfd0fc419805ddf0028235e933bd924668f19776372d9b79a7b0"
       },
       "text": "Third War. Across Lordaeron and Kalimdor, the Third War ended only after mortals stood against the Burning Legion. The war began with the Lich King's Plague of Undeath and brought down Lordaeron and Quel'Thalas before the defense of Mount Hyjal. The Third War began with plague in northern Lordaeron. Infected grain from Andorhal carried a sickness that killed its victims and raised them as ghouls bound to the Lich King's will. Prince Arthas Menethil and Jaina Proudmoore, a sorceress of the Kirin Tor, tried to stop it.\n\nDreadlords turned Arthas's grief and fear toward Stratholme. He purged its infected people, then pursued his foe to Northrend. There Arthas took Frostmourne, the cursed runeblade, and cast aside his soul. He returned south and murdered his father, King Terenas. Lordaeron then fell into the Scourge's hands. Arthas used the dead to crush Quel'Thalas and raise the necromancer Kel'Thuzad at the Sunwell. The Scourge then besieged Dalaran and seized the spellbooks needed to summon Archimonde, the demon lord, into Azeroth. With Archimonde on mortal soil, Dalaran was leveled by arcane devastation. The Scourge had served as the Legion's advance guard. Now the Burning Legion turned toward the eternal power across the Great Sea. The mysterious Prophet sent cryptic warnings to Warchief Thrall and Lady Jaina Proudmoore. Thrall led the New Horde across the Great Sea, while Jaina brought surviving Alliance refugees to safety. In ancient Kalimdor, the newcomers clashed with the reclusive night elves.\n\nThen the three factions recognized the threat before them. Atop Mount Hyjal, mortals joined forces beneath the World Tree Nordrassil. When Archimonde reached the tree, ancestral wisps destroyed him. The Legion's vanguard was broken, and the war ended. Archimonde's fall brought no lasting peace. Lordaeron's Alliance is gone. Stormwind and Ironforge now anchor the southern Alliance, while the old kingdom rots as the Plaguelands. In Kalimdor, Thrall's Horde has carved out Durotar, though tensions with the newly allied night elves remain volatile.\n\nThe Scourge still holds the northern ruins. The freed undead, called the Forsaken, hold the catacombs of Capital City. They fight to survive against their former masters and vengeful crusaders."
     },
@@ -4059,9 +4059,9 @@
     "zone:easternplaguelands": {
       "1": [
         {
-          "duration": 105.97877551020409,
-          "file": "Audio/Transport/full_zone_easternplaguelands-850c9955c74eb931d0a1/1-0000.mp3",
-          "sha256": "5a317b66aa198225e97db158c6da50bf6909c0e7e2c55290ec7f58c32991620a",
+          "duration": 126.48489795918368,
+          "file": "Audio/Transport/full_zone_easternplaguelands-7622a6a90efed2ef1aaa/1-0000.mp3",
+          "sha256": "a6c18833025993aaaa5d6dce8a0c8916917cd353fb7c5cddc99d04ac77763c75",
           "start": 0
         }
       ],
@@ -4073,12 +4073,12 @@
         ]
       },
       "fullHash": "1236aa",
-      "generation": "7a54211ea6ac6608f63c",
+      "generation": "1f2d9248b311bdee51e1",
       "hash": "0cae87",
       "source": {
-        "duration": 106.004898,
+        "duration": 126.51102,
         "file": null,
-        "sha256": "850c9955c74eb931d0a15c1142498b3090ffa9efccec6f0712609d76eb419ec0"
+        "sha256": "7622a6a90efed2ef1aaa6c64147b38a1d4429d1dffaf720905858d0710129a2c"
       },
       "text": "Eastern Plaguelands. Scourge blight darkens the Eastern Plaguelands. Stratholme remains an undead stronghold, while the Scarlet Crusade fortifies the east. Light's Hope Chapel offers neutral refuge to those who fight back. Once called the Eastweald, the Eastern Plaguelands were Lordaeron's fertile heartland. Stratholme anchored the region, with prosperous towns like Darrowshire and Corin's Crossing nearby. During the Third War, Prince Arthas purged Stratholme after learning its grain had been laced with the Plague of Undeath.\n\nAfter Lordaeron fell, Scourge magic spread unchecked. The soil turned brown and rotten. Ordinary plants warped into colossal mushrooms, and orange mist settled over the valleys. Stratholme is the Scourge's southern seat of power in Lordaeron. Baron Rivendare commands it under the direction of the lich Kel'Thuzad. In the southeast, the fanatical Scarlet Crusade has fortified Tyr's Hand and assaults Stratholme's scarlet strongholds.\n\nThe Crusade's hatred reaches beyond the undead to any living traveler who crosses its borders. Farther north, the Mossflayer forest trolls of Zul'Mashar wage isolated, desperate campaigns amid the wider conflict. Watch your footing in the Eastern Plaguelands. The neutral Argent Dawn keeps Light's Hope Chapel in the far east, where Alliance and Horde champions can find shelter, supplies, and flight routes. Beyond the chapel, ruined watchtowers mark Lordaeron's lost defenses: Crown Guard, Eastwall, Northpass, and Plaguewood."
     },
@@ -5021,9 +5021,9 @@
     "zone:westernplaguelands": {
       "1": [
         {
-          "duration": 118.30857142857143,
-          "file": "Audio/Transport/full_zone_westernplaguelands-f13b12919c1e8c9714de/1-0000.mp3",
-          "sha256": "53370e3ab741b1ba9d56485a54d980d8e685ab1fa8853553300cf999f485ace5",
+          "duration": 134.58285714285714,
+          "file": "Audio/Transport/full_zone_westernplaguelands-16a03ec94474e43972f2/1-0000.mp3",
+          "sha256": "445b6c207b003d5cde469cd42b13fbb92004e5f572f1ef5ec79ff7bf4a6209f8",
           "start": 0
         }
       ],
@@ -5035,12 +5035,12 @@
         ]
       },
       "fullHash": "ebdb75",
-      "generation": "8e7a2c94dd87fb4cd2e0",
+      "generation": "e0b1ed568082d55a4757",
       "hash": "4bb9e5",
       "source": {
-        "duration": 118.334694,
+        "duration": 134.60898,
         "file": null,
-        "sha256": "f13b12919c1e8c9714de569e4f33f1e2dc0db7e8e51c52c302265d1492cc85de"
+        "sha256": "16a03ec94474e43972f25b7437a0bce27e39b0daf9a40d0e118d425ef1d03959"
       },
       "text": "Western Plaguelands. Toxic mist and undead legions choke the Western Plaguelands, where rival factions fight for ground. Once northern Lordaeron’s breadbasket, its farms and towns fell to Kel'Thuzad’s cauldrons, though life still clings to the soil. The Argent Dawn, Alliance, Forsaken, and Scarlet Crusade wage desperate campaigns across its blighted fields. Before the Third War, farms spread east from Tirisfal Glades toward Darrowmere Lake. Hearthglen governed the north from Mardenholde Keep, while Andorhal stored and shipped grain across the kingdom. So Kel'Thuzad made the region his primary target. At Andorhal, the Cult of the Damned put the Plague of Undeath into grain shipments, turning Lordaeron's food supply into its doom. The Scourge raised four great plague cauldrons to poison the soil. They stand at Felstone Field, Dalson's Tears, the Writhing Haunt, and Gahrron's Withering. Monstrous Cauldron Lords tend the vats and fill the air with toxic fog. Trees twist with swollen growths, and blighted wildlife rampages through the brush. Beneath Caer Darrow on Darrowmere Lake, Darkmaster Gandling trains necromancers at Scholomance, adding to the undead threat. The Scourge holds much of the region, yet other factions keep footholds. In the north, the Scarlet Crusade controls Hearthglen and purges whatever it deems tainted. Alliance forces gather at Chillwind Camp in the south, while the Forsaken defend their borders from the Bulwark. The neutral Argent Dawn directs the fight against the cauldrons, aids champions of both factions, and guards Uther's Tomb, the region's last truly sanctified ground."
     },
@@ -5793,29 +5793,6 @@
       4373,
       4593
     ],
-    "3b9b9cc6c50a9fcd9c6e03868e69a06a2ecd2842759515b4d9f73cc06d9b018c": [
-      172,
-      325,
-      634,
-      929,
-      1283,
-      1529,
-      1723,
-      1958,
-      2348,
-      2608,
-      2950,
-      3128,
-      3334,
-      3728,
-      3913,
-      4171,
-      4442,
-      4638,
-      4818,
-      4970,
-      5188
-    ],
     "3bf16e8455b2b709c7fce57de2f267d0a46b8c22f9a558677874244c27ef6ba8": [
       254,
       465,
@@ -5918,6 +5895,23 @@
       3612,
       3806
     ],
+    "430a325cfcaddefb437eb2bf64ea311d01fd0eb0283596904e382f85958f0ae5": [
+      387,
+      771,
+      1034,
+      1280,
+      1663,
+      2066,
+      2261,
+      2404,
+      2580,
+      2847,
+      3130,
+      3429,
+      3709,
+      4022,
+      4360
+    ],
     "44127d8e1ed3cfd740117fb1f3ab24735bc6855fc87dec2fc625fde9e26b7d6c": [
       142,
       344,
@@ -5930,6 +5924,26 @@
       2047,
       2216,
       2884
+    ],
+    "445b6c207b003d5cde469cd42b13fbb92004e5f572f1ef5ec79ff7bf4a6209f8": [
+      461,
+      742,
+      920,
+      1278,
+      1580,
+      1722,
+      1904,
+      2062,
+      2456,
+      2686,
+      2841,
+      2977,
+      3215,
+      3472,
+      3852,
+      4063,
+      4343,
+      4634
     ],
     "44a2dbb62c173cfd5730a29c268b6a6b9a52273d70b57c7514c0366a7aaabdfc": [
       186,
@@ -6102,22 +6116,6 @@
       4493,
       4631
     ],
-    "53370e3ab741b1ba9d56485a54d980d8e685ab1fa8853553300cf999f485ace5": [
-      317,
-      694,
-      1056,
-      1300,
-      1709,
-      2050,
-      2248,
-      2519,
-      2729,
-      2959,
-      3315,
-      3519,
-      3768,
-      4053
-    ],
     "539f32a4635ea822802dabfcda2e7f138d7f9203a0ed9c00b14613b111d1de5f": [
       228,
       449,
@@ -6248,24 +6246,6 @@
       1382,
       1861
     ],
-    "5a317b66aa198225e97db158c6da50bf6909c0e7e2c55290ec7f58c32991620a": [
-      154,
-      386,
-      569,
-      802,
-      1067,
-      1362,
-      1543,
-      1907,
-      2078,
-      2262,
-      2585,
-      2843,
-      3191,
-      3483,
-      3696,
-      3895
-    ],
     "5a5f204df49f2d61ef9ed2f41be19be3a5084affa34fb3e6a2300128e6eea052": [
       259,
       604,
@@ -6375,6 +6355,33 @@
       2630,
       2848
     ],
+    "6513d986506771eeebabf2b8342c21a5cf915f58f5fd4a4ad32b797a2708490e": [
+      162,
+      376,
+      513,
+      652,
+      843,
+      1030,
+      1184,
+      1447,
+      1737,
+      2128,
+      2334,
+      2665,
+      2859,
+      2995,
+      3298,
+      3443,
+      3627,
+      3996,
+      4151,
+      4403,
+      4573,
+      4765,
+      4919,
+      5076,
+      5373
+    ],
     "671b67a1819aa987e79f1217bd474eae63c27a6580cadf4c37e2248d0717abbc": [
       183,
       376,
@@ -6430,27 +6437,6 @@
       2612,
       2874,
       3230
-    ],
-    "718bdfc2c82aa8d034db48fb351b4b5495bfd1ba3bbc56dcd0b89c7781b768e3": [
-      216,
-      509,
-      895,
-      1109,
-      1383,
-      1557,
-      1843,
-      2030,
-      2225,
-      2439,
-      2575,
-      2846,
-      2989,
-      3137,
-      3277,
-      3448,
-      3720,
-      3897,
-      4085
     ],
     "7193a3e9cc32f7b63a54280fadf1437283ce386706aa95474b958602682c84ad": [
       245,
@@ -6698,6 +6684,85 @@
       2938,
       3190
     ],
+    "7f25a62cb77086a6fc22115ab83c997abca6047a428adba4d563cfc7b49666a0": [
+      306,
+      458,
+      802,
+      1146,
+      1285,
+      1546,
+      1826,
+      1960,
+      2151,
+      2321,
+      2749,
+      3037,
+      3330,
+      3503,
+      3642,
+      3878,
+      4073,
+      4327,
+      4606,
+      4813,
+      5088,
+      5308,
+      5496,
+      5897
+    ],
+    "84b64dcdabd40595891ec75a05ce49b17af8bed8ad48873c770fbd9c97da1ea2": [
+      208,
+      430,
+      638,
+      904,
+      1073,
+      1290,
+      1463,
+      1674,
+      2052,
+      2427,
+      2572,
+      2789,
+      3089,
+      3443,
+      3691,
+      3839,
+      4071,
+      4361,
+      4507,
+      4692,
+      4928,
+      5111,
+      5372,
+      5582,
+      5764,
+      5921,
+      6333,
+      6509,
+      6704,
+      6860,
+      6998
+    ],
+    "87494d0ea833d4904540f019514baf6c4480cdb77531771b0c7d4009833733bd": [
+      315,
+      629,
+      1033,
+      1297,
+      1606,
+      1812,
+      2145,
+      2364,
+      2597,
+      2843,
+      3074,
+      3279,
+      3430,
+      3595,
+      3940,
+      4239,
+      4424,
+      4781
+    ],
     "879f53968e71e46d77128fc272cc98b7e7eff125c4375bcf852504f3469c9ab2": [
       321,
       534,
@@ -6935,6 +7000,37 @@
       4545,
       4747
     ],
+    "928f89753510f3f131e78af31b2dddfc1488fd1e22d109c1577e24524a660bfc": [
+      320,
+      516,
+      790,
+      984,
+      1163,
+      1539,
+      1774,
+      2087,
+      2307,
+      2474,
+      2696,
+      2846,
+      2983,
+      3359,
+      3765,
+      3999,
+      4173,
+      4568,
+      4795,
+      5076,
+      5259,
+      5404,
+      5651,
+      5860,
+      6052,
+      6221,
+      6511,
+      6788,
+      6968
+    ],
     "92e3d76e8891eaf8814d37eac9b75e14cb806bc86e431e2372461edcc59439ab": [
       255,
       428,
@@ -7105,6 +7201,26 @@
       1613,
       2042
     ],
+    "a6c18833025993aaaa5d6dce8a0c8916917cd353fb7c5cddc99d04ac77763c75": [
+      254,
+      532,
+      761,
+      1034,
+      1327,
+      1668,
+      1884,
+      2159,
+      2298,
+      2515,
+      2726,
+      3101,
+      3394,
+      3589,
+      3812,
+      3950,
+      4399,
+      4635
+    ],
     "a6f9de54c545a94709dc3c33121098ccd130a40144691a4c65a607f00152f670": [
       154,
       340,
@@ -7175,28 +7291,6 @@
       3605,
       3802
     ],
-    "ad06ff91ed3347ba5e26db75b0bdcde7c7ed7de69872f0d1ab0dced3f7114b68": [
-      275,
-      520,
-      855,
-      990,
-      1210,
-      1458,
-      1785,
-      1952,
-      2272,
-      2450,
-      2615,
-      2839,
-      3113,
-      3434,
-      3571,
-      3788,
-      3946,
-      4132,
-      4440,
-      4724
-    ],
     "ae19bcee9806b7216c938bccf5345e24b823d5a98da85fce06729aa85b238d82": [
       212,
       596,
@@ -7213,37 +7307,6 @@
       2872,
       3128,
       3359
-    ],
-    "b0001d90bdd2653129e52dfdeb0b0f3c22c5378389e36ec0f7570c4f7ecd5a37": [
-      310,
-      470,
-      694,
-      848,
-      1194,
-      1471,
-      1648,
-      1849,
-      2080,
-      2233,
-      2373,
-      2634,
-      2967,
-      3194,
-      3330,
-      3548,
-      3808,
-      4070,
-      4284,
-      4444,
-      4689,
-      4866,
-      5028,
-      5164,
-      5414,
-      5692,
-      5871,
-      6063,
-      6223
     ],
     "b05238e05e892cbcc69a5753ee0771a755799e4055c6350e403057d59a4afefa": [
       203,
@@ -7350,6 +7413,29 @@
       3271,
       3516
     ],
+    "bdb30b22403337a63f670bcfead1e4be9caeab383840b85bf2e510034901dabf": [
+      169,
+      440,
+      612,
+      790,
+      1136,
+      1336,
+      1692,
+      1978,
+      2154,
+      2442,
+      2658,
+      2964,
+      3159,
+      3318,
+      3456,
+      3643,
+      3854,
+      4160,
+      4366,
+      4622,
+      4852
+    ],
     "be241bc38eaa586a4e523382512e40de619fc8d8396086f185394357f38d9093": [
       288,
       913,
@@ -7453,40 +7539,6 @@
       3194,
       3411
     ],
-    "c462b8878cc80192c86817aa39d54cf98cb07f5e747d96ca8321a1908312d091": [
-      317,
-      530,
-      789,
-      1015,
-      1199,
-      1383,
-      1586,
-      1810,
-      1954,
-      2136,
-      2337,
-      2503,
-      2885,
-      3022,
-      3183,
-      3379,
-      3534,
-      3798,
-      4060,
-      4228,
-      4651,
-      4886,
-      5165,
-      5347,
-      5575,
-      5775,
-      5984,
-      6167,
-      6330,
-      6633,
-      6902,
-      7094
-    ],
     "c5282596411c7d37557bbd4c681886f66fe74e2f25c24a83f9577d65654db587": [
       285,
       442,
@@ -7542,26 +7594,6 @@
       1476,
       1724,
       1890
-    ],
-    "c90efd49af894cc887c860ab9990b6abb55fd219cfc7753b68cb2945a496246a": [
-      221,
-      372,
-      511,
-      668,
-      976,
-      1157,
-      1492,
-      1756,
-      2015,
-      2164,
-      2380,
-      2650,
-      2954,
-      3256,
-      3436,
-      3687,
-      3854,
-      4089
     ],
     "cb3fe3b188cd3683c010ec4d2daa5cf206be1917a3bfa4038956b288bc57d0e1": [
       187,
@@ -7886,28 +7918,6 @@
       3120,
       3362,
       3530
-    ],
-    "e7d32e5f0281799d11c8076d598afc7349fa4611caf64e3babb58451fe0485a5": [
-      208,
-      403,
-      538,
-      802,
-      1064,
-      1294,
-      1522,
-      1704,
-      1886,
-      2136,
-      2331,
-      2499,
-      2662,
-      2918,
-      3211,
-      3378,
-      3786,
-      4085,
-      4224,
-      4440
     ],
     "e836813c079e34dd86f331146e0bbf4b8aac4c94ea8f492adb165280bdf344cd": [
       303,
@@ -8410,11 +8420,6 @@
       "3621": 3,
       "771": 1
     },
-    "3b9b9cc6c50a9fcd9c6e03868e69a06a2ecd2842759515b4d9f73cc06d9b018c": {
-      "2348": 2,
-      "3728": 3,
-      "929": 1
-    },
     "3bf16e8455b2b709c7fce57de2f267d0a46b8c22f9a558677874244c27ef6ba8": {
       "2165": 2,
       "782": 1
@@ -8441,9 +8446,18 @@
       "3267": 3,
       "864": 1
     },
+    "430a325cfcaddefb437eb2bf64ea311d01fd0eb0283596904e382f85958f0ae5": {
+      "1034": 1,
+      "2847": 3
+    },
     "44127d8e1ed3cfd740117fb1f3ab24735bc6855fc87dec2fc625fde9e26b7d6c": {
       "2047": 2,
       "791": 1
+    },
+    "445b6c207b003d5cde469cd42b13fbb92004e5f572f1ef5ec79ff7bf4a6209f8": {
+      "1278": 1,
+      "2456": 2,
+      "3852": 3
     },
     "44a2dbb62c173cfd5730a29c268b6a6b9a52273d70b57c7514c0366a7aaabdfc": {
       "2442": 2,
@@ -8493,11 +8507,6 @@
       "3940": 4,
       "602": 1
     },
-    "53370e3ab741b1ba9d56485a54d980d8e685ab1fa8853553300cf999f485ace5": {
-      "1056": 1,
-      "2050": 2,
-      "3315": 3
-    },
     "539f32a4635ea822802dabfcda2e7f138d7f9203a0ed9c00b14613b111d1de5f": {
       "1166": 2,
       "2711": 3,
@@ -8528,11 +8537,6 @@
     },
     "5a07f0c77ba8a246bec44411aceb63b965d98a383188936c5ca5d88ed0f9b0eb": {
       "800": 1
-    },
-    "5a317b66aa198225e97db158c6da50bf6909c0e7e2c55290ec7f58c32991620a": {
-      "1907": 2,
-      "3191": 3,
-      "569": 1
     },
     "5a5f204df49f2d61ef9ed2f41be19be3a5084affa34fb3e6a2300128e6eea052": {
       "1267": 2,
@@ -8568,6 +8572,11 @@
       "2020": 2,
       "605": 1
     },
+    "6513d986506771eeebabf2b8342c21a5cf915f58f5fd4a4ad32b797a2708490e": {
+      "1030": 1,
+      "2665": 2,
+      "4403": 3
+    },
     "671b67a1819aa987e79f1217bd474eae63c27a6580cadf4c37e2248d0717abbc": {
       "2016": 2,
       "792": 1
@@ -8586,11 +8595,6 @@
     "6c1af9343ac1a2a7a71d38df03850560f1984b195a0e8f2613cf76f47ca86017": {
       "2341": 2,
       "863": 1
-    },
-    "718bdfc2c82aa8d034db48fb351b4b5495bfd1ba3bbc56dcd0b89c7781b768e3": {
-      "2030": 2,
-      "3448": 3,
-      "895": 1
     },
     "7193a3e9cc32f7b63a54280fadf1437283ce386706aa95474b958602682c84ad": {
       "1519": 2,
@@ -8662,6 +8666,22 @@
       "1484": 2,
       "632": 1
     },
+    "7f25a62cb77086a6fc22115ab83c997abca6047a428adba4d563cfc7b49666a0": {
+      "1146": 1,
+      "2749": 2,
+      "4327": 3
+    },
+    "84b64dcdabd40595891ec75a05ce49b17af8bed8ad48873c770fbd9c97da1ea2": {
+      "2789": 2,
+      "4071": 3,
+      "5764": 4,
+      "904": 1
+    },
+    "87494d0ea833d4904540f019514baf6c4480cdb77531771b0c7d4009833733bd": {
+      "1033": 1,
+      "2364": 2,
+      "3940": 3
+    },
     "879f53968e71e46d77128fc272cc98b7e7eff125c4375bcf852504f3469c9ab2": {
       "2419": 2,
       "3525": 3,
@@ -8728,6 +8748,12 @@
       "3524": 3,
       "753": 1
     },
+    "928f89753510f3f131e78af31b2dddfc1488fd1e22d109c1577e24524a660bfc": {
+      "2307": 2,
+      "3999": 3,
+      "5651": 4,
+      "984": 1
+    },
     "92e3d76e8891eaf8814d37eac9b75e14cb806bc86e431e2372461edcc59439ab": {
       "1704": 3,
       "670": 1
@@ -8775,6 +8801,11 @@
     "a44f59e2a73747c197d4d493b26bcc47c4603d15ea6b72fc09ae3208ff7e495f": {
       "1014": 1
     },
+    "a6c18833025993aaaa5d6dce8a0c8916917cd353fb7c5cddc99d04ac77763c75": {
+      "2298": 2,
+      "3812": 3,
+      "761": 1
+    },
     "a6f9de54c545a94709dc3c33121098ccd130a40144691a4c65a607f00152f670": {
       "1334": 2,
       "535": 1
@@ -8795,21 +8826,10 @@
       "2899": 3,
       "794": 1
     },
-    "ad06ff91ed3347ba5e26db75b0bdcde7c7ed7de69872f0d1ab0dced3f7114b68": {
-      "2272": 2,
-      "3788": 3,
-      "855": 1
-    },
     "ae19bcee9806b7216c938bccf5345e24b823d5a98da85fce06729aa85b238d82": {
       "1540": 2,
       "2498": 3,
       "596": 1
-    },
-    "b0001d90bdd2653129e52dfdeb0b0f3c22c5378389e36ec0f7570c4f7ecd5a37": {
-      "2373": 2,
-      "3548": 3,
-      "5028": 4,
-      "694": 1
     },
     "b05238e05e892cbcc69a5753ee0771a755799e4055c6350e403057d59a4afefa": {
       "1504": 2,
@@ -8842,6 +8862,11 @@
       "3050": 4,
       "767": 1
     },
+    "bdb30b22403337a63f670bcfead1e4be9caeab383840b85bf2e510034901dabf": {
+      "2442": 2,
+      "3643": 3,
+      "790": 1
+    },
     "be241bc38eaa586a4e523382512e40de619fc8d8396086f185394357f38d9093": {
       "2210": 2,
       "4143": 3,
@@ -8871,12 +8896,6 @@
       "2378": 2,
       "617": 1
     },
-    "c462b8878cc80192c86817aa39d54cf98cb07f5e747d96ca8321a1908312d091": {
-      "1015": 1,
-      "2337": 2,
-      "4060": 3,
-      "5775": 4
-    },
     "c5282596411c7d37557bbd4c681886f66fe74e2f25c24a83f9577d65654db587": {
       "1680": 2,
       "780": 1
@@ -8895,11 +8914,6 @@
     "c8b66c5ef9fce22493b3f32e4bef17226c7c0b67c38267ccaaa92df61ef4eef9": {
       "1302": 2,
       "487": 1
-    },
-    "c90efd49af894cc887c860ab9990b6abb55fd219cfc7753b68cb2945a496246a": {
-      "2164": 2,
-      "3256": 3,
-      "668": 1
     },
     "cb3fe3b188cd3683c010ec4d2daa5cf206be1917a3bfa4038956b288bc57d0e1": {
       "1622": 2,
@@ -8994,10 +9008,6 @@
       "2342": 2,
       "640": 1
     },
-    "e7d32e5f0281799d11c8076d598afc7349fa4611caf64e3babb58451fe0485a5": {
-      "1064": 1,
-      "2918": 3
-    },
     "e836813c079e34dd86f331146e0bbf4b8aac4c94ea8f492adb165280bdf344cd": {
       "2110": 2,
       "3471": 3,
@@ -9087,6 +9097,44 @@
   "pack": "LoreForever_Voice_Female",
   "rates": [
     "1"
+  ],
+  "retired": [
+    {
+      "file": "Audio/Transport/full_topic_argent-dawn-d47c1df9f0c746d2fd28/1-0000.mp3",
+      "sha256": "ad06ff91ed3347ba5e26db75b0bdcde7c7ed7de69872f0d1ab0dced3f7114b68"
+    },
+    {
+      "file": "Audio/Transport/full_topic_cult-of-the-damned-0641f7111acb151a1098/1-0000.mp3",
+      "sha256": "718bdfc2c82aa8d034db48fb351b4b5495bfd1ba3bbc56dcd0b89c7781b768e3"
+    },
+    {
+      "file": "Audio/Transport/full_topic_knights-of-the-silver-hand-b9327b6ed94b17a8f64c/1-0000.mp3",
+      "sha256": "3b9b9cc6c50a9fcd9c6e03868e69a06a2ecd2842759515b4d9f73cc06d9b018c"
+    },
+    {
+      "file": "Audio/Transport/full_topic_lordaeron-c7c18d52babe3e23d6fc/1-0000.mp3",
+      "sha256": "c90efd49af894cc887c860ab9990b6abb55fd219cfc7753b68cb2945a496246a"
+    },
+    {
+      "file": "Audio/Transport/full_topic_plague-of-undeath-632a5187f6d37d40d295/1-0000.mp3",
+      "sha256": "e7d32e5f0281799d11c8076d598afc7349fa4611caf64e3babb58451fe0485a5"
+    },
+    {
+      "file": "Audio/Transport/full_topic_scourge-cbb165891c489830018d/1-0000.mp3",
+      "sha256": "c462b8878cc80192c86817aa39d54cf98cb07f5e747d96ca8321a1908312d091"
+    },
+    {
+      "file": "Audio/Transport/full_topic_third-war-3d69faab8fd3a33686fc/1-0000.mp3",
+      "sha256": "b0001d90bdd2653129e52dfdeb0b0f3c22c5378389e36ec0f7570c4f7ecd5a37"
+    },
+    {
+      "file": "Audio/Transport/full_zone_easternplaguelands-850c9955c74eb931d0a1/1-0000.mp3",
+      "sha256": "5a317b66aa198225e97db158c6da50bf6909c0e7e2c55290ec7f58c32991620a"
+    },
+    {
+      "file": "Audio/Transport/full_zone_westernplaguelands-f13b12919c1e8c9714de/1-0000.mp3",
+      "sha256": "53370e3ab741b1ba9d56485a54d980d8e685ab1fa8853553300cf999f485ace5"
+    }
   ],
   "version": 1
 }

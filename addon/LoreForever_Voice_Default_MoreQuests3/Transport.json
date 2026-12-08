@@ -9701,9 +9701,9 @@
     "quest:550": {
       "1": [
         {
-          "duration": 61.96244897959184,
-          "file": "Audio/Transport/full_quest_550-19a8cc8a20e5d9e0b364/1-0000.mp3",
-          "sha256": "e5656f391b08daa70b99198065ef6df33524f63a8a2717ea1ddb0acc0520d073",
+          "duration": 67.00408163265307,
+          "file": "Audio/Transport/full_quest_550-51ddbb16a16b92976496/1-0000.mp3",
+          "sha256": "2c0e4946e740a5ea46dd275e6294a7628ca3028527346df1d91f616dc55db06c",
           "start": 0
         }
       ],
@@ -9715,12 +9715,12 @@
         ]
       },
       "fullHash": "54034b",
-      "generation": "aaa8f553051c15deb188",
+      "generation": "c83aa5d625c0f45cb09f",
       "hash": "54034b",
       "source": {
-        "duration": 61.988571,
+        "duration": 67.030204,
         "file": null,
-        "sha256": "19a8cc8a20e5d9e0b364d7447f9e24579ac784ba61061c9fd619756ef784f17e"
+        "sha256": "51ddbb16a16b9297649618757302cf3e83433e932050235d4aa88b71427903fd"
       },
       "text": "Battle of Hillsbrad. At Hillsbrad, the Forsaken have broken the township's defenses. High Executor Darthalia sends you to carry her commendation to Varimathras in the Undercity. Fierce fighting in Hillsbrad Foothills has decided the struggle for southern Lordaeron. From Tarren Mill, Horde champions struck the township's farmers, militia, blacksmiths, and civic leaders. Alliance forces are crippled, and the territory is secured for the Forsaken. Now High Executor Darthalia prepares an official commendation so the champion's deeds reach the highest ranks of command. Darthalia's sealed commendation takes you to Varimathras in the Undercity's Royal Quarter. The dreadlord oversees military operations across Lordaeron beside Lady Sylvanas Windrunner. The Scourge from the northern Plaguelands remains the Dark Lady's greatest threat. Yet surviving human enclaves still endanger the Forsaken's southern borders."
     },
@@ -10481,9 +10481,9 @@
     "quest:5801": {
       "1": [
         {
-          "duration": 56.76408163265307,
-          "file": "Audio/Transport/full_quest_5801-f8fc9c1dc4fa5fb2335f/1-0000.mp3",
-          "sha256": "3639b15e0afa771f237ba9ac163e2bb9f2368a61b0616c0d2d775f59208a8750",
+          "duration": 66.76897959183674,
+          "file": "Audio/Transport/full_quest_5801-d1f3741081cb81e1e0df/1-0000.mp3",
+          "sha256": "75b0b82fb6e992f5a378f17810af06583ade6b1ae3690c9ae3ceeb96f4c68147",
           "start": 0
         }
       ],
@@ -10495,21 +10495,21 @@
         ]
       },
       "fullHash": "f53d6c",
-      "generation": "b2260dd2901a50ac538b",
+      "generation": "6e9885052c5ad285a0cc",
       "hash": "f53d6c",
       "source": {
-        "duration": 56.790204,
+        "duration": 66.795102,
         "file": null,
-        "sha256": "f8fc9c1dc4fa5fb2335fb26001bfb643a22a433aced9853ab9a8c27d59a15c25"
+        "sha256": "d1f3741081cb81e1e0df841faf011cc5329cfb5bcb880ad92b88f4943bff8a2e"
       },
       "text": "Fire Plume Forged. At Fire Plume Ridge, you face the heat needed to forge a skeletal key stem. The simmering volcano lies west in Un'Goro Crater, where its lava lake can fuse the stem. Then you carry it to Alchemist Arbington at Chillwind Point in the Western Plaguelands. Krinkle Goodsteel says the key stem needs two bars of thorium and fierce heat. You find the thorium, and your gold buys a mold. Dip it in the lava lake atop Fire Plume Ridge. There, the heat fuses thorium and bone together. Krinkle Goodsteel has done their part. To finish the key, you return to Alchemist Arbington at Chillwind Point in the Western Plaguelands. The lava-forged stem remains unfinished. This work prepares you for an assault."
     },
     "quest:5802": {
       "1": [
         {
-          "duration": 58.2530612244898,
-          "file": "Audio/Transport/full_quest_5802-6e150ecb609a8a281065/1-0000.mp3",
-          "sha256": "87aee74c7694ecf7e8cfe9ba79e7a4a58561d8b3117a6b98fdb1f1bad5cb9902",
+          "duration": 77.27020408163266,
+          "file": "Audio/Transport/full_quest_5802-58519712cc38d00f0208/1-0000.mp3",
+          "sha256": "06339487290baec79177561104ece13dac5d12d44d4db5390bd97aaa1f338959",
           "start": 0
         }
       ],
@@ -10521,12 +10521,12 @@
         ]
       },
       "fullHash": "7b10ef",
-      "generation": "eb5eaafa28dff45ff572",
+      "generation": "b4dd4d9cc5e44c662f33",
       "hash": "7b10ef",
       "source": {
-        "duration": 58.279184,
+        "duration": 77.296327,
         "file": null,
-        "sha256": "6e150ecb609a8a2810655ac6618ef264ab00d4a12c7359b0c5189354c7995c78"
+        "sha256": "58519712cc38d00f02086e3970fab52202b9b211e822832c1eb66a9dc84fef5c"
       },
       "text": "Fire Plume Forged. At Fire Plume Ridge, fierce heat can forge the stem of a skeletal key. Krinkle Goodsteel sends you to the volcano west in Un'Goro Crater, where a lava lake crowns its summit. You then carry the stem to Apothecary Dithers at the Bulwark in the Western Plaguelands. Two bars of thorium and fierce heat are needed to forge the key stem. You find the thorium, and Krinkle Goodsteel helps provide the heat. Your gold has bought a mold, ready for the lava lake atop Fire Plume Ridge. There, lava fuses thorium and bone together. Krinkle Goodsteel has done their part. Now you return to Apothecary Dithers at the Bulwark in the Western Plaguelands to finish the key. The stem forged in lava remains unfinished, and this work prepares for an assault."
     },
@@ -12379,9 +12379,9 @@
     "quest:6568": {
       "1": [
         {
-          "duration": 38.76571428571429,
-          "file": "Audio/Transport/full_quest_6568-01a4a0478b93b6e3ae55/1-0000.mp3",
-          "sha256": "89e650b1c79a9a3db1952b450c5e5929355dcef088e5b5fa90ab91c639905865",
+          "duration": 51.435102040816325,
+          "file": "Audio/Transport/full_quest_6568-ad8aa8e9c8aa61f88fbf/1-0000.mp3",
+          "sha256": "b0e9add0a1aff3ccd353524c89674f6298473ced0ace997fe019a8b143570444",
           "start": 0
         }
       ],
@@ -12393,12 +12393,12 @@
         ]
       },
       "fullHash": "4299f4",
-      "generation": "81c833b72614035f1761",
+      "generation": "97cca6c033a2aa56bcbf",
       "hash": "4299f4",
       "source": {
-        "duration": 38.765714,
+        "duration": 51.461224,
         "file": null,
-        "sha256": "01a4a0478b93b6e3ae55810957b40a32ecd7d06ecc0286a7d4814e1445984e7a"
+        "sha256": "ad8aa8e9c8aa61f88fbfe6d9059538b4c4f9c9fbe9d15fd96152058d0e101b57"
       },
       "text": "The Testament of Rexxar. Rexxar sends you to the Western Plaguelands with a message for Myranda the Hag. He needs her skill with illusions to pass the Black Flight's defenses. Rexxar needs an illusion to pass the Black Flight's defenses. So he sends you to Myranda the Hag, a master illusionist who lives in the Western Plaguelands. The Lordaeron alliance drove her out. She has helped Rexxar's kind before, when a cause seemed worthy. Now you carry his message to her. A member of the Horde is a rare sight in these parts of Lordaeron, Myranda says. Then she asks what you have brought her."
     },
@@ -16279,9 +16279,9 @@
     "quest:8924": {
       "1": [
         {
-          "duration": 61.62285714285714,
-          "file": "Audio/Transport/full_quest_8924-ab3ac7c254ba6db5fae2/1-0000.mp3",
-          "sha256": "1faac7637c0ec3ab38f41cf3007c84b2f30670302e78559d9fb9c1fc83433d32",
+          "duration": 70.34775510204082,
+          "file": "Audio/Transport/full_quest_8924-02467897d21ad8305dc5/1-0000.mp3",
+          "sha256": "5928edfa83212db2007c8eb66e6dfdda4d3d7e13d88ab591651a54f9cc9ceed2",
           "start": 0
         }
       ],
@@ -16293,12 +16293,12 @@
         ]
       },
       "fullHash": "3fd299",
-      "generation": "19d60c30c3fd1d8e862a",
+      "generation": "00bdad6fd19396c7981e",
       "hash": "3fd299",
       "source": {
-        "duration": 61.64898,
+        "duration": 70.373878,
         "file": null,
-        "sha256": "ab3ac7c254ba6db5fae268e585211a808760fc8ac86a50bd6a28fc466e510364"
+        "sha256": "02467897d21ad8305dc55e16cbcde0dd20296d409315f50ccf8571cfb363685e"
       },
       "text": "Hunting for Ectoplasm. Mux Manascrambler in Gadgetzan has his distiller ready, and now needs ectoplasm. You carry it to Silithus, Winterspring and the Eastern Plaguelands, gathering twelve of each kind from the incorporeal dead. This follows The Ectoplasmic Distiller. Mux Manascrambler is proud of his distiller, but the incorporeal dead are far from Gadgetzan. He believes climate changes the spectral fabric of the dead. In Silithus, tortured night elves yield scorched ectoplasm. In Winterspring, spirits of the highborne yield frozen ectoplasm.\n\nGhosts and banshees in the Eastern Plaguelands yield stable ectoplasm. Gather twelve of each kind. Mux says to set the distiller down nearby before harvesting, then bring it and the ectoplasm back to Gadgetzan."
     },
@@ -16867,6 +16867,20 @@
       842,
       1219
     ],
+    "06339487290baec79177561104ece13dac5d12d44d4db5390bd97aaa1f338959": [
+      135,
+      389,
+      683,
+      825,
+      1109,
+      1350,
+      1621,
+      1814,
+      2116,
+      2294,
+      2428,
+      2573
+    ],
     "0650ec0f12f8ae75d46cc5e83487a21ecb124038f7f3ff16e42f498266b63dcf": [
       468,
       927
@@ -17015,10 +17029,6 @@
       696,
       885,
       1131
-    ],
-    "0e02a62053daf17cbdc776264b1db68978118f0a503c8bf685036c252e0d32d4": [
-      490,
-      728
     ],
     "0e3498daa22ce37cafe2a58001fba4a114edf153e3cd4f067383317fa5a12341": [
       290,
@@ -17461,16 +17471,6 @@
       830,
       1341
     ],
-    "1faac7637c0ec3ab38f41cf3007c84b2f30670302e78559d9fb9c1fc83433d32": [
-      192,
-      648,
-      814,
-      965,
-      1120,
-      1278,
-      1691,
-      1931
-    ],
     "1fec64230de2269919847e7ebd3d688d89e922bfe9607d4dc447d9b0a6743073": [
       614
     ],
@@ -17896,6 +17896,18 @@
       513,
       875
     ],
+    "2c0e4946e740a5ea46dd275e6294a7628ca3028527346df1d91f616dc55db06c": [
+      144,
+      524,
+      728,
+      1014,
+      1204,
+      1523,
+      1745,
+      1933,
+      2177,
+      2311
+    ],
     "2c432d25b7517f5d4278ad06daa205f1aef71aeaa49eb468a100b65afe410e16": [
       265,
       435,
@@ -18048,6 +18060,11 @@
       526,
       1003
     ],
+    "314eaab8fd5b54c7aff11d960498ae5508beb02c6d84672797b57d27dade60ba": [
+      695,
+      1090,
+      1354
+    ],
     "317018691f4e1e842f19b6263f0ad30a73d9e9685624ceb52fba4999252e82cd": [
       379,
       723
@@ -18178,16 +18195,6 @@
     "360744a5f11a44ae987c457d0161bc0ac48387be1a88499014a7c9eda6d4242d": [
       295,
       802
-    ],
-    "3639b15e0afa771f237ba9ac163e2bb9f2368a61b0616c0d2d775f59208a8750": [
-      242,
-      400,
-      778,
-      1015,
-      1177,
-      1322,
-      1501,
-      1920
     ],
     "363b7954bd67c9cca6d6cffd6355c32e359343cdc5936b0cfff449b505c05292": [
       557
@@ -18407,6 +18414,10 @@
       361,
       668,
       877
+    ],
+    "3e103274a32c17361755fed6a6e2673e1cd15807541e1aa97466b4991d21466d": [
+      714,
+      1027
     ],
     "3eb509b696cf0716c0d1768e834b3d22ec08b313c3b930fad51fbd8a1572cf5e": [
       471
@@ -18941,6 +18952,10 @@
       969,
       1199
     ],
+    "4cb17304ab48e13ec8a2167a58bc2a8998d67d9c382115a6ef29275ea99869b9": [
+      495,
+      946
+    ],
     "4cdbb796b9da1f75d9131d4d182b8967abab2b1507e8693ad2730ce9dc40d3bc": [
       260,
       469,
@@ -19314,6 +19329,19 @@
       1025,
       1161,
       1471
+    ],
+    "5928edfa83212db2007c8eb66e6dfdda4d3d7e13d88ab591651a54f9cc9ceed2": [
+      310,
+      500,
+      791,
+      952,
+      1132,
+      1287,
+      1491,
+      1711,
+      1947,
+      2211,
+      2508
     ],
     "594b88047711cbdaf42b991c69008215ffe6744c217ff0c2b0a616e1f8d80ee9": [
       289,
@@ -20248,6 +20276,19 @@
     "7552194260c680c26c44f8530901ac3f7a2d6a063394aa96aa2c93a1a6f7d7c5": [
       592
     ],
+    "75b0b82fb6e992f5a378f17810af06583ade6b1ae3690c9ae3ceeb96f4c68147": [
+      140,
+      374,
+      542,
+      782,
+      918,
+      1166,
+      1307,
+      1566,
+      1758,
+      1933,
+      2273
+    ],
     "76010145e59f8e88560eaebed796df0a9e8915d251bf320b4ce0ded05423ad34": [
       480,
       730,
@@ -20310,9 +20351,6 @@
       512,
       938,
       1384
-    ],
-    "77e07f2cbf4d0bcfd431c860009331505bbd635787ad5f343d7b6c403fd87559": [
-      398
     ],
     "77e7dc0c5dfa0c91bddbb24cf0032fb8c1e14f7f1c714866622bf6da4e33acef": [
       242,
@@ -20766,16 +20804,6 @@
       871,
       1091
     ],
-    "87aee74c7694ecf7e8cfe9ba79e7a4a58561d8b3117a6b98fdb1f1bad5cb9902": [
-      236,
-      528,
-      784,
-      998,
-      1192,
-      1432,
-      1596,
-      1964
-    ],
     "87e0dff5cab49ff58596a9d26496200ba4d599b41a226b7d3ffbb0696cf93e19": [
       473,
       772,
@@ -20833,13 +20861,6 @@
       445,
       590,
       858
-    ],
-    "89e650b1c79a9a3db1952b450c5e5929355dcef088e5b5fa90ab91c639905865": [
-      216,
-      403,
-      562,
-      795,
-      1171
     ],
     "8a191c403854e19ef9100513f56a0703516fa18e15a0a9ffe5f163050fb30895": [
       575,
@@ -21148,6 +21169,10 @@
       344,
       519
     ],
+    "96153482167db3de07124bfb88c5dc284c0858b5f645563390f1ce85ace5fe44": [
+      453,
+      965
+    ],
     "9623d6896ccab4688ba6463dffd002c09db00af4f71d6fbf35ddcbe7c681b334": [
       444,
       887
@@ -21285,6 +21310,10 @@
       1299,
       1521,
       1758
+    ],
+    "996a855d3815096608ff24bf20086c0d22c92fff3a263c21977fb84c6c9b13b6": [
+      362,
+      736
     ],
     "9a0b37322fb649679f1df8d4b3a893118bd9578c791e65030d262e75fc86a838": [
       350,
@@ -21972,6 +22001,16 @@
       400,
       669
     ],
+    "b0e9add0a1aff3ccd353524c89674f6298473ced0ace997fe019a8b143570444": [
+      136,
+      413,
+      633,
+      834,
+      1112,
+      1344,
+      1561,
+      1771
+    ],
     "b13110b99081856a21a87adef9dd9621c0185851459c53d8c5f19b0b5a078154": [
       303,
       718,
@@ -22629,6 +22668,11 @@
       588,
       788
     ],
+    "c944bf011b627750a8c521ce2da907c5f46b7a5957477727d3280b7c9af3f70a": [
+      520,
+      790,
+      1101
+    ],
     "c95fe424ffaa0d2c1dcbbf209bbaf18e1124be013e34dc8391574fc5b65536ea": [
       226,
       502,
@@ -22687,6 +22731,10 @@
       479,
       813,
       1105
+    ],
+    "caf5fea4e72b55801fa47c993c8fde3535d59bbe7728ef0b66571220d7a18cca": [
+      699,
+      961
     ],
     "cb5bcbf77368e02a5a034709b3418708f64920bdc38f1cf9eb360109df91d12c": [
       408,
@@ -23078,9 +23126,6 @@
     "d7438ef10936d519c74117d6c17ca2d9f99c88da826a3f50e8c8b91b3a7f8bf1": [
       476
     ],
-    "d74625d78fb60197427dc4bc8a09c4af3e7a2576a202cc0b335423b4500947fc": [
-      529
-    ],
     "d760cfdd1492bbfaf7778eeb86beb4080c417508a42e8b543b94e409889ef352": [
       369,
       547,
@@ -23444,17 +23489,6 @@
     ],
     "e530ecbd5687abd58006f78c8a0383b35f749e8856955c67fae04e8b30cdbe4f": [
       565
-    ],
-    "e5656f391b08daa70b99198065ef6df33524f63a8a2717ea1ddb0acc0520d073": [
-      183,
-      455,
-      666,
-      1152,
-      1324,
-      1487,
-      1719,
-      1969,
-      2164
     ],
     "e568b98a405c27b0d821ff6fed3ec2d75487aa1071ef7c8f1750d4e7ea2bd95c": [
       645,
@@ -23966,6 +24000,11 @@
       628,
       1086
     ],
+    "f37d35ed2980431e4fbc5f554c81c0e28e9d33570c78a06b35da682c1f8b3fc8": [
+      513,
+      1025,
+      1583
+    ],
     "f3852717950e0d94b60fb99ea6f02f946a0b7cbaccf1bd1444163739513995bc": [
       680
     ],
@@ -24117,6 +24156,10 @@
       1034,
       1221
     ],
+    "f93e703f840e64b2f63bd5b992973a4e535197f2b8721fb6b8e43979553a8106": [
+      569,
+      896
+    ],
     "f974a44571b53d0fc7c52be5d328633b489fc83c93160446d496544b76cfec7e": [
       234,
       514,
@@ -24239,6 +24282,11 @@
       1137,
       1321
     ],
+    "fed88eb924d73c51024d8c12786faae52142d9f27dc010c20da4086fe12580c3": [
+      533,
+      997,
+      1409
+    ],
     "ff0cb285e819642fc7188d4e51fb4640d3936d36e402c88bb2d5ff5fcb7ba052": [
       281,
       936
@@ -24319,6 +24367,10 @@
     },
     "058d4df6d2ef2350e8ce0ba1d3ed63c69e93aa15263b31ca60b03fd0a53e86f3": {
       "600": 1
+    },
+    "06339487290baec79177561104ece13dac5d12d44d4db5390bd97aaa1f338959": {
+      "1109": 1,
+      "2116": 2
     },
     "06629398b69f054f3224621e1acf5ad9269565ffbe03fbe2b29ad1725125ae6b": {
       "373": 1
@@ -24481,9 +24533,6 @@
     "1f400a9edd768a813cf483d907365bbde6e9a04d9c664ac17ba75a956c36e005": {
       "513": 1
     },
-    "1faac7637c0ec3ab38f41cf3007c84b2f30670302e78559d9fb9c1fc83433d32": {
-      "814": 1
-    },
     "205ff44f17bb829e7e05fed66c331dece41280bd44b2d6325ffa395de4d434fb": {
       "1336": 2,
       "557": 1
@@ -24610,6 +24659,10 @@
     "2bd35d3fe0a45c9099c9ba583dadb4b5912f76250ad2f0ebd2ca0c010b3a897b": {
       "298": 1
     },
+    "2c0e4946e740a5ea46dd275e6294a7628ca3028527346df1d91f616dc55db06c": {
+      "1523": 2,
+      "524": 1
+    },
     "2c432d25b7517f5d4278ad06daa205f1aef71aeaa49eb468a100b65afe410e16": {
       "435": 1,
       "768": 2
@@ -24694,10 +24747,6 @@
     },
     "35784695d43f0e424709e8f02fe57537782ce19a4b516802a160fdd612831b91": {
       "273": 1
-    },
-    "3639b15e0afa771f237ba9ac163e2bb9f2368a61b0616c0d2d775f59208a8750": {
-      "1501": 2,
-      "778": 1
     },
     "371eb50d055f1d991e126117a50bf3a7b0356463bd60dd53ccb47bf6e29f320c": {
       "616": 1
@@ -25032,6 +25081,9 @@
       "1025": 2,
       "428": 1
     },
+    "5928edfa83212db2007c8eb66e6dfdda4d3d7e13d88ab591651a54f9cc9ceed2": {
+      "952": 1
+    },
     "594f5f2a7212dba5126ae5df061f9baaccf56f7464c7546882a6eed331077722": {
       "500": 1
     },
@@ -25295,6 +25347,10 @@
     "753ed9efb3e4e96993694ce4d30eec396c5ce69bcd3a283aa2ea88b7adb3def6": {
       "454": 1
     },
+    "75b0b82fb6e992f5a378f17810af06583ade6b1ae3690c9ae3ceeb96f4c68147": {
+      "1758": 2,
+      "918": 1
+    },
     "766023cb1480576be7ab0177e22fb3634d5b3f0419179aa43ccfe33f3c895dde": {
       "543": 1
     },
@@ -25457,10 +25513,6 @@
       "396": 1,
       "871": 2
     },
-    "87aee74c7694ecf7e8cfe9ba79e7a4a58561d8b3117a6b98fdb1f1bad5cb9902": {
-      "1596": 2,
-      "784": 1
-    },
     "87e0dff5cab49ff58596a9d26496200ba4d599b41a226b7d3ffbb0696cf93e19": {
       "473": 1
     },
@@ -25486,10 +25538,6 @@
     },
     "89b7b9114ac45c2e0134757f4ad2a82dee3f4dcbafe9bf256d8079aca0d676f4": {
       "445": 1
-    },
-    "89e650b1c79a9a3db1952b450c5e5929355dcef088e5b5fa90ab91c639905865": {
-      "1171": 2,
-      "403": 1
     },
     "8a7d9b78dc62b10ec1e5b4d11ae910e5966fa1271f1bb6ff5f6ac140d9b3c63a": {
       "1375": 2,
@@ -25825,6 +25873,10 @@
     "b0a05c1543fd6075a004a46232d7af5162245868d8e2aa6b8abacb39e8329071": {
       "1413": 2,
       "215": 1
+    },
+    "b0e9add0a1aff3ccd353524c89674f6298473ced0ace997fe019a8b143570444": {
+      "1561": 2,
+      "633": 1
     },
     "b13110b99081856a21a87adef9dd9621c0185851459c53d8c5f19b0b5a078154": {
       "303": 1,
@@ -26226,10 +26278,6 @@
     "e5124ed61b3c4aec46c35cd06104d176cf19c4ad41f8fa35f1dc04cc6f9c7163": {
       "1188": 2,
       "469": 1
-    },
-    "e5656f391b08daa70b99198065ef6df33524f63a8a2717ea1ddb0acc0520d073": {
-      "1487": 2,
-      "455": 1
     },
     "e5757579c437a9ad6bc1c9207a76f91e1f193cf9df3e30d47d3ae0a30ff89da5": {
       "357": 1

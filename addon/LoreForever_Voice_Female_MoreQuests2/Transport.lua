@@ -1566,7 +1566,7 @@ P.transport["quest:1791"] = {
   fullHash = "f00ffc",
   text = "The Windwatcher. Northward, warriors who master the berserker stance seek The Windwatcher. After the affray on Fray Island, klannoc macleod sends them to find a weapon worthy of their fury. You survived the affray on Fray Island and learned the berserker stance from klannoc macleod. Now he sends you across continents, far from the Barrens coast, to find a solitary craftsman who can forge an exceptional weapon. Bath'rah the Windwatcher lives beside the river that runs north past Tarren Mill. His camp lies among stone ruins in contested land between the Alterac Mountains and the blighted Western Plaguelands. The troll hermit crafts weapons and commands potent elemental shamanism. He waits for warriors set on forging a weapon of great power.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1791-843de84ba76d9f5f0b54/1-0000.mp3", duration = 54.2040816, start = 0},
+    {file = "Audio/Transport/full_quest_1791-012402520c7a73261766/1-0000.mp3", duration = 64.1306122, start = 0},
   },
 }
 P.transport["quest:1793"] = {

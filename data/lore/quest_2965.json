@@ -1,0 +1,81 @@
+{
+ "key": "quest:2965",
+ "type": "quest",
+ "name": "Portents of Uldum",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2965
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your findings at the Uldaman dig site have given the sages of Thunder Bluff much to consider. One of them has been speaking with the druid Nara Wildmane, whose past travels in the Tanaris desert may point the way forward. She waits for you on the Elder Rise.",
+ "sections": [
+  {
+   "title": "A Druid's Past Travels",
+   "body": "The sages have been weighing what you uncovered at Uldaman. While speaking with Nara Wildmane, a sage realized her old journeys to the Valley of the Watchers in Tanaris could hold the key to the next step. Now Nara waits on the Elder Rise in Thunder Bluff to share what she remembers.",
+   "spoiler": 0
+  },
+  {
+   "title": "Words on the Elder Rise",
+   "body": "Nara Wildmane tells you that the translated glyphs on the discs you recovered speak of Uldum, a place deep in the Tanaris desert near the Valley of the Watchers. Most people believe Uldum is only a myth, yet Nara has stood outside it herself. She and the sages believe the discs are tied to Uldum, and they want you to travel there.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Nara Wildmane?",
+   "aliases": [
+    "where to find nara wildmane",
+    "nara wildmane location",
+    "elder rise nara"
+   ],
+   "answer": "Nara Wildmane waits on the Elder Rise in Thunder Bluff."
+  },
+  {
+   "q": "Why do the sages want me to speak with Nara Wildmane?",
+   "aliases": [
+    "why talk to nara",
+    "what does nara know",
+    "portents of uldum why"
+   ],
+   "answer": "A sage believes Nara Wildmane's past travels to the Valley of the Watchers in the Tanaris desert are important for the next step after your findings at Uldaman."
+  },
+  {
+   "q": "Where is the Valley of the Watchers?",
+   "aliases": [
+    "valley of the watchers location",
+    "where is valley of the watchers"
+   ],
+   "answer": "The Valley of the Watchers lies deep in the Tanaris desert."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "discs",
+  "elder rise",
+  "nara wildmane",
+  "portents of uldum",
+  "tanaris",
+  "thunder bluff",
+  "uldaman",
+  "uldum",
+  "valley of the watchers"
+ ],
+ "related": [
+  "subzone:elder-rise",
+  "zone:thunderbluff",
+  "subzone:uldaman",
+  "zone:tanaris",
+  "subzone:valley-of-the-watchers",
+  "subzone:uldum",
+  "quest:1490",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Portents of Uldum"
+ ]
+}

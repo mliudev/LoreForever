@@ -1,0 +1,81 @@
+{
+ "key": "quest:5675",
+ "type": "quest",
+ "name": "Elune's Grace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5675
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word has arrived from Darnassus that you are ready for further training. Priestess Alathea awaits you in the Temple of the Moon to put your devotion to the test, much like those who serve the Light.",
+ "sections": [
+  {
+   "title": "A Summons to Darnassus",
+   "body": "A message from Priestess Alathea calls you back home to Darnassus. Those who guide your path believe you are ready to be tested, just as servants of the Light are tried. You are to make your way to the Temple of the Moon, where Alathea is waiting to speak with you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for me in Darnassus?",
+   "aliases": [
+    "who do i talk to",
+    "who sent the message",
+    "who is alathea"
+   ],
+   "answer": "Priestess Alathea sent word for you to return and is waiting to speak with you."
+  },
+  {
+   "q": "Where in Darnassus do I need to go?",
+   "aliases": [
+    "where is alathea",
+    "where to go in darnassus",
+    "temple of the moon location"
+   ],
+   "answer": "You need to go to the Temple of the Moon in Darnassus, where Priestess Alathea is waiting."
+  },
+  {
+   "q": "Why am I being called back to Darnassus?",
+   "aliases": [
+    "why go to darnassus",
+    "what is this quest for",
+    "why does alathea want me"
+   ],
+   "answer": "You are being called home for training because they feel you are ready to be tested, much like those who serve the Light."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:NightElf",
+   "text": "As a night elf, Darnassus is your home, and Priestess Alathea is calling you back to the Temple of the Moon."
+  },
+  {
+   "target": "class:Priest",
+   "text": "Your training now brings you before Priestess Alathea to be tested, much like those who serve the Light."
+  }
+ ],
+ "keywords": [
+  "darnassus",
+  "elune's grace",
+  "light",
+  "priestess alathea",
+  "temple of the moon",
+  "training"
+ ],
+ "related": [
+  "npc:priestess-alathea",
+  "subzone:temple-of-the-moon",
+  "zone:darnassus",
+  "topic:light",
+  "quest:2519",
+  "quest:98397"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Elune's Grace"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:84212",
+ "type": "quest",
+ "name": "Bookin' it Back",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84212
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A researcher is waiting for an important tome to be returned. You are bringing the book back so their scientific work can continue.",
+ "sections": [
+  {
+   "title": "The Missing Tome",
+   "body": "Someone else has been holding onto an important tome. A researcher needs it back, and they are anxious that she might have kept it for herself. Your part is to bring the book safely back to them.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Gateway Ahead",
+   "body": "Once the tome is returned, the researcher adds your name to their list of contributors. With the book in hand, they are nearly ready to harness geomantic energy. Their aim is to open a stable gateway to another dimension.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is this book so important?",
+   "aliases": [
+    "why need book",
+    "what is the tome for",
+    "bookin it back"
+   ],
+   "answer": "A researcher needs the tome for work of profound scientific importance."
+  },
+  {
+   "q": "Who had the book before?",
+   "aliases": [
+    "who kept the book",
+    "did she keep it"
+   ],
+   "answer": "Someone else was holding onto the tome, and the researcher worried she might have kept it."
+  },
+  {
+   "q": "What do you get for bringing the tome back?",
+   "aliases": [
+    "bookin it back ending",
+    "list of contributors"
+   ],
+   "answer": "The researcher thanks you for your service and adds your name to their list of contributors."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "book",
+  "bookin it back",
+  "contributors",
+  "dimension",
+  "gateway",
+  "geomantic energy",
+  "tome"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bookin' it Back"
+ ]
+}

@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Paying Back the Pact",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    92169
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "59",
+  "faction": null,
+  "start": "Tiala Whitemane",
+  "end": "Tiala Whitemane"
  },
  "summary": "Apostate druids calling themselves the Blackthorne Pact have seized Hyjal Summit. They blame Malfurion Stormrage for costing them their immortality and mean to take back that power. With the Staff of the Mountain in hand, you are sent to strip away their protective wards and stop them.",
  "sections": [

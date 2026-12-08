@@ -1,0 +1,68 @@
+{
+ "key": "quest:95936",
+ "type": "quest",
+ "name": "Hail the Dragonslayer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95936
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Scaldaron is dead, and you carry the dragon's severed head. Heat still rises from its mouth. The warriors of Rog'mar ought to hear of your victory. You are bringing the trophy to Krom'rosh.",
+ "sections": [
+  {
+   "title": "Word for Rog'mar",
+   "body": "You hold the Head of Scaldaron, all teeth, scale, and ash. Its last fiery breath still warms the air around it. The threat this dragon posed is over, yet Rog'mar has not heard the news. You are heading there to show Krom'rosh what you have done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Scaldaron?",
+   "aliases": [
+    "scaldaron",
+    "what is scaldaron",
+    "dragon head"
+   ],
+   "answer": "Scaldaron is a dragon you have slain. Its severed head still radiates the heat of its last fiery breath."
+  },
+  {
+   "q": "Where do I take the Head of Scaldaron?",
+   "aliases": [
+    "where to go",
+    "rog'mar",
+    "krom'rosh"
+   ],
+   "answer": "You are taking the Head of Scaldaron to Krom'rosh at Rog'mar. The warriors there ought to know that the dragon's threat is over."
+  },
+  {
+   "q": "How does Krom'rosh react to the victory?",
+   "aliases": [
+    "krom'rosh reaction",
+    "what does krom'rosh say",
+    "hail the dragonslayer"
+   ],
+   "answer": "Krom'rosh honors your bravery and strength for protecting everyone from a fearsome threat. He even envies you the thrill of testing a blade against such a foe."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dragon",
+  "dragonslayer",
+  "head of scaldaron",
+  "krom'rosh",
+  "rog'mar",
+  "scaldaron",
+  "warrior"
+ ],
+ "related": [
+  "topic:warrior"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Hail the Dragonslayer"
+ ]
+}

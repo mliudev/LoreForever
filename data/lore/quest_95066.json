@@ -1,0 +1,64 @@
+{
+ "key": "quest:95066",
+ "type": "quest",
+ "name": "The Rog'mar Situation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95066
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are asked to carry a report back to Demar Brant inside Farholde Keep. A clear message has been delivered, and the report marks the progress made at the post. Brant is waiting to review how things stand.",
+ "sections": [
+  {
+   "title": "Reporting to Farholde Keep",
+   "body": "With a clear message now delivered, word of the progress must reach Demar Brant at Farholde Keep. You carry the report back to him so he can see how the work at the post has gone. Much remains to be done, and Brant is careful not to let celebration leave them open to trouble. Still, the moment calls for a look at what has been achieved so far.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Demar Brant waiting to hear from?",
+   "aliases": [
+    "who is demar brant",
+    "who sent the report",
+    "brant report"
+   ],
+   "answer": "Demar Brant is in Farholde Keep, waiting for a report on the progress made at the post. You are bringing him word of what has been delivered."
+  },
+  {
+   "q": "Where do I take the report?",
+   "aliases": [
+    "where is farholde keep",
+    "where is demar brant",
+    "where to go"
+   ],
+   "answer": "You take the report to Demar Brant inside Farholde Keep."
+  },
+  {
+   "q": "Why is Brant cautious about celebrating?",
+   "aliases": [
+    "why no celebration",
+    "remaining work",
+    "brant worried"
+   ],
+   "answer": "Brant believes that celebrating can distract from the work still ahead and leave them open to unnecessary vulnerabilities. Even so, he sees value in taking a moment to reflect on their progress."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cornelius",
+  "demar brant",
+  "farholde keep",
+  "report",
+  "rog'mar"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Rog'mar Situation"
+ ]
+}

@@ -1043,9 +1043,9 @@
     "npc:bluff-runner-windstrider": {
       "1": [
         {
-          "duration": 65.9591836734694,
-          "file": "Audio/Transport/full_npc_bluff-runner-windstrider-af230c20b72d5bd44c9a/1-0000.mp3",
-          "sha256": "395dbef16880d7e355a62539b074f6b07b171966b314550e77aeb2de2fd2e227",
+          "duration": 74.2922448979592,
+          "file": "Audio/Transport/full_npc_bluff-runner-windstrider-e65cd8208867b694aaea/1-0000.mp3",
+          "sha256": "17690a70fdcf210bc50f04c306d59087f85a130c33b9e4500494a03703cb32a5",
           "start": 0
         }
       ],
@@ -1057,12 +1057,12 @@
         ]
       },
       "fullHash": "ef069e",
-      "generation": "8d56024eac4a0a81cc1b",
+      "generation": "156d1c08267438200249",
       "hash": "ef069e",
       "source": {
-        "duration": 65.985306,
+        "duration": 74.318367,
         "file": null,
-        "sha256": "af230c20b72d5bd44c9ad4d4c1fe1f19726bc8f1c3b1cea2e4e2f581968080d0"
+        "sha256": "e65cd8208867b694aaeae6ed99c1b2af502c85aeb6d9dd93c5d9c7e0ae46d3a5"
       },
       "text": "Bluff Runner Windstrider. On Thunder Bluff's mesas, Bluff Runner Windstrider carries urgent messages across the city. He points Horde travelers toward far-off frontiers, including Ashenvale, Feralas, and the Plaguelands. Across the high plateaus of Thunder Bluff, news moves at the pace of Windstrider's feet. His swift runs keep the city's leaders and visitors informed. He jogs along rope bridges and pathways, calling out news and bearing dispatches. When distant outposts need reinforcements, Windstrider calls on passing champions to carry word and answer the call to arms. Bluff Runner Windstrider sends messages far beyond Mulgore. He directs travelers north to join Senani Thunderheart's great hunt at Splintertree Post in Ashenvale. He points seasoned scouts south toward Camp Mojache in Feralas and bears grave warnings of the ongoing undead menace in the Western Plaguelands. His dispatches bind Mulgore's tribal heart to the Horde's wider conflicts."
     },
@@ -1147,9 +1147,9 @@
     "npc:brandur-ironhammer": {
       "1": [
         {
-          "duration": 56.163265306122454,
-          "file": "Audio/Transport/full_npc_brandur-ironhammer-dee709a1efc9d3d9736b/1-0000.mp3",
-          "sha256": "10910e9dad6039b8d964f699bab22944360bf19a262a57a55cdd0956cc785a88",
+          "duration": 63.477551020408164,
+          "file": "Audio/Transport/full_npc_brandur-ironhammer-7dcb03a66f06c33d06e3/1-0000.mp3",
+          "sha256": "140ac5a90c35b05adf74dd47d5d26751d6aec116e20fec748d70acac4f67d4ee",
           "start": 0
         }
       ],
@@ -1161,12 +1161,12 @@
         ]
       },
       "fullHash": "7080d8",
-      "generation": "199544a3616431bda92d",
+      "generation": "2e1892f7fda61a1c950e",
       "hash": "7080d8",
       "source": {
-        "duration": 56.189388,
+        "duration": 63.503673,
         "file": null,
-        "sha256": "dee709a1efc9d3d9736b3cfb2d950b1d9ca1638ae7516d438eb2d7147f4124c5"
+        "sha256": "7dcb03a66f06c33d06e39fc32546f1efc073c468a4a9a4b8cdeae9399762b116"
       },
       "text": "Brandur Ironhammer. In Ironforge, Brandur Ironhammer trains young paladins in the Holy Light and sends them across the Alliance. In the Hall of Mysteries, Brandur Ironhammer teaches novice paladins the ways of the Holy Light. He and Tiza Battleforge guide young dwarven champions through the trials of the Tome of Divinity. Tiza has spoken plainly of Brandur’s flaws. He works to master his envy and keep the inner purity expected of a warrior of the Light. Brandur links Ironforge to the wider Alliance brotherhood. Human initiates who come to the mountain are sent south to Duthorian Rall in the Cathedral of Light. Seasoned paladins go to battlegrounds such as Chillwind Camp in the Western Plaguelands. Veteran crusaders are directed to Lord Grayson Shadowbreaker for the demanding trials of the war charger."
     },
@@ -1901,9 +1901,9 @@
     "npc:chronormu": {
       "1": [
         {
-          "duration": 68.64979591836735,
-          "file": "Audio/Transport/full_npc_chronormu-c0c74e3c5a7e305b2792/1-0000.mp3",
-          "sha256": "1801300d3e23176db418de0187894df185612c1bd38a3d5b213419bc6fc16afb",
+          "duration": 71.78448979591838,
+          "file": "Audio/Transport/full_npc_chronormu-63926f12454b1ce9e3ef/1-0000.mp3",
+          "sha256": "68de6d30c0dd3157830cfedd216ea064260d43a571618d6f8ec76e85c02d618a",
           "start": 0
         }
       ],
@@ -1915,12 +1915,12 @@
         ]
       },
       "fullHash": "3b8a60",
-      "generation": "b809a2acaf1fc3572cb7",
+      "generation": "892b4addea8f0f84f2f4",
       "hash": "3b8a60",
       "source": {
-        "duration": 68.675918,
+        "duration": 71.810612,
         "file": null,
-        "sha256": "c0c74e3c5a7e305b27927b2d45ea7312b6969af81f67ac696c1c972373273ace"
+        "sha256": "63926f12454b1ce9e3ef26862fe527b674ae3bcaf7d54e6bd75ec7355f74392b"
       },
       "text": "Chronormu. In the Western Plaguelands, Chronormu works to mend time's damaged threads. Mortals know her as Chromie, a bronze dragon who often works beside them. Mortals know Chronormu as Chromie, an eccentric and cheerful female gnome. She belongs to the bronze dragonflight and serves Nozdormu, the Timeless One. The titans charged bronze dragons to guard history and correct disruptions in the timeways. In her gnome form, Chronormu walks among mortals as an approachable and optimistic peer. Among Lordaeron's ruined remains, Chronormu watches over the devastated Western Plaguelands. The kingdom's fall and the Scourge's spread tore at the region's history, leaving temporal anomalies and trapped remnants. From places such as the ruins of Andorhal, she works quietly with mortal adventurers to mend tangled timelines and investigate disturbances. Only when necessary does she reveal the full majesty of the dragonflight."
     },
@@ -2317,9 +2317,9 @@
     "npc:dawnwatcher-selgorm": {
       "1": [
         {
-          "duration": 44.329795918367346,
-          "file": "Audio/Transport/full_npc_dawnwatcher-selgorm-6c1d9aa2745ededc2af9/1-0000.mp3",
-          "sha256": "e2e9510b4f38ff3c88b2a6aca24bb7139ce07195dc8f67adc218aa0691fd060c",
+          "duration": 64.86204081632653,
+          "file": "Audio/Transport/full_npc_dawnwatcher-selgorm-3d695b9135ee80e97b22/1-0000.mp3",
+          "sha256": "84370386767f7bd4760b9b2884fbaa60d8b543197c44f7d42d0ac4d01865d65d",
           "start": 0
         }
       ],
@@ -2331,21 +2331,21 @@
         ]
       },
       "fullHash": "7a6cd0",
-      "generation": "b819aaf2cd8dc4aceb2a",
+      "generation": "620903b1e624ba495d82",
       "hash": "7a6cd0",
       "source": {
-        "duration": 44.355918,
+        "duration": 64.888163,
         "file": null,
-        "sha256": "6c1d9aa2745ededc2af9f9b8347d36dbf16bc7957aafa92ab91c52d59243083f"
+        "sha256": "3d695b9135ee80e97b228851fd130694cdc65786f0fd787e205dc2533ba0b363"
       },
       "text": "Dawnwatcher Selgorm. At the Craftsmen's Terrace in Darnassus, Dawnwatcher Selgorm watches for threats across northern Kalimdor. The human serves the Argent Dawn as an observer and liaison in the night elven capital, following reports of cult activity and dark powers stirring nearby. Dawnwatcher Selgorm keeps watch in Darnassus for the Argent Dawn. Though the order fights the undead Scourge in the Eastern Plaguelands, its vigilance reaches farther. From the Craftsmen's Terrace, Selgorm gathers reports of new threats in Kalimdor's wilds. The human links the night elves with the wider struggle against ancient evil and seeks Alliance travelers who can strike at cultists and dark powers before they spread."
     },
     "npc:dawnwatcher-shaedlass": {
       "1": [
         {
-          "duration": 33.69795918367347,
-          "file": "Audio/Transport/full_npc_dawnwatcher-shaedlass-fc168f520621fb8f71d2/1-0000.mp3",
-          "sha256": "eed26d8f6def5ed78c8896700142be8b3eda1aa14e8248bc04d4cf04b983da6a",
+          "duration": 48.03918367346939,
+          "file": "Audio/Transport/full_npc_dawnwatcher-shaedlass-0afd41dddd6e94a3c068/1-0000.mp3",
+          "sha256": "52ed230dd0b18a592e434ed28d9d696d12b1cd5fb4d7eab53c137e1a19ea1f6a",
           "start": 0
         }
       ],
@@ -2357,12 +2357,12 @@
         ]
       },
       "fullHash": "c9c5d3",
-      "generation": "cedf3039652b18680d5b",
+      "generation": "845bb37562066610b02a",
       "hash": "c9c5d3",
       "source": {
-        "duration": 33.724082,
+        "duration": 48.065306,
         "file": null,
-        "sha256": "fc168f520621fb8f71d2a3f5c7588d0ad9f951b4e42a9994d6fe9fa671801674"
+        "sha256": "0afd41dddd6e94a3c068f1b32a69af53a9c7666864410ab467b9668606407b9f"
       },
       "text": "Dawnwatcher Shaedlass. From Darnassus, Dawnwatcher Shaedlass keeps watch for the Argent Dawn across Kalimdor. On the Craftsmen's Terrace, he seeks word of order members sent to scout hostile lands. The Argent Dawn fights the Scourge in the Eastern Plaguelands, yet keeps watch beyond Lordaeron. From Darnassus, Dawnwatcher Shaedlass follows the order's interests across Kalimdor. At his post on the Craftsmen's Terrace, he tracks covert expeditions against dark cults and corrupting powers that threaten the wider world."
     },
@@ -3305,9 +3305,9 @@
     "npc:elder-graveborn": {
       "1": [
         {
-          "duration": 42.00489795918367,
-          "file": "Audio/Transport/full_npc_elder-graveborn-edc86ca428f5b031d6a2/1-0000.mp3",
-          "sha256": "a0c995576966aec8787666c50b79396f35b7c7243bf502d5950f2ca7d19c68b7",
+          "duration": 52.61061224489796,
+          "file": "Audio/Transport/full_npc_elder-graveborn-d48faee5359bd2d81b5b/1-0000.mp3",
+          "sha256": "e7250e79a824e0ba9fd01b21748a9382382749d0251db432d9d6a15a8ed387a7",
           "start": 0
         }
       ],
@@ -3319,12 +3319,12 @@
         ]
       },
       "fullHash": "a29337",
-      "generation": "bd73f6155083150dbca7",
+      "generation": "5ae6a7b76b64b7b31a08",
       "hash": "a29337",
       "source": {
-        "duration": 42.03102,
+        "duration": 52.636735,
         "file": null,
-        "sha256": "edc86ca428f5b031d6a25c270774f0fac309af0eac20abcf55ac27d11463a369"
+        "sha256": "d48faee5359bd2d81b5ba3f65a51b3a1e74835869b3f5aa2fe386d7c09b021ee"
       },
       "text": "Elder Graveborn. Near Brill, Elder Graveborn welcomes travelers for the Lunar Festival. This ancestral spirit honors them and directs pilgrims to other elders across northern Lordaeron. Elder Graveborn keeps his festival watch just southeast of Brill. The spectral elder stands in the haunted woods of Tirisfal Glades, with the Forsaken town nearby. Though the kingdom is troubled, Graveborn offers pilgrims peaceful greetings and ancestral wisdom. He also directs them to spirits in the Undercity, the Sepulcher, and across the Plaguelands."
     },
@@ -5307,9 +5307,9 @@
     "npc:high-executor-derrington": {
       "1": [
         {
-          "duration": 74.73632653061225,
-          "file": "Audio/Transport/full_npc_high-executor-derrington-23f0eae8b4b708c6ede3/1-0000.mp3",
-          "sha256": "4c77b234dcd0a387d6f2620411cf6737054a3f0b6d4feeb9673cd7d7a55b458d",
+          "duration": 98.50775510204082,
+          "file": "Audio/Transport/full_npc_high-executor-derrington-36eb120d1cbd6a346b36/1-0000.mp3",
+          "sha256": "508920e0b96488be00c98578b72a9f069730ab02b9afdabe8779bd87ec903cc9",
           "start": 0
         }
       ],
@@ -5321,12 +5321,12 @@
         ]
       },
       "fullHash": "b7c36c",
-      "generation": "6307ab548605365958df",
+      "generation": "74f64bf9c611e8abaf53",
       "hash": "b7c36c",
       "source": {
-        "duration": 74.762449,
+        "duration": 98.533878,
         "file": null,
-        "sha256": "23f0eae8b4b708c6ede37c1faf812369e601a96ea7d215b07340b8a8b4ee7da5"
+        "sha256": "36eb120d1cbd6a346b360afb0e715efee4934985762ed8d1fc4a11f9b1f831f7"
       },
       "text": "High Executor Derrington. At the Bulwark, High Executor Derrington directs the Forsaken vanguard against threats from the Western Plaguelands. He sends seasoned champions toward contested ruins such as Andorhal and Scholomance. High Executor Derrington commands the Bulwark’s barricades, where soldiers cross from Tirisfal Glades into the Western Plaguelands. He has little patience for political maneuvering in the Undercity. To him, the front lines are a test of survival. So he orders Horde soldiers and sellswords to scout plague-ridden territory and blunt enemy incursions before they reach Tirisfal. The Bulwark faces the Scourge in Andorhal and the Scarlet Crusade farther north. Scourge forces spread corruption through cauldrons in the countryside. The Crusade’s zealous fanatics contest northern fortifications and skirmish relentlessly with Forsaken patrols. Derrington coordinates sharp counterattacks, sabotage against Scarlet lines, and the systematic disruption of Scourge cauldron fields to protect the eastern border."
     },
@@ -5671,9 +5671,9 @@
     "npc:innkeeper-norman": {
       "1": [
         {
-          "duration": 60.00326530612245,
-          "file": "Audio/Transport/full_npc_innkeeper-norman-19c0f80fd9aa5a29320f/1-0000.mp3",
-          "sha256": "c69ea3f4b8445b8afa588ec6f412dc6a1ccaf16625055a26f28e2a16373c62cf",
+          "duration": 67.23918367346938,
+          "file": "Audio/Transport/full_npc_innkeeper-norman-fff091c8852b609d4d15/1-0000.mp3",
+          "sha256": "9f8181b8524271cc3b105a7c9c062e7d446e5721b0bd48450c293f6ce3e83921",
           "start": 0
         }
       ],
@@ -5685,12 +5685,12 @@
         ]
       },
       "fullHash": "c0fb25",
-      "generation": "1a586d936f2cd176e20c",
+      "generation": "d27cf3572da779afc47b",
       "hash": "c0fb25",
       "source": {
-        "duration": 60.029388,
+        "duration": 67.265306,
         "file": null,
-        "sha256": "19c0f80fd9aa5a29320f7193ee51a4ef388508c581f2fab8decb092ad44ef632"
+        "sha256": "fff091c8852b609d4d15a472e793d44b83f6d7ae184fd04f3562e164c1718025"
       },
       "text": "Innkeeper Norman. In the Undercity's Trade Quarter, Innkeeper Norman keeps a tavern ready for travelers. The quiet, diligent Forsaken offers Horde travelers rooms, hearthstone bindings, and food for the living and the dead. Beneath Lordaeron's ruined capital, Innkeeper Norman tends the main tavern in the Undercity's Trade Quarter. Emissaries, mercenaries, and adventurers passing through the Forsaken stronghold find lodging there. Travelers bind their hearthstones, share news from across Azeroth, or prepare for journeys into the Plaguelands. Innkeeper Norman sells provisions and manages rooms through most of the year. During Hallow's End, he joins the revelry and asks adventurous patrons for peculiar displays, such as clucking like a chicken. Those who oblige can earn holiday treats like Undercity mints."
     },
@@ -7101,9 +7101,9 @@
     "npc:lieutenant-nevell": {
       "1": [
         {
-          "duration": 39.65387755102041,
-          "file": "Audio/Transport/full_npc_lieutenant-nevell-777471891f3c287be9a3/1-0000.mp3",
-          "sha256": "2050b0f6c741e73c3ed94253b265ca77b633d4d76b8655a7980f5d0826226a95",
+          "duration": 55.693061224489796,
+          "file": "Audio/Transport/full_npc_lieutenant-nevell-26e6f3122f1d8966e84c/1-0000.mp3",
+          "sha256": "88ae3fb8eb806672989cc8cd9bcb9ae3150f2c3cd09e20929768658e49d4f67b",
           "start": 0
         }
       ],
@@ -7115,12 +7115,12 @@
         ]
       },
       "fullHash": "2806d0",
-      "generation": "62fb74ab7623359dc087",
+      "generation": "016b512c0b4bd9bc05b2",
       "hash": "2806d0",
       "source": {
-        "duration": 39.68,
+        "duration": 55.719184,
         "file": null,
-        "sha256": "777471891f3c287be9a3f8f55678b5c9081546a5d5d672481881d1cda448e620"
+        "sha256": "26e6f3122f1d8966e84c7035b29cb711e7bed23853c560f7104cfc840dcda6a6"
       },
       "text": "Lieutenant Nevell. Outside Ironforge in Dun Morogh, Lieutenant Nevell keeps watch for the Scourge. This Argent Dawn officer coordinates local defenders and warns newcomers of undead threats near the dwarven kingdom. Lieutenant Nevell watches Ironforge's snowy approaches for the Scourge. Though the Argent Dawn is best known for holding the line in Lordaeron's shattered Plaguelands, its watch reaches farther south. From outside Ironforge, Nevell directs recruits and capable adventurers toward the front when Scourge activity stirs in Dun Morogh's mountain passes. So the dwarven city's borders remain under watch."
     },
@@ -7309,9 +7309,9 @@
     "npc:lord-grayson-shadowbreaker": {
       "1": [
         {
-          "duration": 44.35591836734694,
-          "file": "Audio/Transport/full_npc_lord-grayson-shadowbreaker-93594c013eea7ac11994/1-0000.mp3",
-          "sha256": "dad72fb265c702377b86ab015e60b5c016a84a920e0e746f804e9410c179e6e3",
+          "duration": 64.41795918367347,
+          "file": "Audio/Transport/full_npc_lord-grayson-shadowbreaker-cd0ce3dc308a3d70e0b9/1-0000.mp3",
+          "sha256": "f784dd1ca5724f1b0b028c22717307e2a8be2e06f8251a3a6cf5238e5c398507",
           "start": 0
         }
       ],
@@ -7323,12 +7323,12 @@
         ]
       },
       "fullHash": "808344",
-      "generation": "a428609fbe86066b359d",
+      "generation": "2d8ca310bc01893a5950",
       "hash": "808344",
       "source": {
-        "duration": 44.382041,
+        "duration": 64.444082,
         "file": null,
-        "sha256": "93594c013eea7ac119947867fe138583e92ce4e4be7230251bf60becb4c8be9b"
+        "sha256": "cd0ce3dc308a3d70e0b9a316a12b1eb982fe3cc2bb02e49213b7a8268d4b8658"
       },
       "text": "Lord Grayson Shadowbreaker. At Stormwind's Cathedral of Light, Lord Grayson Shadowbreaker trains champions of the Light and guides promising knights. A veteran paladin commander of the Knights of the Silver Hand, he also oversees the sacred trials senior paladins must complete to claim their holy chargers. In Stormwind City, Lord Grayson Shadowbreaker leads the Silver Hand's work and stands among the Alliance's foremost defenders. A veteran of the order, he trains recruits in arms and tests their faith in the Light. When promising knights are ready, he sends them north to the contested front lines of the Western Plaguelands. There, they aid Commander Ashlam Valorfist at Chillwind Camp."
     },
@@ -7361,9 +7361,9 @@
     "npc:lord-maxwell-tyrosus": {
       "1": [
         {
-          "duration": 55.248979591836736,
-          "file": "Audio/Transport/full_npc_lord-maxwell-tyrosus-508a361d273d07f4009c/1-0000.mp3",
-          "sha256": "eff8956398fd8faa09d77df194a3af9e69eaaf707000c387a3d042e89bb51ded",
+          "duration": 61.23102040816327,
+          "file": "Audio/Transport/full_npc_lord-maxwell-tyrosus-d8616c59f30e7a53e830/1-0000.mp3",
+          "sha256": "96a6d89c9e6fbf080bd8d13c5b60ccd95da00482bf66922d8833971ad54066d3",
           "start": 0
         }
       ],
@@ -7375,12 +7375,12 @@
         ]
       },
       "fullHash": "bba8c0",
-      "generation": "bd312dc27e2d70d9f687",
+      "generation": "f7f9d35b02ec4a9e082f",
       "hash": "bba8c0",
       "source": {
-        "duration": 55.275102,
+        "duration": 61.257143,
         "file": null,
-        "sha256": "508a361d273d07f4009c506820d120f7e698a7ed5a0055b252fdf8acaf10e764"
+        "sha256": "d8616c59f30e7a53e8300ad2c38573e779470911a6af095879d8ae36f8b1722d"
       },
       "text": "Lord Maxwell Tyrosus. At Light's Hope Chapel, Lord Maxwell Tyrosus directs the Argent Dawn's defense against the Scourge. A veteran paladin of the Silver Hand, he also sends forces against blighted strongholds such as Stratholme. In the Third War, Maxwell Tyrosus rode with Uther the Lightbringer. He guarded Andorhal's exits as the Scourge tore through the kingdom. After Lordaeron fell, Tyrosus joined the Argent Dawn. The order welcomes anyone willing to fight the Scourge, unlike the Scarlet Crusade and its human-only zealotry. Tyrosus leads the Argent Dawn and directs the defenses of Light's Hope Chapel. From his command post inside the chapel, he oversees military operations across the Plaguelands. Among them are tactical assaults led by Duke Nicholas Zverenhoff against Baron Rivendare in the ruins of Stratholme."
     },
@@ -8999,9 +8999,9 @@
     "npc:nathanos-blightcaller": {
       "1": [
         {
-          "duration": 80.35265306122449,
-          "file": "Audio/Transport/full_npc_nathanos-blightcaller-4aa565f9a19d794e63e8/1-0000.mp3",
-          "sha256": "0fd94864d3d270587df72c645f9709d7fddc653fa5acd4ed4e7a5aa2d18223df",
+          "duration": 108.09469387755102,
+          "file": "Audio/Transport/full_npc_nathanos-blightcaller-3751e76006ea1495b8f5/1-0000.mp3",
+          "sha256": "1f73ef9731ec5fe08fd7eea8ef73d924d32617757f9242653f169eddb9a0a788",
           "start": 0
         }
       ],
@@ -9013,12 +9013,12 @@
         ]
       },
       "fullHash": "733151",
-      "generation": "37ed8274b85e0bccab43",
+      "generation": "1a5553f18fb81b3bc180",
       "hash": "733151",
       "source": {
-        "duration": 80.378776,
+        "duration": 108.120816,
         "file": null,
-        "sha256": "4aa565f9a19d794e63e8ba8e60c6500da47adbe65d1d8fe98c9853a8848fd777"
+        "sha256": "3751e76006ea1495b8f51742cbea1d5aa7ae967268db60a1ae0747be79ad61ed"
       },
       "text": "Nathanos Blightcaller. At the ruined Marris Stead in the Eastern Plaguelands, Nathanos Blightcaller guards the frontier for Queen Sylvanas Windrunner. Once the only human Ranger Lord of Quel'Thalas, he now trains Forsaken hunters and greets those who approach with biting contempt. Nathanos Marris was raised on Lordaeron's rural outskirts and became a master marksman and a gifted tactician. The high elves of Quel'Thalas trained him, and he grew close to Sylvanas Windrunner. He alone among humans earned the rank of Ranger Lord. The Marris Stead remained his family home. After Prince Arthas and the Scourge swept through Lordaeron following the purge of Stratholme, plague consumed the kingdom. Nathanos made a desperate stand at the Marris Stead, where Ramstein the Gorger, a monstrous abomination, killed him. Raised as a mindless undead thrall, he roamed the blighted fields and slew in the Lich King's name.\n\nSylvanas broke the Scourge's hold and established the Forsaken in the Undercity. She came for Nathanos, just as he had somehow known she would, and freed his mind from the Lich King's will. His tactical brilliance and fiery loyalty returned, and he joined her side."
     },
@@ -13237,9 +13237,9 @@
     "npc:warcaller-gorlach": {
       "1": [
         {
-          "duration": 37.799183673469386,
-          "file": "Audio/Transport/full_npc_warcaller-gorlach-456823762f64c8879b31/1-0000.mp3",
-          "sha256": "e11204560b5b6ddaf3ff954931557527b2ad8c917edcb6989c99c699e832f30f",
+          "duration": 53.65551020408164,
+          "file": "Audio/Transport/full_npc_warcaller-gorlach-692c3773db7633572ecd/1-0000.mp3",
+          "sha256": "80f1357bd6498395a4ddb67bc89fb8bd92effd4050e2cbeb490384b0409da59f",
           "start": 0
         }
       ],
@@ -13251,12 +13251,12 @@
         ]
       },
       "fullHash": "fc7178",
-      "generation": "5eda725e27d87216b600",
+      "generation": "fb2b5df9b662e6c990dd",
       "hash": "fc7178",
       "source": {
-        "duration": 37.825306,
+        "duration": 53.681633,
         "file": null,
-        "sha256": "456823762f64c8879b31c1d6abda6eb8554ac01c4995c08e18a91310927175f2"
+        "sha256": "692c3773db7633572ecd1022fbdee6dd3102ad381ef272806c6b43aaef261e91"
       },
       "text": "Warcaller Gorlach. Across Orgrimmar, Warcaller Gorlach calls Horde champions to distant battlefronts. He rallies travelers and seasoned warriors to answer commands at outposts across Kalimdor and beyond. Warcaller Gorlach walks Orgrimmar's thoroughfares with the Horde's calls for expansion and defense. Among the city's people, he seeks volunteers ready to test their mettle. He sends some to contested Ashenvale. Others he directs to Camp Mojache in Feralas, where scouts face the wilderness. He calls warriors to campaigns in the distant Plaguelands as threats rise abroad."
     },
@@ -14797,9 +14797,9 @@
     "topic:scarlet-crusade": {
       "1": [
         {
-          "duration": 99.31755102040816,
-          "file": "Audio/Transport/full_topic_scarlet-crusade-6bfba9f581f7fe933702/1-0000.mp3",
-          "sha256": "5dcd3dcbb84757800c1e7d19ed58fa39ef352328add82bd3d1bbae0556442095",
+          "duration": 123.79428571428572,
+          "file": "Audio/Transport/full_topic_scarlet-crusade-32ee9e1e808e2bf69791/1-0000.mp3",
+          "sha256": "273378634f6d51dea2e8c4a1123076015e201d11ef470541114d2b7ea7639764",
           "start": 0
         }
       ],
@@ -14811,12 +14811,12 @@
         ]
       },
       "fullHash": "611c9a",
-      "generation": "cf76136f9178b8eda34b",
+      "generation": "1db2efe95d035f70080b",
       "hash": "611c9a",
       "source": {
-        "duration": 99.343673,
+        "duration": 123.820408,
         "file": null,
-        "sha256": "6bfba9f581f7fe933702259d6473c5ebe76b5fd88f4097d4c4ccb79d99e6f0d3"
+        "sha256": "32ee9e1e808e2bf6979162e72ac00f4b2126589071f7fa10d475269df891ddfb"
       },
       "text": "Scarlet Crusade. Across Tirisfal Glades and the Plaguelands, crimson banners mark the Scarlet Crusade's war on the undead. The crusaders rose from the broken Knights of the Silver Hand to reclaim Lordaeron. Paranoia blinds them to anyone beyond their ranks, whom they brand plague carriers and shoot on sight. After Prince Arthas betrayed Lordaeron and murdered King Terenas Menethil II, the Order of the Silver Hand broke apart. Surviving paladins and priests rallied around leaders such as Alexandros Mograine, saidan dathrohan, and General Abbendis.\n\nThey gathered at Hearthglen and Tyr's Hand to reclaim their ruined homeland, then swore to burn away the undead scourge with holy fire. As the war dragged on, tragedy and suspicion took hold. Their desperate resistance hardened into an unyielding, xenophobic crusade. As the Crusade's teachings hardened into madness, moderate commanders recoiled. Lord Maxwell Tyrosus and his followers argued that reclaiming the north required allies across Azeroth, and sought aid from dwarves, gnomes, and night elves. The zealots refused, so Tyrosus and other disillusioned knights left to form the Argent Dawn, devoted to the Holy Light's pure and inclusive tenets.\n\nThe Scarlet Crusade made the Scarlet Monastery in Tirisfal Glades its center of power. There, they slaughter travelers and refugees, convinced that all who walk the Plaguelands carry the Scourge's contagion."
     },
@@ -15135,9 +15135,9 @@
     "topic:world-of-warcraft-forever": {
       "1": [
         {
-          "duration": 235.2065306122449,
-          "file": "Audio/Transport/full_topic_world-of-warcraft-forever-09b357c5322ed6a0e8cc/1-0000.mp3",
-          "sha256": "e15e1aa6710b1891c17ed0f6c162faa8f1b3208b5ee84169f4d9b3b565803272",
+          "duration": 287.2685714285714,
+          "file": "Audio/Transport/full_topic_world-of-warcraft-forever-5709d05cc329949726a4/1-0000.mp3",
+          "sha256": "fc2a1f9dd5f736599f62e73b44cd2b1021d11bf6edc8465c9877ab7a65add2f5",
           "start": 0
         }
       ],
@@ -15149,12 +15149,12 @@
         ]
       },
       "fullHash": "40a090",
-      "generation": "341faaee597cac236cf0",
+      "generation": "42da967ebbe8fc67c28d",
       "hash": "40a090",
       "source": {
-        "duration": 235.232653,
+        "duration": 287.294694,
         "file": null,
-        "sha256": "09b357c5322ed6a0e8cc5702a85eaba6c85b7702b4d60265b433f74f3250ed9c"
+        "sha256": "5709d05cc329949726a4ed44a385a244b7837ff76e6fcbf4a9049cdf24aad798"
       },
       "text": "World of Warcraft: Forever. World of Warcraft: Forever takes place in the year after the Third War. Thrall's Horde has settled Durotar, and a regent rules Stormwind for its boy-king. The Forsaken hold the Undercity. The world reaches from the Skyborne of Zephras Isle to the contested Riverglades and Shen'dralas, sacred Mount Hyjal and the city of Dalaran rising from its ruins in the Alterac Mountains. The Burning Legion has been driven back at Mount Hyjal, yet the world bears the hurt it left behind. Thrall's Horde of orcs, trolls and tauren has made its home in Durotar and Mulgore. The Forsaken under Sylvanas Windrunner have joined the Horde from the ruins of Lordaeron.\n\nIn Stormwind, Highlord Bolvar Fordragon rules as regent for the boy-king Anduin Wrynn while King Varian is missing. The dwarves of Ironforge, the exiled gnomes and the night elves of Teldrassil stand with the Alliance. The Scourge still holds the Plaguelands. The Skyborne, or shen'dorei, descend from night elves who rebelled against Prince Tortheldrin of Eldre'Thalas. Wind spirits carried their island, Zephras Isle, into Skywall, the Elemental Plane of Air, and the Skyborne escaped with it. Ages there made them high elves, and more are now born blue-skinned.\n\nThe spirits vanished centuries ago, and Zephras Isle is slowly breaking apart. The Skyborne look back toward Azeroth. Their airships reach the Alterac Mountains near Dalaran and Mulgore's Skywatcher Plateau. They fight for both the Alliance and the Horde. Zephras Isle floats in Skywall as the Skyborne's homeland. East of the Burning Steppes, the Riverglades is an old Stormwind frontier lost in the First War. Loyalists at Farholde Keep hold out against the wilds, Horde outposts and the Twilight's Hammer at Sunnyglade.\n\nShen'dralas is a rugged borderland between Desolace, Feralas and Mulgore, contested by centaur, quilboar and outcasts. Mount Hyjal, sacred to the night elves, still bears the scars of Archimonde's defeat. In the Alterac Mountains, the Kirin Tor have lowered Dalaran's shield and are rebuilding their city. Off Kalimdor's coast, the Horde and the Alliance battle over the Darkspear Islands. Danger waits beneath cities and in the world's far corners. There is the Hall of Thanes deep under Ironforge and the haunted Ruins of Lordaeron above the Undercity. An excavation site lies in the Wetlands, alongside the City of Dalaran itself.\n\nFarther afield are the Drowned City in Stranglethorn Vale, Krol'dok Stronghold in the Riverglades, Alcaz Prison in Dustwallow Marsh, Blackmaw Hold in Azshara and the Shaper's Terrace in Un'Goro Crater. On Mount Hyjal, the Barrow Deeps and Hyjal Summit test the mightiest war bands. Warriors come from every race. Paladins are human, dwarf or Forsaken, while shaman are orc, tauren, troll, dwarf or Horde Skyborne. Priests are human, dwarf, gnome, night elf, troll or Forsaken. Mages are human, gnome, orc, troll, Forsaken or Alliance Skyborne.\n\nWarlocks are human, gnome, orc, troll or Forsaken. Hunters are human, dwarf, night elf, orc, tauren, troll or Skyborne. Rogues come from every race but the tauren. Druids are night elf, tauren or Skyborne."
     }
@@ -15484,23 +15484,6 @@
       769,
       919
     ],
-    "0fd94864d3d270587df72c645f9709d7fddc653fa5acd4ed4e7a5aa2d18223df": [
-      154,
-      345,
-      485,
-      722,
-      882,
-      1017,
-      1229,
-      1489,
-      1630,
-      1798,
-      1932,
-      2089,
-      2369,
-      2581,
-      2862
-    ],
     "102380cea5a02fe589c8beb9cff2093fb1faae876d59f9b92ccf7fb8c8cc1cc4": [
       291,
       467,
@@ -15508,15 +15491,6 @@
       1007,
       1185,
       1372
-    ],
-    "10910e9dad6039b8d964f699bab22944360bf19a262a57a55cdd0956cc785a88": [
-      337,
-      590,
-      838,
-      1210,
-      1375,
-      1632,
-      1862
     ],
     "10dc7e20d5d398e92a1c36eda6f963643799e3e1e4a67b519492b9b534268a51": [
       491
@@ -15584,6 +15558,17 @@
     ],
     "13b72ff552ba48da9e4703ba206da3bf42469e368d5d25fad8f06e106c581826": [
       636
+    ],
+    "140ac5a90c35b05adf74dd47d5d26751d6aec116e20fec748d70acac4f67d4ee": [
+      195,
+      479,
+      756,
+      1027,
+      1162,
+      1426,
+      1595,
+      1873,
+      2130
     ],
     "1433b1d22cec096420170491f785a92db72fa0b78a980520f7b33144f41f37b9": [
       296,
@@ -15672,6 +15657,19 @@
       1494,
       1763
     ],
+    "17690a70fdcf210bc50f04c306d59087f85a130c33b9e4500494a03703cb32a5": [
+      359,
+      499,
+      676,
+      932,
+      1096,
+      1315,
+      1681,
+      1853,
+      2176,
+      2369,
+      2593
+    ],
     "17e984363a962894db0c3e09acc612f60c519f595c319a1d341ed08ebfddf124": [
       307,
       600,
@@ -15679,17 +15677,6 @@
       1180,
       1364,
       1635
-    ],
-    "1801300d3e23176db418de0187894df185612c1bd38a3d5b213419bc6fc16afb": [
-      267,
-      504,
-      737,
-      898,
-      1202,
-      1461,
-      1723,
-      2046,
-      2425
     ],
     "1821f5992ad513d23ca62ee8e26d1d081ba22c80609ea52a345a380a224df420": [
       136,
@@ -15889,19 +15876,32 @@
       340,
       594
     ],
+    "1f73ef9731ec5fe08fd7eea8ef73d924d32617757f9242653f169eddb9a0a788": [
+      203,
+      418,
+      565,
+      757,
+      1042,
+      1536,
+      1695,
+      1896,
+      2066,
+      2280,
+      2495,
+      2641,
+      2822,
+      3152,
+      3363,
+      3531,
+      3729,
+      3872
+    ],
     "1ff547e870477213fc779e76c0091f106ea5ab9acdb53551d8e8faaad2a6b4bd": [
       305,
       470,
       699,
       839,
       1078
-    ],
-    "2050b0f6c741e73c3ed94253b265ca77b633d4d76b8655a7980f5d0826226a95": [
-      234,
-      551,
-      721,
-      919,
-      1226
     ],
     "20517fa8dee9207a146f4feb01e01e98071685afc46e0d6bfacafddc8f3f9180": [
       258,
@@ -16127,6 +16127,27 @@
       1454,
       1739,
       2180
+    ],
+    "273378634f6d51dea2e8c4a1123076015e201d11ef470541114d2b7ea7639764": [
+      218,
+      459,
+      728,
+      998,
+      1189,
+      1343,
+      1501,
+      1683,
+      1891,
+      2090,
+      2400,
+      2560,
+      2731,
+      2956,
+      3456,
+      3627,
+      3908,
+      4081,
+      4380
     ],
     "2795ad778c7ffd794af56b3f218c51de1c4b6de36aadad6eef597c48f03ff28b": [
       287,
@@ -16441,16 +16462,6 @@
       646,
       972,
       1155
-    ],
-    "395dbef16880d7e355a62539b074f6b07b171966b314550e77aeb2de2fd2e227": [
-      162,
-      319,
-      626,
-      860,
-      1552,
-      1715,
-      1967,
-      2141
     ],
     "395f6ffbb0703857c307d71ed807bd6832407d5b8b455b6fd205b5df5dd9f87a": [
       619
@@ -16863,19 +16874,6 @@
       847,
       1082
     ],
-    "4c77b234dcd0a387d6f2620411cf6737054a3f0b6d4feeb9673cd7d7a55b458d": [
-      325,
-      609,
-      784,
-      987,
-      1151,
-      1302,
-      1703,
-      1926,
-      2106,
-      2410,
-      2633
-    ],
     "4c847c9e935b330bbaccdee9ff7d75e8820b782d9bc47995e7c0a7a5baed0b3a": [
       305,
       509,
@@ -17002,6 +17000,21 @@
       727,
       863
     ],
+    "508920e0b96488be00c98578b72a9f069730ab02b9afdabe8779bd87ec903cc9": [
+      150,
+      344,
+      605,
+      741,
+      983,
+      1378,
+      1665,
+      1843,
+      2290,
+      2552,
+      2798,
+      3212,
+      3473
+    ],
     "509ec565da99cdb3c6508aab0b4b4a34b226a2f79d6496bea0a98e27b64f1cfa": [
       284,
       588,
@@ -17070,6 +17083,14 @@
       552,
       734,
       1005
+    ],
+    "52ed230dd0b18a592e434ed28d9d696d12b1cd5fb4d7eab53c137e1a19ea1f6a": [
+      223,
+      453,
+      731,
+      936,
+      1134,
+      1385
     ],
     "5329a5e8f0bd92c2d59b858e0eb4c07f1304b63619c827f1bd6aa7b1b1fbde5f": [
       689
@@ -17351,25 +17372,6 @@
       1371,
       1649
     ],
-    "5dcd3dcbb84757800c1e7d19ed58fa39ef352328add82bd3d1bbae0556442095": [
-      144,
-      300,
-      503,
-      783,
-      992,
-      1327,
-      1477,
-      1660,
-      1823,
-      1984,
-      2203,
-      2423,
-      2698,
-      2850,
-      3106,
-      3271,
-      3496
-    ],
     "5dd0bab6296108439a9b77db9dbdf9851e63795326db166cf5df5714ea622caa": [
       400
     ],
@@ -17563,6 +17565,18 @@
     "68a5cab957a49a5ff767a6d064a98044bb39277378c90013965cfac9d38db97c": [
       412,
       672
+    ],
+    "68de6d30c0dd3157830cfedd216ea064260d43a571618d6f8ec76e85c02d618a": [
+      160,
+      310,
+      527,
+      731,
+      945,
+      1176,
+      1418,
+      2008,
+      2162,
+      2496
     ],
     "690ca4cd51006c29d4795de5f80799170f8269b083f67a6b923d1b46d453e253": [
       236,
@@ -18100,6 +18114,15 @@
       631,
       802
     ],
+    "80f1357bd6498395a4ddb67bc89fb8bd92effd4050e2cbeb490384b0409da59f": [
+      235,
+      473,
+      805,
+      1140,
+      1376,
+      1512,
+      1778
+    ],
     "8131d907d723086cc17f9a6e30499e7c1821412184ba819747056a73e7c33898": [
       492
     ],
@@ -18155,6 +18178,16 @@
     "8389232e2854c68e250b890fffef139f8649956a33358080bf25a6c2d68495e5": [
       420,
       912
+    ],
+    "84370386767f7bd4760b9b2884fbaa60d8b543197c44f7d42d0ac4d01865d65d": [
+      135,
+      335,
+      567,
+      1100,
+      1360,
+      1669,
+      1970,
+      2201
     ],
     "8454483e321a01ee845907ee9077febe66c5ff4d7b415befa89fb999e0ab9ba2": [
       204,
@@ -18226,6 +18259,16 @@
     ],
     "8857cfef469bcb2182cf78a8212d37f2fa98d52acb27d8cba77ff8008c6bc828": [
       415
+    ],
+    "88ae3fb8eb806672989cc8cd9bcb9ae3150f2c3cd09e20929768658e49d4f67b": [
+      163,
+      301,
+      483,
+      880,
+      1112,
+      1372,
+      1783,
+      1975
     ],
     "89cf749543b6fb9005fe87139c9815bf020a80d704297ee7d1e69e498f29586f": [
       250,
@@ -18463,6 +18506,17 @@
       2089,
       2400
     ],
+    "96a6d89c9e6fbf080bd8d13c5b60ccd95da00482bf66922d8833971ad54066d3": [
+      180,
+      390,
+      692,
+      889,
+      1078,
+      1260,
+      1538,
+      1757,
+      2024
+    ],
     "96dc622120e1f972c3f98e9b68bcc150f28f1147ec0e7764078e2d4b81218568": [
       326,
       576,
@@ -18629,6 +18683,17 @@
       1032,
       1248
     ],
+    "9f8181b8524271cc3b105a7c9c062e7d446e5721b0bd48450c293f6ce3e83921": [
+      208,
+      360,
+      569,
+      764,
+      1087,
+      1403,
+      1735,
+      1976,
+      2256
+    ],
     "9f8a3d87d0730ceccb575f8df8666c3a39ef9802c237bb39c185c06e3acb2809": [
       304,
       496,
@@ -18645,13 +18710,6 @@
     ],
     "a0a85e0ff10a2ebffda5a8a3f81efcc7f374d85dc9318ee1adcad815912e8308": [
       530
-    ],
-    "a0c995576966aec8787666c50b79396f35b7c7243bf502d5950f2ca7d19c68b7": [
-      296,
-      574,
-      784,
-      1062,
-      1339
     ],
     "a1608eaba6a3f8e3cd3c4b8baa698b86f3408963bfd2b677511ff6cf2761964a": [
       237,
@@ -19609,17 +19667,6 @@
       1817,
       1965
     ],
-    "c69ea3f4b8445b8afa588ec6f412dc6a1ccaf16625055a26f28e2a16373c62cf": [
-      247,
-      429,
-      601,
-      909,
-      1201,
-      1401,
-      1538,
-      1749,
-      2102
-    ],
     "c7628768542e17e993c26718cc1c519d186fb8d14794f00381b4b38059f7c3bf": [
       245,
       449,
@@ -20125,13 +20172,6 @@
     "da7e78e23ea14fde6816514aeb7df9a1b518f0122431137fa1aff3151e9f71f8": [
       486
     ],
-    "dad72fb265c702377b86ab015e60b5c016a84a920e0e746f804e9410c179e6e3": [
-      326,
-      736,
-      1067,
-      1273,
-      1521
-    ],
     "daeafc56f247e5aa74376f602c4c0c19afd1e370888595e688239b46107de6f9": [
       202,
       581,
@@ -20273,73 +20313,17 @@
     "e0ed0fd2248e984e7bf194ba989d137cd61492b10109ec37088fb8623b821b77": [
       443
     ],
-    "e11204560b5b6ddaf3ff954931557527b2ad8c917edcb6989c99c699e832f30f": [
-      549,
-      779,
-      954,
-      1167
-    ],
     "e11809d5486a0c228760574f674959a8af46d69c537df5414a87a219dbc73a97": [
       203,
       489,
       760,
       916
     ],
-    "e15e1aa6710b1891c17ed0f6c162faa8f1b3208b5ee84169f4d9b3b565803272": [
-      275,
-      487,
-      691,
-      1044,
-      1289,
-      1530,
-      1766,
-      2027,
-      2192,
-      2515,
-      2802,
-      2947,
-      3162,
-      3359,
-      3584,
-      4047,
-      4224,
-      4485,
-      4628,
-      4776,
-      4980,
-      5131,
-      5355,
-      5592,
-      5810,
-      5977,
-      6238,
-      6472,
-      6645,
-      6869,
-      7078,
-      7328,
-      7471,
-      7606,
-      7773,
-      8006,
-      8151,
-      8323,
-      8460,
-      8732
-    ],
     "e293819a10fd3fe7b571af478c121178eed61db37befb198f8157bacb4c8fac7": [
       269,
       482,
       678,
       832
-    ],
-    "e2e9510b4f38ff3c88b2a6aca24bb7139ce07195dc8f67adc218aa0691fd060c": [
-      289,
-      506,
-      696,
-      861,
-      1009,
-      1156
     ],
     "e31e45c48033f8a1dc76648177711dc187c9745ebd225a1b494c6f9c3e506f40": [
       177,
@@ -20461,6 +20445,17 @@
     "e6a3352410be8cc6dfac198ef6af842ab567118d07ef9c75e7418c60eb8147d3": [
       455
     ],
+    "e7250e79a824e0ba9fd01b21748a9382382749d0251db432d9d6a15a8ed387a7": [
+      198,
+      406,
+      566,
+      771,
+      939,
+      1112,
+      1275,
+      1473,
+      1627
+    ],
     "e75c8c3a2d611474c9cff545bea19fe778973749b5629b6b89e06dae8beb7d30": [
       277,
       524,
@@ -20579,13 +20574,6 @@
       2041,
       2182
     ],
-    "eed26d8f6def5ed78c8896700142be8b3eda1aa14e8248bc04d4cf04b983da6a": [
-      249,
-      497,
-      646,
-      793,
-      955
-    ],
     "ef1c8fb8631a648222b53194bb7abaedb094154c56c60633a945ce1a1383afc6": [
       302,
       650,
@@ -20611,16 +20599,6 @@
       335,
       549,
       760
-    ],
-    "eff8956398fd8faa09d77df194a3af9e69eaaf707000c387a3d042e89bb51ded": [
-      276,
-      567,
-      764,
-      927,
-      1087,
-      1360,
-      1589,
-      1824
     ],
     "eff9e0b0f193813b5273a464ccb5b45dcc6513ff1b09dd3b3cc31682acc37aea": [
       145,
@@ -20820,6 +20798,17 @@
       2264,
       2449
     ],
+    "f784dd1ca5724f1b0b028c22717307e2a8be2e06f8251a3a6cf5238e5c398507": [
+      160,
+      308,
+      610,
+      1150,
+      1344,
+      1611,
+      1902,
+      2061,
+      2227
+    ],
     "f790812cf602426113bc1c2ce18ef26ee8ceb3b44e57dea78d8a6c9663c4288a": [
       673
     ],
@@ -20983,6 +20972,61 @@
       1003,
       1139,
       1290
+    ],
+    "fc2a1f9dd5f736599f62e73b44cd2b1021d11bf6edc8465c9877ab7a65add2f5": [
+      150,
+      374,
+      617,
+      864,
+      1004,
+      1289,
+      1450,
+      1668,
+      1869,
+      2145,
+      2308,
+      2459,
+      2649,
+      2887,
+      3024,
+      3171,
+      3422,
+      3566,
+      3807,
+      4029,
+      4283,
+      4436,
+      4571,
+      4713,
+      4994,
+      5210,
+      5442,
+      5683,
+      5847,
+      6020,
+      6261,
+      6397,
+      6721,
+      7048,
+      7262,
+      7537,
+      7742,
+      7987,
+      8199,
+      8421,
+      8556,
+      8834,
+      9013,
+      9172,
+      9364,
+      9510,
+      9705,
+      9941,
+      10078,
+      10213,
+      10369,
+      10514,
+      10764
     ],
     "fc700de75fda308b192d481b7b311be9e38aba9d9b06529750ea8ea0e0bc0ba8": [
       283,
@@ -21172,17 +21216,9 @@
     "0fbfb87a253052de5c1b244a0a676c96a805746859fa5ae3ca4f989f5e452454": {
       "402": 1
     },
-    "0fd94864d3d270587df72c645f9709d7fddc653fa5acd4ed4e7a5aa2d18223df": {
-      "1489": 2,
-      "722": 1
-    },
     "102380cea5a02fe589c8beb9cff2093fb1faae876d59f9b92ccf7fb8c8cc1cc4": {
       "1007": 2,
       "291": 1
-    },
-    "10910e9dad6039b8d964f699bab22944360bf19a262a57a55cdd0956cc785a88": {
-      "1210": 2,
-      "337": 1
     },
     "114f3c81abd35e8f27bf46a3edbdb2ef4d2f95ba56b422f33e2fa0baf2b242cd": {
       "267": 1
@@ -21204,6 +21240,10 @@
     },
     "134afd5c4ebbc5ed16dcef1f33e0473439d13f366e3be80c7e363035e162d125": {
       "615": 1
+    },
+    "140ac5a90c35b05adf74dd47d5d26751d6aec116e20fec748d70acac4f67d4ee": {
+      "1426": 2,
+      "479": 1
     },
     "1433b1d22cec096420170491f785a92db72fa0b78a980520f7b33144f41f37b9": {
       "1692": 2,
@@ -21232,13 +21272,13 @@
       "1248": 2,
       "525": 1
     },
+    "17690a70fdcf210bc50f04c306d59087f85a130c33b9e4500494a03703cb32a5": {
+      "1681": 2,
+      "676": 1
+    },
     "17e984363a962894db0c3e09acc612f60c519f595c319a1d341ed08ebfddf124": {
       "1180": 2,
       "307": 1
-    },
-    "1801300d3e23176db418de0187894df185612c1bd38a3d5b213419bc6fc16afb": {
-      "1461": 2,
-      "504": 1
     },
     "1821f5992ad513d23ca62ee8e26d1d081ba22c80609ea52a345a380a224df420": {
       "1687": 2,
@@ -21299,11 +21339,12 @@
     "1f57aed52ed166752e4440e000cdc75f3b6ea7df8680575b5a1af6a79a26fecb": {
       "449": 1
     },
+    "1f73ef9731ec5fe08fd7eea8ef73d924d32617757f9242653f169eddb9a0a788": {
+      "1042": 1,
+      "2066": 2
+    },
     "1ff547e870477213fc779e76c0091f106ea5ab9acdb53551d8e8faaad2a6b4bd": {
       "470": 1
-    },
-    "2050b0f6c741e73c3ed94253b265ca77b633d4d76b8655a7980f5d0826226a95": {
-      "551": 1
     },
     "20517fa8dee9207a146f4feb01e01e98071685afc46e0d6bfacafddc8f3f9180": {
       "2230": 2,
@@ -21381,6 +21422,10 @@
     "26f6dbefc66ece920c0731b2bf1837ce72ee7d57a4223dce210e13c4ea259c38": {
       "1454": 2,
       "630": 1
+    },
+    "273378634f6d51dea2e8c4a1123076015e201d11ef470541114d2b7ea7639764": {
+      "1189": 1,
+      "2956": 2
     },
     "2795ad778c7ffd794af56b3f218c51de1c4b6de36aadad6eef597c48f03ff28b": {
       "1276": 2,
@@ -21495,10 +21540,6 @@
     },
     "387a80e2ccb1d3ca85201db4db26d164df0ea9e3a4adbfd85c02ef86c1171773": {
       "398": 1
-    },
-    "395dbef16880d7e355a62539b074f6b07b171966b314550e77aeb2de2fd2e227": {
-      "1552": 2,
-      "626": 1
     },
     "39d12fede580eaa3476ffdbefd79166daeb215544b095d6bc55456e65022e5e7": {
       "1725": 2,
@@ -21642,10 +21683,6 @@
     "4c59e147a37632ce7c2ec61a25698b21af2fee848b735a21e9dfb787c040bc4a": {
       "522": 1
     },
-    "4c77b234dcd0a387d6f2620411cf6737054a3f0b6d4feeb9673cd7d7a55b458d": {
-      "1703": 2,
-      "609": 1
-    },
     "4c847c9e935b330bbaccdee9ff7d75e8820b782d9bc47995e7c0a7a5baed0b3a": {
       "1116": 2,
       "1761": 3,
@@ -21691,6 +21728,10 @@
     "506d73e73229843d499ab934bd917ce287f89f57a5e15e8361b67a9549a9cf71": {
       "471": 1
     },
+    "508920e0b96488be00c98578b72a9f069730ab02b9afdabe8779bd87ec903cc9": {
+      "2290": 2,
+      "983": 1
+    },
     "509ec565da99cdb3c6508aab0b4b4a34b226a2f79d6496bea0a98e27b64f1cfa": {
       "1323": 2,
       "588": 1
@@ -21714,6 +21755,9 @@
     },
     "52b571a81a821124dc3e01fd171ffc748c6e6185d8b9dd28f9856cd78c2a9113": {
       "552": 1
+    },
+    "52ed230dd0b18a592e434ed28d9d696d12b1cd5fb4d7eab53c137e1a19ea1f6a": {
+      "731": 1
     },
     "5480a1c44a90780eb23778a18c2ef93d1e3392587b711ed4df4d8efc4ab6570b": {
       "1645": 2,
@@ -21806,10 +21850,6 @@
       "1371": 2,
       "471": 1
     },
-    "5dcd3dcbb84757800c1e7d19ed58fa39ef352328add82bd3d1bbae0556442095": {
-      "2203": 2,
-      "783": 1
-    },
     "5e7a3894ef261c394eb5f0bc83923fa86820050fb0939b1d9068dd6624e20b3f": {
       "917": 1
     },
@@ -21879,6 +21919,10 @@
     "6879111238c129a51287c505911611de4edbb53d776ceeed6c4e9b0e54502ffe": {
       "288": 1,
       "805": 2
+    },
+    "68de6d30c0dd3157830cfedd216ea064260d43a571618d6f8ec76e85c02d618a": {
+      "1418": 2,
+      "527": 1
     },
     "690ca4cd51006c29d4795de5f80799170f8269b083f67a6b923d1b46d453e253": {
       "461": 1
@@ -22063,6 +22107,9 @@
     "80d8de64de8ce958956ad0eac1c8b1ecdefc202058dadbf9ca93cd5520f3b2f8": {
       "405": 1
     },
+    "80f1357bd6498395a4ddb67bc89fb8bd92effd4050e2cbeb490384b0409da59f": {
+      "805": 1
+    },
     "81338cd4795be5c6f169b7b97bd60dbd514ed23b73179d63f26e5e5a693bedc3": {
       "670": 1
     },
@@ -22080,6 +22127,9 @@
     },
     "832b31c05aef0958d3355bc6a5afb5135604bd7087d47c4a09a33d66412d95c1": {
       "574": 1
+    },
+    "84370386767f7bd4760b9b2884fbaa60d8b543197c44f7d42d0ac4d01865d65d": {
+      "1100": 1
     },
     "8454483e321a01ee845907ee9077febe66c5ff4d7b415befa89fb999e0ab9ba2": {
       "1583": 2,
@@ -22104,6 +22154,9 @@
     "8835732a669fa319c666d6721be600d701a43e26756747d9f53bb9fd31aa4e60": {
       "1743": 3,
       "576": 1
+    },
+    "88ae3fb8eb806672989cc8cd9bcb9ae3150f2c3cd09e20929768658e49d4f67b": {
+      "880": 1
     },
     "89cf749543b6fb9005fe87139c9815bf020a80d704297ee7d1e69e498f29586f": {
       "509": 1
@@ -22183,6 +22236,10 @@
       "1823": 3,
       "444": 1
     },
+    "96a6d89c9e6fbf080bd8d13c5b60ccd95da00482bf66922d8833971ad54066d3": {
+      "1538": 2,
+      "692": 1
+    },
     "96dc622120e1f972c3f98e9b68bcc150f28f1147ec0e7764078e2d4b81218568": {
       "576": 1
     },
@@ -22253,12 +22310,13 @@
     "9f4dbcee19a1a1fcb122e95124dd1f0742aa1d0a7fe3e45cac63bf33514bfd23": {
       "576": 1
     },
+    "9f8181b8524271cc3b105a7c9c062e7d446e5721b0bd48450c293f6ce3e83921": {
+      "1735": 2,
+      "764": 1
+    },
     "9f8a3d87d0730ceccb575f8df8666c3a39ef9802c237bb39c185c06e3acb2809": {
       "1691": 2,
       "746": 1
-    },
-    "a0c995576966aec8787666c50b79396f35b7c7243bf502d5950f2ca7d19c68b7": {
-      "574": 1
     },
     "a1608eaba6a3f8e3cd3c4b8baa698b86f3408963bfd2b677511ff6cf2761964a": {
       "642": 1
@@ -22579,10 +22637,6 @@
       "1339": 2,
       "627": 1
     },
-    "c69ea3f4b8445b8afa588ec6f412dc6a1ccaf16625055a26f28e2a16373c62cf": {
-      "1538": 2,
-      "601": 1
-    },
     "c7628768542e17e993c26718cc1c519d186fb8d14794f00381b4b38059f7c3bf": {
       "449": 1
     },
@@ -22757,9 +22811,6 @@
     "da29498a8b998922c4a815c36a93890ee5167055071281a19cb7b4194da85908": {
       "475": 1
     },
-    "dad72fb265c702377b86ab015e60b5c016a84a920e0e746f804e9410c179e6e3": {
-      "736": 1
-    },
     "daeafc56f247e5aa74376f602c4c0c19afd1e370888595e688239b46107de6f9": {
       "581": 1
     },
@@ -22809,24 +22860,11 @@
     "e0c3009d54c3b2b30e30658e0d06e1aff8a3859f8ba9302cd9eec57a6c826be5": {
       "585": 1
     },
-    "e11204560b5b6ddaf3ff954931557527b2ad8c917edcb6989c99c699e832f30f": {
-      "549": 1
-    },
     "e11809d5486a0c228760574f674959a8af46d69c537df5414a87a219dbc73a97": {
       "489": 1
     },
-    "e15e1aa6710b1891c17ed0f6c162faa8f1b3208b5ee84169f4d9b3b565803272": {
-      "1044": 1,
-      "2515": 2,
-      "4047": 3,
-      "5810": 4,
-      "7328": 5
-    },
     "e293819a10fd3fe7b571af478c121178eed61db37befb198f8157bacb4c8fac7": {
       "482": 1
-    },
-    "e2e9510b4f38ff3c88b2a6aca24bb7139ce07195dc8f67adc218aa0691fd060c": {
-      "696": 1
     },
     "e31e45c48033f8a1dc76648177711dc187c9745ebd225a1b494c6f9c3e506f40": {
       "1157": 2,
@@ -22859,6 +22897,9 @@
       "1107": 1,
       "2415": 2,
       "2891": 3
+    },
+    "e7250e79a824e0ba9fd01b21748a9382382749d0251db432d9d6a15a8ed387a7": {
+      "771": 1
     },
     "e75c8c3a2d611474c9cff545bea19fe778973749b5629b6b89e06dae8beb7d30": {
       "1045": 2,
@@ -22898,9 +22939,6 @@
       "1873": 3,
       "454": 1
     },
-    "eed26d8f6def5ed78c8896700142be8b3eda1aa14e8248bc04d4cf04b983da6a": {
-      "497": 1
-    },
     "ef1c8fb8631a648222b53194bb7abaedb094154c56c60633a945ce1a1383afc6": {
       "650": 1
     },
@@ -22910,10 +22948,6 @@
     },
     "ef3c3cc9409fbcdcefe5a133b41dd9dca3f100964bb152464a8ffdc9bfe7c09d": {
       "549": 1
-    },
-    "eff8956398fd8faa09d77df194a3af9e69eaaf707000c387a3d042e89bb51ded": {
-      "1360": 2,
-      "567": 1
     },
     "eff9e0b0f193813b5273a464ccb5b45dcc6513ff1b09dd3b3cc31682acc37aea": {
       "660": 1
@@ -22983,6 +23017,9 @@
       "1889": 2,
       "567": 1
     },
+    "f784dd1ca5724f1b0b028c22717307e2a8be2e06f8251a3a6cf5238e5c398507": {
+      "1150": 1
+    },
     "f7a5bbae6441beb9008fa771f72b44feb7eb614bf0c1a057397f8bec4705299a": {
       "1465": 2,
       "608": 1
@@ -23047,6 +23084,13 @@
     "fc25f689bea9db6f57ee0aeeb1788948b66d922ec7375ef527c09edf7dc67725": {
       "447": 1
     },
+    "fc2a1f9dd5f736599f62e73b44cd2b1021d11bf6edc8465c9877ab7a65add2f5": {
+      "1289": 1,
+      "3024": 2,
+      "4994": 3,
+      "7048": 4,
+      "8834": 5
+    },
     "fc700de75fda308b192d481b7b311be9e38aba9d9b06529750ea8ea0e0bc0ba8": {
       "1025": 2,
       "509": 1
@@ -23076,5 +23120,67 @@
     }
   },
   "pack": "LoreForever_Voice_Default_MorePeople",
+  "retired": [
+    {
+      "file": "Audio/Transport/full_npc_bluff-runner-windstrider-af230c20b72d5bd44c9a/1-0000.mp3",
+      "sha256": "395dbef16880d7e355a62539b074f6b07b171966b314550e77aeb2de2fd2e227"
+    },
+    {
+      "file": "Audio/Transport/full_npc_brandur-ironhammer-dee709a1efc9d3d9736b/1-0000.mp3",
+      "sha256": "10910e9dad6039b8d964f699bab22944360bf19a262a57a55cdd0956cc785a88"
+    },
+    {
+      "file": "Audio/Transport/full_npc_chronormu-c0c74e3c5a7e305b2792/1-0000.mp3",
+      "sha256": "1801300d3e23176db418de0187894df185612c1bd38a3d5b213419bc6fc16afb"
+    },
+    {
+      "file": "Audio/Transport/full_npc_dawnwatcher-selgorm-6c1d9aa2745ededc2af9/1-0000.mp3",
+      "sha256": "e2e9510b4f38ff3c88b2a6aca24bb7139ce07195dc8f67adc218aa0691fd060c"
+    },
+    {
+      "file": "Audio/Transport/full_npc_dawnwatcher-shaedlass-fc168f520621fb8f71d2/1-0000.mp3",
+      "sha256": "eed26d8f6def5ed78c8896700142be8b3eda1aa14e8248bc04d4cf04b983da6a"
+    },
+    {
+      "file": "Audio/Transport/full_npc_elder-graveborn-edc86ca428f5b031d6a2/1-0000.mp3",
+      "sha256": "a0c995576966aec8787666c50b79396f35b7c7243bf502d5950f2ca7d19c68b7"
+    },
+    {
+      "file": "Audio/Transport/full_npc_high-executor-derrington-23f0eae8b4b708c6ede3/1-0000.mp3",
+      "sha256": "4c77b234dcd0a387d6f2620411cf6737054a3f0b6d4feeb9673cd7d7a55b458d"
+    },
+    {
+      "file": "Audio/Transport/full_npc_innkeeper-norman-19c0f80fd9aa5a29320f/1-0000.mp3",
+      "sha256": "c69ea3f4b8445b8afa588ec6f412dc6a1ccaf16625055a26f28e2a16373c62cf"
+    },
+    {
+      "file": "Audio/Transport/full_npc_lieutenant-nevell-777471891f3c287be9a3/1-0000.mp3",
+      "sha256": "2050b0f6c741e73c3ed94253b265ca77b633d4d76b8655a7980f5d0826226a95"
+    },
+    {
+      "file": "Audio/Transport/full_npc_lord-grayson-shadowbreaker-93594c013eea7ac11994/1-0000.mp3",
+      "sha256": "dad72fb265c702377b86ab015e60b5c016a84a920e0e746f804e9410c179e6e3"
+    },
+    {
+      "file": "Audio/Transport/full_npc_lord-maxwell-tyrosus-508a361d273d07f4009c/1-0000.mp3",
+      "sha256": "eff8956398fd8faa09d77df194a3af9e69eaaf707000c387a3d042e89bb51ded"
+    },
+    {
+      "file": "Audio/Transport/full_npc_nathanos-blightcaller-4aa565f9a19d794e63e8/1-0000.mp3",
+      "sha256": "0fd94864d3d270587df72c645f9709d7fddc653fa5acd4ed4e7a5aa2d18223df"
+    },
+    {
+      "file": "Audio/Transport/full_npc_warcaller-gorlach-456823762f64c8879b31/1-0000.mp3",
+      "sha256": "e11204560b5b6ddaf3ff954931557527b2ad8c917edcb6989c99c699e832f30f"
+    },
+    {
+      "file": "Audio/Transport/full_topic_scarlet-crusade-6bfba9f581f7fe933702/1-0000.mp3",
+      "sha256": "5dcd3dcbb84757800c1e7d19ed58fa39ef352328add82bd3d1bbae0556442095"
+    },
+    {
+      "file": "Audio/Transport/full_topic_world-of-warcraft-forever-09b357c5322ed6a0e8cc/1-0000.mp3",
+      "sha256": "e15e1aa6710b1891c17ed0f6c162faa8f1b3208b5ee84169f4d9b3b565803272"
+    }
+  ],
   "version": 1
 }

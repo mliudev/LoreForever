@@ -5073,9 +5073,9 @@
     "quest:1791": {
       "1": [
         {
-          "duration": 50.10285714285715,
-          "file": "Audio/Transport/full_quest_1791-8d9db070d5944a6f8fb1/1-0000.mp3",
-          "sha256": "d2021e30acd39db14110f8aad8639b86cf71ce76fa99cd345f596596d6882bce",
+          "duration": 64.86204081632653,
+          "file": "Audio/Transport/full_quest_1791-5df49dff501df50402ae/1-0000.mp3",
+          "sha256": "0673fdc83ba398b0868a085f91f0f662a14de78a140413521a57955b59db7983",
           "start": 0
         }
       ],
@@ -5087,12 +5087,12 @@
         ]
       },
       "fullHash": "f00ffc",
-      "generation": "a07d670e7a70b8f9d133",
+      "generation": "a0f3faf3fe1591b7f5fd",
       "hash": "f00ffc",
       "source": {
-        "duration": 50.12898,
+        "duration": 64.888163,
         "file": null,
-        "sha256": "8d9db070d5944a6f8fb1086f242669405be00c119d55b1c50ec0b811140ddd01"
+        "sha256": "5df49dff501df50402aeb594986a714fc23ff09e1d28c89eedbc415fb30146cc"
       },
       "text": "The Windwatcher. Northward, warriors who master the berserker stance seek The Windwatcher. After the affray on Fray Island, klannoc macleod sends them to find a weapon worthy of their fury. You survived the affray on Fray Island and learned the berserker stance from klannoc macleod. Now he sends you across continents, far from the Barrens coast, to find a solitary craftsman who can forge an exceptional weapon. Bath'rah the Windwatcher lives beside the river that runs north past Tarren Mill. His camp lies among stone ruins in contested land between the Alterac Mountains and the blighted Western Plaguelands. The troll hermit crafts weapons and commands potent elemental shamanism. He waits for warriors set on forging a weapon of great power."
     },
@@ -16245,6 +16245,18 @@
       1976,
       2171
     ],
+    "0673fdc83ba398b0868a085f91f0f662a14de78a140413521a57955b59db7983": [
+      136,
+      274,
+      495,
+      723,
+      1000,
+      1211,
+      1431,
+      1683,
+      2056,
+      2295
+    ],
     "07189d2da924af9f5aa9fd57402b77f46a0dc7b13ecc664cd93cb31aec2f7b77": [
       241,
       516,
@@ -21166,15 +21178,6 @@
       1734,
       2075
     ],
-    "d2021e30acd39db14110f8aad8639b86cf71ce76fa99cd345f596596d6882bce": [
-      203,
-      466,
-      710,
-      872,
-      1047,
-      1259,
-      1558
-    ],
     "d2144c1c049ed72bc214a15480e00fab0c509f6f5c2f4c96ba65c0dc26acd2ac": [
       213,
       507,
@@ -22337,6 +22340,10 @@
     "05cc3c2f41e13eb2e284f858b5f3efb6d7174c56f920c35d30fa651a3062de96": {
       "1491": 2,
       "638": 1
+    },
+    "0673fdc83ba398b0868a085f91f0f662a14de78a140413521a57955b59db7983": {
+      "1431": 2,
+      "723": 1
     },
     "07189d2da924af9f5aa9fd57402b77f46a0dc7b13ecc664cd93cb31aec2f7b77": {
       "1489": 2,
@@ -24193,10 +24200,6 @@
       "1477": 2,
       "498": 1
     },
-    "d2021e30acd39db14110f8aad8639b86cf71ce76fa99cd345f596596d6882bce": {
-      "1047": 2,
-      "466": 1
-    },
     "d2144c1c049ed72bc214a15480e00fab0c509f6f5c2f4c96ba65c0dc26acd2ac": {
       "1284": 2,
       "507": 1
@@ -24609,5 +24612,11 @@
     }
   },
   "pack": "LoreForever_Voice_Default_MoreQuests2",
+  "retired": [
+    {
+      "file": "Audio/Transport/full_quest_1791-8d9db070d5944a6f8fb1/1-0000.mp3",
+      "sha256": "d2021e30acd39db14110f8aad8639b86cf71ce76fa99cd345f596596d6882bce"
+    }
+  ],
   "version": 1
 }

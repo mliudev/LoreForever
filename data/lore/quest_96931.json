@@ -1,0 +1,70 @@
+{
+ "key": "quest:96931",
+ "type": "quest",
+ "name": "Heading Up the Mountain",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "ids": [
+   96931
+  ],
+  "level": "58",
+  "faction": null,
+  "start": "Curious Crow",
+  "end": "Jereman",
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Curious Crow sends you to call on Jereman, the clever Wild God who may unlock Ketharas's counter-magic. Up at the Cradle of Tranquility, a crow effigy on the old bridge awaits your touch.",
+ "sections": [
+  {
+   "title": "Calling the Queen of Corvids",
+   "body": "Ketharas needs power from the Wild Gods to finish his magic against stolen divine wards. The Curious Crow insists one spirit stands even more cunning and majestic than herself: Jereman, wise beyond her wingspan.\n\nSeek the old bridge above the Cradle of Tranquility. A crow effigy rests there and answers a traveler's touch by calling her forth.",
+   "spoiler": 0
+  },
+  {
+   "title": "Meeting Jereman",
+   "body": "Once summoned, Jereman greets you with bemused pride, praising her sharpest bird for sending you up the slope. Hearing that Ketharas seeks the Wild Gods' help, she agrees to lend her aid.\n\nFrom there, Jereman points the way toward other demigods on the mountain.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you to summon Jereman?",
+   "aliases": [
+    "curious crow jereman",
+    "heading up the mountain giver"
+   ],
+   "answer": "A Curious Crow sends you up to the Cradle of Tranquility to call upon Jereman."
+  },
+  {
+   "q": "How do you summon Jereman at the Cradle of Tranquility?",
+   "aliases": [
+    "crow effigy",
+    "summon jereman"
+   ],
+   "answer": "Touch the crow effigy on the old bridge overlooking the Cradle of Tranquility."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cradle of tranquility",
+  "crow effigy",
+  "curious crow",
+  "jereman",
+  "ketharas",
+  "mount hyjal",
+  "wild gods"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:cradle-of-tranquility",
+  "npc:jereman",
+  "npc:ketharas",
+  "quest:99670"
+ ],
+ "attribution": [
+  "In-game quest text: Heading Up the Mountain"
+ ],
+ "style": 2
+}

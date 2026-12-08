@@ -1,0 +1,79 @@
+{
+ "key": "quest:96085",
+ "type": "quest",
+ "name": "Upstream Contamination",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96085
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sister Rowland at Farholde Keep has found organic toxins in the drinking water. You are asked to follow the rivers north and put down whatever creature is fouling the supply. Everyone in Farholde depends on clean water to stay well.",
+ "sections": [
+  {
+   "title": "Poison in the Stream",
+   "body": "At the chapel in Farholde Keep, Sister Rowland has examined a tainted water sample. The impurities are organic and toxic, though wildlife is far from her field of study. She suspects an animal or creature upstream is to blame. Following the rivers as far north as you can is the only way to find it and keep Farholde safe.",
+   "spoiler": 0
+  },
+  {
+   "title": "What Fouled the River",
+   "body": "A giant rotting turtle was the source of the poison upstream. Its filth had been flowing down into the drinking water and making the soldiers ill. Putting the creature down ended the threat, and Sister Rowland credits you with keeping all of Farholde safe.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help with the water?",
+   "aliases": [
+    "who gives this quest",
+    "who is sister rowland",
+    "where do i return"
+   ],
+   "answer": "Sister Rowland at the chapel in Farholde Keep is looking into the tainted water. She asks you to return to her once the creature responsible is dealt with."
+  },
+  {
+   "q": "What is wrong with the water in Farholde?",
+   "aliases": [
+    "why is the water bad",
+    "what is in the water",
+    "water contamination"
+   ],
+   "answer": "The drinking water carries organic, toxic impurities. Sister Rowland believes a creature upstream is fouling the supply."
+  },
+  {
+   "q": "Where do I look for the creature?",
+   "aliases": [
+    "where to go",
+    "which way is upstream",
+    "where is the creature"
+   ],
+   "answer": "You need to follow the rivers as far north as you can. That is where Sister Rowland expects the source of the trouble to be."
+  },
+  {
+   "q": "Why does Sister Rowland want the creature put down?",
+   "aliases": [
+    "why kill the creature",
+    "why does this matter"
+   ],
+   "answer": "She wants the creature stopped for the safety of everyone in Farholde. Leaving the water tainted puts the whole keep at risk."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chapel",
+  "farholde",
+  "farholde keep",
+  "rotting turtle",
+  "sister rowland",
+  "upstream contamination",
+  "water contamination"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Upstream Contamination"
+ ]
+}

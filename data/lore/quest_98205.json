@@ -1,0 +1,64 @@
+{
+ "key": "quest:98205",
+ "type": "quest",
+ "name": "Whelps are the Worst!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98205
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gizzix and his associate are trying to set up an outpost in the swamp, and they need help. Small black dragons are flying around the area and have already singed Miss Melly. You're offered good coin to clear out the Searing Hatchlings and Searing Whelps.",
+ "sections": [
+  {
+   "title": "Clearing the Swamp",
+   "body": "Swamp gas hangs heavy where Gizzix and his partner hope to build their new outpost. The real trouble, though, comes from the Searing Hatchlings and Searing Whelps circling overhead. They've been anything but friendly, and Miss Melly has already been singed by their fire. If you can thin out the young black dragons, there's good coin waiting for you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do they want the whelps cleared out?",
+   "aliases": [
+    "why kill whelps",
+    "whelps are the worst"
+   ],
+   "answer": "Gizzix and his associate are trying to set up an outpost in the swamp, and the young black dragons are causing trouble. They've already singed Miss Melly."
+  },
+  {
+   "q": "Who is Gizzix?",
+   "aliases": [
+    "gizzix",
+    "who is gizzix"
+   ],
+   "answer": "Gizzix is the business partner of the person hiring you to clear out the dragon whelps. Together, they're looking to build an outpost in the swamp."
+  },
+  {
+   "q": "What kind of dragons are they?",
+   "aliases": [
+    "searing hatchlings",
+    "searing whelps"
+   ],
+   "answer": "They're small black dragons called Searing Hatchlings and Searing Whelps. They fly around the swamp and have been breathing fire on anyone nearby."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black dragons",
+  "gizzix",
+  "miss melly",
+  "outpost",
+  "searing hatchlings",
+  "searing whelps",
+  "swamp",
+  "whelps"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Whelps are the Worst!"
+ ]
+}

@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Blind Vengeance",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    97010
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "59",
+  "faction": null,
+  "start": "Maerion Thaelemaches",
+  "end": "Maerion Thaelemaches"
  },
  "summary": "Maerion Thaelemaches has prepared rune-etched shards to strike at the demons below. You are to climb the Horde Mage Tower overlooking the wasteland and throw an Explosive Runeshard from the top. That first strike signals Maerion to launch his own assault from the shadows.",
  "sections": [

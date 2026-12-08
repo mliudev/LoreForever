@@ -1,0 +1,63 @@
+{
+ "key": "quest:98215",
+ "type": "quest",
+ "name": "Dragon Scales, Post Burnt Tails",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98215
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Drazzit Dripvalve is tired of getting burned by cranky whelps. Having watched the dragons nearby, he believes their scales are immune to their own fire. He is offering coin for twenty Shed Dark Dragonscales so he can craft protective gear for himself, you, and Melly.",
+ "sections": [
+  {
+   "title": "A Theory on Dragon Scales",
+   "body": "After facing a gauntlet of cranky whelps, Drazzit Dripvalve wants to solve a painful problem. He has been watching the dragons and noticed that their scales seem immune to their own fire. If you bring him twenty Shed Dark Dragonscales, he will pay you for the extra work. With enough scales, he hopes to make fireproof gear for himself, Melly, and you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Drazzit Dripvalve want dragon scales?",
+   "aliases": [
+    "why collect dragon scales",
+    "drazzit dragon scales",
+    "why does he want scales"
+   ],
+   "answer": "Drazzit Dripvalve is tired of being flammable around cranky whelps. He noticed that dragons seem immune to their own fire and hopes to use their shed scales to make protective gear."
+  },
+  {
+   "q": "Who is Melly?",
+   "aliases": [
+    "who is melly",
+    "melly drazzit"
+   ],
+   "answer": "Melly is someone Drazzit Dripvalve wants to protect alongside himself and you with the fireproof gear he hopes to make."
+  },
+  {
+   "q": "How many scales does Drazzit need?",
+   "aliases": [
+    "how many dragonscales",
+    "how many scales needed"
+   ],
+   "answer": "Drazzit Dripvalve asks you to bring him twenty Shed Dark Dragonscales."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dragon scales",
+  "drazzit dripvalve",
+  "fireproof gear",
+  "melly",
+  "shed dark dragonscales",
+  "whelps"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dragon Scales, Post Burnt Tails"
+ ]
+}

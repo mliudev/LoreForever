@@ -1,0 +1,67 @@
+{
+ "key": "quest:86927",
+ "type": "quest",
+ "name": "Running Firewater",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86927
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elder Bramblesnap at Ursolan needs a sample of Legashi Firewater. Mixing satyrweed and a fel mote into the boiling liquid sends up a noxious gas, so you are holding your nose to take some back.",
+ "sections": [
+  {
+   "title": "A Noxious Brew",
+   "body": "Satyrweed and a fel mote splash into the boiling brew, and a plume of noxious gas rises from the pot. You have to hold your nose, snatch a sample of the Legashi Firewater, and carry it back to Elder Bramblesnap at Ursolan. He has real work waiting once the firewater is in his hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Legashi Firewater?",
+   "aliases": [
+    "who gives this quest",
+    "elder bramblesnap",
+    "who wants firewater"
+   ],
+   "answer": "Elder Bramblesnap at Ursolan is waiting for a sample of the Legashi Firewater."
+  },
+  {
+   "q": "What goes into the boiling liquid?",
+   "aliases": [
+    "what is in the firewater",
+    "satyrweed fel mote",
+    "firewater ingredients"
+   ],
+   "answer": "Satyrweed and a fel mote splash into the boiling liquid, sending up a plume of noxious gas."
+  },
+  {
+   "q": "Where do I bring the firewater?",
+   "aliases": [
+    "where is elder bramblesnap",
+    "where to go",
+    "ursolan"
+   ],
+   "answer": "You bring the sample of Legashi Firewater to Elder Bramblesnap at Ursolan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "elder bramblesnap",
+  "fel mote",
+  "legashi firewater",
+  "running firewater",
+  "satyrweed",
+  "ursolan"
+ ],
+ "related": [
+  "subzone:ursolan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Running Firewater"
+ ]
+}

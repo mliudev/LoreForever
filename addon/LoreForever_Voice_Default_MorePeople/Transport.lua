@@ -326,7 +326,7 @@ P.transport["npc:bluff-runner-windstrider"] = {
   fullHash = "ef069e",
   text = "Bluff Runner Windstrider. On Thunder Bluff's mesas, Bluff Runner Windstrider carries urgent messages across the city. He points Horde travelers toward far-off frontiers, including Ashenvale, Feralas, and the Plaguelands. Across the high plateaus of Thunder Bluff, news moves at the pace of Windstrider's feet. His swift runs keep the city's leaders and visitors informed. He jogs along rope bridges and pathways, calling out news and bearing dispatches. When distant outposts need reinforcements, Windstrider calls on passing champions to carry word and answer the call to arms. Bluff Runner Windstrider sends messages far beyond Mulgore. He directs travelers north to join Senani Thunderheart's great hunt at Splintertree Post in Ashenvale. He points seasoned scouts south toward Camp Mojache in Feralas and bears grave warnings of the ongoing undead menace in the Western Plaguelands. His dispatches bind Mulgore's tribal heart to the Horde's wider conflicts.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_bluff-runner-windstrider-af230c20b72d5bd44c9a/1-0000.mp3", duration = 65.9591837, start = 0},
+    {file = "Audio/Transport/full_npc_bluff-runner-windstrider-e65cd8208867b694aaea/1-0000.mp3", duration = 74.2922449, start = 0},
   },
 }
 P.transport["npc:braelyn-firehand"] = {
@@ -358,7 +358,7 @@ P.transport["npc:brandur-ironhammer"] = {
   fullHash = "7080d8",
   text = "Brandur Ironhammer. In Ironforge, Brandur Ironhammer trains young paladins in the Holy Light and sends them across the Alliance. In the Hall of Mysteries, Brandur Ironhammer teaches novice paladins the ways of the Holy Light. He and Tiza Battleforge guide young dwarven champions through the trials of the Tome of Divinity. Tiza has spoken plainly of Brandur’s flaws. He works to master his envy and keep the inner purity expected of a warrior of the Light. Brandur links Ironforge to the wider Alliance brotherhood. Human initiates who come to the mountain are sent south to Duthorian Rall in the Cathedral of Light. Seasoned paladins go to battlegrounds such as Chillwind Camp in the Western Plaguelands. Veteran crusaders are directed to Lord Grayson Shadowbreaker for the demanding trials of the war charger.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_brandur-ironhammer-dee709a1efc9d3d9736b/1-0000.mp3", duration = 56.1632653, start = 0},
+    {file = "Audio/Transport/full_npc_brandur-ironhammer-7dcb03a66f06c33d06e3/1-0000.mp3", duration = 63.477551, start = 0},
   },
 }
 P.transport["npc:brann-bronzebeard"] = {
@@ -590,7 +590,7 @@ P.transport["npc:chronormu"] = {
   fullHash = "3b8a60",
   text = "Chronormu. In the Western Plaguelands, Chronormu works to mend time's damaged threads. Mortals know her as Chromie, a bronze dragon who often works beside them. Mortals know Chronormu as Chromie, an eccentric and cheerful female gnome. She belongs to the bronze dragonflight and serves Nozdormu, the Timeless One. The titans charged bronze dragons to guard history and correct disruptions in the timeways. In her gnome form, Chronormu walks among mortals as an approachable and optimistic peer. Among Lordaeron's ruined remains, Chronormu watches over the devastated Western Plaguelands. The kingdom's fall and the Scourge's spread tore at the region's history, leaving temporal anomalies and trapped remnants. From places such as the ruins of Andorhal, she works quietly with mortal adventurers to mend tangled timelines and investigate disturbances. Only when necessary does she reveal the full majesty of the dragonflight.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_chronormu-c0c74e3c5a7e305b2792/1-0000.mp3", duration = 68.6497959, start = 0},
+    {file = "Audio/Transport/full_npc_chronormu-63926f12454b1ce9e3ef/1-0000.mp3", duration = 71.7844898, start = 0},
   },
 }
 P.transport["npc:clarice-foster"] = {
@@ -718,7 +718,7 @@ P.transport["npc:dawnwatcher-selgorm"] = {
   fullHash = "7a6cd0",
   text = "Dawnwatcher Selgorm. At the Craftsmen's Terrace in Darnassus, Dawnwatcher Selgorm watches for threats across northern Kalimdor. The human serves the Argent Dawn as an observer and liaison in the night elven capital, following reports of cult activity and dark powers stirring nearby. Dawnwatcher Selgorm keeps watch in Darnassus for the Argent Dawn. Though the order fights the undead Scourge in the Eastern Plaguelands, its vigilance reaches farther. From the Craftsmen's Terrace, Selgorm gathers reports of new threats in Kalimdor's wilds. The human links the night elves with the wider struggle against ancient evil and seeks Alliance travelers who can strike at cultists and dark powers before they spread.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_dawnwatcher-selgorm-6c1d9aa2745ededc2af9/1-0000.mp3", duration = 44.3297959, start = 0},
+    {file = "Audio/Transport/full_npc_dawnwatcher-selgorm-3d695b9135ee80e97b22/1-0000.mp3", duration = 64.8620408, start = 0},
   },
 }
 P.transport["npc:dawnwatcher-shaedlass"] = {
@@ -726,7 +726,7 @@ P.transport["npc:dawnwatcher-shaedlass"] = {
   fullHash = "c9c5d3",
   text = "Dawnwatcher Shaedlass. From Darnassus, Dawnwatcher Shaedlass keeps watch for the Argent Dawn across Kalimdor. On the Craftsmen's Terrace, he seeks word of order members sent to scout hostile lands. The Argent Dawn fights the Scourge in the Eastern Plaguelands, yet keeps watch beyond Lordaeron. From Darnassus, Dawnwatcher Shaedlass follows the order's interests across Kalimdor. At his post on the Craftsmen's Terrace, he tracks covert expeditions against dark cults and corrupting powers that threaten the wider world.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_dawnwatcher-shaedlass-fc168f520621fb8f71d2/1-0000.mp3", duration = 33.6979592, start = 0},
+    {file = "Audio/Transport/full_npc_dawnwatcher-shaedlass-0afd41dddd6e94a3c068/1-0000.mp3", duration = 48.0391837, start = 0},
   },
 }
 P.transport["npc:dazalar"] = {
@@ -1022,7 +1022,7 @@ P.transport["npc:elder-graveborn"] = {
   fullHash = "a29337",
   text = "Elder Graveborn. Near Brill, Elder Graveborn welcomes travelers for the Lunar Festival. This ancestral spirit honors them and directs pilgrims to other elders across northern Lordaeron. Elder Graveborn keeps his festival watch just southeast of Brill. The spectral elder stands in the haunted woods of Tirisfal Glades, with the Forsaken town nearby. Though the kingdom is troubled, Graveborn offers pilgrims peaceful greetings and ancestral wisdom. He also directs them to spirits in the Undercity, the Sepulcher, and across the Plaguelands.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_elder-graveborn-edc86ca428f5b031d6a2/1-0000.mp3", duration = 42.004898, start = 0},
+    {file = "Audio/Transport/full_npc_elder-graveborn-d48faee5359bd2d81b5b/1-0000.mp3", duration = 52.6106122, start = 0},
   },
 }
 P.transport["npc:elder-morningdew"] = {
@@ -1638,7 +1638,7 @@ P.transport["npc:high-executor-derrington"] = {
   fullHash = "b7c36c",
   text = "High Executor Derrington. At the Bulwark, High Executor Derrington directs the Forsaken vanguard against threats from the Western Plaguelands. He sends seasoned champions toward contested ruins such as Andorhal and Scholomance. High Executor Derrington commands the Bulwark’s barricades, where soldiers cross from Tirisfal Glades into the Western Plaguelands. He has little patience for political maneuvering in the Undercity. To him, the front lines are a test of survival. So he orders Horde soldiers and sellswords to scout plague-ridden territory and blunt enemy incursions before they reach Tirisfal. The Bulwark faces the Scourge in Andorhal and the Scarlet Crusade farther north. Scourge forces spread corruption through cauldrons in the countryside. The Crusade’s zealous fanatics contest northern fortifications and skirmish relentlessly with Forsaken patrols. Derrington coordinates sharp counterattacks, sabotage against Scarlet lines, and the systematic disruption of Scourge cauldron fields to protect the eastern border.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_high-executor-derrington-23f0eae8b4b708c6ede3/1-0000.mp3", duration = 74.7363265, start = 0},
+    {file = "Audio/Transport/full_npc_high-executor-derrington-36eb120d1cbd6a346b36/1-0000.mp3", duration = 98.5077551, start = 0},
   },
 }
 P.transport["npc:high-priest-rohan"] = {
@@ -1750,7 +1750,7 @@ P.transport["npc:innkeeper-norman"] = {
   fullHash = "c0fb25",
   text = "Innkeeper Norman. In the Undercity's Trade Quarter, Innkeeper Norman keeps a tavern ready for travelers. The quiet, diligent Forsaken offers Horde travelers rooms, hearthstone bindings, and food for the living and the dead. Beneath Lordaeron's ruined capital, Innkeeper Norman tends the main tavern in the Undercity's Trade Quarter. Emissaries, mercenaries, and adventurers passing through the Forsaken stronghold find lodging there. Travelers bind their hearthstones, share news from across Azeroth, or prepare for journeys into the Plaguelands. Innkeeper Norman sells provisions and manages rooms through most of the year. During Hallow's End, he joins the revelry and asks adventurous patrons for peculiar displays, such as clucking like a chicken. Those who oblige can earn holiday treats like Undercity mints.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_innkeeper-norman-19c0f80fd9aa5a29320f/1-0000.mp3", duration = 60.0032653, start = 0},
+    {file = "Audio/Transport/full_npc_innkeeper-norman-fff091c8852b609d4d15/1-0000.mp3", duration = 67.2391837, start = 0},
   },
 }
 P.transport["npc:innkeeper-pala"] = {
@@ -2190,7 +2190,7 @@ P.transport["npc:lieutenant-nevell"] = {
   fullHash = "2806d0",
   text = "Lieutenant Nevell. Outside Ironforge in Dun Morogh, Lieutenant Nevell keeps watch for the Scourge. This Argent Dawn officer coordinates local defenders and warns newcomers of undead threats near the dwarven kingdom. Lieutenant Nevell watches Ironforge's snowy approaches for the Scourge. Though the Argent Dawn is best known for holding the line in Lordaeron's shattered Plaguelands, its watch reaches farther south. From outside Ironforge, Nevell directs recruits and capable adventurers toward the front when Scourge activity stirs in Dun Morogh's mountain passes. So the dwarven city's borders remain under watch.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lieutenant-nevell-777471891f3c287be9a3/1-0000.mp3", duration = 39.6538776, start = 0},
+    {file = "Audio/Transport/full_npc_lieutenant-nevell-26e6f3122f1d8966e84c/1-0000.mp3", duration = 55.6930612, start = 0},
   },
 }
 P.transport["npc:lieutenant-orrin"] = {
@@ -2254,7 +2254,7 @@ P.transport["npc:lord-grayson-shadowbreaker"] = {
   fullHash = "808344",
   text = "Lord Grayson Shadowbreaker. At Stormwind's Cathedral of Light, Lord Grayson Shadowbreaker trains champions of the Light and guides promising knights. A veteran paladin commander of the Knights of the Silver Hand, he also oversees the sacred trials senior paladins must complete to claim their holy chargers. In Stormwind City, Lord Grayson Shadowbreaker leads the Silver Hand's work and stands among the Alliance's foremost defenders. A veteran of the order, he trains recruits in arms and tests their faith in the Light. When promising knights are ready, he sends them north to the contested front lines of the Western Plaguelands. There, they aid Commander Ashlam Valorfist at Chillwind Camp.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lord-grayson-shadowbreaker-93594c013eea7ac11994/1-0000.mp3", duration = 44.3559184, start = 0},
+    {file = "Audio/Transport/full_npc_lord-grayson-shadowbreaker-cd0ce3dc308a3d70e0b9/1-0000.mp3", duration = 64.4179592, start = 0},
   },
 }
 P.transport["npc:lord-jorach-ravenholdt"] = {
@@ -2270,7 +2270,7 @@ P.transport["npc:lord-maxwell-tyrosus"] = {
   fullHash = "bba8c0",
   text = "Lord Maxwell Tyrosus. At Light's Hope Chapel, Lord Maxwell Tyrosus directs the Argent Dawn's defense against the Scourge. A veteran paladin of the Silver Hand, he also sends forces against blighted strongholds such as Stratholme. In the Third War, Maxwell Tyrosus rode with Uther the Lightbringer. He guarded Andorhal's exits as the Scourge tore through the kingdom. After Lordaeron fell, Tyrosus joined the Argent Dawn. The order welcomes anyone willing to fight the Scourge, unlike the Scarlet Crusade and its human-only zealotry. Tyrosus leads the Argent Dawn and directs the defenses of Light's Hope Chapel. From his command post inside the chapel, he oversees military operations across the Plaguelands. Among them are tactical assaults led by Duke Nicholas Zverenhoff against Baron Rivendare in the ruins of Stratholme.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_lord-maxwell-tyrosus-508a361d273d07f4009c/1-0000.mp3", duration = 55.2489796, start = 0},
+    {file = "Audio/Transport/full_npc_lord-maxwell-tyrosus-d8616c59f30e7a53e830/1-0000.mp3", duration = 61.2310204, start = 0},
   },
 }
 P.transport["npc:lord-shalzaru"] = {
@@ -2774,7 +2774,7 @@ P.transport["npc:nathanos-blightcaller"] = {
   fullHash = "733151",
   text = "Nathanos Blightcaller. At the ruined Marris Stead in the Eastern Plaguelands, Nathanos Blightcaller guards the frontier for Queen Sylvanas Windrunner. Once the only human Ranger Lord of Quel'Thalas, he now trains Forsaken hunters and greets those who approach with biting contempt. Nathanos Marris was raised on Lordaeron's rural outskirts and became a master marksman and a gifted tactician. The high elves of Quel'Thalas trained him, and he grew close to Sylvanas Windrunner. He alone among humans earned the rank of Ranger Lord. The Marris Stead remained his family home. After Prince Arthas and the Scourge swept through Lordaeron following the purge of Stratholme, plague consumed the kingdom. Nathanos made a desperate stand at the Marris Stead, where Ramstein the Gorger, a monstrous abomination, killed him. Raised as a mindless undead thrall, he roamed the blighted fields and slew in the Lich King's name.\n\nSylvanas broke the Scourge's hold and established the Forsaken in the Undercity. She came for Nathanos, just as he had somehow known she would, and freed his mind from the Lich King's will. His tactical brilliance and fiery loyalty returned, and he joined her side.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_nathanos-blightcaller-4aa565f9a19d794e63e8/1-0000.mp3", duration = 80.3526531, start = 0},
+    {file = "Audio/Transport/full_npc_nathanos-blightcaller-3751e76006ea1495b8f5/1-0000.mp3", duration = 108.094694, start = 0},
   },
 }
 P.transport["npc:nida"] = {
@@ -4078,7 +4078,7 @@ P.transport["npc:warcaller-gorlach"] = {
   fullHash = "fc7178",
   text = "Warcaller Gorlach. Across Orgrimmar, Warcaller Gorlach calls Horde champions to distant battlefronts. He rallies travelers and seasoned warriors to answer commands at outposts across Kalimdor and beyond. Warcaller Gorlach walks Orgrimmar's thoroughfares with the Horde's calls for expansion and defense. Among the city's people, he seeks volunteers ready to test their mettle. He sends some to contested Ashenvale. Others he directs to Camp Mojache in Feralas, where scouts face the wilderness. He calls warriors to campaigns in the distant Plaguelands as threats rise abroad.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_warcaller-gorlach-456823762f64c8879b31/1-0000.mp3", duration = 37.7991837, start = 0},
+    {file = "Audio/Transport/full_npc_warcaller-gorlach-692c3773db7633572ecd/1-0000.mp3", duration = 53.6555102, start = 0},
   },
 }
 P.transport["npc:warlord-goretooth"] = {
@@ -4558,7 +4558,7 @@ P.transport["topic:scarlet-crusade"] = {
   fullHash = "611c9a",
   text = "Scarlet Crusade. Across Tirisfal Glades and the Plaguelands, crimson banners mark the Scarlet Crusade's war on the undead. The crusaders rose from the broken Knights of the Silver Hand to reclaim Lordaeron. Paranoia blinds them to anyone beyond their ranks, whom they brand plague carriers and shoot on sight. After Prince Arthas betrayed Lordaeron and murdered King Terenas Menethil II, the Order of the Silver Hand broke apart. Surviving paladins and priests rallied around leaders such as Alexandros Mograine, saidan dathrohan, and General Abbendis.\n\nThey gathered at Hearthglen and Tyr's Hand to reclaim their ruined homeland, then swore to burn away the undead scourge with holy fire. As the war dragged on, tragedy and suspicion took hold. Their desperate resistance hardened into an unyielding, xenophobic crusade. As the Crusade's teachings hardened into madness, moderate commanders recoiled. Lord Maxwell Tyrosus and his followers argued that reclaiming the north required allies across Azeroth, and sought aid from dwarves, gnomes, and night elves. The zealots refused, so Tyrosus and other disillusioned knights left to form the Argent Dawn, devoted to the Holy Light's pure and inclusive tenets.\n\nThe Scarlet Crusade made the Scarlet Monastery in Tirisfal Glades its center of power. There, they slaughter travelers and refugees, convinced that all who walk the Plaguelands carry the Scourge's contagion.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_scarlet-crusade-6bfba9f581f7fe933702/1-0000.mp3", duration = 99.317551, start = 0},
+    {file = "Audio/Transport/full_topic_scarlet-crusade-32ee9e1e808e2bf69791/1-0000.mp3", duration = 123.794286, start = 0},
   },
 }
 P.transport["topic:shadow-council"] = {
@@ -4662,6 +4662,6 @@ P.transport["topic:world-of-warcraft-forever"] = {
   fullHash = "40a090",
   text = "World of Warcraft: Forever. World of Warcraft: Forever takes place in the year after the Third War. Thrall's Horde has settled Durotar, and a regent rules Stormwind for its boy-king. The Forsaken hold the Undercity. The world reaches from the Skyborne of Zephras Isle to the contested Riverglades and Shen'dralas, sacred Mount Hyjal and the city of Dalaran rising from its ruins in the Alterac Mountains. The Burning Legion has been driven back at Mount Hyjal, yet the world bears the hurt it left behind. Thrall's Horde of orcs, trolls and tauren has made its home in Durotar and Mulgore. The Forsaken under Sylvanas Windrunner have joined the Horde from the ruins of Lordaeron.\n\nIn Stormwind, Highlord Bolvar Fordragon rules as regent for the boy-king Anduin Wrynn while King Varian is missing. The dwarves of Ironforge, the exiled gnomes and the night elves of Teldrassil stand with the Alliance. The Scourge still holds the Plaguelands. The Skyborne, or shen'dorei, descend from night elves who rebelled against Prince Tortheldrin of Eldre'Thalas. Wind spirits carried their island, Zephras Isle, into Skywall, the Elemental Plane of Air, and the Skyborne escaped with it. Ages there made them high elves, and more are now born blue-skinned.\n\nThe spirits vanished centuries ago, and Zephras Isle is slowly breaking apart. The Skyborne look back toward Azeroth. Their airships reach the Alterac Mountains near Dalaran and Mulgore's Skywatcher Plateau. They fight for both the Alliance and the Horde. Zephras Isle floats in Skywall as the Skyborne's homeland. East of the Burning Steppes, the Riverglades is an old Stormwind frontier lost in the First War. Loyalists at Farholde Keep hold out against the wilds, Horde outposts and the Twilight's Hammer at Sunnyglade.\n\nShen'dralas is a rugged borderland between Desolace, Feralas and Mulgore, contested by centaur, quilboar and outcasts. Mount Hyjal, sacred to the night elves, still bears the scars of Archimonde's defeat. In the Alterac Mountains, the Kirin Tor have lowered Dalaran's shield and are rebuilding their city. Off Kalimdor's coast, the Horde and the Alliance battle over the Darkspear Islands. Danger waits beneath cities and in the world's far corners. There is the Hall of Thanes deep under Ironforge and the haunted Ruins of Lordaeron above the Undercity. An excavation site lies in the Wetlands, alongside the City of Dalaran itself.\n\nFarther afield are the Drowned City in Stranglethorn Vale, Krol'dok Stronghold in the Riverglades, Alcaz Prison in Dustwallow Marsh, Blackmaw Hold in Azshara and the Shaper's Terrace in Un'Goro Crater. On Mount Hyjal, the Barrow Deeps and Hyjal Summit test the mightiest war bands. Warriors come from every race. Paladins are human, dwarf or Forsaken, while shaman are orc, tauren, troll, dwarf or Horde Skyborne. Priests are human, dwarf, gnome, night elf, troll or Forsaken. Mages are human, gnome, orc, troll, Forsaken or Alliance Skyborne.\n\nWarlocks are human, gnome, orc, troll or Forsaken. Hunters are human, dwarf, night elf, orc, tauren, troll or Skyborne. Rogues come from every race but the tauren. Druids are night elf, tauren or Skyborne.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_world-of-warcraft-forever-09b357c5322ed6a0e8cc/1-0000.mp3", duration = 235.206531, start = 0},
+    {file = "Audio/Transport/full_topic_world-of-warcraft-forever-5709d05cc329949726a4/1-0000.mp3", duration = 287.268571, start = 0},
   },
 }

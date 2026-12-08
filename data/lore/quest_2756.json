@@ -1,0 +1,67 @@
+{
+ "key": "quest:2756",
+ "type": "quest",
+ "name": "The Old Ways",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2756
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aturk the Anvil in Orgrimmar is asking for steel armor. He needs four Steel Breastplates and four Steel Plate Helms brought to him.",
+ "sections": [
+  {
+   "title": "Steel for Aturk",
+   "body": "In Orgrimmar, Aturk the Anvil awaits a shipment of heavy plate. You have been asked to bring him four Steel Breastplates and four Steel Plate Helms.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the steel armor?",
+   "aliases": [
+    "who is aturk",
+    "where do i bring the armor",
+    "who asked for this"
+   ],
+   "answer": "Aturk the Anvil in Orgrimmar is the one asking for the steel armor."
+  },
+  {
+   "q": "What armor does Aturk the Anvil need?",
+   "aliases": [
+    "what do i need to bring",
+    "how many breastplates",
+    "the old ways items"
+   ],
+   "answer": "Aturk the Anvil needs four Steel Breastplates and four Steel Plate Helms."
+  },
+  {
+   "q": "Where is Aturk the Anvil?",
+   "aliases": [
+    "where is aturk",
+    "aturk location",
+    "where to go"
+   ],
+   "answer": "Aturk the Anvil is in Orgrimmar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "aturk the anvil",
+  "orgrimmar",
+  "steel breastplate",
+  "steel plate helm",
+  "the old ways"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Old Ways"
+ ]
+}

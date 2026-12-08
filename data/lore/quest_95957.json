@@ -1,0 +1,67 @@
+{
+ "key": "quest:95957",
+ "type": "quest",
+ "name": "Drink Up!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95957
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gray Dawnbright is drinking in Powderfuse Port and refuses to go back to Farholde. You are asked to bring him Zizplink's Frothing Mug to sober him up. Handle the mug with care, because its contents are harsh enough to burn your eyes.",
+ "sections": [
+  {
+   "title": "A Drink for Gray",
+   "body": "In Powderfuse Port, Gray Dawnbright has been putting off a return to Farholde. You have Zizplink's Frothing Mug to carry over to him. Whatever is inside is meant to sober him up, though you are warned to wash your hands after touching it and keep it away from your eyes.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Harsh Cure",
+   "body": "Gray Dawnbright drinks the frothing mug down greedily and begins to cough and choke. The foul brew leaves him gasping, yet it works. Once he catches his breath, he agrees to hear you out.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Gray Dawnbright?",
+   "aliases": [
+    "gray dawnbright",
+    "who is gray"
+   ],
+   "answer": "Gray Dawnbright is in Powderfuse Port, drinking and refusing to go back to Farholde."
+  },
+  {
+   "q": "What is Zizplink's Frothing Mug?",
+   "aliases": [
+    "frothing mug",
+    "what is the drink"
+   ],
+   "answer": "It is a harsh drink meant to sober Gray Dawnbright up. You are warned to wash your hands after touching it and keep it out of your eyes."
+  },
+  {
+   "q": "Where is Gray Dawnbright?",
+   "aliases": [
+    "where is gray",
+    "powderfuse port"
+   ],
+   "answer": "Gray Dawnbright is in Powderfuse Port."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "drink up",
+  "farholde",
+  "frothing mug",
+  "gray dawnbright",
+  "powderfuse port",
+  "zizplink"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Drink Up!"
+ ]
+}

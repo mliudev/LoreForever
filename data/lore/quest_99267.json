@@ -1,0 +1,67 @@
+{
+ "key": "quest:99267",
+ "type": "quest",
+ "name": "An Unfortunate End",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99267
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A dead Night Watchman lies in Duskwood, mauled by a large beast. You find an unlit torch still gripped in his hand, something that may help you see through the dark.",
+ "sections": [
+  {
+   "title": "The Fallen Watchman",
+   "body": "Deep gashes and cuts cover the body of a Night Watchman in Duskwood. A large beast has torn him apart, leaving him dead where he fell. Still clutched in his stiff fingers is an unlit torch you missed before. Taking it from his hand gives you a way to reveal what hides in the darkness ahead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What happened to the Night Watchman?",
+   "aliases": [
+    "how did the watchman die",
+    "who killed the night watchman",
+    "night watchman death"
+   ],
+   "answer": "A large beast mauled him, leaving his body covered in deep gashes and cuts."
+  },
+  {
+   "q": "What is the Night Watchman holding?",
+   "aliases": [
+    "what does the corpse have",
+    "watchman torch",
+    "unlit torch"
+   ],
+   "answer": "He still grips an unlit torch in his stiff fingers."
+  },
+  {
+   "q": "Why take the unlit torch?",
+   "aliases": [
+    "what is the torch for",
+    "why do i need the torch",
+    "torch use duskwood"
+   ],
+   "answer": "It can help you reveal things hidden by darkness as you travel through Duskwood and beyond."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beast",
+  "corpse",
+  "darkness",
+  "duskwood",
+  "night watchman",
+  "unlit torch"
+ ],
+ "related": [
+  "zone:duskwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Unfortunate End"
+ ]
+}

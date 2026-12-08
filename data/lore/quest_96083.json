@@ -1,0 +1,73 @@
+{
+ "key": "quest:96083",
+ "type": "quest",
+ "name": "Clerical Quarantine",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96083
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Brother Lowley has no more work for you, but Sister Rowland needs help up the hill. At the chapel in Farholde Keep, she is tending to a few quarantined soldiers with an unknown illness. She is waiting for you at the smaller building outside the main church.",
+ "sections": [
+  {
+   "title": "The Chapel on the Hill",
+   "body": "Soldiers in Farholde Keep have fallen ill with a sickness no one can name. Sister Rowland keeps them in quarantine at the chapel, the smaller building up the hill outside the main church. Having done all you can for Brother Lowley, you are needed there next.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Sister Rowland?",
+   "aliases": [
+    "sister rowland",
+    "who is rowland"
+   ],
+   "answer": "Sister Rowland is looking after a few quarantined soldiers at the chapel in Farholde Keep."
+  },
+  {
+   "q": "Where is the chapel in Farholde Keep?",
+   "aliases": [
+    "where is the chapel",
+    "chapel location",
+    "find sister rowland"
+   ],
+   "answer": "The chapel is up the hill from Brother Lowley, in the smaller building outside the main church."
+  },
+  {
+   "q": "Why are the soldiers quarantined?",
+   "aliases": [
+    "quarantined soldiers",
+    "what is the illness",
+    "why are they sick"
+   ],
+   "answer": "The soldiers have contracted an unknown illness, and Sister Rowland is caring for them away from the rest of the keep."
+  },
+  {
+   "q": "Who sent me to the chapel?",
+   "aliases": [
+    "who is brother lowley",
+    "who sent me"
+   ],
+   "answer": "Brother Lowley sent you up the hill to help Sister Rowland after you finished your work with him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brother lowley",
+  "chapel",
+  "clerical quarantine",
+  "farholde keep",
+  "quarantined soldiers",
+  "sister rowland",
+  "unknown illness"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Clerical Quarantine"
+ ]
+}

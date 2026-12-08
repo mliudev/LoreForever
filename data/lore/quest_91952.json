@@ -3,19 +3,23 @@
  "type": "quest",
  "name": "The Source of the Corruption",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    91952
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "55",
+  "faction": null,
+  "start": "Greta Mosshoof in Felwood (51, 82)",
+  "end": "Ketharas"
  },
- "summary": "Felwood\u2019s waters carry corruption down from Mount Hyjal, sickening its plants. You are sent to find the hermit Ketharas, who may know what has happened on the mountain.",
+ "summary": "Felwood’s waters carry corruption down from Mount Hyjal, sickening its plants. You are sent to find the hermit Ketharas, who may know what has happened on the mountain.",
  "sections": [
   {
    "title": "Waters from Hyjal",
-   "body": "Felwood\u2019s plants are diseased, and its waters bring fel taint down from Mount Hyjal. The druid who sends you believes the land cannot heal until the trouble on the mountain is resolved. Ketharas, a hermit with deep knowledge of Hyjal, may know what has happened there. Find him on the mountain.",
+   "body": "Felwood’s plants are diseased, and its waters bring fel taint down from Mount Hyjal. The druid who sends you believes the land cannot heal until the trouble on the mountain is resolved. Ketharas, a hermit with deep knowledge of Hyjal, may know what has happened there. Find him on the mountain.",
    "spoiler": 0
   }
  ],

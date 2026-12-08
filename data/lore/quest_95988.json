@@ -1,0 +1,79 @@
+{
+ "key": "quest:95988",
+ "type": "quest",
+ "name": "Goes Down Smooth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95988
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Innkeeper Zizplink at Powderfuse Port wants to sober up a patron named Gray. Gray is in no shape to travel, and Zizplink refuses to pour him another drink. Instead, the innkeeper asks you to gather foul ingredients for a goblin remedy.",
+ "sections": [
+  {
+   "title": "A Goblin Remedy",
+   "body": "Gray has been drinking at the inn in Powderfuse Port, and Innkeeper Zizplink is ready to put him out. If you mean to take Gray with you, he needs something strong to set him straight first. Zizplink plans to mix a specialty drink that will cure his thirst for good. You are sent to fetch crawler spittle and fresh chum. Zizplink also needs goblin degreaser and expired poison for the brew.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Innkeeper Zizplink?",
+   "aliases": [
+    "zizplink",
+    "who is zizplink",
+    "powderfuse port innkeeper"
+   ],
+   "answer": "Innkeeper Zizplink runs the inn at Powderfuse Port. Zizplink is fed up with Gray's drinking and brews a harsh goblin remedy to sober him up."
+  },
+  {
+   "q": "Why does Zizplink want those ingredients?",
+   "aliases": [
+    "why crawler spittle",
+    "what is the drink for",
+    "why poison"
+   ],
+   "answer": "Zizplink plans to mix them into a specialty drink for Gray. The innkeeper hopes the concoction will cure Gray's urge for more booze."
+  },
+  {
+   "q": "Who is Gray?",
+   "aliases": [
+    "who is gray",
+    "gray at the inn",
+    "why is gray drunk"
+   ],
+   "answer": "Gray is a patron at the Powderfuse Port inn who has had too much to drink. He is in no condition to leave with you until he sobers up."
+  },
+  {
+   "q": "What ingredients does Zizplink need?",
+   "aliases": [
+    "what to gather",
+    "zizplink ingredients",
+    "quest items"
+   ],
+   "answer": "Zizplink asks for crawler spittle and fresh chum, along with goblin degreaser and expired poison."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crawler spittle",
+  "expired poison",
+  "fresh chum",
+  "goblin",
+  "goblin degreaser",
+  "goes down smooth",
+  "gray",
+  "innkeeper zizplink",
+  "powderfuse port"
+ ],
+ "related": [
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Goes Down Smooth"
+ ]
+}

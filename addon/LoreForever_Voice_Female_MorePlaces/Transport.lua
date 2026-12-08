@@ -142,7 +142,7 @@ P.transport["subzone:blackwood-lake"] = {
   fullHash = "14172a",
   text = "Blackwood Lake. In southern Eastern Plaguelands, a small Argent Dawn camp watches Blackwood Lake. Its waters teem with hostile, corrupted elementals and hold memories of tragedy and war. The plague that poisons much of the Eastweald has reached Blackwood Lake. Diseased water elementals churn beneath its murky surface and attack anyone who comes near the shore.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_blackwood-lake-4888929c76729615a75b/1-0000.mp3", duration = 27.5591837, start = 0},
+    {file = "Audio/Transport/full_subzone_blackwood-lake-feb5c56e6eecb5ce153b/1-0000.mp3", duration = 32.6530612, start = 0},
   },
 }
 P.transport["subzone:bloodfen-burrow"] = {
@@ -286,7 +286,7 @@ P.transport["subzone:bulwark"] = {
   fullHash = "21e490",
   text = "Bulwark. At Tirisfal's edge, Bulwark keeps watch over the Western Plaguelands. Forsaken and Argent Dawn forces hold the outpost together, and Horde expeditions set out from there into the tainted east. Forsaken guards hold Bulwark's palisade where Tirisfal Glades meets the Western Plaguelands. The outpost bars the road from blighted lands where the undead roam. Here, Forsaken forces work with the neutral Argent Dawn. Together, they call on seasoned Horde champions to strike at the Scourge and keep the Lich King's minions from reaching Tirisfal.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_bulwark-ceaf5bef0232ec32f040/1-0000.mp3", duration = 38.2693878, start = 0},
+    {file = "Audio/Transport/full_subzone_bulwark-a240c6fd67d9fbc7504c/1-0000.mp3", duration = 48.0653061, start = 0},
   },
 }
 P.transport["subzone:caer-darrow"] = {
@@ -294,7 +294,7 @@ P.transport["subzone:caer-darrow"] = {
   fullHash = "0419f1",
   text = "Caer Darrow. Phantoms haunt Caer Darrow above Darrowmere Lake in the Western Plaguelands. House Barov once ruled from its keep, now sold to Kel'Thuzad and remade as Scholomance. Caer Darrow guarded Lordaeron and held an ancient elven runestone long before the Scourge. During the Second War, the Horde sacked the fortress and broke the stone apart for Gul'dan's Altars of Storms. Lord Uther the Lightbringer sailed to aid the survivors, but Alterac privateers ambushed his fleet. Their treachery exposed Alterac's betrayal to the Alliance.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_caer-darrow-05cccb0cf5b5e132c171/1-0000.mp3", duration = 39.3665306, start = 0},
+    {file = "Audio/Transport/full_subzone_caer-darrow-a491d128582eadc75054/1-0000.mp3", duration = 44.9044898, start = 0},
   },
 }
 P.transport["subzone:camp-e-thok"] = {
@@ -382,7 +382,7 @@ P.transport["subzone:chillwind-camp"] = {
   fullHash = "e3ff9b",
   text = "Chillwind Camp. At the southern pass, Chillwind Camp holds the Alliance line against the Scourge. Alliance soldiers and the Argent Dawn strike nearby strongholds and plague cauldrons from this outpost, before the blighted ruins of Lordaeron. Chillwind Camp guards the pass from Chillwind Point into the Western Plaguelands. It is the Alliance's first line of defense and its main base for pressing into the region. High mountain ridges keep the worst corruption at a distance, though the north's dead chill hangs over the tents and palisades.\n\nCommander Ashlam Valorfist leads a small garrison of soldiers, scouts, and Argent Dawn specialists. They contain horrors along the King's Road and gather intelligence to reclaim Lordaeron's fallen fields. Without armies to assault Andorhal or Scholomance, Chillwind Camp depends on independent champions and mercenaries. Its forces strike the Cult of the Damned, disable plague cauldrons poisoning the soil, and keep supply routes open to eastern outposts such as Light's Hope Chapel. Scourge-held ruins lie just north, while the Forsaken fortify the western border. The defenders fight to keep the pass from being overwhelmed.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_chillwind-camp-53c0d2eb035da9a2cb82/1-0000.mp3", duration = 84.2710204, start = 0},
+    {file = "Audio/Transport/full_subzone_chillwind-camp-3769b7e033dea4dab542/1-0000.mp3", duration = 95.5559184, start = 0},
   },
 }
 P.transport["subzone:chillwind-point"] = {
@@ -390,7 +390,7 @@ P.transport["subzone:chillwind-point"] = {
   fullHash = "bfcd64",
   text = "Chillwind Point. At Chillwind Point, cold drafts sweep a rocky rise above the mountain pass. Ancient troll ruins stand where Hillsbrad Foothills, the Alterac Mountains, and the Western Plaguelands meet, and Bath'rah the Windwatcher lives among the stones. Chillwind Point looks down over a ravine at Hillsbrad's edge. The pass leads into the Western Plaguelands, with the Alterac Mountains rising nearby. Long before Lordaeron claimed these routes, ancient trolls raised stone structures on the heights. Their weather-beaten remains still face the elements. Cold winds now blow south through the ravine, carrying the north's chill into the foothills below. Bath'rah the Windwatcher lives among the old stones at Chillwind Point. The jungle troll hermit communes with the violent gales coursing through the gap. Though the heights are bleak and exposed, and Scourge-ravaged lands lie nearby, his camp is not entirely deserted. Travelers and shamans heading north often seek him out to learn the secrets of the mountain currents.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_chillwind-point-d3c8b64fef061859a4d6/1-0000.mp3", duration = 66.8473469, start = 0},
+    {file = "Audio/Transport/full_subzone_chillwind-point-6a96820e91ec6c011732/1-0000.mp3", duration = 83.5918367, start = 0},
   },
 }
 P.transport["subzone:circle-of-aquementas"] = {
@@ -438,7 +438,7 @@ P.transport["subzone:corin-s-crossing"] = {
   fullHash = "acbf76",
   text = "Corin's Crossing. The Scourge has overrun Corin's Crossing, where ruined streets mark an old meeting place in south-central Eastern Plaguelands. Once travelers passed through on their way between Stratholme, Tyr's Hand, Darrowshire, and Andorhal. Now horrors haunt the town hall and forge, and unseen watchers drift among the ruins. Before the Third War, Corin's Crossing joined the roads of eastern Lordaeron. Merchants, couriers, and pilgrims stopped at this waystation between Stratholme and the southern strongholds. The settlement stood between Lake Mereldar and the place now blighted as the Infectis Scar. When the plague swept through the province, the undead vanguard reached the town. Corin's Crossing soon fell beneath its assault. The Scourge holds Corin's Crossing now, and wandering undead crowd its muddy streets. Rotting hulks and ghouls linger in the hollowed blacksmith shop and town hall. Scouts face another danger among the ruins. Unseen Servants drift beyond ordinary sight, pierce mundane stealth, and ambush anyone trying to slip past the main horde undetected.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_corin-s-crossing-8c0d31dfe5768922b81c/1-0000.mp3", duration = 68.884898, start = 0},
+    {file = "Audio/Transport/full_subzone_corin-s-crossing-4ae208459b0a980adcfa/1-0000.mp3", duration = 89.3126531, start = 0},
   },
 }
 P.transport["subzone:corrahn-s-dagger"] = {
@@ -454,7 +454,7 @@ P.transport["subzone:crown-guard-tower"] = {
   fullHash = "52760c",
   text = "Crown Guard Tower. In the southern Eastern Plaguelands, blight surrounds Crown Guard Tower's ruins. The Scourge destroyed it during the invasion of Lordaeron in the Third War. Crown Guard Tower once watched over eastern Lordaeron as part of the Kingdom's defenses. When the Scourge overran the kingdom, they destroyed the tower and left it in ruins. Several fallen towers lie scattered across what are now the Eastern Plaguelands. Charred stones remain here in a land still held by the undead.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_crown-guard-tower-108d0caca3723cc67e44/1-0000.mp3", duration = 33.802449, start = 0},
+    {file = "Audio/Transport/full_subzone_crown-guard-tower-02ac2ca2a1f37f56dc95/1-0000.mp3", duration = 41.0122449, start = 0},
   },
 }
 P.transport["subzone:crusader-s-armory"] = {
@@ -526,7 +526,7 @@ P.transport["subzone:dalson-s-tears"] = {
   fullHash = "e16f9d",
   text = "Dalson's Tears. At Dalson's Tears, a Scourge cauldron poisons the fields of the Western Plaguelands. Once Dalson's Orchard, this farm became a Scourge staging ground during the Third War. Its former owners still haunt the fields and outbuildings. Dalson's Tears was once Dalson's Orchard, a productive farm in Lordaeron's breadbasket. Decay now chokes the fields, while a great iron cauldron at their center sends green plague vapors across the land. Cauldron Lord Malvinious oversees it. Blighted zombies, rotting cadavers, and skeletal horrors guard the device in the Lich King's service.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_dalson-s-tears-807dfce9c18b1ba4b0bf/1-0000.mp3", duration = 34.3771429, start = 0},
+    {file = "Audio/Transport/full_subzone_dalson-s-tears-3f551efac4cb2819988b/1-0000.mp3", duration = 51.722449, start = 0},
   },
 }
 P.transport["subzone:dandred-s-fold"] = {
@@ -582,7 +582,7 @@ P.transport["subzone:darrowmere-lake"] = {
   fullHash = "7da619",
   text = "Darrowmere Lake. At the heart of the Western Plaguelands, Darrowmere Lake surrounds Caer Darrow. The island fortress holds ruined halls above Scholomance, the Cult of the Damned's academy of necromancy. Darrowmere Lake is among the largest inland waters in the Eastern Kingdoms. The Thondroril and Darrowmere rivers feed its deep waters, beneath the blighted forests of Lordaeron. During the Second War, the Horde and Grand Admiral Daelin Proudmoore's fleet fought naval skirmishes here.\n\nThe Horde sacked Caer Darrow on the central island and carried away its ancient runestone. Once, the thriving House of Barov sent trade across the lake. Now a grim basin lies veiled in mist at the heart of the Plaguelands. Caer Darrow rises from the center of Darrowmere Lake. It was once the proud ancestral seat of the Barov family. Beneath its broken foundations lies Scholomance, the Scourge's chief academy of necromancy and dark arts. The waters around the island are stagnant, reflecting the Cult of the Damned's dark legacy. To reach the fortress at the lake's heart, you must cross those waters through the dangers of the blighted countryside.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_darrowmere-lake-3217d5116afe1f9b274c/1-0000.mp3", duration = 80.9795918, start = 0},
+    {file = "Audio/Transport/full_subzone_darrowmere-lake-c68e37140580b8a09ce1/1-0000.mp3", duration = 93.0742857, start = 0},
   },
 }
 P.transport["subzone:darrowshire"] = {
@@ -590,7 +590,7 @@ P.transport["subzone:darrowshire"] = {
   fullHash = "7bc6fa",
   text = "Darrowshire. Darrowshire lies in ruins in the southern hills of the Eastern Plaguelands. Once a peaceful hamlet of Lordaeron, it made a desperate stand against the Scourge during the Third War. Shattered timbers, restless spirits, and bitter memories remain. Darrowshire's villagers fought the Scourge during the Third War. Before plague consumed northern Lordaeron, the humble settlement stood beneath the southern cliffs. Marduk Blackpool, a death knight, and Horgus the Ravager, a ghoul lord, led the besieging force.\n\nThe villagers and local defenders held the line for a time, though the odds were impossible. Then their defense broke, and the Scourge slaughtered the town down to the last soul. Many fallen defenders were raised as ghouls to swell the Scourge's ranks. Darrowshire remains an empty memorial to those who died there. Darrowshire's ruins still bear the weight of the slaughter. The living abandoned the village long ago, but spectral remnants of its townspeople remain trapped there. Travelers report strange sights, including ghostly reenactments of the battle unfolding in silence. Sorrow still clings to the ground, a reminder of what the Scourge took from the kingdom.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_darrowshire-7589f9259443da35c167/1-0000.mp3", duration = 83.7485714, start = 0},
+    {file = "Audio/Transport/full_subzone_darrowshire-d4cf4d0e6dd6445186d0/1-0000.mp3", duration = 96.7314286, start = 0},
   },
 }
 P.transport["subzone:deadman-s-crossing"] = {
@@ -774,7 +774,7 @@ P.transport["subzone:eastwall-gate"] = {
   fullHash = "e1a7fd",
   text = "Eastwall Gate. At Stratholme’s eastern wall, Eastwall Gate offers a way into the ruined city. It lies in northern Eastern Plaguelands, apart from the chaos at the main gates. Eastwall Gate cuts through Stratholme’s eastern fortifications. The main entrance opens onto King’s Square, but this barred passage leads to Elders’ Square near the steps of Alonsus Chapel. From there, you can enter the city’s depths without passing the front barricades or the undead lines. Heavy ironwork seals Eastwall Gate. The Key to the City, found inside Stratholme, opens it, and an infiltrator skilled enough can pick its masterwork locks. A mechanical lever on the inner wall raises the portcullis so allies can follow.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_eastwall-gate-63680c9d472e50ee516b/1-0000.mp3", duration = 51.9836735, start = 0},
+    {file = "Audio/Transport/full_subzone_eastwall-gate-32f92ad14ff1b400849d/1-0000.mp3", duration = 59.8204082, start = 0},
   },
 }
 P.transport["subzone:eastwall-tower"] = {
@@ -854,7 +854,7 @@ P.transport["subzone:felstone-field"] = {
   fullHash = "cc630c",
   text = "Felstone Field. Scourge corruption has claimed Felstone Field in the northwestern Western Plaguelands. Once farmland for Lordaeron, it now lies in ruins beneath a plague cauldron that sends toxic fumes into the air. Felstone Field once fed Lordaeron from a peaceful family farm. When plague swept through the north, the Cult of the Damned and the Scourge quickly seized the homestead. Dead weeds and rot cover the fields now. At the farm’s heart, an enormous plague cauldron churns foul vapors into the sky. Cauldron Lord Bilemaw guards it with skeletal flayers, sorcerers, and ravenous ghouls.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_felstone-field-81c10f478fc38a235635/1-0000.mp3", duration = 40.3853061, start = 0},
+    {file = "Audio/Transport/full_subzone_felstone-field-b794cbf7e3c4416bdfd7/1-0000.mp3", duration = 49.6065306, start = 0},
   },
 }
 P.transport["subzone:feral-scar-vale"] = {
@@ -974,7 +974,7 @@ P.transport["subzone:fungal-vale"] = {
   fullHash = "b591a3",
   text = "Fungal Vale. In Fungal Vale, Scourge horrors roam beneath a murky haze, and Cult of the Damned acolytes serve among the fungi. The vale lies in south-central Eastern Plaguelands, north of Crown Guard Tower and Marris Stead. North of Marris Stead, Fungal Vale lies among Lordaeron’s most corrupted places. Sickly purple earth swells with alien fungi beneath a haze of necrotic spores. The Plague of Undeath has warped the soil, raising unholy growths that feed carrion beasts and shambling undead. Members of the Cult of the Damned tend the blighted blooms and perform foul rites amid the decay.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_fungal-vale-4d847732873bf29ccde7/1-0000.mp3", duration = 44.2253061, start = 0},
+    {file = "Audio/Transport/full_subzone_fungal-vale-97b60860ae7313419681/1-0000.mp3", duration = 53.8122449, start = 0},
   },
 }
 P.transport["subzone:gadgetzan"] = {
@@ -990,7 +990,7 @@ P.transport["subzone:gahrron-s-withering"] = {
   fullHash = "ab38c4",
   text = "Gahrron's Withering. At Gahrron's Withering, the Scourge foul an old Lordaeron farm beside the road to the Eastern Plaguelands. A massive cauldron sends plague vapors into the air. Before the Third War, this farm fed Lordaeron with grain. Then the Cult of the Damned and the Scourge swept across the land, and the fields fell silent. Now the farmstead is broken and derelict. Haunting visions, wailing wraiths, and restless spirits roam its ruined outbuildings under Scourge overseers sworn to the Lich King.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_gahrron-s-withering-e958d9fbca419ca59248/1-0000.mp3", duration = 28.3167347, start = 0},
+    {file = "Audio/Transport/full_subzone_gahrron-s-withering-3b938c5a919fa348e3c7/1-0000.mp3", duration = 42.8408163, start = 0},
   },
 }
 P.transport["subzone:gallery-of-treasures"] = {
@@ -1134,7 +1134,7 @@ P.transport["subzone:hall-of-arms-tyr-s-hand"] = {
   fullHash = "76b4fe",
   text = "Hall of Arms. Scarlet fighters hold the Hall of Arms in Tyr's Hand, deep in the southeastern Plaguelands. This wing of Tyr's Hand Abbey houses the crusade's martial vanguard, across the abbey from its library. The Scarlet fighters keep watch in the wing south of the abbey's main hall. Their armory and quarters fill this wing, while archives and holy texts are kept opposite. The defenders wear heavy armor and swear to destroy the undead and anyone they judge impure. As horrors surround them in the Plaguelands, they guard the abbey and keep their weapons and shields ready.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_hall-of-arms-tyr-s-hand-f51d81ce3785522fa8c2/1-0000.mp3", duration = 42.2661224, start = 0},
+    {file = "Audio/Transport/full_subzone_hall-of-arms-tyr-s-hand-3557493b9e386e83b527/1-0000.mp3", duration = 46.3673469, start = 0},
   },
 }
 P.transport["subzone:hall-of-champions"] = {
@@ -1174,7 +1174,7 @@ P.transport["subzone:hearthglen"] = {
   fullHash = "039a0c",
   text = "Hearthglen. In the northern hills of the Western Plaguelands, Hearthglen holds firm. Its walls survived Lordaeron's fall, and the Scarlet Crusade now uses the settlement and its farmlands as a northern stronghold and training ground. Hearthglen still looks like a living town of Lordaeron, while nearby Andorhal lies in skeletal ruin. Its lumber mill, scout towers, stables, and working mine are still here. Lord Tirion Fordring once governed from Mardenholde Keep. During the Second War, Hearthglen prospered and stood staunchly defended.\n\nWhen the Plague of Undeath swept Lordaeron during the Third War, Prince Arthas Menethil intercepted tainted grain here. He purged the infected townsfolk and joined Uther the Lightbringer to repel a massive Scourge siege. Hearthglen's formidable walls survived intact. After the kingdom's collapse, the Silver Hand fell into disarray. Tirion's son, Taelan Fordring, renounced the order and joined the Scarlet Crusade. Grief and zealotry soon consumed the fortress. Scarlet crusaders now patrol Hearthglen's approaches and man its ramparts. They execute any outsider, living or undead, who trespasses on their land.\n\nHighlord Taelan Fordring rules from Mardenholde Keep. From there, he serves the Crusade's uncompromising war against the Plaguelands.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_hearthglen-a236300570c4b8a3d37d/1-0000.mp3", duration = 96.4963265, start = 0},
+    {file = "Audio/Transport/full_subzone_hearthglen-175f8f0ca2c2763dfa71/1-0000.mp3", duration = 109.400816, start = 0},
   },
 }
 P.transport["subzone:hetaera-s-clutch"] = {
@@ -1246,7 +1246,7 @@ P.transport["subzone:infectis-scar"] = {
   fullHash = "52a758",
   text = "Infectis Scar. Near Corin's Crossing, the Infectis Scar remains open in the blighted earth of the Eastern Plaguelands. Necromantic power split the ground when a cursed runeblade broke against a dwarven shield, and blight still festers below. Near Corin's Crossing, a jagged chasm cuts through the Plaguelands. The Pestilent Scar began as natural terrain and was poisoned by plague, but this wound opened during the Third War. Death knight Marduk Blackpool clashed with a dwarf captain, and his cursed runesword shattered against the captain's shield.\n\nMarduk discarded the broken weapon but kept its hilt. The severed blade sank into the soil, and its foul enchantment tore open the earth. Blight still festers at the bottom of the scar.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_infectis-scar-264babca2833e60baeb2/1-0000.mp3", duration = 63.0073469, start = 0},
+    {file = "Audio/Transport/full_subzone_infectis-scar-d0a7abbe85232ceead80/1-0000.mp3", duration = 61.9102041, start = 0},
   },
 }
 P.transport["subzone:ironforge"] = {
@@ -1454,7 +1454,7 @@ P.transport["subzone:library-wing-tyr-s-hand"] = {
   fullHash = "0eb71d",
   text = "Library Wing. In the Library Wing of Tyr's Hand, Scarlet Crusaders guard their books and relics. The secluded hall lies within the order's fortified redoubt in the Eastern Plaguelands. Crusaders gather there to study scripture and keep watch over the sanctum. Off the abbey's central nave and opposite the martial quarters, the Library Wing holds the Scarlet Crusade's religious writings. Priests and crusaders study theology, militant doctrine, and works shaped by years of war against the Scourge.\n\nThese books do not preserve open scholarship. They feed the Crusade's suspicion and its belief that every outsider bears corruption. The Scarlet priesthood guards the library's scrolls and scriptures. To reach its back rooms, you must fight through elite Scarlet defenders. They protect the library as both a bastion of faith and a fortress.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_library-wing-tyr-s-hand-317cb0083e0200c922ee/1-0000.mp3", duration = 62.197551, start = 0},
+    {file = "Audio/Transport/full_subzone_library-wing-tyr-s-hand-17061221e9fb69b39fec/1-0000.mp3", duration = 71.3404082, start = 0},
   },
 }
 P.transport["subzone:light-s-hope-chapel"] = {
@@ -1462,7 +1462,7 @@ P.transport["subzone:light-s-hope-chapel"] = {
   fullHash = "e6421b",
   text = "Light's Hope Chapel. At Light's Hope Chapel, the Argent Dawn holds its chief redoubt against the Scourge. In the eastern Plaguelands, the Church of the Holy Light's secluded Eastweald chapel has become the order's headquarters. Light's Hope Chapel began as a secluded chapel of the Church of the Holy Light in the Eastweald. It survived Lordaeron's fall and now shelters those in a blighted land. Among the survivors, zealous extremists broke away to form the Scarlet Crusade. More temperate knights and priests joined to establish the Argent Dawn, which chose the hallowed chapel as its forward base.\n\nThe order opens its doors to every race and faction. Alliance and Horde fighters stand together there, seeking to purge the Scourge and reclaim the northern lands.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_light-s-hope-chapel-3bef653391f6abe29a4d/1-0000.mp3", duration = 55.6408163, start = 0},
+    {file = "Audio/Transport/full_subzone_light-s-hope-chapel-1e9f37e6dc2cb4ea93ff/1-0000.mp3", duration = 62.6155102, start = 0},
   },
 }
 P.transport["subzone:loading-room"] = {
@@ -1550,7 +1550,7 @@ P.transport["subzone:marris-stead"] = {
   fullHash = "072911",
   text = "Marris Stead. In the southwestern Eastern Plaguelands, Nathanos Blightcaller holds Marris Stead. Once a peaceful Lordaeron homestead, the ridge now shelters his lonely, heavily defended redoubt.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_marris-stead-af1f14aae371b06f14ef/1-0000.mp3", duration = 15.3861224, start = 0},
+    {file = "Audio/Transport/full_subzone_marris-stead-74626838bd5fae4bc52f/1-0000.mp3", duration = 17.6065306, start = 0},
   },
 }
 P.transport["subzone:marshal-s-refuge"] = {
@@ -1798,7 +1798,7 @@ P.transport["subzone:northridge-lumber-camp"] = {
   fullHash = "1364ad",
   text = "Northridge Lumber Camp. Scarlet Crusade guards hold Northridge Lumber Camp, an active, fortified mill in the hills near Hearthglen. Its timber feeds nearby strongholds, and the Alliance and Horde seek ways to cripple the Crusade’s supply. Scarlet Crusade workers fell and process timber at Northridge Lumber Camp, despite the plague in the surrounding forests. The mill lies down the road from Hearthglen, in the northern hills of the Western Plaguelands. Its wood builds fortifications, repairs watchtowers, and sustains the Crusade’s war effort in Lordaeron. Guards and laborers garrison the camp in force, defending it from the Scourge and trespassers. Hearthglen depends on Northridge Lumber Camp for timber to maintain its defenses. That need makes the mill a target for outside forces. Alliance commanders and Horde scouts know a direct assault on fortified Crusade positions would cost dearly. So their agents seek quieter ways to sabotage the operation, such as releasing wood-boring termites into the lumber stores and spoiling the Crusade’s supplies from within.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_northridge-lumber-camp-a070f0df099ce3dfae34/1-0000.mp3", duration = 73.9265306, start = 0},
+    {file = "Audio/Transport/full_subzone_northridge-lumber-camp-abcf42e984ebd032c72d/1-0000.mp3", duration = 86.8571429, start = 0},
   },
 }
 P.transport["subzone:noxious-glade"] = {
@@ -1870,7 +1870,7 @@ P.transport["subzone:pestilent-scar"] = {
   fullHash = "517da7",
   text = "Pestilent Scar. In the Eastern Plaguelands, ravenous oozes churn across the floor of Pestilent Scar. The hollow seems older than the Scourge blight that fills it. Pestilent Scar cuts through the eastern reaches of the Eastern Plaguelands, a gloomy rift in corrupted land. Nearby, sudden eruptions of the Plague of Undeath tore open Infectis Scar. Pestilent Scar seems to have formed naturally, perhaps as a deep river canyon or a lake that dried when the Scourge swept across Lordaeron. Barren at first, the trench gradually filled with noxious runoff and foul slime. Without pure water and under constant unholy decay, the hollow now breeds mutated, acidic slimes and carrion vermin. Crossing its crumbling rim is dangerous. Acrid fumes choke the air above the drop, and unstable soil can send the unwary into the churning muck.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_pestilent-scar-900472c84809ae65a558/1-0000.mp3", duration = 71.0530612, start = 0},
+    {file = "Audio/Transport/full_subzone_pestilent-scar-3b1e0a164ba96a8a6a3d/1-0000.mp3", duration = 71.6538776, start = 0},
   },
 }
 P.transport["subzone:plaguemist-ravine"] = {
@@ -1878,7 +1878,7 @@ P.transport["subzone:plaguemist-ravine"] = {
   fullHash = "00b5ce",
   text = "Plaguemist Ravine. In western Plaguelands, sickly fog drifts south through Plaguemist Ravine. The narrow passage links the Hinterlands to Darrowmere Lake and offers a quiet, desolate route across the range. Northwest of Quel'Danil Lodge, Plaguemist Ravine cuts between the Hinterlands and the Western Plaguelands. Lush, untamed highland forest lies to the south. Northward, the pass opens onto Caer Darrow and the blighted shores of Darrowmere Lake. The two realms could hardly be more different. Foul vapors creep south from the Plaguelands, meeting the crisp mountain air of the neighboring wilderness. Though the ravine cuts into Scourge-ravaged territory, it remains remarkably deserted. No wild beasts or wandering undead linger in the gorge. Its winding path makes a convenient, if ominous, back road for daring couriers and adventurers. They can use it to bypass the heavily fortified highways and border checkpoints leading into Lordaeron.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_plaguemist-ravine-d5fd0ef9f4f6ebccc07e/1-0000.mp3", duration = 64, start = 0},
+    {file = "Audio/Transport/full_subzone_plaguemist-ravine-e291d2dd9e1256321b4c/1-0000.mp3", duration = 81.7371429, start = 0},
   },
 }
 P.transport["subzone:plaguewood"] = {
@@ -1894,7 +1894,7 @@ P.transport["subzone:plaguewood-tower"] = {
   fullHash = "63eced",
   text = "Plaguewood Tower. Plaguewood Tower watches over the northern trails near Terrordale, its stones broken. Lordaeron kept a watchpost here until the Scourge invasion brought it to ruin. Plaguewood Tower rises in the northern Eastern Plaguelands, south of the blighted outer reaches of Stratholme. The Kingdom of Lordaeron kept this post to guard the region.\n\nWhen the Scourge swept across the land, the tower was battered into ruins among corrupted fungal canopies. Its broken walls still face the trails, the last remnant of Lordaeron's watch here.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_plaguewood-tower-5500db906006e9aeee91/1-0000.mp3", duration = 41.6391837, start = 0},
+    {file = "Audio/Transport/full_subzone_plaguewood-tower-b56f93fa2843cd051124/1-0000.mp3", duration = 46.3934694, start = 0},
   },
 }
 P.transport["subzone:pool-of-tears"] = {
@@ -1926,7 +1926,7 @@ P.transport["subzone:quel-lithien-lodge"] = {
   fullHash = "1fb708",
   text = "Quel'Lithien Lodge. Farstrider rangers keep watch at Quel'Lithien Lodge, amid the blighted woods of the Eastern Plaguelands. The high elven hunting lodge stands among the northern hills near the entrance to Quel'Thalas. The Scourge surround it, and Forsaken agents hunt its rangers as they guard old elven archives. Before the Third War, Farstriders kept camp at Quel'Lithien on the road to Quel'Thalas. The lodge held records of the ranger order. Then the Scourge swept through Lordaeron and into the elven kingdom, and the lodge's fortunes worsened. Now its rangers watch over the corrupted forest. They are one of only two major concentrations of high elves left in Lordaeron.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_quel-lithien-lodge-2c7511eee5db2054e9ef/1-0000.mp3", duration = 47.0726531, start = 0},
+    {file = "Audio/Transport/full_subzone_quel-lithien-lodge-d3b983136e2dc2d9b495/1-0000.mp3", duration = 52.9240816, start = 0},
   },
 }
 P.transport["subzone:rage-scar-hold"] = {
@@ -2014,7 +2014,7 @@ P.transport["subzone:ruins-of-andorhal"] = {
   fullHash = "364159",
   text = "Ruins of Andorhal. In the Western Plaguelands, Andorhal’s ruined streets belong to the Scourge. Once northern Lordaeron’s grain hub, the town now teems with undead abominations, ghouls, and wraiths under Araj the Summoner. Andorhal packed the Cult of the Damned’s tainted grain and sent it across the human kingdom. That grain began Lordaeron’s plague of undeath. Now the ruined city is a Scourge stronghold in the Western Plaguelands. Araj the Summoner holds its center, surrounded by ghouls, skeletal horrors, and towering flesh golems. Scarlet Crusade scouting parties sometimes probe the outskirts, but the Scourge rules the shattered streets.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_ruins-of-andorhal-152a8a94b7c6bc500ec8/1-0000.mp3", duration = 44.4604082, start = 0},
+    {file = "Audio/Transport/full_subzone_ruins-of-andorhal-c2702ece7f84261300aa/1-0000.mp3", duration = 55.9804082, start = 0},
   },
 }
 P.transport["subzone:ruins-of-constellas"] = {
@@ -2198,7 +2198,7 @@ P.transport["subzone:scarlet-basilica"] = {
   fullHash = "6b36f7",
   text = "Scarlet Basilica. At Tyr's Hand, Scarlet Basilica commands the Scarlet Crusade's eastern forces. Crusader Lord Valdelmar oversees the cathedral, a stronghold against the Scourge in the Eastern Plaguelands. In the east, the Scarlet Crusade prays and gives its orders from Scarlet Basilica. The Scarlet Monastery in Tirisfal Glades remains the order's spiritual heart, while the basilica anchors its surviving stronghold in Lordaeron. Elite crusaders guard its walls. Inside, Crusader Lord Valdelmar directs the local defense and drives away outsiders who approach.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_scarlet-basilica-fd4c1c3fdffb002126ff/1-0000.mp3", duration = 42.8930612, start = 0},
+    {file = "Audio/Transport/full_subzone_scarlet-basilica-260338cc0612f9d19aa7/1-0000.mp3", duration = 47.5428571, start = 0},
   },
 }
 P.transport["subzone:scarlet-monastery"] = {
@@ -2246,7 +2246,7 @@ P.transport["subzone:scholomance-classic"] = {
   fullHash = "27058b",
   text = "Scholomance. In the Western Plaguelands, Scholomance trains mortal spellcasters in the Scourge's arts. The academy lies beneath Caer Darrow, hidden in the crypts of the island fortress. Before the Third War laid Lordaeron waste, the rogue archmage Kel'Thuzad sought recruits for his Cult of the Damned. The wealthy Barov family ruled Caer Darrow and became willing benefactors. They traded their lands and crypts for promised immortality. The cult instead slaughtered them and raised them as monstrous undead.\n\nBeneath the ruined fortress, the cult remade the ancient Arathorian catacombs into a school for the dark arts. Mortal acolytes study plaguecraft, soul binding, and flesh shaping beyond watchful eyes. There, they hone the foul magic that shattered Lordaeron. Kel'Thuzad now directs Scourge operations from above, but Scholomance remains active. The eternal lich Ras Frostwhisper watches over the complex in the Scourge's name. The mortal necromancer Darkmaster Gandling leads the school and tutors ambitious sorcerers through horrific experiments.\n\nStudents who show weakness are cast into the catacombs. In the lower vaults, the voracious wight Ravenian lurks, ready to feed on them.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_scholomance-classic-4dfbd6f50beb5a9558bb/1-0000.mp3", duration = 90.2008163, start = 0},
+    {file = "Audio/Transport/full_subzone_scholomance-classic-caa7e230cbc14825f729/1-0000.mp3", duration = 103.157551, start = 0},
   },
 }
 P.transport["subzone:sea-of-cinders"] = {
@@ -2566,7 +2566,7 @@ P.transport["subzone:stratholme-classic"] = {
   fullHash = "aea5c4",
   text = "Stratholme. Scourge and Scarlet Crusade forces fight through Stratholme's burning ruins. Once northern Lordaeron's jewel and the birthplace of the Silver Hand, the city now lies divided between them. Stratholme once held great power in northern Lordaeron and gave birth to the Knights of the Silver Hand. During the Third War, Prince Arthas purged the city after infected grain carried plague through its gates. He slaughtered his own subjects. The city smoldered in ruins, then the Scourge claimed it.\n\nKel'Thuzad holds overarching authority, while Baron Rivendare commands the undead forces in the field. From Stratholme, they direct Scourge power across the Plaguelands. Two vicious factions wage an unending war through Stratholme. In the west, the fanatical Scarlet Crusade holds Crusaders' Square and the Scarlet Bastion under Grand Crusader Saidan Dathrohan. In the east, Scourge slaughterhouses and necropolises stand behind towering ziggurats. The death knight Baron Rivendare guards them.\n\nBurning tenements and restless spirits surround anyone who enters. Across the city, both sides trade blows.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stratholme-classic-fe0b9972921afbcd8f56/1-0000.mp3", duration = 82.6514286, start = 0},
+    {file = "Audio/Transport/full_subzone_stratholme-classic-810d4e35b8ab1c4bbb3b/1-0000.mp3", duration = 98.4293878, start = 0},
   },
 }
 P.transport["subzone:stratholme-main-gate"] = {
@@ -2574,7 +2574,7 @@ P.transport["subzone:stratholme-main-gate"] = {
   fullHash = "b86c18",
   text = "Stratholme Main Gate. Ruined avenues beyond Stratholme Main Gate lead toward King’s Square and the Scarlet Bastion. The gate stands in the northwestern Eastern Plaguelands, at the entrance to Lordaeron’s northern metropolis. Stratholme was once northern Lordaeron’s pride and the birthplace of the Order of the Silver Hand. Its great arched gates now mark the edge of a nightmare begun during the Third War. Here, Prince Arthas turned against his mentor, Uther the Lightbringer. He purged his own citizens before the Plague of Undeath could claim them. The city has burned ever since and is now the region’s chief Scourge stronghold. Beyond the main gate, the road passes through the ruins of King’s Square and Market Row toward the fortified Scarlet Bastion. Scarlet Crusade zealots entered here to reclaim the city and purge the dead, then made an encampment in the ruins. Overwhelming undead surround them. The crusaders fight an attrition war against the dark forces directing Stratholme’s defense, and they cannot win.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stratholme-main-gate-e0216ddc40a053141812/1-0000.mp3", duration = 71.7322449, start = 0},
+    {file = "Audio/Transport/full_subzone_stratholme-main-gate-eb0f28734801686f1c6b/1-0000.mp3", duration = 83.8269388, start = 0},
   },
 }
 P.transport["subzone:stratholme-service-entrance"] = {
@@ -2582,7 +2582,7 @@ P.transport["subzone:stratholme-service-entrance"] = {
   fullHash = "af0be8",
   text = "Stratholme Service Entrance. At Eastwall Gate in the northern Eastern Plaguelands, the Scourge holds Stratholme's eastern quarter. The Service Entrance cuts through the city's fortified wall. Stratholme's Main Gate opens into King's Square, with a road toward the Scarlet Bastion. At Eastwall Gate, the Service Entrance breaks through the eastern fortification. Beyond it lie Elders' Square and blighted paths to Baron Rivendare's slaughterhouses. The Service Entrance gives a shorter way into Stratholme's eastern districts. The Scourge holds the alleys and ziggurats, guarded by gargoyles, crypt fiends, and cultists. The Argent Dawn and bold adventurers gather here before striking at the Lich King's commanders.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stratholme-service-entrance-d62b02dc10bf5c589f9c/1-0000.mp3", duration = 44.2514286, start = 0},
+    {file = "Audio/Transport/full_subzone_stratholme-service-entrance-e7d92b076939382519e9/1-0000.mp3", duration = 58.9061224, start = 0},
   },
 }
 P.transport["subzone:stromgarde-keep"] = {
@@ -2710,7 +2710,7 @@ P.transport["subzone:terrordale"] = {
   fullHash = "bf4985",
   text = "Terrordale. Terrordale’s streets lie in ruin beneath restless dead, beside Plaguewood and Terrorweb Tunnel. In the northwestern Eastern Plaguelands, Scourge horrors and tormented spirits haunt what remains. Terrordale fell to the Scourge with the rest of Lordaeron. Near Terrorweb Tunnel’s mouth, restless shades and wandering undead fill the ruined village streets. Plaguewood’s trees press against its rotting timber. A few eccentric residents still dare to stay. Augustus the Touched is a peculiar merchant, while Egan hunts ghosts and seeks to free the tortured spirits caught between worlds. Terrordale’s spirits remain in agony, bound to the earth by their tragic ends. Their anguish disturbs the spirit realm so deeply that the physical world buckles beneath it. Seasoned paladins come under the guidance of the Silver Hand and Lord Grayson Shadowbreaker. Through rites of judgment and sacrifice, they seek to banish the torment. The work tests their holy discipline.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_terrordale-f4019d89c290de4b1b83/1-0000.mp3", duration = 65.9069388, start = 0},
+    {file = "Audio/Transport/full_subzone_terrordale-22ef9b6b05ea9d4d5224/1-0000.mp3", duration = 80.9012245, start = 0},
   },
 }
 P.transport["subzone:terrorweb-tunnel"] = {
@@ -2774,7 +2774,7 @@ P.transport["subzone:thondroril-river"] = {
   fullHash = "60c94c",
   text = "Thondroril River. At Thondroril River, plague taints the waters between the Western and Eastern Plaguelands. It rises near Terrorweb Tunnel in Northern Lordaeron and flows south into Darrowmere Lake. Once a route for trade and travel through the fallen kingdom, its banks now shelter monstrous Scourge beasts and a legendary hermit. Before Lordaeron fell, traffic followed Thondroril north toward the kingdom's holdings and south to Darrowmere Lake. Now the river marks a dangerous divide between the Western and Eastern Plaguelands.\n\nPlague taints the water. Giant maggots, plaguebats, diseased bears, and predatory snapjaws infest the banks. Where a scenic riverbed once offered passage, travelers now face a deadly crossing.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_thondroril-river-a733df0bcc9ba6292e25/1-0000.mp3", duration = 50.3379592, start = 0},
+    {file = "Audio/Transport/full_subzone_thondroril-river-ba4f0ee80809a972445a/1-0000.mp3", duration = 62.4065306, start = 0},
   },
 }
 P.transport["subzone:thoradin-s-wall"] = {
@@ -2902,7 +2902,7 @@ P.transport["subzone:tyr-s-hand"] = {
   fullHash = "08d745",
   text = "Tyr's Hand. In the southeastern hills of the Eastern Plaguelands, Scarlet Crusaders hold Tyr's Hand as their chief stronghold and supply hub. The city was once sacred to the Church of the Holy Light, and its walls remain heavily fortified. Tyr's Hand rises from the old Eastweald, once a green land in Lordaeron, as one of humanity's most ancient sacred sites. Shrines and holy buildings stand across its grounds, giving it the name “city of churches.” The land around it has rotted under blight, yet Tyr's Hand remains remarkably preserved behind thick walls and formidable stonework. The Scarlet Basilica towers above the city. Lord Valdelmar kept Tyr's Hand standing through military vigilance and faith as the Scourge swept through Lordaeron during the Third War. After the Knights of the Silver Hand split into rival factions, Tyr's Hand joined the Crimson dawn of the Scarlet Crusade. High General Brigitte Abbendis and Valdelmar lead the city from its impenetrable base.\n\nElite crusaders train in the abbey. Heavily guarded couriers keep contact with Scarlet forces holding Stratholme, while the city ruthlessly rebuffs outsiders at its gates.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_tyr-s-hand-308b02b32fc947a8a530/1-0000.mp3", duration = 82.8342857, start = 0},
+    {file = "Audio/Transport/full_subzone_tyr-s-hand-a74495f9c131f30bd4e7/1-0000.mp3", duration = 94.2759184, start = 0},
   },
 }
 P.transport["subzone:tyr-s-hand-abbey"] = {
@@ -2910,7 +2910,7 @@ P.transport["subzone:tyr-s-hand-abbey"] = {
   fullHash = "15fae9",
   text = "Tyr's Hand Abbey. In Tyr's Hand, the Scarlet Crusade keeps the abbey for worship and study. The fortified city stands in the southeastern Eastern Plaguelands, where the abbey supports the grand Scarlet Basilica. Soldiers of the Crusade seek out the quieter halls of Tyr's Hand Abbey to pray and to train. The Scarlet Basilica rises over the city's skyline, while the abbey follows a design familiar from Northshire Abbey in Elwynn Forest. Its Main Hall stands between the Hall of Arms and Library Wing. Though horrors plague the land, the Crusade keeps the abbey in careful repair and guards its cloisters fiercely from outsiders.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_tyr-s-hand-abbey-1cfbfc77a1013dece149/1-0000.mp3", duration = 46.8114286, start = 0},
+    {file = "Audio/Transport/full_subzone_tyr-s-hand-abbey-b7db4f1ee08ab6a1cd4e/1-0000.mp3", duration = 52.2971429, start = 0},
   },
 }
 P.transport["subzone:uldaman"] = {
@@ -2934,7 +2934,7 @@ P.transport["subzone:undercity"] = {
   fullHash = "801dfe",
   text = "Undercity. Beneath Capital City, the Forsaken hold their underground stronghold, ruled by Sylvanas Windrunner. Its halls began as Scourge work and now shelter the free-willed undead. Before the Third War, sewers, royal catacombs, and dungeons lay beneath Capital City. As Lordaeron fell, Prince Arthas Menethil ordered the Scourge to enlarge them into an underground seat of power. The Lich King summoned Arthas to Northrend before the work was finished. During the civil war in the Plaguelands, Sylvanas Windrunner rallied undead who had escaped the Lich King's grip. She overthrew the dreadlords and drove out rival forces, and the Forsaken claimed the underground complex. They finished the maze of catacombs the Scourge had begun and fortified it beneath the silent ruins of their former kingdom. Now the Dark Lady rules her people from its poisoned halls.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_undercity-8c13c150b10cd9f0021c/1-0000.mp3", duration = 64.8359184, start = 0},
+    {file = "Audio/Transport/full_subzone_undercity-e9750e2a7ed1a327106b/1-0000.mp3", duration = 72.6987755, start = 0},
   },
 }
 P.transport["subzone:undercroft"] = {
@@ -2942,7 +2942,7 @@ P.transport["subzone:undercroft"] = {
   fullHash = "044dea",
   text = "Undercroft. In the southwestern hills of the Eastern Plaguelands, undead trolls have taken an old Lordaeron tomb. Zaeldarr the Outcast commands them, and a false grave in the catacombs bears Tirion Fordring’s name. You find the Undercroft carved into the bluffs southwest of Corin's Crossing. Lordaeron built it for its honored dead, but the kingdom's fall left the tomb open to undead trolls. Zaeldarr the Outcast leads them from its underground halls. They stalk the Plaguelands and raid the grave pits at Light's Hope Chapel, taking newly buried corpses for their grim practices.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_undercroft-3d5571addeef24dba903/1-0000.mp3", duration = 38.4, start = 0},
+    {file = "Audio/Transport/full_subzone_undercroft-181eda120de370a84a98/1-0000.mp3", duration = 49.9461224, start = 0},
   },
 }
 P.transport["subzone:uplands"] = {
@@ -2966,7 +2966,7 @@ P.transport["subzone:uther-s-tomb"] = {
   fullHash = "4fb803",
   text = "Uther's Tomb. On Sorrow Hill in the Western Plaguelands, Uther's Tomb remains untouched by the blight. His followers raised it after Arthas slew him near Andorhal. South of Andorhal's ruins, Uther's Tomb marks the resting place of Uther, who founded the Knights of the Silver Hand. After Lordaeron fell, he made his last stand in Andorhal. There he defended King Terenas Menethil II's urn of ashes from Prince Arthas Menethil and the Scourge.\n\nArthas killed his former mentor and took the urn to carry Kel'Thuzad's remains. Surviving soldiers recovered Uther's body and laid him in a stone sanctuary. Though the surrounding land is corrupted, the tomb remains untouched by decay under High Priest Thel'danis's watch. The Path of Uther leads to a grand stone effigy of the paladin. A tome of the Holy Light rests in one hand, and his warhammer in the other. Pilgrims brave these roads to pay homage, pray, or reflect on the devotion that shaped the first paladins.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_uther-s-tomb-cb7512d74da3b3f9e04f/1-0000.mp3", duration = 72.0457143, start = 0},
+    {file = "Audio/Transport/full_subzone_uther-s-tomb-cef164da8fdfb1537b93/1-0000.mp3", duration = 83.4873469, start = 0},
   },
 }
 P.transport["subzone:valley-of-bones"] = {
@@ -3086,7 +3086,7 @@ P.transport["subzone:weeping-cave"] = {
   fullHash = "67f588",
   text = "Weeping Cave. Toxic blight seeps through Weeping Cave in the northeastern hills of the Western Plaguelands, just west of the Thondroril River. Grotesque fungal beasts and oozes shelter in its tunnels. Above the Thondroril River, moisture trickles through Weeping Cave’s rocky ceiling. The Scourge’s plague has poisoned the soil overhead, and foul runoff drains into the dark tunnels. Rotting horrors and decaying behemoths roam there with caustic oozes. A corrupted elemental called The Husk dwells in the cave as well.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_weeping-cave-cc66272873a4a741cc5e/1-0000.mp3", duration = 31.2163265, start = 0},
+    {file = "Audio/Transport/full_subzone_weeping-cave-dc0457917c455d0672a4/1-0000.mp3", duration = 42.997551, start = 0},
   },
 }
 P.transport["subzone:whispering-gardens"] = {
@@ -3174,7 +3174,7 @@ P.transport["subzone:writhing-haunt"] = {
   fullHash = "eb1803",
   text = "Writhing Haunt. East of the Ruins of Andorhal, plague vapors drift from the Writhing Haunt across the Western Plaguelands. The Scourge seized this farmstead, once fertile land that fed Lordaeron, and turned it into a source of disease. During the Third War, the Writhing Haunt fell swiftly, like many human homesteads around Andorhal. Its fields now yield rot instead of crops. The Scourge planted an enormous plague cauldron in the tilled earth, where it continually vents diseased vapors. Rotting ghouls, freezing ghouls, and fetid zombies wander the overgrown furrows. Cauldron Lord Razarch commands them and guards the machinery. The cauldron's choking miasma has not driven everyone away. Mulgris Deepriver, a tauren druid, lingers inside one of the dilapidated farmhouses. He came to heal nature's wounds, but the plague has stricken him too. Unable to cure the suffering beasts, he asks capable travelers to grant the diseased wolves and other wildlife a swift, merciful release.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_writhing-haunt-7238a91e567a7ec559c7/1-0000.mp3", duration = 73.2995918, start = 0},
+    {file = "Audio/Transport/full_subzone_writhing-haunt-931e32e5ca9dc5999a5f/1-0000.mp3", duration = 82.9126531, start = 0},
   },
 }
 P.transport["subzone:wyrmbog"] = {
@@ -3222,7 +3222,7 @@ P.transport["subzone:zul-mashar"] = {
   fullHash = "a688a6",
   text = "Zul'Mashar. In northeastern Eastern Plaguelands, the Mossflayers cling to Zul'Mashar and its ruins. Their ancient capital was broken by wars with human kingdoms, then ravaged by the Plague of Undeath. Before the Scourge crossed northern Lordaeron, Zul'Mashar was the seat of power for the Mossflayer forest trolls. Years of border skirmishes with Lordaeron's humans broke their lands into fragments. Then the Plague of Undeath swept through the region, striking trolls and humans alike.\n\nMazra'Alor's great stepped ziggurat still rises above the ruins, though little else remains of the capital's former glory. Warlord Thresh'jin and Zul'Brin Warpbranch command the surviving trolls, who cling to their ancient home. Many do not see the Scourge beginning to turn their own kin into rotting monstrosities.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_zul-mashar-d335b1c7c6b9a09aa471/1-0000.mp3", duration = 64.3134694, start = 0},
+    {file = "Audio/Transport/full_subzone_zul-mashar-33c89701469e0b71243a/1-0000.mp3", duration = 66.6644898, start = 0},
   },
 }
 P.transport["zone:alteracvalley"] = {

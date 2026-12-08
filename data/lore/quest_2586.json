@@ -1,0 +1,63 @@
+{
+ "key": "quest:2586",
+ "type": "quest",
+ "name": "Salt of the Scorpok",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2586
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Drazial seeks three Scorpok Pincers, two Vulture Gizzards, and one Blasted Boar Lung. You have agreed to gather these beast parts and bring them to him.",
+ "sections": [
+  {
+   "title": "What Drazial Needs",
+   "body": "Scorpoks, vultures, and blasted boars carry what Bloodmage Drazial has asked you to collect. He wants three pincers from the scorpoks, two gizzards from the vultures, and a single lung from a blasted boar. Once you have gathered them all, you are to bring them back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the scorpok pincers?",
+   "aliases": [
+    "who asks for this",
+    "who wants the beast parts"
+   ],
+   "answer": "Bloodmage Drazial is the one asking you to gather the pincers, gizzards, and boar lung."
+  },
+  {
+   "q": "What does Bloodmage Drazial want?",
+   "aliases": [
+    "what do i need to bring",
+    "salt of the scorpok items"
+   ],
+   "answer": "He asks you to bring him three Scorpok Pincers, two Vulture Gizzards, and one Blasted Boar Lung."
+  },
+  {
+   "q": "Who do I bring the parts to?",
+   "aliases": [
+    "where do i take the pincers",
+    "who receives the gizzards"
+   ],
+   "answer": "You bring all of the gathered parts to Bloodmage Drazial."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted boar lung",
+  "bloodmage drazial",
+  "salt of the scorpok",
+  "scorpok pincers",
+  "vulture gizzards"
+ ],
+ "related": [
+  "npc:bloodmage-drazial"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Salt of the Scorpok"
+ ]
+}

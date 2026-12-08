@@ -1,0 +1,64 @@
+{
+ "key": "npc:johun-punchy-dillas",
+ "type": "npc",
+ "name": "Johun \"Punchy\" Dillas",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "From a foxhole on Mount Hyjal, Johun \"Punchy\" Dillas scouts enemy movements for Stormwind. Between fending off foxes and skunks near his crates, he tracks Blackthorne Pact and demon positions.",
+ "sections": [
+  {
+   "title": "Life in a Mountain Foxhole",
+   "body": "Every time Johun looks up from his dug-in camp, another traveler stops by or local wildlife raids his supplies. Rustleaf foxes burrowed under nearby boulders to pilfer his gear while skunks nested behind his equipment crates.\n\nTo shore up defenses, he also sends scouts into the Cradle of Tranquility for metal brackets and nails from burned buildings.",
+   "spoiler": 0
+  },
+  {
+   "title": "Eyes for Master Mathias Shaw",
+   "body": "Beneath his wry humor, Johun runs dangerous reconnaissance across Mount Hyjal. He orders scouting passes over demon-held Dae'gun and watches Blackthorne Pact reinforcement points guarding the summit road.\n\nWhen intelligence is gathered, he sends messengers straight to Master Mathias Shaw in Stormwind and equips Alliance specialists to strike from the shadows.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who does Johun \"Punchy\" Dillas work for?",
+   "aliases": [
+    "johun dillas stormwind",
+    "punchy dillas"
+   ],
+   "answer": "Johun \"Punchy\" Dillas is an Alliance scout on Mount Hyjal who reports intelligence to Master Mathias Shaw in Stormwind."
+  },
+  {
+   "q": "What threats does Johun \"Punchy\" Dillas scout?",
+   "aliases": [
+    "johun dillas quests",
+    "johun scouting"
+   ],
+   "answer": "He tracks demon control of Dae'gun and Blackthorne Pact reinforcement points near Hyjal Summit while keeping his own supply crates safe."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As an Alliance scout, you answer Johun's call from his foxhole and carry vital Blackthorne intelligence back to Mathias Shaw."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "johun",
+  "mathias shaw",
+  "mount hyjal",
+  "punchy dillas"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:cradle-of-tranquility",
+  "subzone:dae-gun"
+ ],
+ "attribution": [
+  "In-game lore: Johun \"Punchy\" Dillas"
+ ],
+ "style": 2
+}

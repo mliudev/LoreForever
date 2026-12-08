@@ -1,0 +1,93 @@
+{
+ "key": "dungeon:hyjal-summit",
+ "type": "dungeon",
+ "name": "Hyjal Summit",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": [
+   "Hyjal Summit (instance)"
+  ],
+  "levels": "60",
+  "aliases": [],
+  "bosses": [
+   "Anara Chillwind",
+   "Ancient of Decay",
+   "Bandalar",
+   "Council of Thorns",
+   "Elder Minderel",
+   "Gharalis the Abyssal",
+   "Kathris the Haunted",
+   "Nythus the Dreambound",
+   "Old Gloomlurker",
+   "Sylvestris Dusksong",
+   "The Wild King",
+   "Time-Lost Battalion",
+   "Tracker Stillwind"
+  ]
+ },
+ "summary": "High atop Mount Hyjal, Hyjal Summit has fallen to the Wild King and his Blackthorne Pact. Twenty champions must breach thirteen perilous encounters to break the apostate druids' grip on the sacred heights.",
+ "sections": [
+  {
+   "title": "The Wild King's Grip",
+   "body": "Bitter over losing their immortality at the end of the Third War, apostate druids rallied behind a figure calling himself the Wild King. His Blackthorne Pact seized Hyjal Summit and forged soul-prisons with the Ashen Reign to siphon power from Azeroth's Wild Gods.\n\nLoyal Guardians of Hyjal hold the perimeter below, knowing that if the Wild King is not stopped, Mount Hyjal's natural balance may shatter.",
+   "spoiler": 0
+  },
+  {
+   "title": "Thirteen Encounters at the Peak",
+   "body": "Great war bands of twenty heroes march upward through thirteen deadly battles. Defenders face Anara Chillwind, Ancient of Decay and Bandalar early on. Council of Thorns and Elder Minderel bar the middle paths beside Gharalis the Abyssal and Kathris the Haunted.\n\nHigher along the summit stand Nythus the Dreambound, Old Gloomlurker and Sylvestris Dusksong. The Time-Lost Battalion and Tracker Stillwind guard the approach to The Wild King himself. Victory over all thirteen wins the title Conqueror of the Wilds.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who commands the forces holding Hyjal Summit?",
+   "aliases": [
+    "wild king hyjal",
+    "blackthorne pact summit"
+   ],
+   "answer": "The Wild King leads the apostate druids of the Blackthorne Pact atop Hyjal Summit, seeking to steal power from the Wild Gods."
+  },
+  {
+   "q": "What are the thirteen encounters of Hyjal Summit?",
+   "aliases": [
+    "hyjal summit bosses",
+    "conqueror of the wilds"
+   ],
+   "answer": "Thirteen encounters guard Hyjal Summit: Anara Chillwind, Ancient of Decay and Bandalar. Next stand Council of Thorns, Elder Minderel and Gharalis the Abyssal. Kathris the Haunted, Nythus the Dreambound and Old Gloomlurker follow. Sylvestris Dusksong, The Wild King, Time-Lost Battalion and Tracker Stillwind complete Conqueror of the Wilds."
+  },
+  {
+   "q": "How many champions are needed for Hyjal Summit?",
+   "aliases": [
+    "hyjal summit size",
+    "how many players hyjal summit"
+   ],
+   "answer": "Hyjal Summit demands a war band of twenty seasoned champions."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:NightElf",
+   "text": "As a night elf, you climb to Hyjal Summit to stop kin who would destroy the Wild Gods rather than accept mortality."
+  }
+ ],
+ "keywords": [
+  "blackthorne pact",
+  "conqueror of the wilds",
+  "hyjal summit",
+  "mount hyjal",
+  "the wild king"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:summit-of-eternity",
+  "dungeon:the-barrow-deeps",
+  "npc:tiala-whitemane",
+  "quest:92169",
+  "quest:92833"
+ ],
+ "attribution": [
+  "In-game lore: Hyjal Summit"
+ ],
+ "style": 2
+}

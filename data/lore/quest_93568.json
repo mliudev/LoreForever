@@ -1,0 +1,76 @@
+{
+ "key": "quest:93568",
+ "type": "quest",
+ "name": "Partially Digested Collar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93568
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have pulled a Partially Digested Collar from the belly of a slain beast. Fine leather and careful stitching remain beneath the grime, along with a corroded buckle and a tag in stylized Thalassian script. The letters are too ornate to read, yet someone near Shen'dralas in Desolace may know who owned it and grant them closure.",
+ "sections": [
+  {
+   "title": "A Tag in Desolace",
+   "body": "A grimy leather collar lies in your hands, stitched with skill and fitted with a corroded buckle. Its dangling tag bears Thalassian lettering, though the script is too stylized for anyone to make out. You could leave the Partially Digested Collar behind and walk away. Instead, you can carry it to Shen'dralas in Desolace and seek someone who recognizes it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where did this collar come from?",
+   "aliases": [
+    "where found",
+    "how did i get this collar"
+   ],
+   "answer": "You pulled the collar from the belly of a slain creature."
+  },
+  {
+   "q": "What is written on the tag?",
+   "aliases": [
+    "collar tag",
+    "thalassian text",
+    "what does the tag say"
+   ],
+   "answer": "The tag carries Thalassian lettering, but the script is stylized beyond reading."
+  },
+  {
+   "q": "Where should I take the collar?",
+   "aliases": [
+    "who wants the collar",
+    "where to go",
+    "shendralas collar"
+   ],
+   "answer": "Someone in or near Shen'dralas in Desolace may know about the collar and its owner."
+  },
+  {
+   "q": "Why bother returning the collar?",
+   "aliases": [
+    "why return it",
+    "collar quest point"
+   ],
+   "answer": "Returning the collar is a chance to bring closure to whoever owned it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "collar",
+  "desolace",
+  "leather",
+  "partially digested collar",
+  "shendralas",
+  "tag",
+  "thalassian"
+ ],
+ "related": [
+  "zone:desolace",
+  "zone:shendralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Partially Digested Collar"
+ ]
+}

@@ -1,0 +1,61 @@
+{
+ "key": "npc:brerufa",
+ "type": "npc",
+ "name": "Brerufa",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "Standing guard outside Barkskin Burrow, Brerufa tests strangers who approach her furbolg tribe. She holds the line against Deadwood raiders and slowly grants trust to outsiders who prove true.",
+ "sections": [
+  {
+   "title": "A Guard Against Betrayal",
+   "body": "Brerufa knows that outsiders lump all furbolgs together as foul beasts, so her kin strike first out of fear of tricks. Yet the Barkskin stand free of the Deadwood rot, fighting to survive on fragile roots.\n\nRather than offer empty words, Brerufa watches deeds. When a traveler escorts the matriarch Goma and her cub back to safety, she shares their scent of trust.",
+   "spoiler": 0
+  },
+  {
+   "title": "Weighing Worth in Battle",
+   "body": "To prove friendship to skeptical elders, Brerufa bids allies hunt Deadwood Den Guardians and bring back the carved beads Deadwood wear for rank. Each victory eases the odds against her tribe.\n\nOnce an outsider shows steady resolve, Brerufa sends them inside Barkskin Burrow to speak with Osi Mistpaw.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Brerufa found?",
+   "aliases": [
+    "where is brerufa",
+    "brerufa location"
+   ],
+   "answer": "Brerufa stands outside Barkskin Burrow in Mount Hyjal, guarding the approach to her tribe."
+  },
+  {
+   "q": "How do outsiders win Brerufa's respect?",
+   "aliases": [
+    "brerufa trust",
+    "brerufa deadwood"
+   ],
+   "answer": "Outsiders earn Brerufa's trust by rescuing Barkskin captives, defeating Deadwood Den Guardians, and bringing Deadwood rank beads."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "brerufa",
+  "deadwood",
+  "furbolg",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:barkskin-burrow",
+  "subzone:deadwood-den",
+  "npc:elder-mistpaw",
+  "quest:91696"
+ ],
+ "attribution": [
+  "In-game lore: Brerufa"
+ ],
+ "style": 2
+}

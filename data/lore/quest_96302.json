@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Arch Absolution",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    96302
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "60",
+  "faction": null,
+  "start": "Marn Euhorn",
+  "end": "Marn Euhorn"
  },
  "summary": "Marn has prepared a pungent resin incense to ward the air around Archimonde's remains. Even in defeat, The Defiler's fallen form still stirs fear in those who linger nearby. You are asked to stand before the remains, let the smoke rise, and speak an incantation to steady the spirit. The ward calms the mind against dread, so those who walk there remember the victory rather than the horror.",
  "sections": [

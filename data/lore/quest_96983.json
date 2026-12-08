@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Yashiro's Windwalk",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    96983
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "60",
+  "faction": null,
+  "start": "Yashiro",
+  "end": "Yashiro"
  },
  "summary": "Yashiro asks you to fight beside him through Dae'gun. Fire is meant to draw demons and their warlords from hiding, giving vengeance a chance to strike.",
  "sections": [
@@ -55,7 +59,7 @@
     "mountain's will",
     "mountain spirits"
    ],
-   "answer": "Yashiro says the mountain's will speaks through those fighting with him, and its spirits will judge you worthy."
+   "answer": "Yashiro says the mountain's will speaks through those fighting beside him."
   }
  ],
  "angles": [],

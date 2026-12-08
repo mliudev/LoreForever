@@ -1,0 +1,86 @@
+{
+ "key": "quest:86616",
+ "type": "quest",
+ "name": "Repurposed Totems",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86616
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Maret Firetend needs Vilebranch totems from Jintha'alor to clear the way for communing with the elements. The Vilebranch trolls there practice shamanic arts of their own, and their attacks and disruptions hinder Maret's work. Bringing back twelve of their totems will let Maret nullify their power and undercut the trolls' hold on the elements.",
+ "sections": [
+  {
+   "title": "Rival Shaman at Jintha'alor",
+   "body": "At Jintha'alor, the Vilebranch trolls use shamanic arts against those who oppose them. The elements do not judge who calls upon them, so rival shaman can pull them in different directions. Maret Firetend asks you to gather twelve Vilebranch totems, whether carried by the trolls or set as wards around their altar. Nullifying those totems will quiet the disruption and leave the elementals free to answer.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Maret Firetend?",
+   "aliases": [
+    "who is maret",
+    "maret firetend",
+    "who gives this quest"
+   ],
+   "answer": "Maret Firetend is a shaman working to commune with the elements. The Vilebranch trolls at Jintha'alor keep interrupting that work with their own shamanic arts."
+  },
+  {
+   "q": "Why does Maret Firetend want Vilebranch totems?",
+   "aliases": [
+    "why collect totems",
+    "what are the totems for",
+    "why does maret need totems"
+   ],
+   "answer": "Maret Firetend plans to nullify the power inside the Vilebranch totems and release it back into the wild. Doing so frees the elementals to assist and weakens the trolls' grip on the elements."
+  },
+  {
+   "q": "Where can the Vilebranch totems be found?",
+   "aliases": [
+    "where are the totems",
+    "vilebranch totems location",
+    "where to find totems"
+   ],
+   "answer": "The Vilebranch trolls at Jintha'alor carry some of the totems themselves. Others are placed as wards around their altar."
+  },
+  {
+   "q": "Why do the elements answer the Vilebranch trolls?",
+   "aliases": [
+    "why do elements help trolls",
+    "vilebranch shaman",
+    "elements and trolls"
+   ],
+   "answer": "The elements do not care why a shaman calls on them, and they simply do as asked. Because the Vilebranch trolls also practice shamanic arts, their calls disrupt the flow of the elements for others."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Shaman",
+   "text": "As a shaman, you know that the elements answer whoever calls them, regardless of intent. Clearing away the Vilebranch totems at Jintha'alor helps restore the flow of the elements for your own communion."
+  }
+ ],
+ "keywords": [
+  "elementals",
+  "elements",
+  "jintha'alor",
+  "maret firetend",
+  "repurposed totems",
+  "shaman",
+  "trolls",
+  "vilebranch",
+  "vilebranch totems"
+ ],
+ "related": [
+  "topic:shaman",
+  "topic:troll",
+  "quest:9015"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Repurposed Totems"
+ ]
+}

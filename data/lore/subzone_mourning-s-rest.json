@@ -1,0 +1,52 @@
+{
+ "key": "subzone:mourning-s-rest",
+ "type": "subzone",
+ "name": "Mourning's Rest",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "At Mourning's Rest, a broken cannon and ruined tower recall a desperate Third War stand. Restless echoes linger along the southeastern cliff where a frost wyrm shattered the defenders' line.",
+ "sections": [
+  {
+   "title": "The Shattered Watchtower",
+   "body": "During the retreat up Mount Hyjal, riflemen and siege crews tried to hold back the Scourge beneath a cliffside watchtower. A massive frost wyrm descended from dark clouds to block their escape path up the mountain. Gunners fired every last powder charge into the beast, bringing the tower crashing down onto its bones.\n\nSoldiers such as Tobin perished in the collapse. Years later, a spectral veteran still walks Mourning's Rest beside the broken cannon and wyrm bones, seeking peace for his fallen friend.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What happened at Mourning's Rest in the Third War?",
+   "aliases": [
+    "mournings rest frost wyrm",
+    "mournings rest cannon"
+   ],
+   "answer": "During the Battle of Mount Hyjal, defenders fired their siege charges into a frost wyrm that attacked their cliffside watchtower, collapsing the tower atop the wyrm's bones."
+  },
+  {
+   "q": "Who lingers at Mourning's Rest?",
+   "aliases": [
+    "veteran of the third war",
+    "tobin mournings rest"
+   ],
+   "answer": "A spectral Veteran of the Third War lingers by the broken cannon at Mourning's Rest, mourning his fallen comrade Tobin."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "frost wyrm",
+  "mount hyjal",
+  "mourning's rest",
+  "third war",
+  "veteran"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:elderwild"
+ ],
+ "attribution": [
+  "In-game lore: Mourning's Rest"
+ ],
+ "style": 2
+}

@@ -1,0 +1,80 @@
+{
+ "key": "quest:84160",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84160
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Orgrimmar, Mokvar offers a rare piece of armor in trade for an ordinary set of bracers. To seal the bargain, he asks you to gather fifteen Silithus Venom Samples from the spiders and scorpions of Silithus, along with twenty gold and a set of Bindings of the Elements.",
+ "sections": [
+  {
+   "title": "A Trade in Orgrimmar",
+   "body": "Mokvar waits in Orgrimmar with a piece of armor he claims few travelers have ever seen. He is willing to part with it for a set of Bindings of the Elements, provided you also bring him twenty gold and fifteen Silithus Venom Samples. Those samples come from the spiders and scorpions that inhabit Silithus. Once you have the venom, the coin, and the bracers in hand, Mokvar will make the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is offering this trade?",
+   "aliases": [
+    "who is mokvar",
+    "where is mokvar",
+    "who wants silithus venom"
+   ],
+   "answer": "Mokvar is in Orgrimmar, offering a rare piece of armor in exchange for Bindings of the Elements, twenty gold, and venom from Silithus."
+  },
+  {
+   "q": "What does Mokvar want for the armor?",
+   "aliases": [
+    "what do i need to bring",
+    "mokvar requirements",
+    "an earnest proposition items"
+   ],
+   "answer": "You need to bring Mokvar fifteen Silithus Venom Samples, twenty gold, and a set of Bindings of the Elements."
+  },
+  {
+   "q": "Where do the Silithus Venom Samples come from?",
+   "aliases": [
+    "where to get silithus venom",
+    "venom samples",
+    "silithus spiders scorpions"
+   ],
+   "answer": "The venom samples are drawn from the spiders and scorpions that inhabit Silithus."
+  },
+  {
+   "q": "What kind of armor does Mokvar want in return?",
+   "aliases": [
+    "what bracers does mokvar want",
+    "bindings of the elements"
+   ],
+   "answer": "Mokvar asks for a set of Bindings of the Elements, which he describes as an ordinary set of bracers."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "bindings of the elements",
+  "bracers",
+  "mokvar",
+  "orgrimmar",
+  "scorpions",
+  "silithus",
+  "silithus venom samples",
+  "spiders"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

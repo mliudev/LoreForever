@@ -1,0 +1,68 @@
+{
+ "key": "quest:2966",
+ "type": "quest",
+ "name": "Seeing What Happens",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2966
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have miniature platinum discs to carry to the gates of Uldum in Tanaris. Once there, you are to search for clues that link the discs to the gates. What that connection might be remains to be seen.",
+ "sections": [
+  {
+   "title": "At the Gates",
+   "body": "The gates of Uldum stand in Tanaris, waiting for someone to test what the miniature platinum discs mean. You are to bring the discs to those gates and look closely for any sign of how the two belong together.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the miniature platinum discs?",
+   "aliases": [
+    "where to bring platinum discs",
+    "gates of uldum location",
+    "seeing what happens where"
+   ],
+   "answer": "You bring the miniature platinum discs to the gates of Uldum in Tanaris."
+  },
+  {
+   "q": "What am I looking for at Uldum?",
+   "aliases": [
+    "what to do at uldum",
+    "platinum discs clues",
+    "connection between discs and uldum"
+   ],
+   "answer": "You are looking for clues that show the connection between the miniature platinum discs and the gates of Uldum."
+  },
+  {
+   "q": "What is the connection between the discs and Uldum?",
+   "aliases": [
+    "why platinum discs",
+    "uldum platinum discs",
+    "what do the discs do"
+   ],
+   "answer": "You are going to the gates of Uldum in Tanaris to look for clues about how the miniature platinum discs and the gates are connected."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "gates of uldum",
+  "miniature platinum discs",
+  "platinum discs",
+  "seeing what happens",
+  "tanaris",
+  "uldum"
+ ],
+ "related": [
+  "subzone:uldum",
+  "zone:tanaris"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Seeing What Happens"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:94217",
+ "type": "quest",
+ "name": "Craftsman's Writ: Lesser Troll's Blood Elixir",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94217
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks you for one Lesser Troll's Blood Elixir. It names the buyer's drop-off spot and the coin waiting there. You must carry the writ itself when you make the trade.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Someone has written an order for a Lesser Troll's Blood Elixir in fading ink. The paper sets out where to bring the potion and what the buyer will pay. You need to keep the writ on you to finish the deal, though the note itself can be passed to another hand.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what is requested",
+    "lesser troll's blood elixir writ",
+    "what potion"
+   ],
+   "answer": "The note asks for one Lesser Troll's Blood Elixir. It also lists where to bring the potion and the payment waiting for you."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade writ",
+    "give writ away"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable. Whoever holds it can complete the delivery."
+  },
+  {
+   "q": "Do I need to keep the note with me?",
+   "aliases": [
+    "keep writ in bag",
+    "need writ to complete",
+    "carry the writ"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the elixir. Without the paper, you cannot finish the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "elixir",
+  "lesser troll's blood elixir",
+  "potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [
+  "topic:troll"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Lesser Troll's Blood Elixir"
+ ]
+}

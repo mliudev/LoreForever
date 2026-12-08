@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Barkskin Breakout",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    91698
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "58",
+  "faction": null,
+  "start": "Barkskin Matriarch",
+  "end": "Barkskin Matriarch"
  },
  "summary": "A Barkskin furbolg mother and her cub are locked inside a sturdy cage. The Deadwood trapped them there, and a Deadwood Warden carries the key on its belt. If you take that key and open the latch, the Barkskin will know you are a true friend.",
  "sections": [

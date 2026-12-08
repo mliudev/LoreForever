@@ -53,7 +53,7 @@ for _, n in ipairs({ "Archmage Arugal", "Bazil Thredd", "Edwin VanCleef", "Mutan
   "Chief Ukorz Sandscalp", "Overlord Wyrmthalak", "General Drakkisath", "Emperor Dagran Thaurissan",
   "Darkmaster Gandling", "Baron Rivendare", "Balnazzar", "Princess Theradras", "Taragaman the Hungerer",
   "Alzzin the Wildshaper", "Prince Tortheldrin", "King Gordok", "Shade of the Archmage", "Relic Guardian",
-  "Rath'mael", "Durgen Dirgehammer" }) do FINAL[n:lower()] = true end
+  "Rath'mael", "Durgen Dirgehammer", "Varrox Bleakhoof" }) do FINAL[n:lower()] = true end
 -- end generated
 -- Whether this boss is a dungeon's last (Strip.FinishedPage: the run's-done offer, LOR-1468).
 function Moments.Final(name) return type(name) == "string" and FINAL[name:lower()] == true end

@@ -3,13 +3,13 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.29.0",
-  released = "2026-12-06",
+  version = "1.30.0",
+  released = "2026-12-08",
   items = {
-    { "Journey Recap discovery & sharing", "added an in-game Journey Recap banner, discovery notification, and one-step copy dialog to view your chronicle.", "Journey Recap discovery & sharing:" },
-    { "Smoother Journey map & pins", "upgraded world and dungeon Journey map tracking with live pin updates and cleaner map opening, and fixed star halos flashing on first draw.", "Smoother Journey map & pins:" },
-    { "Active quest log & bag sync", "expanded live bag, bank, and active quest log syncing across Classic and TBC realms.", "Active quest log & bag sync:" },
-    { "Community lore & translations", "added 61 new community-contributed lore entries (243 lines), expanded Simplified Chinese, Italian, German, and French translations, and updated interface text across six languages.", "Community lore & translations:" },
-    { "", "Corrected lore in 1 entry.", "" },
+    { "Moonwell Wisp map pins", "added the Moonwell Wisp Medallion map pin for tracking Willo's waypoints in game.", "Moonwell Wisp map pins:" },
+    { "Night Elf Male & Plaguelands voice updates", "published three refreshed Night Elf Male voices (751 clips) and re-recorded 246 Plaguelands pronunciation clips.", "Night Elf Male & Plaguelands voice updates:" },
+    { "Blackmaw Hold & NPC label fixes", "fixed Blackmaw Hold zone and boss data and cleaned up 157 NPC item labels.", "Blackmaw Hold & NPC label fixes:" },
+    { "Community lore & translations", "added 61 new community-contributed lore entries (130 lines) and updated translations across six languages.", "Community lore & translations:" },
+    { "", "Corrected lore in 29 entries.", "" },
   },
 }

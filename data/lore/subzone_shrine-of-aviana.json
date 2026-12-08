@@ -1,0 +1,58 @@
+{
+ "key": "subzone:shrine-of-aviana",
+ "type": "subzone",
+ "name": "Shrine of Aviana",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "Perched on a high plateau, the Shrine of Aviana honors the Matron of the Skies. Hostile Wormwing harpies have seized much of the terrace, leaving Phoebe Highfeather and Skylord Omnuron to defend it.",
+ "sections": [
+  {
+   "title": "Under Siege from the Skies",
+   "body": "Normally the Shrine of Aviana welcomes the Highfeathers and the Druids of the Talon. Wormwing harpies now nest across the plateau and reject Aviana's grace. Their presence spreads rot into the surrounding trees, leaving Phoebe Highfeather and Skylord Omnuron as its last defenders.\n\nEven embattled, the shrine keeps ties to the skies. Young Highfeather Mavericks offer Aviana's brief blessing so friendly travelers can glide safely down the mountainside.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who guards the Shrine of Aviana?",
+   "aliases": [
+    "shrine of aviana guardians",
+    "who is at shrine of aviana"
+   ],
+   "answer": "Phoebe Highfeather and Skylord Omnuron stand as the last guardians of the Shrine of Aviana against the Wormwing harpies."
+  },
+  {
+   "q": "Why are Wormwing harpies attacking the shrine?",
+   "aliases": [
+    "wormwing harpies",
+    "aviana harpies"
+   ],
+   "answer": "The Wormwing harpies reject Aviana's authority and seek to despoil the plateau around her shrine."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you recognize the Shrine of Aviana as sacred ground of the Druids of the Talon and the winged spirits of Hyjal."
+  }
+ ],
+ "keywords": [
+  "aviana",
+  "mount hyjal",
+  "phoebe highfeather",
+  "shrine of aviana",
+  "skylord omnuron",
+  "wormwing"
+ ],
+ "related": [
+  "zone:hyjal",
+  "npc:phoebe-highfeather"
+ ],
+ "attribution": [
+  "In-game lore: Shrine of Aviana"
+ ],
+ "style": 2
+}

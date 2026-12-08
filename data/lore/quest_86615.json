@@ -1,0 +1,67 @@
+{
+ "key": "quest:86615",
+ "type": "quest",
+ "name": "Treaty Obligations",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86615
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ambassador Redstone has lost his diplomatic satchel inside Wildhammer Keep. He is the envoy to the Wildhammers, and the bag holds his latest diplomatic missives. He asks you to search the keep and find the papers for him.",
+ "sections": [
+  {
+   "title": "Missing Papers in the Keep",
+   "body": "Inside Wildhammer Keep, Ambassador Redstone cannot remember where he put his satchel. He thinks it might be in the tavern, by the steam tanks, or somewhere upstairs. Those diplomatic missives matter to his work with the Wildhammers, so he needs a sharper pair of eyes to spot the bag.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ambassador Redstone?",
+   "aliases": [
+    "redstone",
+    "who is the ambassador",
+    "ambassador redstone"
+   ],
+   "answer": "Ambassador Redstone is an envoy to the Wildhammers. He is currently at Wildhammer Keep."
+  },
+  {
+   "q": "Where did Ambassador Redstone lose his satchel?",
+   "aliases": [
+    "where is the satchel",
+    "missing satchel location",
+    "where to look"
+   ],
+   "answer": "He misplaced his diplomatic satchel somewhere inside Wildhammer Keep. He thinks it could be in the tavern, near the steam tanks, or upstairs."
+  },
+  {
+   "q": "What is inside the missing satchel?",
+   "aliases": [
+    "whats in the bag",
+    "diplomatic missives",
+    "why does he need it"
+   ],
+   "answer": "The satchel holds Ambassador Redstone's latest diplomatic missives. He needs those papers back for his work with the Wildhammers."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ambassador redstone",
+  "diplomatic missives",
+  "diplomatic satchel",
+  "steam tanks",
+  "tavern",
+  "treaty obligations",
+  "wildhammer keep",
+  "wildhammers"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Treaty Obligations"
+ ]
+}

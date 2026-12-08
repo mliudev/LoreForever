@@ -1,0 +1,82 @@
+{
+ "key": "quest:93122",
+ "type": "quest",
+ "name": "Checking Things Out",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93122
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nerlokh waits at the entrance of the Valley of Bones in Shen'dralas, watching the Magram clan. Their strength in the valley is greater than anyone expected, yet that very reach may leave their village and their Khan exposed. He wants you to slip deeper into Shen'dralas to scout centaur grounds while keeping your standing with the Gelkis.",
+ "sections": [
+  {
+   "title": "Scouting the Valley of Bones",
+   "body": "The Magram clan holds the Valley of Bones in force, and they have turned away exiles from other clans. With so many of their warriors drawn into the valley, Nerlokh wonders who is left to guard their village and their Khan. He asks you to push deeper into Shen'dralas than before and inspect the centaur grounds, all without losing the trust of the Gelkis.",
+   "spoiler": 0
+  },
+  {
+   "title": "What the valley holds",
+   "body": "Deeper in Shen'dralas, the centaur grounds reveal not one camp, but two. One belongs to the Magram clan, while the other appears to be held by outcasts. Nerlokh takes this as a sign that the Magram are locked in an active conflict, and he sees it as an opening.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nerlokh?",
+   "aliases": [
+    "where is nerlokh",
+    "nerlokh valley of bones"
+   ],
+   "answer": "Nerlokh is watching the Magram clan from the entrance of the Valley of Bones in Shen'dralas. He is looking for a way to turn their heavy presence in the valley against them."
+  },
+  {
+   "q": "Why does Nerlokh care about the Magram clan?",
+   "aliases": [
+    "magram clan shen'dralas",
+    "why scout magram"
+   ],
+   "answer": "The Magram clan has grown stronger in the Valley of Bones than expected. Nerlokh thinks their focus there, along with their refusal to take in exiles from other clans, may have left their village and their Khan vulnerable."
+  },
+  {
+   "q": "What do the Gelkis have to do with this?",
+   "aliases": [
+    "gelkis reputation",
+    "why keep gelkis trust"
+   ],
+   "answer": "Nerlokh wants you to maintain your standing with the Gelkis while you investigate the centaur grounds in Shen'dralas."
+  },
+  {
+   "q": "Where am I supposed to look?",
+   "aliases": [
+    "where to investigate",
+    "centaur points of interest"
+   ],
+   "answer": "You are asked to go deeper into the Valley of Bones in Shen'dralas than before and look around the centaur grounds."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "centaur",
+  "checking things out",
+  "gelkis",
+  "khan",
+  "magram",
+  "nerlokh",
+  "outcasts",
+  "shendralas",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:valley-of-bones",
+  "zone:shendralas",
+  "topic:centaur"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Checking Things Out"
+ ]
+}

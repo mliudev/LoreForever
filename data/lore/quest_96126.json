@@ -1,0 +1,76 @@
+{
+ "key": "quest:96126",
+ "type": "quest",
+ "name": "An Ogre's Captive",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96126
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Dunston, a watchman of Farholde Keep, is held in chains by ogres. Taken while on patrol, he is forced to fight in their ring and has little strength left. He asks you to slay his captor, Gronok the Butcher, and bring back the key to his shackles.",
+ "sections": [
+  {
+   "title": "Chains in the Ring",
+   "body": "A band of ogres ambushed Dunston while he patrolled for Farholde Keep. Now he fights in their ring for their amusement, and his strength is fading fast. An ogre named Gronok the Butcher holds the key to his shackles. If Dunston is to escape, he needs that key before his strength gives out.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Dunston?",
+   "aliases": [
+    "dunston",
+    "who is the prisoner",
+    "farholde watchman"
+   ],
+   "answer": "Dunston is a watchman for Farholde Keep. A band of ogres ambushed him while he was on patrol and took him prisoner."
+  },
+  {
+   "q": "Who is Gronok the Butcher?",
+   "aliases": [
+    "gronok",
+    "gronok the butcher",
+    "who has the key"
+   ],
+   "answer": "Gronok the Butcher is the ogre holding Dunston captive. He keeps the key to Dunston's shackles."
+  },
+  {
+   "q": "Why is Dunston fighting in the ring?",
+   "aliases": [
+    "why is he fighting",
+    "ogre ring",
+    "dunston captive"
+   ],
+   "answer": "The ogres who captured him force him to fight in their ring for their amusement. He has been held there long enough that his strength is nearly gone."
+  },
+  {
+   "q": "What does Dunston want you to do?",
+   "aliases": [
+    "quest objective",
+    "how to free dunston",
+    "what to do"
+   ],
+   "answer": "Dunston asks you to find Gronok the Butcher, kill him, and bring back the key to his shackles so he can escape."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an ogre's captive",
+  "dunston",
+  "farholde keep",
+  "gronok the butcher",
+  "key",
+  "ogres",
+  "shackles",
+  "watchman"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Ogre's Captive"
+ ]
+}

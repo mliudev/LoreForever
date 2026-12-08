@@ -1,0 +1,63 @@
+{
+ "key": "quest:94277",
+ "type": "quest",
+ "name": "Craftsman's Writ: Truesilver Rod",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94277
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded craftsman's writ calls for one Truesilver Rod. The note names the delivery place and the payment waiting for whoever fills the order. You hold the writ, and you need to keep it with you until the trade is done.",
+ "sections": [
+  {
+   "title": "A Faded Order",
+   "body": "Someone has written out an order in faded ink for a single Truesilver Rod. The note marks where to bring the rod and states what the buyer will pay. Because the writ is transferable, anyone who holds it can carry out the trade. Keep the paper in your pack when you deliver the rod to the place marked on your map.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what do i need for this quest",
+    "writ item",
+    "truesilver rod writ"
+   ],
+   "answer": "The writ asks for one Truesilver Rod."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "Where do I take the Truesilver Rod?",
+   "aliases": [
+    "where to deliver",
+    "delivery location"
+   ],
+   "answer": "You bring it to the delivery location marked on your map, and you must have the writ with you to finish the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "payment",
+  "transferable",
+  "truesilver rod",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Truesilver Rod"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:3568",
+ "type": "quest",
+ "name": "Seeping Corruption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3568
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Chemist Cuely seeks samples from the tide pools along the coast of the Ruins of Eldarath in Azshara. He has given you four Empty Vials to fill before you return to him.",
+ "sections": [
+  {
+   "title": "Vials for Chemist Cuely",
+   "body": "Along the coast of Azshara, tide pools gather beside the Ruins of Eldarath. Chemist Cuely wants water from those pools, and you carry four Empty Vials to fill there. Once the vials are full, you are to bring them back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the tide pool samples?",
+   "aliases": [
+    "who gives seeping corruption",
+    "who is chemist cuely",
+    "who wants the vials"
+   ],
+   "answer": "Chemist Cuely is asking for the samples. You are to fill four Empty Vials and bring them back to him."
+  },
+  {
+   "q": "Where do you fill the Empty Vials?",
+   "aliases": [
+    "where are the tide pools",
+    "seeping corruption location",
+    "ruins of eldarath pools"
+   ],
+   "answer": "You fill the Empty Vials at the tide pools along the coast of the Ruins of Eldarath in Azshara."
+  },
+  {
+   "q": "How many Empty Vials do you need to fill?",
+   "aliases": [
+    "how many vials",
+    "empty vials count",
+    "seeping corruption vials"
+   ],
+   "answer": "You need to fill four Empty Vials at the tide pools before returning to Chemist Cuely."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "chemist cuely",
+  "empty vials",
+  "ruins of eldarath",
+  "seeping corruption",
+  "tide pools"
+ ],
+ "related": [
+  "subzone:ruins-of-eldarath",
+  "zone:azshara"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Seeping Corruption"
+ ]
+}

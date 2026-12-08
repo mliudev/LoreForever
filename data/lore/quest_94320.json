@@ -1,0 +1,65 @@
+{
+ "key": "quest:94320",
+ "type": "quest",
+ "name": "Craftsman's Writ: Gift of Arthas",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94320
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks you to supply one Gift of Arthas. It notes the delivery point and the payment waiting there, and it can be passed on to another hand. Bring the Gift of Arthas and the writ itself to settle the deal.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Written in faded ink, this Craftsman's Writ calls for one Gift of Arthas. The note sets out where to bring it and what payment is offered in return. Because the writ is transferable, anyone holding it can step in to fill the order. You just need to gather what the customer wants and carry both the item and the writ to the marked place.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "gift of arthas writ",
+    "what is requested"
+   ],
+   "answer": "The faded note asks for one Gift of Arthas. You need to bring it along with the writ itself to the marked delivery point."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is it transferable",
+    "trade writ",
+    "pass writ to another"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable. Anyone who holds it can complete the delivery and collect the payment."
+  },
+  {
+   "q": "Where do I take the Gift of Arthas?",
+   "aliases": [
+    "delivery location",
+    "where to deliver",
+    "where do i turn this in"
+   ],
+   "answer": "The writ lists the delivery point, and the place is marked on your map. Bring both the Gift of Arthas and the writ there to finish the exchange."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "gift of arthas",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Gift of Arthas"
+ ]
+}

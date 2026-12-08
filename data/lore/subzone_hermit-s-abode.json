@@ -1,0 +1,53 @@
+{
+ "key": "subzone:hermit-s-abode",
+ "type": "subzone",
+ "name": "Hermit's Abode",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "Sheltered inside a mountain cavern, Hermit's Abode is the quiet refuge of Ketharas. The druid hermit welcomes peaceful travelers climbing the long road up Mount Hyjal and tends the scarred wilds around his cave.",
+ "sections": [
+  {
+   "title": "A Quiet Cave on the Climb",
+   "body": "Far from the politics of the druidic orders, Ketharas chose this cavern as a modest shelter. Travelers arriving from Winterspring or Felwood find warmth here before braving the higher slopes. Nearby standing stones serve for rites of respect that return unused remains to the mountain.\n\nFrom his cave, Ketharas gathers untainted seeds and nurtures abandoned owl eggs. He also watches for strange threats rising toward the summit.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who lives in Hermit's Abode?",
+   "aliases": [
+    "who lives in hermits abode",
+    "ketharas cave"
+   ],
+   "answer": "The hermit druid Ketharas lives in Hermit's Abode and offers shelter to peaceful travelers."
+  },
+  {
+   "q": "Is Hermit's Abode safe for travelers?",
+   "aliases": [
+    "is hermits abode safe",
+    "ketharas neutral"
+   ],
+   "answer": "Yes. Ketharas welcomes travelers of every allegiance who come in peace."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "hermit",
+  "hermit's abode",
+  "ketharas",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal",
+  "npc:ketharas",
+  "quest:91952",
+  "quest:90487"
+ ],
+ "attribution": [
+  "In-game lore: Hermit's Abode"
+ ],
+ "style": 2
+}

@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Open Season",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    91696
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "58",
+  "faction": null,
+  "start": "Barkskin Matriarch",
+  "end": "Brerufa"
  },
  "summary": "A Barkskin Matriarch needs your help to escape Deadwood Den with her pup. Deadwood attacked her family, and the pup's sire died holding them off. Now she must reach Barkskin Burrow, though the path home is dangerous.",
  "sections": [

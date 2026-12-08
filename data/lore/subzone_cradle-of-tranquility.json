@@ -1,0 +1,54 @@
+{
+ "key": "subzone:cradle-of-tranquility",
+ "type": "subzone",
+ "name": "Cradle of Tranquility",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "High in Mount Hyjal, the Cradle of Tranquility holds scarred ruins beside mountain waters. Burned Alliance buildings and a wrecked lumbermill recall the Third War, while an old bridge hides a crow effigy.",
+ "sections": [
+  {
+   "title": "Echoes of War and Wild",
+   "body": "Near a quiet fishing pond, the charred remains of an Alliance lumbermill mark where defenders built fortifications during the war. Burned timber and rusted nails still litter the ground and supply scouts such as Johun Dillas.\n\nAcross the gorge, an old bridge overlooks the hollow. Touching the crow effigy set upon its stone calls forth Jereman, the mischievous Wild God known to mortals as the Queen of Corvids.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What ruins stand in the Cradle of Tranquility?",
+   "aliases": [
+    "cradle of tranquility ruins",
+    "cradle lumbermill"
+   ],
+   "answer": "Burned Alliance buildings and a destroyed lumbermill stand near a fishing pond in the Cradle of Tranquility."
+  },
+  {
+   "q": "Who appears at the bridge in the Cradle of Tranquility?",
+   "aliases": [
+    "crow effigy",
+    "jereman cradle of tranquility"
+   ],
+   "answer": "Touching the crow effigy on the old bridge overlooking the Cradle of Tranquility summons Jereman, the Wild God called the Queen of Corvids."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cradle of tranquility",
+  "crow effigy",
+  "jereman",
+  "lumbermill",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal",
+  "npc:jereman",
+  "npc:johun-punchy-dillas",
+  "quest:99670"
+ ],
+ "attribution": [
+  "In-game lore: Cradle of Tranquility"
+ ],
+ "style": 2
+}
