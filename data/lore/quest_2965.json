@@ -70,9 +70,7 @@
   "subzone:uldaman",
   "zone:tanaris",
   "subzone:valley-of-the-watchers",
-  "subzone:uldum",
-  "quest:1490",
-  "topic:druid"
+  "subzone:uldum"
  ],
  "style": 2,
  "attribution": [

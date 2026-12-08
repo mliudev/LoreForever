@@ -7,6 +7,14 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.31.0 (2026-12-08)
+
+- **In-game clip reporting fix:** kept the active narration clip reportable during title lead-ins so clip report codes work reliably from the start of playback.
+
+- **New quest-giver voice clips:** recorded and published 128 new narration clips for high-level quest givers across Azeroth.
+
+- Corrected lore in 19 entries.
+
 ## 1.30.0 (2026-12-08)
 
 - **Moonwell Wisp map pins:** added the Moonwell Wisp Medallion map pin for tracking Willo's waypoints in game.

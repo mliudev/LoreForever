@@ -69,10 +69,7 @@
  "related": [
   "npc:priestess-alathea",
   "subzone:temple-of-the-moon",
-  "zone:darnassus",
-  "topic:light",
-  "quest:2519",
-  "quest:98397"
+  "zone:darnassus"
  ],
  "style": 2,
  "attribution": [

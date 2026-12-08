@@ -906,7 +906,8 @@ check("narration", {
     local box = clip and UI.ShowClipReport(clip)
     local opened = box and box:IsShown() and box.r and box.r.clip == clip.id and true or false
     if box and not open then box:Hide() end
-    local good = clip and clip.id == c.clip and #fields == 9 and body and fields[9] == ns.Log.ClipChecksum(body)
+    local wantClip = (c.target.leading and c.target.title and c.target.title.id) or c.clip
+    local good = clip and clip.id == wantClip and #fields == 9 and body and fields[9] == ns.Log.ClipChecksum(body)
       and fields[4] == clip.id .. "@" .. tostring(clip.hash)
     expect("narration: it can be reported", (good and opened and shown == want) and true or false,
       string.format("%s from %s: %s; report box %s; cross %s (Options: %s)", tostring(clip and clip.id),
