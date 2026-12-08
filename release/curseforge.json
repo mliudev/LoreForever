@@ -29,6 +29,19 @@
       "live": true
     },
     {
+      "key": "polish",
+      "name": "Lore Forever - Polish",
+      "about": "Polish translations by dawiss",
+      "from": "LoreForever_Lang_plPL-{v}.zip",
+      "folders": ["LoreForever_Lang_plPL"],
+      "file": "Lore Forever Polish {v}",
+      "core": "optional",
+      "requires": [],
+      "id": 1859211,
+      "slug": "lore-forever-polish",
+      "live": false
+    },
+    {
       "key": "ukua-narration",
       "name": "Lore Forever - Ukrainian Narration",
       "about": "Pekelnyj / UALL's Ukrainian narration: zone stories and answers",
