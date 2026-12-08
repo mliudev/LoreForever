@@ -478,9 +478,9 @@ local function startTarget(target, fromPlaylist, keepProgress)
   if ns.Voice.transport then UI.resumeTarget = target
   else UI.progress[target.key], UI.resumeTarget = nil, nil end
   local clip = ns.Voice.lastClip   -- a recording started: name it in its report box (ClipReport.lua)
-  if clip and clip.id == target.key then
+  if clip and (clip.id == target.key or (lead and clip.id == lead.id)) then
     clip.label = target.label
-    if clip.text then
+    if clip.id == target.key and clip.text then
       local copy = {}
       for k, v in pairs(target) do copy[k] = v end
       -- A community recording's own words, and the name or question it was recorded with (Voice.ScopedClip).

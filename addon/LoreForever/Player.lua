@@ -542,12 +542,18 @@ function UI.PlayerQueue()
   if cur then note(string.format(L["%s is already in your playlist."], esc(cur.label))) end
 end
 
+local function playingTargetClip(c)
+  if UI.playingKey == c.id then return true end
+  local t = UI.activeTarget
+  return t and t.leading and t.title and t.title.id == c.id and UI.playingKey == t.key
+end
+
 -- The recording a player can report (ClipReport.lua, LOR-232): the one playing, or the last one if nothing plays now.
 -- nil while read-aloud speaks, or before any recording has played this session.
 function UI.ReportableClip()
   local c = ns.Voice.lastClip
   if not (c and type(c.pack) == "string" and c.pack:find("^LoreForever_Voice_")) then return nil end
-  if UI.speaking and UI.playingKey ~= c.id then return nil end
+  if UI.speaking and not playingTargetClip(c) then return nil end
   return c
 end
 

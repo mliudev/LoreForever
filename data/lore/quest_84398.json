@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "The Library in Ironforge seeks a study of the Light to add to its collection. You are asked to bring magical works that can expand its shelves.",
+ "summary": "Jennea Cannon in Stormwind's Mage Quarter seeks a study of the Light to add to the library's collection. She welcomes magical works that can expand its shelves.",
  "sections": [
   {
    "title": "Books for the Library",
-   "body": "Scholars at the Library are gathering texts on the Light. They welcome any magical works you uncover on your travels. Every volume you bring helps their collection grow.",
+   "body": "Inside the Wizard's Sanctum in Stormwind, texts on the Light are gathered for the library's growing archive. Jennea Cannon welcomes any magical works you uncover on your travels. Every volume you bring helps the collection grow.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "library collection",
     "what are they looking for"
    ],
-   "answer": "The Library is looking for a study of the Light and other magical works to add to its collection."
+   "answer": "Jennea Cannon in Stormwind's Mage Quarter seeks a study of the Light and other magical works for the library."
   },
   {
    "q": "Why do they want magical works?",
@@ -43,21 +43,25 @@
     "more magical works",
     "bring more texts"
    ],
-   "answer": "Yes, they ask that you bring any other magical works you discover that might benefit the Library."
+   "answer": "Yes, Jennea Cannon asks that you bring any other magical works you discover that might benefit the library."
   }
  ],
  "angles": [],
  "keywords": [
   "books",
   "collection",
-  "ironforge",
+  "jennea cannon",
   "knowledge",
   "library",
+  "mage quarter",
   "magical works",
+  "stormwind",
   "study of the light"
  ],
  "related": [
-  "subzone:library-ironforge"
+  "npc:jennea-cannon",
+  "subzone:mage-quarter",
+  "zone:stormwind"
  ],
  "style": 2,
  "attribution": [
