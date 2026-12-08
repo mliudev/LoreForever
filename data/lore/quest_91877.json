@@ -1,0 +1,69 @@
+{
+ "key": "quest:91877",
+ "type": "quest",
+ "name": "Demon Hunter's Hunter",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91877
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A demon hunter needs your help tracking down a missing colleague on Mount Hyjal. Maerion Thaelemaches went to the mountain to look into rumors of lingering demons. Though Darkwhisper Gorge already holds many fiends, some fear the demonic forces from the last war were never fully defeated. You are asked to find Maerion on Mount Hyjal.",
+ "sections": [
+  {
+   "title": "Rumors on Mount Hyjal",
+   "body": "Few demon hunters still walk Azeroth, yet those who remain still track down hidden threats. One of them, Maerion Thaelemaches, traveled to Mount Hyjal after word spread of demons stirring there. Demons already infest Darkwhisper Gorge, and suspicion grows that the invaders from the last war may not be truly gone. Your search for Maerion on the mountain will help uncover whether that threat still lingers.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is maerion thaelemaches?",
+   "aliases": [
+    "maerion",
+    "who is maerion",
+    "missing demon hunter"
+   ],
+   "answer": "Maerion Thaelemaches is a demon hunter who traveled to Mount Hyjal to investigate rumors of demons there. You are sent to find him on the mountain."
+  },
+  {
+   "q": "why are there demons on mount hyjal?",
+   "aliases": [
+    "hyjal demons",
+    "darkwhisper gorge demons",
+    "demons in hyjal"
+   ],
+   "answer": "Many demons already inhabit Darkwhisper Gorge on Mount Hyjal. Beyond that, some suspect the demons who assaulted the mountain during the last war were never completely defeated."
+  },
+  {
+   "q": "why do demon hunters still exist on azeroth?",
+   "aliases": [
+    "remaining demon hunters",
+    "demon hunters on azeroth"
+   ],
+   "answer": "Not many demon hunters remain on Azeroth, but a few still continue to hunt the most dangerous or hidden threats."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "darkwhisper gorge",
+  "demon hunter",
+  "demons",
+  "hyjal",
+  "last war",
+  "maerion thaelemaches",
+  "mount hyjal"
+ ],
+ "related": [
+  "npc:maerion-thaelemaches",
+  "zone:hyjal",
+  "subzone:darkwhisper-gorge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Demon Hunter's Hunter"
+ ]
+}

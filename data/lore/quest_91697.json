@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Meet the Elders",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    91697
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "57",
+  "faction": null,
+  "start": "Osi Mistpaw",
+  "end": "Elder Mistpaw"
  },
  "summary": "Having helped gather bear berries, you carry the scent of berry resin. That aroma should help win a warmer welcome from the elders. You are asked to seek out Elder Mistpaw and Elder Pinespeaker inside Barkskin Burrow.",
  "sections": [

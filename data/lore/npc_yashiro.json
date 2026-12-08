@@ -1,0 +1,60 @@
+{
+ "key": "npc:yashiro",
+ "type": "npc",
+ "name": "Yashiro",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "Among the ruins of Dae'gun, the blademaster Yashiro wages war against lingering demons. Arriving too late for the Battle of Mount Hyjal, he refuses to let the Legion profane Horde graves.",
+ "sections": [
+  {
+   "title": "Too Late for the Battle",
+   "body": "When Yashiro answered the call of his clans, the battle on Mount Hyjal had already ended in ash. Searching for a path up the mountain's spine toward the fallen stronghold, he found Burning Legion forces trampling fallen warriors' resting places.\n\nDetermined to forge a new purpose, he swore not to tolerate demons desecrating his kin's remains.",
+   "spoiler": 0
+  },
+  {
+   "title": "Bonfires and the Windwalk",
+   "body": "Yashiro tests potential comrades by asking them to light two bonfires in Dae'gun, knowing the scent of flame will lure out demon commanders. Once the commanders show themselves, he charges beside proven allies to cleave through their ranks.\n\nAfter a commander falls, Yashiro honors clan custom by gifting a blade before walking his own road onward.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Yashiro?",
+   "aliases": [
+    "who is yashiro",
+    "blademaster yashiro"
+   ],
+   "answer": "Yashiro is a blademaster in Dae'gun who arrived after the Battle of Mount Hyjal and fights Burning Legion demons profaning Horde graves."
+  },
+  {
+   "q": "What does Yashiro ask allies to do in Dae'gun?",
+   "aliases": [
+    "yashiro bonfires",
+    "yashiro windwalk"
+   ],
+   "answer": "He asks allies to light two bonfires to draw out demon commanders, then fights beside them to break the Legion's ranks."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blademaster",
+  "dae'gun",
+  "demons",
+  "mount hyjal",
+  "yashiro"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:dae-gun",
+  "quest:96959",
+  "quest:96983"
+ ],
+ "attribution": [
+  "In-game lore: Yashiro"
+ ],
+ "style": 2
+}

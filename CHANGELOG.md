@@ -7,6 +7,18 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.30.0 (2026-12-08)
+
+- **Moonwell Wisp map pins:** added the Moonwell Wisp Medallion map pin for tracking Willo's waypoints in game.
+
+- **Night Elf Male & Plaguelands voice updates:** published three refreshed Night Elf Male voices (751 clips) and re-recorded 246 Plaguelands pronunciation clips.
+
+- **Blackmaw Hold & NPC label fixes:** fixed Blackmaw Hold zone and boss data and cleaned up 157 NPC item labels.
+
+- **Community lore & translations:** added 61 new community-contributed lore entries (130 lines) and updated translations across six languages.
+
+- Corrected lore in 29 entries.
+
 ## 1.29.0 (2026-12-06)
 
 - **Journey Recap discovery & sharing:** added an in-game Journey Recap banner, discovery notification, and one-step copy dialog to view your chronicle.

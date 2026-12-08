@@ -1,0 +1,71 @@
+{
+ "key": "quest:94257",
+ "type": "quest",
+ "name": "Craftsman's Writ: Lesser Invisibility Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94257
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note, this Craftsman's Writ calls for one Lesser Invisibility Potion. It names a delivery spot and promises payment in return. Anyone holding the paper may bring the potion and claim the coin.",
+ "sections": [
+  {
+   "title": "The Delivery Terms",
+   "body": "The customer has marked a delivery spot on your map for this Craftsman's Writ. You need to gather one Lesser Invisibility Potion and carry it there. Keep the faded note with you, for the buyer will not settle the trade without it. Because the writ is transferable, any bearer who holds it can step in and collect the payment.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is requested",
+    "which potion"
+   ],
+   "answer": "The note asks for one Lesser Invisibility Potion."
+  },
+  {
+   "q": "Where do you deliver the potion?",
+   "aliases": [
+    "delivery location",
+    "where to go"
+   ],
+   "answer": "The customer has marked the delivery spot on your map."
+  },
+  {
+   "q": "Can someone else complete this writ?",
+   "aliases": [
+    "is writ transferable",
+    "trade writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Anyone holding it can deliver the potion and take the payment."
+  },
+  {
+   "q": "Do you need to keep the writ?",
+   "aliases": [
+    "keep the note",
+    "need writ in bag"
+   ],
+   "answer": "Yes, you must have the writ in your possession when you arrive to complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "lesser invisibility potion",
+  "payment",
+  "potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Lesser Invisibility Potion"
+ ]
+}

@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Return to Jereman",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    99670
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "60",
+  "faction": null,
+  "start": "Tiala Whitemane",
+  "end": "Jereman"
  },
  "summary": "Jereman is fortunate to be alive after fleeing the lodge in a hurry. Now that she has been freed from her predicament, she waits at the Cradle of Tranquility and wishes to speak with you.",
  "sections": [

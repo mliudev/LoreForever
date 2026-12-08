@@ -1,0 +1,64 @@
+{
+ "key": "subzone:dae-gun",
+ "type": "subzone",
+ "name": "Dae'gun",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "Along the road to Hyjal's summit, Dae'gun's ruined Horde stronghold lies under demonic rule. Tattered banners mark where warriors fell beside Azgalor's ashes while Burning Legion forces hold the stones.",
+ "sections": [
+  {
+   "title": "A Fallen Horde Stronghold",
+   "body": "During the Battle of Mount Hyjal, Horde defenders fought fiercely along this mountain ridge. Azgalor fell here during the war and left his ashes in the center of the ruins. Felguard Sentinels and Defiling Hounds now prowl among fallen Horde flags.\n\nTwo lone fighters refuse to yield the ground. Blademaster Yashiro lights bonfires to draw out demon commanders, while Maerion Thaelemaches strikes from a crumbling mage tower above the ash.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What happened at Dae'gun during the Third War?",
+   "aliases": [
+    "daegun battle",
+    "azgalor daegun"
+   ],
+   "answer": "Dae'gun was a Horde stronghold during the Battle of Mount Hyjal. Archimonde's lieutenant Azgalor fell there, leaving his ashes in the ruins."
+  },
+  {
+   "q": "Who fights the demons in Dae'gun now?",
+   "aliases": [
+    "who is in daegun",
+    "yashiro maerion daegun"
+   ],
+   "answer": "Blademaster Yashiro lights bonfires to lure out demon commanders, while Maerion Thaelemaches wages a solitary campaign from the ruined mage tower."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "For the Horde, Dae'gun is sacred battleground where fallen banners and warrior graves still demand honor."
+  }
+ ],
+ "keywords": [
+  "azgalor",
+  "dae'gun",
+  "demons",
+  "horde",
+  "maerion thaelemaches",
+  "mount hyjal",
+  "yashiro"
+ ],
+ "related": [
+  "zone:hyjal",
+  "npc:yashiro",
+  "npc:maerion-thaelemaches",
+  "quest:96959",
+  "quest:96983",
+  "quest:97009",
+  "quest:97010"
+ ],
+ "attribution": [
+  "In-game lore: Dae'gun"
+ ],
+ "style": 2
+}

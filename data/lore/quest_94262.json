@@ -1,0 +1,63 @@
+{
+ "key": "quest:94262",
+ "type": "quest",
+ "name": "Craftsman's Writ: Mana Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94262
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for a single Mana Potion, with terms for payment and delivery. The note is transferable, so anyone carrying it can fulfill the order. You just need to bring the potion and the writ itself to the marked buyer.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "Written in faded ink, this Craftsman's Writ sets out a simple trade for one Mana Potion. It names the place of delivery and the payment waiting at the end. Because the writ is transferable, any traveler who holds it may step in to answer the customer's call. Keep the note with you when you bring the potion to the marked spot, or the exchange cannot be settled.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is needed",
+    "mana potion writ"
+   ],
+   "answer": "The writ asks for one Mana Potion. You must bring both the potion and the writ itself to the delivery point."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ"
+   ],
+   "answer": "Yes, the note states at the bottom that it is transferable. Anyone who holds the writ can complete the delivery."
+  },
+  {
+   "q": "Where do I deliver the potion?",
+   "aliases": [
+    "delivery location",
+    "where to bring mana potion"
+   ],
+   "answer": "The writ includes the delivery location, which is marked on your map. Bring the potion and the writ there to settle the payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "mana potion",
+  "payment",
+  "potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Mana Potion"
+ ]
+}

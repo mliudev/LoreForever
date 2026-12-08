@@ -1,0 +1,58 @@
+{
+ "key": "npc:phoebe-highfeather",
+ "type": "npc",
+ "name": "Phoebe Highfeather",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "At the Shrine of Aviana, Phoebe Highfeather fights to preserve her sky goddess's terrace. One of the last Highfeathers, she stands beside Skylord Omnuron against invading Wormwing harpies.",
+ "sections": [
+  {
+   "title": "Faithful to the Sky Matron",
+   "body": "Guided by devotion to Aviana and friendship with the Druids of the Talon, Phoebe Highfeather refuses to abandon the shrine. Her cousin Lisbael directs travelers past harpy territory to reach her on the plateau.\n\nWith her sisters and matrons gone, Phoebe and Skylord Omnuron remain the sanctuary's final defenders.",
+   "spoiler": 0
+  },
+  {
+   "title": "Cleansing the Plateau",
+   "body": "Wormwing harpies reject Aviana and foul the surrounding trees, letting green corruption spread deep beneath the bark. Phoebe gathers allies to thin the Wormwing flocks and lance corrupted knots from stricken trunks before the blight kills the grove.\n\nThough she hopes the harpies might someday atone, she meets their raids with unwavering steel.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Phoebe Highfeather?",
+   "aliases": [
+    "where is phoebe highfeather",
+    "phoebe shrine of aviana"
+   ],
+   "answer": "Phoebe Highfeather defends the Shrine of Aviana on Mount Hyjal alongside Skylord Omnuron."
+  },
+  {
+   "q": "Who are Phoebe Highfeather's enemies?",
+   "aliases": [
+    "phoebe wormwing",
+    "phoebe harpies"
+   ],
+   "answer": "She fights the Wormwing harpies who overran the Shrine of Aviana and spread rot into its trees."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aviana",
+  "mount hyjal",
+  "phoebe highfeather",
+  "shrine of aviana",
+  "wormwing"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:shrine-of-aviana"
+ ],
+ "attribution": [
+  "In-game lore: Phoebe Highfeather"
+ ],
+ "style": 2
+}

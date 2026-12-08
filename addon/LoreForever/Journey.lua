@@ -1458,7 +1458,7 @@ end
 
 -- Moments --------------------------------------------------------------------------------------------------------------
 
-local ROW_H, HEAD_H, MOMENTS, FOES = 34, 22, 60, 5   -- MOMENTS: on the page's timeline
+local ROW_H, HEAD_H, MOMENTS, FOES = 34, 22, 200, 5  -- MOMENTS: on the page's timeline
 local function howText(how)
   if how == "flight" then return L["by flight"]
   elseif how == "hearth" then return L["by hearthstone"]
@@ -1657,8 +1657,7 @@ do
   -- its own over the panel, with the filters; Esc closes it.
 
   local SESSION_GAP = 1800            -- seconds without an event before a login starts a new play session (not a /reload)
-  local SESSIONS = 10                 -- play sessions on the All timeline
-  local FILTER_MOMENTS = 200          -- moments on a filtered timeline (All shows MOMENTS)
+  local RECAP_SESSIONS = 10           -- play sessions looked back for the Welcome back recap
   local EARLIER = 200                 -- earlier quests listed by name
   local MAP_FROM = 470                -- the narrowest page that has the map beside the list
   local CHIPS_TOP, LIST_TOP, LIST_BOTTOM = -66, 94, 70   -- the footer: the web line, the note, then the buttons
@@ -1747,9 +1746,8 @@ do
   -- kind = its filter }. Moments come by play session, newest first. Fights starts with the bosses you've defeated and
   -- the foes you fought most; Quests ends with the quests finished before the record (by name where the add-on has the
   -- quest).
-  -- With `match` (the page's search: match(title, sub, zone) -> true to keep), only matching rows are listed, headings
-  -- only over rows that are, and All looks back through every session (up to FILTER_MOMENTS matches), not just the last
-  -- few.
+  -- With `match` (the page's search: match(title, sub, zone) -> true to keep), only matching rows are listed, and
+  -- headings only over rows that are. Every timeline walks sessions newest-first up to `limit or MOMENTS` moments.
   function Journey.List(filter, match, limit)
     filter = filter or "all"
     local items = {}
@@ -1782,10 +1780,10 @@ do
         end
       end
     end
-    local cap = limit or ((filter == "all" and not match) and MOMENTS or FILTER_MOMENTS)
-    local list, n, shown = sessions(char), 0, 0
+    local cap = limit or MOMENTS
+    local list, n = sessions(char), 0
     for si = #list, 1, -1 do
-      if (filter == "all" and not match and shown >= SESSIONS) or n >= cap then break end
+      if n >= cap then break end
       local s = list[si]
       local moments = {}
       for i = s.last, s.first, -1 do
@@ -1806,7 +1804,7 @@ do
         local route, levels = sessionFacts(char, s)
         items[#items + 1] = { head = joined(dayText(s.from), route, levels) }
         for _, m in ipairs(moments) do items[#items + 1] = m end
-        n, shown = n + #moments, shown + 1
+        n = n + #moments
       end
     end
     if filter == "quest" then
@@ -3312,7 +3310,7 @@ do
     if not now or now.from < loginAt - 60 or char.recapped == now.from then return nil end
     -- Last time: the latest session before this one that has a moment in it (a quick login to check mail has none).
     local last
-    for si = #list - 1, math.max(1, #list - SESSIONS), -1 do
+    for si = #list - 1, math.max(1, #list - RECAP_SESSIONS), -1 do
       for i = list[si].first, list[si].last do
         if describe(char.events[i]) then last = list[si] break end
       end

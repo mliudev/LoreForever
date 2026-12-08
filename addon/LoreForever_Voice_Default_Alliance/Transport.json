@@ -653,9 +653,9 @@
     "npc:elling-trias": {
       "1": [
         {
-          "duration": 66.32489795918367,
-          "file": "Audio/Transport/full_npc_elling-trias-0ba24e86347ae8ae5c9f/1-0000.mp3",
-          "sha256": "461b7e8ee22a391f0ed010cc231e6a97a7b9de85882509fba94425ee61b11e12",
+          "duration": 76.25142857142858,
+          "file": "Audio/Transport/full_npc_elling-trias-451eb2732c6f8155324e/1-0000.mp3",
+          "sha256": "1519239c30ab71555baa06b691007ea48f333931c5aaeb80389dd0cd57f99069",
           "start": 0
         }
       ],
@@ -667,12 +667,12 @@
         ]
       },
       "fullHash": "e7089e",
-      "generation": "ee0b4b42a2385c083247",
+      "generation": "00cb31159a8fef2a456e",
       "hash": "ecbf2b",
       "source": {
-        "duration": 66.35102,
+        "duration": 76.277551,
         "file": null,
-        "sha256": "0ba24e86347ae8ae5c9f3479eedc0933127d215d847629fa1b2584c59dd5bfd5"
+        "sha256": "451eb2732c6f8155324e0565427fa9a55c6c8e79a7bc60be4c905cbaf842a4f0"
       },
       "text": "Elling Trias. In Stormwind's Trade District, Elling Trias welcomes customers to his family cheese shop. Behind its easy talk, his work as an information broker reaches across continents. Elling Trias sells fine cheese in the Trade District beside his wife Elaine and son Ben. He offers wheels to customers and chats cheerfully with townsfolk. Yet those who know the shop well understand that Trias' Cheese is also one of Stormwind's most reliable fronts. The city's steady trade lets operatives, courtiers and adventurers exchange quiet words beyond the city watch's notice. Elling Trias keeps informants and allies far beyond the reach of most shopkeepers. His ties include Master Mathias Shaw of SI:7, Church contacts such as Bishop DeLavey, and agents in Darkshire, Theramore Isle and the distant Plaguelands near Hearthglen. So when rumors rise of highway bandits or quiet movements in the countryside, Trias often pieces them together before the royal court takes notice."
     },
@@ -1641,9 +1641,9 @@
     "npc:mathias-shaw": {
       "1": [
         {
-          "duration": 67.57877551020408,
-          "file": "Audio/Transport/full_npc_mathias-shaw-35c8e14b5c7a6b0aab5e/1-0000.mp3",
-          "sha256": "eeaac44cd507f0408eedeca26a88251038ab42e1120adbdf7990860f8065fcfe",
+          "duration": 93.25714285714287,
+          "file": "Audio/Transport/full_npc_mathias-shaw-4c7c674e2dd65354e36b/1-0000.mp3",
+          "sha256": "c94d0c6c339ce10b3d0679d0f8b42fd2a09bba5e4aa303ef56bbc547bcb02423",
           "start": 0
         }
       ],
@@ -1655,21 +1655,21 @@
         ]
       },
       "fullHash": "1d3977",
-      "generation": "02e305be880a325a67e8",
+      "generation": "9ad13f14a0a4de495fea",
       "hash": "43d149",
       "source": {
-        "duration": 67.604898,
+        "duration": 93.283265,
         "file": null,
-        "sha256": "35c8e14b5c7a6b0aab5e58e81c6baaba7d505673d4db7a8e487e178424f22598"
+        "sha256": "4c7c674e2dd65354e36baf39b8e10aad978099f2eff64649b305c702c82f2d66"
       },
       "text": "Mathias Shaw. In Old Town, Mathias Shaw directs SI:7, Stormwind’s covert intelligence agency. He sends spies and scouts from the shadows to guard the realm against conspiracies within and horrors beyond. Mathias Shaw leads Stormwind’s spies and assassins from SI:7’s hidden headquarters behind the barracks in Old Town. His covert network reaches across the Eastern Kingdoms and beyond. Loyal to the House of Wrynn, Shaw weighs each threat with care. Unseen daggers and stolen messages defend Stormwind as surely as armor and palace guards. Mathias Shaw watches threats beyond the unrest in Westfall and Elwynn. Reports of strange Forsaken operations in the Eastern Plaguelands led him to send five of his finest agents to investigate. Only one returned alive, babbling about “Nathanos” and a “Blightcaller” before dying in his sleep days later. Shaw now depends on trusted champions to go where his scouts vanish and uncover the dangers gathering at the kingdom’s borders."
     },
     "npc:mathrengyl-bearwalker": {
       "1": [
         {
-          "duration": 108.32979591836735,
-          "file": "Audio/Transport/full_npc_mathrengyl-bearwalker-443898dc13ca9dcbe320/1-0000.mp3",
-          "sha256": "1ef3677a1f0feccb41fe0eb69071b5c43fc69e993b2c79d9e03151e8613c1585",
+          "duration": 128.28734693877553,
+          "file": "Audio/Transport/full_npc_mathrengyl-bearwalker-c122827158052340be49/1-0000.mp3",
+          "sha256": "f54a16748b5c8a309a8994653e9814e6e10199697b06dfaa41e5827dd8df60b3",
           "start": 0
         }
       ],
@@ -1681,12 +1681,12 @@
         ]
       },
       "fullHash": "dbced4",
-      "generation": "dce086a5387779877aa8",
+      "generation": "bb216eee6fbace7dfed3",
       "hash": "9779ca",
       "source": {
-        "duration": 108.355918,
+        "duration": 128.313469,
         "file": null,
-        "sha256": "443898dc13ca9dcbe32092e65279a837f4a5b685502949f35c69bb4da85287ac"
+        "sha256": "c122827158052340be49d921307cc9027e1e29be5c09565a03d9a1dc91a16e99"
       },
       "text": "Mathrengyl Bearwalker. From Darnassus, Mathrengyl Bearwalker guides Alliance druids through spiritual trials and the art of shapeshifting. Once Fandral Staghelm's direct assistant, he now helps young druids serve across Kalimdor. Mathrengyl Bearwalker keeps his post in the Cenarion Enclave, where young druids begin their training. A respected elder of the Cenarion Circle, he sends initiates to commune with Moonglade and judges when they are ready to take animal forms. He remembers his own bewildering communion with the Great Bear Spirit. Before they enter the path of the Druid of the Claw, he asks each initiate to test their spirit against Lunaclaw, the sacred moonkin. For many years, Mathrengyl has served as Fandral Staghelm's second. He tends the Cenarion Circle's daily affairs and finds recruits for the Archdruid's plans. When Fandral sought great stores of morrowgrain, Mathrengyl arranged for returning adventurers to gather it. In private, he admitted unease about the plant's unnatural essence.\n\nMathrengyl also coordinates Alliance responses to calls from Moonglade and handles the Circle's delicate politics. Meanwhile, Fandral turns his attention to southern Kalimdor. Mathrengyl thinks more openly than Fandral Staghelm, whose pride and disdain for other races are well known. Relics from Mulgris Deepriver reached Darnassus after the druid died fighting the Scourge in the Western Plaguelands. Mathrengyl was moved to learn that the investigator was a tauren. The Cenarion Circle shares one mission, he reflected, and tauren may not have strayed as far from Cenarius's teachings as Fandral claims."
     },
@@ -8635,9 +8635,9 @@
     "subzone:strahnbrad": {
       "1": [
         {
-          "duration": 75.8595918367347,
-          "file": "Audio/Transport/full_subzone_strahnbrad-765275b470073e91955f/1-0000.mp3",
-          "sha256": "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716",
+          "duration": 83.87918367346938,
+          "file": "Audio/Transport/full_subzone_strahnbrad-a9b244349dfdcac8df7b/1-0000.mp3",
+          "sha256": "1498be3821b2552c6cd25cc0c0d98377eecf51bdf295c6247df3537b100ff341",
           "start": 0
         }
       ],
@@ -8649,12 +8649,12 @@
         ]
       },
       "fullHash": "37b0d7",
-      "generation": "0338c57e6486c2794c01",
+      "generation": "9518579e5d2e529763e1",
       "hash": "12a91c",
       "source": {
-        "duration": 75.885714,
+        "duration": 83.905306,
         "file": null,
-        "sha256": "765275b470073e91955f978144b96e23ed5d462fa9227bb5316c6b5798012554"
+        "sha256": "a9b244349dfdcac8df7b951c575696d9b67b55298405560b872c9cb05e09a95e"
       },
       "text": "Strahnbrad. Syndicate brigands hold Strahnbrad, a ruined town in the northeastern heights of the Alterac Mountains. Near the Western Plaguelands border, it has fallen into decay since Prince Arthas Menethil defended it from Blackrock orc raiders. Strahnbrad belonged to the Kingdom of Alterac until Lordaeron absorbed it after the Second War. On the eve of the Third War, Blackrock clan orcs raided the town to take human sacrifices for the Burning Legion. Prince Arthas Menethil rode to its defense with the Knights of the Silver Hand. He drove off the raiders and slew their slave master, but Strahnbrad was left bloodied. Soon after, the Scourge brought down Lordaeron, and the town was abandoned to the elements. The Syndicate uses Strahnbrad as an operations hub. Displaced Alteraci nobles and outlaws patrol the abandoned town hall and blacksmith, now their hideouts and staging grounds as they plan to reclaim their fallen realm. The Syndicate keeps supplies and captive labor in the ruins, including the orc Gol'dir. Horde scouts from Tarren Mill seek to free him."
     },
@@ -10303,11 +10303,39 @@
       367,
       541
     ],
+    "1498be3821b2552c6cd25cc0c0d98377eecf51bdf295c6247df3537b100ff341": [
+      179,
+      423,
+      606,
+      802,
+      1076,
+      1404,
+      1633,
+      1768,
+      2114,
+      2290,
+      2541,
+      2797
+    ],
     "14c80f75e214dacb009972607501d94176cb14751153424e1336b60d4e05e62e": [
       261,
       462,
       705,
       1103
+    ],
+    "1519239c30ab71555baa06b691007ea48f333931c5aaeb80389dd0cd57f99069": [
+      164,
+      317,
+      534,
+      778,
+      967,
+      1268,
+      1633,
+      1857,
+      2048,
+      2230,
+      2391,
+      2579
     ],
     "15dc88e2d78e3f33d18766c0eba32066428a8722b8a1b8e0fc778e5d67dc70f1": [
       265,
@@ -10409,24 +10437,6 @@
       1420,
       1719,
       2004
-    ],
-    "1ef3677a1f0feccb41fe0eb69071b5c43fc69e993b2c79d9e03151e8613c1585": [
-      162,
-      423,
-      682,
-      925,
-      1238,
-      1395,
-      1753,
-      1944,
-      2180,
-      2439,
-      2632,
-      2827,
-      3128,
-      3395,
-      3658,
-      3814
     ],
     "20ee26835a149a1765040678b77332178248c7a70c2881af2b3b36ea48aa981d": [
       269,
@@ -10935,17 +10945,6 @@
       447,
       742,
       932
-    ],
-    "461b7e8ee22a391f0ed010cc231e6a97a7b9de85882509fba94425ee61b11e12": [
-      245,
-      472,
-      713,
-      884,
-      1165,
-      1490,
-      1687,
-      1864,
-      2175
     ],
     "466bcdce594d1d78b04e8e915ab49b7052200ed048045629168f4c0f28b02f4f": [
       230,
@@ -12377,18 +12376,6 @@
       1968,
       2212
     ],
-    "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716": [
-      302,
-      656,
-      900,
-      1202,
-      1393,
-      1623,
-      1875,
-      2035,
-      2273,
-      2519
-    ],
     "b0912449288be3748840bf56fd078e5602bb3f8e4c5fb41a53e10535b5e2c587": [
       317,
       473,
@@ -12779,6 +12766,22 @@
       1726,
       1962,
       2144
+    ],
+    "c94d0c6c339ce10b3d0679d0f8b42fd2a09bba5e4aa303ef56bbc547bcb02423": [
+      191,
+      352,
+      547,
+      716,
+      934,
+      1317,
+      1512,
+      1712,
+      2032,
+      2186,
+      2656,
+      2838,
+      3072,
+      3306
     ],
     "c97b245492b76bfc603a0dcd1cd1fe7d7493949512406428fb4384b7b3c57e73": [
       246,
@@ -13209,16 +13212,6 @@
       1532,
       1747
     ],
-    "eeaac44cd507f0408eedeca26a88251038ab42e1120adbdf7990860f8065fcfe": [
-      178,
-      604,
-      928,
-      1088,
-      1254,
-      1525,
-      1701,
-      2000
-    ],
     "eef93dcd9445f5346921162396b98413fede70d9c41716590b675e4b97dde73b": [
       265,
       469,
@@ -13282,6 +13275,30 @@
       930,
       1190,
       1330
+    ],
+    "f54a16748b5c8a309a8994653e9814e6e10199697b06dfaa41e5827dd8df60b3": [
+      196,
+      501,
+      799,
+      991,
+      1230,
+      1503,
+      1688,
+      2092,
+      2316,
+      2461,
+      2600,
+      2885,
+      3098,
+      3339,
+      3486,
+      3680,
+      3829,
+      3974,
+      4133,
+      4307,
+      4500,
+      4667
     ],
     "f67e43e0bfa907b66c8220f70ea03991a575f0cfceff923d2598f5fd37c9ce63": [
       301,
@@ -13605,8 +13622,16 @@
     "14402c0080e3ef777bc929dafe88f7c49c0590cfb258859871d987bcad256f7f": {
       "367": 1
     },
+    "1498be3821b2552c6cd25cc0c0d98377eecf51bdf295c6247df3537b100ff341": {
+      "2114": 2,
+      "802": 1
+    },
     "14c80f75e214dacb009972607501d94176cb14751153424e1336b60d4e05e62e": {
       "261": 1
+    },
+    "1519239c30ab71555baa06b691007ea48f333931c5aaeb80389dd0cd57f99069": {
+      "1633": 2,
+      "534": 1
     },
     "15dc88e2d78e3f33d18766c0eba32066428a8722b8a1b8e0fc778e5d67dc70f1": {
       "1658": 2,
@@ -13646,11 +13671,6 @@
     "1e8adeda5df1142cf0c9d9fe0d358c6d94201bc856c55841f1d891884bbb0910": {
       "1420": 2,
       "680": 1
-    },
-    "1ef3677a1f0feccb41fe0eb69071b5c43fc69e993b2c79d9e03151e8613c1585": {
-      "1753": 2,
-      "3128": 3,
-      "682": 1
     },
     "20ee26835a149a1765040678b77332178248c7a70c2881af2b3b36ea48aa981d": {
       "1730": 2,
@@ -13848,10 +13868,6 @@
     },
     "45d98314d2c6663a4fae63310d73114a7e160b7a1babb792b9dbbbfc973254c2": {
       "447": 1
-    },
-    "461b7e8ee22a391f0ed010cc231e6a97a7b9de85882509fba94425ee61b11e12": {
-      "1490": 2,
-      "472": 1
     },
     "466bcdce594d1d78b04e8e915ab49b7052200ed048045629168f4c0f28b02f4f": {
       "364": 1
@@ -14392,10 +14408,6 @@
       "1399": 2,
       "548": 1
     },
-    "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716": {
-      "1875": 2,
-      "656": 1
-    },
     "b0912449288be3748840bf56fd078e5602bb3f8e4c5fb41a53e10535b5e2c587": {
       "317": 1
     },
@@ -14547,6 +14559,10 @@
     "c81a7ef929b8266088f7e7a8bbaaf899138747ed0d9296776aba042f930cfdab": {
       "1444": 2,
       "526": 1
+    },
+    "c94d0c6c339ce10b3d0679d0f8b42fd2a09bba5e4aa303ef56bbc547bcb02423": {
+      "2032": 3,
+      "934": 1
     },
     "c97b245492b76bfc603a0dcd1cd1fe7d7493949512406428fb4384b7b3c57e73": {
       "1668": 2,
@@ -14716,10 +14732,6 @@
       "1360": 2,
       "642": 1
     },
-    "eeaac44cd507f0408eedeca26a88251038ab42e1120adbdf7990860f8065fcfe": {
-      "1525": 3,
-      "604": 1
-    },
     "eef93dcd9445f5346921162396b98413fede70d9c41716590b675e4b97dde73b": {
       "1331": 2,
       "469": 1
@@ -14745,6 +14757,11 @@
     },
     "f50bbe3d3e38543c7eb24f83c3b799da45db029769c30df5c12893af57159e8c": {
       "540": 1
+    },
+    "f54a16748b5c8a309a8994653e9814e6e10199697b06dfaa41e5827dd8df60b3": {
+      "2092": 2,
+      "3680": 3,
+      "799": 1
     },
     "f67e43e0bfa907b66c8220f70ea03991a575f0cfceff923d2598f5fd37c9ce63": {
       "1415": 2,
@@ -14811,5 +14828,23 @@
     }
   },
   "pack": "LoreForever_Voice_Default_Alliance",
+  "retired": [
+    {
+      "file": "Audio/Transport/full_npc_elling-trias-0ba24e86347ae8ae5c9f/1-0000.mp3",
+      "sha256": "461b7e8ee22a391f0ed010cc231e6a97a7b9de85882509fba94425ee61b11e12"
+    },
+    {
+      "file": "Audio/Transport/full_npc_mathias-shaw-35c8e14b5c7a6b0aab5e/1-0000.mp3",
+      "sha256": "eeaac44cd507f0408eedeca26a88251038ab42e1120adbdf7990860f8065fcfe"
+    },
+    {
+      "file": "Audio/Transport/full_npc_mathrengyl-bearwalker-443898dc13ca9dcbe320/1-0000.mp3",
+      "sha256": "1ef3677a1f0feccb41fe0eb69071b5c43fc69e993b2c79d9e03151e8613c1585"
+    },
+    {
+      "file": "Audio/Transport/full_subzone_strahnbrad-765275b470073e91955f/1-0000.mp3",
+      "sha256": "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716"
+    }
+  ],
   "version": 1
 }

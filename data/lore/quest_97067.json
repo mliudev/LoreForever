@@ -1,0 +1,64 @@
+{
+ "key": "quest:97067",
+ "type": "quest",
+ "name": "Tip the Scales - Dezian Queenfish",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97067
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Dezian Queenfish is a prized catch you can trade for tastyfish. Someone is willing to take the royal fish off your hands, though they will only part with a few tastyfish in return.",
+ "sections": [
+  {
+   "title": "Trading the Queenfish",
+   "body": "You have a Dezian Queenfish to offer, and a trader is ready to make a deal. The fish's royal name draws a surprised remark, yet the offer stays modest. You can walk away with a few tastyfish for your trouble.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do you get for a Dezian Queenfish?",
+   "aliases": [
+    "dezian queenfish reward",
+    "what does queenfish give",
+    "queenfish trade"
+   ],
+   "answer": "You receive a few tastyfish in exchange for the Dezian Queenfish."
+  },
+  {
+   "q": "Why does the trader remark on the Dezian Queenfish?",
+   "aliases": [
+    "queenfish royalty",
+    "why queenfish",
+    "dezian queenfish dialogue"
+   ],
+   "answer": "They joke about being among royalty because of the fish's name."
+  },
+  {
+   "q": "Is a Dezian Queenfish worth much in trade?",
+   "aliases": [
+    "queenfish value",
+    "how many tastyfish",
+    "tip the scales quest"
+   ],
+   "answer": "The trader only offers a few tastyfish for it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dezian queenfish",
+  "fish",
+  "queenfish",
+  "tastyfish",
+  "tip the scales"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tip the Scales - Dezian Queenfish"
+ ]
+}

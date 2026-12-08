@@ -1,0 +1,75 @@
+{
+ "key": "quest:94888",
+ "type": "quest",
+ "name": "No Soldier Left Behind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94888
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Riftan's runners keep getting captured by Twilight scouts on their way to Farholde Keep. Amberhall wants her report, yet Riftan refuses to return while his soldiers remain locked inside the Twilight's Shroud. He needs you to free five Farholde Scouts before the valley is overrun.",
+ "sections": [
+  {
+   "title": "Prisoners in the Shroud",
+   "body": "Every runner sent to reach Farholde Keep has fallen into the hands of Twilight scouts. Sergeant Riftan cannot spare more troops to storm the Twilight's Shroud, yet he will not leave his people behind. Amberhall has sent only you to fetch his report, so Riftan asks you to rescue five Farholde Scouts first. Their cages are locked, and the keys rest on the corpses of the enemy champions.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Sergeant Riftan?",
+   "aliases": [
+    "who is riftan",
+    "sergeant riftan",
+    "who gives this quest"
+   ],
+   "answer": "Sergeant Riftan is a commander holding a position near the Twilight's Shroud. He refuses to pull back and report to Amberhall until his captured soldiers are freed."
+  },
+  {
+   "q": "Why are the Farholde Scouts imprisoned?",
+   "aliases": [
+    "why are scouts captured",
+    "what happened to the runners",
+    "farholde scouts"
+   ],
+   "answer": "Twilight scouts have captured every runner Sergeant Riftan sent to contact Farholde Keep. The prisoners are being held in cages inside the Twilight's Shroud."
+  },
+  {
+   "q": "How do you open the cages?",
+   "aliases": [
+    "where are the keys",
+    "cage keys",
+    "how to free the scouts"
+   ],
+   "answer": "You can take the cage keys from the corpses of the enemy champions inside the Twilight's Shroud."
+  },
+  {
+   "q": "Who is Amberhall?",
+   "aliases": [
+    "amberhall",
+    "who wants the report"
+   ],
+   "answer": "Amberhall is the leader waiting on Sergeant Riftan's report. Riftan resents that she sent only a single adventurer while she stays in her ivory tower."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amberhall",
+  "cage keys",
+  "farholde keep",
+  "farholde scouts",
+  "no soldier left behind",
+  "sergeant riftan",
+  "twilight scouts",
+  "twilight's shroud"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: No Soldier Left Behind"
+ ]
+}

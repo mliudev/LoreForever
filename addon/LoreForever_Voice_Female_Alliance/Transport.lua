@@ -206,7 +206,7 @@ P.transport["npc:elling-trias"] = {
   fullHash = "e7089e",
   text = "Elling Trias. In Stormwind's Trade District, Elling Trias welcomes customers to his family cheese shop. Behind its easy talk, his work as an information broker reaches across continents. Elling Trias sells fine cheese in the Trade District beside his wife Elaine and son Ben. He offers wheels to customers and chats cheerfully with townsfolk. Yet those who know the shop well understand that Trias' Cheese is also one of Stormwind's most reliable fronts. The city's steady trade lets operatives, courtiers and adventurers exchange quiet words beyond the city watch's notice. Elling Trias keeps informants and allies far beyond the reach of most shopkeepers. His ties include Master Mathias Shaw of SI:7, Church contacts such as Bishop DeLavey, and agents in Darkshire, Theramore Isle and the distant Plaguelands near Hearthglen. So when rumors rise of highway bandits or quiet movements in the countryside, Trias often pieces them together before the royal court takes notice.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_elling-trias-9264f7beea452b4a11a8/1-0000.mp3", duration = 66.324898, start = 0},
+    {file = "Audio/Transport/full_npc_elling-trias-dba6e5a6036f7ad89bb1/1-0000.mp3", duration = 85.8644898, start = 0},
   },
 }
 P.transport["npc:fandral-staghelm"] = {
@@ -510,7 +510,7 @@ P.transport["npc:mathias-shaw"] = {
   fullHash = "1d3977",
   text = "Mathias Shaw. In Old Town, Mathias Shaw directs SI:7, Stormwind’s covert intelligence agency. He sends spies and scouts from the shadows to guard the realm against conspiracies within and horrors beyond. Mathias Shaw leads Stormwind’s spies and assassins from SI:7’s hidden headquarters behind the barracks in Old Town. His covert network reaches across the Eastern Kingdoms and beyond. Loyal to the House of Wrynn, Shaw weighs each threat with care. Unseen daggers and stolen messages defend Stormwind as surely as armor and palace guards. Mathias Shaw watches threats beyond the unrest in Westfall and Elwynn. Reports of strange Forsaken operations in the Eastern Plaguelands led him to send five of his finest agents to investigate. Only one returned alive, babbling about “Nathanos” and a “Blightcaller” before dying in his sleep days later. Shaw now depends on trusted champions to go where his scouts vanish and uncover the dangers gathering at the kingdom’s borders.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_mathias-shaw-e1581efe8b9807af312c/1-0000.mp3", duration = 65.0187755, start = 0},
+    {file = "Audio/Transport/full_npc_mathias-shaw-ada1b8894cf4bcb0219c/1-0000.mp3", duration = 84.5061224, start = 0},
   },
 }
 P.transport["npc:mathrengyl-bearwalker"] = {
@@ -518,7 +518,7 @@ P.transport["npc:mathrengyl-bearwalker"] = {
   fullHash = "dbced4",
   text = "Mathrengyl Bearwalker. From Darnassus, Mathrengyl Bearwalker guides Alliance druids through spiritual trials and the art of shapeshifting. Once Fandral Staghelm's direct assistant, he now helps young druids serve across Kalimdor. Mathrengyl Bearwalker keeps his post in the Cenarion Enclave, where young druids begin their training. A respected elder of the Cenarion Circle, he sends initiates to commune with Moonglade and judges when they are ready to take animal forms. He remembers his own bewildering communion with the Great Bear Spirit. Before they enter the path of the Druid of the Claw, he asks each initiate to test their spirit against Lunaclaw, the sacred moonkin. For many years, Mathrengyl has served as Fandral Staghelm's second. He tends the Cenarion Circle's daily affairs and finds recruits for the Archdruid's plans. When Fandral sought great stores of morrowgrain, Mathrengyl arranged for returning adventurers to gather it. In private, he admitted unease about the plant's unnatural essence.\n\nMathrengyl also coordinates Alliance responses to calls from Moonglade and handles the Circle's delicate politics. Meanwhile, Fandral turns his attention to southern Kalimdor. Mathrengyl thinks more openly than Fandral Staghelm, whose pride and disdain for other races are well known. Relics from Mulgris Deepriver reached Darnassus after the druid died fighting the Scourge in the Western Plaguelands. Mathrengyl was moved to learn that the investigator was a tauren. The Cenarion Circle shares one mission, he reflected, and tauren may not have strayed as far from Cenarius's teachings as Fandral claims.",
   ["1"] = {
-    {file = "Audio/Transport/full_npc_mathrengyl-bearwalker-ee237d42ea91b53f3d4b/1-0000.mp3", duration = 118.700408, start = 0},
+    {file = "Audio/Transport/full_npc_mathrengyl-bearwalker-f94f0353dfddfbf4d486/1-0000.mp3", duration = 128.626939, start = 0},
   },
 }
 P.transport["npc:motega-firemane"] = {
@@ -2662,7 +2662,7 @@ P.transport["subzone:strahnbrad"] = {
   fullHash = "37b0d7",
   text = "Strahnbrad. Syndicate brigands hold Strahnbrad, a ruined town in the northeastern heights of the Alterac Mountains. Near the Western Plaguelands border, it has fallen into decay since Prince Arthas Menethil defended it from Blackrock orc raiders. Strahnbrad belonged to the Kingdom of Alterac until Lordaeron absorbed it after the Second War. On the eve of the Third War, Blackrock clan orcs raided the town to take human sacrifices for the Burning Legion. Prince Arthas Menethil rode to its defense with the Knights of the Silver Hand. He drove off the raiders and slew their slave master, but Strahnbrad was left bloodied. Soon after, the Scourge brought down Lordaeron, and the town was abandoned to the elements. The Syndicate uses Strahnbrad as an operations hub. Displaced Alteraci nobles and outlaws patrol the abandoned town hall and blacksmith, now their hideouts and staging grounds as they plan to reclaim their fallen realm. The Syndicate keeps supplies and captive labor in the ruins, including the orc Gol'dir. Horde scouts from Tarren Mill seek to free him.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_strahnbrad-3edae14527188bd47b7b/1-0000.mp3", duration = 79.7518367, start = 0},
+    {file = "Audio/Transport/full_subzone_strahnbrad-f61e2b03d851c8601146/1-0000.mp3", duration = 85.6816327, start = 0},
   },
 }
 P.transport["subzone:sun-rock-retreat"] = {

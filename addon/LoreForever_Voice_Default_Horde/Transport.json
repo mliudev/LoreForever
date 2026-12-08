@@ -2681,9 +2681,9 @@
     "subzone:brightwater-lake": {
       "1": [
         {
-          "duration": 42.21387755102041,
-          "file": "Audio/Transport/full_subzone_brightwater-lake-3d56bc46ac782f80c39c/1-0000.mp3",
-          "sha256": "b89a415512574b3a81b873e36c8d1bfdb9a2492b69b96dba3fb194c7d537593e",
+          "duration": 47.986938775510204,
+          "file": "Audio/Transport/full_subzone_brightwater-lake-f4f2b5cab7d16b220597/1-0000.mp3",
+          "sha256": "30a50b7b0d2b9df37cfe5bdb2833a8cf6dd3a2e3a364efdab709240a9bf58b58",
           "start": 0
         }
       ],
@@ -2695,12 +2695,12 @@
         ]
       },
       "fullHash": "4648d2",
-      "generation": "b20e3e5066307a38c213",
+      "generation": "db1fef764f6d79f497a8",
       "hash": "4648d2",
       "source": {
-        "duration": 42.24,
+        "duration": 48.013061,
         "file": null,
-        "sha256": "3d56bc46ac782f80c39cce96c67b008b05fd3ab015ce5fe73a55aceea16a53cd"
+        "sha256": "f4f2b5cab7d16b220597ff4bb0c0e351ff0abf497c68aefcb944016d395bccac"
       },
       "text": "Brightwater Lake. Across Tirisfal's lowlands, Brightwater Lake lies cold and dark northeast of Brill. Once a retreat for Lordaeron, it now surrounds an island where a lone necromancer conducts forbidden research. Brightwater Lake spreads across northern Tirisfal between Brill and the Scarlet Watch Post. Under the Kingdom of Lordaeron, its shores offered a quiet country haven. That peace is gone. The Plaguelands lie to the east, and grey skies hang over the lake's murky, chilled waters. Withered trees line the shore, where murlocs and hostile undead roam."
     },
@@ -6711,9 +6711,9 @@
     "subzone:strahnbrad": {
       "1": [
         {
-          "duration": 75.8595918367347,
-          "file": "Audio/Transport/full_subzone_strahnbrad-765275b470073e91955f/1-0000.mp3",
-          "sha256": "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716",
+          "duration": 83.87918367346938,
+          "file": "Audio/Transport/full_subzone_strahnbrad-a9b244349dfdcac8df7b/1-0000.mp3",
+          "sha256": "1498be3821b2552c6cd25cc0c0d98377eecf51bdf295c6247df3537b100ff341",
           "start": 0
         }
       ],
@@ -6725,12 +6725,12 @@
         ]
       },
       "fullHash": "37b0d7",
-      "generation": "0338c57e6486c2794c01",
+      "generation": "9518579e5d2e529763e1",
       "hash": "12a91c",
       "source": {
-        "duration": 75.885714,
+        "duration": 83.905306,
         "file": null,
-        "sha256": "765275b470073e91955f978144b96e23ed5d462fa9227bb5316c6b5798012554"
+        "sha256": "a9b244349dfdcac8df7b951c575696d9b67b55298405560b872c9cb05e09a95e"
       },
       "text": "Strahnbrad. Syndicate brigands hold Strahnbrad, a ruined town in the northeastern heights of the Alterac Mountains. Near the Western Plaguelands border, it has fallen into decay since Prince Arthas Menethil defended it from Blackrock orc raiders. Strahnbrad belonged to the Kingdom of Alterac until Lordaeron absorbed it after the Second War. On the eve of the Third War, Blackrock clan orcs raided the town to take human sacrifices for the Burning Legion. Prince Arthas Menethil rode to its defense with the Knights of the Silver Hand. He drove off the raiders and slew their slave master, but Strahnbrad was left bloodied. Soon after, the Scourge brought down Lordaeron, and the town was abandoned to the elements. The Syndicate uses Strahnbrad as an operations hub. Displaced Alteraci nobles and outlaws patrol the abandoned town hall and blacksmith, now their hideouts and staging grounds as they plan to reclaim their fallen realm. The Syndicate keeps supplies and captive labor in the ruins, including the orc Gol'dir. Horde scouts from Tarren Mill seek to free him."
     },
@@ -7944,6 +7944,20 @@
       1776,
       2009
     ],
+    "1498be3821b2552c6cd25cc0c0d98377eecf51bdf295c6247df3537b100ff341": [
+      179,
+      423,
+      606,
+      802,
+      1076,
+      1404,
+      1633,
+      1768,
+      2114,
+      2290,
+      2541,
+      2797
+    ],
     "15dc88e2d78e3f33d18766c0eba32066428a8722b8a1b8e0fc778e5d67dc70f1": [
       265,
       430,
@@ -8261,6 +8275,15 @@
     "2ff1054629ac25ab0cefc96e52a73bbd89686dd0b0e881a9dc1bc537d601348c": [
       288,
       476
+    ],
+    "30a50b7b0d2b9df37cfe5bdb2833a8cf6dd3a2e3a364efdab709240a9bf58b58": [
+      229,
+      420,
+      739,
+      898,
+      1111,
+      1326,
+      1615
     ],
     "30ea31dd4249d21dc736309d21b23796e1942b29a2218785183a79ae2f283bcb": [
       296,
@@ -9584,18 +9607,6 @@
       1968,
       2212
     ],
-    "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716": [
-      302,
-      656,
-      900,
-      1202,
-      1393,
-      1623,
-      1875,
-      2035,
-      2273,
-      2519
-    ],
     "b04f2e61c08805eb30fb751d23a7b321cd5a1472d9309b5a66911e977cf1eab3": [
       310,
       638,
@@ -9732,12 +9743,6 @@
       614,
       807,
       1050
-    ],
-    "b89a415512574b3a81b873e36c8d1bfdb9a2492b69b96dba3fb194c7d537593e": [
-      295,
-      632,
-      889,
-      1093
     ],
     "b97ea5eef6f36876263c3c77c8de811c2aaa54e9a71718c569ba2f1415c7ebd2": [
       259,
@@ -10553,6 +10558,10 @@
       "1525": 2,
       "677": 1
     },
+    "1498be3821b2552c6cd25cc0c0d98377eecf51bdf295c6247df3537b100ff341": {
+      "2114": 2,
+      "802": 1
+    },
     "15dc88e2d78e3f33d18766c0eba32066428a8722b8a1b8e0fc778e5d67dc70f1": {
       "1658": 2,
       "430": 1
@@ -10683,6 +10692,9 @@
     },
     "2ff1054629ac25ab0cefc96e52a73bbd89686dd0b0e881a9dc1bc537d601348c": {
       "288": 1
+    },
+    "30a50b7b0d2b9df37cfe5bdb2833a8cf6dd3a2e3a364efdab709240a9bf58b58": {
+      "739": 1
     },
     "30ea31dd4249d21dc736309d21b23796e1942b29a2218785183a79ae2f283bcb": {
       "1467": 2,
@@ -11174,10 +11186,6 @@
       "1399": 2,
       "548": 1
     },
-    "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716": {
-      "1875": 2,
-      "656": 1
-    },
     "b04f2e61c08805eb30fb751d23a7b321cd5a1472d9309b5a66911e977cf1eab3": {
       "1470": 2,
       "2399": 3,
@@ -11224,9 +11232,6 @@
     },
     "b82561351c96d079b4717fc70e2f12e1b1b41d13959915e4577e8e7056e7976f": {
       "461": 1
-    },
-    "b89a415512574b3a81b873e36c8d1bfdb9a2492b69b96dba3fb194c7d537593e": {
-      "632": 1
     },
     "b97ea5eef6f36876263c3c77c8de811c2aaa54e9a71718c569ba2f1415c7ebd2": {
       "1051": 2,
@@ -11506,5 +11511,15 @@
     }
   },
   "pack": "LoreForever_Voice_Default_Horde",
+  "retired": [
+    {
+      "file": "Audio/Transport/full_subzone_brightwater-lake-3d56bc46ac782f80c39c/1-0000.mp3",
+      "sha256": "b89a415512574b3a81b873e36c8d1bfdb9a2492b69b96dba3fb194c7d537593e"
+    },
+    {
+      "file": "Audio/Transport/full_subzone_strahnbrad-765275b470073e91955f/1-0000.mp3",
+      "sha256": "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716"
+    }
+  ],
   "version": 1
 }

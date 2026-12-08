@@ -830,7 +830,7 @@ P.transport["subzone:brightwater-lake"] = {
   fullHash = "4648d2",
   text = "Brightwater Lake. Across Tirisfal's lowlands, Brightwater Lake lies cold and dark northeast of Brill. Once a retreat for Lordaeron, it now surrounds an island where a lone necromancer conducts forbidden research. Brightwater Lake spreads across northern Tirisfal between Brill and the Scarlet Watch Post. Under the Kingdom of Lordaeron, its shores offered a quiet country haven. That peace is gone. The Plaguelands lie to the east, and grey skies hang over the lake's murky, chilled waters. Withered trees line the shore, where murlocs and hostile undead roam.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_brightwater-lake-3868dc2bcba8cdd0f15b/1-0000.mp3", duration = 42.8930612, start = 0},
+    {file = "Audio/Transport/full_subzone_brightwater-lake-c9008974bcfd481dbd22/1-0000.mp3", duration = 47.7257143, start = 0},
   },
 }
 P.transport["subzone:brill"] = {
@@ -2070,7 +2070,7 @@ P.transport["subzone:strahnbrad"] = {
   fullHash = "37b0d7",
   text = "Strahnbrad. Syndicate brigands hold Strahnbrad, a ruined town in the northeastern heights of the Alterac Mountains. Near the Western Plaguelands border, it has fallen into decay since Prince Arthas Menethil defended it from Blackrock orc raiders. Strahnbrad belonged to the Kingdom of Alterac until Lordaeron absorbed it after the Second War. On the eve of the Third War, Blackrock clan orcs raided the town to take human sacrifices for the Burning Legion. Prince Arthas Menethil rode to its defense with the Knights of the Silver Hand. He drove off the raiders and slew their slave master, but Strahnbrad was left bloodied. Soon after, the Scourge brought down Lordaeron, and the town was abandoned to the elements. The Syndicate uses Strahnbrad as an operations hub. Displaced Alteraci nobles and outlaws patrol the abandoned town hall and blacksmith, now their hideouts and staging grounds as they plan to reclaim their fallen realm. The Syndicate keeps supplies and captive labor in the ruins, including the orc Gol'dir. Horde scouts from Tarren Mill seek to free him.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_strahnbrad-3edae14527188bd47b7b/1-0000.mp3", duration = 79.7518367, start = 0},
+    {file = "Audio/Transport/full_subzone_strahnbrad-f61e2b03d851c8601146/1-0000.mp3", duration = 85.6816327, start = 0},
   },
 }
 P.transport["subzone:sun-rock-retreat"] = {

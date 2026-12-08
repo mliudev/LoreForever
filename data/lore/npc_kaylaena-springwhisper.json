@@ -1,0 +1,65 @@
+{
+ "key": "npc:kaylaena-springwhisper",
+ "type": "npc",
+ "name": "Kaylaena Springwhisper",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "In the Tainted Foothills, Kaylaena Springwhisper runs a cluttered hillside workshop. The elven tinker salvages Third War wreckage to finish her late mentor Yaely's remotely piloted Glaive Thrower.",
+ "sections": [
+  {
+   "title": "Yaely's Workshop",
+   "body": "Before the Battle of Mount Hyjal, an engineer named Yaely kept gyrocopters and flying machines flying while urging conservation against overlogging. Kaylaena supported her forestry efforts and learned engineering in return. When Yaely died defending the front lines, Kaylaena buried her to the east and kept the shop alive.\n\nSpare parts from ruined war machines and shipments from Nami in Everlook keep the workbench humming.",
+   "spoiler": 0
+  },
+  {
+   "title": "Artillery Against the Skies",
+   "body": "Though the workshop looks disorderly without Yaely to tidy it, Kaylaena stayed focused on her mentor's last blueprint. She wired battery cells, gears, and a console to steer an enhanced Glaive Thrower from cover.\n\nWhen the fel chimaera Ghansurok terrorized travelers along the ridge, Kaylaena used that artillery to drive the beast away.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who was Kaylaena Springwhisper's mentor?",
+   "aliases": [
+    "yaely",
+    "kaylaena mentor"
+   ],
+   "answer": "Kaylaena learned engineering from Yaely, a veteran engineer of the Deeprun Tram guild who died defending Mount Hyjal."
+  },
+  {
+   "q": "Where is Kaylaena Springwhisper's workshop?",
+   "aliases": [
+    "kaylaena workshop",
+    "where is kaylaena"
+   ],
+   "answer": "Kaylaena runs her workshop on the hillsides of the Tainted Foothills in lower Mount Hyjal."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, you appreciate how Kaylaena repurposes Third War salvage and mana cells to finish Yaely's Glaive Thrower."
+  }
+ ],
+ "keywords": [
+  "engineering",
+  "glaive thrower",
+  "kaylaena springwhisper",
+  "mount hyjal",
+  "tainted foothills",
+  "yaely"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:tainted-foothills",
+  "npc:ketharas"
+ ],
+ "attribution": [
+  "In-game lore: Kaylaena Springwhisper"
+ ],
+ "style": 2
+}

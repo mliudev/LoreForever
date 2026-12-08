@@ -1,0 +1,64 @@
+{
+ "key": "quest:97066",
+ "type": "quest",
+ "name": "Tip the Scales - Brownell's Blue Striped Racer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97066
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A trade is on the table for Brownell's Blue Striped Racers. If you bring a few of those fish, you can swap them for tastyfish.",
+ "sections": [
+  {
+   "title": "Trading for tastyfish",
+   "body": "Anyone holding Brownell's Blue Striped Racers can strike a simple deal. Hand over a few of the striped fish, and you'll walk away with tastyfish in return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I need to trade?",
+   "aliases": [
+    "what fish needed",
+    "brownell's blue striped racer",
+    "striped racers"
+   ],
+   "answer": "You need a few Brownell's Blue Striped Racers to make the swap."
+  },
+  {
+   "q": "What do I get in return?",
+   "aliases": [
+    "what do i get back",
+    "what do i get",
+    "tastyfish"
+   ],
+   "answer": "You receive a few tastyfish when you hand over the Striped Racers."
+  },
+  {
+   "q": "How does the deal work?",
+   "aliases": [
+    "how to trade",
+    "tip the scales"
+   ],
+   "answer": "Bring a few Striped Racers and exchange them for tastyfish."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brownell's blue striped racer",
+  "fish",
+  "striped racer",
+  "tastyfish",
+  "tip the scales",
+  "trade"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tip the Scales - Brownell's Blue Striped Racer"
+ ]
+}

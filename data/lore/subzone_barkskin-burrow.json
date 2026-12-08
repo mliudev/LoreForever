@@ -1,0 +1,70 @@
+{
+ "key": "subzone:barkskin-burrow",
+ "type": "subzone",
+ "name": "Barkskin Burrow",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "Deep in Mount Hyjal, Barkskin Burrow shelters the last uncorrupted furbolgs on the mountain. Unlike the Deadwood tribe, the Barkskin still stand free of demonic rot, though they guard their home fiercely against outsiders.",
+ "sections": [
+  {
+   "title": "Sanctuary of the Furbolgs",
+   "body": "Winding earthen tunnels beneath the mountain trees house the Barkskin tribe. Elder Mistpaw and Elder Pinespeaker counsel their kin to honor the mountain and heed what it says. Warriors such as Brerufa stand watch at the approach, wary of tricks from strangers.\n\nOutsiders find cold welcomes at first, yet patience opens the burrow's doors. Travelers win trust by bringing bear berries for Osi Mistpaw, gathering Moonveil Moss for Suma Mossmane, and driving back Deadwood raiders.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who lives in Barkskin Burrow?",
+   "aliases": [
+    "barkskin furbolgs",
+    "who lives in barkskin burrow"
+   ],
+   "answer": "The Barkskin furbolg tribe lives in Barkskin Burrow on Mount Hyjal. Their leaders include Elder Mistpaw, Elder Pinespeaker, and the warrior Brerufa."
+  },
+  {
+   "q": "Why are the Barkskin wary of outsiders?",
+   "aliases": [
+    "barkskin hostile",
+    "why barkskin distrust outsiders"
+   ],
+   "answer": "Many mortals assume all furbolgs carry the same corruption as the Deadwood. Fear of betrayal drives the Barkskin to strike first until travelers prove their good faith."
+  },
+  {
+   "q": "How do travelers earn the Barkskin tribe's trust?",
+   "aliases": [
+    "barkskin trust",
+    "barkskin reputation"
+   ],
+   "answer": "Travelers earn goodwill by rescuing Barkskin captives, slaying Deadwood raiders, and gathering bear berries, herbs, and Moonveil Moss for the burrow."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you see how the Barkskin preserve old mountain traditions while the Deadwood fall to fel corruption."
+  }
+ ],
+ "keywords": [
+  "barkskin burrow",
+  "barkskin",
+  "brerufa",
+  "elder mistpaw",
+  "furbolg",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:deadwood-den",
+  "npc:brerufa",
+  "npc:elder-mistpaw",
+  "quest:91696",
+  "quest:91697"
+ ],
+ "attribution": [
+  "In-game lore: Barkskin Burrow"
+ ],
+ "style": 2
+}

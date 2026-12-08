@@ -1,0 +1,65 @@
+{
+ "key": "quest:93574",
+ "type": "quest",
+ "name": "Corpsefeeder's Carapace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93574
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have pried a heavy piece of Corpsefeeder's Carapace from the fallen worm. Though huge, the shell is ordinary and not the work of any cruel experiment. Only a collector would want such a trophy, leaving you to search for someone nearby who might take it.",
+ "sections": [
+  {
+   "title": "An Ordinary Trophy",
+   "body": "The Corpsefeeder's Carapace weighs heavy in your pack, yet it holds no dark secret. The giant worm was neither bred to devour all things nor shaped by foul magic. It is simply a massive, impressive shell.\n\nA collector might still prize such a find. Few beings walk these parts besides the centaur, so you must look closely to find anyone willing to take it off your hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Corpsefeeder's Carapace?",
+   "aliases": [
+    "what is the carapace",
+    "corpsefeeder shell"
+   ],
+   "answer": "Corpsefeeder's Carapace is a massive, heavy piece of shell taken from a slain worm. Despite its size, it is an ordinary shell with no signs of cruel experiments or careful breeding."
+  },
+  {
+   "q": "Why would anyone want Corpsefeeder's Carapace?",
+   "aliases": [
+    "who wants the carapace",
+    "why keep the shell"
+   ],
+   "answer": "The shell has no special power, so only a collector would have any use for an impressive trophy of its size."
+  },
+  {
+   "q": "Who is around here to take the carapace?",
+   "aliases": [
+    "who buys corpsefeeder carapace",
+    "where to take the shell"
+   ],
+   "answer": "Aside from the centaur, few beings seem to be alive in the area, making a willing collector hard to find."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "carapace",
+  "centaur",
+  "collector",
+  "corpsefeeder",
+  "kog'thug",
+  "shell",
+  "worm"
+ ],
+ "related": [
+  "topic:centaur"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corpsefeeder's Carapace"
+ ]
+}

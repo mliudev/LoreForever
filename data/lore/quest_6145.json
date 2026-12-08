@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Nathanos Blightcaller wants the Crimson Courier hunted down in the Eastern Plaguelands. The Courier carries the Grand Crusader's Command, and Nathanos needs it in his hands. Once you recover the command, you are to bring it back to him for further instruction.",
+ "summary": "Varimathras sends you to the Eastern Plaguelands to hunt down the Crimson Courier. The Courier carries the Grand Crusader's Command, and once you recover it, you are to take it to Nathanos Blightcaller for further instruction.",
  "sections": [
   {
    "title": "Hunting the Courier",
-   "body": "Your path leads back into the Eastern Plaguelands, where the Crimson Courier is on the move. You are to track the Courier down, slay them, and seize the Grand Crusader's Command. Nathanos Blightcaller is waiting for that command, and he will tell you what comes next once you bring it to him.",
+   "body": "Varimathras's Deathstalkers have traced a daily Scarlet Crusade report moving from Stratholme toward Tyr's Hand. Track the courier across the Eastern Plaguelands, slay them, and seize the Grand Crusader's Command. Nathanos Blightcaller is waiting for that command, and he will tell you what comes next once you bring it to him.",
    "spoiler": 0
   }
  ],
@@ -26,7 +26,7 @@
     "who gives crimson courier",
     "who wants the courier"
    ],
-   "answer": "Nathanos Blightcaller sends you to track down and kill the Crimson Courier."
+   "answer": "Varimathras sends you to track down the Crimson Courier and bring the Grand Crusader's Command to Nathanos Blightcaller."
   },
   {
    "q": "Where is the Crimson Courier?",

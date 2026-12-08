@@ -1,0 +1,60 @@
+{
+ "key": "npc:maerion-thaelemaches",
+ "type": "npc",
+ "name": "Maerion Thaelemaches",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "Abandoned in Dae'gun during the Third War, Maerion Thaelemaches lives on for vengeance. Cursed to watch demons ravage the ruins, he turns runic fire and felhound spikes against the Burning Legion.",
+ "sections": [
+  {
+   "title": "Left Behind to Endure",
+   "body": "Thrown aside bleeding so a retreating army could buy moments of escape, Maerion was meant to perish on Mount Hyjal. Instead, he endured in silence, watching ever-burning demons finish what mortal steel could not.\n\nEven as Horde and Alliance forces return to the mountain, he guards his bitterness closely and warns that defeat's full depth would consume the unwary.",
+   "spoiler": 0
+  },
+  {
+   "title": "Runic Fire from the Tower",
+   "body": "Seeing war stir anew, Maerion binds spikes taken from Defiling Hounds with runic fire to craft Explosive Runeshards. He leads trusted allies up the ruined Horde Mage Tower overlooking Dae'gun.\n\nWhen the first shard falls from the tower's height, Maerion launches his ambush from the shadows and shatters demon armor below.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Maerion Thaelemaches hate the Burning Legion so fiercely?",
+   "aliases": [
+    "maerion backstory",
+    "maerion thaelemaches"
+   ],
+   "answer": "Maerion was left bleeding in Dae'gun so an army could flee during the war, and he was cursed to endure while watching demons ravage the ruins."
+  },
+  {
+   "q": "How does Maerion Thaelemaches fight the demons in Dae'gun?",
+   "aliases": [
+    "maerion mage tower",
+    "maerion runeshards"
+   ],
+   "answer": "He binds felhound spikes with runic fire into Explosive Runeshards and rains destruction on demons from atop the Horde Mage Tower in Dae'gun."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dae'gun",
+  "defiling hounds",
+  "maerion thaelemaches",
+  "mount hyjal",
+  "runeshards"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:dae-gun",
+  "quest:97009",
+  "quest:97010"
+ ],
+ "attribution": [
+  "In-game lore: Maerion Thaelemaches"
+ ],
+ "style": 2
+}

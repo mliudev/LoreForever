@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Uthek the Wise needs Tears of Theradras to fight the Magram's necromancy in Gelkis Village. He sends you into the cave at the heart of the village to ask Mulara for the crystals. With them, Uthek plans a ritual to forge a weapon that can disrupt Magram spells before Nerlokh is left unguarded too long.",
+ "summary": "Uthek the Wise needs Tears of Theradras to fight the Magram's necromancy in Gelkis Village. She sends you into the cave at the heart of the village to ask Mulara for the crystals. With them, Uthek plans a ritual to forge a weapon that can disrupt Magram spells before Nerlokh is left unguarded too long.",
  "sections": [
   {
    "title": "Crystals for the Ritual",
@@ -26,7 +26,7 @@
     "why tears of theradras",
     "what are the crystals for"
    ],
-   "answer": "Uthek the Wise plans to use the Tears of Theradras in a ritual. He hopes to create a weapon that can disrupt the Magram's necromancy."
+   "answer": "Uthek the Wise plans to use the Tears of Theradras in a ritual. She hopes to create a weapon that can disrupt the Magram's necromancy."
   },
   {
    "q": "Where is Mulara?",
@@ -34,7 +34,7 @@
     "mulara location",
     "where to find mulara"
    ],
-   "answer": "Mulara is inside the cave at the heart of Gelkis Village. Uthek the Wise sends you there to ask for the crystals on his behalf."
+   "answer": "Mulara is inside the cave at the heart of Gelkis Village. Uthek the Wise sends you there to ask for the crystals on her behalf."
   },
   {
    "q": "Who is Nerlokh?",

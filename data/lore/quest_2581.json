@@ -1,0 +1,63 @@
+{
+ "key": "quest:2581",
+ "type": "quest",
+ "name": "Snickerfang Jowls",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2581
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Drazial is asking you to gather three Snickerfang Jowls. He also needs two Blasted Boar Lungs and one Scorpok Pincer.",
+ "sections": [
+  {
+   "title": "Parts for Bloodmage Drazial",
+   "body": "Bloodmage Drazial wants you to bring him parts from beasts of the wild. You are to collect three Snickerfang Jowls, two Blasted Boar Lungs, and one Scorpok Pincer and deliver them to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Snickerfang Jowls?",
+   "aliases": [
+    "who gives snickerfang jowls",
+    "who is this quest for"
+   ],
+   "answer": "Bloodmage Drazial is the one asking for the Snickerfang Jowls."
+  },
+  {
+   "q": "What do I need to bring to Bloodmage Drazial?",
+   "aliases": [
+    "what does bloodmage drazial want",
+    "snickerfang jowls items"
+   ],
+   "answer": "You need to bring him three Snickerfang Jowls, two Blasted Boar Lungs, and one Scorpok Pincer."
+  },
+  {
+   "q": "How many Snickerfang Jowls does Bloodmage Drazial need?",
+   "aliases": [
+    "how many jowls",
+    "snickerfang jowls count"
+   ],
+   "answer": "Bloodmage Drazial asks for three Snickerfang Jowls."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted boar lungs",
+  "bloodmage drazial",
+  "jowls",
+  "scorpok pincer",
+  "snickerfang jowls"
+ ],
+ "related": [
+  "npc:bloodmage-drazial"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Snickerfang Jowls"
+ ]
+}

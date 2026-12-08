@@ -1,0 +1,64 @@
+{
+ "key": "subzone:summit-of-eternity",
+ "type": "subzone",
+ "name": "Summit of Eternity",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "At the crown of Mount Hyjal, the Summit of Eternity surrounds Nordrassil and the Well of Eternity. Loyal druids hold an embattled camp here while the Blackthorne Pact threatens the Wild Gods above.",
+ "sections": [
+  {
+   "title": "Holdout Beneath the World Tree",
+   "body": "After falling back from Nordrassil Lodge, the Guardians of Hyjal established a forward camp near the peak. Flight Master Fayran Elthas links the camp to the foothills below. Innkeeper Sebelia, smith Toron Rockhoof and Lenedil Moonwing tend weary defenders there.\n\nTiala Whitemane, Thisalee Crow and Marn Euhorn lead the struggle against apostate druids calling themselves the Blackthorne Pact. While wards and thorn barricades hold the camp, defenders tend Nordrassil's roots and soothe Archimonde's lingering dread.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who holds the Summit of Eternity?",
+   "aliases": [
+    "who is at summit of eternity",
+    "guardians of hyjal summit"
+   ],
+   "answer": "The Guardians of Hyjal, including Tiala Whitemane, Thisalee Crow, and Marn Euhorn, hold a camp on the Summit of Eternity while fighting the Blackthorne Pact."
+  },
+  {
+   "q": "Are there flight routes and supplies at the Summit of Eternity?",
+   "aliases": [
+    "summit of eternity flight",
+    "summit of eternity inn"
+   ],
+   "answer": "Yes. Flight Master Fayran Elthas flies between the Summit of Eternity and the Tainted Foothills, and Innkeeper Sebelia and Toron Rockhoof keep supplies there."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you stand at the heart of your order's history beneath Nordrassil, where apostate kin now threaten the Wild Gods."
+  }
+ ],
+ "keywords": [
+  "blackthorne pact",
+  "mount hyjal",
+  "nordrassil",
+  "summit of eternity",
+  "tiala whitemane",
+  "well of eternity"
+ ],
+ "related": [
+  "zone:hyjal",
+  "dungeon:hyjal-summit",
+  "npc:tiala-whitemane",
+  "quest:90647",
+  "quest:92169",
+  "quest:92833",
+  "quest:96302",
+  "quest:96303"
+ ],
+ "attribution": [
+  "In-game lore: Summit of Eternity"
+ ],
+ "style": 2
+}

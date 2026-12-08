@@ -1,0 +1,65 @@
+{
+ "key": "quest:94251",
+ "type": "quest",
+ "name": "Craftsman's Writ: Phoenix Pants",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94251
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A craftsman's writ in faded ink calls for one pair of Phoenix Pants. The note names a delivery point and promises payment, and it can be passed along to another bearer. You must bring both the pants and the writ itself to settle the order.",
+ "sections": [
+  {
+   "title": "An Order in Faded Ink",
+   "body": "The customer's mark on your map shows where the Phoenix Pants must go. You carry the transferable writ with you, since the buyer will not settle the trade without it. When you arrive, the recipient eyes the gaudy trousers and wonders if you lost your way. Even so, they agree to take the pants off your hands for the next traveler who needs a pair.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what do i need",
+    "phoenix pants writ",
+    "what is requested"
+   ],
+   "answer": "The note asks for one pair of Phoenix Pants, delivered to the place marked on your map."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is it transferable",
+    "trade writ",
+    "give writ away"
+   ],
+   "answer": "Yes, the writing at the bottom marks the writ as transferable."
+  },
+  {
+   "q": "Do I need to keep the writ on me?",
+   "aliases": [
+    "keep the writ",
+    "must i carry the note",
+    "deliver without writ"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the pants to complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "phoenix pants",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Phoenix Pants"
+ ]
+}

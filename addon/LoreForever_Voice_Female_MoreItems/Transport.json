@@ -939,9 +939,9 @@
     "item:balnir-snapdragons": {
       "1": [
         {
-          "duration": 65.77632653061225,
-          "file": "Audio/Transport/full_item_balnir-snapdragons-070378da76b13d5b2cc6/1-0000.mp3",
-          "sha256": "cbf9764ecd85335cf11df651cd36af004033fe9bdee2f17d74a2738ed4641b4a",
+          "duration": 76.19918367346939,
+          "file": "Audio/Transport/full_item_balnir-snapdragons-0a7057d1042e7f21ca1b/1-0000.mp3",
+          "sha256": "5b020e401d419295d47ad6f64bad78e63bae6cea5f0696c0ed1cdd3eec172c38",
           "start": 0
         }
       ],
@@ -953,12 +953,12 @@
         ]
       },
       "fullHash": "36598c",
-      "generation": "3e64722d02f9b781f198",
+      "generation": "1bc311231b739de7d997",
       "hash": "36598c",
       "source": {
-        "duration": 65.802449,
+        "duration": 76.199184,
         "file": null,
-        "sha256": "070378da76b13d5b2cc630864acfe8448bebcb08170dcff9f0a5397430558876"
+        "sha256": "0a7057d1042e7f21ca1bda129d4a89f6d7789133685fe35a6ae5ab02009e8690"
       },
       "text": "Balnir Snapdragons. At Balnir Farmstead, snapdragons still bloom as the Scourge's corruption presses toward Tirisfal Glades. The Forsaken study their sensitivity to magic to watch that corruption's spread. Balnir Snapdragons still bloom in the garden of Balnir Farmstead in eastern Tirisfal Glades. The homestead lies in ruin after Lordaeron fell and the Scourge rose. To the east, the Plaguelands border Tirisfal. The Lich King's blight presses against the region here, and the flowers give the Forsaken a place to watch its spread. Balnir Snapdragons are unusually sensitive to atmospheric magic, so they serve as living barometers for magical blights. Anastasia Hartwell and the Forsaken mages in the Undercity seek fresh flowers from the farmstead's window boxes. They send them to the Royal Apothecary Society for study, hoping to measure how far the Lich King's plague has seeped across the border into Tirisfal's soil."
     },
@@ -14095,9 +14095,9 @@
     "item:scarlet-crusade-documents": {
       "1": [
         {
-          "duration": 91.5330612244898,
-          "file": "Audio/Transport/full_item_scarlet-crusade-documents-f4ad792a1b82ec10d1f5/1-0000.mp3",
-          "sha256": "c5d07a6a2e473788a096a59d3b1e1322f918d91c438825d2c7c8760089d49c17",
+          "duration": 97.3061224489796,
+          "file": "Audio/Transport/full_item_scarlet-crusade-documents-359bfa2655ba4df1780a/1-0000.mp3",
+          "sha256": "91d37ec01cc40199a03ebaadb1a84830c8c0b2cb8a5b11f8b4e9f494ba1c526d",
           "start": 0
         }
       ],
@@ -14109,12 +14109,12 @@
         ]
       },
       "fullHash": "844b42",
-      "generation": "f500c92d8bff2e28b1c2",
+      "generation": "40f62005581749f009e4",
       "hash": "844b42",
       "source": {
-        "duration": 91.559184,
+        "duration": 97.306122,
         "file": null,
-        "sha256": "f4ad792a1b82ec10d1f5b5d7f3f386cf931447abb96aad4db8a4cb96cad1432d"
+        "sha256": "359bfa2655ba4df1780ae42125a07596941e36ee7bf06dcbcea7285a63ad76e8"
       },
       "text": "Scarlet Crusade Documents. At the Crusade's camp near Deathknell, Scarlet Crusade Documents pass through Tirisfal in a messenger's hands. Their orders name field commanders and direct their forces, giving the Forsaken intelligence on Scarlet positions across the Glades. Meven Korgal carried the documents from the Crusade's encampment southeast of Deathknell. The Highlord's orders direct the captains of the Crusade's Tirisfal Regional Command. Captain Perrine must fortify the southwest tower and gather information on the undead in Brill.\n\nCaptain Vachon must crush undead movement near the northern tower, while Captain Melrose watches the borders of the Plaguelands. The orders name Scarlet field officers, their posts, and their duties across Tirisfal Glades. Executor Arren sees that Deathknell's local forces cannot make full use of this intelligence. The captured documents become a newly awakened Forsaken's passport out of Deathknell. Carry them northeast, past Cold Hearth Manor, to Brill, and deliver them to Executor Zygand outside Brill Town Hall. With the orders in hand, Forsaken military leaders can plan swift strikes against Scarlet commanders entrenched across the Glades."
     },
@@ -21498,6 +21498,18 @@
       1123,
       1283
     ],
+    "5b020e401d419295d47ad6f64bad78e63bae6cea5f0696c0ed1cdd3eec172c38": [
+      209,
+      469,
+      715,
+      1042,
+      1213,
+      1460,
+      1611,
+      1794,
+      2166,
+      2494
+    ],
     "5b3fc1c7d138d604e0787a1317df291f58a6a20f3f06ec7c3fe5d9c967d4e880": [
       389,
       822
@@ -22804,6 +22816,21 @@
       644,
       787,
       1052
+    ],
+    "91d37ec01cc40199a03ebaadb1a84830c8c0b2cb8a5b11f8b4e9f494ba1c526d": [
+      143,
+      486,
+      667,
+      871,
+      1121,
+      1682,
+      1901,
+      2102,
+      2245,
+      2430,
+      2712,
+      2965,
+      3349
     ],
     "91ddefd9ded03698626e004f5cbad171375a81db7eacaccee3335988909c1cba": [
       272,
@@ -24133,21 +24160,6 @@
       2196,
       2497
     ],
-    "c5d07a6a2e473788a096a59d3b1e1322f918d91c438825d2c7c8760089d49c17": [
-      225,
-      459,
-      629,
-      863,
-      1100,
-      1337,
-      1619,
-      1809,
-      1978,
-      2273,
-      2538,
-      2765,
-      3126
-    ],
     "c603044d013e1a84573bbbd5ea6d3282f5a2ddcd4c22a55864932c8348def266": [
       411,
       653
@@ -24301,19 +24313,6 @@
       254,
       462,
       766
-    ],
-    "cbf9764ecd85335cf11df651cd36af004033fe9bdee2f17d74a2738ed4641b4a": [
-      320,
-      555,
-      851,
-      1069,
-      1205,
-      1339,
-      1498,
-      1687,
-      1836,
-      2126,
-      2264
     ],
     "cc1f9f440402e125c164cd82c77dfe7646a80bd4435139dac362bb99a975cca1": [
       764,
@@ -26485,6 +26484,10 @@
     "5adfb38168b6ba8a7d51e3b74d0a77b66cab85de66cc56f39cb292278867ffe5": {
       "608": 1
     },
+    "5b020e401d419295d47ad6f64bad78e63bae6cea5f0696c0ed1cdd3eec172c38": {
+      "1794": 2,
+      "715": 1
+    },
     "5b45c8a5f30a83a1102c20313d1410e8de1ed2290ec833b832f69497477f145c": {
       "1387": 2,
       "490": 1
@@ -26965,6 +26968,10 @@
     },
     "91ce1895540d72a2158b43725379999b5eea1915eae8c8ac2ff200a81ccee5e9": {
       "430": 1
+    },
+    "91d37ec01cc40199a03ebaadb1a84830c8c0b2cb8a5b11f8b4e9f494ba1c526d": {
+      "2430": 2,
+      "871": 1
     },
     "91ddefd9ded03698626e004f5cbad171375a81db7eacaccee3335988909c1cba": {
       "1646": 2,
@@ -27451,10 +27458,6 @@
       "1706": 2,
       "612": 1
     },
-    "c5d07a6a2e473788a096a59d3b1e1322f918d91c438825d2c7c8760089d49c17": {
-      "2273": 2,
-      "863": 1
-    },
     "c62394ed8bf60c5b64439821d4a2fb1433776f07dfcf90774612b99d096975a0": {
       "368": 1
     },
@@ -27508,10 +27511,6 @@
     },
     "ca5fc1aaf727bb5d8a52df199f9700bc9b5effdaae2f3f2da0c159aeabc5c1f2": {
       "254": 1
-    },
-    "cbf9764ecd85335cf11df651cd36af004033fe9bdee2f17d74a2738ed4641b4a": {
-      "1498": 2,
-      "555": 1
     },
     "cc34b3f6a3adca32bf5c2ff361f2bd05d7f9de263ca651bf1c9d6761173e4bdf": {
       "571": 1
@@ -28012,5 +28011,15 @@
     }
   },
   "pack": "LoreForever_Voice_Female_MoreItems",
+  "retired": [
+    {
+      "file": "Audio/Transport/full_item_balnir-snapdragons-070378da76b13d5b2cc6/1-0000.mp3",
+      "sha256": "cbf9764ecd85335cf11df651cd36af004033fe9bdee2f17d74a2738ed4641b4a"
+    },
+    {
+      "file": "Audio/Transport/full_item_scarlet-crusade-documents-f4ad792a1b82ec10d1f5/1-0000.mp3",
+      "sha256": "c5d07a6a2e473788a096a59d3b1e1322f918d91c438825d2c7c8760089d49c17"
+    }
+  ],
   "version": 1
 }

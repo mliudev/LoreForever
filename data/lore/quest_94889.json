@@ -1,0 +1,76 @@
+{
+ "key": "quest:94889",
+ "type": "quest",
+ "name": "Carving a Path",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94889
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Riftan holds a lone post against the growing Twilight's Hammer. With no word from Stormwind, he refuses to fall back while the cult gathers an army. He asks you to strike into the Twilight's Shroud and thin their ranks.",
+ "sections": [
+  {
+   "title": "Holding the Line",
+   "body": "The Twilight's Hammer draws new followers every day, and Stormwind has sent no word to the front. Sergeant Riftan will not abandon his post, whatever a bureaucrat like Amberhall might say. If the soldiers pull back now, they will only face that same army on their own doorstep later. Since your orders keep you at his side, Riftan wants you to enter the Twilight's Shroud and cut down the Twilight Fanatics, Twilight Corrupters, and Twilight Champions gathering there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Sergeant Riftan?",
+   "aliases": [
+    "who is riftan",
+    "who gives carving a path"
+   ],
+   "answer": "Sergeant Riftan is a soldier holding a forward position against the Twilight's Hammer. He refuses to retreat even though Stormwind has sent no word."
+  },
+  {
+   "q": "Why won't Riftan leave his post?",
+   "aliases": [
+    "why stay here",
+    "who is amberhall"
+   ],
+   "answer": "He believes retreating now will only force them to fight the same cultists later on their own doorstep. He ignores Amberhall's bureaucracy because an enemy army is massing in their homeland."
+  },
+  {
+   "q": "Who are we fighting in the Twilight's Shroud?",
+   "aliases": [
+    "what enemies to kill",
+    "twilight's shroud enemies"
+   ],
+   "answer": "You are sent into the Twilight's Shroud to defeat Twilight Fanatics, Twilight Corrupters, and Twilight Champions. Riftan considers the area a death trap, but he needs their numbers thinned."
+  },
+  {
+   "q": "Has Stormwind sent any help?",
+   "aliases": [
+    "where is stormwind",
+    "stormwind reinforcements"
+   ],
+   "answer": "No word has arrived from Stormwind. Riftan fears his position will be overrun sooner or later without support."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amberhall",
+  "carving a path",
+  "sergeant riftan",
+  "stormwind",
+  "twilight champions",
+  "twilight corrupters",
+  "twilight fanatics",
+  "twilight's hammer",
+  "twilight's shroud"
+ ],
+ "related": [
+  "topic:twilight-s-hammer",
+  "quest:92682"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Carving a Path"
+ ]
+}

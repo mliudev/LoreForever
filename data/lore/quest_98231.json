@@ -1,0 +1,76 @@
+{
+ "key": "quest:98231",
+ "type": "quest",
+ "name": "Active Ingredient",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98231
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gizzix Grimegurgle needs help treating Miss Melly, who was badly burned by whelps and refuses to move. He remembers a fake luck potion he once bought that failed to bring fortune but healed a cut on his skin. Believing the herb wyrmtail was what mended his wound, he asks you to gather ten of the plants nearby.",
+ "sections": [
+  {
+   "title": "A Hunch About Wyrmtail",
+   "body": "Miss Melly is too frightened to budge after whelps left her with painful burns. Gizzix Grimegurgle wants to ease her pain so she will finally agree to move. He recalls a snake oil potion he bought from a swindler that never brought him luck, yet still healed a cut. One of its ingredients was wyrmtail, a local herb, and he hopes ten bundles of it will soothe her wounds.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Gizzix Grimegurgle want wyrmtail?",
+   "aliases": [
+    "why wyrmtail",
+    "why does gizzix need wyrmtail",
+    "gizzix wyrmtail quest"
+   ],
+   "answer": "Gizzix hopes the herb will soothe the burns Miss Melly suffered from whelps. He once used a bogus potion containing wyrmtail that unexpectedly healed a cut, and he thinks it might help her."
+  },
+  {
+   "q": "What is wyrmtail?",
+   "aliases": [
+    "wyrmtail herb",
+    "what does wyrmtail smell like",
+    "where is wyrmtail"
+   ],
+   "answer": "Wyrmtail is a local herb with a strong, refreshing, minty scent. Gizzix believes it has healing properties because it was in a potion that mended his cut."
+  },
+  {
+   "q": "What was in the fake luck potion Gizzix bought?",
+   "aliases": [
+    "gizzix luck potion",
+    "snake oil potion",
+    "fake luck potion ingredients"
+   ],
+   "answer": "A salesman sold Gizzix a concoction of wyrmtail, golden clovers, and rabbit's feet waved over a horseshoe. It never brought him luck, though it did heal a cut."
+  },
+  {
+   "q": "Why won't Miss Melly move?",
+   "aliases": [
+    "why is miss melly scared",
+    "miss melly burned",
+    "who is miss melly"
+   ],
+   "answer": "Whelps burned Miss Melly badly, and the ordeal left her too frightened to budge. Gizzix is trying to calm her down and ease her pain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "active ingredient",
+  "burns",
+  "gizzix grimegurgle",
+  "luck potion",
+  "miss melly",
+  "snake oil",
+  "whelps",
+  "wyrmtail"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Active Ingredient"
+ ]
+}

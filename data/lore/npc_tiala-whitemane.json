@@ -1,0 +1,63 @@
+{
+ "key": "npc:tiala-whitemane",
+ "type": "npc",
+ "name": "Tiala Whitemane",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "Atop the Summit of Eternity, Tiala Whitemane leads loyalist druids defending Mount Hyjal. She commands the Guardians of Hyjal camp against the Blackthorne Pact and protects the peaks for Kalimdor.",
+ "sections": [
+  {
+   "title": "Defender of the Summit",
+   "body": "Serving alongside the Cenarion Circle and Guardians of Hyjal, Tiala Whitemane guards the snow-packed heights that feed Kalimdor's rivers. She grows living thorn barricades around the summit camp and reactivates sentinel stones across the hills to track Blackthorne patrols.\n\nEven amid siege and strife, she accepts naturalists' sketches from afar for the druids' libraries.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Battle at the Lodge",
+   "body": "When Ketharas sends the Staff of the Mountain, Tiala turns its magic against Ve'han Talongrasp and his apostate followers. Once Ve'han falls at Nordrassil Lodge, his notes reveal that the Wild King bargained with Ashen Reign warlocks to trap Wild Gods.\n\nTiala sends word of the victory back to Ketharas, welcoming the hermit home whenever he chooses.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Tiala Whitemane?",
+   "aliases": [
+    "tiala whitemane",
+    "summit druid leader"
+   ],
+   "answer": "Tiala Whitemane is a druid of the Guardians of Hyjal and Cenarion Circle who leads the defense at the Summit of Eternity."
+  },
+  {
+   "q": "Who does Tiala Whitemane fight at the summit?",
+   "aliases": [
+    "tiala whitemane blackthorne",
+    "tiala ve'han"
+   ],
+   "answer": "She leads the fight against Ve'han Talongrasp, the Wild King, and the apostate druids of the Blackthorne Pact."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackthorne pact",
+  "guardians of hyjal",
+  "mount hyjal",
+  "summit of eternity",
+  "tiala whitemane"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:summit-of-eternity",
+  "dungeon:hyjal-summit",
+  "npc:ketharas",
+  "quest:90647",
+  "quest:92169",
+  "quest:92833"
+ ],
+ "attribution": [
+  "In-game lore: Tiala Whitemane"
+ ],
+ "style": 2
+}

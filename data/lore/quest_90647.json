@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "The Staff of the Mountain",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    90647
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "57",
+  "faction": null,
+  "start": "Ketharas",
+  "end": "Tiala Whitemane"
  },
  "summary": "Ve'han has stolen the magic of the Wild Gods, and your ally has infused a recovered staff to counter it. The Staff of the Mountain still needs to be tested before it can be turned against that stolen power. You are asked to carry it to the druid Tiala Whitemane at the Summit of Eternity.",
  "sections": [

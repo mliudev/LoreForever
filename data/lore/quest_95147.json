@@ -1,0 +1,76 @@
+{
+ "key": "quest:95147",
+ "type": "quest",
+ "name": "The Lost Scout",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95147
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bolain lies battered in the hills with a diseased bite wound on his leg. He needs you to carry a message north up the road and east to Captain Dalton at Southern Watch. Word of what happened out here must reach the garrison.",
+ "sections": [
+  {
+   "title": "A Message for Southern Watch",
+   "body": "You find the scout Bolain struggling through severe pain in the hills. A nasty bite has left his leg diseased, and he cannot make the journey himself. He asks you to carry a message to Captain Dalton. The captain is at Southern Watch, north along the road and east where the plains open wide. Bolain wants the word delivered, though he hates to give Dalton the satisfaction.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Bolain?",
+   "aliases": [
+    "who is the lost scout",
+    "bolain",
+    "injured scout"
+   ],
+   "answer": "Bolain is a scout you find battered in the hills. He has a diseased bite wound on his leg and cannot travel."
+  },
+  {
+   "q": "Where is Southern Watch?",
+   "aliases": [
+    "how to get to southern watch",
+    "southern watch location",
+    "where is dalton"
+   ],
+   "answer": "Southern Watch lies north up the road from the hills and then east, where the plains open wide."
+  },
+  {
+   "q": "Who is Captain Dalton?",
+   "aliases": [
+    "captain dalton",
+    "dalton",
+    "who wants the message"
+   ],
+   "answer": "Captain Dalton is stationed at Southern Watch. Bolain sends you to deliver his message to him."
+  },
+  {
+   "q": "What happened to Bolain?",
+   "aliases": [
+    "how did bolain get hurt",
+    "bolain leg wound",
+    "why is bolain injured"
+   ],
+   "answer": "Bolain was bruised and battered in the hills, and he took a diseased bite wound to his leg."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bolain",
+  "captain dalton",
+  "gnoll",
+  "hills",
+  "southern watch",
+  "the lost scout"
+ ],
+ "related": [
+  "topic:gnoll"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Lost Scout"
+ ]
+}

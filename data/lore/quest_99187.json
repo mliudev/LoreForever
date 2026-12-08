@@ -1,0 +1,72 @@
+{
+ "key": "quest:99187",
+ "type": "quest",
+ "name": "The Reliquary of Tyr",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99187
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A bound spirit asks you to recover the Reliquary of Tyr from Blackmaw Hold in Kalimdor. Bringing back the relic is the only way to help.",
+ "sections": [
+  {
+   "title": "Into Blackmaw Hold",
+   "body": "Far in Kalimdor, Blackmaw Hold keeps the Reliquary of Tyr within its walls. A spirit bound to this existence needs the relic recovered. You are asked to travel there and bring it back.",
+   "spoiler": 0
+  },
+  {
+   "title": "Loosening the Chains",
+   "body": "With the Reliquary of Tyr recovered, the chains binding the spirit to this existence begin to loosen. The spirit finds peace at last, yet senses a purpose to linger for a time. Though you might have been enemies in life, in death the spirit calls you brother.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the Reliquary of Tyr?",
+   "aliases": [
+    "where to find reliquary of tyr",
+    "blackmaw hold location",
+    "where is blackmaw hold"
+   ],
+   "answer": "The Reliquary of Tyr is in Blackmaw Hold in Kalimdor. You are asked to travel there and recover it."
+  },
+  {
+   "q": "Who is asking for the Reliquary of Tyr?",
+   "aliases": [
+    "who wants the reliquary",
+    "who is the spirit",
+    "who gives this quest"
+   ],
+   "answer": "A spirit bound to this existence asks for your aid in recovering the relic."
+  },
+  {
+   "q": "What is needed for the Reliquary of Tyr?",
+   "aliases": [
+    "what to do",
+    "reliquary of tyr objective",
+    "what am i supposed to do"
+   ],
+   "answer": "You are asked to travel to Blackmaw Hold in Kalimdor and recover the Reliquary of Tyr."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw hold",
+  "chains that bind",
+  "kalimdor",
+  "relic",
+  "reliquary of tyr",
+  "spirit"
+ ],
+ "related": [
+  "quest:81917"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Reliquary of Tyr"
+ ]
+}

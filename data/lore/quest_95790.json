@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "A Torn Field Journal",
-   "body": "Raptors at the Shaper's Terrace have made a meal of an Explorers' League expeditioner's notes. All that remains is a chewed cover and fifteen partially digested pages. Curator Thorius at the museum thought that journal was lost for good when its owner never returned. If you gather the scattered pages, he can still salvage the knowledge inside, smell and all.",
+   "body": "Only a chewed cover and fifteen partially digested pages remain of the Explorers' League notes scattered across the Shaper's Terrace. Tracking down each fragment lets Curator Thorius salvage what the raptors left behind.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "who wrote the journal",
     "explorers league adventurer"
    ],
-   "answer": "An Explorers' League expeditioner carried the journal into the Shaper's Terrace and never came back. Curator Thorius at the museum believed the record was lost."
+   "answer": "An unfortunate Explorers' League adventurer lost the field journal at the Shaper's Terrace, where raptors tore it to shreds."
   },
   {
    "q": "What happened to the journal?",

@@ -1,0 +1,68 @@
+{
+ "key": "npc:ketharas",
+ "type": "npc",
+ "name": "Ketharas",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "Inside a shelter cave on Mount Hyjal, Ketharas tends the scarred mountain alone. The hermit druid left order politics behind yet welcomes peaceful travelers and fights new corruption.",
+ "sections": [
+  {
+   "title": "Hermit of the Mountain",
+   "body": "After Archimonde's destruction rained fel-tainted ash across Mount Hyjal, Ketharas stayed behind to rehabilitate the land. Gathering untainted seeds, sheltering abandoned owl eggs, and burying unused remains at standing stones fill his quiet days. He also helps plants grow back over rusting Third War siege engines.\n\nThough Greta Mosshoof in Felwood remembers him as a recluse, Ketharas never turns away travelers who come in peace.",
+   "spoiler": 0
+  },
+  {
+   "title": "Forging the Staff of the Mountain",
+   "body": "When a dying Wild God's corrupted branch reaches his cave through a Curious Crow, Ketharas senses dark trouble above. He sends word to Dendrite Starblaze in Nighthaven and gathers rare reagents across Hyjal.\n\nUsing Azgalor's ashes, stolen life essence and the Jewel of the Horizon, Ketharas infuses the Staff of the Mountain. He entrusts it to Tiala Whitemane at the summit to shatter Blackthorne Pact wards.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where does Ketharas live on Mount Hyjal?",
+   "aliases": [
+    "where is ketharas",
+    "ketharas cave"
+   ],
+   "answer": "Ketharas lives in a sheltered cave called Hermit's Abode on Mount Hyjal."
+  },
+  {
+   "q": "What did Ketharas create to fight the Blackthorne Pact?",
+   "aliases": [
+    "ketharas staff",
+    "staff of the mountain"
+   ],
+   "answer": "Ketharas infused the Staff of the Mountain using reagents from across Hyjal so Tiala Whitemane could dispel Blackthorne Pact wards."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you find in Ketharas a brother who left druidic politics behind to mend Mount Hyjal seed by seed."
+  }
+ ],
+ "keywords": [
+  "hermit",
+  "hermit's abode",
+  "ketharas",
+  "mount hyjal",
+  "staff of the mountain"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:hermit-s-abode",
+  "npc:tiala-whitemane",
+  "npc:jereman",
+  "quest:91952",
+  "quest:90487",
+  "quest:90647"
+ ],
+ "attribution": [
+  "In-game lore: Ketharas"
+ ],
+ "style": 2
+}

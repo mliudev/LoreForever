@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Blademaster's Bonfires",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    96959
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "59",
+  "faction": null,
+  "start": "Yashiro",
+  "end": "Yashiro"
  },
  "summary": "Yashiro asks you to light two bonfires in Dae'gun. Their flames will draw out the demons troubling the graves.",
  "sections": [

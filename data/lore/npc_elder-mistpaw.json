@@ -1,0 +1,60 @@
+{
+ "key": "npc:elder-mistpaw",
+ "type": "npc",
+ "name": "Elder Mistpaw",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "Within Barkskin Burrow, Elder Mistpaw guides his furbolg tribe with quiet patience. He teaches that survival comes from honoring Mount Hyjal and demands steady proof before calling outsiders friends.",
+ "sections": [
+  {
+   "title": "Counsel of the Elder",
+   "body": "Elder Mistpaw shares leadership inside Barkskin Burrow alongside Elder Pinespeaker. When newcomers arrive bearing the sweet aroma of bear berries, he sniffs carefully and reminds them that trust grows slowly, step by step.\n\nSurvival for the Barkskin rests on listening closely to the mountain rather than rushing into battle.",
+   "spoiler": 0
+  },
+  {
+   "title": "Defending the Burrow",
+   "body": "Patient as he is, Elder Mistpaw does not hesitate when ancient or Deadwood threats press close. He dispatches proven allies to shatter Eternal Sentry gargoyles lingering in ruined Alliance camps and to confront Chieftain Deeproar in Deadwood Den.\n\nOnly after allies stand beside young and old alike does the elder promise deeper fellowship.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Elder Mistpaw?",
+   "aliases": [
+    "who is elder mistpaw",
+    "barkskin elder"
+   ],
+   "answer": "Elder Mistpaw is a respected leader of the Barkskin furbolgs inside Barkskin Burrow on Mount Hyjal."
+  },
+  {
+   "q": "What does Elder Mistpaw ask of newcomers?",
+   "aliases": [
+    "elder mistpaw tasks",
+    "barkskin beginnings"
+   ],
+   "answer": "He asks newcomers to earn trust patiently, work with the tribe, destroy Eternal Sentry gargoyles, and help defeat Deadwood Chieftain Deeproar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "elder mistpaw",
+  "elder pinespeaker",
+  "furbolg",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:barkskin-burrow",
+  "npc:brerufa",
+  "quest:91697"
+ ],
+ "attribution": [
+  "In-game lore: Elder Mistpaw"
+ ],
+ "style": 2
+}

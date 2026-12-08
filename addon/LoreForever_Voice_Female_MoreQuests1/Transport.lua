@@ -262,7 +262,7 @@ P.transport["quest:1358"] = {
   fullHash = "64dee3",
   text = "Sample for Helbrim. At the Crossroads, Apothecary Helbrim waits for a wolf heart sent from across the sea. Apothecary Zinge has sent it from the Undercity to support the Forsaken's research in central Kalimdor. Apothecary Zinge sends a Wolf Heart Sample from the Undercity to Apothecary Helbrim in the Barrens. The Royal Apothecary Society's experiments now reach beyond Lordaeron's ruins. Apothecary Renferrel in Silverpine sent tainted organs before Zinge sought to carry their research across the world. Now a courier bears the sample over the sea to Helbrim, an alchemist stationed in the Barrens' dry savanna. At the Crossroads, Apothecary Helbrim studies how Kalimdor's native beasts react to compounds from the Plaguelands. The wolf heart may show how those toxins affect local creatures. Helbrim believes that dissecting and testing it alongside them will help the Forsaken master poisons and unnatural afflictions.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1358-14fa49aff0fb434647fc/1-0000.mp3", duration = 61.4922449, start = 0},
+    {file = "Audio/Transport/full_quest_1358-7f2fd81b44b637a75cd7/1-0000.mp3", duration = 76.5387755, start = 0},
   },
 }
 P.transport["quest:1359"] = {
@@ -1350,7 +1350,7 @@ P.transport["quest:356"] = {
   fullHash = "e4817f",
   text = "Rear Guard Patrol. At the Bulwark, Deathguard Linnea sends you to guard Tirisfal's eastern flank. Scourge horrors and lingering spirits threaten Balnir Farmstead, the road, and the supply lines that keep the front supplied. The Bulwark guards Tirisfal Glades from the pestilence and armies of the Western Plaguelands. Deathguard Linnea watches over the defenders behind the frontier. They cannot spare troops to guard against attacks from the rear. So any undead that slip past the choke point must be destroyed before they cut the supply lines feeding the front. Balnir Farmstead once worked as a farm in eastern Tirisfal, but fell to ruin during the Third War. Blight covers its fields, and Bleeding Horrors and restless Wandering Spirits shelter in its crumbling stables. Clearing the farmstead denies the Lich King a place to gather forces inside Tirisfal. It also keeps the road open for Horde reinforcements.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_356-c2c65b50643cefacf606/1-0000.mp3", duration = 64.2873469, start = 0},
+    {file = "Audio/Transport/full_quest_356-4be988842818424c023c/1-0000.mp3", duration = 73.6653061, start = 0},
   },
 }
 P.transport["quest:3681"] = {
@@ -3838,7 +3838,7 @@ P.transport["quest:96896"] = {
   fullHash = "46c0ab",
   text = "A Righteous Cause. Leonid Barthalomew the Revered and Danitha Morr meet again to remember the Undercity's defense against Naxxramas. They speak of Garek Bandarion, a fallen undead hero who found the Holy Light again as a paladin, and of the Forsaken who carry his path onward. Leonid and Danitha first stood side by side in the defense of Lordaeron. They survived Naxxramas's assault on the Undercity, though many comrades fell. Now they remember the dead and the hard road faced by Forsaken who still honor the Holy Light. Leonid and Danitha remember Garek Bandarion, the fallen hero whose name was given to the keep. Leonid believes Garek may have been the first Forsaken to wield the Holy Light again as a true paladin. Most Forsaken have turned from the Light. Danitha and her cohort keep Garek's legacy alive and explore what holy unlife may allow. After speaking with Danitha, Leonid prepares to leave the keep and return to the fight against the Scourge in the ravaged east. He is stationed at Light's Hope Chapel in the Eastern Plaguelands. There, he welcomes able-bodied adventurers ready to take up arms.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_96896-05ec1e4b97064b5e3ba7/1-0000.mp3", duration = 84.4016327, start = 0},
+    {file = "Audio/Transport/full_quest_96896-ed502f193d0f7b222e4d/1-0000.mp3", duration = 94.2236735, start = 0},
   },
 }
 P.transport["quest:96897"] = {
@@ -3862,7 +3862,7 @@ P.transport["quest:96899"] = {
   fullHash = "f5acef",
   text = "Bandarion Keep. At Bandarion Keep, Commander Leonid Barthalomew waits for travelers in western Tirisfal Glades. The Argent Dawn once held the secluded fortress against the Scourge, and Danitha and her paladins now guard its walls. After you aid the Argent Dawn against Cult of the Damned activity, you are sent northwest across Tirisfal Glades. Commander Leonid Barthalomew waits at the fortress to speak with you about the order's ongoing crusade against darkness. The Argent Dawn once used the stronghold as a staging post against Scourge incursions across Tirisfal Glades. Then the order turned its focus to the Eastern and Western Plaguelands. The fort was left behind and began to decay, until Paladin Danitha and her companions took stewardship of its walls.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_96899-f7ee199374d27a7079e4/1-0000.mp3", duration = 53.002449, start = 0},
+    {file = "Audio/Transport/full_quest_96899-6e6ec42109ca0ca8c4dd/1-0000.mp3", duration = 65.044898, start = 0},
   },
 }
 P.transport["quest:97220"] = {
@@ -4222,6 +4222,6 @@ P.transport["quest:99156"] = {
   fullHash = "a4456a",
   text = "Rear Guard Patrol. In Tirisfal Glades, Deathguard Linnea calls the patrollers to defend the border. She sends them after Riptear, an abomination roaming near Venomweb Vale that should never have passed the Bulwark. The Bulwark is the only fortified barrier between Tirisfal Glades and the horrors of the Western Plaguelands. Forsaken strategy depends on holding one front. If mindless undead slip behind the lines, they can choke the supply routes that feed it. Spirits and ghouls sometimes get past the barricades, but an abomination roaming the glades means containment has failed badly.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_99156-96d241e711c6ba2e12ed/1-0000.mp3", duration = 39.3142857, start = 0},
+    {file = "Audio/Transport/full_quest_99156-9c69642e147156dd572c/1-0000.mp3", duration = 48.875102, start = 0},
   },
 }

@@ -1,0 +1,61 @@
+{
+ "key": "quest:97540",
+ "type": "quest",
+ "name": "Oasis",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97540
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tooga has stopped by fresh water for a quick swim and a drink. Now that his thirst is quenched, he needs someone to show him the way back to his wife, Torta.",
+ "sections": [
+  {
+   "title": "A Stop by the Water",
+   "body": "The smell of fresh water draws Tooga to pause on his journey. He takes a moment to drink and swim before moving on. Once he has had his fill, he asks you to guide him home to his wife, Torta.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Tooga?",
+   "aliases": [
+    "tooga",
+    "who is tooga"
+   ],
+   "answer": "Tooga is a traveler who pauses at the fresh water for a swim and a drink. He needs someone to show him the way back to his wife, Torta."
+  },
+  {
+   "q": "Who is Torta?",
+   "aliases": [
+    "torta",
+    "who is torta"
+   ],
+   "answer": "Torta is Tooga's wife. Tooga is trying to make his way back to her."
+  },
+  {
+   "q": "Why did Tooga stop here?",
+   "aliases": [
+    "why did tooga stop",
+    "tooga water"
+   ],
+   "answer": "He smelled the fresh water and wanted to take a quick swim and a drink before continuing on to Torta."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fresh water",
+  "oasis",
+  "swim",
+  "tooga",
+  "torta"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Oasis"
+ ]
+}

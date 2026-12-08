@@ -1,0 +1,62 @@
+{
+ "key": "quest:94237",
+ "type": "quest",
+ "name": "Craftsman's Writ: Crafted Solid Shot",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94237
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for two hundred Crafted Solid Shot to be delivered for payment. You must keep the transferable note with you to settle the deal. A customer is waiting at the marked spot for the ammunition.",
+ "sections": [
+  {
+   "title": "An Order for Shot",
+   "body": "The customer has marked a delivery point on your map and expects the full supply of Crafted Solid Shot. Penned in faded ink, the writ sets out the terms of payment and notes that the paper itself can pass between hands. Without the document in your pack, no deal can be struck when you arrive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "crafted solid shot writ",
+    "what do i need for this writ"
+   ],
+   "answer": "The note requests two hundred Crafted Solid Shot, along with the delivery location and payment terms."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "Do I need to carry the writ with me?",
+   "aliases": [
+    "do i need the writ in my bag",
+    "delivering crafted solid shot"
+   ],
+   "answer": "You must have the writ in your possession to complete the transaction at the delivery point."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ammunition",
+  "crafted solid shot",
+  "craftsman's writ",
+  "shot",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Crafted Solid Shot"
+ ]
+}

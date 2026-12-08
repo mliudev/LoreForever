@@ -83,7 +83,7 @@ T.color = {
   mapShine = { 1, 1, 1, 0.55 },          -- the light on a bead, and its glow under the mouse
   mapRing = { 1, 1, 1, 0.9 },            -- the ring around the moment the map shows
   mapCount = { 0.08, 0.06, 0.02, 1 },    -- how many moments a bead stands for, on the bead
-  mapPin = { 0.498, 0.878, 0.863, 1 },   -- a spot pinned with Willo (LOR-672): her teal, in a white ring
+  mapPinRim = { 1, 0.88, 0.52, 0.95 },   -- warm moonwell rim highlight on hovered/focused pins (LOR-1813)
   willo = { 0.498, 0.878, 0.863, 1 },    -- Willo, on the dark ground
   inkWillo = { 0.114, 0.420, 0.400, 1 }, -- Willo, on parchment
   url = { 1, 1, 1, 1 },                  -- addresses to copy (Options)
@@ -906,8 +906,85 @@ end
 -- the quest window's play on its dark title band): a dark fill in the gold rim, a gold sign; gilt with an ink stop
 -- square while it plays. The player's own play stays the plain gilt disc, its one filled control.
 T.DISC = "Interface\\CHARACTERFRAME\\TempPortraitAlphaMask"
+T.WILLO_PIN_TEX = "Interface\\AddOns\\LoreForever\\Media\\Map\\WilloPin"
 T.STATUSBAR = "Interface\\TargetingFrame\\UI-StatusBar"   -- the player's progress line
 T.ARROW = "Interface\\ChatFrame\\ChatFrameExpandArrow"
+
+local PIN_GLOW = "Interface\\GLUES\\Models\\UI_Draenei\\GenericGlow64"
+local PIN_RING = "Interface\\Cooldown\\ping4"
+
+local function smoothTex(t)
+  if t.SetSnapToPixelGrid then t:SetSnapToPixelGrid(false) end
+  if t.SetTexelSnappingBias then t:SetTexelSnappingBias(0) end
+  return t
+end
+
+-- Shared Willo map pin medallion (LOR-1813): renders Media/Map/WilloPin.tga with centered hit bounds,
+-- hover/focus scale-up + warm moonwell rim highlight, GameTooltip details, and PinArrive right-click removal.
+function T.CreateWilloPin(parent, opts)
+  opts = opts or {}
+  local restSize = opts.size or 22
+  local hoverSize = opts.hoverSize or 28
+  local hitSize = math.max(opts.hitSize or (restSize + 4), 22)
+  local b = CreateFrame(opts.kind or "Frame", nil, parent)
+  b:SetSize(hitSize, hitSize)
+
+  local hasGlow = T.HasTexture(PIN_GLOW)
+  b.glow = smoothTex(b:CreateTexture(nil, "ARTWORK", nil, -1))
+  b.glow:SetTexture(hasGlow and PIN_GLOW or T.DISC)
+  if b.glow.SetBlendMode then b.glow:SetBlendMode("ADD") end
+  b.glow:SetPoint("CENTER")
+  b.glow:SetSize(hoverSize + 14, hoverSize + 14)
+  b.glow:SetVertexColor(1, 0.86, 0.54, 0.55)
+  b.glow:Hide()
+
+  local hasRing = T.HasTexture(PIN_RING)
+  b.rim = smoothTex(b:CreateTexture(nil, "ARTWORK", nil, 0))
+  b.rim:SetTexture(hasRing and PIN_RING or T.DISC)
+  if b.rim.SetBlendMode then b.rim:SetBlendMode("ADD") end
+  b.rim:SetPoint("CENTER")
+  b.rim:SetSize(hoverSize + 8, hoverSize + 8)
+  b.rim:SetVertexColor(rgba(T.color.mapPinRim))
+  b.rim:Hide()
+
+  b.medallion = smoothTex(b:CreateTexture(nil, "ARTWORK", nil, 1))
+  b.medallion:SetTexture(T.WILLO_PIN_TEX)
+  b.medallion:SetPoint("CENTER")
+  b.medallion:SetSize(restSize, restSize)
+
+  function b:SetPinFocus(focused)
+    local on = focused and true or false
+    local sz = on and hoverSize or restSize
+    self.medallion:SetSize(sz, sz)
+    self.rim:SetShown(on)
+    self.glow:SetShown(on)
+  end
+
+  if b.EnableMouse then b:EnableMouse(true) end
+  b:SetScript("OnEnter", function(self)
+    local pin = self.pin
+    if not pin then return end
+    self:SetPinFocus(true)
+    if not GameTooltip then return end
+    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+    GameTooltip:AddLine(pin.title or "")
+    if pin.sub and pin.sub ~= "" then T.Tip(pin.sub, "tipText", true) end
+    if pin.foot and pin.foot ~= "" then T.Tip(pin.foot, "tipDim", true) end
+    local L = ns.L
+    T.Tip((L and L["Right-click to remove"]) or "Right-click to remove", "tipDim", true)
+    GameTooltip:Show()
+  end)
+  b:SetScript("OnLeave", function(self)
+    self:SetPinFocus(false)
+    if GameTooltip then GameTooltip:Hide() end
+  end)
+  b:SetScript("OnHide", function(self) self:SetPinFocus(false) end)
+  b:SetScript("OnMouseUp", function(self, button)
+    if ns.PinArrive then ns.PinArrive.PinMouseUp(self, button) end
+  end)
+  b:Hide()
+  return b
+end
 
 function T.RoundButton(parent, size, look)
   local b = CreateFrame("Button", nil, parent)

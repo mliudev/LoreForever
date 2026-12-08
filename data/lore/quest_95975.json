@@ -1,0 +1,70 @@
+{
+ "key": "quest:95975",
+ "type": "quest",
+ "name": "Her World",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95975
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gray has decided to return home to his wife and daughter in Farholde Keep. After hearing that his little girl Emma cannot sleep without him, he asks you to bring twenty wildflowers to Tessa Dawnbright and tell her he will be back soon.",
+ "sections": [
+  {
+   "title": "A Father's Return",
+   "body": "You have already stepped in as a stranger to help Gray's family while he was away. Hearing that his daughter Emma cannot sleep without him, he realizes he still needs to be part of her life. He decides it is time to go home, even if he cannot promise her a perfect world. Before he cleans up and makes the trip, he asks you to gather twenty wildflowers for his wife, Tessa Dawnbright, in Farholde Keep, and let her know he is coming back soon.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Tessa Dawnbright?",
+   "aliases": [
+    "who is tess",
+    "who is tessa"
+   ],
+   "answer": "Tessa Dawnbright is Gray's wife and the mother of little Emma. She lives in Farholde Keep and has been waiting for news of her husband."
+  },
+  {
+   "q": "Why does Gray want to send wildflowers?",
+   "aliases": [
+    "why wildflowers",
+    "why send flowers to tess"
+   ],
+   "answer": "Gray wants to send twenty wildflowers to Tessa to let her know he is coming home soon. He needs time to clean up first, so he asks you to bring the flowers ahead of him."
+  },
+  {
+   "q": "Why did Gray decide to go home?",
+   "aliases": [
+    "why is gray going back",
+    "what changed gray's mind"
+   ],
+   "answer": "Gray heard that his young daughter Emma cannot sleep without him. Even though he cannot guarantee her a perfect world, he realizes he still needs to be part of it."
+  },
+  {
+   "q": "Where is Tessa Dawnbright?",
+   "aliases": [
+    "where to find tessa",
+    "farholde keep tessa"
+   ],
+   "answer": "Tessa Dawnbright is in Farholde Keep with her daughter Emma."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "emma",
+  "farholde keep",
+  "gray",
+  "her world",
+  "tessa dawnbright",
+  "wildflowers"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Her World"
+ ]
+}

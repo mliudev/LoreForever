@@ -1,0 +1,74 @@
+{
+ "key": "quest:95148",
+ "type": "quest",
+ "name": "Southern Watch Gnoll Report",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95148
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Southern Watch has a grim report on recent gnoll uprisings for Farholde Keep. A guard there cannot leave his post, so you must carry the message to the knight commander.",
+ "sections": [
+  {
+   "title": "A Message for Farholde",
+   "body": "Recent gnoll uprisings have left the Southern Watch with urgent news. The guard holding the post has wiped the blood from the report so it is fit to present. Because he cannot abandon his duty, he sends you to deliver the Southern Watch Gnoll Report to the knight commander at Farholde Keep.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Commander's Response",
+   "body": "At Farholde Keep, the knight commander receives the Southern Watch Gnoll Report without surprise. Gnolls have plagued the hills and lower plains for years, and his forces only held their ground after heavy losses in early skirmishes. To keep the gnolls from breaching their territory again, he orders extra rations, weapons, and footmen sent to Dalton and his men.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I have to deliver the report?",
+   "aliases": [
+    "why me",
+    "why can't the guard go",
+    "who sends this report"
+   ],
+   "answer": "The guard at the post cannot leave his duty to travel to Farholde Keep. With recent gnoll uprisings underway, he relies on you to carry the message to the knight commander."
+  },
+  {
+   "q": "Why was the report blood-soaked?",
+   "aliases": [
+    "bloody report",
+    "why is it bloody",
+    "cleaned up message"
+   ],
+   "answer": "The message came out of recent gnoll uprisings. The guard wiped it clean before handing it to you so it would be less bloody for the knight commander."
+  },
+  {
+   "q": "Where does the report need to go?",
+   "aliases": [
+    "where is the knight commander",
+    "farholde keep",
+    "where do I take this"
+   ],
+   "answer": "You need to bring the report to the knight commander at Farholde Keep."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dalton",
+  "farholde keep",
+  "gnoll",
+  "knight commander",
+  "report",
+  "southern watch",
+  "uprisings"
+ ],
+ "related": [
+  "topic:gnoll",
+  "quest:92644"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Southern Watch Gnoll Report"
+ ]
+}

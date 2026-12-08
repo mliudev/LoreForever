@@ -1,0 +1,45 @@
+{
+ "key": "subzone:felblood-scar",
+ "type": "subzone",
+ "name": "Felblood Scar",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "On Mount Hyjal's slopes, Felblood Scar marks earth poisoned by the Third War. When Archimonde fell at Nordrassil, burning ash and demonic taint rained across the mountain and seared the ground.",
+ "sections": [
+  {
+   "title": "Ashes of the Defiler",
+   "body": "Mount Hyjal still bears the physical scars of Archimonde's defeat at the World Tree. Fel-tainted ash settled across the slopes, soaking into soil and runoff water that even reaches Felwood below. Caretakers such as Ketharas work slowly to help nature recover, though the taint endures across scarred hollows like this one.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is Felblood Scar tainted?",
+   "aliases": [
+    "felblood scar corruption",
+    "hyjal fel scar"
+   ],
+   "answer": "When Archimonde was destroyed at the end of the Third War, fel-tainted ash rained across Mount Hyjal and scarred its slopes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "archimonde",
+  "fel taint",
+  "felblood scar",
+  "mount hyjal",
+  "third war"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:tainted-foothills",
+  "npc:ketharas"
+ ],
+ "attribution": [
+  "In-game lore: Felblood Scar"
+ ],
+ "style": 2
+}

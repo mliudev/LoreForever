@@ -1,7 +1,7 @@
 -- Willo's pins on the game's own world map and minimap (LOR-1247, Mike, 11/7: "pins on the world map"). Players asked
 -- her to "mark it on my map" and looked at the map they open in the game, where nothing showed: her pins were only on
 -- the add-on's journey map. The same pins (Journey.Pins: what Willo wrote for this character, read at login or
--- /reload, and handed over during play since LOR-1292: PinsLive) now show there too, as the journey map draws them, a teal bead in a white ring, named on mouse-over:
+-- /reload, and handed over during play since LOR-1292: PinsLive) now show there too, as the journey map draws them, using the Moonwell Wisp Medallion (WilloPin.tga), named on mouse-over:
 --
 --   world map  on the pin's zone, its continent and the whole-world view, kept the same size on screen however far the
 --              map is zoomed;
@@ -15,14 +15,12 @@
 
 local _, ns = ...
 local T = ns.Theme
-local L = ns.L
 
 local WorldPins = {}
 ns.WorldPins = WorldPins
 
-local DISC = "Interface\\CHARACTERFRAME\\TempPortraitAlphaMask"
-local DOT, RING = 11, 15            -- the bead and its ring, in pixels on screen (the journey map's PIN)
-local MINI_DOT, MINI_RING = 8, 11   -- smaller on the minimap
+local PIN, PIN_HOVER, PIN_HIT = 22, 28, 26             -- world map medallion size (rest / hover / hit box, LOR-1813)
+local MINI_PIN, MINI_PIN_HOVER, MINI_HIT = 14, 18, 22 -- smaller medallion on the minimap
 local EVERY = 0.2                   -- seconds between the minimap's looks while the player moves
 -- The minimap's width in yards at each zoom (0 = furthest out), outdoors and in: the game's own steps.
 local OUTDOOR = { [0] = 466 + 2 / 3, 400, 333 + 1 / 3, 266 + 2 / 3, 200, 133 + 1 / 3 }
@@ -34,35 +32,8 @@ local function try(fn, ...)
   if ok then return a, b, c, d end
 end
 
-local function bead(parent, dot, ring)
-  local b = CreateFrame("Frame", nil, parent)
-  local hit = math.max(ring + 4, 16)   -- the smallest thing we ask a player to click
-  b:SetSize(hit, hit)
-  b.ring = b:CreateTexture(nil, "ARTWORK", nil, 0)
-  b.ring:SetTexture(DISC)
-  b.ring:SetPoint("CENTER")
-  b.ring:SetSize(ring, ring)
-  b.ring:SetVertexColor(T.rgba(T.color.mapRing))
-  b.dot = b:CreateTexture(nil, "ARTWORK", nil, 1)
-  b.dot:SetTexture(DISC)
-  b.dot:SetPoint("CENTER")
-  b.dot:SetSize(dot, dot)
-  b.dot:SetVertexColor(T.rgba(T.color.mapPin))
-  if b.EnableMouse then b:EnableMouse(true) end
-  b:SetScript("OnEnter", function(self)
-    local pin = self.pin
-    if not (pin and GameTooltip) then return end
-    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    GameTooltip:AddLine(pin.title or "")
-    if pin.sub and pin.sub ~= "" then T.Tip(pin.sub, "tipText", true) end
-    if pin.foot and pin.foot ~= "" then T.Tip(pin.foot, "tipDim", true) end
-    T.Tip(L["Right-click to remove"], "tipDim", true)
-    GameTooltip:Show()
-  end)
-  b:SetScript("OnLeave", function() if GameTooltip then GameTooltip:Hide() end end)
-  b:SetScript("OnMouseUp", function(self, button) if ns.PinArrive then ns.PinArrive.PinMouseUp(self, button) end end)
-  b:Hide()
-  return b
+local function bead(parent, size, hoverSize, hitSize)
+  return T.CreateWilloPin(parent, { kind = "Frame", size = size, hoverSize = hoverSize, hitSize = hitSize })
 end
 
 -- The pins to show: Journey.Pins' list ({spot = JourneyMap.Place: zone, zx, zy, cont, cx, cy; title, sub, foot}).
@@ -125,7 +96,7 @@ function WorldPins.RefreshWorld()
       local x, y = onWorldMap(pin.spot, m)
       if x then
         n = n + 1
-        local b = world.beads[n] or bead(c, DOT, RING)
+        local b = world.beads[n] or bead(c, PIN, PIN_HOVER, PIN_HIT)
         world.beads[n] = b
         b.pin = pin
         -- Kept the same size on screen: the canvas grows as the map zooms in, so the bead shrinks by as much,
@@ -227,7 +198,7 @@ local function onMinimap(spot, size)
     east, north = east * c + north * s, north * c - east * s
   end
   local x, y = east * size / across, north * size / across
-  local d, rim = math.sqrt(x * x + y * y), size / 2 - MINI_RING / 2
+  local d, rim = math.sqrt(x * x + y * y), size / 2 - MINI_PIN / 2
   if d > rim and d > 0 then return x * rim / d, y * rim / d, true end
   return x, y, false
 end
@@ -280,13 +251,13 @@ function WorldPins.RefreshMinimap()
     local x, y, far = onMinimap(pin.spot, size)
     if x then
       n = n + 1
-      local b = mini.beads[n] or bead(Minimap, MINI_DOT, MINI_RING)
+      local b = mini.beads[n] or bead(Minimap, MINI_PIN, MINI_PIN_HOVER, MINI_HIT)
       mini.beads[n] = b
       b.pin = pin
       b:SetFrameLevel((tonumber(Minimap:GetFrameLevel()) or 1) + 5)
       b:ClearAllPoints()
       b:SetPoint("CENTER", Minimap, "CENTER", x, y)
-      b:SetAlpha(far and 0.6 or 1)
+      b:SetAlpha(far and 0.55 or 1)
       b:Show()
     end
   end

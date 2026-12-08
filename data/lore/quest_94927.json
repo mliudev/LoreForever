@@ -1,0 +1,77 @@
+{
+ "key": "quest:94927",
+ "type": "quest",
+ "name": "Dunston Checks Out",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94927
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Dunston is held in shackles at Bolder'ok and needs your help to break free. He plans to fight straight through the center of the camp, then head to Farholde for medical care. Once he is clear, he wants you to tell Watcher Cornelius where he has gone.",
+ "sections": [
+  {
+   "title": "Breaking Out of Bolder'ok",
+   "body": "Dunston is ready to unlock his shackles in Bolder'ok and make a run for freedom. Rather than slipping around the edge, he means to cut straight through the middle of the camp. That route will bring a fight, so he wants you beside him until you both clear the grounds.\n\nOnce free, Dunston will head back to Farholde to have his wounds treated. He asks you to bring word of his return to Watcher Cornelius, hoping to spare himself a scolding from the man.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Dunston?",
+   "aliases": [
+    "who is dunston",
+    "dunston",
+    "who is this prisoner"
+   ],
+   "answer": "Dunston is a prisoner held in shackles at Bolder'ok who wants to break out and return to Farholde. He knows Watcher Cornelius and expects an earful from him once this is over."
+  },
+  {
+   "q": "Why does Dunston want to go to Farholde?",
+   "aliases": [
+    "why farholde",
+    "where is dunston going",
+    "dunston medical treatment"
+   ],
+   "answer": "Dunston needs medical treatment after his time in Bolder'ok. He plans to head straight to Farholde as soon as he is free."
+  },
+  {
+   "q": "Who is Watcher Cornelius?",
+   "aliases": [
+    "who is cornelius",
+    "watcher cornelius",
+    "where to report"
+   ],
+   "answer": "Watcher Cornelius is the man Dunston wants you to update once the breakout succeeds. Dunston expects a scolding from him if they speak face to face."
+  },
+  {
+   "q": "What route does Dunston take out of Bolder'ok?",
+   "aliases": [
+    "escape route",
+    "how to get out of bolder'ok",
+    "center of camp"
+   ],
+   "answer": "Dunston plans to take the quickest way out, cutting right through the center of the camp. He warns that you should be ready for a fight along the way."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bolder'ok",
+  "cornelius",
+  "dunston",
+  "escape",
+  "farholde",
+  "shackles",
+  "watcher cornelius"
+ ],
+ "related": [
+  "quest:114"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dunston Checks Out"
+ ]
+}

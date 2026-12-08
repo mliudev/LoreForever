@@ -1,0 +1,68 @@
+{
+ "key": "quest:4489",
+ "type": "quest",
+ "name": "Summon Felsteed",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4489
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your growing strength has drawn notice, and a summons sends you to the Barrens. Above the town of Ratchet, Strahad Farsan waits to speak with you. He has words for you, and he does not like to be kept waiting.",
+ "sections": [
+  {
+   "title": "A Call to Ratchet",
+   "body": "Word of your deeds has reached those who watch your progress. You are told to travel to the Barrens without delay. Above Ratchet, Strahad Farsan awaits your arrival. Seek him out soon, for he has something to say to you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Strahad Farsan?",
+   "aliases": [
+    "where is strahad farsan",
+    "strahad farsan location",
+    "ratchet strahad"
+   ],
+   "answer": "Strahad Farsan is in the Barrens, just above Ratchet."
+  },
+  {
+   "q": "Why am I being sent to Strahad Farsan?",
+   "aliases": [
+    "why go to ratchet",
+    "why see strahad farsan",
+    "what does strahad want"
+   ],
+   "answer": "Your growing power has been noticed, and Strahad Farsan wants to speak with you about it."
+  },
+  {
+   "q": "Should I go to Ratchet right away?",
+   "aliases": [
+    "is this urgent",
+    "how soon go to ratchet"
+   ],
+   "answer": "You are advised not to take long, as Strahad Farsan is waiting for you there."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrens",
+  "felsteed",
+  "ratchet",
+  "strahad farsan",
+  "summon felsteed",
+  "the barrens"
+ ],
+ "related": [
+  "npc:strahad-farsan",
+  "subzone:ratchet",
+  "zone:barrens"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Summon Felsteed"
+ ]
+}

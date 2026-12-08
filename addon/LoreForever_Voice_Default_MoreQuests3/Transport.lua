@@ -2990,7 +2990,7 @@ P.transport["quest:550"] = {
   fullHash = "54034b",
   text = "Battle of Hillsbrad. At Hillsbrad, the Forsaken have broken the township's defenses. High Executor Darthalia sends you to carry her commendation to Varimathras in the Undercity. Fierce fighting in Hillsbrad Foothills has decided the struggle for southern Lordaeron. From Tarren Mill, Horde champions struck the township's farmers, militia, blacksmiths, and civic leaders. Alliance forces are crippled, and the territory is secured for the Forsaken. Now High Executor Darthalia prepares an official commendation so the champion's deeds reach the highest ranks of command. Darthalia's sealed commendation takes you to Varimathras in the Undercity's Royal Quarter. The dreadlord oversees military operations across Lordaeron beside Lady Sylvanas Windrunner. The Scourge from the northern Plaguelands remains the Dark Lady's greatest threat. Yet surviving human enclaves still endanger the Forsaken's southern borders.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_550-19a8cc8a20e5d9e0b364/1-0000.mp3", duration = 61.962449, start = 0},
+    {file = "Audio/Transport/full_quest_550-51ddbb16a16b92976496/1-0000.mp3", duration = 67.0040816, start = 0},
   },
 }
 P.transport["quest:5501"] = {
@@ -3230,7 +3230,7 @@ P.transport["quest:5801"] = {
   fullHash = "f53d6c",
   text = "Fire Plume Forged. At Fire Plume Ridge, you face the heat needed to forge a skeletal key stem. The simmering volcano lies west in Un'Goro Crater, where its lava lake can fuse the stem. Then you carry it to Alchemist Arbington at Chillwind Point in the Western Plaguelands. Krinkle Goodsteel says the key stem needs two bars of thorium and fierce heat. You find the thorium, and your gold buys a mold. Dip it in the lava lake atop Fire Plume Ridge. There, the heat fuses thorium and bone together. Krinkle Goodsteel has done their part. To finish the key, you return to Alchemist Arbington at Chillwind Point in the Western Plaguelands. The lava-forged stem remains unfinished. This work prepares you for an assault.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5801-f8fc9c1dc4fa5fb2335f/1-0000.mp3", duration = 56.7640816, start = 0},
+    {file = "Audio/Transport/full_quest_5801-d1f3741081cb81e1e0df/1-0000.mp3", duration = 66.7689796, start = 0},
   },
 }
 P.transport["quest:5802"] = {
@@ -3238,7 +3238,7 @@ P.transport["quest:5802"] = {
   fullHash = "7b10ef",
   text = "Fire Plume Forged. At Fire Plume Ridge, fierce heat can forge the stem of a skeletal key. Krinkle Goodsteel sends you to the volcano west in Un'Goro Crater, where a lava lake crowns its summit. You then carry the stem to Apothecary Dithers at the Bulwark in the Western Plaguelands. Two bars of thorium and fierce heat are needed to forge the key stem. You find the thorium, and Krinkle Goodsteel helps provide the heat. Your gold has bought a mold, ready for the lava lake atop Fire Plume Ridge. There, lava fuses thorium and bone together. Krinkle Goodsteel has done their part. Now you return to Apothecary Dithers at the Bulwark in the Western Plaguelands to finish the key. The stem forged in lava remains unfinished, and this work prepares for an assault.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5802-6e150ecb609a8a281065/1-0000.mp3", duration = 58.2530612, start = 0},
+    {file = "Audio/Transport/full_quest_5802-58519712cc38d00f0208/1-0000.mp3", duration = 77.2702041, start = 0},
   },
 }
 P.transport["quest:581"] = {
@@ -3814,7 +3814,7 @@ P.transport["quest:6568"] = {
   fullHash = "4299f4",
   text = "The Testament of Rexxar. Rexxar sends you to the Western Plaguelands with a message for Myranda the Hag. He needs her skill with illusions to pass the Black Flight's defenses. Rexxar needs an illusion to pass the Black Flight's defenses. So he sends you to Myranda the Hag, a master illusionist who lives in the Western Plaguelands. The Lordaeron alliance drove her out. She has helped Rexxar's kind before, when a cause seemed worthy. Now you carry his message to her. A member of the Horde is a rare sight in these parts of Lordaeron, Myranda says. Then she asks what you have brought her.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_6568-01a4a0478b93b6e3ae55/1-0000.mp3", duration = 38.7657143, start = 0},
+    {file = "Audio/Transport/full_quest_6568-ad8aa8e9c8aa61f88fbf/1-0000.mp3", duration = 51.435102, start = 0},
   },
 }
 P.transport["quest:657"] = {
@@ -5014,7 +5014,7 @@ P.transport["quest:8924"] = {
   fullHash = "3fd299",
   text = "Hunting for Ectoplasm. Mux Manascrambler in Gadgetzan has his distiller ready, and now needs ectoplasm. You carry it to Silithus, Winterspring and the Eastern Plaguelands, gathering twelve of each kind from the incorporeal dead. This follows The Ectoplasmic Distiller. Mux Manascrambler is proud of his distiller, but the incorporeal dead are far from Gadgetzan. He believes climate changes the spectral fabric of the dead. In Silithus, tortured night elves yield scorched ectoplasm. In Winterspring, spirits of the highborne yield frozen ectoplasm.\n\nGhosts and banshees in the Eastern Plaguelands yield stable ectoplasm. Gather twelve of each kind. Mux says to set the distiller down nearby before harvesting, then bring it and the ectoplasm back to Gadgetzan.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_8924-ab3ac7c254ba6db5fae2/1-0000.mp3", duration = 61.6228571, start = 0},
+    {file = "Audio/Transport/full_quest_8924-02467897d21ad8305dc5/1-0000.mp3", duration = 70.3477551, start = 0},
   },
 }
 P.transport["quest:8925"] = {

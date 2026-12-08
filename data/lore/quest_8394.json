@@ -1,0 +1,73 @@
+{
+ "key": "quest:8394",
+ "type": "quest",
+ "name": "Claiming Arathi Basin",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8394
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An Alliance Brigadier General outside the battlegrounds seeks proof of your fighting in Arathi Basin. You are asked to bring three Arathi Basin Marks of Honor to them.",
+ "sections": [
+  {
+   "title": "Marks of Honor",
+   "body": "Fighting in Arathi Basin earns you Arathi Basin Marks of Honor. Outside the battlegrounds, an Alliance Brigadier General waits for fighters returning from the basin. Bring three of those marks to the Brigadier General.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the marks of honor?",
+   "aliases": [
+    "who do i talk to",
+    "brigadier general",
+    "where to turn in marks"
+   ],
+   "answer": "An Alliance Brigadier General stationed outside the battlegrounds is looking for them."
+  },
+  {
+   "q": "How many marks of honor do I need?",
+   "aliases": [
+    "how many marks",
+    "arathi basin marks",
+    "marks needed"
+   ],
+   "answer": "You need three Arathi Basin Marks of Honor."
+  },
+  {
+   "q": "Where do these marks come from?",
+   "aliases": [
+    "how to get marks",
+    "arathi basin marks of honor"
+   ],
+   "answer": "They are earned in Arathi Basin."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As a member of the Alliance, you answer directly to an Alliance Brigadier General outside the battlegrounds."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "arathi basin",
+  "arathi basin marks of honor",
+  "battlegrounds",
+  "brigadier general",
+  "claiming arathi basin",
+  "marks of honor"
+ ],
+ "related": [
+  "zone:arathibasin",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Claiming Arathi Basin"
+ ]
+}

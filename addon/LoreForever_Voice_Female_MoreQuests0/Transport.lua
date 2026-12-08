@@ -574,7 +574,7 @@ P.transport["quest:1882"] = {
   fullHash = "f4fbe4",
   text = "The Balnir Farmstead. In eastern Tirisfal, snapdragons at the Balnir Farmstead may reveal how far the Scourge's corruption has spread. Anastasia Hartwell sends young Forsaken mages to gather the flowers for study in the Undercity. Forsaken mages watch the borderlands for magical corruption. Anastasia Hartwell sends novice spellcasters to the Balnir Farmstead in eastern Tirisfal Glades to gather snapdragons from its gardens. The flowers absorb magical energies from the soil and air. Arcane scholars in the Undercity examine them to learn whether corruption from the Lich King's domain has reached Tirisfal. The Balnir Farmstead lies near the edge of the glades, close to the blighted wilderness of the Western Plaguelands. The Forsaken know the Lich King's plague rots the land, and Scourge corruption threatens their borders and security. Though the Forsaken wield dark arts of their own, Anastasia plans to pass the snapdragons to the apothecaries for study. Together, mages and alchemists can examine the danger and help defend Lordaeron's reclaimed heartland.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1882-cf986d0fc4cbf8ec6295/1-0000.mp3", duration = 88.1110204, start = 0},
+    {file = "Audio/Transport/full_quest_1882-0681487018827d50e24f/1-0000.mp3", duration = 85.002449, start = 0},
   },
 }
 P.transport["quest:1884"] = {
@@ -1326,7 +1326,7 @@ P.transport["quest:359"] = {
   fullHash = "eace24",
   text = "Forsaken Duties. Magistrate Sevren needs word from Tirisfal Glades' eastern border. He fears Scourge may slip past The Bulwark and threaten nearby settlements. Brill and the countryside around it are in Magistrate Sevren's keeping. The Scourge swarm across the Western Plaguelands, so sentries must report what they see. Sevren sends you south along the main road, then east, to bring back Deathguard Linnea's assessment. Deathguard Linnea watches the frontier from an outpost beside the eastern road. Her report confirms Sevren's fears. The Bulwark holds the main Scourge host, but small groups sometimes slip past its defenses. Those strays gather around nearby Balnir Farmstead, threatening Tirisfal Glades.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_359-0ac2656f4d12087b5190/1-0000.mp3", duration = 54.2040816, start = 0},
+    {file = "Audio/Transport/full_quest_359-6fa0645dc719f10084f5/1-0000.mp3", duration = 62.1191837, start = 0},
   },
 }
 P.transport["quest:36"] = {
@@ -1342,7 +1342,7 @@ P.transport["quest:360"] = {
   fullHash = "a63bbe",
   text = "Return to the Magistrate. At Brill, Magistrate Sevren receives word that the Lich King's servants still press against the Forsaken frontier. Deathguard Linnea sends the warning from the east. East of Tirisfal Glades, the road runs to the blighted ruins of the Western Plaguelands, where the Scourge holds sway. The Forsaken built the Bulwark to bar the undead from their homeland. Deathguard Linnea watches from a waystation behind the line and gathers reports from the eastern gate. Then she sends messengers west along the King's Road to Brill, before enemy infiltrators can find gaps in the defenses. In Brill, Magistrate Sevren hears that Scourge scouts are finding paths around or through the frontline. Each creeping ghoul and mindless skeleton recalls the Forsaken's enslavement, ended when Lordaeron fell. Sevren vows that no matter how ceaseless the Lich King's assault, the free undead will not surrender their new autonomy.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_360-3241c1627796a06602b5/1-0000.mp3", duration = 66.7428571, start = 0},
+    {file = "Audio/Transport/full_quest_360-7991ccdbfc1dcf3f38e6/1-0000.mp3", duration = 76.1730612, start = 0},
   },
 }
 P.transport["quest:361"] = {
@@ -1686,7 +1686,7 @@ P.transport["quest:426"] = {
   fullHash = "93d8d7",
   text = "The Mills Overrun. The Scourge mass at Agamand Mills in Tirisfal, close to Forsaken settlements. Deathguard Dillinger sends soldiers from Brill to break their ranks before the ruined mills become a base for attacks deeper into the glades. The Agamand Mills once anchored Tirisfal Glades' agriculture. Since the Third War, Scourge forces have gathered beneath their windmills, held in thrall by the Lich King. These mindless undead threaten the young Forsaken holdings. If they seize the mills, they will have a base for attacks deeper into Tirisfal and against its settlements. Deathguard Dillinger helps fortify Brill and patrols the territory. He sends recruits after Rattlecage and Cracked Skull Soldiers, along with Darkeye Bonecasters. Dillinger asks for notched ribs and blackened skulls as proof that the skeletal ranks have broken and been driven back toward the Plaguelands before their offensive begins.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_426-ad84c8bcf1466c084672/1-0000.mp3", duration = 66.2204082, start = 0},
+    {file = "Audio/Transport/full_quest_426-f2d7b60200b65c4f9d22/1-0000.mp3", duration = 72.8816327, start = 0},
   },
 }
 P.transport["quest:427"] = {

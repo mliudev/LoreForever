@@ -1,0 +1,75 @@
+{
+ "key": "quest:96084",
+ "type": "quest",
+ "name": "Something's in the Water",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96084
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Soldiers at Farholde Keep are violently ill, and Sister Rowland needs to know why. She has already checked the crops from nearby farms, leaving only the local rivers to blame. You are heading to the pools on the northern plains to bring back a water sample for her.",
+ "sections": [
+  {
+   "title": "Sickness at Farholde Keep",
+   "body": "At the chapel in Farholde Keep, Sister Rowland is treating soldiers struck by a violent illness. Without knowing what caused the sickness, she can only do so much to help them. The crops from nearby farms are clean, so she suspects the local rivers carry the taint. Nearly every river flows through the pools in the plains to the north, and she is counting on you to bring back a sample.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Sister Rowland?",
+   "aliases": [
+    "sister rowland",
+    "who is rowland",
+    "farholde chapel"
+   ],
+   "answer": "Sister Rowland tends to the sick at the chapel in Farholde Keep. She is trying to find what made the local soldiers violently ill so she can treat them."
+  },
+  {
+   "q": "Why does Sister Rowland suspect the water?",
+   "aliases": [
+    "why water",
+    "why check rivers",
+    "crops"
+   ],
+   "answer": "She has already checked the crops coming in from nearby farms. With the food ruled out, the local rivers are the only likely source left."
+  },
+  {
+   "q": "Where do I get the water sample?",
+   "aliases": [
+    "where water sample",
+    "where are the pools",
+    "northern plains"
+   ],
+   "answer": "The pools lie in the plains to the north of Farholde Keep. Nearly every local river runs through that area, making it the best place to test for contamination."
+  },
+  {
+   "q": "What is making the soldiers sick?",
+   "aliases": [
+    "why soldiers sick",
+    "what is in the water",
+    "cause of illness"
+   ],
+   "answer": "No one at Farholde Keep knows yet. Sister Rowland needs a sample from the northern pools before she can find the root cause of their illness."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chapel",
+  "contamination",
+  "farholde keep",
+  "northern plains",
+  "sick soldiers",
+  "sister rowland",
+  "water sample"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Something's in the Water"
+ ]
+}

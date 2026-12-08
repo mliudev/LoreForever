@@ -1,0 +1,63 @@
+{
+ "key": "quest:94227",
+ "type": "quest",
+ "name": "Craftsman's Writ: Big Bronze Knife",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94227
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks for one Big Bronze Knife and names a place for delivery. You hold a transferable craftsman's writ that promises payment once the blade is brought to the customer. Keep the writ with you until the trade is done.",
+ "sections": [
+  {
+   "title": "A Faded Delivery Note",
+   "body": "This craftsman's writ calls for one Big Bronze Knife, written out in faded ink. It lists both the payment and the place where the customer waits. Because the note is transferable, anyone who carries it may fulfill the order. You must keep the writ in hand when you deliver the knife to settle the trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is needed",
+    "craftsman writ items",
+    "big bronze knife writ"
+   ],
+   "answer": "The note requests one Big Bronze Knife. It also gives the delivery location and the promised payment."
+  },
+  {
+   "q": "Can someone else complete this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "trade craftsman writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Whoever holds it may deliver the knife and collect the payment."
+  },
+  {
+   "q": "Do I need to keep the note with me?",
+   "aliases": [
+    "keep writ in inventory",
+    "do i need the writ"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the knife to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "big bronze knife",
+  "bronze knife",
+  "craftsman's writ",
+  "delivery",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Big Bronze Knife"
+ ]
+}

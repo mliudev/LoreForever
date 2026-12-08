@@ -1,0 +1,73 @@
+{
+ "key": "quest:2601",
+ "type": "quest",
+ "name": "The Basilisk's Bite",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2601
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Lynnore wants to study the redstone basilisks that thrive in these wastelands. She has watched them hunt and believes their minds are sharper than those of some humanoids. You are asked to bring her ten basilisk brains and two vulture gizzards to form the base of her compound.",
+ "sections": [
+  {
+   "title": "Minds in the Wasteland",
+   "body": "The redstone basilisks have adapted to the wastelands better than any other wildlife around them. Watching from afar, Bloodmage Lynnore noticed that the beasts hunt and live with a cunning that rivals some humanoids. She is eager to examine their brains, and she needs ten of them along with two vulture gizzards to complete her solution.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for basilisk brains?",
+   "aliases": [
+    "who wants basilisk brains",
+    "who is bloodmage lynnore"
+   ],
+   "answer": "Bloodmage Lynnore wants the brains so she can study the redstone basilisks."
+  },
+  {
+   "q": "Why does Bloodmage Lynnore want to study the basilisks?",
+   "aliases": [
+    "why study basilisks",
+    "why does she want brains"
+   ],
+   "answer": "She has watched the redstone basilisks hunt from afar and believes they think more complexly than some humanoids. She wants to examine their brains."
+  },
+  {
+   "q": "What do I need to bring Bloodmage Lynnore?",
+   "aliases": [
+    "what does she need",
+    "basilisk bite items"
+   ],
+   "answer": "You need to bring her ten basilisk brains and two vulture gizzards."
+  },
+  {
+   "q": "Why does she need vulture gizzards?",
+   "aliases": [
+    "what are the gizzards for",
+    "why vulture gizzards"
+   ],
+   "answer": "The vulture gizzards form the base of the solution she needs for her compound."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "basilisk brains",
+  "bloodmage lynnore",
+  "redstone basilisk",
+  "the basilisk's bite",
+  "vulture gizzards",
+  "wastelands"
+ ],
+ "related": [
+  "npc:bloodmage-lynnore",
+  "quest:1124"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Basilisk's Bite"
+ ]
+}

@@ -294,7 +294,7 @@ P.transport["item:balnir-snapdragons"] = {
   fullHash = "36598c",
   text = "Balnir Snapdragons. At Balnir Farmstead, snapdragons still bloom as the Scourge's corruption presses toward Tirisfal Glades. The Forsaken study their sensitivity to magic to watch that corruption's spread. Balnir Snapdragons still bloom in the garden of Balnir Farmstead in eastern Tirisfal Glades. The homestead lies in ruin after Lordaeron fell and the Scourge rose. To the east, the Plaguelands border Tirisfal. The Lich King's blight presses against the region here, and the flowers give the Forsaken a place to watch its spread. Balnir Snapdragons are unusually sensitive to atmospheric magic, so they serve as living barometers for magical blights. Anastasia Hartwell and the Forsaken mages in the Undercity seek fresh flowers from the farmstead's window boxes. They send them to the Royal Apothecary Society for study, hoping to measure how far the Lich King's plague has seeped across the border into Tirisfal's soil.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_balnir-snapdragons-b6c22f7956f83220095b/1-0000.mp3", duration = 61.6228571, start = 0},
+    {file = "Audio/Transport/full_item_balnir-snapdragons-d9d239311c726a6ce5fa/1-0000.mp3", duration = 77.0089796, start = 0},
   },
 }
 P.transport["item:baron-longshore-s-head"] = {
@@ -4342,7 +4342,7 @@ P.transport["item:scarlet-crusade-documents"] = {
   fullHash = "844b42",
   text = "Scarlet Crusade Documents. At the Crusade's camp near Deathknell, Scarlet Crusade Documents pass through Tirisfal in a messenger's hands. Their orders name field commanders and direct their forces, giving the Forsaken intelligence on Scarlet positions across the Glades. Meven Korgal carried the documents from the Crusade's encampment southeast of Deathknell. The Highlord's orders direct the captains of the Crusade's Tirisfal Regional Command. Captain Perrine must fortify the southwest tower and gather information on the undead in Brill.\n\nCaptain Vachon must crush undead movement near the northern tower, while Captain Melrose watches the borders of the Plaguelands. The orders name Scarlet field officers, their posts, and their duties across Tirisfal Glades. Executor Arren sees that Deathknell's local forces cannot make full use of this intelligence. The captured documents become a newly awakened Forsaken's passport out of Deathknell. Carry them northeast, past Cold Hearth Manor, to Brill, and deliver them to Executor Zygand outside Brill Town Hall. With the orders in hand, Forsaken military leaders can plan swift strikes against Scarlet commanders entrenched across the Glades.",
   ["1"] = {
-    {file = "Audio/Transport/full_item_scarlet-crusade-documents-7a40a55575b22213f9a0/1-0000.mp3", duration = 81.9461224, start = 0},
+    {file = "Audio/Transport/full_item_scarlet-crusade-documents-65faea224ab550a140bb/1-0000.mp3", duration = 87.1444898, start = 0},
   },
 }
 P.transport["item:scarlet-insignia-ring"] = {

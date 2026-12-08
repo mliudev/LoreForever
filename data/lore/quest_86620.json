@@ -1,0 +1,67 @@
+{
+ "key": "quest:86620",
+ "type": "quest",
+ "name": "Fledgling Rescue",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86620
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gryphon Master Talonaxe worries about wild gryphon clutches left without a parent. A gryphon can fall to a wolf or sickness, leaving its young with no hope of survival. Talonaxe has the means to raise and protect those lost young, if you bring him six lost gryphon eggs.",
+ "sections": [
+  {
+   "title": "Lost Eggs in the Wild",
+   "body": "Even with a strong line of gryphons, some clutches in the wild face grim odds. A parent can lose a fight against a wolf or fall sick, and the fledglings cannot survive alone. Gryphon Master Talonaxe has the means to raise and shelter any lost young brought to him. He is asking you to gather six lost gryphon eggs so those chicks have a chance.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the lost gryphon eggs?",
+   "aliases": [
+    "who is talonaxe",
+    "who asks for gryphon eggs",
+    "quest giver"
+   ],
+   "answer": "Gryphon Master Talonaxe is asking for them. He has the means to raise and protect lost gryphon young."
+  },
+  {
+   "q": "Why are the gryphon eggs in danger?",
+   "aliases": [
+    "why are eggs lost",
+    "what happened to the parents",
+    "why rescue fledglings"
+   ],
+   "answer": "A gryphon parent in the wild can lose a fight against a wolf or fall sick. Without help, the fledglings will never survive."
+  },
+  {
+   "q": "How many lost gryphon eggs does Talonaxe need?",
+   "aliases": [
+    "how many eggs",
+    "lost gryphon eggs count"
+   ],
+   "answer": "Gryphon Master Talonaxe is asking you to bring him six lost gryphon eggs."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eggs",
+  "fledgling",
+  "fledgling rescue",
+  "gryphon",
+  "gryphon master talonaxe",
+  "lost gryphon eggs",
+  "wolf"
+ ],
+ "related": [
+  "quest:1450"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fledgling Rescue"
+ ]
+}

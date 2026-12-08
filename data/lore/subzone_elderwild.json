@@ -1,0 +1,64 @@
+{
+ "key": "subzone:elderwild",
+ "type": "subzone",
+ "name": "Elderwild",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "Tucked in northwestern Mount Hyjal, Elderwild shelters veterans stranded since the Third War. Alliance and Horde survivors built walls from scrap and held out for five years against Scourge raids.",
+ "sections": [
+  {
+   "title": "Stranded on the Mountain",
+   "body": "When the Battle of Mount Hyjal ended, pockets of Alliance and Horde soldiers remained cut off in the northwest hills. Led by figures such as Sefira Everbright and Ortak Lomgok, they raised tents and stone walls from whatever they could salvage. Crafters such as Trigg Ironhand, Hnaz Blunderflame, and Zet'gan keep weapons and armor mended.\n\nFor five years, Scourge remnants raided their gates while druids at the summit stayed silent by Fandral's order. Today, fresh travelers finally bring word and aid from below.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who lives in Elderwild?",
+   "aliases": [
+    "elderwild survivors",
+    "who is in elderwild"
+   ],
+   "answer": "Alliance and Horde survivors of the Battle of Mount Hyjal built Elderwild and held out there for five years. Notable residents include Sefira Everbright, Ortak Lomgok, and Trigg Ironhand."
+  },
+  {
+   "q": "Why were the Elderwild survivors left alone for years?",
+   "aliases": [
+    "why no help for elderwild",
+    "fandral elderwild"
+   ],
+   "answer": "Fandral ordered the druids at the summit not to interact with the survivor village, leaving them cut off by Scourge remnants on the mountain."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As an Alliance traveler, you find Sefira Everbright and fellow survivors who still keep faith behind Elderwild's walls."
+  },
+  {
+   "target": "faction:Horde",
+   "text": "As a Horde traveler, you meet Ortak Lomgok and veterans who defended Elderwild for five years without abandoning their banners."
+  }
+ ],
+ "keywords": [
+  "elderwild",
+  "mount hyjal",
+  "ortak lomgok",
+  "scourge",
+  "sefira everbright",
+  "survivors"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:summit-of-eternity",
+  "subzone:dae-gun"
+ ],
+ "attribution": [
+  "In-game lore: Elderwild",
+  "In-game lore: Mount Hyjal"
+ ],
+ "style": 2
+}

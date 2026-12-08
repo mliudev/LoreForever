@@ -1849,9 +1849,9 @@
     "quest:1882": {
       "1": [
         {
-          "duration": 76.69551020408163,
-          "file": "Audio/Transport/full_quest_1882-6c7ce2f68c6f504a8992/1-0000.mp3",
-          "sha256": "6b88cdaeaf67bdb3a8a52005639975c40c8bb839e4365876aa8c8a0e35726d80",
+          "duration": 102.89632653061224,
+          "file": "Audio/Transport/full_quest_1882-c4fa5ff6ed76786bf203/1-0000.mp3",
+          "sha256": "cbd583ca0c299ffcc427b0847baeb9b0fe0379c5da45820a4e1bfac01ecb21d5",
           "start": 0
         }
       ],
@@ -1863,12 +1863,12 @@
         ]
       },
       "fullHash": "f4fbe4",
-      "generation": "b27846be727ab5ebc74f",
+      "generation": "1f5a7b4e8a2e142cce25",
       "hash": "f4fbe4",
       "source": {
-        "duration": 76.721633,
+        "duration": 102.922449,
         "file": null,
-        "sha256": "6c7ce2f68c6f504a899235996098cc9ac7e70179820af9226226cb8a5a375029"
+        "sha256": "c4fa5ff6ed76786bf2035e456ec3d7b438a8b695525c7e2d827823805416bc7e"
       },
       "text": "The Balnir Farmstead. In eastern Tirisfal, snapdragons at the Balnir Farmstead may reveal how far the Scourge's corruption has spread. Anastasia Hartwell sends young Forsaken mages to gather the flowers for study in the Undercity. Forsaken mages watch the borderlands for magical corruption. Anastasia Hartwell sends novice spellcasters to the Balnir Farmstead in eastern Tirisfal Glades to gather snapdragons from its gardens. The flowers absorb magical energies from the soil and air. Arcane scholars in the Undercity examine them to learn whether corruption from the Lich King's domain has reached Tirisfal. The Balnir Farmstead lies near the edge of the glades, close to the blighted wilderness of the Western Plaguelands. The Forsaken know the Lich King's plague rots the land, and Scourge corruption threatens their borders and security. Though the Forsaken wield dark arts of their own, Anastasia plans to pass the snapdragons to the apothecaries for study. Together, mages and alchemists can examine the danger and help defend Lordaeron's reclaimed heartland."
     },
@@ -4293,9 +4293,9 @@
     "quest:359": {
       "1": [
         {
-          "duration": 50.59918367346939,
-          "file": "Audio/Transport/full_quest_359-9c35044c0b867da6ffa4/1-0000.mp3",
-          "sha256": "14fe2d0b86d6d4299cf204c4be62908783e816665979cb7efa0db49e7aaea054",
+          "duration": 72.09795918367347,
+          "file": "Audio/Transport/full_quest_359-508b5264977cdb9dc29c/1-0000.mp3",
+          "sha256": "a43d97c7da2e50b93a0db5db595580a7c6ad7367adc7d98a520963e55bc7d89c",
           "start": 0
         }
       ],
@@ -4307,12 +4307,12 @@
         ]
       },
       "fullHash": "eace24",
-      "generation": "83a2eccf95040ce5e0bd",
+      "generation": "03737173080f97b07760",
       "hash": "eace24",
       "source": {
-        "duration": 50.625306,
+        "duration": 72.124082,
         "file": null,
-        "sha256": "9c35044c0b867da6ffa4aa625a1f8780fa12355d73e3196d5020429734756c30"
+        "sha256": "508b5264977cdb9dc29cc21147f74d0ac69ee69fbdbc5355f8e2b79572c4b0dd"
       },
       "text": "Forsaken Duties. Magistrate Sevren needs word from Tirisfal Glades' eastern border. He fears Scourge may slip past The Bulwark and threaten nearby settlements. Brill and the countryside around it are in Magistrate Sevren's keeping. The Scourge swarm across the Western Plaguelands, so sentries must report what they see. Sevren sends you south along the main road, then east, to bring back Deathguard Linnea's assessment. Deathguard Linnea watches the frontier from an outpost beside the eastern road. Her report confirms Sevren's fears. The Bulwark holds the main Scourge host, but small groups sometimes slip past its defenses. Those strays gather around nearby Balnir Farmstead, threatening Tirisfal Glades."
     },
@@ -4345,9 +4345,9 @@
     "quest:360": {
       "1": [
         {
-          "duration": 59.66367346938776,
-          "file": "Audio/Transport/full_quest_360-97b56b20277a9c479331/1-0000.mp3",
-          "sha256": "9af4166c409fd9aef7204e377f933ad23073e2655b843ab537c864e1185ea981",
+          "duration": 89.52163265306123,
+          "file": "Audio/Transport/full_quest_360-bb46eb99fc1a3f56550a/1-0000.mp3",
+          "sha256": "0b7df5b7ada89bf928ddcb619b2b4aa06f8baa9a3d7f6d97e6021f8092e006ec",
           "start": 0
         }
       ],
@@ -4359,12 +4359,12 @@
         ]
       },
       "fullHash": "a63bbe",
-      "generation": "385a4ebd8f68a3fd9382",
+      "generation": "9b2ad48b7ae71e342a60",
       "hash": "a63bbe",
       "source": {
-        "duration": 59.689796,
+        "duration": 89.547755,
         "file": null,
-        "sha256": "97b56b20277a9c4793317ecc81ab4d73c1646b0085a4bf81058a1dd0e1958f96"
+        "sha256": "bb46eb99fc1a3f56550a3e6d8ca54ee236324b4833c53f13ab2dda46a8160063"
       },
       "text": "Return to the Magistrate. At Brill, Magistrate Sevren receives word that the Lich King's servants still press against the Forsaken frontier. Deathguard Linnea sends the warning from the east. East of Tirisfal Glades, the road runs to the blighted ruins of the Western Plaguelands, where the Scourge holds sway. The Forsaken built the Bulwark to bar the undead from their homeland. Deathguard Linnea watches from a waystation behind the line and gathers reports from the eastern gate. Then she sends messengers west along the King's Road to Brill, before enemy infiltrators can find gaps in the defenses. In Brill, Magistrate Sevren hears that Scourge scouts are finding paths around or through the frontline. Each creeping ghoul and mindless skeleton recalls the Forsaken's enslavement, ended when Lordaeron fell. Sevren vows that no matter how ceaseless the Lich King's assault, the free undead will not surrender their new autonomy."
     },
@@ -5463,9 +5463,9 @@
     "quest:426": {
       "1": [
         {
-          "duration": 61.23102040816327,
-          "file": "Audio/Transport/full_quest_426-bf965d6f6b21ead8e932/1-0000.mp3",
-          "sha256": "e77e5138fa98e623b3cd0bc4a7e798f40aaaf3cd00b99cff9196b3ff9105a62f",
+          "duration": 72.28081632653061,
+          "file": "Audio/Transport/full_quest_426-1c5486ec789b7b5c7abd/1-0000.mp3",
+          "sha256": "8ee228bb015b6b9dede1e6bb51d6d0a5b93e12e0bf9311376d05e1fc1b57085c",
           "start": 0
         }
       ],
@@ -5477,12 +5477,12 @@
         ]
       },
       "fullHash": "93d8d7",
-      "generation": "1efb1f8c8f852f598b44",
+      "generation": "f3311b27e606e2010089",
       "hash": "93d8d7",
       "source": {
-        "duration": 61.257143,
+        "duration": 72.306939,
         "file": null,
-        "sha256": "bf965d6f6b21ead8e932c06b7e377f2ca65bb7bd9e87ca18f6ad3ba426d4a8de"
+        "sha256": "1c5486ec789b7b5c7abd4bcc9a6f4adb85e8b6fd4fba958cc8fb7d4633f29563"
       },
       "text": "The Mills Overrun. The Scourge mass at Agamand Mills in Tirisfal, close to Forsaken settlements. Deathguard Dillinger sends soldiers from Brill to break their ranks before the ruined mills become a base for attacks deeper into the glades. The Agamand Mills once anchored Tirisfal Glades' agriculture. Since the Third War, Scourge forces have gathered beneath their windmills, held in thrall by the Lich King. These mindless undead threaten the young Forsaken holdings. If they seize the mills, they will have a base for attacks deeper into Tirisfal and against its settlements. Deathguard Dillinger helps fortify Brill and patrols the territory. He sends recruits after Rattlecage and Cracked Skull Soldiers, along with Darkeye Bonecasters. Dillinger asks for notched ribs and blackened skulls as proof that the skeletal ranks have broken and been driven back toward the Plaguelands before their offensive begins."
     },
@@ -20074,6 +20074,21 @@
       1473,
       1703
     ],
+    "0b7df5b7ada89bf928ddcb619b2b4aa06f8baa9a3d7f6d97e6021f8092e006ec": [
+      168,
+      507,
+      721,
+      1034,
+      1363,
+      1598,
+      1733,
+      1945,
+      2142,
+      2502,
+      2682,
+      2822,
+      3206
+    ],
     "0b823638b7e11d76a2af81509f65ee653738ba7e0b2cc7a9f1f8ecf128a5d5f8": [
       218,
       557,
@@ -20325,15 +20340,6 @@
       705,
       904,
       1100
-    ],
-    "14fe2d0b86d6d4299cf204c4be62908783e816665979cb7efa0db49e7aaea054": [
-      254,
-      476,
-      644,
-      865,
-      1139,
-      1354,
-      1697
     ],
     "151834d0197bbc100291cc14e97d89e6f4d858ae4802b82191394fec6fdf8b78": [
       206,
@@ -22498,17 +22504,6 @@
       1855,
       2045
     ],
-    "6b88cdaeaf67bdb3a8a52005639975c40c8bb839e4365876aa8c8a0e35726d80": [
-      205,
-      370,
-      648,
-      827,
-      1231,
-      1717,
-      2023,
-      2336,
-      2642
-    ],
     "6bd1c28fd226298dfe935b676aa2c5358e7f9bdc2d1a4df90097d7e8058e3853": [
       409,
       587,
@@ -23568,6 +23563,19 @@
       1391,
       1550
     ],
+    "8ee228bb015b6b9dede1e6bb51d6d0a5b93e12e0bf9311376d05e1fc1b57085c": [
+      241,
+      466,
+      701,
+      892,
+      1200,
+      1387,
+      1667,
+      1880,
+      2053,
+      2398,
+      2585
+    ],
     "8f10f1653b3ae9571f23d8213f011af646dbef8b1165edf8964f54a77b4eddcd": [
       234,
       462,
@@ -23945,16 +23953,6 @@
       1264,
       1493
     ],
-    "9af4166c409fd9aef7204e377f933ad23073e2655b843ab537c864e1185ea981": [
-      306,
-      447,
-      741,
-      903,
-      1157,
-      1465,
-      1726,
-      1992
-    ],
     "9af7b7d993457430850a08fc04d548a1176d187ced024d31b5a13aefab50a330": [
       196,
       394,
@@ -24256,6 +24254,17 @@
     "a40b358041ca5abb925412ed9ebaefc2b5d5a8ba8e51ec8c733e800c56a289e9": [
       282,
       605
+    ],
+    "a43d97c7da2e50b93a0db5db595580a7c6ad7367adc7d98a520963e55bc7d89c": [
+      214,
+      379,
+      759,
+      1039,
+      1221,
+      1531,
+      1729,
+      2117,
+      2442
     ],
     "a47b534b997f9e8cddc27553190b4c48afe7a14875fe9ec00bb9f1b5714c965f": [
       413
@@ -25250,6 +25259,22 @@
       1399,
       1651
     ],
+    "cbd583ca0c299ffcc427b0847baeb9b0fe0379c5da45820a4e1bfac01ecb21d5": [
+      196,
+      488,
+      858,
+      1104,
+      1485,
+      1622,
+      1818,
+      2206,
+      2448,
+      2656,
+      2900,
+      3137,
+      3286,
+      3542
+    ],
     "cc016addff5ae6dde2d4331f427b653e800db010074f1f8e4026af0e71da874f": [
       282,
       493,
@@ -26107,16 +26132,6 @@
       1477,
       1742
     ],
-    "e77e5138fa98e623b3cd0bc4a7e798f40aaaf3cd00b99cff9196b3ff9105a62f": [
-      136,
-      589,
-      765,
-      947,
-      1212,
-      1487,
-      1670,
-      1918
-    ],
     "e7d8460fd20cf59293095d00b8c05cbf5ced0de911b99d6858e3b944c6d318e5": [
       212,
       570,
@@ -26884,6 +26899,10 @@
       "1239": 2,
       "485": 1
     },
+    "0b7df5b7ada89bf928ddcb619b2b4aa06f8baa9a3d7f6d97e6021f8092e006ec": {
+      "2142": 2,
+      "721": 1
+    },
     "0b823638b7e11d76a2af81509f65ee653738ba7e0b2cc7a9f1f8ecf128a5d5f8": {
       "1489": 2,
       "557": 1
@@ -26986,10 +27005,6 @@
     "14bd9d412d2a3ab3606ee4b84ea09c93edd72a66618373867cf26934ddf030a6": {
       "434": 1,
       "904": 2
-    },
-    "14fe2d0b86d6d4299cf204c4be62908783e816665979cb7efa0db49e7aaea054": {
-      "1139": 2,
-      "476": 1
     },
     "151834d0197bbc100291cc14e97d89e6f4d858ae4802b82191394fec6fdf8b78": {
       "1451": 2,
@@ -27890,10 +27905,6 @@
       "1499": 2,
       "609": 1
     },
-    "6b88cdaeaf67bdb3a8a52005639975c40c8bb839e4365876aa8c8a0e35726d80": {
-      "1717": 2,
-      "648": 1
-    },
     "6bd1c28fd226298dfe935b676aa2c5358e7f9bdc2d1a4df90097d7e8058e3853": {
       "1412": 2,
       "587": 1
@@ -28340,6 +28351,10 @@
       "1088": 2,
       "581": 1
     },
+    "8ee228bb015b6b9dede1e6bb51d6d0a5b93e12e0bf9311376d05e1fc1b57085c": {
+      "1667": 2,
+      "701": 1
+    },
     "8f10f1653b3ae9571f23d8213f011af646dbef8b1165edf8964f54a77b4eddcd": {
       "462": 1
     },
@@ -28500,10 +28515,6 @@
       "1116": 2,
       "475": 1
     },
-    "9af4166c409fd9aef7204e377f933ad23073e2655b843ab537c864e1185ea981": {
-      "1465": 2,
-      "447": 1
-    },
     "9af7b7d993457430850a08fc04d548a1176d187ced024d31b5a13aefab50a330": {
       "1009": 2,
       "394": 1
@@ -28634,6 +28645,10 @@
     "a39e2e31edc5957554d18505d19f3b5aa13b6413cdde0386e2ea872699e24225": {
       "1417": 2,
       "574": 1
+    },
+    "a43d97c7da2e50b93a0db5db595580a7c6ad7367adc7d98a520963e55bc7d89c": {
+      "1729": 2,
+      "759": 1
     },
     "a4c4dc3b4c9867251222eaaefa56875add9042bd4d858d3c53ca661247fc46c9": {
       "835": 1
@@ -29040,6 +29055,10 @@
       "1128": 2,
       "423": 1
     },
+    "cbd583ca0c299ffcc427b0847baeb9b0fe0379c5da45820a4e1bfac01ecb21d5": {
+      "2206": 2,
+      "858": 1
+    },
     "cc016addff5ae6dde2d4331f427b653e800db010074f1f8e4026af0e71da874f": {
       "282": 1,
       "915": 2
@@ -29397,10 +29416,6 @@
       "1323": 2,
       "509": 1
     },
-    "e77e5138fa98e623b3cd0bc4a7e798f40aaaf3cd00b99cff9196b3ff9105a62f": {
-      "1487": 2,
-      "589": 1
-    },
     "e7d8460fd20cf59293095d00b8c05cbf5ced0de911b99d6858e3b944c6d318e5": {
       "1395": 2,
       "570": 1
@@ -29665,5 +29680,23 @@
     }
   },
   "pack": "LoreForever_Voice_Default_MoreQuests0",
+  "retired": [
+    {
+      "file": "Audio/Transport/full_quest_1882-6c7ce2f68c6f504a8992/1-0000.mp3",
+      "sha256": "6b88cdaeaf67bdb3a8a52005639975c40c8bb839e4365876aa8c8a0e35726d80"
+    },
+    {
+      "file": "Audio/Transport/full_quest_359-9c35044c0b867da6ffa4/1-0000.mp3",
+      "sha256": "14fe2d0b86d6d4299cf204c4be62908783e816665979cb7efa0db49e7aaea054"
+    },
+    {
+      "file": "Audio/Transport/full_quest_360-97b56b20277a9c479331/1-0000.mp3",
+      "sha256": "9af4166c409fd9aef7204e377f933ad23073e2655b843ab537c864e1185ea981"
+    },
+    {
+      "file": "Audio/Transport/full_quest_426-bf965d6f6b21ead8e932/1-0000.mp3",
+      "sha256": "e77e5138fa98e623b3cd0bc4a7e798f40aaaf3cd00b99cff9196b3ff9105a62f"
+    }
+  ],
   "version": 1
 }

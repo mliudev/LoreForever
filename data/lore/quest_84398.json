@@ -1,0 +1,66 @@
+{
+ "key": "quest:84398",
+ "type": "quest",
+ "name": "A Study of the Light",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84398
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Library in Ironforge seeks a study of the Light to add to its collection. You are asked to bring magical works that can expand its shelves.",
+ "sections": [
+  {
+   "title": "Books for the Library",
+   "body": "Scholars at the Library are gathering texts on the Light. They welcome any magical works you uncover on your travels. Every volume you bring helps their collection grow.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the Library want?",
+   "aliases": [
+    "what to bring",
+    "library collection",
+    "what are they looking for"
+   ],
+   "answer": "The Library is looking for a study of the Light and other magical works to add to its collection."
+  },
+  {
+   "q": "Why do they want magical works?",
+   "aliases": [
+    "why bring books",
+    "purpose of collection"
+   ],
+   "answer": "Each volume you bring expands the Library's knowledge and strengthens its collection."
+  },
+  {
+   "q": "Do they want more books later?",
+   "aliases": [
+    "more magical works",
+    "bring more texts"
+   ],
+   "answer": "Yes, they ask that you bring any other magical works you discover that might benefit the Library."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "books",
+  "collection",
+  "ironforge",
+  "knowledge",
+  "library",
+  "magical works",
+  "study of the light"
+ ],
+ "related": [
+  "subzone:library-ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Study of the Light"
+ ]
+}

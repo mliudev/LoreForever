@@ -1,0 +1,77 @@
+{
+ "key": "quest:78088",
+ "type": "quest",
+ "name": "A Strange Artifact",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   78088
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Althalaxx Orb fills your hands with cold dread and whispers in a low, demonic tongue. Even with a paladin's training, its dark magic is more than you can unravel alone. You need a senior paladin in Kalimdor to examine it, and Delgren the Purifier at Maestra's Post in Ashenvale may have the answer.",
+ "sections": [
+  {
+   "title": "The Whispering Orb",
+   "body": "A faint, guttural voice echoes in your mind whenever you hold the Althalaxx Orb. You recognize the speech as demonic, yet the sorcery behind it lies beyond your reach. Delgren the Purifier keeps watch at Maestra's Post in Ashenvale. Bringing the orb to him may reveal what this sinister object truly is.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Althalaxx Orb?",
+   "aliases": [
+    "what is this orb",
+    "althalaxx orb",
+    "strange artifact"
+   ],
+   "answer": "It is a sinister orb that fills you with dread and whispers in a low, demonic voice. Its magic is too complex for you to understand on your own."
+  },
+  {
+   "q": "Who is Delgren the Purifier?",
+   "aliases": [
+    "who is delgren",
+    "delgren the purifier",
+    "senior paladin"
+   ],
+   "answer": "Delgren the Purifier is a senior paladin stationed at Maestra's Post in Ashenvale. He may be able to uncover the nature of the Althalaxx Orb."
+  },
+  {
+   "q": "Where do I take the orb?",
+   "aliases": [
+    "where to go",
+    "maestra's post",
+    "where is delgren"
+   ],
+   "answer": "You need to bring the Althalaxx Orb to Delgren the Purifier at Maestra's Post in Ashenvale."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin, you recognize the demonic tongue echoing from the Althalaxx Orb, yet its dark magic is beyond what you can handle alone."
+  }
+ ],
+ "keywords": [
+  "a strange artifact",
+  "althalaxx orb",
+  "ashenvale",
+  "delgren the purifier",
+  "demonic",
+  "kalimdor",
+  "maestra's post",
+  "paladin"
+ ],
+ "related": [
+  "npc:delgren-the-purifier",
+  "subzone:maestra-s-post",
+  "zone:ashenvale",
+  "topic:paladin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Strange Artifact"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:4969",
+ "type": "quest",
+ "name": "Knowledge of the Orb of Orahil",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4969
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent to speak with Menara Voidrender in the Barrens about the Orb of Orahil. She welcomes those of her kind who seek power beyond mere knowledge, and she is willing to help if you are prepared.",
+ "sections": [
+  {
+   "title": "Seeking Menara Voidrender",
+   "body": "In the Barrens, Menara Voidrender awaits those who come looking for something more substantial than study. She is pleased to see one of her own kind chasing greater power, and she offers her help if you prove ready.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is menara voidrender?",
+   "aliases": [
+    "menara voidrender",
+    "who is menara"
+   ],
+   "answer": "Menara Voidrender is someone in the Barrens who can help you if you are prepared. She welcomes those of her kind who seek power in forms other than just knowledge."
+  },
+  {
+   "q": "where do i find menara voidrender?",
+   "aliases": [
+    "menara location",
+    "where is menara voidrender"
+   ],
+   "answer": "Menara Voidrender is in the Barrens."
+  },
+  {
+   "q": "what does menara voidrender offer?",
+   "aliases": [
+    "what does she want",
+    "why speak to menara"
+   ],
+   "answer": "She offers her help to those who seek something more substantial than knowledge, provided you are truly prepared."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrens",
+  "knowledge of the orb of orahil",
+  "menara voidrender",
+  "orb of orahil",
+  "the barrens"
+ ],
+ "related": [
+  "npc:menara-voidrender",
+  "zone:barrens"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Knowledge of the Orb of Orahil"
+ ]
+}

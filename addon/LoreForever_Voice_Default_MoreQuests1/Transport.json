@@ -835,9 +835,9 @@
     "quest:1358": {
       "1": [
         {
-          "duration": 56.34612244897959,
-          "file": "Audio/Transport/full_quest_1358-23ccf86f41b79b49ff6f/1-0000.mp3",
-          "sha256": "507fa569249c11c67b04405827cde1ba2f7f1c61a08f6379a722b3d65300f83b",
+          "duration": 77.63591836734695,
+          "file": "Audio/Transport/full_quest_1358-2bd57aa25c316503299c/1-0000.mp3",
+          "sha256": "fd20c94e58d2892f25eb6541606f97e87249461e9f9b3ab8d5bafff69ccbed04",
           "start": 0
         }
       ],
@@ -849,12 +849,12 @@
         ]
       },
       "fullHash": "64dee3",
-      "generation": "8d0aac43e25c68315fdf",
+      "generation": "e3ba647f00b6fdc08a0f",
       "hash": "64dee3",
       "source": {
-        "duration": 56.372245,
+        "duration": 77.662041,
         "file": null,
-        "sha256": "23ccf86f41b79b49ff6ff01ad9fec0bcf03aa0038eea9bd54142dcd9ac276255"
+        "sha256": "2bd57aa25c316503299c07470e6c4433c2cc4acc188d0f5797b86ca229137edf"
       },
       "text": "Sample for Helbrim. At the Crossroads, Apothecary Helbrim waits for a wolf heart sent from across the sea. Apothecary Zinge has sent it from the Undercity to support the Forsaken's research in central Kalimdor. Apothecary Zinge sends a Wolf Heart Sample from the Undercity to Apothecary Helbrim in the Barrens. The Royal Apothecary Society's experiments now reach beyond Lordaeron's ruins. Apothecary Renferrel in Silverpine sent tainted organs before Zinge sought to carry their research across the world. Now a courier bears the sample over the sea to Helbrim, an alchemist stationed in the Barrens' dry savanna. At the Crossroads, Apothecary Helbrim studies how Kalimdor's native beasts react to compounds from the Plaguelands. The wolf heart may show how those toxins affect local creatures. Helbrim believes that dissecting and testing it alongside them will help the Forsaken master poisons and unnatural afflictions."
     },
@@ -4371,9 +4371,9 @@
     "quest:356": {
       "1": [
         {
-          "duration": 58.801632653061226,
-          "file": "Audio/Transport/full_quest_356-29e8c355cafb5096b55e/1-0000.mp3",
-          "sha256": "900b540b9f57870b509e6c6b6bfcde3b0f4876fdcc84945c5faff718b8e1893c",
+          "duration": 80.74448979591837,
+          "file": "Audio/Transport/full_quest_356-c74ebbf11e0e6af2e7c2/1-0000.mp3",
+          "sha256": "17d5945f30802f389349423aa8d0249c3752470cc6e7f1e7112f1ed7d8268ced",
           "start": 0
         }
       ],
@@ -4385,12 +4385,12 @@
         ]
       },
       "fullHash": "e4817f",
-      "generation": "c4d22336aa7b83d8a322",
+      "generation": "58a33d5adbbc81cea861",
       "hash": "e4817f",
       "source": {
-        "duration": 58.827755,
+        "duration": 80.74449,
         "file": null,
-        "sha256": "29e8c355cafb5096b55eae796ff1f9bab985f4b5958c687182f833bc65160cf6"
+        "sha256": "c74ebbf11e0e6af2e7c2c242921fb94e8e7ff32794900f923feff215630c6df5"
       },
       "text": "Rear Guard Patrol. At the Bulwark, Deathguard Linnea sends you to guard Tirisfal's eastern flank. Scourge horrors and lingering spirits threaten Balnir Farmstead, the road, and the supply lines that keep the front supplied. The Bulwark guards Tirisfal Glades from the pestilence and armies of the Western Plaguelands. Deathguard Linnea watches over the defenders behind the frontier. They cannot spare troops to guard against attacks from the rear. So any undead that slip past the choke point must be destroyed before they cut the supply lines feeding the front. Balnir Farmstead once worked as a farm in eastern Tirisfal, but fell to ruin during the Third War. Blight covers its fields, and Bleeding Horrors and restless Wandering Spirits shelter in its crumbling stables. Clearing the farmstead denies the Lich King a place to gather forces inside Tirisfal. It also keeps the road open for Horde reinforcements."
     },
@@ -12457,9 +12457,9 @@
     "quest:96896": {
       "1": [
         {
-          "duration": 76.12081632653062,
-          "file": "Audio/Transport/full_quest_96896-a5e6f2aced4784d1dfb0/1-0000.mp3",
-          "sha256": "0306a280482d781909d1cd75827bf1ed6a4ec9186e0a0c211faa9b431917d470",
+          "duration": 99.31755102040816,
+          "file": "Audio/Transport/full_quest_96896-1f586844c041ebf98e8f/1-0000.mp3",
+          "sha256": "855c254e87a1e30306e57cd4faef57dd27ab0f18c5ea4d1ff014a0d1371f81b3",
           "start": 0
         }
       ],
@@ -12471,12 +12471,12 @@
         ]
       },
       "fullHash": "46c0ab",
-      "generation": "2e14324029336b8dce38",
+      "generation": "d9ff1e5472d415a4fc53",
       "hash": "46c0ab",
       "source": {
-        "duration": 76.146939,
+        "duration": 99.343673,
         "file": null,
-        "sha256": "a5e6f2aced4784d1dfb03f8b1c3bfc6b9be8daa1b65bea7bcf9c075644838e05"
+        "sha256": "1f586844c041ebf98e8fca58af24b75909a4099d9dd76102fd8b1b0dc9c596a1"
       },
       "text": "A Righteous Cause. Leonid Barthalomew the Revered and Danitha Morr meet again to remember the Undercity's defense against Naxxramas. They speak of Garek Bandarion, a fallen undead hero who found the Holy Light again as a paladin, and of the Forsaken who carry his path onward. Leonid and Danitha first stood side by side in the defense of Lordaeron. They survived Naxxramas's assault on the Undercity, though many comrades fell. Now they remember the dead and the hard road faced by Forsaken who still honor the Holy Light. Leonid and Danitha remember Garek Bandarion, the fallen hero whose name was given to the keep. Leonid believes Garek may have been the first Forsaken to wield the Holy Light again as a true paladin. Most Forsaken have turned from the Light. Danitha and her cohort keep Garek's legacy alive and explore what holy unlife may allow. After speaking with Danitha, Leonid prepares to leave the keep and return to the fight against the Scourge in the ravaged east. He is stationed at Light's Hope Chapel in the Eastern Plaguelands. There, he welcomes able-bodied adventurers ready to take up arms."
     },
@@ -12535,9 +12535,9 @@
     "quest:96899": {
       "1": [
         {
-          "duration": 50.416326530612245,
-          "file": "Audio/Transport/full_quest_96899-1b77493c65b7b57170e6/1-0000.mp3",
-          "sha256": "9272a2f91c42a22440e6f5052a1d23a508df9f5bfb9b047c5d7d952164ccecfe",
+          "duration": 65.98530612244897,
+          "file": "Audio/Transport/full_quest_96899-10835bfd967ca262a013/1-0000.mp3",
+          "sha256": "1f07a5173ce2b39ede719e2bf431860dc1ff04abe507a769d75a2dc026f24d85",
           "start": 0
         }
       ],
@@ -12549,12 +12549,12 @@
         ]
       },
       "fullHash": "f5acef",
-      "generation": "95bbd34b7f0c0d139283",
+      "generation": "3fd813eb4b5725683934",
       "hash": "f5acef",
       "source": {
-        "duration": 50.442449,
+        "duration": 66.011429,
         "file": null,
-        "sha256": "1b77493c65b7b57170e6b5be64947d582f3092ff0b5a7d3f81224ca5b4765f3c"
+        "sha256": "10835bfd967ca262a013cac5389c19f3ca8be0c7f9ec0f6c1185425ff210c8dd"
       },
       "text": "Bandarion Keep. At Bandarion Keep, Commander Leonid Barthalomew waits for travelers in western Tirisfal Glades. The Argent Dawn once held the secluded fortress against the Scourge, and Danitha and her paladins now guard its walls. After you aid the Argent Dawn against Cult of the Damned activity, you are sent northwest across Tirisfal Glades. Commander Leonid Barthalomew waits at the fortress to speak with you about the order's ongoing crusade against darkness. The Argent Dawn once used the stronghold as a staging post against Scourge incursions across Tirisfal Glades. Then the order turned its focus to the Eastern and Western Plaguelands. The fort was left behind and began to decay, until Paladin Danitha and her companions took stewardship of its walls."
     },
@@ -13705,9 +13705,9 @@
     "quest:99156": {
       "1": [
         {
-          "duration": 41.717551020408166,
-          "file": "Audio/Transport/full_quest_99156-4194139061d4697d0025/1-0000.mp3",
-          "sha256": "8340e348d46d70b9a31c6e6992ca79bb2e5c5400ac73640c50799cd7bf489944",
+          "duration": 55.71918367346939,
+          "file": "Audio/Transport/full_quest_99156-416eecb85625eb88d45f/1-0000.mp3",
+          "sha256": "de9e1d34b8e7caed80e19a007149f1d3c17e79746cbdfbfd70d6ee4fb24011cd",
           "start": 0
         }
       ],
@@ -13719,12 +13719,12 @@
         ]
       },
       "fullHash": "a4456a",
-      "generation": "e7ded38abd4d57a458d9",
+      "generation": "91ac18e9414865c3f1a6",
       "hash": "a4456a",
       "source": {
-        "duration": 41.743673,
+        "duration": 55.745306,
         "file": null,
-        "sha256": "4194139061d4697d00253510cbb19e749935f5c91d04728c3552c12b7a9ac442"
+        "sha256": "416eecb85625eb88d45fcb79a2161162440d9a2b2bd43904fe5648b9da0b77d4"
       },
       "text": "Rear Guard Patrol. In Tirisfal Glades, Deathguard Linnea calls the patrollers to defend the border. She sends them after Riptear, an abomination roaming near Venomweb Vale that should never have passed the Bulwark. The Bulwark is the only fortified barrier between Tirisfal Glades and the horrors of the Western Plaguelands. Forsaken strategy depends on holding one front. If mindless undead slip behind the lines, they can choke the supply routes that feed it. Spirits and ghouls sometimes get past the barricades, but an abomination roaming the glades means containment has failed badly."
     }
@@ -13767,19 +13767,6 @@
       1588,
       1761,
       1939
-    ],
-    "0306a280482d781909d1cd75827bf1ed6a4ec9186e0a0c211faa9b431917d470": [
-      369,
-      630,
-      775,
-      958,
-      1165,
-      1419,
-      1659,
-      1905,
-      2262,
-      2567,
-      2722
     ],
     "03071edd00eb9d1903f4928b62540be36f1f76b3eb8a95f0936f43558382755a": [
       275,
@@ -14392,6 +14379,20 @@
       453,
       1100
     ],
+    "17d5945f30802f389349423aa8d0249c3752470cc6e7f1e7112f1ed7d8268ced": [
+      172,
+      423,
+      655,
+      828,
+      1131,
+      1350,
+      1515,
+      1742,
+      1889,
+      2200,
+      2536,
+      2879
+    ],
     "182e7c0882ed6ded9b4af4eafafa005a17cd0dfb83ef4e214e37194452a437a0": [
       251,
       532,
@@ -14566,6 +14567,17 @@
       1010,
       1276,
       1432
+    ],
+    "1f07a5173ce2b39ede719e2bf431860dc1ff04abe507a769d75a2dc026f24d85": [
+      200,
+      436,
+      620,
+      763,
+      996,
+      1189,
+      1534,
+      1904,
+      2133
     ],
     "1f909be1f32978fb80bc43827dbc40cbd308994bcb54d0440d04da22c86c3095": [
       183,
@@ -15697,15 +15709,6 @@
       1075,
       1254,
       1431
-    ],
-    "507fa569249c11c67b04405827cde1ba2f7f1c61a08f6379a722b3d65300f83b": [
-      228,
-      489,
-      723,
-      915,
-      1183,
-      1446,
-      1863
     ],
     "50db985954c8736738fb62e272085b89b587bdba2e77c513abbacd0532207ca9": [
       457
@@ -17153,14 +17156,6 @@
       2300,
       2546
     ],
-    "8340e348d46d70b9a31c6e6992ca79bb2e5c5400ac73640c50799cd7bf489944": [
-      250,
-      566,
-      863,
-      1019,
-      1246,
-      1393
-    ],
     "8384e371b92b1af4700fd425af3ced16b41dae9aed61674cd6d118b60b037803": [
       258,
       519,
@@ -17205,6 +17200,21 @@
       1011,
       1284,
       1444
+    ],
+    "855c254e87a1e30306e57cd4faef57dd27ab0f18c5ea4d1ff014a0d1371f81b3": [
+      205,
+      458,
+      746,
+      890,
+      1085,
+      1415,
+      1732,
+      2028,
+      2413,
+      2561,
+      2987,
+      3353,
+      3564
     ],
     "8565f33a3091c4b76efdea40d396cae3734999e1fe07d28f025f5557e3511e24": [
       225,
@@ -17384,17 +17394,6 @@
     "8fffec6bdda3c5a3b62450ec42b0ab021bb66e5efa8c56f74a25927270e80061": [
       411
     ],
-    "900b540b9f57870b509e6c6b6bfcde3b0f4876fdcc84945c5faff718b8e1893c": [
-      222,
-      552,
-      785,
-      954,
-      1100,
-      1392,
-      1547,
-      1711,
-      1901
-    ],
     "9020848766baa19478d6417e9e847a8dfaafcea8b2424e2ac1e1706ebf1cc1c9": [
       427
     ],
@@ -17453,14 +17452,6 @@
     ],
     "92718002c3d4eaf9027cc448fcd3932323a5c180668f8d79cf11e7733a3cd7b1": [
       864
-    ],
-    "9272a2f91c42a22440e6f5052a1d23a508df9f5bfb9b047c5d7d952164ccecfe": [
-      315,
-      619,
-      772,
-      1210,
-      1482,
-      1637
     ],
     "92921cef0c4c3050dd48c75eda6ff46b9bdaa0603eb013c861cbbb76f29a7280": [
       209,
@@ -19089,6 +19080,15 @@
       492,
       1045
     ],
+    "de9e1d34b8e7caed80e19a007149f1d3c17e79746cbdfbfd70d6ee4fb24011cd": [
+      136,
+      323,
+      460,
+      837,
+      1103,
+      1415,
+      1708
+    ],
     "deaf4852690670df44a01919a881ffd411e74449f8170df1357f5eb6fcfed090": [
       231,
       721,
@@ -19758,6 +19758,19 @@
       1722,
       1896
     ],
+    "fd20c94e58d2892f25eb6541606f97e87249461e9f9b3ab8d5bafff69ccbed04": [
+      162,
+      386,
+      719,
+      875,
+      1060,
+      1310,
+      1665,
+      1988,
+      2382,
+      2593,
+      2766
+    ],
     "fd438e2f641d7c83bdfe1c14aa5298565dd16eb7a8c41795fc605eab253f0ec1": [
       244,
       511,
@@ -19856,11 +19869,6 @@
     "0142ba4a98c2037ea1d4da71f93ee7595579b7d6e9cdf8a7410b2ebfab195f71": {
       "1402": 2,
       "480": 1
-    },
-    "0306a280482d781909d1cd75827bf1ed6a4ec9186e0a0c211faa9b431917d470": {
-      "1419": 2,
-      "2262": 3,
-      "775": 1
     },
     "03071edd00eb9d1903f4928b62540be36f1f76b3eb8a95f0936f43558382755a": {
       "1386": 2,
@@ -20062,6 +20070,10 @@
       "1562": 2,
       "635": 1
     },
+    "17d5945f30802f389349423aa8d0249c3752470cc6e7f1e7112f1ed7d8268ced": {
+      "1889": 2,
+      "828": 1
+    },
     "182e7c0882ed6ded9b4af4eafafa005a17cd0dfb83ef4e214e37194452a437a0": {
       "1130": 2,
       "532": 1
@@ -20119,6 +20131,10 @@
     "1eb12fdb1956ec244baf323f287a7b4bc26f795d7e507e039e5992cac25879c4": {
       "1010": 2,
       "504": 1
+    },
+    "1f07a5173ce2b39ede719e2bf431860dc1ff04abe507a769d75a2dc026f24d85": {
+      "1534": 2,
+      "763": 1
     },
     "1f909be1f32978fb80bc43827dbc40cbd308994bcb54d0440d04da22c86c3095": {
       "1039": 2,
@@ -20489,10 +20505,6 @@
     "507b055f7b5f11c829ce6c35220aea0a15cf6a7a34902ffbfca2182378e64672": {
       "1075": 2,
       "473": 1
-    },
-    "507fa569249c11c67b04405827cde1ba2f7f1c61a08f6379a722b3d65300f83b": {
-      "1446": 2,
-      "489": 1
     },
     "510b35f8be83e19ffa53711978dc4bd905ea878ccf3a0430c82a570fdd7c15fb": {
       "501": 1
@@ -20974,9 +20986,6 @@
       "1734": 2,
       "731": 1
     },
-    "8340e348d46d70b9a31c6e6992ca79bb2e5c5400ac73640c50799cd7bf489944": {
-      "566": 1
-    },
     "8384e371b92b1af4700fd425af3ced16b41dae9aed61674cd6d118b60b037803": {
       "1662": 2,
       "707": 1
@@ -20993,6 +21002,11 @@
     },
     "85523ef09ad17cce0cf3f00ab18e0f22c397aca3336c290c6b948d8e2e13b934": {
       "792": 1
+    },
+    "855c254e87a1e30306e57cd4faef57dd27ab0f18c5ea4d1ff014a0d1371f81b3": {
+      "1732": 2,
+      "2987": 3,
+      "890": 1
     },
     "8565f33a3091c4b76efdea40d396cae3734999e1fe07d28f025f5557e3511e24": {
       "1301": 2,
@@ -21051,10 +21065,6 @@
       "1361": 2,
       "553": 1
     },
-    "900b540b9f57870b509e6c6b6bfcde3b0f4876fdcc84945c5faff718b8e1893c": {
-      "1392": 2,
-      "552": 1
-    },
     "90305bec5fad607e1063d6cf27fe5f506a3bee14432532293270c33816dc98aa": {
       "1294": 2,
       "512": 1
@@ -21072,10 +21082,6 @@
     "91fe4a58cec09fcdd2a99215a8ec7122975bd0750a0f3b7212dc4ee9ee3a302e": {
       "1983": 2,
       "869": 1
-    },
-    "9272a2f91c42a22440e6f5052a1d23a508df9f5bfb9b047c5d7d952164ccecfe": {
-      "1210": 2,
-      "619": 1
     },
     "92921cef0c4c3050dd48c75eda6ff46b9bdaa0603eb013c861cbbb76f29a7280": {
       "1506": 2,
@@ -21587,6 +21593,9 @@
       "1070": 2,
       "429": 1
     },
+    "de9e1d34b8e7caed80e19a007149f1d3c17e79746cbdfbfd70d6ee4fb24011cd": {
+      "837": 1
+    },
     "dfc4ee90efb6919f8a9adf0c9eef2f38ba1f0a69bed5c9306c2f473ca2d3ee56": {
       "1133": 2,
       "387": 1
@@ -21806,6 +21815,10 @@
       "1405": 2,
       "617": 1
     },
+    "fd20c94e58d2892f25eb6541606f97e87249461e9f9b3ab8d5bafff69ccbed04": {
+      "1988": 2,
+      "719": 1
+    },
     "fd438e2f641d7c83bdfe1c14aa5298565dd16eb7a8c41795fc605eab253f0ec1": {
       "1514": 2,
       "511": 1
@@ -21841,5 +21854,27 @@
     }
   },
   "pack": "LoreForever_Voice_Default_MoreQuests1",
+  "retired": [
+    {
+      "file": "Audio/Transport/full_quest_1358-23ccf86f41b79b49ff6f/1-0000.mp3",
+      "sha256": "507fa569249c11c67b04405827cde1ba2f7f1c61a08f6379a722b3d65300f83b"
+    },
+    {
+      "file": "Audio/Transport/full_quest_356-29e8c355cafb5096b55e/1-0000.mp3",
+      "sha256": "900b540b9f57870b509e6c6b6bfcde3b0f4876fdcc84945c5faff718b8e1893c"
+    },
+    {
+      "file": "Audio/Transport/full_quest_96896-a5e6f2aced4784d1dfb0/1-0000.mp3",
+      "sha256": "0306a280482d781909d1cd75827bf1ed6a4ec9186e0a0c211faa9b431917d470"
+    },
+    {
+      "file": "Audio/Transport/full_quest_96899-1b77493c65b7b57170e6/1-0000.mp3",
+      "sha256": "9272a2f91c42a22440e6f5052a1d23a508df9f5bfb9b047c5d7d952164ccecfe"
+    },
+    {
+      "file": "Audio/Transport/full_quest_99156-4194139061d4697d0025/1-0000.mp3",
+      "sha256": "8340e348d46d70b9a31c6e6992ca79bb2e5c5400ac73640c50799cd7bf489944"
+    }
+  ],
   "version": 1
 }

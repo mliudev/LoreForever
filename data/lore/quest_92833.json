@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Ve'han's Fall",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    92833
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "60",
+  "faction": null,
+  "start": "Tiala Whitemane",
+  "end": "Tiala Whitemane"
  },
  "summary": "Ve'han Talongrasp has claimed the Nordrassil Lodge beneath the great tree as his lair. Shielded by stolen power, he holds the place against those who would bring him to justice. You are sent with the Staff of the Mountain to strip away his magic and destroy him.",
  "sections": [

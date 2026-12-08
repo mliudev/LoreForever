@@ -1,0 +1,55 @@
+{
+ "key": "subzone:tainted-foothills",
+ "type": "subzone",
+ "name": "Tainted Foothills",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null
+ },
+ "summary": "Along Mount Hyjal's lower slopes, the Tainted Foothills blend scarred wreckage with stubborn new growth. Ancients and dryads guard the approach while a flight post and an engineer's workshop greet travelers from Winterspring.",
+ "sections": [
+  {
+   "title": "Wreckage and First Watch",
+   "body": "Ruined flying machines, ballistae and catapults still rust across these hills long after the Battle of Mount Hyjal. Poisoned shrubbery twists near the road, while Flight Mistress Bluebell links arrivals from Everlook with the Summit of Eternity.\n\nNear the foot of the slope, the dryad Hyacinth tends the burned ancient Fraxinus with medicinal soil and leaves. Higher in the hills, Kaylaena Springwhisper scavenges war debris to rebuild a Glaive Thrower and drive off the fel chimaera Ghansurok.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who welcomes travelers in the Tainted Foothills?",
+   "aliases": [
+    "tainted foothills npcs",
+    "who is in tainted foothills"
+   ],
+   "answer": "Flight Mistress Bluebell tends the flight point, Hyacinth cares for the ancient Fraxinus at a lower outpost, and Kaylaena Springwhisper runs a hillside workshop."
+  },
+  {
+   "q": "Why is war wreckage scattered across the Tainted Foothills?",
+   "aliases": [
+    "tainted foothills wreckage",
+    "hyjal war machines"
+   ],
+   "answer": "Alliance, Horde, and goblin forces left behind crashed gyrocopters, ballistae, and siege engines during the Battle of Mount Hyjal."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bluebell",
+  "fraxinus",
+  "hyacinth",
+  "kaylaena springwhisper",
+  "mount hyjal",
+  "tainted foothills"
+ ],
+ "related": [
+  "zone:hyjal",
+  "npc:kaylaena-springwhisper",
+  "subzone:summit-of-eternity",
+  "quest:90487"
+ ],
+ "attribution": [
+  "In-game lore: Tainted Foothills"
+ ],
+ "style": 2
+}

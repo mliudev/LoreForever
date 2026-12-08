@@ -1,0 +1,65 @@
+{
+ "key": "quest:96082",
+ "type": "quest",
+ "name": "Doctor's Orderly",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96082
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Brother Lowley is overwhelmed with wounded soldiers and cannot tend to all of them alone. While he turns the cloth you brought him into fresh bandages, he asks you to take his prepared supply and dress the wounds of three soldiers. Your help with basic first aid keeps the injured from waiting.",
+ "sections": [
+  {
+   "title": "Tending the Wounded",
+   "body": "Wounded soldiers need care, and Brother Lowley cannot be everywhere at once. You've already brought him cloth, which he will now turn into fresh bandages. Until those are ready, he hands you bandages he made earlier and asks you to treat three of the injured men. Simple first aid is all it takes to keep them stable for now.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Brother Lowley?",
+   "aliases": [
+    "brother lowley",
+    "who is asking for help",
+    "who gives this quest"
+   ],
+   "answer": "Brother Lowley is a healer tending to wounded soldiers. He makes bandages from cloth and keeps a stoic bearing even when the work wears on him."
+  },
+  {
+   "q": "What does Brother Lowley need me to do?",
+   "aliases": [
+    "what do i do",
+    "doctor's orderly",
+    "bandage soldiers"
+   ],
+   "answer": "He asks you to take the bandages he already made and dress the wounds of three injured soldiers. Basic first aid is enough while he turns your cloth into fresh supplies."
+  },
+  {
+   "q": "Why can't Brother Lowley tend the soldiers himself?",
+   "aliases": [
+    "why does he need help",
+    "why bandage them"
+   ],
+   "answer": "There are too many injured soldiers for him to reach at once. He needs another pair of hands to keep up with their wounds."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bandages",
+  "brother lowley",
+  "cloth",
+  "doctor's orderly",
+  "first aid",
+  "healer",
+  "wounded soldiers"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Doctor's Orderly"
+ ]
+}

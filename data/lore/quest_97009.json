@@ -3,13 +3,17 @@
  "type": "quest",
  "name": "Maerion's Misery",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    97009
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "59",
+  "faction": null,
+  "start": "Maerion Thaelemaches",
+  "end": "Maerion Thaelemaches"
  },
  "angles": [
   {
