@@ -36,6 +36,10 @@ on:
         description: "Publish the release (off: build, sign and test-install only)"
         type: boolean
         default: true
+      notary_submission_id:
+        description: "Optional Apple notarization submission UUID override when retrying polling in this run"
+        required: false
+        default: ''
 
 permissions:
   contents: write
@@ -70,7 +74,7 @@ jobs:
           if ($env:VERSION -notmatch '^\d+\.\d+\.\d+$') { "::error::version must look like 0.37.0, not '$env:VERSION'"; exit 1 }
           if ($env:REF -notmatch '^[0-9a-f]{40}$') { "::error::companion_ref must be a full commit id"; exit 1 }
           # The tag reaches jq through env, not quotes: pwsh passed \" as two arguments, so this never matched before.
-          $draft = gh api "repos/$env:GH_REPO/releases?per_page=30" -q '.[] | select(.tag_name == env.TAG) | .draft'
+          $draft = gh api --paginate "repos/$env:GH_REPO/releases?per_page=100" -q '.[] | select(.tag_name == env.TAG) | .draft' | Select-Object -First 1
           # Published already is fine only when this run published it (its Mac landed first; this is a re-run).
           if ($draft -eq 'false') {
             $by = gh release download $env:TAG -R $env:GH_REPO -p release-manifest.json -O - 2>$null | ConvertFrom-Json
@@ -191,7 +195,7 @@ jobs:
   willo-mac:
     runs-on: macos-15
     environment: release
-    timeout-minutes: 25
+    timeout-minutes: 35
     permissions:
       contents: read
       actions: read
@@ -240,6 +244,13 @@ jobs:
           sparse-checkout-cone-mode: false
       - uses: astral-sh/setup-uv@v10.3.0
         if: steps.go.outputs.go == 'true'
+      - name: Download pending notarization artifact when resuming
+        if: steps.go.outputs.go == 'true' && github.run_attempt > 1
+        continue-on-error: true
+        uses: actions/download-artifact@v8
+        with:
+          pattern: mac-notary-${{ inputs.version }}-*
+          path: dist/notary-resume
       - id: build
         name: Build, sign, notarize, staple and start Willo-mac.dmg
         if: steps.go.outputs.go == 'true'
@@ -250,18 +261,73 @@ jobs:
           NOTARY_KEY_P8: ${{ secrets.NOTARY_KEY_P8 }}
           NOTARY_KEY_ID: ${{ secrets.NOTARY_KEY_ID }}
           NOTARY_ISSUER_ID: ${{ secrets.NOTARY_ISSUER_ID }}
+          NOTARY_SUBMISSION_INPUT: ${{ inputs.notary_submission_id }}
         run: |
           script=companion-src/companion/packaging/mac-release.sh
           [ -f "$script" ] || { echo "::error::Willo's commit has no mac-release.sh: no Willo-mac.dmg"; exit 1; }
-          rc=0; bash "$script" --out dist --wait 10 || rc=$?
-          # Apple still notarizing (mac-release.sh said so): red, so a re-run of the failed jobs submits it again later.
+          comp_ref="$(git -C companion-src rev-parse HEAD)"
+          resume_args=()
+          if [ -d dist/notary-resume ]; then
+            eval "$(python3 - dist/notary-resume "$comp_ref" "$NOTARY_SUBMISSION_INPUT" <<'PY'
+import hashlib, json, pathlib, re, shlex, sys
+root = pathlib.Path(sys.argv[1])
+want_ref = sys.argv[2]
+override_id = sys.argv[3].strip()
+def attempt_key(p: pathlib.Path) -> tuple[int, float]:
+    m = re.search(r"-(\d+)$", p.parent.name)
+    return (int(m.group(1)) if m else 0, p.stat().st_mtime)
+metas = sorted(root.rglob("notary-submission.json"), key=attempt_key)
+for meta_path in reversed(metas):
+    try:
+        meta = json.loads(meta_path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        continue
+    dmg = meta_path.parent / "Willo-mac.dmg"
+    if meta.get("companionRef") != want_ref or not dmg.is_file():
+        continue
+    sub_id = override_id or str(meta.get("submission") or "")
+    sha = hashlib.sha256(dmg.read_bytes()).hexdigest()
+    if sub_id and sha == meta.get("dmgSha256"):
+        print(f"RESUME_ID={shlex.quote(sub_id)}; RESUME_DMG={shlex.quote(str(dmg))}")
+        break
+PY
+)"
+            if [ -n "${RESUME_ID:-}" ] && [ -n "${RESUME_DMG:-}" ]; then
+              echo "Resuming Apple notarization submission $RESUME_ID from $RESUME_DMG"
+              resume_args=(--submission-id "$RESUME_ID" --dmg "$RESUME_DMG")
+            fi
+          fi
+          rc=0; bash "$script" --out dist --wait 15 "${resume_args[@]}" || rc=$?
+          # Apple still notarizing: save signed dmg + submission id so retries poll instead of rebuilding.
           if [ "$rc" = 3 ]; then
-            echo "::error::Apple hadn't finished notarizing Willo-mac.dmg in 10 minutes: re-run the failed jobs (scripts/release-willo.sh --finish $LORE_COMPANION_VERSION)"
-            exit 1
+            sub_id="$(cat dist/notary-submission-id.txt 2>/dev/null || true)"
+            if [ -n "$sub_id" ] && [ -f dist/Willo-mac.dmg ]; then
+              python3 - dist/notary-submission.json "$sub_id" "$comp_ref" dist/Willo-mac.dmg <<'PY'
+import hashlib, json, pathlib, sys
+out, sub_id, ref, dmg = sys.argv[1:5]
+sha = hashlib.sha256(pathlib.Path(dmg).read_bytes()).hexdigest()
+pathlib.Path(out).write_text(json.dumps({"submission": sub_id, "companionRef": ref, "dmgSha256": sha}, indent=2) + "\n")
+PY
+              echo "notary_pending=true" >> "$GITHUB_OUTPUT"
+            fi
+            echo "pending_rc=3" >> "$GITHUB_OUTPUT"
+            echo "::warning::Apple was still notarizing Willo-mac.dmg after 15 minutes (submission ${sub_id:-unknown}): re-run the failed jobs (scripts/release-willo.sh --finish $LORE_COMPANION_VERSION)"
+            exit 0
           fi
           [ "$rc" = 0 ] || exit "$rc"
           echo "built=true" >> "$GITHUB_OUTPUT"
-          echo "### Willo-mac.dmg $LORE_COMPANION_VERSION: $(du -h dist/Willo-mac.dmg | cut -f1), notarized and stapled (mliudev/lore-forever@$(git -C companion-src rev-parse HEAD))" >> "$GITHUB_STEP_SUMMARY"
+          echo "### Willo-mac.dmg $LORE_COMPANION_VERSION: $(du -h dist/Willo-mac.dmg | cut -f1), notarized and stapled (mliudev/lore-forever@$comp_ref)" >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v7
+        if: steps.build.outputs.notary_pending == 'true'
+        with:
+          name: mac-notary-${{ inputs.version }}-${{ github.run_attempt }}
+          path: |
+            dist/Willo-mac.dmg
+            dist/notary-submission.json
+          compression-level: 0
+      - name: Fail job cleanly while Apple finishes notarization
+        if: steps.build.outputs.pending_rc == '3'
+        run: exit 1
       - name: Freeze the notarized Willo for Mac
         if: steps.build.outputs.built == 'true'
         run: |
@@ -287,6 +353,7 @@ jobs:
     needs: willo
     if: ${{ !cancelled() && needs.willo.result == 'success' && inputs.publish }}
     runs-on: ubuntu-24.04
+    environment: release
     concurrency:
       group: willo-publish-${{ inputs.version }}
       cancel-in-progress: false
@@ -297,6 +364,14 @@ jobs:
       - uses: actions/checkout@v7
         with:
           sparse-checkout: scripts/willo
+      - uses: actions/checkout@v7
+        with:
+          repository: mliudev/lore-forever
+          ref: ${{ inputs.companion_ref }}
+          token: ${{ secrets.COMPANION_SOURCE_TOKEN }}
+          path: companion-src
+          sparse-checkout: scripts/release_staging.py
+          sparse-checkout-cone-mode: false
       # Every attempt's, in folders of their own: a rerun of a failed job reuses the others' (the newest is taken).
       - uses: actions/download-artifact@v8
         with:
@@ -307,6 +382,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NOTES: ${{ inputs.notes }}
           REF: ${{ inputs.companion_ref }}
+          RELEASE_STAGING_PY: companion-src/scripts/release_staging.py
           VERSION: ${{ inputs.version }}
           SIGNED: ${{ vars.SIGNING_PROFILE != '' }}
         run: bash scripts/willo/publish_willo_platform.sh win dist/willo willo-proof.json Willo-Setup.exe
@@ -315,6 +391,7 @@ jobs:
     needs: willo-mac
     if: ${{ !cancelled() && needs.willo-mac.outputs.ready == 'true' && inputs.publish }}
     runs-on: ubuntu-24.04
+    environment: release
     concurrency:
       group: willo-publish-${{ inputs.version }}
       cancel-in-progress: false
@@ -325,6 +402,14 @@ jobs:
       - uses: actions/checkout@v7
         with:
           sparse-checkout: scripts/willo
+      - uses: actions/checkout@v7
+        with:
+          repository: mliudev/lore-forever
+          ref: ${{ inputs.companion_ref }}
+          token: ${{ secrets.COMPANION_SOURCE_TOKEN }}
+          path: companion-src
+          sparse-checkout: scripts/release_staging.py
+          sparse-checkout-cone-mode: false
       - uses: actions/download-artifact@v8
         with:
           pattern: mac-${{ inputs.version }}-*
@@ -334,6 +419,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           NOTES: ${{ inputs.notes }}
           REF: ${{ inputs.companion_ref }}
+          RELEASE_STAGING_PY: companion-src/scripts/release_staging.py
           VERSION: ${{ inputs.version }}
           SIGNED: ${{ vars.SIGNING_PROFILE != '' }}
         run: bash scripts/willo/publish_willo_platform.sh mac dist/mac mac-proof.json Willo-mac.dmg
