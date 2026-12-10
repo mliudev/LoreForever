@@ -269,29 +269,29 @@ jobs:
           resume_args=()
           if [ -d dist/notary-resume ]; then
             eval "$(python3 - dist/notary-resume "$comp_ref" "$NOTARY_SUBMISSION_INPUT" <<'PY'
-import hashlib, json, pathlib, re, shlex, sys
-root = pathlib.Path(sys.argv[1])
-want_ref = sys.argv[2]
-override_id = sys.argv[3].strip()
-def attempt_key(p: pathlib.Path) -> tuple[int, float]:
-    m = re.search(r"-(\d+)$", p.parent.name)
-    return (int(m.group(1)) if m else 0, p.stat().st_mtime)
-metas = sorted(root.rglob("notary-submission.json"), key=attempt_key)
-for meta_path in reversed(metas):
-    try:
-        meta = json.loads(meta_path.read_text(encoding="utf-8"))
-    except (OSError, ValueError):
-        continue
-    dmg = meta_path.parent / "Willo-mac.dmg"
-    if meta.get("companionRef") != want_ref or not dmg.is_file():
-        continue
-    sub_id = override_id or str(meta.get("submission") or "")
-    sha = hashlib.sha256(dmg.read_bytes()).hexdigest()
-    if sub_id and sha == meta.get("dmgSha256"):
-        print(f"RESUME_ID={shlex.quote(sub_id)}; RESUME_DMG={shlex.quote(str(dmg))}")
-        break
-PY
-)"
+          import hashlib, json, pathlib, re, shlex, sys
+          root = pathlib.Path(sys.argv[1])
+          want_ref = sys.argv[2]
+          override_id = sys.argv[3].strip()
+          def attempt_key(p: pathlib.Path) -> tuple[int, float]:
+              m = re.search(r"-(\d+)$", p.parent.name)
+              return (int(m.group(1)) if m else 0, p.stat().st_mtime)
+          metas = sorted(root.rglob("notary-submission.json"), key=attempt_key)
+          for meta_path in reversed(metas):
+              try:
+                  meta = json.loads(meta_path.read_text(encoding="utf-8"))
+              except (OSError, ValueError):
+                  continue
+              dmg = meta_path.parent / "Willo-mac.dmg"
+              if meta.get("companionRef") != want_ref or not dmg.is_file():
+                  continue
+              sub_id = override_id or str(meta.get("submission") or "")
+              sha = hashlib.sha256(dmg.read_bytes()).hexdigest()
+              if sub_id and sha == meta.get("dmgSha256"):
+                  print(f"RESUME_ID={shlex.quote(sub_id)}; RESUME_DMG={shlex.quote(str(dmg))}")
+                  break
+          PY
+            )"
             if [ -n "${RESUME_ID:-}" ] && [ -n "${RESUME_DMG:-}" ]; then
               echo "Resuming Apple notarization submission $RESUME_ID from $RESUME_DMG"
               resume_args=(--submission-id "$RESUME_ID" --dmg "$RESUME_DMG")
@@ -303,11 +303,11 @@ PY
             sub_id="$(cat dist/notary-submission-id.txt 2>/dev/null || true)"
             if [ -n "$sub_id" ] && [ -f dist/Willo-mac.dmg ]; then
               python3 - dist/notary-submission.json "$sub_id" "$comp_ref" dist/Willo-mac.dmg <<'PY'
-import hashlib, json, pathlib, sys
-out, sub_id, ref, dmg = sys.argv[1:5]
-sha = hashlib.sha256(pathlib.Path(dmg).read_bytes()).hexdigest()
-pathlib.Path(out).write_text(json.dumps({"submission": sub_id, "companionRef": ref, "dmgSha256": sha}, indent=2) + "\n")
-PY
+          import hashlib, json, pathlib, sys
+          out, sub_id, ref, dmg = sys.argv[1:5]
+          sha = hashlib.sha256(pathlib.Path(dmg).read_bytes()).hexdigest()
+          pathlib.Path(out).write_text(json.dumps({"submission": sub_id, "companionRef": ref, "dmgSha256": sha}, indent=2) + "\n")
+          PY
               echo "notary_pending=true" >> "$GITHUB_OUTPUT"
             fi
             echo "pending_rc=3" >> "$GITHUB_OUTPUT"
