@@ -1,0 +1,78 @@
+{
+ "key": "quest:100362",
+ "type": "quest",
+ "name": "Special Deliveries",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   100362
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Marcy Baker at Three Corners in Redridge Mountains wants help with crafting orders for her trade group. You do not need to make the goods yourself, only gather items of decent quality and bring them to the customers. Customers pay in gold, and the work builds your standing with the group.",
+ "sections": [
+  {
+   "title": "Orders for the Trade Group",
+   "body": "At Three Corners in Redridge Mountains, Marcy Baker has slipped you a Craftsman's Writ to get started. She asks you to fulfill three of these writs for customers across the world and then return to her. Unlike deliveries made directly to her group, these customers pay in gold. Even so, the work is recorded and helps you earn esteem among her humble tradesfolk.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Marcy Baker?",
+   "aliases": [
+    "marcy baker",
+    "who gives special deliveries",
+    "who is asking for writs"
+   ],
+   "answer": "Marcy Baker is a member of a trade group at Three Corners in Redridge Mountains. She hands out Craftsman's Writs and keeps track of your standing with her fellow tradesfolk."
+  },
+  {
+   "q": "Do I have to craft the items myself?",
+   "aliases": [
+    "craft items myself",
+    "need crafting profession",
+    "how to get items"
+   ],
+   "answer": "No, you do not need to know how to craft the items yourself. You only need to acquire them somehow, make sure they are of reasonable quality, and deliver them to the customer."
+  },
+  {
+   "q": "What do I get for fulfilling Craftsman's Writs?",
+   "aliases": [
+    "writs payout",
+    "why do craftsman's writs",
+    "do customers pay"
+   ],
+   "answer": "Customers typically pay in gold for these deliveries. The work is also documented and builds your esteem among Marcy Baker's trade group."
+  },
+  {
+   "q": "Where do I return after finishing the writs?",
+   "aliases": [
+    "where to return",
+    "where is marcy baker",
+    "three corners location"
+   ],
+   "answer": "You return to Marcy Baker at Three Corners in Redridge Mountains."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crafting orders",
+  "craftsman's writ",
+  "marcy baker",
+  "redridge mountains",
+  "special deliveries",
+  "three corners",
+  "trade group"
+ ],
+ "related": [
+  "subzone:three-corners",
+  "zone:redridge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Special Deliveries"
+ ]
+}

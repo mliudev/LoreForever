@@ -23,11 +23,10 @@
   {
    "q": "Who is asking for my findings?",
    "aliases": [
-    "who gives this quest",
     "who wants findings",
     "donova snowden"
    ],
-   "answer": "Donova Snowden is waiting for you to report back with what you have learned."
+   "answer": "After examining the Deadwood Cauldron, you bring your findings back to Donova Snowden."
   },
   {
    "q": "What is happening with the Winterfall furbolgs?",

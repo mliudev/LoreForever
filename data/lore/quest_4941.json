@@ -1,0 +1,70 @@
+{
+ "key": "quest:4941",
+ "type": "quest",
+ "name": "Eitrigg's Wisdom",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4941
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You need to speak with Eitrigg in Orgrimmar and then seek council from Thrall. You recall having seen Eitrigg in Thrall's chamber.",
+ "sections": [
+  {
+   "title": "Counsel in Orgrimmar",
+   "body": "Eitrigg waits in Orgrimmar, and you have business to discuss with him. You remember seeing him inside Thrall's chamber. Once you have spoken with Eitrigg, you are to seek council from Thrall.",
+   "spoiler": 0
+  },
+  {
+   "title": "Before the Warchief",
+   "body": "When you bring the news to Thrall, the Warchief appears dismayed by what you have to tell him.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Eitrigg in Orgrimmar?",
+   "aliases": [
+    "where to find eitrigg",
+    "eitrigg location"
+   ],
+   "answer": "You recall having seen Eitrigg in Thrall's chamber in Orgrimmar."
+  },
+  {
+   "q": "Who do I speak with after Eitrigg?",
+   "aliases": [
+    "who next after eitrigg",
+    "after speaking with eitrigg"
+   ],
+   "answer": "After you have discussed matters with Eitrigg, you are to seek council from Thrall."
+  },
+  {
+   "q": "What do I need to do in Orgrimmar?",
+   "aliases": [
+    "eitrigg's wisdom quest",
+    "what to do"
+   ],
+   "answer": "You are to speak with Eitrigg in Orgrimmar and then seek council from Thrall."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "council",
+  "eitrigg",
+  "orgrimmar",
+  "thrall",
+  "thrall's chamber"
+ ],
+ "related": [
+  "npc:eitrigg",
+  "npc:thrall",
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Eitrigg's Wisdom"
+ ]
+}

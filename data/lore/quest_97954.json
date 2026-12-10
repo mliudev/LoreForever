@@ -1,0 +1,90 @@
+{
+ "key": "quest:97954",
+ "type": "quest",
+ "name": "Camping 101: Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97954
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Graham Van Talen in Undercity can teach a skilled engineer how to build a Reagent Bot for camp. This automaton keeps you and your allies supplied with the materials needed for spells. Once you have proven your craft, seek him out in the city to learn the design.",
+ "sections": [
+  {
+   "title": "A Bot for the Camp",
+   "body": "Word has reached you of an engineer in Undercity who knows a useful trick for life on the road. Graham Van Talen can show you how to assemble a Reagent Bot once your skill is sharp enough. With one at your camp, you and your companions need not worry about running short on spell supplies.",
+   "spoiler": 0
+  },
+  {
+   "title": "Out in the Wild",
+   "body": "Townsfolk rarely welcome a camp pitched in the middle of the streets. To put your new Reagent Bot to work, you will have to take it out into the wilderness. Every proper camp also needs a campfire first, which any cook can teach you to build.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches me to make the Reagent Bot?",
+   "aliases": [
+    "who teaches reagent bot",
+    "where to learn reagent bot",
+    "graham van talen"
+   ],
+   "answer": "Graham Van Talen in Undercity teaches skilled engineers how to craft the Reagent Bot."
+  },
+  {
+   "q": "What does a Reagent Bot do?",
+   "aliases": [
+    "reagent bot purpose",
+    "why make reagent bot"
+   ],
+   "answer": "The Reagent Bot is an automaton for your camp that keeps you and your allies supplied with materials needed to cast spells."
+  },
+  {
+   "q": "Why can't I set up my camp in town?",
+   "aliases": [
+    "camp in town",
+    "where to test reagent bot"
+   ],
+   "answer": "Most townsfolk do not want camps pitched in the center of town, so you must head out into the wilderness to test your Reagent Bot."
+  },
+  {
+   "q": "What else do I need before setting up a camp?",
+   "aliases": [
+    "campfire requirement",
+    "how to start a camp"
+   ],
+   "answer": "You need a campfire before you can start up your camp. Most cooks can teach you how to make one."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, you can learn to build a Reagent Bot from Graham Van Talen in Undercity once you have shown enough skill in your craft."
+  },
+  {
+   "target": "profession:Cooking",
+   "text": "A camp cannot be set up without a campfire, so learning the basics of fire-making from a cook goes hand in hand with putting your camp together."
+  }
+ ],
+ "keywords": [
+  "automaton",
+  "camp",
+  "campfire",
+  "camping",
+  "engineering",
+  "graham van talen",
+  "reagent bot",
+  "undercity"
+ ],
+ "related": [
+  "zone:undercity",
+  "npc:talen"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Camping 101: Engineering"
+ ]
+}

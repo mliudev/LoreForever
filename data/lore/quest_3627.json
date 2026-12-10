@@ -1,0 +1,71 @@
+{
+ "key": "quest:3627",
+ "type": "quest",
+ "name": "Uniting the Shattered Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3627
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Three foes hold the pieces of a shattered amulet. You are sent to bring down Grol the Destroyer, Lady Sevine, and Archmage Allistarj. Only your Enchanted Azsharite Fel Weaponry can weaken this triad enough to fall.",
+ "sections": [
+  {
+   "title": "The Triad and the Amulet",
+   "body": "Grol the Destroyer carries one piece of the broken relic, the Amulet of Grol. Lady Sevine holds the second, the Amulet of Sevine. Archmage Allistarj keeps the third, the Amulet of Allistarj. None of the three can be slain by ordinary arms alone. You carry Enchanted Azsharite Fel Weaponry to weaken them before they can fall, though its power is meant to be used with care.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I need to defeat?",
+   "aliases": [
+    "which bosses",
+    "who is the triad",
+    "targets"
+   ],
+   "answer": "You need to slay Grol the Destroyer, Lady Sevine, and Archmage Allistarj."
+  },
+  {
+   "q": "What am I looking for from them?",
+   "aliases": [
+    "amulet pieces",
+    "which amulets",
+    "what do they carry"
+   ],
+   "answer": "Each of the three carries a piece of the shattered relic: the Amulet of Grol, the Amulet of Sevine, and the Amulet of Allistarj."
+  },
+  {
+   "q": "Why can't I kill them normally?",
+   "aliases": [
+    "triad immune",
+    "how to weaken them",
+    "enchanted azsharite fel weaponry"
+   ],
+   "answer": "The triad cannot be slain without first weakening them using your Enchanted Azsharite Fel Weaponry."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet of allistarj",
+  "amulet of grol",
+  "amulet of sevine",
+  "archmage allistarj",
+  "enchanted azsharite fel weaponry",
+  "grol the destroyer",
+  "lady sevine",
+  "triad",
+  "uniting the shattered amulet"
+ ],
+ "related": [
+  "quest:3625",
+  "quest:3602"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Uniting the Shattered Amulet"
+ ]
+}

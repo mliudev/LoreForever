@@ -124,15 +124,32 @@ function WN.AddCard(first)
   return true
 end
 
--- The login line's [What's new]: open the panel on the card.
+-- The login line's [What's new] or Options > What's new: open the panel on the card.
 function WN.Show()
+  if ns.Options and ns.Options.Close then ns.Options.Close() end
   local UI = ns.UI
   if not UI.frame then return end
   if not UI.frame:IsShown() then UI.frame:Show() end
-  for _, m in ipairs(UI.msgs or {}) do
-    if m.news then return UI.Render() end   -- already there
+  if UI.ShowTab then UI.ShowTab("here") end
+  if UI.historyFrame and UI.historyFrame:IsShown() then UI.historyFrame:Hide() end
+  if UI.journeyPage and UI.journeyPage:IsShown() then UI.journeyPage:Hide() end
+  if ns.Page and ns.Page.Hide then ns.Page.Hide() end
+  for i, m in ipairs(UI.msgs or {}) do
+    if m.news then
+      UI.Render(true)
+      local scrollY = i == 1 and 0 or math.max(0, (m.y or 0) - 4)
+      if UI.scroll and UI.scroll.SetVerticalScroll then
+        local range = UI.scroll.GetVerticalScrollRange and tonumber(UI.scroll:GetVerticalScrollRange()) or scrollY
+        UI.scroll:SetVerticalScroll(math.max(0, math.min(range, scrollY)))
+        C_Timer.After(0, function()
+          local r = UI.scroll.GetVerticalScrollRange and tonumber(UI.scroll:GetVerticalScrollRange()) or scrollY
+          UI.scroll:SetVerticalScroll(math.max(0, math.min(r, scrollY)))
+        end)
+      end
+      return
+    end
   end
-  WN.AddCard()
+  if not WN.AddCard() then WN.ShowAll() end
 end
 
 -- Whether a page's button or tab gets a "New": the headline changes mention it and it hasn't been opened since.

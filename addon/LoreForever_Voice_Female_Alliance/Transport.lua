@@ -2638,7 +2638,7 @@ P.transport["subzone:stormwind-keep"] = {
   fullHash = "d67dd4",
   text = "Stormwind Keep. Stormwind Keep holds the royal court above the capital. Rebuilt after its ruin in the First War, it is now home to the young boy-king Anduin Wrynn and his regent, Highlord Bolvar Fordragon. Stormwind Keep crowns a plateau above the city, with halls for the crown and the kingdom’s defense. The Old Horde burned the first stronghold after King Llane was assassinated near the end of the First War. After the Alliance reclaimed the kingdom, builders raised the keep again on its old foundations. Its halls include the grand throne room and the War Room, while garden courtyards and the Royal Library offer quieter spaces.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stormwind-keep-dde00d844176a07c1d8a/1-0000.mp3", duration = 46.2628571, start = 0},
+    {file = "Audio/Transport/full_subzone_stormwind-keep-3e95452b47d5f734eca2/1-0000.mp3", duration = 43.9640816, start = 0},
   },
 }
 P.transport["subzone:stormwind-stockade-classic"] = {

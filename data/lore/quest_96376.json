@@ -1,0 +1,80 @@
+{
+ "key": "quest:96376",
+ "type": "quest",
+ "name": "State Secrets",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96376
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry a box of documents recovered from Westfall. Nazgrel, an advisor to the Warchief, may be able to make sense of what is inside. Bring the papers to him and see what he knows.",
+ "sections": [
+  {
+   "title": "Papers from Westfall",
+   "body": "A box of strange documents from Westfall is in your hands. On your own, their meaning is unclear, so you seek out Nazgrel. As an advisor to the Warchief, he has the standing to judge whether these papers matter to the Horde.",
+   "spoiler": 0
+  },
+  {
+   "title": "Nazgrel's response",
+   "body": "When Nazgrel sees the box of documents from Westfall, his eyes widen. He tells you that the Warchief will be very interested in what you have brought. Nazgrel thanks you for serving the Horde and gives you a gift, asking for your silence if anyone else asks about the papers.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nazgrel?",
+   "aliases": [
+    "who is nazgrel",
+    "nazgrel role",
+    "nazgrel horde"
+   ],
+   "answer": "Nazgrel is an advisor to the Warchief. You bring the documents from Westfall to him to see if he can make sense of them."
+  },
+  {
+   "q": "Where do the documents come from?",
+   "aliases": [
+    "where are the documents from",
+    "westfall documents",
+    "box of documents"
+   ],
+   "answer": "You recovered the box of documents from Westfall. You bring them to Nazgrel because their meaning is unclear."
+  },
+  {
+   "q": "Why take the documents to Nazgrel?",
+   "aliases": [
+    "why nazgrel",
+    "why show nazgrel"
+   ],
+   "answer": "As an advisor to the Warchief, Nazgrel may be able to understand what the papers from Westfall mean. You ask him if any of them make sense to him."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a member of the Horde, bringing these Westfall documents to the Warchief's advisor serves your people directly."
+  }
+ ],
+ "keywords": [
+  "advisor",
+  "documents",
+  "horde",
+  "nazgrel",
+  "silence",
+  "state secrets",
+  "warchief",
+  "westfall"
+ ],
+ "related": [
+  "zone:westfall",
+  "topic:horde",
+  "quest:7541"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: State Secrets"
+ ]
+}

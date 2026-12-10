@@ -1,0 +1,75 @@
+{
+ "key": "quest:92171",
+ "type": "quest",
+ "name": "Taking to New Heights",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92171
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Defeating Ve'han requires a touch of the sky and Aviana's grace. You are sent to the Shrine of Aviana on Mount Hyjal to seek aid from Skylord Omnuron, leader of the Druids of the Talon.",
+ "sections": [
+  {
+   "title": "Aid from the Sky",
+   "body": "The fight against Ve'han demands something beyond earthly strength, a touch of the divine sky. Your allies have pointed you toward Mount Hyjal, where the Shrine of Aviana stands. There, Skylord Omnuron leads the Druids of the Talon. If you can reach him and ask for his help, he may lend a measure of Aviana's grace to the cause.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Skylord Omnuron?",
+   "aliases": [
+    "omnuron",
+    "who is omnuron",
+    "skylord omnuron"
+   ],
+   "answer": "Skylord Omnuron is the leader of the Druids of the Talon. He can be found at the Shrine of Aviana on Mount Hyjal."
+  },
+  {
+   "q": "Where is the Shrine of Aviana?",
+   "aliases": [
+    "shrine of aviana location",
+    "where to go for taking to new heights",
+    "aviana shrine"
+   ],
+   "answer": "The Shrine of Aviana is on Mount Hyjal. You travel there to speak with Skylord Omnuron."
+  },
+  {
+   "q": "Why do we need Skylord Omnuron's help?",
+   "aliases": [
+    "why seek omnuron",
+    "why aviana's grace",
+    "ve'han sky"
+   ],
+   "answer": "Defeating Ve'han requires a touch of the sky and Aviana's grace. As leader of the Druids of the Talon, Skylord Omnuron can help provide it."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, you are seeking out Skylord Omnuron, the leader of the Druids of the Talon, at the Shrine of Aviana on Mount Hyjal."
+  }
+ ],
+ "keywords": [
+  "aviana",
+  "druids of the talon",
+  "mount hyjal",
+  "shrine of aviana",
+  "skylord omnuron",
+  "taking to new heights",
+  "ve'han"
+ ],
+ "related": [
+  "subzone:shrine-of-aviana",
+  "zone:hyjal",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Taking to New Heights"
+ ]
+}

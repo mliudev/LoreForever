@@ -1,0 +1,68 @@
+{
+ "key": "quest:96209",
+ "type": "quest",
+ "name": "The Ancient, Orokai",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96209
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The ancient Orokai keeps watch just outside the town in Moonglade. You are carrying a branch from a tree, and the ancients are wise enough to commune with it. If the branch has not been parted from its parent tree for too long, Orokai can learn what tales it holds.",
+ "sections": [
+  {
+   "title": "Seeking the Ancient",
+   "body": "Just southwest of the town in Moonglade, Orokai stands vigil among the trees. You have been sent to bring him a severed branch before its bond with its parent tree fades. Ancients possess a deep wisdom that lets them speak with living wood. Once you reach him, Orokai will examine the branch to hear whatever story it has to tell.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Orokai?",
+   "aliases": [
+    "orokai",
+    "who is the ancient orokai",
+    "orokai lore"
+   ],
+   "answer": "Orokai is a wise ancient who stands vigil just southwest of the town in Moonglade. He has the ability to speak with branches and learn their tales."
+  },
+  {
+   "q": "Why am I bringing a branch to Orokai?",
+   "aliases": [
+    "why bring branch",
+    "what is the branch for",
+    "orokai branch"
+   ],
+   "answer": "If the branch has not been separated from its parent tree for too long, Orokai can commune with it. He will listen to the branch to learn what tales it has to tell."
+  },
+  {
+   "q": "Where can I find Orokai?",
+   "aliases": [
+    "orokai location",
+    "where is orokai in moonglade",
+    "find orokai"
+   ],
+   "answer": "Orokai stands just outside the town in Moonglade, a short distance to the southwest."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ancient",
+  "branch",
+  "moonglade",
+  "orokai",
+  "tales",
+  "tree",
+  "vigil"
+ ],
+ "related": [
+  "quest:5921"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Ancient, Orokai"
+ ]
+}

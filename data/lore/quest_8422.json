@@ -1,0 +1,72 @@
+{
+ "key": "quest:8422",
+ "type": "quest",
+ "name": "Trolls of a Feather",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8422
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A pet is nearly finished, and its maker needs voodoo feathers to stuff it. Only the feathers carried by six trolls in the sunken temple will do. In return, you are promised something belonging to Niby.",
+ "sections": [
+  {
+   "title": "Feathers for the Pet",
+   "body": "Deep in the sunken temple, six trolls hold the voodoo feathers needed to stuff a pet. You are asked to kill them all and bring back six feathers. In return, you are offered something of Niby's, since he likely has no need for it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do the voodoo feathers come from?",
+   "aliases": [
+    "voodoo feathers location",
+    "where are the feathers",
+    "trolls of a feather"
+   ],
+   "answer": "They come from six trolls in the sunken temple: Gasher, Mijan, Zolo, Hukku, Zul'lor, and Loro."
+  },
+  {
+   "q": "Why are the voodoo feathers needed?",
+   "aliases": [
+    "why need feathers",
+    "what are the feathers for"
+   ],
+   "answer": "They are needed to stuff a pet that is nearly finished."
+  },
+  {
+   "q": "What do you get for bringing the feathers?",
+   "aliases": [
+    "what does niby have",
+    "trolls of a feather prize"
+   ],
+   "answer": "You are promised something belonging to Niby, who likely does not need it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "gasher",
+  "hukku",
+  "loro",
+  "mijan",
+  "niby",
+  "sunken temple",
+  "troll",
+  "trolls of a feather",
+  "voodoo feathers",
+  "zolo",
+  "zul'lor"
+ ],
+ "related": [
+  "quest:3445",
+  "quest:8425",
+  "topic:troll"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Trolls of a Feather"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:3509",
+ "type": "quest",
+ "name": "The Name of the Beast",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3509
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent to Azshara to speak with Lord Arkkoroc. Your search for the Temple of Arkkoran begins along the water's edge.",
+ "sections": [
+  {
+   "title": "To the Water's Edge",
+   "body": "Lord Arkkoroc awaits you in Azshara. To reach him, you begin at the shoreline and look for the Temple of Arkkoran.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I need to speak with?",
+   "aliases": [
+    "who is this for",
+    "who do i talk to",
+    "lord arkkoroc"
+   ],
+   "answer": "You need to speak with Lord Arkkoroc in Azshara."
+  },
+  {
+   "q": "Where is Lord Arkkoroc?",
+   "aliases": [
+    "arkkoroc location",
+    "where to find arkkoroc",
+    "where in azshara"
+   ],
+   "answer": "Lord Arkkoroc is in Azshara, where you can find him by searching for the Temple of Arkkoran."
+  },
+  {
+   "q": "Where do I look for the Temple of Arkkoran?",
+   "aliases": [
+    "temple of arkkoran",
+    "arkkoran location",
+    "where is the temple"
+   ],
+   "answer": "You begin your search for the Temple of Arkkoran at the water's edge in Azshara."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "lord arkkoroc",
+  "name of the beast",
+  "temple of arkkoran",
+  "water's edge"
+ ],
+ "related": [
+  "npc:lord-arkkoroc",
+  "subzone:temple-of-arkkoran",
+  "zone:azshara"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Name of the Beast"
+ ]
+}

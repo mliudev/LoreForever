@@ -1,0 +1,67 @@
+{
+ "key": "quest:4867",
+ "type": "quest",
+ "name": "Urok Doomhowl",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4867
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Warosh needs your help to break Urok Doomhowl's curse. His mind is wracked and his powers are fading, and only his mojo can restore him. Read Warosh's Scroll and bring Warosh's Mojo back to him.",
+ "sections": [
+  {
+   "title": "Breaking the Curse",
+   "body": "In Blackrock Spire, Warosh suffers under a curse laid upon him by Urok Doomhowl. Warosh's Scroll holds the words you need to read before seeking out Warosh's Mojo. Bringing that mojo back to Warosh is the only way to free his mind and restore his strength.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Warosh?",
+   "aliases": [
+    "warosh",
+    "who is warosh",
+    "warosh lore"
+   ],
+   "answer": "Warosh is a figure in Blackrock Spire whose mind and powers have been weakened by Urok Doomhowl's curse. He relies on your aid to recover his mojo and break the affliction."
+  },
+  {
+   "q": "What does Urok's curse do to Warosh?",
+   "aliases": [
+    "urok curse",
+    "what is wrong with warosh",
+    "why does warosh need mojo"
+   ],
+   "answer": "Urok Doomhowl's curse wracks Warosh's mind and drains his powers. Recovering Warosh's Mojo is what restores him."
+  },
+  {
+   "q": "Where does this take place?",
+   "aliases": [
+    "where is urok doomhowl",
+    "urok doomhowl location",
+    "where is warosh"
+   ],
+   "answer": "This takes place in Blackrock Spire, where Warosh awaits the return of his mojo."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "urok doomhowl",
+  "urok's curse",
+  "warosh",
+  "warosh's mojo",
+  "warosh's scroll"
+ ],
+ "related": [
+  "quest:3567"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Urok Doomhowl"
+ ]
+}

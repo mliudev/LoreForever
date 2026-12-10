@@ -1,0 +1,82 @@
+{
+ "key": "quest:81919",
+ "type": "quest",
+ "name": "Brought to Heel",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81919
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Lynnore needs a sample of fel lifeblood from Calefactus the Unleashed in the Blasted Lands. She has shaped a demon-binding lasso from chain links you found, hoping it will hold the core hound. You must track the beast down before the Twilight's Hammer reaches him first.",
+ "sections": [
+  {
+   "title": "A Beast Beyond the Portal",
+   "body": "In the Blasted Lands, Bloodmage Lynnore has turned the chain links you brought her into a binding lasso. Its magic is meant for demons, yet she believes it can also hold Calefactus the Unleashed. The core hound may have come from beyond the Dark Portal, and she wants his fel lifeblood for study. No one knows where he roams in the wastes, and the Twilight's Hammer is searching for him too.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Bloodmage Lynnore?",
+   "aliases": [
+    "lynnore",
+    "who gives this quest",
+    "bloodmage lynnore"
+   ],
+   "answer": "Bloodmage Lynnore is a mage in the Blasted Lands studying fel magic. She fashioned a demon-binding lasso from chain links to help capture a sample of Calefactus's lifeblood."
+  },
+  {
+   "q": "What is Calefactus the Unleashed?",
+   "aliases": [
+    "who is calefactus",
+    "calefactus core hound",
+    "calefactus"
+   ],
+   "answer": "Calefactus the Unleashed is a core hound roaming the wastes of the Blasted Lands. Bloodmage Lynnore suspects he came from beyond the Dark Portal."
+  },
+  {
+   "q": "Why does Lynnore want the fel lifeblood?",
+   "aliases": [
+    "why collect fel lifeblood",
+    "fel lifeblood",
+    "lynnore study"
+   ],
+   "answer": "Lynnore believes Calefactus is an anomalous beast from beyond the Dark Portal. She wants a sample of his fel lifeblood to study its mysteries."
+  },
+  {
+   "q": "Why is there a rush to find Calefactus?",
+   "aliases": [
+    "twilight's hammer",
+    "why hurry",
+    "twilights hammer calefactus"
+   ],
+   "answer": "The Twilight's Hammer is also searching for Calefactus in the Blasted Lands. Lynnore wants you to reach the core hound before they do."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted lands",
+  "bloodmage lynnore",
+  "brought to heel",
+  "calefactus the unleashed",
+  "core hound",
+  "dark portal",
+  "fel lifeblood",
+  "lasso",
+  "twilight's hammer"
+ ],
+ "related": [
+  "npc:bloodmage-lynnore",
+  "zone:blastedlands",
+  "subzone:dark-portal",
+  "topic:twilight-s-hammer"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Brought to Heel"
+ ]
+}

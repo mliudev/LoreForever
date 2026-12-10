@@ -1,0 +1,69 @@
+{
+ "key": "quest:4903",
+ "type": "quest",
+ "name": "Warlord's Command",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4903
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Warlord Goretooth in Kargath wants three Blackrock leaders dead. He sends you after Highlord Omokk, War Master Voone, and Overlord Wyrmthalak. You are also to recover Important Blackrock Documents and return to him in Kargath.",
+ "sections": [
+  {
+   "title": "Orders from Kargath",
+   "body": "From Kargath, Warlord Goretooth directs you to cut down the Blackrock command. Highlord Omokk is the first target on his list. War Master Voone and Overlord Wyrmthalak must fall as well. Once you have the Important Blackrock Documents in hand, you are to bring them back to Kargath.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives this quest?",
+   "aliases": [
+    "who to talk to",
+    "quest giver",
+    "where is goretooth"
+   ],
+   "answer": "Warlord Goretooth gives you these orders in Kargath, and you return to him there when the work is done."
+  },
+  {
+   "q": "Who do I need to kill?",
+   "aliases": [
+    "targets",
+    "which leaders",
+    "who are the bosses"
+   ],
+   "answer": "You need to slay Highlord Omokk, War Master Voone, and Overlord Wyrmthalak."
+  },
+  {
+   "q": "What do I need to bring back?",
+   "aliases": [
+    "what item",
+    "blackrock documents",
+    "what to recover"
+   ],
+   "answer": "You need to recover Important Blackrock Documents and bring them back to Warlord Goretooth in Kargath."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "highlord omokk",
+  "important blackrock documents",
+  "kargath",
+  "overlord wyrmthalak",
+  "war master voone",
+  "warlord goretooth",
+  "warlord's command"
+ ],
+ "related": [
+  "npc:warlord-goretooth",
+  "subzone:kargath"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Warlord's Command"
+ ]
+}

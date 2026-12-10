@@ -2254,7 +2254,7 @@ P.transport["subzone:warsong-lumber-camp"] = {
   fullHash = "c4250b",
   text = "Warsong Lumber Camp. Warsong Lumber Camp cuts Ashenvale timber for the Horde and keeps its conflict with the night elves alive. Kargathia Keep guards the operation. In eastern Ashenvale, Warsong Lumber Camp cuts through the dense canopy for the Horde. Orc peons and hired goblin engineers drive whirring shredders through towering trunks, making lumber for nearby Splintertree Post and the fledgling nation of Durotar.\n\nKargathia Keep anchors the camp's defenses against night elf counterattacks. War wolves wait in an active kennel. To the Warsong, every felled tree means survival and strength. To the native Sentinels, each saw blade is an act of sacrilege. Warsong clan warriors first entered these woods with Grom Hellscream during the Third War, seeking timber for the Horde. Their clearing enraged the demigod Cenarius and drew the ancient wrath of the night elves.\n\nNow Thrall's Horde banners fly over the camp, but old hatreds still burn. Untamed timber, hostile elves, and demonic corruption around neighboring Felfire Hill surround it. Its defenders stay armed around the clock, axes in hand as they harvest, ready to abandon the lumber when the next ambush comes.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_warsong-lumber-camp-214b0028fc418622ac6f/1-0000.mp3", duration = 76.5910204, start = 0},
+    {file = "Audio/Transport/full_subzone_warsong-lumber-camp-1be5938edf8d350d4e05/1-0000.mp3", duration = 80.7444898, start = 0},
   },
 }
 P.transport["subzone:weathered-nook"] = {

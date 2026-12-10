@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "High Priest Thel'danis seeks twenty Minion's Scourgestones in the Western Plaguelands. You are asked to gather them and bring them to him.",
+ "summary": "Commander Ashlam Valorfist sends you to gather twenty Minion's Scourgestones in the Western Plaguelands. High Priest Thel'danis is waiting to receive them.",
  "sections": [
   {
    "title": "Scourgestones for the Priest",
-   "body": "In the Western Plaguelands, you are asked to gather twenty Minion's Scourgestones. High Priest Thel'danis is waiting to receive them.",
+   "body": "In the Western Plaguelands, twenty Minion's Scourgestones must be collected from the undead. Commander Ashlam Valorfist directs you to carry them to High Priest Thel'danis.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "who do i bring scourgestones to",
     "dispelling evil quest giver"
    ],
-   "answer": "High Priest Thel'danis is asking for the Minion's Scourgestones."
+   "answer": "Commander Ashlam Valorfist sends you to gather twenty Minion's Scourgestones and deliver them to High Priest Thel'danis."
   },
   {
    "q": "Where do I bring the Minion's Scourgestones?",
@@ -58,9 +58,7 @@
   "western plaguelands"
  ],
  "related": [
-  "zone:westernplaguelands",
-  "quest:5510",
-  "topic:priest"
+  "zone:westernplaguelands"
  ],
  "style": 2,
  "attribution": [

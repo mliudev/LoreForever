@@ -1,0 +1,77 @@
+{
+ "key": "quest:93773",
+ "type": "quest",
+ "name": "The Pact",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93773
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ve'han has stolen part of a Wild God's power, and only the Wild Gods may be able to undo such magic. You are asked to return to Ketharas on Mount Hyjal and tell him what you learned, including the name of the Pact Ve'han spoke of.",
+ "sections": [
+  {
+   "title": "Returning to Mount Hyjal",
+   "body": "Ketharas waits on Mount Hyjal for word of what Ve'han has done. Bringing down a foe with a Wild God's stolen power is beyond your strength. Still, you can carry the warning back to Ketharas and ask what he knows of the Pact.",
+   "spoiler": 0
+  },
+  {
+   "title": "Whispers of the Pact",
+   "body": "Ketharas is shaken to hear that a druid would steal from a Wild God. He has heard whispers of apostate druids who broke away from the Circle and call themselves the Blackthorne Pact. Yet he never imagined they could be capable of such a deed.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ketharas?",
+   "aliases": [
+    "ketharas",
+    "who is ketharas"
+   ],
+   "answer": "Ketharas is waiting on Mount Hyjal for you to return and report what you learned about Ve'han and the Pact."
+  },
+  {
+   "q": "What did Ve'han do?",
+   "aliases": [
+    "ve'han",
+    "what happened with vehan"
+   ],
+   "answer": "Ve'han has stolen at least a portion of a Wild God's power. Only the Wild Gods themselves may be able to counteract that magic."
+  },
+  {
+   "q": "Why can't I fight Ve'han?",
+   "aliases": [
+    "fight vehan",
+    "defeat vehan"
+   ],
+   "answer": "Bringing down a foe with a Wild God's stolen power is likely well beyond your abilities. Instead, you are needed to warn Ketharas on Mount Hyjal."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Druid",
+   "text": "As a druid, hearing that one of your own may have stolen power from a Wild God strikes close to home."
+  }
+ ],
+ "keywords": [
+  "blackthorne pact",
+  "druid",
+  "ketharas",
+  "mount hyjal",
+  "the pact",
+  "ve'han",
+  "wild god"
+ ],
+ "related": [
+  "npc:ketharas",
+  "zone:hyjal",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Pact"
+ ]
+}

@@ -7309,9 +7309,9 @@
     "subzone:warsong-lumber-camp": {
       "1": [
         {
-          "duration": 76.59102040816327,
-          "file": "Audio/Transport/full_subzone_warsong-lumber-camp-214b0028fc418622ac6f/1-0000.mp3",
-          "sha256": "893c8572468897144da6f3952a6393817e51d5d5a995c9364dc1cdb3599a9890",
+          "duration": 80.74448979591837,
+          "file": "Audio/Transport/full_subzone_warsong-lumber-camp-1be5938edf8d350d4e05/1-0000.mp3",
+          "sha256": "29f5fee8f1be1441bae5c0507f9261bbde90e5a022df57bfcca85b345fd2a0c8",
           "start": 0
         }
       ],
@@ -7323,12 +7323,12 @@
         ]
       },
       "fullHash": "c4250b",
-      "generation": "4664c2835aaedba4cc45",
+      "generation": "3d631f611faab2100661",
       "hash": "a95ecf",
       "source": {
-        "duration": 76.617143,
+        "duration": 80.718333,
         "file": null,
-        "sha256": "214b0028fc418622ac6f61359ae6872ea0327687378381aae15fd9bb3cd2061a"
+        "sha256": "1be5938edf8d350d4e05b256ad1e92bfbcb8e8258d03f0f7daa80cb5c5a1ae1d"
       },
       "text": "Warsong Lumber Camp. Warsong Lumber Camp cuts Ashenvale timber for the Horde and keeps its conflict with the night elves alive. Kargathia Keep guards the operation. In eastern Ashenvale, Warsong Lumber Camp cuts through the dense canopy for the Horde. Orc peons and hired goblin engineers drive whirring shredders through towering trunks, making lumber for nearby Splintertree Post and the fledgling nation of Durotar.\n\nKargathia Keep anchors the camp's defenses against night elf counterattacks. War wolves wait in an active kennel. To the Warsong, every felled tree means survival and strength. To the native Sentinels, each saw blade is an act of sacrilege. Warsong clan warriors first entered these woods with Grom Hellscream during the Third War, seeking timber for the Horde. Their clearing enraged the demigod Cenarius and drew the ancient wrath of the night elves.\n\nNow Thrall's Horde banners fly over the camp, but old hatreds still burn. Untamed timber, hostile elves, and demonic corruption around neighboring Felfire Hill surround it. Its defenders stay armed around the clock, axes in hand as they harvest, ready to abandon the lumber when the next ambush comes."
     },
@@ -8197,6 +8197,19 @@
       1678,
       1876,
       2122
+    ],
+    "29f5fee8f1be1441bae5c0507f9261bbde90e5a022df57bfcca85b345fd2a0c8": [
+      163,
+      417,
+      634,
+      1067,
+      1263,
+      1418,
+      1613,
+      1952,
+      2166,
+      2417,
+      2765
     ],
     "2a7f99b0a11bd1b34f56a9f7e61f2b3a28b7c90159266848210fcb5e56b706e6": [
       265,
@@ -9182,19 +9195,6 @@
       1563,
       1762,
       2205
-    ],
-    "893c8572468897144da6f3952a6393817e51d5d5a995c9364dc1cdb3599a9890": [
-      391,
-      605,
-      815,
-      1033,
-      1324,
-      1483,
-      1666,
-      1946,
-      2184,
-      2375,
-      2626
     ],
     "8a3a36d9b7bbec875f91007e8ffe2ba6428a5890dfb683d7f827b2681fff1d00": [
       234,
@@ -11031,10 +11031,6 @@
       "1563": 2,
       "606": 1
     },
-    "893c8572468897144da6f3952a6393817e51d5d5a995c9364dc1cdb3599a9890": {
-      "1666": 2,
-      "391": 1
-    },
     "8a3a36d9b7bbec875f91007e8ffe2ba6428a5890dfb683d7f827b2681fff1d00": {
       "570": 1
     },
@@ -11519,6 +11515,10 @@
     {
       "file": "Audio/Transport/full_subzone_strahnbrad-765275b470073e91955f/1-0000.mp3",
       "sha256": "b04e8b16e2fdf0fed68f803fa93e7f390009df304e40cc470f40652ebd118716"
+    },
+    {
+      "file": "Audio/Transport/full_subzone_warsong-lumber-camp-214b0028fc418622ac6f/1-0000.mp3",
+      "sha256": "893c8572468897144da6f3952a6393817e51d5d5a995c9364dc1cdb3599a9890"
     }
   ],
   "version": 1

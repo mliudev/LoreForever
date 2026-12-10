@@ -1,0 +1,66 @@
+{
+ "key": "quest:96917",
+ "type": "quest",
+ "name": "Field of Honor: Week 6",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96917
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are being sent to the sunny Darkspear Islands to fight in three battles. Your sender calls it an unpaid vacation and tells you to do what you do best. Just try to come back alive.",
+ "sections": [
+  {
+   "title": "Battles on the Islands",
+   "body": "Fighting awaits you on the Darkspear Islands, where you are expected to see three battles through to the end. The one sending you offers no pay for the trip and only asks that you stay alive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I need to go for this?",
+   "aliases": [
+    "where to go",
+    "darkspear islands",
+    "where are the battles"
+   ],
+   "answer": "You need to head to the Darkspear Islands and take part in three battles there."
+  },
+  {
+   "q": "How many battles do I have to fight?",
+   "aliases": [
+    "how many battles",
+    "battle count",
+    "field of honor week 6"
+   ],
+   "answer": "You need to complete three battles on the Darkspear Islands."
+  },
+  {
+   "q": "Am I getting paid for this?",
+   "aliases": [
+    "is there pay",
+    "unpaid vacation"
+   ],
+   "answer": "The one sending you calls it an unpaid vacation, so no pay is promised for the trip."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battles",
+  "darkspear islands",
+  "darkspear isles",
+  "field of honor",
+  "unpaid vacation",
+  "week 6"
+ ],
+ "related": [
+  "zone:darkspearislands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Field of Honor: Week 6"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:95753",
+ "type": "quest",
+ "name": "Challenge of the Desert Wolf",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95753
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A ghostly wolf calls to you from a pulsing totem, offering a test of speed. A twin Odd Totem stands in the distance, just past a massive sun-bleached skeleton. You must reach that far totem before the time runs out.",
+ "sections": [
+  {
+   "title": "The Ghostly Wolf's Test",
+   "body": "Your hand rests on an Odd Totem alive with wild magic. In your mind, a spirit wolf beckons you to prove yourself. Beyond a huge, sun-bleached skeleton nearby, a matching totem waits in the distance. Reaching it before the clock runs down is the whole of the trial.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is offering this challenge?",
+   "aliases": [
+    "who gives this quest",
+    "who is the wolf",
+    "ghostly wolf"
+   ],
+   "answer": "A ghostly wolf appears in your mind when you touch the Odd Totem, beckoning you to take its test."
+  },
+  {
+   "q": "Where is the other totem?",
+   "aliases": [
+    "where to go",
+    "second totem location",
+    "odd totem"
+   ],
+   "answer": "The twin Odd Totem sits in the distance, just beyond the large sun-bleached skeleton nearby."
+  },
+  {
+   "q": "What kind of magic is in the totem?",
+   "aliases": [
+    "totem magic",
+    "odd totem magic"
+   ],
+   "answer": "Wild nature magic pulses through the totem."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "challenge of the desert wolf",
+  "desert wolf",
+  "ghostly wolf",
+  "nature magic",
+  "odd totem",
+  "sun-bleached skeleton",
+  "totem",
+  "wild magic"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Challenge of the Desert Wolf"
+ ]
+}

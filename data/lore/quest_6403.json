@@ -1,0 +1,65 @@
+{
+ "key": "quest:6403",
+ "type": "quest",
+ "name": "The Great Masquerade",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6403
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Reginald Windsor is walking through Stormwind, and he needs your protection. You are asked to stay with him along the way and keep him safe from harm. If you ever lose touch with him, Squire Rowe can put you back in contact.",
+ "sections": [
+  {
+   "title": "Through the Streets of Stormwind",
+   "body": "The road ahead leads straight through Stormwind, and Reginald Windsor is not meant to walk it alone. You are to follow him as he makes his way through the city and shield him from any danger that comes his way. Should you need to reach him again, Squire Rowe stands ready to help you contact him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I protecting here?",
+   "aliases": [
+    "who is reginald windsor",
+    "who do i follow",
+    "who needs protection"
+   ],
+   "answer": "You are following Reginald Windsor through Stormwind and keeping him safe from harm."
+  },
+  {
+   "q": "Where does this happen?",
+   "aliases": [
+    "where do i go",
+    "what city is this in",
+    "where is windsor"
+   ],
+   "answer": "You follow Reginald Windsor through Stormwind."
+  },
+  {
+   "q": "What if I need to reach Reginald Windsor again?",
+   "aliases": [
+    "lost reginald windsor",
+    "who is squire rowe",
+    "how to contact windsor"
+   ],
+   "answer": "Speak to Squire Rowe whenever you need to contact Reginald Windsor again."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "escort",
+  "protection",
+  "reginald windsor",
+  "squire rowe",
+  "stormwind",
+  "the great masquerade"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Great Masquerade"
+ ]
+}

@@ -1014,7 +1014,7 @@ P.transport["topic:stormwind-army"] = {
   fullHash = "3eb961",
   text = "Stormwind Army. Across the southern kingdom, the Stormwind Army struggles to guard its lands and the Grand Alliance. Its knights and marshals are famed for resilience, yet the king is missing, nobles quarrel, and too few soldiers hold the provinces. For centuries, Stormwind's army has fought gnolls on the frontier and Gurubashi trolls in desperate battles. In the First War, King Llane Wrynn I and Sir Anduin Lothar led the Knights of Stormwind in famed ambushes against the Orcish Horde. Yet fire took the capital. Survivors fled to Lordaeron, helped form the Alliance of Lordaeron, and fought through the Second War. After the Dark Portal fell, the restored kingdom raised its military anew. Stormwind Keep holds the army's command, and regional garrisons answer to the Stormwind Marshals. Within the capital, the Stormwind City Guard keeps civil order. The elite Royal Guard protects the boy-king Anduin Wrynn and Highlord Bolvar Fordragon. Beyond the gates, outposts patrol Elwynn Forest, watch the trade roads, and man ramparts as far as the Redridge Mountains. On the water, the Stormwind Fleet supports the army.",
   ["1"] = {
-    {file = "Audio/Transport/full_topic_stormwind-army-0a1b18fd4f34b25002c6/1-0000.mp3", duration = 76.6171429, start = 0},
+    {file = "Audio/Transport/full_topic_stormwind-army-b550dd4036a521877fa1/1-0000.mp3", duration = 79.5428571, start = 0},
   },
 }
 P.transport["topic:stormwind-guard"] = {
@@ -1414,7 +1414,7 @@ P.transport["zone:shadowfang"] = {
   fullHash = "014683",
   text = "Shadowfang Keep. In southern Silverpine, Shadowfang Keep shelters Archmage Arugal and the worgen he summoned. The old Silverlaine estate is overrun by feral beasts and haunted by its slaughtered defenders. Nearby Pyrewood Village remains bound to a horrifying curse. Shadowfang Keep once belonged to the Silverlaine family, with pious Commander Springvale charged to defend it. During the Third War, the Scourge swept through Lordaeron, and Dalaran's wizards fell in droves. Desperate to stem the dead, Archmage Arugal defied the Kirin Tor leadership and used the research of the wizard Ur.\n\nHe summoned worgen from beyond this world to turn the tide. The beasts savaged the undead, then slipped beyond mortal control and stormed southern Silverpine. Baron Silverlaine and his court were massacred, doomed to haunt the stone halls beside the monsters that overran their home. Guilt and madness drove Arugal behind the blood-stained battlements. He called the ravenous wolf-men his beloved children and gave the castle the name Shadowfang Keep. Lupine packs and shadowy hounds thrive in its stone roosts under trainers such as Wolf Master Nandos. Arugal's massive lupine beast, Fenrus the Devourer, watches over them.\n\nThe curse reached beyond the walls. Nearby Pyrewood Village remains trapped in a horrifying cycle: its people walk as men by day, then hunt as ravenous worgen beneath the moon. They are bound to the mad archmage on the heights above.",
   ["1"] = {
-    {file = "Audio/Transport/full_zone_shadowfang-9b67f97d19baebbe4742/1-0000.mp3", duration = 109.766531, start = 0},
+    {file = "Audio/Transport/full_zone_shadowfang-46e9e1f2718d6a900771/1-0000.mp3", duration = 106.631837, start = 0},
   },
 }
 P.transport["zone:shendralas"] = {

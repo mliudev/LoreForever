@@ -1,0 +1,71 @@
+{
+ "key": "quest:82062",
+ "type": "quest",
+ "name": "Ever After",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   82062
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Rugged Traveler now trusts you enough to share a warning. A hidden faction is growing within Azeroth, and both the Horde and the Alliance are unknowingly serving its aims. With few resources to spare, the traveler's group can only slow their enemies and build networks of informants. You are asked to speak with the Rugged Traveler and prepare for a coming show of force.",
+ "sections": [
+  {
+   "title": "A Growing Threat",
+   "body": "A sinister faction is taking root across Azeroth, and the Rugged Traveler believes you can finally be trusted with the truth. Both the Horde and the Alliance are unwittingly aiding this hidden enemy's plans. For now, the traveler's allies lack the strength to strike directly and can only slow their foes while gathering information. They are counting on you to speak with the Rugged Traveler and help bolster their numbers for the fight ahead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is the Rugged Traveler?",
+   "aliases": [
+    "rugged traveler",
+    "who is asking",
+    "who gives this"
+   ],
+   "answer": "The Rugged Traveler is a contact who has been testing whether you can be trusted. They belong to a small group trying to slow a hidden faction in Azeroth."
+  },
+  {
+   "q": "What is the threat the Rugged Traveler warns about?",
+   "aliases": [
+    "sinister faction",
+    "what is the threat",
+    "why does it matter"
+   ],
+   "answer": "A sinister faction is growing within Azeroth, and both the Horde and the Alliance are unknowingly working toward its goals. The Rugged Traveler's allies are too few to stop it outright, so they are building information networks and gathering strength."
+  },
+  {
+   "q": "What does the Rugged Traveler give you?",
+   "aliases": [
+    "small parcel",
+    "folded shirt",
+    "what do you get"
+   ],
+   "answer": "When you speak with the Rugged Traveler, you receive a small parcel with a neatly folded shirt on top. It is meant to lift your spirits before you are called upon for a show of force."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "azeroth",
+  "ever after",
+  "horde",
+  "parcel",
+  "rugged traveler",
+  "shirt",
+  "show of force"
+ ],
+ "related": [
+  "topic:horde",
+  "topic:alliance",
+  "quest:98407"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ever After"
+ ]
+}

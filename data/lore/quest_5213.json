@@ -1,0 +1,68 @@
+{
+ "key": "quest:5213",
+ "type": "quest",
+ "name": "The Active Agent",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5213
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Betina Bigglezink needs fresh Scourge Data from the ziggurats of Stratholme. You are asked to travel into the city, search those structures, and bring what you find back to her.",
+ "sections": [
+  {
+   "title": "Into the Ziggurats",
+   "body": "Stratholme holds ziggurats where new Scourge Data can be found. Betina Bigglezink is waiting for someone to brave the city, search those buildings, and return the records to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Scourge Data?",
+   "aliases": [
+    "who gives this quest",
+    "who is betina bigglezink",
+    "who wants scourge data"
+   ],
+   "answer": "Betina Bigglezink is the one asking you to gather the new Scourge Data and bring it back to her."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is this",
+    "where are the ziggurats",
+    "where to find scourge data"
+   ],
+   "answer": "You need to travel to Stratholme and search the ziggurats there."
+  },
+  {
+   "q": "What am I looking for in Stratholme?",
+   "aliases": [
+    "what do i need to find",
+    "what is in the ziggurats",
+    "what to get"
+   ],
+   "answer": "You are looking for new Scourge Data hidden within the ziggurats."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "betina bigglezink",
+  "scourge",
+  "scourge data",
+  "stratholme",
+  "the active agent",
+  "ziggurats"
+ ],
+ "related": [
+  "subzone:stratholme-classic",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Active Agent"
+ ]
+}

@@ -387,12 +387,12 @@ jobs:
 
   # The add-on's Windows installer, when it wasn't ready for the zip side's publish (docs/qa/installers-own-release.md;
   # Mike, 11/14: "these should all have their releases decoupled"): the signed, checked Setup.exe first, then
-  # release-manifest.json and SHA256SUMS.txt rewritten to list it. Nothing to do when it went in the publish. After the
-  # CurseForge upload, so no writer or reader races on release-manifest.json or SHA256SUMS.txt. A failed installer is
-  # finished with scripts/release-installers.sh --windows X.Y.Z (it re-runs installer and this job only, then moves the
-  # site's installer slot). Not a required job: scripts/release_workflow.py waits for zip and release.
+  # release-manifest.json and SHA256SUMS.txt rewritten to list it. Nothing to do when it went in the publish. Serialized
+  # by `needs: [prepare, release, installer]` plus workflow concurrency (without blocking behind CurseForge). A failed
+  # installer is finished with scripts/release-installers.sh --windows X.Y.Z (it re-runs installer and this job only,
+  # then moves the site's installer slot). Not a required job: scripts/release_workflow.py waits for zip and release.
   attach-installer:
-    needs: [prepare, release, installer, curseforge]
+    needs: [prepare, release, installer]
     if: ${{ !cancelled() && needs.release.result == 'success' && needs.installer.result == 'success' }}
     runs-on: ubuntu-24.04
     steps:
@@ -449,12 +449,25 @@ jobs:
           sparse-checkout: |
             scripts
             release
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: 'core-proof-*'
+          path: dist/proofs
       - name: Fetch only the already verified core download
         run: |
           mkdir -p dist
-          gh release download "$TAG" -R "$GH_REPO" -p LoreForever.zip -p SHA256SUMS.txt -D dist
+          gh release download "$TAG" -R "$GH_REPO" -p LoreForever.zip -D dist
           cd dist
-          grep '  LoreForever.zip$' SHA256SUMS.txt | sha256sum -c -
+          python3 -c 'import json, pathlib, sys
+          proofs = sorted(pathlib.Path("proofs").glob("core-proof-*/core-proof.json"),
+                          key=lambda p: int(p.parent.name.rsplit("-", 1)[-1]))
+          if not proofs:
+              sys.exit("core-proof.json artifact missing under dist/proofs")
+          proof = json.load(proofs[-1].open(encoding="utf-8"))
+          row = next((r for r in proof.get("assets", []) if r.get("name") == "LoreForever.zip"), None)
+          if not row or not row.get("sha256"):
+              sys.exit("core-proof.json has no LoreForever.zip row")
+          print(row["sha256"] + "  LoreForever.zip")' | sha256sum -c -
       - name: Upload to CurseForge
         run: |
           if [ -z "$CF_API_TOKEN" ]; then

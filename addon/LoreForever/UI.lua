@@ -346,6 +346,15 @@ function UI.SearchBox(parent, width, onChange, scroll, ink)
   return box
 end
 
+-- Re-anchor from top-left before resizing or saving so a CENTER-anchored frame does not jump downward.
+local function anchorTopLeft(f)
+  if not f then return end
+  local left, top = f:GetLeft(), f:GetTop()
+  if type(left) ~= "number" or type(top) ~= "number" then return end
+  f:ClearAllPoints()
+  f:SetPoint("TOPLEFT", UIParent, "BOTTOMLEFT", left, top)
+end
+
 -- Where the panel was and how big, so it opens the way you left it: LoreForeverDB.window = {x, y, w, h}, the top
 -- left corner in UIParent units (the same at any Panel size) and the size in the panel's own units.
 function UI.SaveWindow()
@@ -354,6 +363,7 @@ function UI.SaveWindow()
   local left, top, s = f:GetLeft(), f:GetTop(), f:GetScale() or 1
   local w, h = f:GetWidth(), f:GetHeight()
   if type(left) ~= "number" or type(top) ~= "number" then return end
+  anchorTopLeft(f)
   LoreForeverDB.window = { x = left * s, y = top * s, w = tonumber(w), h = tonumber(h) }
 end
 
@@ -466,7 +476,7 @@ function UI.Create(engine)
     grip:SetNormalTexture("Interface\\ChatFrame\\UI-ChatIM-SizeGrabber-Up")
     grip:SetHighlightTexture("Interface\\ChatFrame\\UI-ChatIM-SizeGrabber-Highlight")
     grip:SetPushedTexture("Interface\\ChatFrame\\UI-ChatIM-SizeGrabber-Down")
-    grip:SetScript("OnMouseDown", function() GameTooltip:Hide(); f:StartSizing("BOTTOMRIGHT") end)
+    grip:SetScript("OnMouseDown", function() GameTooltip:Hide(); anchorTopLeft(f); f:StartSizing("BOTTOMRIGHT") end)
     grip:SetScript("OnMouseUp", function() f:StopMovingOrSizing(); UI.SaveWindow() end)
     grip:SetScript("OnEnter", function(self)
       GameTooltip:SetOwner(self, "ANCHOR_RIGHT")

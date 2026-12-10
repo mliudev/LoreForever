@@ -31,6 +31,7 @@ Standard library only: the public repo's release workflow runs it too.
 import datetime
 import html
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -85,6 +86,28 @@ def unreleased(text: str) -> str:
 def notes(version: str) -> str:
     text = CHANGELOG.read_text()
     return dict(sections(text)).get(version) or unreleased(text)
+
+
+def notes_at_ref(version: str, ref: str) -> str:
+    """Notes for VERSION read from git commit/ref without modifying the working tree."""
+    text = subprocess.check_output(["git", "-C", str(ROOT), "show", f"{ref}:CHANGELOG.md"], text=True)
+    existing = dict(sections(text)).get(version)
+    if existing:
+        return existing
+    parts = [dict(sections(text)).get("Unreleased", "")]
+    listed = subprocess.run(
+        ["git", "-C", str(ROOT), "ls-tree", "--name-only", ref, "changelog.d/"],
+        capture_output=True, text=True, check=False,
+    )
+    if listed.returncode == 0:
+        for path in sorted(listed.stdout.splitlines()):
+            if not path.endswith(".md") or path.endswith("/README.md"):
+                continue
+            frag = subprocess.check_output(["git", "-C", str(ROOT), "show", f"{ref}:{path}"], text=True)
+            cleaned = "\n".join(line for line in frag.splitlines() if not line.startswith("#")).strip()
+            if cleaned:
+                parts.append(cleaned)
+    return "\n\n".join(part for part in parts if part)
 
 
 def curseforge_notes(body: str) -> str:
@@ -247,6 +270,17 @@ def highlights(body: str) -> list[tuple[str, str]]:
     return [x for x in map(_lead, _bullets(body)) if x[0]][:HIGHLIGHTS]
 
 
+def addon_items(body: str) -> list[str]:
+    """Bullets in body that reach the add-on's Notes.lua (excluding plan/Willo-account items)."""
+    return [item for item in _bullets(body) if not any(r.search(item) for r in NOT_FOR_ADDON)]
+
+
+def addon_highlights(version: str, body: str | None = None) -> list[tuple[str, str]]:
+    """Non-excluded bullets with a bold lead-in (**...**) that populate Notes.lua / WhatsNew.lua."""
+    text = notes(version) if body is None else body
+    return [x for x in map(_lead, addon_items(text)) if x[0]][:HIGHLIGHTS]
+
+
 def newbar(version: str, body: str) -> list[str]:
     """The home page's "New in" strip: the newest version's headline changes, each a link to its notes. The inline
     script shows it before the page paints unless you've already caught up (lf-seen, see header.js). A version with no
@@ -365,10 +399,23 @@ def main(argv: list[str]) -> int:
         text = merge_back(version, Path(shipped).read_text(), Path(before).read_text(), Path(target).read_text())
         Path(target).write_text(text)
         return 0
-    if len(argv) != 2 or argv[0] not in ("notes", "curseforge", "stamp", "site", "addon", "lint"):
+    if len(argv) == 4 and argv[0] == "check-addon" and argv[2] == "--ref":
+        version, ref = argv[1], argv[3]
+        if not addon_highlights(version, notes_at_ref(version, ref)):
+            print(f"changelog: {version} at {ref[:12]} has no add-on highlight (need at least one non-excluded "
+                  f"**bold** bullet for Notes.lua / What's new card)", file=sys.stderr)
+            return 1
+        return 0
+    if len(argv) != 2 or argv[0] not in ("notes", "curseforge", "stamp", "site", "addon", "lint", "check-addon"):
         print(__doc__, file=sys.stderr)
         return 2
     cmd, arg = argv
+    if cmd == "check-addon":
+        if not addon_highlights(arg):
+            print(f"changelog: {arg} has no add-on highlight (need at least one non-excluded **bold** bullet for "
+                  f"Notes.lua / What's new card)", file=sys.stderr)
+            return 1
+        return 0
     if cmd == "notes":
         body = notes(arg)
         if not body:

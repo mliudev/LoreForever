@@ -2606,7 +2606,7 @@ P.transport["subzone:stonewatch-keep"] = {
   fullHash = "29a65a",
   text = "Stonewatch Keep. Blackrock orcs now hold Stonewatch Keep in eastern Redridge Mountains and turn its walls against Lakeshire. The Kingdom of Stormwind built and manned the fortress before the invaders seized it as a base for their warlords. Stonewatch Keep once guarded the eastern ridges and Lakeshire's settlers from hostile incursions. Then the renegade warlock Morganth joined forces with the Blackrock clan. His dark magic strengthened the orcs, who stormed the fortress and overcame its human defenders. After the victory, Morganth abandoned the clan to raise the nearby Tower of Ilgalar and subjugate local gnolls. The Blackrock orcs kept the keep as a staging ground for attacks on the valley. A strong Blackrock garrison holds Stonewatch Keep under the orc warlord Gath'Ilzogg and his lieutenant, Tharil'zun. From the ramparts, they direct raids across Redridge and take prisoners, among them Stormwind's Corporal Keeshan.\n\nStormwind's forces are spread thin, so the kingdom cannot send a full regiment to reclaim the fortress. Magistrate Solomon and Marshal Marris have hired mercenary champions to enter the stronghold and kill the Blackrock leaders before Lakeshire is overrun.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stonewatch-keep-7f1a92f8ab53ff84f0cf/1-0000.mp3", duration = 78.8636735, start = 0},
+    {file = "Audio/Transport/full_subzone_stonewatch-keep-3219bd0b5f2a2a0d7140/1-0000.mp3", duration = 77.5836735, start = 0},
   },
 }
 P.transport["subzone:stonewatch-tower"] = {
@@ -2638,7 +2638,7 @@ P.transport["subzone:stormwind-keep"] = {
   fullHash = "d67dd4",
   text = "Stormwind Keep. Stormwind Keep holds the royal court above the capital. Rebuilt after its ruin in the First War, it is now home to the young boy-king Anduin Wrynn and his regent, Highlord Bolvar Fordragon. Stormwind Keep crowns a plateau above the city, with halls for the crown and the kingdom’s defense. The Old Horde burned the first stronghold after King Llane was assassinated near the end of the First War. After the Alliance reclaimed the kingdom, builders raised the keep again on its old foundations. Its halls include the grand throne room and the War Room, while garden courtyards and the Royal Library offer quieter spaces.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stormwind-keep-2c8cd8bd6bf4c9689dac/1-0000.mp3", duration = 42.762449, start = 0},
+    {file = "Audio/Transport/full_subzone_stormwind-keep-f6a9f32516b4f9bc3da8/1-0000.mp3", duration = 41.8220408, start = 0},
   },
 }
 P.transport["subzone:stormwind-stockade-classic"] = {
@@ -2718,7 +2718,7 @@ P.transport["subzone:the-loch"] = {
   fullHash = "dcabc3",
   text = "The Loch. The Loch's waters fill the heart of Loch Modan, held back by the Stonewrought Dam. The lake is Khaz Modan's largest body of water and sustains the dwarven settlements around it. At the center of Loch Modan, The Loch spreads among the largest inland lakes in the known world. Only Lordamere Lake and Darrowmere Lake to the north rival its size. Local fishermen draw from its waters, while Thelsamar and nearby hunting lodges enjoy a peaceful setting along its shores. Beneath the calm surface, aggressive threshadons and freshwater beasts make swimming across perilous. To the north, the Stonewrought Dam keeps The Loch in its tranquil state. The massive dwarven structure crosses a cleft in the mountains and prevents the lake from flooding into the Wetlands below. Its upkeep preserves the valley's ecosystem and helps keep Khaz Modan secure.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_the-loch-c0650f2c470d2c4fe707/1-0000.mp3", duration = 54.1257143, start = 0},
+    {file = "Audio/Transport/full_subzone_the-loch-5c3519b0c1b854ce1c87/1-0000.mp3", duration = 53.8644898, start = 0},
   },
 }
 P.transport["subzone:thelsamar"] = {
@@ -2942,7 +2942,7 @@ P.transport["subzone:warsong-lumber-camp"] = {
   fullHash = "c4250b",
   text = "Warsong Lumber Camp. Warsong Lumber Camp cuts Ashenvale timber for the Horde and keeps its conflict with the night elves alive. Kargathia Keep guards the operation. In eastern Ashenvale, Warsong Lumber Camp cuts through the dense canopy for the Horde. Orc peons and hired goblin engineers drive whirring shredders through towering trunks, making lumber for nearby Splintertree Post and the fledgling nation of Durotar.\n\nKargathia Keep anchors the camp's defenses against night elf counterattacks. War wolves wait in an active kennel. To the Warsong, every felled tree means survival and strength. To the native Sentinels, each saw blade is an act of sacrilege. Warsong clan warriors first entered these woods with Grom Hellscream during the Third War, seeking timber for the Horde. Their clearing enraged the demigod Cenarius and drew the ancient wrath of the night elves.\n\nNow Thrall's Horde banners fly over the camp, but old hatreds still burn. Untamed timber, hostile elves, and demonic corruption around neighboring Felfire Hill surround it. Its defenders stay armed around the clock, axes in hand as they harvest, ready to abandon the lumber when the next ambush comes.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_warsong-lumber-camp-214b0028fc418622ac6f/1-0000.mp3", duration = 76.5910204, start = 0},
+    {file = "Audio/Transport/full_subzone_warsong-lumber-camp-1be5938edf8d350d4e05/1-0000.mp3", duration = 80.7444898, start = 0},
   },
 }
 P.transport["subzone:weathered-nook"] = {

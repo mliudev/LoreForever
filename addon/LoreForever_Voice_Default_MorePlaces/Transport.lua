@@ -1294,7 +1294,7 @@ P.transport["subzone:jadefire-run"] = {
   fullHash = "3c9337",
   text = "Jadefire Run. Jadefire Run shelters Felwood’s strongest and most cunning satyrs in the north. Their fortified camp spreads demonic corruption through the tainted woods. In northern Felwood, Jadefire satyrs hold a stronghold among the blighted woods. Demonic structures shelter formidable spellcasters and tricksters, far stronger than those in the valley’s lesser outposts. The satyrs use dark sorcery and foul trickery against anyone who enters their territory. They seek to spread corruption farther across Kalimdor.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_jadefire-run-9aade1769ddb87c1e97d/1-0000.mp3", duration = 34.2204082, start = 0},
+    {file = "Audio/Transport/full_subzone_jadefire-run-febb54a67d7b9c89ae2e/1-0000.mp3", duration = 31.6081633, start = 0},
   },
 }
 P.transport["subzone:jaedenar"] = {

@@ -1,4 +1,4 @@
--- 2-column Illustrated Codex Cards & collapsed Undiscovered drawer for Found (LOR-1762 Phase 3, Pick 1A).
+-- Responsive Illustrated Codex Cards & collapsed Undiscovered drawer for Found (LOR-1762 Phase 3, LOR-1862, LOR-1864).
 -- Keeps Found's default view scannable (48x48 3D NPC busts / Blizzard item icons with quality rims / painted .tga
 -- crests, title, kind+zone subtitle, NEW badge, Heard/Unheard + clip length, direct Play & Queue buttons) while
 -- keeping all frame pools bounded to the visible scroll viewport + buffer.
@@ -11,11 +11,12 @@ local BookCards = {}
 ns.BookCards = BookCards
 
 local CARD_H, CARD_GAP, EDGE = 66, 8, 3
+local MIN_CARD_W, MAX_COLS = 244, 4
 local PORTRAIT_SIZE = 48
 local PORTRAIT_TOP = math.floor((CARD_H - PORTRAIT_SIZE) / 2)
 local BTN_W, BTN_H = 24, 22
 local TILE_SIZE, TILE_GAP = 36, 6
-local UNDISC_H, UNDISC_GAP = 28, 10
+local UNDISC_GAP = 10
 local BUFFER = CARD_H + CARD_GAP
 local FALLBACK_VIEW_H = 350
 
@@ -48,28 +49,50 @@ local function formatDur(secs)
   return string.format("%d:%02d", math.floor(secs / 60), secs % 60)
 end
 
-local function cardSubtitle(key, e, ck)
-  local parts = {}
-  local kl = ns.Page and ns.Page.KindLabel and ns.Page.KindLabel(e.t) or ""
-  if kl ~= "" then parts[#parts + 1] = esc(kl) end
-  local ctx
+local REL_HINT_PRIORITY = { zone = 1, city = 2, subzone = 3, dungeon = 4, npc = 5, topic = 6 }
+
+local function relPlaceHint(e, db, skipName)
+  if not (e and type(e.rel) == "table") then return nil end
+  local bestName, bestRank
+  for _, rk in ipairs(e.rel) do
+    local re = db[rk]
+    local rank = re and REL_HINT_PRIORITY[re.t]
+    local name = re and type(re.n) == "string" and re.n ~= "" and re.n ~= e.n and re.n ~= skipName and re.n or nil
+    if rank and name and (not bestRank or rank < bestRank) then
+      bestName, bestRank = name, rank
+    end
+  end
+  return bestName
+end
+
+local function baseCardContext(key, e, ck)
   if e.t == "item" then
     local q = ns.Collection and ns.Collection.Quality and ns.Collection.Quality(key)
     local qName = q and q >= 2 and _G["ITEM_QUALITY" .. q .. "_DESC"]
     if type(qName) == "string" and qName ~= "" then
-      ctx = qName
+      return qName
     end
   end
-  if not ctx then
-    local z = e.z and zones()[e.z]
-    local rec = ns.Collection and ns.Collection.Found and ns.Collection.Found(key)
-    local place = rec and type(rec.place) == "string" and rec.place ~= "" and rec.place ~= e.n and rec.place or nil
-    if ck == Book.ALL or ck == "*search" or ck == "*new" then
-      ctx = (z and z.n) or place
-    else
-      ctx = place or (z and z.n)
-    end
+  local z = e.z and zones()[e.z]
+  local rec = ns.Collection and ns.Collection.Found and ns.Collection.Found(key)
+  local place = rec and type(rec.place) == "string" and rec.place ~= "" and rec.place ~= e.n and rec.place or nil
+  if ck == Book.ALL or ck == "*search" or ck == "*new" then
+    return (z and z.n) or place
   end
+  return place or (z and z.n)
+end
+
+local function entryNumericId(key, e)
+  local id = e and e.m and tonumber(e.m.id)
+  if id and id > 0 then return id end
+  return tonumber(tostring(key or ""):match(":(%d+)$"))
+end
+
+local function cardSubtitle(key, e, ck, disambigCtx, disambigId)
+  local parts = {}
+  local kl = ns.Page and ns.Page.KindLabel and ns.Page.KindLabel(e.t) or ""
+  if kl ~= "" then parts[#parts + 1] = esc(kl) end
+  local ctx = disambigCtx or baseCardContext(key, e, ck)
   if e.t == "npc" and ns.BookLinks and ns.BookLinks.QuestCount then
     local qn = ns.BookLinks.QuestCount(key)
     if qn > 0 then
@@ -77,6 +100,7 @@ local function cardSubtitle(key, e, ck)
     end
   end
   if ctx and ctx ~= "" and ctx ~= kl then parts[#parts + 1] = esc(ctx) end
+  if disambigId and disambigId ~= "" then parts[#parts + 1] = esc(disambigId) end
   return table.concat(parts, ns.Lang.Dotted(" · "))
 end
 
@@ -342,7 +366,7 @@ local function setCard(c, it, done, ck)
   c.sub:ClearAllPoints()
   c.sub:SetPoint("TOPLEFT", c.portrait, "TOPRIGHT", 8, -19)
   c.sub:SetPoint("TOPRIGHT", c, "TOPRIGHT", rightPad, -(PORTRAIT_TOP + 19))
-  c.sub:SetText(cardSubtitle(it.key, e, ck))
+  c.sub:SetText(cardSubtitle(it.key, e, ck, it.disambigCtx, it.disambigId))
 
   local isHeard = heard(it.key)
   local dur = playable and formatDur(ns.Voice and ns.Voice.ClipLength and ns.Voice.ClipLength(it.key)) or nil
@@ -377,40 +401,6 @@ local function makeBlankTile(i)
   end)
   b:SetScript("OnLeave", function() GameTooltip:Hide() end)
   Book.blankTiles[i] = b
-  return b
-end
-
-local function ensureUndiscButton()
-  if Book.undiscButton then return Book.undiscButton end
-  local b = CreateFrame("Button", nil, Book.content)
-  b:SetHeight(UNDISC_H)
-  b.bg = T.Area(b, "inkRow", "BACKGROUND")
-  b.bg:SetAllPoints()
-  b.edge = T.Outline(b, "inkRule")
-  local hl = b:CreateTexture(nil, "HIGHLIGHT")
-  hl:SetAllPoints()
-  hl:SetColorTexture(1, 0.95, 0.80, 0.16)
-  local icon = b:CreateTexture(nil, "ARTWORK")
-  icon:SetSize(12, 12)
-  icon:SetPoint("LEFT", 10, 0)
-  b.icon = icon
-  local label = setInk(b:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
-  label:SetPoint("LEFT", icon, "RIGHT", 6, 0)
-  label:SetPoint("RIGHT", b, "RIGHT", -10, 0)
-  if label.SetWordWrap then label:SetWordWrap(false) end
-  b.label = label
-  b:SetScript("OnClick", function()
-    if Book.EffectivePages(Book.chapter) == "blank" then
-      Book.pages = "all"
-      Book.showUndiscovered = false
-      if Book.ResetScroll then Book.ResetScroll() end
-    else
-      Book.showUndiscovered = not Book.showUndiscovered
-    end
-    Book.RefreshPage()
-  end)
-  b:Hide()
-  Book.undiscButton = b
   return b
 end
 
@@ -495,7 +485,7 @@ function BookCards.Render(force)
     return
   end
 
-  -- Virtualized 2-column Codex Cards.
+  -- Virtualized responsive Codex Cards.
   local wantedCards = {}
   for r = firstCard, lastCard do
     for _, it in ipairs(layout.cardRows[r].items) do wantedCards[it.key] = it end
@@ -536,31 +526,9 @@ function BookCards.Render(force)
     c:Hide()
   end
 
-  -- Undiscovered toggle bar.
-  local ub = ensureUndiscButton()
-  if layout.undiscCount > 0 then
-    ub:SetWidth(math.max(120, layout.width - 2 * EDGE))
-    ub:ClearAllPoints()
-    ub:SetPoint("TOPLEFT", EDGE, -layout.undiscY)
-    if layout.showUndisc then
-      ub.icon:SetTexture(T.PAPER_ART .. "Up")
-      ub.icon:SetTexCoord(0, 1, 1, 0)
-      if ub.icon.SetDesaturated then ub.icon:SetDesaturated(false) end
-      ub.icon:SetVertexColor(T.rgba(NOTE))
-    elseif T.HasTexture(T.ARROW) then
-      ub.icon:SetTexture(T.ARROW)
-      ub.icon:SetTexCoord(0, 1, 0, 1)
-      if ub.icon.SetDesaturated then ub.icon:SetDesaturated(true) end
-      ub.icon:SetVertexColor(T.rgba(NOTE))
-    else
-      ub.icon:SetColorTexture(T.rgba(NOTE))
-    end
-    ub.label:SetText(string.format(
-      layout.showUndisc and L["Hide %d undiscovered"] or L["Show %d undiscovered"],
-      layout.undiscCount))
-    ub:Show()
-  else
-    ub:Hide()
+  -- Undiscovered toggle pill is laid out in Book.chips (Book.lua layoutFilters) above Book.scroll.
+  if Book.undiscButton then
+    Book.undiscButton:SetShown(layout.undiscCount > 0)
   end
 
   -- Virtualized blank tiles inside expanded Undiscovered drawer.
@@ -627,7 +595,44 @@ function BookCards.BuildLayout(ck, tiles, cw, version, done, emptyBottom)
     else blankItems[#blankItems + 1] = it end
   end
 
-  local cols = cw >= 340 and 2 or 1
+  local db = entries()
+  local titleCounts = {}
+  for _, it in ipairs(foundItems) do
+    local e = db[it.key]
+    local n = e and e.n
+    if type(n) == "string" and n ~= "" then
+      titleCounts[n] = (titleCounts[n] or 0) + 1
+    end
+  end
+  local dupCtx, dupPairs = {}, {}
+  for _, it in ipairs(foundItems) do
+    local e = db[it.key]
+    local n = e and e.n
+    if n and (titleCounts[n] or 0) > 1 then
+      local ctx = baseCardContext(it.key, e, ck) or relPlaceHint(e, db)
+      dupCtx[it.key] = ctx
+      local pair = n .. "\0" .. (ctx or "")
+      dupPairs[pair] = (dupPairs[pair] or 0) + 1
+    end
+  end
+  -- If two same-titled cards share the same base zone (e.g. Ironforge vs Gnomeregan in rel), refine before fallback IDs.
+  local finalCtx, finalPairs = {}, {}
+  for _, it in ipairs(foundItems) do
+    local e = db[it.key]
+    local n = e and e.n
+    if n and (titleCounts[n] or 0) > 1 then
+      local ctx = dupCtx[it.key]
+      if dupPairs[n .. "\0" .. (ctx or "")] > 1 then
+        local alt = relPlaceHint(e, db, ctx)
+        if alt then ctx = alt end
+      end
+      finalCtx[it.key] = ctx
+      local pair = n .. "\0" .. (ctx or "")
+      finalPairs[pair] = (finalPairs[pair] or 0) + 1
+    end
+  end
+
+  local cols = math.max(1, math.min(MAX_COLS, math.floor((cw - 2 * EDGE + CARD_GAP) / (MIN_CARD_W + CARD_GAP))))
   local cardW = math.max(160, math.floor((cw - 2 * EDGE - (cols - 1) * CARD_GAP) / cols))
   local cardRows = {}
   local top = EDGE
@@ -640,10 +645,22 @@ function BookCards.BuildLayout(ck, tiles, cw, version, done, emptyBottom)
       local items = {}
       for j = first, last do
         local it = foundItems[j]
+        local e = db[it.key]
+        local n = e and e.n
+        local dCtx, dId
+        if n and (titleCounts[n] or 0) > 1 then
+          dCtx = finalCtx[it.key]
+          if finalPairs[n .. "\0" .. (dCtx or "")] > 1 or not dCtx then
+            local nid = entryNumericId(it.key, e)
+            if nid then dId = "#" .. nid end
+          end
+        end
         items[#items + 1] = {
           key = it.key,
           kind = it.kind,
           found = true,
+          disambigCtx = dCtx,
+          disambigId = dId,
           col = j - first,
           x = EDGE + (j - first) * (cardW + CARD_GAP),
           y = rowY,
@@ -655,18 +672,16 @@ function BookCards.BuildLayout(ck, tiles, cw, version, done, emptyBottom)
   end
 
   local showUndisc = #blankItems > 0 and (Book.showUndiscovered or Book.EffectivePages(ck) == "blank")
-  local undiscY = 0
+  local blankY = 0
   local blankRows = {}
   if #blankItems > 0 then
     local padTop = (tonumber(emptyBottom) or 0) > 0 and (math.ceil(emptyBottom) + 8) or EDGE
-    undiscY = #foundItems > 0 and (top + UNDISC_GAP) or padTop
-    top = undiscY + UNDISC_H
     if showUndisc then
+      blankY = #foundItems > 0 and (top + UNDISC_GAP) or padTop
       local bCols = math.max(1, math.floor((cw - 2 * EDGE + TILE_GAP) / (TILE_SIZE + TILE_GAP)))
-      local bTop = top + 8
       local bRowCount = math.ceil(#blankItems / bCols)
       for r = 0, bRowCount - 1 do
-        local rowY = bTop + r * (TILE_SIZE + TILE_GAP)
+        local rowY = blankY + r * (TILE_SIZE + TILE_GAP)
         local first = r * bCols + 1
         local last = math.min(#blankItems, first + bCols - 1)
         local items = {}
@@ -683,7 +698,9 @@ function BookCards.BuildLayout(ck, tiles, cw, version, done, emptyBottom)
         end
         blankRows[#blankRows + 1] = { y = rowY, items = items }
       end
-      top = bTop + bRowCount * (TILE_SIZE + TILE_GAP) - TILE_GAP + EDGE
+      top = blankY + bRowCount * (TILE_SIZE + TILE_GAP) - TILE_GAP + EDGE
+    elseif #foundItems == 0 then
+      top = padTop
     end
   end
 
@@ -699,7 +716,7 @@ function BookCards.BuildLayout(ck, tiles, cw, version, done, emptyBottom)
     blankRows = blankRows,
     foundCount = #foundItems,
     undiscCount = #blankItems,
-    undiscY = undiscY,
+    blankY = blankY,
     showUndisc = showUndisc,
     totalHeight = math.max(20, top + EDGE),
     done = done,

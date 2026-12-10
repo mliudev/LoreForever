@@ -1,0 +1,82 @@
+{
+ "key": "quest:7482",
+ "type": "quest",
+ "name": "Elven Legends",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7482
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Scholar Runethorn at Feathermoon is searching for Telmius Dreamseeker, an elven master who vanished years ago. Telmius fled the ruin of Quel'Thalas carrying ancient elven artifacts. The trail has led across the Burning Steppes and over the sea to Feralas. You are asked to search Dire Maul for him and bring back whatever you learn.",
+ "sections": [
+  {
+   "title": "The Lost Elven Master",
+   "body": "Years ago, Telmius Dreamseeker left the ruins of Quel'Thalas behind. The lone elven master carried ancient artifacts with him when he fled his ruined homeland. His trail winds through the Burning Steppes, across the open sea, and into Feralas. Scholar Runethorn now suspects that Telmius sought shelter within the halls of Eldre'Thalas, known today as Dire Maul. Whether the master still lives or has perished, Runethorn wants the knowledge he carried recovered.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Telmius Dreamseeker?",
+   "aliases": [
+    "who is telmius",
+    "telmius dreamseeker",
+    "elven master"
+   ],
+   "answer": "Telmius Dreamseeker is a lone elven master who fled the devastation of Quel'Thalas several years ago. He took several ancient elven artifacts with him when he left."
+  },
+  {
+   "q": "Where did Telmius Dreamseeker go?",
+   "aliases": [
+    "where is telmius",
+    "telmius trail",
+    "where to find dreamseeker"
+   ],
+   "answer": "The trail left by Telmius Dreamseeker leads from the ruins of Quel'Thalas through the Burning Steppes and across the sea to Feralas. Scholar Runethorn believes he sought refuge inside Dire Maul, once called Eldre'Thalas."
+  },
+  {
+   "q": "Who is asking for help with this?",
+   "aliases": [
+    "who gives this quest",
+    "scholar runethorn",
+    "where is runethorn"
+   ],
+   "answer": "Scholar Runethorn at Feathermoon is leading the search for Telmius Dreamseeker. You are to report back to Runethorn with whatever information you uncover in Dire Maul."
+  },
+  {
+   "q": "Why does Scholar Runethorn want to find Telmius?",
+   "aliases": [
+    "why find telmius",
+    "why artifacts matter",
+    "dreamseeker artifacts"
+   ],
+   "answer": "Telmius Dreamseeker carried ancient elven artifacts and knowledge when he fled Quel'Thalas. Runethorn wants that knowledge recovered, whether Telmius is found alive or dead."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "burning steppes",
+  "dire maul",
+  "eldre'thalas",
+  "elven artifacts",
+  "elven legends",
+  "feathermoon",
+  "feralas",
+  "quel'thalas",
+  "scholar runethorn",
+  "telmius dreamseeker"
+ ],
+ "related": [
+  "subzone:dire-maul",
+  "zone:feralas",
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Elven Legends"
+ ]
+}

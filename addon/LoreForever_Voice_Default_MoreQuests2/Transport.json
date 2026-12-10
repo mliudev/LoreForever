@@ -10221,9 +10221,9 @@
     "quest:5064": {
       "1": [
         {
-          "duration": 64.10448979591837,
-          "file": "Audio/Transport/full_quest_5064-9df3cb8ca94d0cd24af8/1-0000.mp3",
-          "sha256": "58d3ef366ebd67e06571b1141f1faa994882fbbe1f4875dd1701479b16d383d0",
+          "duration": 64.54857142857144,
+          "file": "Audio/Transport/full_quest_5064-271ff35dbb3f475cddde/1-0000.mp3",
+          "sha256": "0ceac15c7705222d14ad7646d8198b1ab079d98f14624d59f23f6afdf8ffbda7",
           "start": 0
         }
       ],
@@ -10235,12 +10235,12 @@
         ]
       },
       "fullHash": "e0cf13",
-      "generation": "a0863b987562f34cff2f",
+      "generation": "ea5a44078c5901b43142",
       "hash": "e0cf13",
       "source": {
-        "duration": 64.130612,
+        "duration": 64.522333,
         "file": null,
-        "sha256": "9df3cb8ca94d0cd24af89d43d1b69ec04474ba501660665a98ead27fcd8ed2ae"
+        "sha256": "271ff35dbb3f475cdddeb723009a5bd398f167b0cf284cb3a4891d558d48936b"
       },
       "text": "Grimtotem Spying. At Freewind Post, Cliffwatcher Longhorn sends you to learn what the Grimtotem are planning. Three unknown couriers visited Darkcloud Pinnacle, and guarded notes lie scattered through their village. Their words may threaten the tauren settlements of Thousand Needles. Freewind Post clings to high spires, where its defenders watch their hostile cousins. The Grimtotem have long resented the Horde and kept to strongholds atop Darkcloud Pinnacle. Then Cliffwatcher Longhorn noticed a change. Three unknown agents arrived over several weeks and met secretly with clan leaders. He suspects they brought orders or proposed alliances against Thunder Bluff's presence in the canyon. Darkcloud Pinnacle is a fortified village of sheer mesas joined by wooden rope bridges. Dense patrols of hostile Grimtotem warriors and shamans guard the way in. Longhorn's scouts found the agents' messages locked in separate chests among the central dwellings and outer bluffs. You cross the settlement to recover all three notes and take the clan's private words under its watchful eyes."
     },
@@ -16434,6 +16434,18 @@
       698,
       894
     ],
+    "0ceac15c7705222d14ad7646d8198b1ab079d98f14624d59f23f6afdf8ffbda7": [
+      213,
+      453,
+      611,
+      824,
+      1033,
+      1338,
+      1577,
+      1785,
+      1964,
+      2318
+    ],
     "0d10737f4815203ea4c486cac97d3d248e8ac179d30fe124ade6df20479fec86": [
       273,
       561,
@@ -18141,17 +18153,6 @@
       1061,
       1280,
       1434
-    ],
-    "58d3ef366ebd67e06571b1141f1faa994882fbbe1f4875dd1701479b16d383d0": [
-      219,
-      453,
-      616,
-      832,
-      1045,
-      1580,
-      1788,
-      1967,
-      2216
     ],
     "596c95175feb0b7b52d42e7e748fcbff34586c130087b7cbacafe131922ff42b": [
       292,
@@ -23063,10 +23064,6 @@
     "58bb7804a7549b5e3066fa1180fac5997a69a14e582187a744d92e0400be328a": {
       "603": 1
     },
-    "58d3ef366ebd67e06571b1141f1faa994882fbbe1f4875dd1701479b16d383d0": {
-      "1580": 2,
-      "616": 1
-    },
     "596c95175feb0b7b52d42e7e748fcbff34586c130087b7cbacafe131922ff42b": {
       "1577": 2,
       "690": 1
@@ -24616,6 +24613,10 @@
     {
       "file": "Audio/Transport/full_quest_1791-8d9db070d5944a6f8fb1/1-0000.mp3",
       "sha256": "d2021e30acd39db14110f8aad8639b86cf71ce76fa99cd345f596596d6882bce"
+    },
+    {
+      "file": "Audio/Transport/full_quest_5064-9df3cb8ca94d0cd24af8/1-0000.mp3",
+      "sha256": "58d3ef366ebd67e06571b1141f1faa994882fbbe1f4875dd1701479b16d383d0"
     }
   ],
   "version": 1

@@ -3279,9 +3279,9 @@
     "subzone:garrison-armory": {
       "1": [
         {
-          "duration": 63.373061224489796,
-          "file": "Audio/Transport/full_subzone_garrison-armory-9286d7daaf534d8757b1/1-0000.mp3",
-          "sha256": "cc9387463d800556d2d0a88ff53c19f9fa18bce8afcb7782d05e792c7e1c777c",
+          "duration": 57.70448979591837,
+          "file": "Audio/Transport/full_subzone_garrison-armory-2dad1aad314624c5e401/1-0000.mp3",
+          "sha256": "eaf842a46b924a983a99137cdfc7a962a2de393247f984daee8be313f91b3a7a",
           "start": 0
         }
       ],
@@ -3293,12 +3293,12 @@
         ]
       },
       "fullHash": "14c18a",
-      "generation": "46305de6e1b9b0c69042",
+      "generation": "4b438aa2e0d28fb48e11",
       "hash": "14c18a",
       "source": {
-        "duration": 63.399184,
+        "duration": 57.678333,
         "file": null,
-        "sha256": "9286d7daaf534d8757b176da33204a094d9f4df8bb13e543da157da717d7c03b"
+        "sha256": "2dad1aad314624c5e401d5143d1513d1643695e73de223ab8e7ab9d7e58cbec3"
       },
       "text": "Garrison Armory. Alliance miners work the Garrison Armory southwest of Nethergarde Keep. Their ore supplies the fortress and brings wealth to Stormwind. Nethergarde Keep must hold its watch over the Dark Portal, and long supply trains from Stormwind cannot meet every need. In the Garrison Armory’s underground mine shafts, miners work under foremen with engineers at their side. Ore mined there goes to Nethergarde’s smiths and fortifications, or travels to Stormwind in trade for food, tools, and other provisions the keep needs. The Garrison Armory lies beyond Nethergarde Keep’s main walls, exposed to the red desert’s dangers. Dreadmaul ogres and wild beasts prowl the surrounding crags. Armed guards protect the workers in the tunnels, for any disruption to the mine threatens the keep’s watch over the blasted frontier."
     },
@@ -4995,9 +4995,9 @@
     "subzone:mardenholde-keep": {
       "1": [
         {
-          "duration": 52.715102040816326,
-          "file": "Audio/Transport/full_subzone_mardenholde-keep-af54c9ee4c6678ddd4ba/1-0000.mp3",
-          "sha256": "53f34eca0839d28b9fad9bc6e34288001a94b409c554162e354dbde2fdf3be37",
+          "duration": 51.905306122448984,
+          "file": "Audio/Transport/full_subzone_mardenholde-keep-ad15763b255cafe29c25/1-0000.mp3",
+          "sha256": "14073b31a359b266cfc4aff81567300068f57d3572160a097e30cb59144a50f9",
           "start": 0
         }
       ],
@@ -5009,12 +5009,12 @@
         ]
       },
       "fullHash": "64b6e2",
-      "generation": "673d135e0082ebe331ad",
+      "generation": "4af6456661c88aa3274f",
       "hash": "64b6e2",
       "source": {
-        "duration": 52.741224,
+        "duration": 51.879167,
         "file": null,
-        "sha256": "af54c9ee4c6678ddd4ba7a7d939e725d867763118bd4c9313d49eb49e1903ffd"
+        "sha256": "ad15763b255cafe29c2553f42e7798391ebd172c69d53bb9c4e86a61a266fc2f"
       },
       "text": "Mardenholde Keep. In western Lordaeron, the Scarlet Crusade holds Hearthglen from Mardenholde Keep. Highlord Taelan Fordring rules from the fortress once held by his father, Tirion. Mardenholde Keep once governed the principality of Hearthglen and the vales around it. Lord Tirion Fordring ruled from its council chambers with trusted advisors, keeping peace across the region. For generations, Lordaeron's people praised the fortress because it never fell during the Second War.\n\nThen Tirion defended the orc Eitrigg and was exiled. Governance passed to his ambitious apprentice, Barthilas, and later to Tirion's son, Taelan. Taelan inherited his father's domain on the eve of Lordaeron's destruction."
     },
@@ -10965,6 +10965,16 @@
       2466,
       2638
     ],
+    "14073b31a359b266cfc4aff81567300068f57d3572160a097e30cb59144a50f9": [
+      248,
+      443,
+      743,
+      949,
+      1306,
+      1493,
+      1660,
+      1797
+    ],
     "1434da511d419d640bba43696ebfb2b56484c37f1b40c325ebd53fe54b87ac6d": [
       415
     ],
@@ -12098,14 +12108,6 @@
       1570,
       1893,
       2055
-    ],
-    "53f34eca0839d28b9fad9bc6e34288001a94b409c554162e354dbde2fdf3be37": [
-      257,
-      509,
-      681,
-      1328,
-      1493,
-      1680
     ],
     "54717317e312a931b8c9962fac06d8921f73ed4c58a4fd4499fcc68c48e83f01": [
       318,
@@ -14146,18 +14148,6 @@
       925,
       1076
     ],
-    "cc9387463d800556d2d0a88ff53c19f9fa18bce8afcb7782d05e792c7e1c777c": [
-      317,
-      512,
-      684,
-      872,
-      1007,
-      1163,
-      1341,
-      1595,
-      1779,
-      2080
-    ],
     "cce90435b12cff6ec930923510947235d2fe63143aea1aafebbaf51ecfea9d9c": [
       241,
       493,
@@ -14707,6 +14697,17 @@
     ],
     "ea9976a824de01428040f86792a351f40081b0d8413454820c09098fa4e7e558": [
       375
+    ],
+    "eaf842a46b924a983a99137cdfc7a962a2de393247f984daee8be313f91b3a7a": [
+      208,
+      400,
+      540,
+      708,
+      988,
+      1149,
+      1389,
+      1561,
+      1864
     ],
     "eb431f518b6cbbd89c8efc7d31b714e430a75a8c1b85c1d76d6376563ca2d31f": [
       308,
@@ -15476,9 +15477,6 @@
       "1426": 2,
       "608": 1
     },
-    "53f34eca0839d28b9fad9bc6e34288001a94b409c554162e354dbde2fdf3be37": {
-      "509": 1
-    },
     "54717317e312a931b8c9962fac06d8921f73ed4c58a4fd4499fcc68c48e83f01": {
       "459": 1
     },
@@ -16137,10 +16135,6 @@
     "cc9123db152c6859dd4825642333610cae7d16e40014ca22cd785a748d46269c": {
       "537": 1
     },
-    "cc9387463d800556d2d0a88ff53c19f9fa18bce8afcb7782d05e792c7e1c777c": {
-      "1595": 2,
-      "512": 1
-    },
     "cce90435b12cff6ec930923510947235d2fe63143aea1aafebbaf51ecfea9d9c": {
       "2036": 2,
       "686": 1
@@ -16600,6 +16594,14 @@
     {
       "file": "Audio/Transport/full_subzone_zul-mashar-d335b1c7c6b9a09aa471/1-0000.mp3",
       "sha256": "ffaaed7f8eaa92bd12d96313d8f727cc85d9d93264ae9c8d0cde4d4ea2943861"
+    },
+    {
+      "file": "Audio/Transport/full_subzone_garrison-armory-9286d7daaf534d8757b1/1-0000.mp3",
+      "sha256": "cc9387463d800556d2d0a88ff53c19f9fa18bce8afcb7782d05e792c7e1c777c"
+    },
+    {
+      "file": "Audio/Transport/full_subzone_mardenholde-keep-af54c9ee4c6678ddd4ba/1-0000.mp3",
+      "sha256": "53f34eca0839d28b9fad9bc6e34288001a94b409c554162e354dbde2fdf3be37"
     }
   ],
   "version": 1

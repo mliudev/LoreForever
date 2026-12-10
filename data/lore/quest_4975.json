@@ -1,0 +1,66 @@
+{
+ "key": "quest:4975",
+ "type": "quest",
+ "name": "The Completed Orb of Noh'Orahil",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4975
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Menara Voidrender is finishing her work on the Orb of Noh'Orahil. You are waiting for her to complete the orb so you can speak with her again.",
+ "sections": [
+  {
+   "title": "Completing the Orb",
+   "body": "The Orb of Noh'Orahil is nearly ready. Menara Voidrender is working to finish it, and she asks you to wait until her work is done. Once the orb is complete, you are to speak with her again.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is working on the orb?",
+   "aliases": [
+    "who makes the orb",
+    "who is menara voidrender",
+    "menara voidrender orb"
+   ],
+   "answer": "Menara Voidrender is the one completing the Orb of Noh'Orahil."
+  },
+  {
+   "q": "what do I need to do now?",
+   "aliases": [
+    "what is the objective",
+    "what do I do for this quest",
+    "how to finish this"
+   ],
+   "answer": "You need to wait for Menara Voidrender to finish the Orb of Noh'Orahil, then speak with her again."
+  },
+  {
+   "q": "what is Menara Voidrender finishing?",
+   "aliases": [
+    "what orb",
+    "orb of noh'orahil",
+    "what is she making"
+   ],
+   "answer": "Menara Voidrender is completing the Orb of Noh'Orahil."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "completed orb of noh'orahil",
+  "menara voidrender",
+  "noh'orahil",
+  "orb",
+  "orb of noh'orahil"
+ ],
+ "related": [
+  "npc:menara-voidrender"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Completed Orb of Noh'Orahil"
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "key": "quest:7602",
+ "type": "quest",
+ "name": "Flawless Fel Essence",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7602
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Impsy in Felwood asks you to bring him three Flawless Fel Essences from three different regions. Each essence is held by foes far apart, from Azshara to Jaedenar and the Blasted Lands. You are asked to recover all three essences and return them to Impsy.",
+ "sections": [
+  {
+   "title": "Three Distant Essences",
+   "body": "In Felwood, Impsy seeks three Flawless Fel Essences gathered from separate corners of the world. The Legashi Satyrs of Azshara hold the essence of their region. In Jaedenar, the Jaedenar Legionnaires guard another. Far away in the Blasted Lands, the Felguard Sentries hold the third. Once you have recovered all three, you return to Impsy in Felwood.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for the Flawless Fel Essences?",
+   "aliases": [
+    "who is impsy",
+    "who gives this quest",
+    "impsy felwood"
+   ],
+   "answer": "Impsy in Felwood asks you to bring him three Flawless Fel Essences."
+  },
+  {
+   "q": "Where do you find the Flawless Fel Essences?",
+   "aliases": [
+    "essence locations",
+    "where to get essences",
+    "flawless fel essence"
+   ],
+   "answer": "They come from three separate regions: Azshara, Jaedenar, and the Blasted Lands."
+  },
+  {
+   "q": "Who holds the essences in each region?",
+   "aliases": [
+    "which enemies hold essences",
+    "legashi satyrs",
+    "felguard sentries"
+   ],
+   "answer": "The Legashi Satyrs hold the essence in Azshara, the Jaedenar Legionnaires hold the one in Jaedenar, and the Felguard Sentries hold the essence in the Blasted Lands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "blasted lands",
+  "felguard sentries",
+  "felwood",
+  "flawless fel essence",
+  "impsy",
+  "jaedenar",
+  "jaedenar legionnaires",
+  "legashi satyrs"
+ ],
+ "related": [
+  "zone:felwood",
+  "zone:azshara",
+  "subzone:jaedenar",
+  "zone:blastedlands",
+  "topic:satyr"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Flawless Fel Essence"
+ ]
+}

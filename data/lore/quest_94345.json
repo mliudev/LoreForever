@@ -1,0 +1,65 @@
+{
+ "key": "quest:94345",
+ "type": "quest",
+ "name": "Craftsman's Writ: Volcanic Breastplate",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94345
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Volcanic Breastplate to be delivered for payment. The customer has marked the drop-off point on your map, and the note itself can be passed to another bearer. You will need both the armor and the writ in hand to settle the deal.",
+ "sections": [
+  {
+   "title": "A Transferable Work Order",
+   "body": "Someone has penned an order for a single Volcanic Breastplate in faded ink. The note sets out where to bring the piece and what the buyer will pay. Because the writ is transferable, anyone who holds it may step in to fill the order. You must carry the writ with you when you deliver the breastplate to complete the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is needed",
+    "volcanic breastplate writ",
+    "what to deliver"
+   ],
+   "answer": "The writ asks for one Volcanic Breastplate. You must bring both the armor and the writ to the marked delivery point."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ",
+    "pass writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Anyone holding it can deliver the breastplate and claim the payment."
+  },
+  {
+   "q": "Where do I deliver the Volcanic Breastplate?",
+   "aliases": [
+    "delivery location",
+    "where to go",
+    "where is the customer"
+   ],
+   "answer": "The customer's delivery location is marked on your map. Bring the writ along when you go, as you need it to finish the exchange."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "payment",
+  "transferable",
+  "volcanic breastplate",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Volcanic Breastplate"
+ ]
+}

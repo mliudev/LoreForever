@@ -185,9 +185,9 @@
     "quest:1014": {
       "1": [
         {
-          "duration": 68.38857142857142,
-          "file": "Audio/Transport/full_quest_1014-2ebd4f19e521263a8701/1-0000.mp3",
-          "sha256": "f861d97680aa69887e4dc58f0251b16290b87edd9b731baf79106a0004523034",
+          "duration": 66.69061224489796,
+          "file": "Audio/Transport/full_quest_1014-7b4ccc25a51bf820936e/1-0000.mp3",
+          "sha256": "fb5edfad6e632c5aa1f9121a483c1280f5a7fa40ca16e7338d7a70e0f1d5ae0e",
           "start": 0
         }
       ],
@@ -199,12 +199,12 @@
         ]
       },
       "fullHash": "ce6776",
-      "generation": "81c46a169d7017f213aa",
+      "generation": "fc222068f5b4899430d9",
       "hash": "ce6776",
       "source": {
-        "duration": 68.414694,
+        "duration": 66.6645,
         "file": null,
-        "sha256": "2ebd4f19e521263a8701fa3e6a38010fbf0a131ba4ba5cf460d2863927fc0361"
+        "sha256": "7b4ccc25a51bf820936efd52a99afe37587734ce31cb55a6cad8e346e7fea30c"
       },
       "text": "Arugal Must Die. At the Sepulcher, Dalar Dawnweaver calls champions to face Arugal. The rogue archmage rules Shadowfang Keep, and his worgen threaten the Forsaken’s hold on Silverpine Forest. Shadowfang Keep rises above the woods, and Archmage Arugal commands the worgen within. The Forsaken have made the Sepulcher their base, yet Silverpine Forest remains dangerous and fiercely contested. Guilt and dark sorcery drove Arugal mad. He unleashed the feral worgen upon Lordaeron, and now his ravenous beasts roam the forest paths, hindering Lady Sylvanas Windrunner’s effort to secure the region. Dalar Dawnweaver knows that hunting worgen across the forest will not end the danger. Their source lies within Shadowfang Keep. You must breach the old stronghold, fight through Arugal’s worgen brood, and confront the mad wizard in his aerie. His severed head proves his death, and his defeat can break his hold over the region."
     },
@@ -10221,9 +10221,9 @@
     "quest:5064": {
       "1": [
         {
-          "duration": 69.90367346938775,
-          "file": "Audio/Transport/full_quest_5064-2994850e2bfb82e7e459/1-0000.mp3",
-          "sha256": "01d909d2e10d76b6c34760235c896ab6ac927ab53f809ce92c2f517f5822a367",
+          "duration": 68.83265306122449,
+          "file": "Audio/Transport/full_quest_5064-caaa5dffb9f422216057/1-0000.mp3",
+          "sha256": "75c8f322729ba43507fbb3dc19feb33160b7fa041c2ebe36a0fb6bdf16cfcb71",
           "start": 0
         }
       ],
@@ -10235,12 +10235,12 @@
         ]
       },
       "fullHash": "e0cf13",
-      "generation": "46bd223eb3156ed98024",
+      "generation": "2bba003302cef7741bcc",
       "hash": "e0cf13",
       "source": {
-        "duration": 69.929796,
+        "duration": 68.8065,
         "file": null,
-        "sha256": "2994850e2bfb82e7e459af5eabbc414fa69e9703b519a6b137880a45c8c7e963"
+        "sha256": "caaa5dffb9f4222160579faf3b9973e95bb0302fbd6a47ef10fe33843a8a5e5c"
       },
       "text": "Grimtotem Spying. At Freewind Post, Cliffwatcher Longhorn sends you to learn what the Grimtotem are planning. Three unknown couriers visited Darkcloud Pinnacle, and guarded notes lie scattered through their village. Their words may threaten the tauren settlements of Thousand Needles. Freewind Post clings to high spires, where its defenders watch their hostile cousins. The Grimtotem have long resented the Horde and kept to strongholds atop Darkcloud Pinnacle. Then Cliffwatcher Longhorn noticed a change. Three unknown agents arrived over several weeks and met secretly with clan leaders. He suspects they brought orders or proposed alliances against Thunder Bluff's presence in the canyon. Darkcloud Pinnacle is a fortified village of sheer mesas joined by wooden rope bridges. Dense patrols of hostile Grimtotem warriors and shamans guard the way in. Longhorn's scouts found the agents' messages locked in separate chests among the central dwellings and outer bluffs. You cross the settlement to recover all three notes and take the clan's private words under its watchful eyes."
     },
@@ -16152,18 +16152,6 @@
     "01b714bce4dee05b1d37d0cbff95d410dbfd679171834f2fcf03125d7ad3f13c": [
       471
     ],
-    "01d909d2e10d76b6c34760235c896ab6ac927ab53f809ce92c2f517f5822a367": [
-      234,
-      371,
-      652,
-      878,
-      1106,
-      1428,
-      1672,
-      1918,
-      2123,
-      2394
-    ],
     "01f24eb3530216ce9da87349b4fd259941698a34e73ada7b887442db6dd5d945": [
       197,
       435,
@@ -19001,6 +18989,18 @@
       2081,
       2327,
       2622
+    ],
+    "75c8f322729ba43507fbb3dc19feb33160b7fa041c2ebe36a0fb6bdf16cfcb71": [
+      235,
+      486,
+      644,
+      869,
+      1096,
+      1427,
+      1660,
+      1901,
+      2098,
+      2368
     ],
     "763ed93ac759005d8227b78bbd5b6bfcedd984a2d71520b7216379577a109185": [
       283,
@@ -22229,15 +22229,6 @@
       1191,
       1397
     ],
-    "f861d97680aa69887e4dc58f0251b16290b87edd9b731baf79106a0004523034": [
-      225,
-      553,
-      831,
-      1142,
-      1703,
-      1947,
-      2267
-    ],
     "f91cacb5a34eb38ec63bd54ce3e17f7f1ea3c7155e6a0c12afaf425f94a42afa": [
       270,
       498,
@@ -22302,6 +22293,17 @@
     ],
     "fb27a80549bf6516c188aeaa0192d408ad288c2c27d5aea80ffb9c2026afb67b": [
       440
+    ],
+    "fb5edfad6e632c5aa1f9121a483c1280f5a7fa40ca16e7338d7a70e0f1d5ae0e": [
+      217,
+      525,
+      786,
+      1084,
+      1476,
+      1654,
+      1896,
+      2115,
+      2325
     ],
     "fb634cc4a527ab15bdc9f679983d6babcc5d9ea6fba97c5dfbfe5e9824e44be0": [
       274,
@@ -22502,10 +22504,6 @@
     },
     "019b45eb02daec50b33f893461c130097dac1782c0a116b35e018fa2dbf92777": {
       "727": 1
-    },
-    "01d909d2e10d76b6c34760235c896ab6ac927ab53f809ce92c2f517f5822a367": {
-      "1672": 2,
-      "652": 1
     },
     "01f24eb3530216ce9da87349b4fd259941698a34e73ada7b887442db6dd5d945": {
       "1235": 2,
@@ -24717,10 +24715,6 @@
     "f842e329f984f5a8fa3ab2a56ff8202e4c9aa3438ade3b0a2584fce58d74a584": {
       "649": 1
     },
-    "f861d97680aa69887e4dc58f0251b16290b87edd9b731baf79106a0004523034": {
-      "1703": 2,
-      "553": 1
-    },
     "f91cacb5a34eb38ec63bd54ce3e17f7f1ea3c7155e6a0c12afaf425f94a42afa": {
       "1400": 2,
       "498": 1
@@ -24814,6 +24808,14 @@
     {
       "file": "Audio/Transport/full_quest_1791-843de84ba76d9f5f0b54/1-0000.mp3",
       "sha256": "2ca5d9429c4b7fdabe8f9797e364f7ca7b858db7824c6f3aa918bb5de91b6a10"
+    },
+    {
+      "file": "Audio/Transport/full_quest_1014-2ebd4f19e521263a8701/1-0000.mp3",
+      "sha256": "f861d97680aa69887e4dc58f0251b16290b87edd9b731baf79106a0004523034"
+    },
+    {
+      "file": "Audio/Transport/full_quest_5064-2994850e2bfb82e7e459/1-0000.mp3",
+      "sha256": "01d909d2e10d76b6c34760235c896ab6ac927ab53f809ce92c2f517f5822a367"
     }
   ],
   "version": 1

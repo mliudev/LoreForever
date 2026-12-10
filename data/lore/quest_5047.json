@@ -1,0 +1,68 @@
+{
+ "key": "quest:5047",
+ "type": "quest",
+ "name": "Pip Quickwit, At Your Service!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5047
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pip Quickwit wants you to carry word and a strange trophy to Everlook in Winterspring. He has just come back from an ordeal inside a beast, and his suit held up. You are to tell Malyfous Darkhammer that Pip is well and let him examine the glowing flesh Pip brought back.",
+ "sections": [
+  {
+   "title": "Word for Everlook",
+   "body": "Pip Quickwit has a message for Malyfous Darkhammer, who waits in the town of Everlook. Pip's suit worked as hoped, and he wants Malyfous to know he is safe. He also hands you a glowing piece of flesh taken from a beast's innards. Malyfous may be able to judge what can be made from such a monster's parts, so your road leads to Winterspring.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Malyfous Darkhammer?",
+   "aliases": [
+    "where is malyfous",
+    "malyfous darkhammer",
+    "who am i talking to"
+   ],
+   "answer": "Malyfous Darkhammer is in Everlook, a town in Winterspring. Pip Quickwit sends you to him with a message and a glowing piece of flesh."
+  },
+  {
+   "q": "Where does Pip Quickwit send me?",
+   "aliases": [
+    "where is everlook",
+    "where to go",
+    "winterspring"
+   ],
+   "answer": "Pip Quickwit sends you to Everlook in Winterspring. That is where you will find Malyfous Darkhammer."
+  },
+  {
+   "q": "What is the glowing piece of flesh?",
+   "aliases": [
+    "glowing flesh",
+    "what did pip give me",
+    "beast innards"
+   ],
+   "answer": "Pip Quickwit snatched the glowing flesh from a beast's innards. He thinks Malyfous Darkhammer can judge what to make from parts of such a monster."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "everlook",
+  "glowing flesh",
+  "malyfous darkhammer",
+  "pip quickwit",
+  "suit",
+  "winterspring"
+ ],
+ "related": [
+  "subzone:everlook",
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Pip Quickwit, At Your Service!"
+ ]
+}

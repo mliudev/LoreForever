@@ -21,8 +21,6 @@ import zipfile
 from concurrent.futures import ThreadPoolExecutor, as_completed
 from pathlib import Path
 
-from installer_inputs import CONTROLS, SELECTIONS, selected_archives
-
 STAGE_WORKERS = 5      # side-by-side uploads to the draft release (stage --workers)
 ARTIFACT_WORKERS = 6   # artifact entries fetched side by side, each straight from storage (receive)
 
@@ -217,18 +215,25 @@ def check_archive_not_held(zip_path, held):
             raise Failure(f'Archive {zip_path.name} contains held pack(s) ({", ".join(blocked)}) barred by release/pack-holds.json')
 
 
+def _installer_inputs():
+    """Lazy import so Willo commands don't pull in add-on installer_inputs."""
+    import installer_inputs
+    return installer_inputs
+
+
 def installer_inputs(args, candidate):
     """The Windows job's inputs: the QA-tested zip, the download controls and every archive the three install checks
     fetch, each matching the frozen download contract, which must be this tag's, source's and zip's."""
+    ii = _installer_inputs()
     held = load_holds(getattr(args, 'holds', None))
-    downloads = read(args.extras / CONTROLS[0])
+    downloads = read(args.extras / ii.CONTROLS[0])
     if (downloads.get('releaseVersion'), downloads.get('sourceCommit'), downloads.get('candidateZipSha256')) != (
             args.tag.removeprefix('v'), args.commit, candidate['sha256']):
         raise Failure('Installer downloads differ from this tag/source/QA ZIP')
-    selected = selected_archives(downloads)
+    selected = ii.selected_archives(downloads)
     check_downloads_not_held(downloads, held)
     inputs = [candidate | {'name': 'LoreForever.zip'}]
-    for n in sorted(set(CONTROLS) | selected.keys()):
+    for n in sorted(set(ii.CONTROLS) | selected.keys()):
         info = row(args.extras / n)
         if n in selected:
             if info['sha256'] != selected[n]:
@@ -239,9 +244,7 @@ def installer_inputs(args, candidate):
 
 
 def handover(args):
-    """The Windows job's inputs as soon as they're built, before the other narration packs (0.18.0's installer waited
-    4 minutes for those): the same files and contract bundle() makes from the full proof. linux-manifest --handover
-    then checks that the full build came to the same inputs."""
+    """The Windows job's inputs right after core build; core-manifest --handover verifies parity."""
     bound = binding(args)
     candidate = row(args.core, 'LoreForever.zip')
     _, inputs = installer_inputs(args, candidate)
@@ -259,6 +262,7 @@ def _check_candidate_sha(candidate, expected_sha):
 
 def core_manifest(args):
     """Freeze source-bound core ZIP (+ decoupled transport contract when provided) without building optional packs."""
+    ii = _installer_inputs()
     bound = binding(args)
     version = args.tag.removeprefix('v')
     candidate = row(args.core, 'LoreForever.zip')
@@ -278,13 +282,13 @@ def core_manifest(args):
             if (early.get('version'), early.get('binding'), early.get('files'), early.get('candidateZipSha256')) != (
                     1, bound, inputs, candidate['sha256']):
                 raise Failure('The installer inputs handed to Windows differ from the full build')
-        transport_row = row(args.extras / CONTROLS[0], 'transport-downloads.json')
+        transport_row = row(args.extras / ii.CONTROLS[0], 'transport-downloads.json')
         if not 0 < transport_row['bytes'] < GITHUB_ASSET_LIMIT:
             raise Failure('transport-downloads.json is over GitHub\'s release asset limit')
         proof_assets = sorted([candidate, transport_row], key=lambda r: r['name'])
         extra_fields = {
             'installerInputs': inputs,
-            'smokeSelections': {s: s == 'base' or bool(downloads['selections'].get(s)) for s in SELECTIONS},
+            'smokeSelections': {s: s == 'base' or bool(downloads['selections'].get(s)) for s in ii.SELECTIONS},
         }
         report = {
             'releaseFiles': len(proof_assets),
@@ -296,74 +300,6 @@ def core_manifest(args):
              'candidateZipSha256': candidate['sha256'], 'curseforge': fingerprints, **extra_fields}
     write(args.output, proof)
     print(json.dumps(report))
-
-
-def _validate_extras(args):
-    bound = binding(args)
-    version = args.tag.removeprefix('v')
-    candidate = row(args.core, 'LoreForever.zip')
-    _check_candidate_sha(candidate, getattr(args, 'zip_sha256', None))
-    downloads, inputs = installer_inputs(args, candidate)
-    # The installer's downloads are frozen once its own packs are built: a pack it calls unavailable that the
-    # release has after all was built after that, and the installer would leave it out.
-    for item in downloads.get('unavailable', []):
-        if 'archive' in item and (args.extras / name(item['archive'])).exists():
-            raise Failure('Installer downloads were frozen before ' + item['archive'] + ' was built')
-    if getattr(args, 'handover', None):
-        early = read(args.handover)
-        if (early.get('version'), early.get('binding'), early.get('files'), early.get('candidateZipSha256')) != (
-                1, bound, inputs, candidate['sha256']):
-            raise Failure('The installer inputs handed to Windows differ from the full build')
-    archives = []
-    for line in (args.extras / 'manifest.tsv').read_text().splitlines():
-        fields = line.split('\t')
-        if len(fields) != 3 or fields[2] != version or not name(fields[0]).endswith('.zip'):
-            raise Failure('Invalid release extras inventory')
-        archives.append(fields[0])
-    if 'LoreForever.zip' in archives or len(set(archives)) != len(archives):
-        raise Failure('Duplicate release archive')
-    if set(archives) != {p.name for p in args.extras.glob('*.zip')}:
-        raise Failure('Release extras inventory differs from the built archives')
-    held = load_holds(getattr(args, 'holds', None))
-    for n in archives:
-        check_archive_not_held(args.extras / n, held)
-    return bound, version, candidate, downloads, inputs, archives
-
-
-def linux_manifest(args):
-    if getattr(args, 'core_only', False):
-        return core_manifest(args)
-    bound, version, candidate, downloads, inputs, archives = _validate_extras(args)
-    files = {'LoreForever.zip': args.core, **{n: args.extras / n for n in archives},
-             'transport-downloads.json': args.extras / CONTROLS[0]}
-    import curseforge_voices as cv
-    projects = [p for p in cv.load_config() if p.get('id') and not cv.language_project(p)]
-    fingerprints = cv.source_fingerprints(projects, files, version)
-    proof = {'version': 1, 'producer': 'linux', 'binding': bound, 'assets': [row(p, n) for n, p in sorted(files.items())],
-             'installerInputs': inputs, 'candidateZipSha256': candidate['sha256'], 'curseforge': fingerprints,
-             'smokeSelections': {s: s == 'base' or bool(downloads['selections'].get(s)) for s in SELECTIONS}}
-    write(args.output, proof)
-    print(json.dumps({'releaseFiles': len(files), 'releaseBytes': sum(p.stat().st_size for p in files.values()),
-                      'windowsFiles': len(inputs), 'windowsBytes': sum(r['bytes'] for r in inputs)}))
-
-
-def packs_manifest(args):
-    """Freeze source-bound optional narration packs and transport contract bound to source_commit and candidateZipSha256."""
-    bound, version, candidate, downloads, inputs, archives = _validate_extras(args)
-    pack_files = {**{n: args.extras / n for n in archives}, 'transport-downloads.json': args.extras / CONTROLS[0]}
-    rows = check_rows([row(p, n) for n, p in sorted(pack_files.items())])
-    for r in rows:
-        if r['bytes'] >= GITHUB_ASSET_LIMIT:
-            raise Failure(r['name'] + ' is over GitHub\'s release asset limit')
-    import curseforge_voices as cv
-    projects = [p for p in cv.load_config() if p.get('id') and not cv.language_project(p)]
-    fingerprints = cv.source_fingerprints(projects, {'LoreForever.zip': args.core, **pack_files}, version)
-    proof = {'version': 1, 'producer': 'packs', 'binding': bound, 'assets': rows,
-             'installerInputs': inputs, 'candidateZipSha256': candidate['sha256'], 'curseforge': fingerprints,
-             'smokeSelections': {s: s == 'base' or bool(downloads['selections'].get(s)) for s in SELECTIONS}}
-    write(args.output, proof)
-    print(json.dumps({'packFiles': len(pack_files), 'packBytes': sum(p.stat().st_size for p in pack_files.values()),
-                      'windowsFiles': len(inputs), 'windowsBytes': sum(r['bytes'] for r in inputs)}))
 
 
 def check_row(actual, expected):
@@ -495,13 +431,6 @@ def write_inputs(rows, roots, output, bound, candidate_sha):
         except OSError:
             shutil.copyfile(source, target)
     write(output / 'inputs.json', {'version': 1, 'binding': bound, 'files': rows, 'candidateZipSha256': candidate_sha})
-
-
-def bundle(args):
-    proof = read(args.manifest)
-    if proof['binding'] != binding(args):
-        raise Failure('Bundle binding differs or destination already exists')
-    write_inputs(proof['installerInputs'], args.root, args.output, proof['binding'], proof['candidateZipSha256'])
 
 
 def verify_inputs(folder, bound):
@@ -695,8 +624,8 @@ def legacy_receive(args):
     bound = binding(args)
     artifacts = api(args.repo, f'actions/runs/{args.run}/artifacts?per_page=100')['artifacts']
     # The installer's payload goes to attach() (attach-installer), not here: the zip side publishes without it.
-    base = ('core',) if getattr(args, 'core_only', False) else ('linux',)
-    for producer in base + (('willo',) if args.willo else ()) + (('mac',) if args.mac else ()):
+    producers = ('core',) + (('willo',) if args.willo else ()) + (('mac',) if args.mac else ())
+    for producer in producers:
         proof = read(latest_proof(args.proofs, producer, bound))
         artifact_name = producer + '-payload-' + proof['binding']['runAttempt']
         choices = [a for a in artifacts if a['name'] == artifact_name and not a['expired']]
@@ -820,56 +749,37 @@ def check_rows(rows):
     return rows
 
 
-def check_installer(linux, installer, bound, signed, packs=None, holds_path=None):
+def check_installer(core_proof, installer, bound, signed, holds_path=None):
     """The signed Setup.exe joins the release only built from the exact zip and inputs the release published, signed when
     signing is set up, and with every first-install check passed: the checks the release made before it waited on it."""
     if installer.get('version') != 1 or installer.get('producer') != 'installer' or not same_binding(installer['binding'], bound):
         raise Failure('Invalid installer proof')
-    if linux['candidateZipSha256'] != installer['candidateZipSha256']:
+    if core_proof.get('producer') != 'core':
+        raise Failure('Invalid producer proof')
+    if core_proof['candidateZipSha256'] != installer['candidateZipSha256']:
         raise Failure('Installer did not use the exact Linux inputs')
     check_signature(installer['signature'], signed, 'installer')
-    if linux.get('producer') == 'linux':
-        if linux['installerInputs'] != installer['installerInputs']:
+    inputs = installer.get('installerInputs') or []
+    held = load_holds(holds_path)
+    for item in inputs:
+        if matches_held(item.get('name', '').split('/')[-1], held):
+            raise Failure('Held pack in installer inputs: ' + item.get('name', ''))
+    if 'installerInputs' in core_proof and 'smokeSelections' in core_proof:
+        if core_proof['installerInputs'] != inputs:
             raise Failure('Installer did not use the exact Linux inputs')
-        expected = {s: 'passed' if available else 'unavailable' for s, available in linux['smokeSelections'].items()}
+        expected = {s: 'passed' if available else 'unavailable' for s, available in core_proof['smokeSelections'].items()}
         if installer['smoke'] != expected or expected.get('base') != 'passed':
             raise Failure('Installer smoke evidence is incomplete')
-    elif linux.get('producer') == 'core':
-        ref = None
-        if packs is not None:
-            if packs.get('version') != 1 or packs.get('producer') != 'packs' or not same_binding(packs['binding'], bound):
-                raise Failure('Invalid packs proof')
-            if packs['candidateZipSha256'] != linux['candidateZipSha256']:
-                raise Failure('Installer did not use the exact Linux inputs')
-            ref = packs
-        elif 'installerInputs' in linux and 'smokeSelections' in linux:
-            held = load_holds(holds_path)
-            for item in installer['installerInputs']:
-                if matches_held(item.get('name', '').split('/')[-1], held):
-                    raise Failure('Held pack in installer inputs: ' + item.get('name', ''))
-            ref = linux
-        if ref is not None:
-            if ref['installerInputs'] != installer['installerInputs']:
-                raise Failure('Installer did not use the exact Linux inputs')
-            expected = {s: 'passed' if available else 'unavailable' for s, available in ref['smokeSelections'].items()}
-            if installer['smoke'] != expected or expected.get('base') != 'passed':
-                raise Failure('Installer smoke evidence is incomplete')
-        else:
-            inputs = installer.get('installerInputs') or []
-            core_row = next((r for r in linux['assets'] if r['name'] == 'LoreForever.zip'), None)
-            if core_row not in inputs or not any(r.get('name') == 'extra/transport-downloads.json' for r in inputs):
-                raise Failure('Installer did not use the exact Linux inputs')
-            held = load_holds(holds_path)
-            for item in inputs:
-                if matches_held(item.get('name', '').split('/')[-1], held):
-                    raise Failure('Held pack in installer inputs: ' + item.get('name', ''))
-            smoke = installer.get('smoke')
-            if (not isinstance(smoke, dict) or set(smoke) != set(SELECTIONS)
-                    or smoke.get('base') != 'passed'
-                    or any(v not in ('passed', 'unavailable') for v in smoke.values())):
-                raise Failure('Installer smoke evidence is incomplete')
     else:
-        raise Failure('Invalid producer proof')
+        ii = _installer_inputs()
+        core_row = next((r for r in core_proof['assets'] if r['name'] == 'LoreForever.zip'), None)
+        if core_row not in inputs or not any(r.get('name') == 'extra/transport-downloads.json' for r in inputs):
+            raise Failure('Installer did not use the exact Linux inputs')
+        smoke = installer.get('smoke')
+        if (not isinstance(smoke, dict) or set(smoke) != set(ii.SELECTIONS)
+                or smoke.get('base') != 'passed'
+                or any(v not in ('passed', 'unavailable') for v in smoke.values())):
+            raise Failure('Installer smoke evidence is incomplete')
     if [r['name'] for r in installer['assets']] != [INSTALLER]:
         raise Failure('Installer producer asset set differs')
     if not 0 < installer['assets'][0]['bytes'] < GITHUB_ASSET_LIMIT:
@@ -877,34 +787,24 @@ def check_installer(linux, installer, bound, signed, packs=None, holds_path=None
     return check_rows(installer['assets'])
 
 
-def _combined_base(producer_proof, expected_producer, required_names, bound, signed, willo=None, mac=None):
-    if producer_proof.get('version') != 1 or producer_proof.get('producer') != expected_producer or not same_binding(producer_proof['binding'], bound):
+def combined_core(core, bound, signed, willo=None, mac=None):
+    """What the release publishes as soon as the core zip is built, before installer attach."""
+    if core.get('version') != 1 or core.get('producer') != 'core' or not same_binding(core['binding'], bound):
         raise Failure('Invalid producer proof')
-    rows = (producer_proof['assets'] + (check_willo(willo, bound, signed) if willo else [])
+    rows = (core['assets'] + (check_willo(willo, bound, signed) if willo else [])
             + (check_mac(mac, bound) if mac else []))
     names = [name(r['name']) for r in rows]
-    if len(set(names)) != len(names) or not required_names <= set(names) or INSTALLER in names:
+    if len(set(names)) != len(names) or 'LoreForever.zip' not in names or INSTALLER in names:
         raise Failure('Required assets are missing or duplicated')
-    if next(r['sha256'] for r in rows if r['name'] == 'LoreForever.zip') != producer_proof['candidateZipSha256']:
+    if next(r['sha256'] for r in rows if r['name'] == 'LoreForever.zip') != core['candidateZipSha256']:
         raise Failure('Candidate ZIP binding differs')
     result = {'version': 1, 'binding': bound, 'assets': check_rows(rows),
-              'candidateZipSha256': producer_proof['candidateZipSha256'], 'curseforge': producer_proof['curseforge']}
+              'candidateZipSha256': core['candidateZipSha256'], 'curseforge': core['curseforge']}
     if willo:
         result['willoSignature'] = willo['signature']
     if mac:
         result['macSignature'] = mac['signature']
     return result
-
-
-def combined(linux, bound, signed, willo=None, mac=None):
-    """What the release publishes as soon as the zip side is done: the zip, the narration packs and the download
-    controls. The Windows installer never holds it up (docs/qa/installers-own-release.md): attach() adds it after."""
-    return _combined_base(linux, 'linux', {'LoreForever.zip', 'transport-downloads.json'}, bound, signed, willo, mac)
-
-
-def combined_core(core, bound, signed, willo=None, mac=None):
-    """What the release publishes as soon as the core zip is built, before optional narration packs or installer."""
-    return _combined_base(core, 'core', {'LoreForever.zip'}, bound, signed, willo, mac)
 
 
 def payload(args, producer, attempt):
@@ -918,45 +818,22 @@ def payload(args, producer, attempt):
     return args.output / producer
 
 
-def artifact_by_name(args, artifact_name, dest):
-    """Extract a named non-expired artifact of this run under dest."""
-    choices = [a for a in api(args.repo, f'actions/runs/{args.run}/artifacts?per_page=100')['artifacts']
-               if a['name'] == artifact_name and not a['expired']]
-    if len(choices) != 1:
-        raise Failure('Missing or duplicate artifact: ' + artifact_name)
-    extract_artifact(args.repo, choices[0]['id'], dest)
-    return dest
-
-
-def _resolve_base_proofs(args, bound):
-    """Load either legacy linux-proof or scoped core-proof (+ optional packs-proof)."""
-    try:
-        linux = read(latest_proof(args.proofs, 'linux', bound))
-        return linux, None
-    except Failure:
-        core = read(latest_proof(args.proofs, 'core', bound))
-        try:
-            packs = read(latest_proof(args.proofs, 'packs', bound))
-        except Failure:
-            packs = None
-        return core, packs
-
-
 def attach(args):
     """The add-on's signed Setup.exe onto its release when it wasn't ready for the zip side's publish (the
     attach-installer job; docs/qa/installers-own-release.md): the file first, then release-manifest.json and
     SHA256SUMS.txt rewritten to list it, so nothing names it before it's there. Safe to re-run, also after one that
-    died halfway; preserves any already-attached narration packs and core assets monotonically."""
+    died halfway; preserves any already-attached assets monotonically."""
     bound = binding(args)
     holds_path = getattr(args, 'holds', None)
     if getattr(args, 'proofs', None):
-        linux, packs = _resolve_base_proofs(args, bound)
+        core = read(latest_proof(args.proofs, 'core', bound))
         installer = read(latest_proof(args.proofs, 'installer', bound))
     else:
-        linux = read(args.core) if getattr(args, 'core', None) else read(args.linux)
-        packs = read(args.packs) if getattr(args, 'packs', None) else None
+        if not getattr(args, 'core', None):
+            raise Failure('Require the core producer proof')
+        core = read(args.core)
         installer = read(args.installer)
-    rows = check_installer(linux, installer, bound, args.signed, packs=packs, holds_path=holds_path)
+    rows = check_installer(core, installer, bound, args.signed, holds_path=holds_path)
     release = get_release(args.repo, args.tag)
     if release is None or release['draft']:
         raise Failure(args.tag + ' is not published; the zip side publishes it first')
@@ -967,29 +844,16 @@ def attach(args):
         existing = json.loads(body)
         if not same_binding(existing.get('binding', {}), bound):
             raise Failure('Published release ' + args.tag + ' belongs to a different run')
-    if existing is None or existing.get('candidateZipSha256') != linux['candidateZipSha256'] or any(
-            r not in existing.get('assets', []) for r in linux['assets']):
+    if existing is None or existing.get('candidateZipSha256') != core['candidateZipSha256'] or any(
+            r not in existing.get('assets', []) for r in core['assets']):
         if existing is not None:
             raise Failure('Published release ' + args.tag + ' is not the zip this installer was built from')
-        known = {r['name'] for r in linux['assets']} | {INSTALLER, 'release-manifest.json', 'SHA256SUMS.txt'}
-        packs_rows = []
-        packs_present = False
-        if packs is not None and packs.get('candidateZipSha256') == linux['candidateZipSha256']:
-            packs_rows = check_rows(packs.get('assets') or [])
-            packs_present = bool(packs_rows) and all(matches(remote.get(r['name']), r) for r in packs_rows)
-        if packs_present:
-            known |= {name(r['name']) for r in packs_rows}
+        known = {r['name'] for r in core['assets']} | {INSTALLER, 'release-manifest.json', 'SHA256SUMS.txt'}
         others = sorted(set(remote) - known)
         if others:
             raise Failure(args.tag + ' has no release-manifest.json, and holds files this run\'s proofs don\'t name ('
                           + ', '.join(others) + '): restore its manifest by hand, then re-run this job')
-        existing = (combined(linux, bound, args.signed) if linux.get('producer') == 'linux'
-                    else combined_core(linux, bound, args.signed))
-        if packs_present:
-            seen_names = {r['name'] for r in existing['assets']}
-            merged_rows = existing['assets'] + [r for r in packs_rows if r['name'] not in seen_names]
-            existing['assets'] = sorted(merged_rows, key=lambda r: r['name'])
-            existing['curseforge'] = dict(existing.get('curseforge', {}), **packs.get('curseforge', {}))
+        existing = combined_core(core, bound, args.signed)
         print('rebuilt the manifest from this run\'s proofs (the published one is missing)', flush=True)
     there = next((r for r in existing['assets'] if r['name'] == INSTALLER), None)
     if body is not None and there and (there == rows[0] or not args.legacy):
@@ -1008,112 +872,6 @@ def attach(args):
     upload(args.repo, args.tag, manifest, row(manifest), published=True)
     publish_sums(args, manifest_rows + [row(manifest)], assets(get_release(args.repo, args.tag)))
     print(json.dumps({'installer': 'attached', 'bytes': rows[0]['bytes']}))
-
-
-def packs_attach(args):
-    """Attach verified optional narration packs and transport contract onto a published release monotonically,
-    preserving LoreForever.zip, any already-attached Setup.exe (plus signature/smoke), and any legacy assets."""
-    bound = binding(args)
-    core = read(args.core) if getattr(args, 'core', None) else read(latest_proof(args.proofs, 'core', bound))
-    packs = read(args.packs) if getattr(args, 'packs', None) else read(latest_proof(args.proofs, 'packs', bound))
-    if core.get('version') != 1 or core.get('producer') != 'core' or not same_binding(core['binding'], bound):
-        raise Failure('Invalid core proof')
-    if packs.get('version') != 1 or packs.get('producer') != 'packs' or not same_binding(packs['binding'], bound):
-        raise Failure('Invalid packs proof')
-    if packs.get('candidateZipSha256') != core.get('candidateZipSha256'):
-        raise Failure('Narration packs candidate ZIP binding differs from core proof')
-    pack_rows = check_rows(packs['assets'])
-    pack_names = [name(r['name']) for r in pack_rows]
-    if len(set(pack_names)) != len(pack_names) or 'transport-downloads.json' not in pack_names:
-        raise Failure('Required narration pack assets are missing or duplicated')
-    forbidden = {'LoreForever.zip', INSTALLER, 'release-manifest.json', 'SHA256SUMS.txt'} & set(pack_names)
-    if forbidden:
-        raise Failure('Invalid packs proof asset: ' + ', '.join(sorted(forbidden)))
-    for r in pack_rows:
-        if r['bytes'] >= GITHUB_ASSET_LIMIT:
-            raise Failure(r['name'] + ' is over GitHub\'s release asset limit')
-    held = load_holds(getattr(args, 'holds', None))
-    for n in pack_names:
-        if matches_held(n, held):
-            raise Failure(f'Held pack asset {n} is barred by release/pack-holds.json')
-    release = get_release(args.repo, args.tag)
-    if release is None or release['draft']:
-        raise Failure(args.tag + ' is not published; the zip side publishes it first')
-    remote = assets(release)
-    for n in remote:
-        if n.endswith('.zip') and matches_held(n, held):
-            raise Failure(f'Held pack asset {n} is already on the release')
-    existing, body = None, None
-    if 'release-manifest.json' in remote:
-        body = run('release', 'download', args.tag, '-R', args.repo, '-p', 'release-manifest.json', '-O', '-')
-        existing = json.loads(body)
-        if not same_binding(existing.get('binding', {}), bound):
-            raise Failure('Published release ' + args.tag + ' belongs to a different run')
-    if existing is None or existing.get('candidateZipSha256') != core['candidateZipSha256'] or any(
-            r not in existing.get('assets', []) for r in core['assets']):
-        if existing is not None:
-            raise Failure('Published release ' + args.tag + ' is not the zip these packs were built for')
-        known = {r['name'] for r in core['assets']} | set(pack_names) | {'release-manifest.json', 'SHA256SUMS.txt'}
-        installer_present = False
-        if INSTALLER in remote and getattr(args, 'proofs', None):
-            try:
-                installer = read(latest_proof(args.proofs, 'installer', bound))
-                inst_rows = check_installer(core, installer, bound, args.signed, packs=packs,
-                                            holds_path=getattr(args, 'holds', None))
-                if matches(remote.get(INSTALLER), inst_rows[0]):
-                    installer_present = True
-                    known.add(INSTALLER)
-            except Failure:
-                pass
-        others = sorted(set(remote) - known)
-        if others:
-            raise Failure(args.tag + ' has no release-manifest.json, and holds files this run\'s proofs don\'t name ('
-                          + ', '.join(others) + '): restore its manifest by hand, then re-run this job')
-        existing = combined_core(core, bound, args.signed)
-        if installer_present:
-            existing['assets'] = sorted(existing['assets'] + inst_rows, key=lambda r: r['name'])
-            existing.update(signature=installer['signature'], smoke=installer['smoke'])
-        print('rebuilt the manifest from this run\'s proofs (the published one is missing)', flush=True)
-    by_name = {r['name']: r for r in existing['assets']}
-    if body is not None and all(r['name'] in by_name for r in pack_rows):
-        all_same = all(by_name[r['name']] == r for r in pack_rows)
-        if all_same or not args.legacy:
-            for r in pack_rows:
-                check_row(remote[r['name']], by_name[r['name']])
-            repaired = publish_sums(args, existing['assets'] + [row_of(body, 'release-manifest.json')],
-                                    remote, allow_unlisted_installer=True)
-            print(json.dumps({'packs': 'already on the release' if all_same else 'kept',
-                              'files': len(pack_rows), 'sumsRepaired': repaired}))
-            return
-    if getattr(args, 'root', None):
-        roots = list(args.root)
-    else:
-        attempt = packs['binding']['runAttempt']
-        roots = [
-            payload(args, 'packs', attempt),
-            artifact_by_name(args, 'installer-inputs-' + attempt, args.output / 'installer-inputs') / 'extra',
-        ]
-    jobs = []
-    for r in pack_rows:
-        path = locate(roots, r)
-        check_archive_not_held(path, held)
-        jobs.append((path, r))
-    transferred, workers, retries, remote = _upload_assets(
-        args.repo, args.tag, jobs, remote,
-        workers=getattr(args, 'workers', STAGE_WORKERS), published=True,
-    )
-    preserved = [r for r in existing['assets'] if r['name'] not in set(pack_names)]
-    manifest_rows = sorted(preserved + pack_rows, key=lambda r: r['name'])
-    curseforge = dict(existing.get('curseforge', {}), **packs.get('curseforge', {}))
-    proof = dict(existing, assets=manifest_rows, curseforge=curseforge)
-    args.output.mkdir(parents=True, exist_ok=True)
-    manifest = args.output / 'release-manifest.json'
-    write(manifest, proof)
-    upload(args.repo, args.tag, manifest, row(manifest), published=True)
-    publish_sums(args, manifest_rows + [row(manifest)], assets(get_release(args.repo, args.tag)),
-                 allow_unlisted_installer=True)
-    print(json.dumps({'packs': 'attached', 'files': len(pack_rows), 'completedUploadBytes': transferred,
-                      'parallelUploads': workers, 'serialRetries': retries}))
 
 
 def row_of(text, asset_name):
@@ -1169,13 +927,6 @@ def published_row(args, release, file, keys):
     return kept, {k: published[k] for k in keys}
 
 
-def zip_side(manifest):
-    """A manifest without the Windows installer's row and evidence: what the zip side published, whether or not the
-    installer joined it then or later."""
-    return {k: v for k, v in manifest.items() if k not in INSTALLER_KEYS} | {
-        'assets': [r for r in manifest.get('assets', []) if r.get('name') != INSTALLER]}
-
-
 def unexpected(remote, rows):
     """The release's files differ from rows: one missing, or one more than an unlisted Setup.exe still on its way
     (the installer's job uploading, or attach-installer about to list it)."""
@@ -1185,41 +936,22 @@ def unexpected(remote, rows):
 
 def finalize(args):
     bound = binding(args)
-    core_only = getattr(args, 'core_only', False)
-    packs = None
     if args.proofs:
-        if core_only:
-            args.core = latest_proof(args.proofs, 'core', bound)
-        elif not args.linux and not getattr(args, 'core', None):
-            try:
-                args.linux = latest_proof(args.proofs, 'linux', bound)
-            except Failure:
-                args.core = latest_proof(args.proofs, 'core', bound)
-                core_only = True
-        if core_only:
-            try:
-                packs = read(latest_proof(args.proofs, 'packs', bound))
-            except Failure:
-                packs = None
+        args.core = latest_proof(args.proofs, 'core', bound)
         if args.willo:
             args.willo_proof = latest_proof(args.proofs, 'willo', bound)
         if args.mac:
             args.mac_proof = latest_proof(args.proofs, 'mac', bound)
-    if getattr(args, 'core', None) and not args.linux:
-        core_only = True
-    if core_only and not getattr(args, 'core', None):
+    if not getattr(args, 'core', None):
         raise Failure('Require the core producer proof')
-    if not core_only and not args.linux:
-        raise Failure('Require the Linux producer proof')
     if args.willo and not args.willo_proof:
         raise Failure('Require the Willo proof')
     if args.mac and not args.mac_proof:
         raise Failure('Require the Willo for Mac proof')
     willo = read(args.willo_proof) if args.willo else None
     mac = read(args.mac_proof) if args.mac else None
-    base_proof = read(args.core) if core_only else read(args.linux)
-    proof = (combined_core(base_proof, bound, args.signed, willo, mac) if core_only
-             else combined(base_proof, bound, args.signed, willo, mac))
+    base_proof = read(args.core)
+    proof = combined_core(base_proof, bound, args.signed, willo, mac)
     release = get_release(args.repo, args.tag)
     if release is None:
         raise Failure('Final promotion requires the prepared release')
@@ -1230,8 +962,7 @@ def finalize(args):
     if args.proofs and release['draft'] and not args.legacy:
         try:
             installer = read(latest_proof(args.proofs, 'installer', bound))
-            rows = check_installer(base_proof, installer, bound, args.signed, packs=packs,
-                                   holds_path=getattr(args, 'holds', None))
+            rows = check_installer(base_proof, installer, bound, args.signed, holds_path=getattr(args, 'holds', None))
             if not matches(assets(release).get(INSTALLER), rows[0]):
                 raise Failure(INSTALLER + ' is not on the draft as its proof says')
             proof['assets'] = proof['assets'] + rows
@@ -1241,7 +972,7 @@ def finalize(args):
             installer = None
             print('the zip goes without the Windows installer (attach-installer adds it when it is ready): ' + str(error), flush=True)
     kept = set()   # files that stay on a published release as they are
-    if args.legacy and core_only and not release['draft'] and 'release-manifest.json' in assets(release):
+    if args.legacy and not release['draft'] and 'release-manifest.json' in assets(release):
         remote_now = assets(release)
         published_manifest = json.loads(run('release', 'download', args.tag, '-R', args.repo, '-p', 'release-manifest.json', '-O', '-'))
         core_names = {r['name'] for r in proof['assets']}
@@ -1292,11 +1023,8 @@ def finalize(args):
         existing = json.loads(body)
         if not same_binding(existing.get('binding', {}), bound):
             raise Failure('Published release belongs to a different run or producer outputs')
-        if core_only:
-            if existing.get('candidateZipSha256') != proof['candidateZipSha256'] or any(
-                    r not in existing.get('assets', []) for r in base_proof['assets']):
-                raise Failure('Published release belongs to a different run or producer outputs')
-        elif zip_side(existing | {'binding': bound}) != zip_side(proof):
+        if existing.get('candidateZipSha256') != proof['candidateZipSha256'] or any(
+                r not in existing.get('assets', []) for r in base_proof['assets']):
             raise Failure('Published release belongs to a different run or producer outputs')
         check_row(manifest_asset, {'name': 'release-manifest.json', 'bytes': len(body.encode()),
                                   'sha256': hashlib.sha256(body.encode()).hexdigest()})
@@ -1496,28 +1224,15 @@ def main():
     core.add_argument('--handover', type=Path)
     core.add_argument('--holds', type=Path)
     core.add_argument('--zip-sha256', help='expected candidate ZIP SHA256 (from prepare)')
-    for cmd_name in ('linux-manifest', 'packs-manifest'):
-        manifest_cmd = sub.add_parser(cmd_name)
-        manifest_cmd.add_argument('--core', type=Path, required=True)
-        manifest_cmd.add_argument('--extras', type=Path, required=(cmd_name == 'packs-manifest'))
-        manifest_cmd.add_argument('--output', type=Path, required=True)
-        manifest_cmd.add_argument('--handover', type=Path, help="the inputs.json handover wrote: the full build must agree")
-        manifest_cmd.add_argument('--holds', type=Path, help="optional pack-holds.json path (defaults to release/pack-holds.json if present)")
-        manifest_cmd.add_argument('--zip-sha256', help='expected candidate ZIP SHA256 (from prepare)')
-        if cmd_name == 'linux-manifest':
-            manifest_cmd.add_argument('--core-only', action='store_true', help='emit scoped core-proof without extras')
     p = sub.add_parser('handover')
     for key in ('core', 'extras', 'output'):
         p.add_argument('--' + key, type=Path, required=True)
     p.add_argument('--holds', type=Path, help="optional pack-holds.json path (defaults to release/pack-holds.json if present)")
-    for command in ('bundle', 'stage'):
-        p = sub.add_parser(command)
-        p.add_argument('--manifest', type=Path, required=True)
-        p.add_argument('--root', type=Path, action='append', required=True)
-        if command == 'bundle': p.add_argument('--output', type=Path, required=True)
-        if command == 'stage':
-            p.add_argument('--workers', type=int, default=STAGE_WORKERS)
-            p.add_argument('--if-draft', action='store_true', help='stage only while the release is a draft (the installer)')
+    p = sub.add_parser('stage')
+    p.add_argument('--manifest', type=Path, required=True)
+    p.add_argument('--root', type=Path, action='append', required=True)
+    p.add_argument('--workers', type=int, default=STAGE_WORKERS)
+    p.add_argument('--if-draft', action='store_true', help='stage only while the release is a draft (the installer)')
     p = sub.add_parser('receive')
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--timeout', type=float, default=1800)
@@ -1537,13 +1252,13 @@ def main():
     p = sub.add_parser('legacy-receive')
     p.add_argument('--proofs', type=Path, required=True)
     p.add_argument('--output', type=Path, required=True)
-    p.add_argument('--core-only', action='store_true', help="fetch core-payload instead of linux-payload")
+    p.add_argument('--core-only', action='store_true', help="fetch core-payload (retained for workflow compatibility)")
     p.add_argument('--willo', action='store_true', help="also Willo's payload (the willo job succeeded)")
     p.add_argument('--mac', action='store_true', help="also Willo for Mac's payload (its job left a proof)")
     p = sub.add_parser('finalize')
-    for key in ('linux', 'core', 'installer', 'proofs', 'willo-proof', 'mac-proof', 'holds'):
+    for key in ('core', 'installer', 'proofs', 'willo-proof', 'mac-proof', 'holds'):
         p.add_argument('--' + key, type=Path)
-    p.add_argument('--core-only', action='store_true', help="publish core release without requiring optional narration packs")
+    p.add_argument('--core-only', action='store_true', help="retained for workflow compatibility (core-only is default)")
     p.add_argument('--willo', action='store_true', help="include Willo-Setup.exe (the willo job succeeded)")
     p.add_argument('--mac', action='store_true', help="include Willo-mac.dmg (the willo-mac job left a proof)")
     p.add_argument('--output', type=Path, required=True)
@@ -1553,21 +1268,12 @@ def main():
     p.add_argument('--legacy', action='store_true')
     p = sub.add_parser('installer-attach')
     p.add_argument('--proofs', type=Path)
-    for key in ('core', 'linux', 'packs', 'installer', 'holds'):
+    for key in ('core', 'installer', 'holds'):
         p.add_argument('--' + key, type=Path)
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--root', type=Path, action='append', default=[])
     p.add_argument('--signed', action='store_true')
     p.add_argument('--legacy', action='store_true', help='a published-tag rebuild: replace the published Setup.exe')
-    p = sub.add_parser('packs-attach')
-    p.add_argument('--proofs', type=Path)
-    for key in ('core', 'packs', 'holds'):
-        p.add_argument('--' + key, type=Path)
-    p.add_argument('--output', type=Path, required=True)
-    p.add_argument('--root', type=Path, action='append', default=[])
-    p.add_argument('--workers', type=int, default=STAGE_WORKERS)
-    p.add_argument('--signed', action='store_true')
-    p.add_argument('--legacy', action='store_true', help='a published-tag rebuild: replace the published narration packs')
     p = sub.add_parser('willo-release')
     p.add_argument('--platform', choices=('win', 'mac'), required=True, help='the platform this job publishes')
     p.add_argument('--manifest', type=Path, required=True, help='its willo-manifest or mac-manifest proof')
@@ -1580,11 +1286,10 @@ def main():
     try:
         if not args.repo or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', args.repo):
             raise Failure('Require a repository')
-        {'prepare': prepare, 'core-manifest': core_manifest, 'linux-manifest': linux_manifest,
-         'packs-manifest': packs_manifest, 'handover': handover, 'bundle': bundle, 'stage': stage,
+        {'prepare': prepare, 'core-manifest': core_manifest, 'handover': handover, 'stage': stage,
          'receive': receive, 'legacy-receive': legacy_receive, 'installer-manifest': installer_manifest,
          'willo-manifest': willo_manifest, 'mac-manifest': mac_manifest, 'finalize': finalize,
-         'installer-attach': attach, 'packs-attach': packs_attach, 'willo-release': willo_release}[args.command](args)
+         'installer-attach': attach, 'willo-release': willo_release}[args.command](args)
     except (Failure, OSError, ValueError, KeyError, TypeError, zipfile.BadZipFile) as error:
         parser.exit(1, 'release-staging: ' + str(error) + '\n')
 

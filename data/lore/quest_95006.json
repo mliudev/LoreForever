@@ -1,0 +1,74 @@
+{
+ "key": "quest:95006",
+ "type": "quest",
+ "name": "Stolen Power",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95006
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "orokai",
+    "who is this guy",
+    "orokai lore"
+   ],
+   "answer": "Orokai is able to commune with the Faintly Glowing Branch and read the tales it carries. He offers to show you what he learns from it once you are ready.",
+   "q": "Who is Orokai?"
+  },
+  {
+   "aliases": [
+    "glowing branch",
+    "what is the branch",
+    "faintly glowing branch"
+   ],
+   "answer": "The Faintly Glowing Branch holds magic that prickles on your skin when Orokai communes with it. It carries tales of what happened, which Orokai can share with you.",
+   "q": "What is the Faintly Glowing Branch?"
+  },
+  {
+   "aliases": [
+    "what does orokai do",
+    "branch magic",
+    "stolen power quest"
+   ],
+   "answer": "Orokai closes his eyes and becomes completely still as he reaches into the branch. You feel a stinging prickle of magic on your skin before he offers to show you what he learned.",
+   "q": "What happens when Orokai communes with the branch?"
+  }
+ ],
+ "keywords": [
+  "cenarion circle",
+  "druid",
+  "faintly glowing branch",
+  "orokai",
+  "stolen power",
+  "ve'han talongrasp",
+  "wild god"
+ ],
+ "related": [
+  "topic:cenarion-circle",
+  "topic:druid"
+ ],
+ "sections": [
+  {
+   "body": "You stand with Orokai as he closes his eyes and reaches into the Faintly Glowing Branch. A stinging prickle of magic brushes your skin while he listens to its tales. When he is ready, he invites you to speak with him and see what the branch revealed.",
+   "spoiler": 0,
+   "title": "Reading the Branch"
+  },
+  {
+   "body": "Orokai recognizes the name Ve'han Talongrasp from the branch, a former druid of the Cenarion Circle. Yet he is shaken by what the druid has done. Harming or killing even a lesser Wild God is beyond what a mortal should be able to achieve, and Orokai wonders what end Ve'han Talongrasp seeks.",
+   "spoiler": 1,
+   "title": "What Orokai Learns"
+  }
+ ],
+ "summary": "Orokai communes with the Faintly Glowing Branch to uncover the tales it holds. As he grows still, magic stings your skin. He asks you to speak with him when you are ready to see what he has learned.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Stolen Power"
+ ]
+}

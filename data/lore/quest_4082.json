@@ -1,0 +1,69 @@
+{
+ "key": "quest:4082",
+ "type": "quest",
+ "name": "KILL ON SIGHT: High Ranking Dark Iron Officials",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4082
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Warlord Goretooth has marked the Dark Iron forces in Blackrock Depths for death. He wants you to slay ten Anvilrage Medics, ten Anvilrage Soldiers, and ten Anvilrage Officers, then return to him.",
+ "sections": [
+  {
+   "title": "Orders for Blackrock Depths",
+   "body": "The Anvilrage ranks hold Blackrock Depths, and Warlord Goretooth wants them destroyed. You are to head into the depths and cut down ten of their medics, ten of their soldiers, and ten of their officers. Once those Dark Iron fighters are dead, Goretooth expects you back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to do this?",
+   "aliases": [
+    "who gives this quest",
+    "who is warlord goretooth",
+    "who wants them dead"
+   ],
+   "answer": "Warlord Goretooth is the one calling for the Dark Iron forces to be destroyed. You return to him once the fighting is done."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where are the anvilrage",
+    "blackrock depths location",
+    "where to go"
+   ],
+   "answer": "You need to venture into Blackrock Depths, where the Anvilrage forces are found."
+  },
+  {
+   "q": "Who am I supposed to fight?",
+   "aliases": [
+    "which enemies to kill",
+    "anvilrage targets",
+    "how many anvilrage"
+   ],
+   "answer": "Warlord Goretooth wants ten Anvilrage Medics, ten Anvilrage Soldiers, and ten Anvilrage Officers slain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anvilrage",
+  "anvilrage medic",
+  "anvilrage officer",
+  "anvilrage soldier",
+  "blackrock depths",
+  "dark iron",
+  "kill on sight",
+  "warlord goretooth"
+ ],
+ "related": [
+  "npc:warlord-goretooth"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: KILL ON SIGHT: High Ranking Dark Iron Officials"
+ ]
+}

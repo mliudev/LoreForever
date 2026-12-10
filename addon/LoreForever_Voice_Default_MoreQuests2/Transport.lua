@@ -3150,7 +3150,7 @@ P.transport["quest:5064"] = {
   fullHash = "e0cf13",
   text = "Grimtotem Spying. At Freewind Post, Cliffwatcher Longhorn sends you to learn what the Grimtotem are planning. Three unknown couriers visited Darkcloud Pinnacle, and guarded notes lie scattered through their village. Their words may threaten the tauren settlements of Thousand Needles. Freewind Post clings to high spires, where its defenders watch their hostile cousins. The Grimtotem have long resented the Horde and kept to strongholds atop Darkcloud Pinnacle. Then Cliffwatcher Longhorn noticed a change. Three unknown agents arrived over several weeks and met secretly with clan leaders. He suspects they brought orders or proposed alliances against Thunder Bluff's presence in the canyon. Darkcloud Pinnacle is a fortified village of sheer mesas joined by wooden rope bridges. Dense patrols of hostile Grimtotem warriors and shamans guard the way in. Longhorn's scouts found the agents' messages locked in separate chests among the central dwellings and outer bluffs. You cross the settlement to recover all three notes and take the clan's private words under its watchful eyes.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5064-9df3cb8ca94d0cd24af8/1-0000.mp3", duration = 64.1044898, start = 0},
+    {file = "Audio/Transport/full_quest_5064-271ff35dbb3f475cddde/1-0000.mp3", duration = 64.5485714, start = 0},
   },
 }
 P.transport["quest:5088"] = {
