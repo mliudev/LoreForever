@@ -1,0 +1,66 @@
+{
+ "key": "quest:7809",
+ "type": "quest",
+ "name": "A Donation of Mageweave",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7809
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Gnomeregan Exiles are running low on mageweave cloth and need help replenishing their stocks. They are counting on the community to pitch in, asking you for sixty pieces of mageweave. Your generosity will not go unnoticed by the exiles.",
+ "sections": [
+  {
+   "title": "Replenishing the Cloth Stocks",
+   "body": "Stocks of mageweave cloth have grown scarce, and the Gnomeregan Exiles are calling on the community to help rebuild them. If everyone contributes a share, they only need sixty pieces of mageweave from you to reach their goal. Whenever you have the cloth ready, they are waiting to receive your donation.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do the Gnomeregan Exiles need?",
+   "aliases": [
+    "what cloth do they want",
+    "mageweave donation",
+    "how much mageweave"
+   ],
+   "answer": "They need sixty pieces of mageweave cloth to replenish their dwindling stocks."
+  },
+  {
+   "q": "Why are they asking for mageweave?",
+   "aliases": [
+    "why do they need mageweave",
+    "mageweave running low"
+   ],
+   "answer": "Their supplies of mageweave are running low, and they are relying on the community to help reach their goal."
+  },
+  {
+   "q": "What happens if I donate the cloth?",
+   "aliases": [
+    "what do i get for donating",
+    "gnomeregan exiles reputation"
+   ],
+   "answer": "Your generosity will not go unnoticed by the Gnomeregan Exiles."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cloth",
+  "donation",
+  "gnomeregan",
+  "gnomeregan exiles",
+  "mageweave",
+  "mageweave cloth",
+  "sixty"
+ ],
+ "related": [
+  "zone:gnomeregan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Donation of Mageweave"
+ ]
+}

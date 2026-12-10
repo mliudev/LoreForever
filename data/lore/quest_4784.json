@@ -1,0 +1,68 @@
+{
+ "key": "quest:4784",
+ "type": "quest",
+ "name": "Components for the Enchanted Gold Bloodrobe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4784
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Menara Voidrender in the Barrens needs components for the Enchanted Gold Bloodrobe. She is asking you to gather Fine Gold Thread, two Smoldering Coals, and a Soul Shard and bring them to her.",
+ "sections": [
+  {
+   "title": "Gathering the Components",
+   "body": "Out in the Barrens, Menara Voidrender is looking for specific materials. You are asked to bring her Fine Gold Thread, two Smoldering Coals, and a Soul Shard for the Enchanted Gold Bloodrobe.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these components?",
+   "aliases": [
+    "who gives this quest",
+    "who is menara voidrender",
+    "who wants the components"
+   ],
+   "answer": "Menara Voidrender in the Barrens is asking for the components."
+  },
+  {
+   "q": "What does Menara Voidrender need?",
+   "aliases": [
+    "what components do i need",
+    "what to bring menara",
+    "enchanted gold bloodrobe materials"
+   ],
+   "answer": "She needs Fine Gold Thread, two Smoldering Coals, and a Soul Shard."
+  },
+  {
+   "q": "Where can I find Menara Voidrender?",
+   "aliases": [
+    "where is menara voidrender",
+    "menara location",
+    "where to bring components"
+   ],
+   "answer": "Menara Voidrender is in the Barrens."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrens",
+  "enchanted gold bloodrobe",
+  "fine gold thread",
+  "menara voidrender",
+  "smoldering coals",
+  "soul shard"
+ ],
+ "related": [
+  "npc:menara-voidrender",
+  "zone:barrens"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Components for the Enchanted Gold Bloodrobe"
+ ]
+}

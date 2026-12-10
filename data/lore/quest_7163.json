@@ -1,0 +1,63 @@
+{
+ "key": "quest:7163",
+ "type": "quest",
+ "name": "Rise and Be Recognized",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7163
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Frostwolf are ready to mark your standing among them with a new insignia. You have earned a place in their ranks, and they expect you to carry that token wherever you go. Hold fast to it, for they ask you to face what comes next with honor.",
+ "sections": [
+  {
+   "title": "A Token of Standing",
+   "body": "You are expected to keep the Frostwolf mark on your person at all times. Claiming this new insignia binds you to the clan's code, whatever battles lie ahead. Wear it with pride, and be ready to die with honor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I need to keep the Frostwolf insignia on me?",
+   "aliases": [
+    "frostwolf insignia",
+    "why keep insignia",
+    "keep insignia at all times"
+   ],
+   "answer": "The new insignia reflects your rank among the Frostwolf, so you are expected to carry it at all times."
+  },
+  {
+   "q": "What do the Frostwolf expect of me now?",
+   "aliases": [
+    "frostwolf expectations",
+    "what comes next frostwolf",
+    "die with honor"
+   ],
+   "answer": "They expect you to keep your insignia with you and to die with honor."
+  },
+  {
+   "q": "Who gives this insignia?",
+   "aliases": [
+    "who gives rise and be recognized",
+    "frostwolf rank"
+   ],
+   "answer": "The Frostwolf grant it to recognize your rank among them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "frostwolf",
+  "honor",
+  "insignia",
+  "rank",
+  "rise and be recognized"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rise and Be Recognized"
+ ]
+}

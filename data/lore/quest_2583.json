@@ -1,0 +1,65 @@
+{
+ "key": "quest:2583",
+ "type": "quest",
+ "name": "A Boar's Vitality",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2583
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Drazial needs rare beast parts brought to him. He asks you to gather three Blasted Boar Lungs, two Scorpok Pincers, and one Basilisk Brain.",
+ "sections": [
+  {
+   "title": "Parts for the Bloodmage",
+   "body": "Three Blasted Boar Lungs are the first part of what Bloodmage Drazial seeks. You also need two Scorpok Pincers and a single Basilisk Brain. Bring all of them back to Bloodmage Drazial.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants these beast parts?",
+   "aliases": [
+    "who is asking",
+    "who do i bring these to",
+    "bloodmage drazial"
+   ],
+   "answer": "Bloodmage Drazial is the one asking for them. You bring the parts directly to him."
+  },
+  {
+   "q": "What parts does Bloodmage Drazial need?",
+   "aliases": [
+    "what do i need to bring",
+    "boar lungs scorpok pincers",
+    "parts needed"
+   ],
+   "answer": "He asks for three Blasted Boar Lungs, two Scorpok Pincers, and one Basilisk Brain."
+  },
+  {
+   "q": "How many Blasted Boar Lungs are needed?",
+   "aliases": [
+    "how many boar lungs",
+    "blasted boar lungs count"
+   ],
+   "answer": "You need to bring three Blasted Boar Lungs to Bloodmage Drazial."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "basilisk brain",
+  "blasted boar lungs",
+  "bloodmage drazial",
+  "boar's vitality",
+  "scorpok pincers"
+ ],
+ "related": [
+  "npc:bloodmage-drazial"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Boar's Vitality"
+ ]
+}

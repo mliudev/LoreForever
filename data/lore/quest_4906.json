@@ -1,0 +1,66 @@
+{
+ "key": "quest:4906",
+ "type": "quest",
+ "name": "Further Corruption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4906
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eridan Bluewind has work for you in Felwood. He wants you to slay eight Jadefire Hellcallers, eight Jadefire Betrayers, and eight Jadefire Tricksters, along with Xavaric. Return to Eridan once the work is done.",
+ "sections": [
+  {
+   "title": "The Jadefire in Felwood",
+   "body": "The Jadefire in Felwood are your target for Eridan Bluewind. He asks you to bring down eight Hellcallers, eight Betrayers, and eight Tricksters, as well as Xavaric. When all of them are slain, you will report back to Eridan.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for this in Felwood?",
+   "aliases": [
+    "who gives further corruption",
+    "who is eridan bluewind"
+   ],
+   "answer": "Eridan Bluewind in Felwood is the one asking you to deal with the Jadefire."
+  },
+  {
+   "q": "Who do I need to kill?",
+   "aliases": [
+    "further corruption targets",
+    "what jadefire to kill"
+   ],
+   "answer": "You need to slay eight Jadefire Hellcallers, eight Jadefire Betrayers, eight Jadefire Tricksters, and Xavaric."
+  },
+  {
+   "q": "Where do I go when I am done?",
+   "aliases": [
+    "who do i return to",
+    "where is eridan bluewind"
+   ],
+   "answer": "You return to Eridan Bluewind in Felwood once Xavaric and the Jadefire are dead."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eridan bluewind",
+  "felwood",
+  "further corruption",
+  "jadefire",
+  "jadefire betrayer",
+  "jadefire hellcaller",
+  "jadefire trickster",
+  "xavaric"
+ ],
+ "related": [
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Further Corruption"
+ ]
+}

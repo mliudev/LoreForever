@@ -1,0 +1,71 @@
+{
+ "key": "quest:97821",
+ "type": "quest",
+ "name": "Mirage Mirror",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97821
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A gleaming relic fell from a fallen elemental's core into the sand. Tilting it in your hands makes the surrounding land reflect across its surface and hide it from sight. Someone in the Badlands may know what this strange find is.",
+ "sections": [
+  {
+   "title": "A Relic in the Sand",
+   "body": "You pulled a strange, gleaming artifact from the remains of an elemental. As you turn it, the reflection of the land around you hides the object from your own eyes. Only a cracked surface that warps the image lets you see it clearly again. Now you are searching the Badlands for someone who might care to examine it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where did this relic come from?",
+   "aliases": [
+    "where did the mirror come from",
+    "mirage mirror origin",
+    "what dropped this"
+   ],
+   "answer": "It fell from the core of a defeated elemental and landed in the sand."
+  },
+  {
+   "q": "Why does the artifact disappear when I hold it?",
+   "aliases": [
+    "what does the mirage mirror do",
+    "why is it invisible",
+    "cracked surface reflection"
+   ],
+   "answer": "When you tilt it, the reflection of the surrounding land hides it from your view. You can only see it clearly again when a cracked surface warps that reflection."
+  },
+  {
+   "q": "Where should I take this discovery?",
+   "aliases": [
+    "where to go mirage mirror",
+    "who wants this relic",
+    "mirage mirror badlands"
+   ],
+   "answer": "You are looking for someone in the Badlands who would be interested in examining it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "artifact",
+  "badlands",
+  "elemental",
+  "mirage mirror",
+  "reflection",
+  "relic",
+  "tauren",
+  "wasteland"
+ ],
+ "related": [
+  "zone:badlands",
+  "topic:tauren",
+  "quest:1124"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mirage Mirror"
+ ]
+}

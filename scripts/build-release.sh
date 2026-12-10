@@ -131,7 +131,8 @@ RELEASE_PACKS = ["LoreForever_Lang_deDE", "LoreForever_Lang_esES", "LoreForever_
                  "LoreForever_Voice_Default_Quests_deDE", "LoreForever_Voice_Female_Quests_deDE",
                  "LoreForever_Voice_Default_Quests_esES", "LoreForever_Voice_Female_Quests_esES",
                  "LoreForever_Voice_Default_Quests_frFR", "LoreForever_Voice_Female_Quests_frFR",
-                 "LoreForever_Voice_Default_Quests_ptBR", "LoreForever_Voice_Female_Quests_ptBR"]
+                 "LoreForever_Voice_Default_Quests_ptBR", "LoreForever_Voice_Female_Quests_ptBR",
+                 "LoreForever_Voice_NpcGreetings"]
 # Narration taken back until it's recorded again: out of RELEASE_PACKS, never built (alone or in a bundle,
 # scripts/build-voice-packs.sh), synced to the public repo (publish-public.sh) or uploaded (release/curseforge.json:
 # live false), off /downloads (voices.json: soon) and silent in game (addon/LoreForever/Packs.lua WITHDRAWN, so an

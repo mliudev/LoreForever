@@ -1,0 +1,68 @@
+{
+ "key": "quest:97200",
+ "type": "quest",
+ "name": "Learning to Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97200
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Xar'ti is ready to teach you how to ride a raptor, for a fee. Once you finish your training with her, Zjolnir will give you a mount of your own. Riding other creatures out in the world takes separate training from their own trainers.",
+ "sections": [
+  {
+   "title": "Training with Xar'ti",
+   "body": "You have grown seasoned enough as an adventurer to learn raptor riding from Xar'ti. She asks for gold before she begins your lessons. Once you complete her training, Zjolnir will provide your first mount at no cost, and you can buy more mounts afterward.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches raptor riding?",
+   "aliases": [
+    "who is xar'ti",
+    "raptor riding trainer",
+    "who trains me to ride"
+   ],
+   "answer": "Xar'ti teaches raptor riding to seasoned adventurers for a fee in gold."
+  },
+  {
+   "q": "Where do I get a raptor mount?",
+   "aliases": [
+    "who gives the mount",
+    "zjolnir mount",
+    "how to get a raptor"
+   ],
+   "answer": "Zjolnir provides your first mount for free once you finish training with Xar'ti, and you can buy additional mounts afterward."
+  },
+  {
+   "q": "Can I ride other creatures after this training?",
+   "aliases": [
+    "other mounts",
+    "different riding skills",
+    "ride other animals"
+   ],
+   "answer": "Each kind of creature in the world requires its own riding skill, so you will need to seek out trainers for other mounts."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "apprentice riding",
+  "mount",
+  "raptor",
+  "riding",
+  "trainer",
+  "xar'ti",
+  "zjolnir"
+ ],
+ "related": [
+  "npc:zjolnir"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Learning to Ride"
+ ]
+}

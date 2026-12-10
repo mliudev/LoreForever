@@ -1,0 +1,69 @@
+{
+ "key": "quest:94353",
+ "type": "quest",
+ "name": "Craftsman's Writ: Runecloth Bag",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94353
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note requests one Runecloth Bag in exchange for payment. The writ names a delivery spot and can be passed to another person. You must keep the note with you to finish the deal.",
+ "sections": [
+  {
+   "title": "A Faded Request",
+   "body": "Written in pale ink, this transferable writ calls for a single Runecloth Bag. It marks where you must bring the bag and promises payment on arrival. Keep the writ in your pack, for you will need it when you meet the customer.",
+   "spoiler": 0
+  },
+  {
+   "title": "Kum'isha's Reception",
+   "body": "Kum'isha, a broken man from another world, meets you at the delivery point. For a fleeting moment he hopes you brought the Runecloth Bag out of pure kindness. Then he sees it is only another trade, leaving him sure that no one of your kind will ever show true selflessness.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what do i need",
+    "runecloth bag writ"
+   ],
+   "answer": "The note asks for one Runecloth Bag. You must bring it to the marked delivery spot."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade writ"
+   ],
+   "answer": "Yes, the note states that the writ is transferable. Whoever delivers the bag must have the writ with them to complete the trade."
+  },
+  {
+   "q": "Do I need to keep the note?",
+   "aliases": [
+    "keep the writ",
+    "need writ to complete"
+   ],
+   "answer": "You must keep the writ in your possession to finish the exchange. Without it, the customer will not complete the deal."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "kum'isha",
+  "runecloth",
+  "runecloth bag",
+  "transferable",
+  "writ"
+ ],
+ "related": [
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Runecloth Bag"
+ ]
+}

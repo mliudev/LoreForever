@@ -1,0 +1,74 @@
+{
+ "key": "quest:6026",
+ "type": "quest",
+ "name": "That's Asking A Lot",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6026
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Smokey LaRue needs forged metal and volatile gear, and you will need skilled hands to gather them. Collecting two Thorium Bars, one Golden Rod, eight Hi-Explosive Bombs, and eight Unstable Triggers takes both a blacksmith and an engineer.",
+ "sections": [
+  {
+   "title": "Forged Metal and Explosives",
+   "body": "Smokey LaRue is asking you to bring in a heavy load of crafted supplies. You are looking for two Thorium Bars, a single Golden Rod, eight Hi-Explosive Bombs, and eight Unstable Triggers. Since no single craft can make all of these, you will need to seek out both a blacksmith and an engineer.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Smokey LaRue want?",
+   "aliases": [
+    "what items does smokey larue need",
+    "smokey larue items",
+    "what to get for thats asking a lot"
+   ],
+   "answer": "Smokey LaRue wants two Thorium Bars, one Golden Rod, eight Hi-Explosive Bombs, and eight Unstable Triggers."
+  },
+  {
+   "q": "Who can make these supplies?",
+   "aliases": [
+    "where to get thorium bars and bombs",
+    "who crafts these items",
+    "blacksmith or engineer"
+   ],
+   "answer": "You will need both a blacksmith and an engineer to craft everything Smokey LaRue is asking for."
+  },
+  {
+   "q": "Why do I need two different crafters?",
+   "aliases": [
+    "why blacksmith and engineer",
+    "can one crafter make everything"
+   ],
+   "answer": "No single trade covers all of Smokey LaRue's list, so both a blacksmith and an engineer are needed."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, you can supply the metalwork Smokey LaRue is asking for, though you will still need an engineer for the rest."
+  },
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, you can craft the explosives and triggers Smokey LaRue needs, while a blacksmith handles the metalwork."
+  }
+ ],
+ "keywords": [
+  "blacksmith",
+  "engineer",
+  "golden rod",
+  "hi-explosive bombs",
+  "smokey larue",
+  "thorium bars",
+  "unstable triggers"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: That's Asking A Lot"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:4261",
+ "type": "quest",
+ "name": "Ancient Spirit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4261
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Arei needs an escort to safety through Ashenvale. Once Arei is out of danger, you are to speak with Kayneth Stillwind in Forest Song, in eastern Ashenvale.",
+ "sections": [
+  {
+   "title": "Through Eastern Ashenvale",
+   "body": "Kayneth Stillwind waits in Forest Song, in eastern Ashenvale, for word once Arei is safe. Your part is to see Arei out of danger and then bring word to Kayneth.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Arei?",
+   "aliases": [
+    "arei",
+    "who am i escorting",
+    "who is the ancient spirit"
+   ],
+   "answer": "Arei is the one you are guiding to safety before speaking with Kayneth Stillwind."
+  },
+  {
+   "q": "Where is Kayneth Stillwind?",
+   "aliases": [
+    "kayneth stillwind location",
+    "where is kayneth",
+    "forest song"
+   ],
+   "answer": "Kayneth Stillwind is in Forest Song, in eastern Ashenvale."
+  },
+  {
+   "q": "What do I do after escorting Arei?",
+   "aliases": [
+    "after escort",
+    "next step",
+    "what next"
+   ],
+   "answer": "Once Arei reaches safety, you speak with Kayneth Stillwind in Forest Song."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ancient spirit",
+  "arei",
+  "ashenvale",
+  "eastern ashenvale",
+  "forest song",
+  "kayneth stillwind"
+ ],
+ "related": [
+  "quest:4581",
+  "subzone:forest-song",
+  "zone:ashenvale"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ancient Spirit"
+ ]
+}

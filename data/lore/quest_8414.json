@@ -1,0 +1,69 @@
+{
+ "key": "quest:8414",
+ "type": "quest",
+ "name": "Dispelling Evil",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8414
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priest Thel'danis seeks twenty Minion's Scourgestones in the Western Plaguelands. You are asked to gather them and bring them to him.",
+ "sections": [
+  {
+   "title": "Scourgestones for the Priest",
+   "body": "In the Western Plaguelands, you are asked to gather twenty Minion's Scourgestones. High Priest Thel'danis is waiting to receive them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Minion's Scourgestones?",
+   "aliases": [
+    "who is asking",
+    "who do i bring scourgestones to",
+    "dispelling evil quest giver"
+   ],
+   "answer": "High Priest Thel'danis is asking for the Minion's Scourgestones."
+  },
+  {
+   "q": "Where do I bring the Minion's Scourgestones?",
+   "aliases": [
+    "where is high priest thel'danis",
+    "where to turn in dispelling evil",
+    "dispelling evil location"
+   ],
+   "answer": "You bring them to High Priest Thel'danis in the Western Plaguelands."
+  },
+  {
+   "q": "How many Minion's Scourgestones are needed?",
+   "aliases": [
+    "how many scourgestones",
+    "dispelling evil count",
+    "scourgestones needed"
+   ],
+   "answer": "You need to collect twenty Minion's Scourgestones."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dispelling evil",
+  "high priest thel'danis",
+  "minion's scourgestones",
+  "scourgestones",
+  "thel'danis",
+  "western plaguelands"
+ ],
+ "related": [
+  "zone:westernplaguelands",
+  "quest:5510",
+  "topic:priest"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dispelling Evil"
+ ]
+}

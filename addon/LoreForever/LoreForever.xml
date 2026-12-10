@@ -15,6 +15,7 @@
   <Script file="Engine.lua"/>
   <Script file="Context.lua"/>
   <Script file="ModelRaces.lua"/>
+  <Script file="NpcVoiceMutes.lua"/>
   <Script file="Looks.lua"/>
   <Script file="Giver.lua"/>
   <Script file="HistoryArchive.lua"/>
@@ -46,6 +47,7 @@
   <Script file="Moments.lua"/>
   <Script file="Hooks.lua"/>
   <Script file="GossipVoice.lua"/>
+  <Script file="NpcGreetings.lua"/>
   <Script file="TalkMark.lua"/>
   <Script file="Storyline.lua"/>
   <Script file="Notes.lua"/>
@@ -53,11 +55,14 @@
   <Script file="Updates.lua"/>
   <Script file="Page.lua"/>
   <Script file="Book.lua"/>
+  <Script file="BookCards.lua"/>
+  <Script file="BookLinks.lua"/>
   <Script file="Road.lua"/>
   <Script file="Slip.lua"/>
   <Script file="UI.lua"/>
   <Script file="Playlist.lua"/>
   <Script file="Player.lua"/>
+  <Script file="MiniPlaylist.lua"/>
   <Script file="ClipReport.lua"/>
   <Script file="Subtitles.lua"/>
   <Script file="Move.lua"/>

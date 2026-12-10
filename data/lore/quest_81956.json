@@ -1,0 +1,68 @@
+{
+ "key": "quest:81956",
+ "type": "quest",
+ "name": "Conjurer's Codex",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81956
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Garion Wendell in Stormwind's Mage Quarter seeks magical works for the library's collection. Bringing a Conjurer's Codex helps expand its knowledge.",
+ "sections": [
+  {
+   "title": "Expanding the Collection",
+   "body": "Arcane texts are gathered in Stormwind to grow the library's holdings. You can bring a Conjurer's Codex to Garion Wendell to support those studies. If you come across more magical writings that might help, he welcomes those too.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the Library want?",
+   "aliases": [
+    "what to bring",
+    "library collection",
+    "conjurer's codex"
+   ],
+   "answer": "Garion Wendell in Stormwind's Mage Quarter is looking for magical works, such as a Conjurer's Codex, to add to the library's collection."
+  },
+  {
+   "q": "Why do they want the Conjurer's Codex?",
+   "aliases": [
+    "why bring codex",
+    "what is it for"
+   ],
+   "answer": "He wants to expand the library's knowledge and build up its holdings of magical writings."
+  },
+  {
+   "q": "Can I bring other magical works?",
+   "aliases": [
+    "more magical works",
+    "other books"
+   ],
+   "answer": "Yes, Garion Wendell welcomes any other magical works you discover that might benefit the library's collection."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "collection",
+  "conjurer's codex",
+  "garion wendell",
+  "knowledge",
+  "library",
+  "mage quarter",
+  "magical works",
+  "stormwind"
+ ],
+ "related": [
+  "subzone:mage-quarter",
+  "zone:stormwind"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conjurer's Codex"
+ ]
+}

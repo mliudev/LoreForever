@@ -1,0 +1,75 @@
+{
+ "key": "quest:7790",
+ "type": "quest",
+ "name": "River Ends",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7790
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Two Skyborne elves lie dead along Thondroril River, locked in a bitter struggle. Their bags and gear sit scattered across the shore, leaving no clear sign of what drove them to fight. You head upstream toward the river's source to look for answers.",
+ "sections": [
+  {
+   "title": "A Struggle on the Shore",
+   "body": "Along the banks of Thondroril River, two Skyborne elves have fought to the death. Such violence seems strange for a people known to be reserved. Their packs and gear lie strewn beside the water, as if a deal fell apart or a rival struck from ambush. To learn what sparked the bloodshed, you follow the river upstream toward its headwaters.",
+   "spoiler": 0
+  },
+  {
+   "title": "At the River's Source",
+   "body": "At the head of Thondroril River, badly decomposed remains rest on the damp bank. A torn scrap of black cloth with silver trim still catches the dim light. Whoever wore it may have been swept over the waterfall while swimming downstream. Those remains could be the very reason the two Skyborne came to the river.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who died along Thondroril River?",
+   "aliases": [
+    "who are the dead elves",
+    "two skyborne bodies",
+    "who fought by the river"
+   ],
+   "answer": "Two Skyborne elves died there, locked in combat to the very end. Their gear and bags were left scattered along the bank."
+  },
+  {
+   "q": "Why were the two Skyborne fighting?",
+   "aliases": [
+    "why did they fight",
+    "skyborne struggle reason",
+    "what happened to the elves"
+   ],
+   "answer": "No one knows for sure at the scene, though their scattered gear suggests a deal gone bad or an ambush by a rival. The clues point upstream toward the source of Thondroril River."
+  },
+  {
+   "q": "Where do you look for clues in River Ends?",
+   "aliases": [
+    "river ends where to go",
+    "where to search thondroril river",
+    "river ends quest location"
+   ],
+   "answer": "You follow Thondroril River upstream to its source. Anything washed down from the headwaters would have passed the spot where the two elves fell."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black cloth",
+  "elves",
+  "river ends",
+  "silver trim",
+  "skyborne",
+  "struggle",
+  "thondroril river",
+  "waterfall"
+ ],
+ "related": [
+  "subzone:thondroril-river",
+  "topic:skyborne"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: River Ends"
+ ]
+}

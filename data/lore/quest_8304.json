@@ -1,0 +1,65 @@
+{
+ "key": "quest:8304",
+ "type": "quest",
+ "name": "Dearest Natalia",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8304
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Mar'alith at Cenarion Hold in Silithus needs answers from Bronzebeard's Encampment. You are asked to travel south of Cenarion Hold and question the people living there. Once you have the information he seeks, you will return to Commander Mar'alith.",
+ "sections": [
+  {
+   "title": "Word from the South",
+   "body": "South of Cenarion Hold lies Bronzebeard's Encampment, where Commander Mar'alith has sent you to speak with the inhabitants. You are to question them and gather the information he requires in Silithus. When you have what he needs, you will make your way back to Cenarion Hold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for this information?",
+   "aliases": [
+    "who gives dearest natalia",
+    "who wants me to question them"
+   ],
+   "answer": "Commander Mar'alith at Cenarion Hold in Silithus is the one asking you to gather this information."
+  },
+  {
+   "q": "Where is Bronzebeard's Encampment?",
+   "aliases": [
+    "bronzebeard's encampment location",
+    "where to go for dearest natalia"
+   ],
+   "answer": "Bronzebeard's Encampment lies south of Cenarion Hold in Silithus."
+  },
+  {
+   "q": "What do I need to do at Bronzebeard's Encampment?",
+   "aliases": [
+    "what to do at the encampment",
+    "dearest natalia objectives"
+   ],
+   "answer": "You need to question the inhabitants of Bronzebeard's Encampment and then return to Commander Mar'alith with what you learn."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bronzebeard's encampment",
+  "cenarion hold",
+  "commander mar'alith",
+  "dearest natalia",
+  "silithus"
+ ],
+ "related": [
+  "npc:commander-mar-alith",
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dearest Natalia"
+ ]
+}

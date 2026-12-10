@@ -1,0 +1,64 @@
+{
+ "key": "quest:8391",
+ "type": "quest",
+ "name": "Claiming Arathi Basin",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8391
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Alliance needs resources from Arathi Basin. Your efforts there will help supply what the faction requires.",
+ "sections": [
+  {
+   "title": "Resources for the Alliance",
+   "body": "The Alliance looks to Arathi Basin for vital supplies. By fighting to claim the basin, you help secure the resources your allies need.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the Alliance want Arathi Basin?",
+   "aliases": [
+    "arathi basin resources",
+    "why claim arathi basin",
+    "alliance arathi basin"
+   ],
+   "answer": "The Alliance needs the resources found in Arathi Basin."
+  },
+  {
+   "q": "Who benefits from claiming Arathi Basin?",
+   "aliases": [
+    "who gets arathi basin resources",
+    "who is this for"
+   ],
+   "answer": "Your efforts in Arathi Basin help supply the Alliance with what it needs."
+  },
+  {
+   "q": "What is at stake in Arathi Basin?",
+   "aliases": [
+    "what happens in arathi basin",
+    "why fight in arathi basin"
+   ],
+   "answer": "Securing Arathi Basin provides the Alliance with needed resources."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "arathi basin",
+  "claiming arathi basin",
+  "resources",
+  "supplies"
+ ],
+ "related": [
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Claiming Arathi Basin"
+ ]
+}

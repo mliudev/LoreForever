@@ -1,0 +1,69 @@
+{
+ "key": "quest:92009",
+ "type": "quest",
+ "name": "Crate Expectations",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92009
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A crate of parts and baubles needs to reach Kaylaena Springwhisper in Mount Hyjal. Inverted mana cells sit padded at the bottom of the box, ready to discharge if they are bumped or left unstabilized. You have about two hours before the contents fizzle, so a slow ride up the mountain is best.",
+ "sections": [
+  {
+   "title": "Fragile Cargo",
+   "body": "The inverted mana cells packed at the bottom of the crate are unstable. They tend to discharge if jostled on the road, and they will fizzle out after about two hours if not stabilized in time. Taking a slow pace up Mount Hyjal keeps the shipment intact. If the canisters run down, you can return for a refill before setting out again. Kaylaena Springwhisper knows how to handle the cells once they arrive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where does the crate need to go?",
+   "aliases": [
+    "where to deliver crate",
+    "who gets the crate",
+    "kaylaena location"
+   ],
+   "answer": "You need to bring the crate of parts and baubles to Kaylaena Springwhisper in Mount Hyjal."
+  },
+  {
+   "q": "Why do I have to go slow?",
+   "aliases": [
+    "why walk",
+    "why not ride fast",
+    "mana cells discharge"
+   ],
+   "answer": "The crate holds inverted mana cells padded at the bottom. They tend to discharge if they get bumped along the way."
+  },
+  {
+   "q": "How long do the mana cells last?",
+   "aliases": [
+    "crate timer",
+    "how much time",
+    "cells fizzle"
+   ],
+   "answer": "It takes about two hours for the contents to fizzle if they are not stabilized in time. You can go back for a refill if you need the canisters topped off."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crate expectations",
+  "inverted mana cells",
+  "kaylaena springwhisper",
+  "mount hyjal",
+  "parts and baubles",
+  "winterspring"
+ ],
+ "related": [
+  "npc:kaylaena-springwhisper",
+  "zone:hyjal",
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Crate Expectations"
+ ]
+}

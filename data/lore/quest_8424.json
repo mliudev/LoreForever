@@ -1,0 +1,66 @@
+{
+ "key": "quest:8424",
+ "type": "quest",
+ "name": "War on the Shadowsworn",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8424
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Fallen Hero of the Horde wants you to strike against the Shadowsworn in the Blasted Lands. You are asked to slay their ranks across the region and bring word back to him.",
+ "sections": [
+  {
+   "title": "Against the Shadowsworn",
+   "body": "In the Blasted Lands, the Shadowsworn stand in the way of the Fallen Hero of the Horde. He sends you out to cut down their forces and return to him once the slaughter is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends me against the Shadowsworn?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking",
+    "fallen hero"
+   ],
+   "answer": "The Fallen Hero of the Horde sends you to fight the Shadowsworn and report back to him."
+  },
+  {
+   "q": "Where are the Shadowsworn?",
+   "aliases": [
+    "where to find shadowsworn",
+    "shadowsworn location"
+   ],
+   "answer": "The Shadowsworn are in the Blasted Lands."
+  },
+  {
+   "q": "What am I asked to do?",
+   "aliases": [
+    "what is the objective",
+    "what do i do"
+   ],
+   "answer": "You are asked to slay the Shadowsworn in the Blasted Lands and return to the Fallen Hero of the Horde."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted lands",
+  "fallen hero of the horde",
+  "horde",
+  "shadowsworn",
+  "war on the shadowsworn"
+ ],
+ "related": [
+  "npc:fallen-hero-of-the-horde",
+  "zone:blastedlands",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: War on the Shadowsworn"
+ ]
+}

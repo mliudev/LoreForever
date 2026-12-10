@@ -1,0 +1,67 @@
+{
+ "key": "quest:5085",
+ "type": "quest",
+ "name": "Mystery Goo",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5085
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Donova Snowden is waiting for your findings on the Winterfall furbolgs. They are growing more aggressive, and she hopes you have uncovered something.",
+ "sections": [
+  {
+   "title": "Findings for Donova Snowden",
+   "body": "The Winterfall furbolgs are becoming more aggressive, and Donova Snowden wants to know why. She is waiting for you to bring back whatever you have learned.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for my findings?",
+   "aliases": [
+    "who gives this quest",
+    "who wants findings",
+    "donova snowden"
+   ],
+   "answer": "Donova Snowden is waiting for you to report back with what you have learned."
+  },
+  {
+   "q": "What is happening with the Winterfall furbolgs?",
+   "aliases": [
+    "winterfall furbolgs",
+    "why winterfall aggressive",
+    "winterfall"
+   ],
+   "answer": "The Winterfall furbolgs are growing more aggressive, and Donova Snowden hopes your findings will shed light on it."
+  },
+  {
+   "q": "What does Donova Snowden suspect?",
+   "aliases": [
+    "deadwood camp",
+    "winterfall deadwood",
+    "what did i find"
+   ],
+   "answer": "Donova Snowden wonders whether the Winterfall furbolgs have been to the Deadwood camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deadwood camp",
+  "donova snowden",
+  "furbolg",
+  "mystery goo",
+  "winterfall"
+ ],
+ "related": [
+  "npc:donova-snowden",
+  "topic:furbolg"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mystery Goo"
+ ]
+}

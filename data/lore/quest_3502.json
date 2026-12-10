@@ -1,0 +1,63 @@
+{
+ "key": "quest:3502",
+ "type": "quest",
+ "name": "One Draenei's Junk...",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3502
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kum'isha is looking for Imperfect Draenethyst Fragments in the Blasted Lands. Any creature roaming those lands may carry a fragment, and you are asked to bring them to Kum'isha.",
+ "sections": [
+  {
+   "title": "Fragments in the Blasted Lands",
+   "body": "Across the Blasted Lands, Imperfect Draenethyst Fragments are scattered among the creatures that roam there. Any beast or foe in the region could be carrying one. Kum'isha wants these fragments brought back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for Imperfect Draenethyst Fragments?",
+   "aliases": [
+    "who wants draenethyst fragments",
+    "who is kum'isha"
+   ],
+   "answer": "Kum'isha is the one seeking Imperfect Draenethyst Fragments."
+  },
+  {
+   "q": "Where can I find Imperfect Draenethyst Fragments?",
+   "aliases": [
+    "where are draenethyst fragments",
+    "how to get imperfect draenethyst fragments"
+   ],
+   "answer": "You can find them in the Blasted Lands. Any creature in that region may be carrying a fragment."
+  },
+  {
+   "q": "What kind of creatures carry the fragments?",
+   "aliases": [
+    "which monsters have fragments",
+    "what drops draenethyst fragments"
+   ],
+   "answer": "Any sort of creature in the Blasted Lands might have an Imperfect Draenethyst Fragment on it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted lands",
+  "draenei",
+  "draenethyst",
+  "imperfect draenethyst fragments",
+  "kum'isha"
+ ],
+ "related": [
+  "zone:blastedlands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: One Draenei's Junk..."
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:98517",
+ "type": "quest",
+ "name": "Call of Fire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98517
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have returned to take part in an important rite. Those who called you are ready to begin.",
+ "sections": [
+  {
+   "title": "An Important Rite",
+   "body": "The speaker welcomes you back to their gathering. Everything is ready for the rite of fire, and they ask if you are prepared to begin.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I here?",
+   "aliases": [
+    "why call of fire",
+    "what is this quest",
+    "what is happening here"
+   ],
+   "answer": "You have returned to take part in an important rite. Those who summoned you are ready to begin."
+  },
+  {
+   "q": "Is the rite already underway?",
+   "aliases": [
+    "has it started",
+    "when does the rite start",
+    "are we ready"
+   ],
+   "answer": "Not yet. The speaker welcomes your return and asks if you are ready to start."
+  },
+  {
+   "q": "Who is speaking to me?",
+   "aliases": [
+    "who gives call of fire",
+    "who is this",
+    "who is asking"
+   ],
+   "answer": "The speaker is part of the group holding the rite, and they are glad to see you back."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "call of fire",
+  "fire",
+  "gathering",
+  "rite",
+  "ritual"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Call of Fire"
+ ]
+}

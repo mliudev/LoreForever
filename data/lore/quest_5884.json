@@ -1,0 +1,65 @@
+{
+ "key": "quest:5884",
+ "type": "quest",
+ "name": "Salve via Gathering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5884
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Corruption has taken hold in Felwood, and the land needs reclaiming. You are asked to gather what can be purified into Cenarion plant salve for the forest.",
+ "sections": [
+  {
+   "title": "Reclaiming Felwood",
+   "body": "Felwood suffers under corruption, and the work to take the forest back cannot wait. Every bit you gather can be purified and turned into Cenarion plant salve. With those doses in hand, you can head back into the woods to help restore the land.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Cenarion plant salve used for?",
+   "aliases": [
+    "what does the salve do",
+    "cenarion plant salve"
+   ],
+   "answer": "It is made from purified materials you gather and is used to help reclaim Felwood from corruption."
+  },
+  {
+   "q": "Why are you gathering materials in Felwood?",
+   "aliases": [
+    "why gather here",
+    "what is this for"
+   ],
+   "answer": "Everything you gather can be purified into salve to help take back the forest."
+  },
+  {
+   "q": "What happens after you bring the materials back?",
+   "aliases": [
+    "what do i get",
+    "next step in felwood"
+   ],
+   "answer": "The gathered materials are purified, and you receive doses of Cenarion plant salve to carry into the woods."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion plant salve",
+  "corruption",
+  "felwood",
+  "forest",
+  "gathering",
+  "salve"
+ ],
+ "related": [
+  "zone:felwood",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Salve via Gathering"
+ ]
+}

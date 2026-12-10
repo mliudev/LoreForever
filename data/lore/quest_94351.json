@@ -1,0 +1,66 @@
+{
+ "key": "quest:94351",
+ "type": "quest",
+ "name": "Craftsman's Writ: Frostsaber Boots",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94351
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ requests a pair of Frostsaber Boots for a waiting buyer. The note sets out the delivery place and the payment on offer, and it can be passed along to another hand. You only need to gather the boots and bring them with the writ to settle the deal.",
+ "sections": [
+  {
+   "title": "The buyer's terms",
+   "body": "The delivery place is marked on your map, and the buyer's payment waits there. This Craftsman's Writ for Frostsaber Boots is transferable, so anyone holding it may step in to fill the order. Keep the faded note with you when you bring the boots, or the trade cannot be settled.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "frostsaber boots writ",
+    "what do i need",
+    "craftsman writ items"
+   ],
+   "answer": "The faded note asks for one pair of Frostsaber Boots. You must bring the boots and the writ itself to the marked delivery spot."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Anyone who holds it can gather the boots and complete the delivery."
+  },
+  {
+   "q": "Where do I take the Frostsaber Boots?",
+   "aliases": [
+    "delivery location",
+    "where to deliver",
+    "frostsaber boots turn in"
+   ],
+   "answer": "The delivery spot is marked on your map. Bring both the boots and the writ there to receive the payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "boots",
+  "craftsman's writ",
+  "delivery",
+  "frostsaber boots",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Frostsaber Boots"
+ ]
+}

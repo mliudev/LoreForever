@@ -445,8 +445,15 @@ end
 --                      else play the playlist, or with an empty playlist everything narrated where you are
 --   shift-right-click  next narration in the playlist
 --   ctrl-right-click   with Live game info on: keep Willo's sky up, or hide it (LOR-1126)
+--   middle-click / alt-click   mute or unmute all narration (LOR-1846)
 local function buttonClick(button)
   local UI = ns.UI
+  if button == "MiddleButton" or ((button == "LeftButton" or button == "RightButton") and IsAltKeyDown and IsAltKeyDown()) then
+    local muted = ns.Voice.SetMuted(not ns.Voice.IsMuted())
+    say(muted and L["Narration muted. Middle-click or Alt-click the minimap button to unmute."]
+      or L["Narration unmuted."])
+    return
+  end
   if button == "RightButton" and IsControlKeyDown and IsControlKeyDown() and ns.Strip.On() then
     return ns.Strip.ToggleSky()
   end
@@ -498,9 +505,11 @@ local function buttonTooltip(self, anchor)
   local key = ns.Hooks.CurrentKey()
   T.Tip(key and string.format(L["Click to open (or press %s). Right-click for options."], key)
     or L["Click to open. Right-click for options."], "tipText")
+  if ns.Voice.IsMuted and ns.Voice.IsMuted() then T.Tip(L["Narration is muted."], "gold") end
   if ns.Voice.OnDemand() then T.Tip(L["Narration plays only when you press Play."], "tipDim") end
   T.Tip(L["Shift-click: play/pause your playlist"], "tipText")
   T.Tip(L["Shift-right-click: next narration"], "tipText")
+  T.Tip(L["Middle-click or Alt-click: mute/unmute narration"], "tipText")
   if ns.Journey.PictureShortcutsOn() then
     T.Tip(L["Ctrl-click: take a journey picture"], "tipText")
   end
@@ -547,8 +556,11 @@ local function addPlayingIndicator(b)
   b.fresh = fresh
   b:SetScript("OnClick", function(self, button)
     buttonClick(button)
-    -- Right after Ctrl-right-click the tooltip says what the next click does.
-    if button == "RightButton" and GameTooltip:IsOwned(self) then buttonTooltip(self, "ANCHOR_LEFT") end
+    -- Right after Ctrl-right-click or mute toggle the tooltip says what the next click does.
+    if (button == "RightButton" or button == "MiddleButton" or (IsAltKeyDown and IsAltKeyDown()))
+        and GameTooltip.IsOwned and GameTooltip:IsOwned(self) then
+      buttonTooltip(self, "ANCHOR_LEFT")
+    end
   end)
 end
 
@@ -557,6 +569,17 @@ function ns.SetButtonNew(n)
   ns.newPages = n
   local b = _G.LoreForeverMinimapButton
   if b and b.fresh then b.fresh:SetShown((n or 0) > 0) end
+end
+
+-- Called whenever global narration mute changes (Voice.SetMuted) or at minimap button init.
+function ns.SetButtonMuted(muted)
+  local b = _G.LoreForeverMinimapButton
+  if b and b.icon and b.icon.SetDesaturated then
+    b.icon:SetDesaturated(muted and true or false)
+  end
+  if b and GameTooltip and GameTooltip.IsOwned and GameTooltip:IsOwned(b) then
+    b:GetScript("OnEnter")(b)
+  end
 end
 
 -- Called whenever playback or the playlist changes (UI.UpdateNowPlaying), whatever caused it. An open tooltip is
@@ -614,6 +637,7 @@ function ns.MinimapButton()
   icon:SetTexture("Interface\\Icons\\INV_Misc_Book_09")
   icon:SetSize(17, 17)
   icon:SetPoint("TOPLEFT", 7, -6)
+  b.icon = icon
   -- Trim the icon's square edge; pressed, it shows whole (a slight push).
   local function crop(down)
     local d = down and 0 or 0.05
@@ -649,7 +673,7 @@ function ns.MinimapButton()
   b.place = place
   if Minimap.HookScript then Minimap:HookScript("OnSizeChanged", place) end
   b:RegisterForDrag("LeftButton")
-  b:RegisterForClicks("LeftButtonUp", "RightButtonUp")
+  b:RegisterForClicks("LeftButtonUp", "RightButtonUp", "MiddleButtonUp")
   b:SetScript("OnMouseDown", function() crop(true) end)
   b:SetScript("OnMouseUp", function() crop(false) end)
   -- Drag it around the ring (the angle is saved per character), e.g. off another add-on's button.
@@ -672,6 +696,7 @@ function ns.MinimapButton()
   b:SetScript("OnEnter", function(self) buttonTooltip(self, "ANCHOR_LEFT") end)
   b:SetScript("OnLeave", function() GameTooltip:Hide() end)
   ns.SetButtonsPlaying(ns.UI.IsBusy())
+  ns.SetButtonMuted(ns.Voice and ns.Voice.IsMuted and ns.Voice.IsMuted())
   ns.SetButtonNew(ns.newPages)
 end
 
@@ -695,6 +720,16 @@ local function welcome()
     say(string.format(L["Lore Forever is in %s, your WoW client's language. To pick another language: /lore lang, or Language in /lore options."],
       ns.lang.name or ns.lang.locale))
   end
+end
+
+local SVC_INTERACTIONS = { "Merchant", "Trainer", "Taxi", "Banker", "Auctioneer", "GuildBanker", "Stablemaster", "Binder" }
+local function isServiceInteraction(kind)
+  local E = _G.Enum and _G.Enum.PlayerInteractionType
+  if type(E) ~= "table" or kind == nil then return false end
+  for _, name in ipairs(SVC_INTERACTIONS) do
+    if E[name] ~= nil and E[name] == kind then return true end
+  end
+  return false
 end
 
 events:SetScript("OnEvent", function(_, event, arg1, ...)
@@ -738,6 +773,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
     Guard(ns.Collection.Init)   -- the pages this character has found (Collection.lua)
     Guard(ns.Slip.Init)   -- the note when you find a new page (Slip.lua)
     Guard(ns.Voice.Init)
+    if ns.NpcGreetings then Guard(ns.NpcGreetings.Init) end
     Guard(ns.WhatsNew.Init)   -- the first login of a new version: what's new in it (WhatsNew.lua)
     Guard(ns.Strip.SyncWillo)   -- Willo's newer Live game info choice beats an older one made here (Strip.lua, LOR-676)
     Guard(ns.Strip.HideOnce)    -- whoever kept the sky up goes hidden once, and is told (LOR-1126)
@@ -784,6 +820,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
   elseif event == "PLAYER_REGEN_DISABLED" then
     ns.Hooks.OnCombat()
     ns.Voice.OnCombatStart()   -- in a group dungeon or raid, what started by itself waits for the next calm
+    if ns.NpcGreetings and ns.NpcGreetings.OnCombatStart then ns.NpcGreetings.OnCombatStart() end
   elseif event == "PLAYER_REGEN_ENABLED" then
     ns.Voice.OnCombatEnded()
     ns.Voice.OnCombatOver()
@@ -806,9 +843,11 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
     local b = ns.Hooks.questDialogButton
     ns.Voice.OnQuestFrame(kind, b and b.key)
     ns.Hooks.UpdateQuestPlayButton()
+    if ns.NpcGreetings then ns.NpcGreetings.OnShow("quest") end
   elseif event == "QUEST_FINISHED" then
     -- Also fires between a quest's pages; only a window that stays closed stops its page.
     ns.Voice.OnQuestFinishing()
+    if ns.NpcGreetings then ns.NpcGreetings.OnClosing("quest") end
     C_Timer.After(0.2, function()
       ns.Voice.OnNpcWindowClosed()
       if not (_G.QuestFrame and QuestFrame:IsShown()) then
@@ -826,11 +865,14 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
       ns.Voice.OnNpcWindow()
       ns.Voice.OnOtherVoice("gossip")
     end
+    if ns.NpcGreetings then ns.NpcGreetings.OnShow("gossip") end
   elseif event == "QUEST_GREETING" then
     ns.Voice.OnNpcWindow()   -- the NPC greets you aloud: a quest page waits for it (LOR-1238)
     ns.Voice.OnOtherVoice("gossip")   -- another add-on reading what they say: what started by itself makes way
+    if ns.NpcGreetings then ns.NpcGreetings.OnShow("quest_greeting") end
   elseif event == "GOSSIP_CLOSED" then
     if ns.GossipVoice then ns.GossipVoice.OnClosing() end
+    if ns.NpcGreetings then ns.NpcGreetings.OnClosing("gossip") end
     C_Timer.After(0.2, function()
       ns.Voice.OnNpcWindowClosed()
       if ns.GossipVoice and not (_G.GossipFrame and GossipFrame:IsShown()) then
@@ -838,6 +880,18 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
       end
       ns.Voice.OnTalkOver()
     end)
+  elseif event == "MERCHANT_SHOW" or event == "TRAINER_SHOW" or event == "TAXIMAP_OPENED"
+      or event == "BANKFRAME_OPENED" or event == "AUCTION_HOUSE_SHOW" or event == "GUILDBANKFRAME_OPENED"
+      or event == "STABLE_SHOW" or event == "BINDER_CONFIRM" then
+    if ns.NpcGreetings then ns.NpcGreetings.OnShow("svc") end
+  elseif event == "PLAYER_INTERACTION_MANAGER_FRAME_SHOW" then
+    if ns.NpcGreetings and isServiceInteraction(arg1) then ns.NpcGreetings.OnShow("svc") end
+  elseif event == "MERCHANT_CLOSED" or event == "TRAINER_CLOSED" or event == "TAXIMAP_CLOSED"
+      or event == "BANKFRAME_CLOSED" or event == "AUCTION_HOUSE_CLOSED" or event == "GUILDBANKFRAME_CLOSED"
+      or event == "STABLE_CLOSED" then
+    if ns.NpcGreetings then ns.NpcGreetings.OnClosing("svc") end
+  elseif event == "PLAYER_INTERACTION_MANAGER_FRAME_HIDE" then
+    if ns.NpcGreetings and isServiceInteraction(arg1) then ns.NpcGreetings.OnClosing("svc") end
   elseif event == "ITEM_TEXT_READY" then
     ns.Voice.ReadBookPage()   -- a book, letter or plaque page is showing
     ns.Hooks.UpdateBookButton()
@@ -856,6 +910,10 @@ for _, e in ipairs({ "ADDON_LOADED", "PLAYER_LOGIN", "PLAYER_ENTERING_WORLD", "Z
   "ZONE_CHANGED_NEW_AREA", "QUEST_LOG_UPDATE", "BAG_UPDATE_DELAYED", "SKILL_LINES_CHANGED", "QUEST_DETAIL",
   "QUEST_PROGRESS", "QUEST_COMPLETE", "QUEST_FINISHED", "QUEST_GREETING", "GOSSIP_SHOW", "GOSSIP_CLOSED", "ITEM_TEXT_READY",
   "ITEM_TEXT_CLOSED",
+  "MERCHANT_SHOW", "MERCHANT_CLOSED", "TRAINER_SHOW", "TRAINER_CLOSED", "TAXIMAP_OPENED", "TAXIMAP_CLOSED",
+  "BANKFRAME_OPENED", "BANKFRAME_CLOSED", "AUCTION_HOUSE_SHOW", "AUCTION_HOUSE_CLOSED", "GUILDBANKFRAME_OPENED",
+  "GUILDBANKFRAME_CLOSED", "STABLE_SHOW", "STABLE_CLOSED", "BINDER_CONFIRM",
+  "PLAYER_INTERACTION_MANAGER_FRAME_SHOW", "PLAYER_INTERACTION_MANAGER_FRAME_HIDE",
   "PLAYER_TARGET_CHANGED", "PLAYER_CONTROL_LOST", "PLAYER_CONTROL_GAINED",
   "PLAYER_REGEN_DISABLED", "PLAYER_REGEN_ENABLED", "PLAYER_LOGOUT",
   "CINEMATIC_START", "CINEMATIC_STOP", "PLAY_MOVIE", "STOP_MOVIE", "TALKINGHEAD_REQUESTED", "TALKINGHEAD_CLOSE",
@@ -962,6 +1020,7 @@ SlashCmdList.LOREFOREVER = function(msg)
     say(L["/lore stop - stop narration (Play carries on); /lore next - skip to the next one; /lore clear - clear what's waiting (keeps what you added)"])
     say(L["/lore autoplay - stories as you find them on/off"])
     say(L["/lore ondemand - narration only when you press Play on/off"])
+    say(L["/lore mute - mute or unmute all narration; /lore mutequest [id] - exclude a quest; /lore unmute [npc] - unmute NPCs"])
     say(L["/lore voice - list narration voices; /lore voice <number or name> - switch (auto: default, none: off)"])
     say(L["/lore report - tell us the last answer was wrong (or click the cross under any answer)"])
     say(L["/lore ctx | export | visits | stats - what Lore Forever sees, for bug reports and playtests"])
@@ -1035,6 +1094,69 @@ SlashCmdList.LOREFOREVER = function(msg)
   elseif cmd == "ondemand" then
     say(ns.Voice.SetOnDemand(not ns.Voice.OnDemand()) and L["Narration plays only when you press Play."]
       or L["Narration plays by itself again, as your options say."])
+  elseif cmd == "mute" then
+    local muted = ns.Voice.SetMuted(not ns.Voice.IsMuted())
+    say(muted and L["Narration muted. Middle-click or Alt-click the minimap button to unmute."]
+      or L["Narration unmuted."])
+  elseif cmd == "mutequest" or cmd:match("^mutequest%s") then
+    local arg = msg:match("^%S+%s*(.-)$")
+    local low = arg:lower()
+    if low == "reset" then
+      ns.Voice.ResetExcludedQuests()
+      say(L["Restored default excluded quests."])
+    elseif low == "clear" then
+      local n = ns.Voice.ClearExcludedQuests()
+      say(string.format(L["Cleared %d excluded quest(s)."], n))
+    else
+      local qid = tonumber(arg)
+      if not qid and arg == "" then
+        qid = ns.Voice.questOpen or (GetQuestID and GetQuestID())
+        if not qid or qid == 0 then
+          local t = ns.UI and ns.UI.activeTarget
+          qid = t and (tonumber(t.quest) or tonumber(tostring(t.id or ""):match("^questtext:(%d+):"))
+            or tonumber(tostring(t.key or ""):match("^quest:(%d+)#")))
+        end
+        if not qid or qid == 0 then
+          local c = ns.Voice.lastClip
+          qid = c and tonumber(tostring(c.id or ""):match("^quest:(%d+)#"))
+        end
+      end
+      if qid and qid > 0 then
+        local ex = ns.Voice.SetQuestExcluded(qid, not ns.Voice.IsQuestExcluded(qid))
+        local title = ns.Voice.QuestTitle and ns.Voice.QuestTitle(qid) or ("Quest #" .. qid)
+        say(string.format(ex and L["Muted quest: %s."] or L["Unmuted quest: %s."], title))
+      else
+        local list = ns.Voice.ExcludedQuests and ns.Voice.ExcludedQuests() or {}
+        say(string.format(L["%d excluded quest(s). Usage: /lore mutequest <questID> | reset | clear"], #list))
+      end
+    end
+  elseif cmd == "unmutequest" or cmd:match("^unmutequest%s") then
+    local arg = msg:match("^%S+%s*(.-)$")
+    local qid = tonumber(arg) or ns.Voice.questOpen or (GetQuestID and GetQuestID())
+    if qid and qid > 0 then
+      ns.Voice.SetQuestExcluded(qid, false)
+      local title = ns.Voice.QuestTitle and ns.Voice.QuestTitle(qid) or ("Quest #" .. qid)
+      say(string.format(L["Unmuted quest: %s."], title))
+    else
+      say(L["Usage: /lore unmutequest <questID>"])
+    end
+  elseif cmd == "unmute" or cmd:match("^unmute%s") then
+    local arg = msg:match("^%S+%s*(.-)$")
+    if arg == "" or arg:lower() == "all" then
+      local n = ns.Voice.ClearMutedNpcs()
+      if n > 0 then
+        say(string.format(n == 1 and L["Unmuted %d NPC."] or L["Unmuted %d NPCs."], n))
+      else
+        say(L["No NPCs are muted."])
+      end
+    else
+      local who = ns.Voice.UnmuteNpcByQuery(arg)
+      if who then
+        say(string.format(L["Unmuted %s."], who))
+      else
+        say(string.format(L["No muted NPC matching \"%s\"."], arg))
+      end
+    end
   elseif cmd == "live" then
     ns.Strip.Choose(not ns.Strip.On())   -- (on from Willo's yes: this turns it off, and the add-on's choice wins)
     if ns.Options.panel and ns.Options.panel.updateWillo then ns.Options.panel.updateWillo() end

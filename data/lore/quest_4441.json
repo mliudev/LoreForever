@@ -1,0 +1,71 @@
+{
+ "key": "quest:4441",
+ "type": "quest",
+ "name": "Felbound Ancients",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4441
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eridan needs blessed water from the Temple of the Moon in Darnassus. He gives you Eridan's Vial to fill there. Once it is full, you bring the Vial of Blessed Water back to him.",
+ "sections": [
+  {
+   "title": "Water for Eridan",
+   "body": "Your journey takes you to Darnassus, where the Temple of the Moon stands. There, you use Eridan's Vial to gather a Vial of Blessed Water. When you have it, Eridan is waiting for your return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I get the blessed water?",
+   "aliases": [
+    "where is the water",
+    "where to fill eridan's vial",
+    "blessed water location"
+   ],
+   "answer": "You gather the Vial of Blessed Water at the Temple of the Moon in Darnassus."
+  },
+  {
+   "q": "What do I use to collect the water?",
+   "aliases": [
+    "how to collect blessed water",
+    "eridan's vial",
+    "what item do i use"
+   ],
+   "answer": "You use Eridan's Vial at the Temple of the Moon to fill it with blessed water."
+  },
+  {
+   "q": "Who do I bring the filled vial back to?",
+   "aliases": [
+    "who wants the vial",
+    "where to return vial",
+    "who is asking for water"
+   ],
+   "answer": "You bring the Vial of Blessed Water back to Eridan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blessed water",
+  "darnassus",
+  "eridan",
+  "eridan's vial",
+  "felbound ancients",
+  "temple of the moon",
+  "vial of blessed water"
+ ],
+ "related": [
+  "zone:darnassus",
+  "subzone:temple-of-the-moon",
+  "quest:2519",
+  "quest:98397"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Felbound Ancients"
+ ]
+}

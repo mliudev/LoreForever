@@ -1,0 +1,72 @@
+{
+ "key": "quest:98477",
+ "type": "quest",
+ "name": "Unstable Magic",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98477
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nuara Tremorhoof needs help studying a strange disturbance in the Elemental Plane. Experienced shaman feel this distortion when they scry across to other realms. She gives you an Elemental Attractor to gather ten Motes of Unstable Magic from powerful foes and skilled spellcasters.",
+ "sections": [
+  {
+   "title": "Disturbance Beyond the Veil",
+   "body": "When seasoned shaman scry into the Elemental Plane, they sense a jarring ripple between realms. Nuara Tremorhoof wants to understand what causes this shift. She sends you out with an Elemental Attractor to draw motes of unstable magic from strong entities and gifted spellcasters, then bring ten of them back for study.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is nuara tremorhoof?",
+   "aliases": [
+    "nuara tremorhoof",
+    "who gives unstable magic"
+   ],
+   "answer": "Nuara Tremorhoof is the one seeking to study the disturbance in the Elemental Plane. She asks adventurers to gather Motes of Unstable Magic for her research."
+  },
+  {
+   "q": "what is the elemental attractor for?",
+   "aliases": [
+    "elemental attractor",
+    "how to get motes of unstable magic"
+   ],
+   "answer": "You use the Elemental Attractor to draw Motes of Unstable Magic from skilled spellcasters and other powerful entities. Nuara Tremorhoof needs ten of these motes to study."
+  },
+  {
+   "q": "why do shaman care about this disturbance?",
+   "aliases": [
+    "why shaman",
+    "elemental plane distortion"
+   ],
+   "answer": "Experienced shaman feel a distortion when they scry the Elemental Plane and cross into other realms of existence. Nuara Tremorhoof hopes to learn more about what causes it."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Shaman",
+   "text": "As a shaman, you know how scrying the Elemental Plane feels, and Nuara Tremorhoof's work touches that same disturbance."
+  }
+ ],
+ "keywords": [
+  "distortion",
+  "elemental attractor",
+  "elemental plane",
+  "motes of unstable magic",
+  "nuara tremorhoof",
+  "scrying",
+  "shaman",
+  "unstable magic"
+ ],
+ "related": [
+  "topic:elemental-plane",
+  "topic:shaman"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unstable Magic"
+ ]
+}

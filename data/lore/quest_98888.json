@@ -1,0 +1,72 @@
+{
+ "key": "quest:98888",
+ "type": "quest",
+ "name": "Conflict at Darkspear Islands",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98888
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fighting never stops on the Darkspear Islands. The Horde is locked in a struggle against the Theramore Expeditionary Force, an Alliance presence on the islands. Your help is needed to break their hold and secure the islands for the Horde.",
+ "sections": [
+  {
+   "title": "Battle for the Islands",
+   "body": "The Theramore Expeditionary Force has brought Alliance arms to the Darkspear Islands. The Horde refuses to yield the territory, and the fighting goes on without rest. By joining the battle, you can help drive the Alliance forces back and claim control for the Horde.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is the Horde fighting on the Darkspear Islands?",
+   "aliases": [
+    "who is theramore expeditionary force",
+    "enemies on darkspear islands",
+    "who are we fighting"
+   ],
+   "answer": "The Horde is fighting the Theramore Expeditionary Force, an Alliance force operating on the Darkspear Islands."
+  },
+  {
+   "q": "Why does the Horde want you to fight on the Darkspear Islands?",
+   "aliases": [
+    "why fight on darkspear islands",
+    "purpose of darkspear islands fight"
+   ],
+   "answer": "The Horde seeks to destroy the Theramore Expeditionary Force and gain control of the Darkspear Islands."
+  },
+  {
+   "q": "What is happening on the Darkspear Islands?",
+   "aliases": [
+    "darkspear islands conflict",
+    "what is going on here"
+   ],
+   "answer": "Ceaseless fighting rages between the Horde and the Alliance's Theramore Expeditionary Force for control of the islands."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a member of the Horde, you are called to push back the Alliance's Theramore Expeditionary Force and secure the Darkspear Islands."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "conflict",
+  "darkspear islands",
+  "horde",
+  "islands",
+  "theramore expeditionary force"
+ ],
+ "related": [
+  "zone:darkspearislands",
+  "topic:horde",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conflict at Darkspear Islands"
+ ]
+}

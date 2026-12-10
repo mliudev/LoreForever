@@ -1,0 +1,62 @@
+{
+ "key": "quest:94278",
+ "type": "quest",
+ "name": "Craftsman's Writ: Golden Scale Gauntlets",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94278
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks you to bring one pair of Golden Scale Gauntlets to a waiting buyer. The note names the delivery spot and the payment, and it can pass from hand to hand. Keep the writ with you until the deal is done.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Ink on the parchment marks where a buyer waits for a pair of Golden Scale Gauntlets. You need to gather the gauntlets, carry them to the spot shown on your map, and hold onto this writ to settle the sale. Because the note is transferable, anyone who brings both the gauntlets and the paper can claim the payment.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "golden scale gauntlets writ"
+   ],
+   "answer": "The writ asks for one pair of Golden Scale Gauntlets. You must bring both the gauntlets and the writ itself to the delivery spot."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade writ"
+   ],
+   "answer": "Yes, the note at the bottom states that the writ is transferable. Anyone holding it can complete the delivery."
+  },
+  {
+   "q": "Where do I take the gauntlets?",
+   "aliases": [
+    "delivery location",
+    "where to deliver"
+   ],
+   "answer": "The writ lists the delivery spot, which is marked on your map. Bring the gauntlets there with the paper in hand."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "gauntlets",
+  "golden scale gauntlets",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Golden Scale Gauntlets"
+ ]
+}

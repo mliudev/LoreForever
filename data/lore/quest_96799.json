@@ -1,0 +1,79 @@
+{
+ "key": "quest:96799",
+ "type": "quest",
+ "name": "A Heavy Responsibility",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96799
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lieutenant Connar learns from you that Sergeant Danneth has an orphaned nephew in Dalaran. Connar suggests you speak with Danneth at Nethergarde Keep, and gives his blessing for Danneth to take leave and collect the boy once he has recovered.",
+ "sections": [
+  {
+   "title": "News at Nethergarde Keep",
+   "body": "You bring word to Nethergarde Keep of an orphaned boy in Dalaran. Lieutenant Connar hears you out and says you should speak with Sergeant Danneth yourself. Connar doubts Danneth is the parenting sort, yet he agrees to grant him leave to fetch the child once he is well.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Brother's Child",
+   "body": "Sergeant Danneth is stunned to learn that he has a nephew in Dalaran. He never knew his brother Denric had a child, and the news is a great deal for him to take in.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Lieutenant Connar?",
+   "aliases": [
+    "connar",
+    "who is connar"
+   ],
+   "answer": "Lieutenant Connar is an officer at Nethergarde Keep who hears your news about Sergeant Danneth's nephew. He grants Danneth leave to go collect the boy once Danneth has recovered."
+  },
+  {
+   "q": "Where is Sergeant Danneth?",
+   "aliases": [
+    "where is danneth",
+    "find danneth"
+   ],
+   "answer": "Sergeant Danneth is at Nethergarde Keep, where Lieutenant Connar sends you to speak with him."
+  },
+  {
+   "q": "Why does Danneth need leave?",
+   "aliases": [
+    "why leave",
+    "danneth leave"
+   ],
+   "answer": "Danneth has an orphaned nephew in Dalaran. Lieutenant Connar gives him permission to take leave and bring the boy back once he is well."
+  },
+  {
+   "q": "Who is the boy in Dalaran?",
+   "aliases": [
+    "orphaned nephew",
+    "boy in dalaran"
+   ],
+   "answer": "The boy in Dalaran is Sergeant Danneth's orphaned nephew. You have come to Nethergarde Keep to tell Danneth about him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a heavy responsibility",
+  "dalaran",
+  "denric",
+  "lieutenant connar",
+  "nephew",
+  "nethergarde keep",
+  "sergeant danneth"
+ ],
+ "related": [
+  "subzone:nethergarde-keep",
+  "subzone:dalaran"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Heavy Responsibility"
+ ]
+}

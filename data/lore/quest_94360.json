@@ -1,0 +1,67 @@
+{
+ "key": "quest:94360",
+ "type": "quest",
+ "name": "Craftsman's Writ: Soul Pouch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94360
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Soul Pouch, with payment waiting at the delivery spot. The note is transferable, so anyone holding it can fill the order and collect what is owed.",
+ "sections": [
+  {
+   "title": "The Faded Order",
+   "body": "Written in faded ink, the note asks for a single Soul Pouch. It names both the delivery spot and the payment promised for the work. Anyone who carries the writ can step in to complete the trade, as long as the paper stays in hand when the goods arrive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what do i need for this writ",
+    "soul pouch writ items",
+    "what is requested"
+   ],
+   "answer": "The note requests one Soul Pouch. You must also keep the writ itself in your possession when you make the delivery."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable. Anyone holding it can deliver the pouch and complete the trade."
+  },
+  {
+   "q": "Who takes the delivery?",
+   "aliases": [
+    "who is the customer",
+    "who do i give the pouch to",
+    "imp master"
+   ],
+   "answer": "An imp meets you at the delivery spot to seal the deal while his master is away. He takes the pouch for his master's shards and warns you to leave before he changes his mind about eating you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "imp",
+  "shards",
+  "soul pouch",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Soul Pouch"
+ ]
+}

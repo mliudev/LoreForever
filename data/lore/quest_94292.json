@@ -1,0 +1,75 @@
+{
+ "key": "quest:94292",
+ "type": "quest",
+ "name": "Craftsman's Writ: Comfortable Leather Hat",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94292
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks for a Comfortable Leather Hat, naming the delivery spot and the pay. The note is transferable, so anyone holding it can fill the order. You just need to bring one Comfortable Leather Hat and the writ itself to the customer.",
+ "sections": [
+  {
+   "title": "A Faded Leather Order",
+   "body": "Someone has written out an order in faded ink for one Comfortable Leather Hat. The note lists where to bring the hat and what the buyer will pay. Because the writ is transferable, any traveler carrying it can make the trade. Bring both the hat and the writ to the marked spot to settle the deal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "what does this writ ask for?",
+   "aliases": [
+    "what do i need to bring",
+    "what item is requested",
+    "comfortable leather hat writ"
+   ],
+   "answer": "The writ asks for one Comfortable Leather Hat. You also need to keep the writ itself with you to complete the trade."
+  },
+  {
+   "q": "can anyone complete this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can someone else do this",
+    "tradeable writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Anyone who holds it can deliver the hat and collect the payment."
+  },
+  {
+   "q": "where do i deliver the hat?",
+   "aliases": [
+    "where does this go",
+    "delivery location",
+    "where is the customer"
+   ],
+   "answer": "The note gives the delivery location, which is marked on your map. Bring the Comfortable Leather Hat and the writ there to meet the customer."
+  },
+  {
+   "q": "why is the pay modest?",
+   "aliases": [
+    "why not more coin",
+    "payment details",
+    "what does the customer say"
+   ],
+   "answer": "The customer explains that they want a comfortable hat, yet they also need to keep some coin in their pockets for future goods and services."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "comfortable leather hat",
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "leather hat",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Comfortable Leather Hat"
+ ]
+}

@@ -237,7 +237,10 @@ function GV.ResolveClip()
     local clipId = PREFIX .. npcLower .. "#" .. fp
     local hash = gossipDB[clipId]
     if hash and GV.PathsFor(clipId, hash, true) then
-      return { id = clipId, key = clipId, label = npcName, text = rawText }
+      local npcId, resolvedName
+      if V.GossipNpc then npcId, resolvedName = V.GossipNpc() end
+      return { id = clipId, key = clipId, label = npcName, text = rawText,
+        npcId = npcId, npcName = resolvedName or npcName }
     end
   end
   return nil
@@ -308,6 +311,7 @@ end
 function GV.StartAuto(target)
   local V, UI = ns.Voice, ns.UI
   if not (target and V and UI and UI.frame) then return end
+  if (V.IsMuted and V.IsMuted()) or (V.IsNpcMuted and V.IsNpcMuted(target.npcId, target.npcName)) then return end
   if V.OnDemand() or not V.QuestDialogue() or V.GameTalking() or shouldYield() then return end
   if V.openPages[target.id] or UI.playingId == target.id or (UI.QueuedLine and UI.QueuedLine(target.id)) then
     return
@@ -359,6 +363,7 @@ function GV.OnShow()
   GV.UpdateButton(target or false)
 
   if not (target and UI and UI.frame) then return end
+  if (V.IsMuted and V.IsMuted()) or (V.IsNpcMuted and V.IsNpcMuted(target.npcId, target.npcName)) then return end
   if V.OnDemand() or not V.QuestDialogue() or V.GameTalking() or shouldYield() then return end
   if V.openPages[target.id] or UI.playingId == target.id or (UI.QueuedLine and UI.QueuedLine(target.id)) then
     return

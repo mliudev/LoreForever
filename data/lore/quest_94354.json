@@ -1,0 +1,67 @@
+{
+ "key": "quest:94354",
+ "type": "quest",
+ "name": "Craftsman's Writ: Runecloth Boots",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94354
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for a pair of Runecloth Boots and names a buyer waiting for delivery. The note is transferable, and you must carry it with you to settle the deal. Whoever brings the boots to the marked spot will collect the promised payment.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "A customer at the spot marked on your map is waiting for a pair of Runecloth Boots. The order comes from a transferable craftsman's writ, penned in faded ink with terms for delivery and payment. Keep the note in your possession when you arrive, for you cannot complete the trade without it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what items needed",
+    "runecloth boots writ",
+    "what to deliver"
+   ],
+   "answer": "The writ asks for a single pair of Runecloth Boots, to be delivered to the customer at the location marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ",
+    "give writ away"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "need writ in bag",
+    "keep note for delivery",
+    "complete transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the boots, or you cannot complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "gorzeeki",
+  "runecloth boots",
+  "transferable",
+  "writ"
+ ],
+ "related": [
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Runecloth Boots"
+ ]
+}

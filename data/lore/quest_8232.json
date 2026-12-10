@@ -1,0 +1,69 @@
+{
+ "key": "quest:8232",
+ "type": "quest",
+ "name": "The Green Drake",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8232
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ogtinc waits atop the cliffs of Azshara for the Tooth of Morphaz. He seeks an adventurer willing to bring him this trophy.",
+ "sections": [
+  {
+   "title": "Atop the Cliffs",
+   "body": "Northeast of the Ruins of Eldarath, Ogtinc makes his home high on the cliffs of Azshara. He asks you to seek out the Tooth of Morphaz and carry it back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Ogtinc?",
+   "aliases": [
+    "ogtinc location",
+    "where to find ogtinc",
+    "where is ogtinc in azshara"
+   ],
+   "answer": "Ogtinc lives atop the cliffs in Azshara, northeast of the Ruins of Eldarath."
+  },
+  {
+   "q": "What does Ogtinc want?",
+   "aliases": [
+    "what is the green drake quest",
+    "what to bring ogtinc",
+    "tooth of morphaz"
+   ],
+   "answer": "He asks you to bring him the Tooth of Morphaz."
+  },
+  {
+   "q": "What does Ogtinc offer in return?",
+   "aliases": [
+    "ogtinc reward",
+    "why help ogtinc",
+    "old ways gifts"
+   ],
+   "answer": "For learning the old ways, Ogtinc offers gifts from his own past."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "ogtinc",
+  "old ways",
+  "ruins of eldarath",
+  "the green drake",
+  "tooth of morphaz"
+ ],
+ "related": [
+  "npc:ogtinc",
+  "zone:azshara",
+  "subzone:ruins-of-eldarath"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Green Drake"
+ ]
+}

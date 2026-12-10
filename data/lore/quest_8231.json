@@ -1,0 +1,65 @@
+{
+ "key": "quest:8231",
+ "type": "quest",
+ "name": "Wavethrashing",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8231
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ogtinc in Azshara is asking for six Wavethrasher Scales. He waits atop the cliffs northeast of the Ruins of Eldarath, and you are sent to bring them to him.",
+ "sections": [
+  {
+   "title": "Scales for Ogtinc",
+   "body": "Atop the cliffs northeast of the Ruins of Eldarath, Ogtinc makes his home in Azshara. He seeks six Wavethrasher Scales, and you are asked to gather them and bring them to his cliffside post.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Ogtinc?",
+   "aliases": [
+    "ogtinc location",
+    "where to find ogtinc"
+   ],
+   "answer": "Ogtinc lives in Azshara, atop the cliffs northeast of the Ruins of Eldarath."
+  },
+  {
+   "q": "What does Ogtinc want?",
+   "aliases": [
+    "wavethrashing",
+    "what to bring ogtinc"
+   ],
+   "answer": "Ogtinc is asking for six Wavethrasher Scales."
+  },
+  {
+   "q": "How many Wavethrasher Scales are needed?",
+   "aliases": [
+    "how many scales",
+    "wavethrasher scales count"
+   ],
+   "answer": "You need to bring six Wavethrasher Scales to Ogtinc."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "ogtinc",
+  "ruins of eldarath",
+  "wavethrasher scales",
+  "wavethrashing"
+ ],
+ "related": [
+  "npc:ogtinc",
+  "zone:azshara",
+  "subzone:ruins-of-eldarath"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wavethrashing"
+ ]
+}

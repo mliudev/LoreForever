@@ -1,0 +1,70 @@
+{
+ "key": "quest:5094",
+ "type": "quest",
+ "name": "A Call to Arms: The Plaguelands!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5094
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Executor Derrington is looking for capable travelers at the Bulwark. You are called to travel east of Tirisfal Glade and the Undercity to report to his base camp.",
+ "sections": [
+  {
+   "title": "Reporting to the Bulwark",
+   "body": "The road leads east from Tirisfal Glade and the Undercity toward the Bulwark. High Executor Derrington holds a base camp there, and you are needed to seek him out.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is High Executor Derrington?",
+   "aliases": [
+    "derrington location",
+    "where to find derrington",
+    "high executor derrington"
+   ],
+   "answer": "High Executor Derrington is at his base camp at the Bulwark. You can reach it by heading east of Tirisfal Glade and the Undercity."
+  },
+  {
+   "q": "Where is the Bulwark?",
+   "aliases": [
+    "bulwark location",
+    "how to get to bulwark",
+    "where is the bulwark"
+   ],
+   "answer": "The Bulwark lies east of Tirisfal Glade and the Undercity."
+  },
+  {
+   "q": "Who am I supposed to meet for this quest?",
+   "aliases": [
+    "who to talk to",
+    "who is at the bulwark",
+    "a call to arms plaguelands"
+   ],
+   "answer": "You are sent to meet High Executor Derrington at his base camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bulwark",
+  "call to arms",
+  "derrington",
+  "high executor derrington",
+  "plaguelands",
+  "tirisfal glade",
+  "undercity"
+ ],
+ "related": [
+  "npc:high-executor-derrington",
+  "subzone:bulwark",
+  "zone:undercity"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Call to Arms: The Plaguelands!"
+ ]
+}

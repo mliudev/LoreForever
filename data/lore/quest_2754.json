@@ -1,0 +1,68 @@
+{
+ "key": "quest:2754",
+ "type": "quest",
+ "name": "Horns of Frenzy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2754
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Orokk Omosh in Orgrimmar seeks a traveler to supply him with weapons and armor. He asks you to bring him two Solid Iron Mauls, two Silvered Bronze Boots, and two Silvered Bronze Gauntlets.",
+ "sections": [
+  {
+   "title": "Arms for Orokk",
+   "body": "In the city of Orgrimmar, Orokk Omosh has put out a call for specific iron and bronze pieces. Two Solid Iron Mauls are needed, along with two Silvered Bronze Boots and two Silvered Bronze Gauntlets, all to be delivered to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for this gear?",
+   "aliases": [
+    "who wants the mauls",
+    "who is orokk omosh",
+    "who do i bring these to"
+   ],
+   "answer": "Orokk Omosh is the one asking for the gear. You can find him in Orgrimmar."
+  },
+  {
+   "q": "What does Orokk Omosh want?",
+   "aliases": [
+    "what do i need to bring",
+    "horns of frenzy items",
+    "what gear does he want"
+   ],
+   "answer": "He wants two Solid Iron Mauls, two Silvered Bronze Boots, and two Silvered Bronze Gauntlets."
+  },
+  {
+   "q": "Where do I find Orokk Omosh?",
+   "aliases": [
+    "where is orokk omosh",
+    "where to bring the gear",
+    "orokk omosh location"
+   ],
+   "answer": "Orokk Omosh is in Orgrimmar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "horns of frenzy",
+  "orgrimmar",
+  "orokk omosh",
+  "silvered bronze boots",
+  "silvered bronze gauntlets",
+  "solid iron maul"
+ ],
+ "related": [
+  "npc:orokk-omosh",
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Horns of Frenzy"
+ ]
+}

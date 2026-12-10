@@ -284,12 +284,7 @@ function Page.Create(f)
     UI.ShowAskRow()
   end)
   p:HookScript("OnHide", function()
-    local book = ns.Book
-    if not (book and book.frame) or book.frame:IsShown() then return end
-    if not book.OnTab() or not (UI.frame and UI.frame:IsShown()) then return end
-    if (UI.journeyPage and UI.journeyPage:IsShown()) or (UI.historyFrame and UI.historyFrame:IsShown()) then return end
-    book.frame:Show()
-    book.RefreshPage()
+    if ns.Book and ns.Book.RestorePage then ns.Book.RestorePage() end
   end)
   return p
 end
@@ -690,6 +685,7 @@ end
 function Page.Show(key, via)
   if not (Page.frame and key and entries()[key]) then return end
   local UI = ns.UI
+  if UI.ShowQueue then UI.ShowQueue(false, true) end
   if UI.frame and not UI.frame:IsShown() then UI.frame:Show() end
   if UI.tab ~= "found" and UI.tab ~= "story" and UI.ShowTab then UI.ShowTab("found") end
   if not (via == "page" and Page.frame:IsShown()) then Page.backTo = nil end   -- (UI.OpenChronicle sets it after)

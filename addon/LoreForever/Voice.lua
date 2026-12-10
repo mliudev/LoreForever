@@ -49,6 +49,8 @@ local QUEST_GIVERS = "LoreForever_Voice_QuestGivers"   -- the quest givers' voic
 -- add-on hears the givers there, and one clip plays whichever of the two packs has it.
 local QUEST_GIVER_PACKS = { QUEST_GIVERS .. "_Start", QUEST_GIVERS, QUEST_GIVERS .. "2", QUEST_GIVERS .. "3", QUEST_GIVERS .. "4" }
 Voice.GiverPacks = QUEST_GIVER_PACKS
+local NPC_GREETINGS_PACK = "LoreForever_Voice_NpcGreetings"
+Voice.NPC_GREETINGS_PACK = NPC_GREETINGS_PACK
 -- Where players get voice packs (the site's Downloads page). Players type it, so keep it short.
 Voice.DOWNLOADS = "loreforeverwow.com/downloads"
 local AUTO = "auto"
@@ -112,6 +114,22 @@ local function cvar(name)
   if not get then return nil end
   local ok, v = pcall(get, name)
   return ok and v or nil
+end
+
+local function setCvar(name, value)
+  local set = (_G.C_CVar and C_CVar.SetCVar) or _G.SetCVar
+  if not set then return false end
+  local ok, done = pcall(set, name, value)
+  return ok and done ~= false
+end
+
+function Voice.SoundInBackground()
+  local v = cvar("Sound_EnableSoundWhenGameIsInBG")
+  return v == "1" or v == 1 or v == true
+end
+
+function Voice.SetSoundInBackground(on)
+  return setCvar("Sound_EnableSoundWhenGameIsInBG", on and "1" or "0")
 end
 
 -- The game's sound channels a recording can play on (Options > Narration voices > Play voices on, LOR-315; a player on
@@ -178,11 +196,37 @@ end
 -- the game took it.
 function Voice.SetVolume(pct)
   pct = tonumber(pct)
-  local set = (_G.C_CVar and C_CVar.SetCVar) or _G.SetCVar
-  if not (pct and set) then return false end
+  if not pct then return false end
   pct = math.max(0, math.min(100, math.floor(pct + 0.5)))
-  local ok, done = pcall(set, CHANNELS[Voice.ChannelChoice()].volume, tostring(pct / 100))
-  return ok and done ~= false
+  return setCvar(CHANNELS[Voice.ChannelChoice()].volume, tostring(pct / 100))
+end
+
+-- LOR-1846: Reversible global narration mute (preserves voiceOrder, voiceOff, and onDemand).
+function Voice.IsMuted()
+  return S().narrationMuted == true
+end
+
+function Voice.SetMuted(on)
+  on = on and true or false
+  if type(LoreForeverDB) == "table" then
+    LoreForeverDB.settings = type(LoreForeverDB.settings) == "table" and LoreForeverDB.settings or {}
+    LoreForeverDB.settings.narrationMuted = on
+  end
+  if on then
+    Voice.autoToken, Voice.greetToken = nil, nil
+    if ns.GossipVoice then ns.GossipVoice.greetToken = nil end
+    if ns.UI and ns.UI.frame and ns.UI.StopAll then
+      ns.UI.StopAll(true)
+    else
+      Voice.Stop()
+    end
+  end
+  if ns.SetButtonMuted then ns.SetButtonMuted(on) end
+  if ns.UI and ns.UI.UpdateListen and ns.UI.frame then ns.UI.UpdateListen() end
+  if ns.Hooks and ns.Hooks.UpdateQuestPlayButton then ns.Hooks.UpdateQuestPlayButton() end
+  local p = ns.Options and ns.Options.panel
+  if p and p.SyncMuted then p.SyncMuted() end
+  return on
 end
 
 Voice.active, Voice.chain, Voice.stats, Voice.total, Voice.provided, Voice.servedBy = {}, {}, {}, 0, {}, {}
@@ -258,6 +302,13 @@ end
 local function isQuestClip(id)
   return type(id) == "string" and id:find("^quest:%d+#%a+$") ~= nil and not id:find("#title$")
 end
+local function isNpcVoiceClip(id)
+  return type(id) == "string" and id:sub(1, 9) == "npcvoice:"
+end
+local function isNpcGreetingPack(name)
+  return type(name) == "string" and Voice.KeyOf(name) == NPC_GREETINGS_PACK
+end
+Voice.IsNpcGreetingPack = isNpcGreetingPack
 
 -- A story's spoken title or section heading (<key>#title, <key>#head<n>: lore.titles) is part of its story, never a
 -- recording of its own: no count includes it (LOR-1084; the site's counts leave them out too, #2537).
@@ -681,14 +732,16 @@ function Voice.InstalledPacks()
       local memo = packMemo[rec.name]
       it.counts, it.stale, it.recorded, it.questPageCheck = memo.counts, memo.stale, memo.recorded, memo.questPageCheck
     elseif rec.kind == "voice" and data then
-      it.counts = { lore = 0, quest = 0, answer = 0, unknown = 0 }
+      it.counts = { lore = 0, quest = 0, answer = 0, greeting = 0, unknown = 0 }
       it.stale, it.recorded = 0, 0
       local siblings = siblingsOf(rec.name)
       for id, hash in pairs(data.clips or {}) do
         local category, expected
         local entry, n = id:match("^(.-)#faq(%d+)$")
         local answer = entry and ns.DB.answerHash and ns.DB.answerHash[entry]
-        if rec.name:find("_Answers_", 1, true) and entry then
+        if isNpcGreetingPack(rec.name) and isNpcVoiceClip(id) then
+          category, expected = "greeting", (type(hash) == "string" and hash ~= "") and hash or nil
+        elseif rec.name:find("_Answers_", 1, true) and entry then
           category = "answer"
           expected = type(answer) == "string" and answer:sub(6 * tonumber(n) - 5, 6 * tonumber(n)) or nil
         elseif isQuestClip(id) then
@@ -699,6 +752,12 @@ function Voice.InstalledPacks()
         it.recorded = it.recorded + 1
         if other then
           it.counts[category] = it.counts[category] + 1
+        elseif category == "greeting" then
+          if expected then
+            it.counts.greeting = it.counts.greeting + 1
+          else
+            it.counts.unknown = it.counts.unknown + 1
+          end
         elseif category == "quest" and type(data.questVoice) == "table" then
           -- Localized quest packs match the visible game's text when a quest page opens.
           it.counts.quest = it.counts.quest + 1
@@ -1068,7 +1127,7 @@ local EXT_SUFFIX = {
 
 local function extendsVoice(rec, voices)
   if rec.extends then return true end
-  if isQuestGiver(rec.name) then return true end
+  if isQuestGiver(rec.name) or isNpcGreetingPack(rec.name) then return true end
   local key = Voice.KeyOf(rec.name)
   for _, pat in ipairs(EXT_SUFFIX) do
     if key:match(pat) then return true end
@@ -1103,9 +1162,9 @@ local function adoptNew(quiet)
   for _, k in ipairs(s.voiceOrder) do known[k] = true end
   local function lands(rec) return extendsVoice(rec, voices) end
   local function adoptExtension(rec)
-    if not (rec and rec.extends) or isQuestGiver(rec.name) then return end
+    if not (rec and rec.extends) or isQuestGiver(rec.name) or isNpcGreetingPack(rec.name) then return end
     local baseKey = Voice.KeyOf(rec.extends)
-    if baseKey == "" or isDefault(baseKey) or isQuestGiver(baseKey) or known[baseKey] then return end
+    if baseKey == "" or isDefault(baseKey) or isQuestGiver(baseKey) or isNpcGreetingPack(baseKey) or known[baseKey] then return end
     local baseName = packOf(baseKey)
     if not ns.Packs.Get(baseName) or Voice.Unusable(baseName) then
       if isQuestExtension(rec.name) then
@@ -1122,7 +1181,7 @@ local function adoptNew(quiet)
   -- Each voice once, by its key: the pack that plays it in the language shown, or the one that says why it can't.
   for _, rec in ipairs(voices) do
     local key = Voice.KeyOf(rec.name)
-    if not isDefault(key) and not isQuestGiver(rec.name) and not known[key] then
+    if not isDefault(key) and not isQuestGiver(rec.name) and not isNpcGreetingPack(rec.name) and not known[key] then
       local name = packOf(key)
       if Voice.Unusable(name) then
         if not lands(rec) then known[key] = true; unusable[#unusable + 1] = key end
@@ -1336,9 +1395,10 @@ local function versionOf(name)
 end
 -- A pack's recorded stories and quest pages whose words have changed since (as Options > Packs > Installed packs counts them).
 local function outdatedIn(name, data, ids)
+  if isNpcGreetingPack(name) then return 0 end
   local n, siblings = 0, siblingsOf(name)
   for id in pairs(data.clips or {}) do
-    if not id:find("#faq", 1, true) then
+    if not id:find("#faq", 1, true) and not isNpcVoiceClip(id) then
       local quest = isQuestClip(id)
       local expected
       if quest then
@@ -1420,6 +1480,7 @@ end
 
 -- Combat ended: load the packs that had to wait, then relabel the panel.
 function Voice.OnCombatEnded()
+  if ns.NpcGreetings and ns.NpcGreetings.ApplyMutes then pcall(ns.NpcGreetings.ApplyMutes) end
   if not Voice.deferred then return end
   adoptAndRefresh()
   noticeMissing()
@@ -1760,9 +1821,15 @@ local function stopSound(h, fade)
   if not (h and _G.StopSound) then return end
   if fade then pcall(StopSound, h, FADE_MS) else pcall(StopSound, h) end
 end
+function Voice.StopGreeting()
+  local h = Voice.greetHandle
+  Voice.greetHandle = nil
+  if h and _G.StopSound then pcall(StopSound, h, 150) end
+end
 function Voice.Stop(fade)
   stopSound(Voice.handle, fade)
   stopSound(Voice.tailHandle, fade)
+  Voice.StopGreeting()
   Voice.handle, Voice.tailHandle, Voice.transport, Voice.transportToken, Voice.ended, Voice.failed = nil, nil, nil, nil, nil, nil
   setPreview(nil)
 end
@@ -1773,6 +1840,7 @@ function Voice.Shutdown()
   Voice.autoToken, Voice.autoStarted = nil, nil
   Voice.talkToken, Voice.spokenGraceToken, Voice.spokenReleaseToken = nil, nil, nil
   Voice.spokenGraceUntil = 0
+  Voice.StopGreeting()
   ns.UI.StopAll()
 end
 
@@ -2166,11 +2234,441 @@ end
 -- Voice.lastClip keeps the recording that played last, after it ends too: its clip id, the pack whose file played
 -- and the hash that file was recorded from, for "Report a problem with this narration" (ClipReport.lua, LOR-232).
 
+-- LOR-1844 & LOR-1845: Repeatable quest detection, quest voice exclusion list, narrator-only mode, and NPC mute.
+local DEFAULT_EXCLUDED_QUESTS = { [99411] = true }
+local DEFAULT_QUEST_TITLES = { [99411] = "Kyle's Gone Missing!" }
+
+local function usableCall(fn, ...)
+  if type(fn) ~= "function" then return nil end
+  local ok, v = pcall(fn, ...)
+  if not ok or not (ns.Context and ns.Context.Usable and ns.Context.Usable(v)) then return nil end
+  return v
+end
+
+local function isTruthyFlag(v)
+  return v == true or v == 1
+end
+
+local function questTitleOf(qid)
+  qid = tonumber(qid)
+  if not qid then return nil end
+  local kept = ns.Log and ns.Log.KeptQuest and ns.Log.KeptQuest(qid)
+  if kept and type(kept.title) == "string" and kept.title ~= "" then return kept.title end
+  local QL = _G.C_QuestLog
+  local t = usableCall(QL and QL.GetTitleForQuestID, qid)
+  if type(t) == "string" and t ~= "" then return t end
+  local key = ns.DB and ns.DB.index and ns.DB.index.quest and ns.DB.index.quest[qid]
+  local e = key and ns.DB and ns.DB.entries and ns.DB.entries[key]
+  if e and type(e.n) == "string" and e.n ~= "" then return e.n end
+  return DEFAULT_QUEST_TITLES[qid]
+end
+Voice.QuestTitle = questTitleOf
+
+function Voice.IsRepeatableQuest(qid)
+  qid = tonumber(qid)
+  if qid and qid <= 0 then return false end
+  local openQid = usableCall(_G.GetQuestID)
+  if (not qid) or (type(openQid) == "number" and openQid > 0 and openQid == qid) then
+    if isTruthyFlag(usableCall(_G.QuestIsDaily)) or isTruthyFlag(usableCall(_G.QuestIsWeekly)) then
+      return true
+    end
+  end
+  if not qid then return false end
+  local QL = _G.C_QuestLog
+  if isTruthyFlag(usableCall(QL and QL.IsRepeatableQuest, qid)) then return true end
+  if isTruthyFlag(usableCall(QL and QL.IsQuestRepeatableType, qid)) then return true end
+  if isTruthyFlag(usableCall(QL and QL.IsQuestFlaggedCompleted, qid))
+      or isTruthyFlag(usableCall(_G.IsQuestFlaggedCompleted, qid)) then
+    return true
+  end
+  return false
+end
+
+function Voice.IsQuestExcluded(qid)
+  qid = tonumber(qid)
+  if not qid or qid <= 0 then return false end
+  local ex = S().excludedQuests
+  return type(ex) == "table" and (ex[qid] == true or ex[tostring(qid)] == true)
+end
+
+function Voice.ExcludedQuests()
+  local ex = S().excludedQuests
+  local out, seen = {}, {}
+  if type(ex) == "table" then
+    for k, v in pairs(ex) do
+      local qid = v == true and tonumber(k) or nil
+      if qid and not seen[qid] then
+        seen[qid] = true
+        out[#out + 1] = { qid = qid, title = questTitleOf(qid) or ("Quest #" .. qid) }
+      end
+    end
+  end
+  table.sort(out, function(a, b) return a.qid < b.qid end)
+  return out
+end
+
+local function refreshExclusionAndMuteUI()
+  if ns.Hooks and ns.Hooks.UpdateQuestPlayButton then ns.Hooks.UpdateQuestPlayButton() end
+  local p = ns.Options and ns.Options.panel
+  if p and p.SyncQuestExclusions then p.SyncQuestExclusions() end
+  if p and p.SyncMutedNpcs then p.SyncMutedNpcs() end
+end
+
+local function activeQuestMatches(qid)
+  local UI = ns.UI
+  local t = UI and UI.activeTarget
+  if t then
+    if tonumber(t.quest) == qid then return true end
+    local idQ = tonumber(tostring(t.id or ""):match("^questtext:(%d+):"))
+    local keyQ = tonumber(tostring(t.key or ""):match("^quest:(%d+)#"))
+    local stQ = tonumber(tostring(t.story or ""):match("^quest:(%d+)$"))
+    if idQ == qid or keyQ == qid or stQ == qid then return true end
+  end
+  if UI and tonumber(tostring(UI.playingId or ""):match("^questtext:(%d+):")) == qid then return true end
+  local c = Voice.lastClip
+  if c and tonumber(tostring(c.id or ""):match("^quest:(%d+)#")) == qid then return true end
+  return false
+end
+
+local function stopAndPruneQueue(activeMatches, itemMatches)
+  local UI = ns.UI
+  local cur = UI and UI.pl and UI.pl.items and UI.pl.items[UI.pl.pos]
+  local active = activeMatches()
+  if UI and UI.speaking and active then
+    if cur and cur.byItself and itemMatches(cur) and UI.LeaveQueue then
+      UI.LeaveQueue(cur, L["muted"], true)
+    elseif UI.StopAll then
+      UI.StopAll(true)
+    else
+      Voice.Stop()
+    end
+  elseif Voice.handle and active then
+    Voice.Stop()
+  end
+  if UI and UI.pl and UI.pl.items and UI.LeaveQueue then
+    for i = #UI.pl.items, math.max(UI.pl.pos or 1, 1), -1 do
+      local it = UI.pl.items[i]
+      if it and it.byItself and (not it.started or (UI.pl.state ~= "playing" and not UI.speaking)) and itemMatches(it) then
+        UI.LeaveQueue(it, L["muted"], true)
+      end
+    end
+  end
+end
+
+local function stopExcludedQuest(qid)
+  stopAndPruneQueue(
+    function() return activeQuestMatches(qid) end,
+    function(it) return tonumber(it.quest) == qid end
+  )
+end
+
+function Voice.SetQuestExcluded(qid, excluded)
+  qid = tonumber(qid)
+  if not qid or qid <= 0 then return false end
+  excluded = excluded and true or false
+  if type(LoreForeverDB) == "table" then
+    LoreForeverDB.settings = type(LoreForeverDB.settings) == "table" and LoreForeverDB.settings or {}
+    LoreForeverDB.settings.excludedQuests = type(LoreForeverDB.settings.excludedQuests) == "table"
+      and LoreForeverDB.settings.excludedQuests or {}
+    LoreForeverDB.settings.excludedQuestsSeeded = LoreForeverDB.settings.excludedQuestsSeeded or 1
+    if excluded then
+      LoreForeverDB.settings.excludedQuests[qid] = true
+    else
+      LoreForeverDB.settings.excludedQuests[qid] = nil
+      LoreForeverDB.settings.excludedQuests[tostring(qid)] = nil
+    end
+  end
+  if excluded then stopExcludedQuest(qid) end
+  refreshExclusionAndMuteUI()
+  return excluded
+end
+
+function Voice.ClearExcludedQuests()
+  local n = 0
+  if type(LoreForeverDB) == "table" and type(LoreForeverDB.settings) == "table" then
+    LoreForeverDB.settings.excludedQuestsSeeded = LoreForeverDB.settings.excludedQuestsSeeded or 1
+    if type(LoreForeverDB.settings.excludedQuests) == "table" then
+      for k, v in pairs(LoreForeverDB.settings.excludedQuests) do
+        if v == true then n = n + 1 end
+        LoreForeverDB.settings.excludedQuests[k] = nil
+      end
+    else
+      LoreForeverDB.settings.excludedQuests = {}
+    end
+  end
+  refreshExclusionAndMuteUI()
+  return n
+end
+
+function Voice.ResetExcludedQuests()
+  if type(LoreForeverDB) == "table" then
+    LoreForeverDB.settings = type(LoreForeverDB.settings) == "table" and LoreForeverDB.settings or {}
+    local fresh = {}
+    for qid in pairs(DEFAULT_EXCLUDED_QUESTS) do fresh[qid] = true end
+    LoreForeverDB.settings.excludedQuests = fresh
+    LoreForeverDB.settings.excludedQuestsSeeded = 1
+  end
+  for qid in pairs(DEFAULT_EXCLUDED_QUESTS) do stopExcludedQuest(qid) end
+  refreshExclusionAndMuteUI()
+end
+
+function Voice.NarratorOnly()
+  return S().voiceMatchGender == false
+end
+
+function Voice.HasNarratorQuestPack()
+  if not Voice.ready then Voice.Refresh() end
+  if next(Voice.questRanked or {}) ~= nil then return true end
+  for _, rec in ipairs(ns.Packs.List("voice") or {}) do
+    if not isQuestGiver(rec.name) and not Voice.Unusable(rec.name) and isQuestExtension(rec.name) then
+      return true
+    end
+  end
+  return false
+end
+
+function Voice.SetNarratorOnly(on)
+  on = on and true or false
+  if type(LoreForeverDB) == "table" then
+    LoreForeverDB.settings = type(LoreForeverDB.settings) == "table" and LoreForeverDB.settings or {}
+    LoreForeverDB.settings.voiceMatchGender = not on
+  end
+  Voice.Refresh(true)
+  if ns.UI and ns.UI.OnVoiceChanged then ns.UI.OnVoiceChanged(true) end
+  if ns.UI and ns.UI.UpdateListen then ns.UI.UpdateListen() end
+  if ns.Hooks and ns.Hooks.UpdateQuestPlayButton then ns.Hooks.UpdateQuestPlayButton() end
+  local p = ns.Options and ns.Options.panel
+  if p then
+    if p.voice and p.voice.gender then p.voice.gender:SetChecked(not on) end
+    if p.SyncNarratorOnly then p.SyncNarratorOnly() end
+  end
+  return on
+end
+
+local function npcNameKey(name)
+  if type(name) ~= "string" or not name:find("%S") then return nil end
+  local low = (ns.Engine and ns.Engine.lower and ns.Engine.lower(name)) or name:lower()
+  return "name:" .. low
+end
+
+local npcIdByEntrySource, npcIdByEntryMap
+local function entryNpcId(key)
+  local e = key and ns.DB and ns.DB.entries and ns.DB.entries[key]
+  if e and e.m and tonumber(e.m.id) then return tonumber(e.m.id) end
+  local idx = ns.DB and ns.DB.index and ns.DB.index.npcId
+  if type(idx) ~= "table" then return nil end
+  if npcIdByEntrySource ~= idx then
+    npcIdByEntrySource = idx
+    npcIdByEntryMap = {}
+    for id, k in pairs(idx) do
+      local nid = tonumber(id)
+      if nid and type(k) == "string" and not npcIdByEntryMap[k] then npcIdByEntryMap[k] = nid end
+    end
+  end
+  return npcIdByEntryMap[key]
+end
+
+local function usableNpcName(v)
+  if type(v) ~= "string" or not v:find("%S") then return nil end
+  if _G.UNKNOWNOBJECT and v == _G.UNKNOWNOBJECT then return nil end
+  return v
+end
+
+function Voice.LiveNpc()
+  local isPlayer = usableCall(_G.UnitIsPlayer, "npc")
+  if isPlayer == true then return nil, nil end
+  local guid = usableCall(_G.UnitGUID, "npc")
+  local kind, id
+  if guid and ns.Giver and ns.Giver.ParseGUID then kind, id = ns.Giver.ParseGUID(guid) end
+  local npcId = (kind == "npc" and tonumber(id)) or nil
+  local npcName = usableNpcName(usableCall(_G.UnitName, "npc"))
+  return npcId, npcName
+end
+
+function Voice.QuestNpc(qid, kind)
+  qid = tonumber(qid)
+  local npcId, npcName
+  local openQid = usableCall(_G.GetQuestID)
+  local frameUp = _G.QuestFrame and _G.QuestFrame.IsShown and _G.QuestFrame:IsShown()
+  if (not qid and frameUp) or (qid and type(openQid) == "number" and openQid > 0 and openQid == qid) then
+    npcId, npcName = Voice.LiveNpc()
+  end
+  local kept = qid and ns.Log and ns.Log.KeptQuest and ns.Log.KeptQuest(qid)
+  if kept and not (npcId and npcName) then
+    local primary = kind == "detail" and kept.starter or kept.ender
+    local secondary = kind == "detail" and kept.ender or kept.starter
+    for _, who in ipairs({ primary, secondary }) do
+      if type(who) == "table" and who.kind == "npc" then
+        if not npcId and tonumber(who.id) then npcId = tonumber(who.id) end
+        if not npcName then npcName = usableNpcName(who.name) end
+      end
+    end
+  end
+  if qid and not (npcId and npcName) then
+    local key = ns.DB and ns.DB.index and ns.DB.index.quest and ns.DB.index.quest[qid]
+    local e = key and ns.DB and ns.DB.entries and ns.DB.entries[key]
+    if e and type(e.m) == "table" then
+      if not npcId then npcId = tonumber(e.m.npcId) or tonumber(e.m.giverId) end
+      if not npcName then npcName = usableNpcName(e.m.npcName) or usableNpcName(e.m.giver) end
+    end
+  end
+  return npcId, npcName
+end
+
+function Voice.EntryNpc(key)
+  if type(key) ~= "string" or key:sub(1, 4) ~= "npc:" then return nil, nil end
+  local e = ns.DB and ns.DB.entries and ns.DB.entries[key]
+  return entryNpcId(key), usableNpcName(e and e.n)
+end
+
+function Voice.GossipNpc()
+  return Voice.LiveNpc()
+end
+
+local function inferClipNpc(key)
+  if type(key) ~= "string" then return nil, nil end
+  local qid, kind = key:match("^quest:(%d+)#(%a+)$")
+  if qid then return Voice.QuestNpc(tonumber(qid), kind) end
+  local qonly = key:match("^quest:(%d+)$")
+  if qonly then return Voice.QuestNpc(tonumber(qonly), "detail") end
+  if key:sub(1, 4) == "npc:" then return Voice.EntryNpc(key) end
+  if key:sub(1, 7) == "gossip:" then
+    local id, name = Voice.GossipNpc()
+    if id or name then return id, name end
+    return nil, key:match("^gossip:([^#]+)#")
+  end
+  local e = ns.DB and ns.DB.entries and ns.DB.entries[key]
+  if e and e.t == "quest" and e.m and tonumber(e.m.id) then
+    return Voice.QuestNpc(tonumber(e.m.id), "detail")
+  end
+  return nil, nil
+end
+
+function Voice.IsNpcMuted(npcId, npcName)
+  local muted = S().mutedNpcs
+  if type(muted) ~= "table" then return false end
+  local id = tonumber(npcId)
+  if id and ((muted[id] ~= nil and muted[id] ~= false)
+      or (muted[tostring(id)] ~= nil and muted[tostring(id)] ~= false)) then
+    return true
+  end
+  local nk = npcNameKey(npcName)
+  return nk ~= nil and muted[nk] ~= nil and muted[nk] ~= false
+end
+
+function Voice.MutedNpcs()
+  local muted = S().mutedNpcs
+  local out = {}
+  if type(muted) == "table" then
+    for k, v in pairs(muted) do
+      if v ~= nil and v ~= false then
+        local id = tonumber(k)
+        local name = type(v) == "string" and v ~= "" and v or (id and ("NPC #" .. id) or tostring(k))
+        out[#out + 1] = { key = k, npcId = id, name = name }
+      end
+    end
+  end
+  table.sort(out, function(a, b)
+    local an, bn = a.name:lower(), b.name:lower()
+    if an ~= bn then return an < bn end
+    return tostring(a.key) < tostring(b.key)
+  end)
+  return out
+end
+
+local function stopMutedNpcPlayback()
+  stopAndPruneQueue(
+    function()
+      local UI = ns.UI
+      local t = UI and UI.activeTarget
+      local pNpc = UI and UI.playingNpc
+      local c = Voice.lastClip
+      return (t and Voice.IsNpcMuted(t.npcId, t.npcName))
+        or (pNpc and Voice.IsNpcMuted(pNpc.npcId, pNpc.npcName))
+        or (c and Voice.IsNpcMuted(c.npcId, c.npcName))
+    end,
+    function(it)
+      local tid, tname
+      if it.target then tid, tname = it.target.npcId, it.target.npcName end
+      if not (tid or tname) and it.quest then tid, tname = Voice.QuestNpc(it.quest, "detail") end
+      if not (tid or tname) and it.key then tid, tname = inferClipNpc(it.key) end
+      return Voice.IsNpcMuted(tid, tname)
+    end
+  )
+end
+
+function Voice.SetNpcMuted(npcId, npcName, muted)
+  local id = tonumber(npcId)
+  local name = usableNpcName(npcName)
+  local nk = npcNameKey(name)
+  if not (id or nk) then return false end
+  muted = muted and true or false
+  if type(LoreForeverDB) == "table" then
+    LoreForeverDB.settings = type(LoreForeverDB.settings) == "table" and LoreForeverDB.settings or {}
+    LoreForeverDB.settings.mutedNpcs = type(LoreForeverDB.settings.mutedNpcs) == "table"
+      and LoreForeverDB.settings.mutedNpcs or {}
+    local tbl = LoreForeverDB.settings.mutedNpcs
+    if muted then
+      if id then
+        tbl[id] = name or ("NPC #" .. id)
+      else
+        tbl[nk] = name
+      end
+    else
+      if id then tbl[id], tbl[tostring(id)] = nil, nil end
+      if nk then tbl[nk] = nil end
+    end
+  end
+  if muted then stopMutedNpcPlayback() end
+  refreshExclusionAndMuteUI()
+  return muted
+end
+
+function Voice.ClearMutedNpcs()
+  local n = 0
+  if type(LoreForeverDB) == "table" and type(LoreForeverDB.settings) == "table" then
+    if type(LoreForeverDB.settings.mutedNpcs) == "table" then
+      for k, v in pairs(LoreForeverDB.settings.mutedNpcs) do
+        if v ~= nil and v ~= false then n = n + 1 end
+        LoreForeverDB.settings.mutedNpcs[k] = nil
+      end
+    else
+      LoreForeverDB.settings.mutedNpcs = {}
+    end
+  end
+  refreshExclusionAndMuteUI()
+  return n
+end
+
+function Voice.UnmuteNpcByQuery(query)
+  query = type(query) == "string" and query:match("^%s*(.-)%s*$") or ""
+  if query == "" or type(LoreForeverDB) ~= "table" or type(LoreForeverDB.settings) ~= "table" then return nil end
+  local tbl = LoreForeverDB.settings.mutedNpcs
+  if type(tbl) ~= "table" then return nil end
+  local qid = tonumber(query)
+  local qlow = (ns.Engine and ns.Engine.lower and ns.Engine.lower(query)) or query:lower()
+  for k, v in pairs(tbl) do
+    local name = type(v) == "string" and v or tostring(k)
+    local nlow = (ns.Engine and ns.Engine.lower and ns.Engine.lower(name)) or name:lower()
+    if (qid and tonumber(k) == qid) or nlow == qlow then
+      tbl[k] = nil
+      refreshExclusionAndMuteUI()
+      return name
+    end
+  end
+  return nil
+end
+
 function Voice.Play(key, options)
+  if Voice.IsMuted() then return false end
   if not Voice.CanPlay(key) then return false end
+  local npcId, npcName = options and options.npcId, options and options.npcName
+  if not (npcId or npcName) then npcId, npcName = inferClipNpc(key) end
+  if not (options and options.manual) and Voice.IsNpcMuted(npcId, npcName) then return false end
   local paths = Voice.HasAudio(key) and (Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key])
   if not paths or not _G.PlaySoundFile then return false end
   Voice.Stop()
+  Voice.StopGreeting()
   local continuing = options and type(options.pack) == "string" and finite(options.offset)
   -- A fresh start at section 1 (UI) that can't start there says nothing: UI plays it from its start instead.
   local quiet = options and options.section
@@ -2224,6 +2722,7 @@ function Voice.Play(key, options)
           duration = whole and whole.duration or nil,
           -- (a plain recording: its length from the pack that played it, P.len in tenths of a second, for Subtitles)
           length = not (whole or transport) and Voice.PackLength(data, key) or nil,
+          npcId = npcId, npcName = npcName,
           started = now() }   -- (how long it has played, for Willo: Strip.Narration)
         -- A community recording plays with its own words: its text and title are what the read-along shows.
         local scoped, scopedText, scopedTitle = Voice.ScopedClip(key, pack)
@@ -2328,7 +2827,7 @@ local narrated = {}
 function Voice.OnTaxiCheck()
   local onTaxi = UnitOnTaxi and UnitOnTaxi("player")
   if onTaxi then Voice.flying = true end
-  if not S().narrateFlights or Voice.OnDemand() then return end
+  if not S().narrateFlights or Voice.OnDemand() or Voice.IsMuted() then return end
   if not onTaxi then
     narrated = {}
     return
@@ -2426,6 +2925,9 @@ end
 local function keepInCombat()
   return S().playInCombat == true
 end
+Voice.InGroupInstance = inGroupInstance
+Voice.KeepInCombat = keepInCombat
+Voice.Fighting = fighting
 local function settle() return inGroupInstance() and INSTANCE_SETTLE or AUTO_SETTLE end
 
 -- Talking to someone: a quest giver's or a gossip window is open. Arriving in a town usually means walking straight
@@ -2590,7 +3092,7 @@ local function onTaxi() return (UnitOnTaxi and UnitOnTaxi("player")) and true or
 
 -- Arrival stories are off: Options, "only when I press Play", no recorded voice, or no panel yet.
 local function arrivalsOff()
-  return S().autoZone == false or Voice.OnDemand() or Voice.Current() == "none" or not (ns.UI and ns.UI.frame)
+  return S().autoZone == false or Voice.OnDemand() or Voice.IsMuted() or Voice.Current() == "none" or not (ns.UI and ns.UI.frame)
 end
 
 -- Whether `key`'s story is the one arriving here will play by itself (its "now playing" line says so: the arrival's
@@ -2618,6 +3120,12 @@ local LINE_WAIT = 600
 function Voice.LineCheck(it)
   if it.how == "book" then return nil end   -- (book pages keep their turn once queued; Stop/Remove/Clear take them out)
   if arrivalsOff() then return L["turned off"], true end
+  if not it.started then
+    local tid, tname
+    if it.target then tid, tname = it.target.npcId, it.target.npcName end
+    if not (tid or tname) and type(it.key) == "string" then tid, tname = inferClipNpc(it.key) end
+    if Voice.IsNpcMuted(tid, tname) then return L["muted"], true end
+  end
   local kept = it.kept
   if not kept and it.how ~= "arrival" and now() - (it.at or now()) > LINE_WAIT then return L["waited too long"] end
   if it.how == "found" and not it.started
@@ -2740,7 +3248,7 @@ end
 
 -- Called on every zone or subzone change, and at login.
 function Voice.OnArrive()
-  if S().autoZone == false or Voice.OnDemand() then Voice.foundOnFlight, passed = {}, {} return end
+  if S().autoZone == false or Voice.OnDemand() or Voice.IsMuted() then Voice.foundOnFlight, passed = {}, {} return end
   local _, _, sk = where()
   if sk then
     local known = false
@@ -2762,7 +3270,7 @@ end
 -- A new zone's arrival begins `delay` seconds after the zone changes (Core's arrive, then OnArrive's settle): it counts
 -- as due from the change. OnArrive takes it over; if it never comes (no zone yet), it lapses a moment after.
 function Voice.ArrivalSoon(delay)
-  if S().autoZone == false or Voice.OnDemand() then return end
+  if S().autoZone == false or Voice.OnDemand() or Voice.IsMuted() then return end
   local token = {}
   Voice.arrivalDue = token
   C_Timer.After((delay or 0) + 1, function() if Voice.arrivalDue == token then Voice.arrivalDue = nil end end)
@@ -2838,6 +3346,7 @@ local function admitFound(key)
       or giverRecorded(key)) then
     return   -- (its quest giver speaks it, or another add-on reads quests)
   end
+  if key:match("^npc:") and Voice.IsNpcMuted(Voice.EntryNpc(key)) then return end
   local e = ns.DB and ns.DB.entries[key]
   UI.Admit({ id = key, key = key, label = e and e.n or key, how = "found" })
 end
@@ -3070,12 +3579,17 @@ local SPEAKER_RACE = { undead = "forsaken", scourge = "forsaken", bloodelf = "hi
   earthendwarf = "dwarf", nightborne = "nightelf", highmountaintauren = "tauren", taunka = "tauren",
   mechagnome = "gnome", foresttroll = "troll", icetroll = "troll", zandalaritroll = "troll" }
 
+local function normalizeRace(race)
+  race = type(race) == "string" and race:lower():gsub("[^%a]", "") or ""
+  if race == "" then return nil end
+  return SPEAKER_RACE[race] or race
+end
+Voice.NormalizeRace = normalizeRace
+
 local function npcRace()
   if type(ns.NpcRace) ~= "function" then return nil end
   local ok, race = pcall(ns.NpcRace, "npc")
-  race = ok and type(race) == "string" and race:lower():gsub("[^%a]", "") or ""
-  if race == "" then return nil end
-  return SPEAKER_RACE[race] or race
+  return ok and normalizeRace(race) or nil
 end
 Voice.NpcRace = npcRace
 
@@ -3511,10 +4025,13 @@ local function questTarget(qid, kind, recorded)
   if not key then return nil end
   local id = QUEST_PREFIX .. qid .. ":" .. kind
   local passages = kind == "detail" and Voice.QuestObjectivesPassage(qid, key) or nil
+  local npcId, npcName = Voice.QuestNpc(qid, kind)
   return { id = id, key = key, label = Voice.questTitles[key] or (GetTitleText and GetTitleText()) or L["Quest"],
     text = questPage(kind),
     story = recorded,
-    passages = passages }
+    passages = passages,
+    npcId = npcId,
+    npcName = npcName }
 end
 
 local function openQuest()
@@ -3572,6 +4089,7 @@ local function greetingLeft()
   local ok, guid = pcall(function() return UnitGUID and UnitGUID("npc") end)
   if not (ok and ns.Context.Usable(guid) and type(guid) == "string") then return 0 end
   if guid:sub(1, 9) ~= "Creature-" and guid:sub(1, 8) ~= "Vehicle-" then return 0 end
+  if ns.NpcGreetings and ns.NpcGreetings.IsNpcMuted and ns.NpcGreetings.IsNpcMuted("npc") then return 0 end
   return math.max(0, Voice.greetedAt + GREETING_SECONDS - now())
 end
 Voice.GreetingLeft = greetingLeft
@@ -3622,6 +4140,7 @@ local function admitPage(qid, kind, target, closed, kept)
   if UI.playingId == target.id or UI.QueuedLine(target.id) then return end   -- playing or waiting already: never twice
   if autoPlayingNow() then UI.StopSolo() end   -- (a page that came by itself outside the list makes way; one in the list pauses: UI.Admit)
   local line = { id = target.id, key = target.story, quest = qid, label = target.label, target = target,
+    repeatable = target.repeatable == true or nil,
     how = kind == "detail" and "newquest" or "handin" }
   if closed then
     -- It joins now, so the player sees it ("It still says Zephras Isle", Mike 11/11), and its turn waits out what is
@@ -3683,10 +4202,16 @@ function Voice.OnQuestFrame(kind, recorded, again)
   -- never join the queue either (the Architect, 11/11).
   if Voice.SyncSpoken then Voice.SyncSpoken() end
   if Voice.otherVoice then return Voice.OnOtherVoice("quests") end
-  if not Voice.QuestDialogue() or Voice.OnDemand() or not (UI and UI.frame) then return end
+  if Voice.IsMuted() or not Voice.QuestDialogue() or Voice.OnDemand() or not (UI and UI.frame) then return end
   local qid = openQuest()
   if not qid then return end
   Voice.questOpen = qid
+  local isRepeatable = Voice.IsRepeatableQuest(qid)
+  if Voice.IsQuestExcluded(qid) or (S().skipRepeatableQuests == true and isRepeatable) then
+    return
+  end
+  local npcId, npcName = Voice.QuestNpc(qid, kind)
+  if Voice.IsNpcMuted(npcId, npcName) then return end
   local id = QUEST_PREFIX .. qid .. ":" .. kind
   if UI.playingId == id or UI.QueuedLine(id) then return end   -- playing or waiting already: never twice
   -- This quest's page before Continue may still speak: this one joins behind it (admitPage), and a page with nothing
@@ -3698,6 +4223,7 @@ function Voice.OnQuestFrame(kind, recorded, again)
     if fresh then sayQuestPackHint(qid, kind) end
     return
   end
+  target.repeatable = isRepeatable and true or nil
   -- Nothing of a quest giver's plays yet: the NPC may still be greeting you. This page waits for that, then plays or
   -- queues, if it's still up. A quest giver already speaking: it queues behind (the greeting is over by its turn).
   local questSpeaking = UI.speaking and isQuestText(UI.playingId)
@@ -4093,7 +4619,7 @@ function Voice.ReadBookPage(byHand)
   local UI = ns.UI
   if not (UI and UI.frame) then return end
   Voice.bookOpen = true
-  if not byHand and (S().readBooks == false or Voice.OnDemand()) then return end
+  if Voice.IsMuted() or (not byHand and (S().readBooks == false or Voice.OnDemand())) then return end
   local id, title, text = bookPage()
   if not id then return end
   if byHand and UI.speaking and (UI.playingId == id or UI.playingKey == id) then return UI.StopAll(true) end   -- (or from the playlist)

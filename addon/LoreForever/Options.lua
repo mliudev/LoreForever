@@ -37,6 +37,8 @@ Options.DEFAULTS = {
   -- quest giver voices"); older installs are switched on once (Voice.SwitchQuestVoicesOnce).
   questDialogue = true,
   questObjectives = true,  -- narrate quest objectives right after the quest text (Voice.QuestObjectives)
+  skipRepeatableQuests = false, -- skip auto-playing daily, weekly, or repeatable quests (LOR-1844)
+  narrationMuted = false,  -- reversible global narration mute via minimap or /lore mute (LOR-1846)
   -- A book, letter or plaque page's recording as it opens (Voice.ReadBookPage). Options has no switch for it; another
   -- add-on that reads books turns it off (Voice.CheckSpoken, Voice.CheckQuestVoices).
   readBooks = true,
@@ -81,6 +83,7 @@ Options.DEFAULTS = {
   -- The game's sound channel recordings play on (Play voices on, LOR-315): Dialog, SFX, Music, Ambience or Master.
   -- Voice volume is that channel's own volume in the game's settings, which Lore Forever never keeps a copy of.
   voiceChannel = "Dialog",
+  npcVoiceReplacement = "off", -- "off" | "keep_iconic" | "all": replace Blizzard NPC greetings/farewells (LOR-1838)
   panelScale = 1,          -- Panel size: 0.9, 1, 1.15 or 1.3 (UI.SCALES); scales the whole panel
 }
 
@@ -706,7 +709,11 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
     "voiceMatchRace", revoice)
   local genderRow, gender, genderText = voiceCheck(L["Match the quest giver's voice"],
     L["Quest dialogue in a voice of the quest giver's race and gender. Your narrator reads any quest that voice hasn't recorded."],
-    "voiceMatchGender")
+    "voiceMatchGender", function(self)
+      if ns.Voice and ns.Voice.SetNarratorOnly then
+        ns.Voice.SetNarratorOnly(not (self:GetChecked() and true or false))
+      end
+    end)
 
   local raceNew = ns.WhatsNew.Tag(raceRow, raceText, "LEFT", "RIGHT", 8, 0)
   local genderNew = ns.WhatsNew.Tag(genderRow, genderText, "LEFT", "RIGHT", 8, 0)
@@ -1057,6 +1064,8 @@ function Options.PackList(parent)
     local key, title
     if n:find("QuestGivers", 1, true) then
       key, title = "givers", L["Quest givers' voices"]
+    elseif ns.Voice and ns.Voice.IsNpcGreetingPack and ns.Voice.IsNpcGreetingPack(n) then
+      key, title = "npc_greetings", L["NPC greetings and farewells"]
     elseif n:find("_Female", 1, true) then
       key, title = "female", (ns.Packs.Get("LoreForever_Voice_Female") or {}).title or "Lore Forever female narrator"
     elseif n:find("_Original", 1, true) then
@@ -1076,11 +1085,16 @@ function Options.PackList(parent)
   local function detail(it)
     local d = it.language .. ns.Lang.Dotted(" · ") .. it.status
     if it.counts then
-      local countsLine = it.counts.answer > 0
-        and string.format(L["%d lore recordings · %d quest dialogue · %d lore answers"],
-          it.counts.lore, it.counts.quest, it.counts.answer)
-        or string.format(L["%d lore recordings · %d quest dialogue"],
-          it.counts.lore, it.counts.quest)
+      local countsLine
+      if (it.counts.greeting or 0) > 0 and it.counts.lore == 0 and it.counts.quest == 0 and it.counts.answer == 0 then
+        countsLine = string.format(L["%d NPC greetings and farewells"], it.counts.greeting)
+      else
+        countsLine = it.counts.answer > 0
+          and string.format(L["%d lore recordings · %d quest dialogue · %d lore answers"],
+            it.counts.lore, it.counts.quest, it.counts.answer)
+          or string.format(L["%d lore recordings · %d quest dialogue"],
+            it.counts.lore, it.counts.quest)
+      end
       d = d .. "\n" .. (it.checked and not it.questPageCheck and L["Current:"] or L["Installed:"]) .. " " .. countsLine
       if not it.checked then
         d = d .. ns.Lang.Dotted(" · ") .. L["current/outdated: switch language to check"]
@@ -1108,7 +1122,7 @@ function Options.PackList(parent)
     local calm = loaded or it.status == L["Pick it in General > Language"]
     local state = calm and it.status or (T.code.warn .. it.status .. "|r")
     local n
-    if it.counts then n = string.format(L["%d recordings"], it.counts.lore + it.counts.quest + it.counts.answer)
+    if it.counts then n = string.format(L["%d recordings"], it.counts.lore + it.counts.quest + it.counts.answer + (it.counts.greeting or 0))
     elseif it.support then n = string.format(L["%d recordings"], it.support)
     elseif it.entries and it.entries > 0 then n = string.format(L["%d entries"], it.entries) end
     return state .. (n and (ns.Lang.Dotted(" · ") .. n) or ""), loaded
@@ -1368,6 +1382,185 @@ local function buildPacksTab(packsTab, voiceSection, packList)
   end
 end
 
+local function formatNamesSummary(items, maxShown)
+  local parts = {}
+  for i = 1, math.min(#items, maxShown or 3) do parts[#parts + 1] = items[i] end
+  local text = table.concat(parts, ", ")
+  if #items > (maxShown or 3) then
+    text = text .. " " .. string.format(L["(+%d more)"], #items - (maxShown or 3))
+  end
+  return text
+end
+
+local function makeSummaryRow(parent, actions)
+  local row = CreateFrame("Frame", nil, parent)
+  local summary = row:CreateFontString(nil, "ARTWORK", T.font.small)
+  summary:SetTextColor(T.rgba(T.color.muted))
+  wrapRegion(summary)
+  summary:SetPoint("TOPLEFT", 0, 0)
+  local btns = {}
+  for _, spec in ipairs(actions) do
+    local b = themedButton(row, spec.label)
+    b:SetSize(spec.width or 90, 22)
+    fit(b, spec.width or 80)
+    if spec.tip then setTip(b, spec.label, spec.tip) end
+    b:SetScript("OnClick", spec.onClick)
+    btns[#btns + 1] = b
+  end
+  row.summary, row.buttons = summary, btns
+  function row.Layout(w)
+    summary:ClearAllPoints()
+    summary:SetPoint("TOPLEFT", 0, 0)
+    summary:SetWidth(math.max(120, w))
+    local sh = strHeight(summary, 14)
+    local x, y, rowH = 0, sh + 6, 22
+    for _, b in ipairs(btns) do
+      if b:IsShown() then
+        local bw = tonumber(b:GetWidth()) or 90
+        if x > 0 and x + bw > w then
+          x = 0
+          y = y + rowH + 4
+        end
+        b:ClearAllPoints()
+        b:SetPoint("TOPLEFT", x, -y)
+        x = x + bw + 8
+      end
+    end
+    local h = (x > 0 and (y + rowH) or sh) + 2
+    row:SetSize(w, h)
+    return h
+  end
+  return row
+end
+
+local function buildSpokenQolControls(p, aL, aR, relayout, addCheck)
+  -- Standalone CVar-backed checkbox (Sound_EnableSoundWhenGameIsInBG); never enters p.checks or mutates LoreForeverDB.
+  local bgSoundRow, bgSoundCb = makeCheckRow(aL, "bgSound", L["Keep narration playing when alt-tabbed"],
+    L["Keep game sound and narration playing while World of Warcraft is in the background."])
+  bgSoundCb.key = nil
+  bgSoundCb:SetScript("OnClick", function(self)
+    local want = self:GetChecked() and true or false
+    if ns.Voice and ns.Voice.SetSoundInBackground then ns.Voice.SetSoundInBackground(want) end
+    self:SetChecked(ns.Voice and ns.Voice.SoundInBackground and ns.Voice.SoundInBackground() or false)
+  end)
+  p.bgSoundCb = bgSoundCb
+
+  local muteAllRow, muteAllCb = addCheck(aL, "narrationMuted", L["Mute all narration"],
+    L["Silence all Lore Forever narration without changing your selected voices. Middle-click or Alt-click the minimap button to toggle."],
+    nil, function(self)
+      if ns.Voice and ns.Voice.SetMuted then ns.Voice.SetMuted(self:GetChecked()) end
+    end)
+
+  local skipRepeatableRow = addCheck(aR, "skipRepeatableQuests", L["Skip repeatable and daily quests"],
+    L["Skip automatic quest dialogue on daily, weekly, and repeatable quests. You can still press Play."])
+
+  -- Standalone synced checkbox reflecting `not S().voiceMatchGender` (single source of truth in Voice.SetNarratorOnly).
+  local narratorOnlyRow, narratorOnlyCb = makeCheckRow(aR, "narratorOnly", L["Narrator-only mode"],
+    L["Use your narrator instead of quest-giver character voices for quests and gossip."])
+  narratorOnlyCb.key = nil
+  narratorOnlyCb:SetScript("OnClick", function(self)
+    if ns.Voice and ns.Voice.SetNarratorOnly then ns.Voice.SetNarratorOnly(self:GetChecked()) end
+  end)
+  p.narratorOnlyCb = narratorOnlyCb
+
+  local excludedQuestsRow = makeSummaryRow(aR, {
+    { label = L["Clear"], width = 76,
+      tip = L["Allow all excluded quests to play automatically again."],
+      onClick = function()
+        if ns.Voice and ns.Voice.ClearExcludedQuests then ns.Voice.ClearExcludedQuests() end
+        p.SyncQuestExclusions()
+        relayout("audio")
+      end },
+    { label = L["Restore defaults"], width = 120,
+      tip = L["Restore the default quest voice exclusion list."],
+      onClick = function()
+        if ns.Voice and ns.Voice.ResetExcludedQuests then ns.Voice.ResetExcludedQuests() end
+        p.SyncQuestExclusions()
+        relayout("audio")
+      end },
+  })
+  p.excludedQuestsRow = excludedQuestsRow
+
+  local mutedNpcsRow = makeSummaryRow(aR, {
+    { label = L["Unmute NPCs"], width = 110,
+      tip = L["Clear all muted NPCs so their quests and gossip can play automatically again."],
+      onClick = function()
+        local n = ns.Voice and ns.Voice.ClearMutedNpcs and ns.Voice.ClearMutedNpcs() or 0
+        if n > 0 then
+          DEFAULT_CHAT_FRAME:AddMessage(T.CHAT_PREFIX .. string.format(
+            n == 1 and L["Unmuted %d NPC."] or L["Unmuted %d NPCs."], n))
+        end
+        p.SyncMutedNpcs()
+        relayout("audio")
+      end },
+  })
+  p.mutedNpcsRow = mutedNpcsRow
+
+  function p.SyncBgSound()
+    bgSoundCb:SetChecked(ns.Voice and ns.Voice.SoundInBackground and ns.Voice.SoundInBackground() or false)
+  end
+
+  function p.SyncMuted()
+    muteAllCb:SetChecked(LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.narrationMuted == true)
+  end
+
+  function p.SyncNarratorOnly()
+    local on = LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.voiceMatchGender == false
+    narratorOnlyCb:SetChecked(on and true or false)
+    local hasPack = ns.Voice and ns.Voice.HasNarratorQuestPack and ns.Voice.HasNarratorQuestPack()
+    narratorOnlyRow.SetBlocked(nil, not hasPack and L["No narrator quest pack is installed yet; quests without a narrator recording stay as text."] or nil)
+  end
+
+  function p.SyncQuestExclusions(noRelayout)
+    local items = ns.Voice and ns.Voice.ExcludedQuests and ns.Voice.ExcludedQuests() or {}
+    local text
+    if #items == 0 then
+      text = L["Excluded quests: none"]
+      excludedQuestsRow.buttons[1]:Disable()
+    else
+      local names = {}
+      for _, it in ipairs(items) do names[#names + 1] = it.title end
+      text = string.format(L["Excluded quests: %d (%s)"], #items, formatNamesSummary(names, 2))
+      excludedQuestsRow.buttons[1]:Enable()
+    end
+    local prev = excludedQuestsRow.summary:GetText()
+    excludedQuestsRow.summary:SetText(text)
+    local isDefault = #items == 1 and items[1].qid == 99411
+    if isDefault then excludedQuestsRow.buttons[2]:Disable() else excludedQuestsRow.buttons[2]:Enable() end
+    if not noRelayout and prev ~= text and p:IsShown() and Options.CurrentTab() == "audio" then
+      relayout("audio")
+    end
+  end
+
+  function p.SyncMutedNpcs(noRelayout)
+    local items = ns.Voice and ns.Voice.MutedNpcs and ns.Voice.MutedNpcs() or {}
+    local text
+    if #items == 0 then
+      text = L["Muted NPCs: none"]
+      mutedNpcsRow.buttons[1]:Disable()
+    else
+      local names = {}
+      for _, it in ipairs(items) do names[#names + 1] = it.name end
+      text = string.format(L["Muted NPCs: %d (%s)"], #items, formatNamesSummary(names, 3))
+      mutedNpcsRow.buttons[1]:Enable()
+    end
+    local prev = mutedNpcsRow.summary:GetText()
+    mutedNpcsRow.summary:SetText(text)
+    if not noRelayout and prev ~= text and p:IsShown() and Options.CurrentTab() == "audio" then
+      relayout("audio")
+    end
+  end
+
+  return {
+    bgSoundRow = bgSoundRow,
+    muteAllRow = muteAllRow,
+    skipRepeatableRow = skipRepeatableRow,
+    narratorOnlyRow = narratorOnlyRow,
+    excludedQuestsRow = excludedQuestsRow,
+    mutedNpcsRow = mutedNpcsRow,
+  }
+end
+
 function Options.Create()
   if Options.panel then return Options.panel end
 
@@ -1605,6 +1798,29 @@ function Options.Create()
     tab.layout(w)
   end
 
+  local function dropRowLayout(row, lbl, dd, w)
+    local cw = math.max(120, math.min(165, math.floor(w * 0.48)))
+    dd:SetWidth(cw)
+    lbl:ClearAllPoints()
+    dd:ClearAllPoints()
+    local lw = strWidth(lbl, 90)
+    if lw + 12 + cw <= w then
+      lbl:SetPoint("LEFT", 0, 0)
+      lbl:SetWidth(w - cw - 10)
+      dd:SetPoint("RIGHT", 0, 0)
+      local h = math.max(28, strHeight(lbl, 14) + 8)
+      row:SetSize(w, h)
+      return h
+    else
+      lbl:SetPoint("TOPLEFT", 0, 0)
+      lbl:SetWidth(w)
+      dd:SetPoint("TOPLEFT", lbl, "BOTTOMLEFT", 0, -4)
+      local h = strHeight(lbl, 14) + 32
+      row:SetSize(w, h)
+      return h
+    end
+  end
+
   -- =================================================================================================================
   -- TAB 1: AUDIO
   -- =================================================================================================================
@@ -1682,6 +1898,49 @@ function Options.Create()
     nil, function(self)
       if ns.Voice and ns.Voice.SetQuestObjectives then ns.Voice.SetQuestObjectives(self:GetChecked()) end
     end)
+  local qol = buildSpokenQolControls(p, aL, aR, relayout, addCheck)
+
+  local npcVoiceHead = makeHeading(aR, L["NPC greetings and farewells"])
+  local npcVoiceRow = CreateFrame("Frame", nil, aR)
+  local npcVoiceLabel = npcVoiceRow:CreateFontString(nil, "ARTWORK", T.font.body)
+  wrapRegion(npcVoiceLabel)
+  npcVoiceLabel:SetText(L["NPC voice replacement"])
+  local npcVoiceBtn, npcVoiceList = dropDown("LoreForeverNpcVoicePick", npcVoiceRow, 165)
+  setTip(npcVoiceBtn, L["NPC greetings and farewells"],
+    L["Replace Blizzard's default NPC greetings and farewells on quest, gossip, and service windows with Lore Forever's cast voices."])
+  local npcVoiceNote = makeNote(aR, L["Install the NPC Greetings voice pack to enable replacement"], T.font.small, T.color.muted)
+  local NPC_VOICE_CHOICES = {
+    { value = "off", label = L["Off (Blizzard default)"] },
+    { value = "keep_iconic", label = L["Keep iconic lines"] },
+    { value = "all", label = L["Replace all"] },
+  }
+  local function npcVoiceLabelFor(val)
+    for _, ch in ipairs(NPC_VOICE_CHOICES) do
+      if ch.value == val then return ch.label end
+    end
+    return NPC_VOICE_CHOICES[1].label
+  end
+  local function updateNpcVoice()
+    local cur = (LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.npcVoiceReplacement) or "off"
+    npcVoiceBtn:SetText(npcVoiceLabelFor(cur))
+    local hasPack = ns.NpcGreetings and ns.NpcGreetings.HasPack and ns.NpcGreetings.HasPack() or false
+    npcVoiceNote:SetShown(not hasPack)
+  end
+  npcVoiceBtn:SetScript("OnClick", function()
+    local cur = (LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.npcVoiceReplacement) or "off"
+    npcVoiceList.Toggle(NPC_VOICE_CHOICES, cur, function(ch)
+      if LoreForeverDB and LoreForeverDB.settings then
+        LoreForeverDB.settings.npcVoiceReplacement = ch.value
+      end
+      if ns.NpcGreetings and ns.NpcGreetings.ApplyMutes then ns.NpcGreetings.ApplyMutes() end
+      updateNpcVoice()
+      relayout("audio")
+    end)
+  end)
+  updateNpcVoice()
+  p.updateNpcVoice = updateNpcVoice
+  p.npcVoice = { row = npcVoiceRow, label = npcVoiceLabel, btn = npcVoiceBtn, list = npcVoiceList,
+    note = npcVoiceNote, Update = updateNpcVoice, Choices = NPC_VOICE_CHOICES }
 
   -- Collapsible fold: Narrator and voices (full width under both columns on Audio)
   local voiceToggle = CreateFrame("Button", nil, audioTab.child)
@@ -1796,6 +2055,8 @@ function Options.Create()
     resetEntry,
     rowEntry(recapsRow),
     rowEntry(playInCombatRow),
+    rowEntry(qol.bgSoundRow),
+    rowEntry(qol.muteAllRow),
     noteEntry(manualNote, 4, 6, function()
       return LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.onDemand == true
     end),
@@ -1814,6 +2075,15 @@ function Options.Create()
     },
     rowEntry(questVoicesRow, nil, 0, 4),
     rowEntry(questObjectivesRow, nil, 0, 4),
+    rowEntry(qol.skipRepeatableRow, nil, 0, 4),
+    rowEntry(qol.narratorOnlyRow, nil, 0, 6),
+    rowEntry(qol.excludedQuestsRow, nil, 2, 6),
+    rowEntry(qol.mutedNpcsRow, nil, 2, 6),
+    headingEntry(npcVoiceHead, 12),
+    { frame = npcVoiceRow, gapAfter = 4, place = function(y, w) npcVoiceRow:Show(); npcVoiceRow:ClearAllPoints(); npcVoiceRow:SetPoint("TOPLEFT", 0, -y); return dropRowLayout(npcVoiceRow, npcVoiceLabel, npcVoiceBtn, w) end },
+    noteEntry(npcVoiceNote, 2, 6, function()
+      return not (ns.NpcGreetings and ns.NpcGreetings.HasPack and ns.NpcGreetings.HasPack())
+    end),
   }
   audioTab.layout = function(w)
     layoutColumns(audioTab, w,
@@ -1980,29 +2250,6 @@ function Options.Create()
   questResetBtn:SetScript("OnClick", function() ns.Hooks.ResetQuestButton() end)
   p.resetQuestButton = questResetBtn
   local restoreRow = buttonsRow(sR, { windowsBtn, questResetBtn })
-
-  local function dropRowLayout(row, lbl, dd, w)
-    local cw = math.max(120, math.min(165, math.floor(w * 0.48)))
-    dd:SetWidth(cw)
-    lbl:ClearAllPoints()
-    dd:ClearAllPoints()
-    local lw = strWidth(lbl, 90)
-    if lw + 12 + cw <= w then
-      lbl:SetPoint("LEFT", 0, 0)
-      lbl:SetWidth(w - cw - 10)
-      dd:SetPoint("RIGHT", 0, 0)
-      local h = math.max(28, strHeight(lbl, 14) + 8)
-      row:SetSize(w, h)
-      return h
-    else
-      lbl:SetPoint("TOPLEFT", 0, 0)
-      lbl:SetWidth(w)
-      dd:SetPoint("TOPLEFT", lbl, "BOTTOMLEFT", 0, -4)
-      local h = strHeight(lbl, 14) + 32
-      row:SetSize(w, h)
-      return h
-    end
-  end
 
   local screenLeftEntries = {
     headingEntry(readingHead, 0),
@@ -2568,6 +2815,13 @@ function Options.Create()
       objReason = string.format(L["Available with %s."], questVoicesLabel)
     end
     questObjectivesRow.SetBlocked(objReason)
+    qol.skipRepeatableRow.SetBlocked(objReason)
+
+    p.SyncBgSound()
+    p.SyncMuted()
+    p.SyncNarratorOnly()
+    p.SyncQuestExclusions(true)
+    p.SyncMutedNpcs(true)
 
     local willoKeeps = ns.Updates and ns.Updates.WilloKeeps and ns.Updates.WilloKeeps()
     updateRow.SetBlocked(willoKeeps and L["%s keeps this up to date."]:format(ns.COMPANION_NAME) or nil)
@@ -2606,6 +2860,7 @@ function Options.Create()
       if active then
         if spec.key == "audio" then
           vol.Sync()
+          p.updateNpcVoice()
           p.Waiting()
           if voiceSection.expanded then voiceSection.Update() end
         elseif spec.key == "packs" then
@@ -2679,6 +2934,7 @@ function Options.Create()
     ns.WhatsNew.Seen("options")
     self.updateLanguage()
     self.updateSize()
+    self.updateNpcVoice()
     self.voice.Update()
     layoutTabs(tonumber(self.GetWidth and self:GetWidth()) or 600)
     self.SelectTab(Options.activeTab or "audio")
@@ -2711,8 +2967,10 @@ end
 -- slider). Which one isn't read, since clients pass different arguments: the Voice volume slider shows the chosen
 -- channel's volume again, and whether the game has that channel switched on.
 function Options.OnCVarUpdate()
-  local voice = Options.panel and Options.panel.voice
+  local p = Options.panel
+  local voice = p and p.voice
   if voice and voice.SyncVolume then voice.SyncVolume() end
+  if p and p.SyncBgSound then p.SyncBgSound() end
 end
 
 function Options.Open()

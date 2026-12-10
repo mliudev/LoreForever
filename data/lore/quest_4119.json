@@ -1,0 +1,62 @@
+{
+ "key": "quest:4119",
+ "type": "quest",
+ "name": "Corrupted Night Dragon",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4119
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A corrupted night dragon stands blighted in the wild. Applying four Cenarion plant salves restores it to health.",
+ "sections": [
+  {
+   "title": "Healing the Night Dragon",
+   "body": "You find a night dragon twisted by corruption. Four Cenarion plant salves are needed to cleanse it. Once you apply the salves, the plant sheds its blighted form and blossoms anew.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I cleanse a corrupted night dragon?",
+   "aliases": [
+    "corrupted night dragon quest",
+    "how to heal night dragon"
+   ],
+   "answer": "You apply four Cenarion plant salves to the corrupted night dragon."
+  },
+  {
+   "q": "How many Cenarion plant salves do I need?",
+   "aliases": [
+    "how many salves",
+    "cenarion plant salve count"
+   ],
+   "answer": "You need four Cenarion plant salves to restore one corrupted night dragon."
+  },
+  {
+   "q": "What happens when the salves are applied?",
+   "aliases": [
+    "what does the salve do",
+    "night dragon outcome"
+   ],
+   "answer": "The night dragon immediately sheds its corrupted form and blossoms into a healthy plant."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion",
+  "cenarion plant salve",
+  "corrupted night dragon",
+  "corrupted plant",
+  "night dragon",
+  "plant salve"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corrupted Night Dragon"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:8280",
+ "type": "quest",
+ "name": "Securing the Supply Lines",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8280
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Windcaller Proudhorn at Cenarion Hold in Silithus needs fifteen Dredge Strikers slain. You are asked to clear them out and report back to him.",
+ "sections": [
+  {
+   "title": "Trouble in Silithus",
+   "body": "At Cenarion Hold in Silithus, Windcaller Proudhorn is calling on you for help. He wants fifteen Dredge Strikers killed. Once you have slain them, you can return to him at the hold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Dredge Strikers killed?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking",
+    "proudhorn"
+   ],
+   "answer": "Windcaller Proudhorn at Cenarion Hold in Silithus is asking for fifteen Dredge Strikers to be slain."
+  },
+  {
+   "q": "Where is Windcaller Proudhorn?",
+   "aliases": [
+    "where to find proudhorn",
+    "cenarion hold",
+    "where is he"
+   ],
+   "answer": "Windcaller Proudhorn is at Cenarion Hold in Silithus."
+  },
+  {
+   "q": "How many Dredge Strikers need to be killed?",
+   "aliases": [
+    "how many dredge strikers",
+    "dredge strikers count"
+   ],
+   "answer": "Windcaller Proudhorn wants fifteen Dredge Strikers slain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion hold",
+  "dredge strikers",
+  "securing the supply lines",
+  "silithus",
+  "windcaller proudhorn"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Securing the Supply Lines"
+ ]
+}

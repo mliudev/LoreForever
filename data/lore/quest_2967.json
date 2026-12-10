@@ -1,0 +1,66 @@
+{
+ "key": "quest:2967",
+ "type": "quest",
+ "name": "Return to Thunder Bluff",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2967
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nara Wildmane waits in Thunder Bluff for word of your journey. She wants to know if you were able to put the discs to use, or if your efforts came to nothing. Returning to her brings this matter to a close.",
+ "sections": [
+  {
+   "title": "Word for Nara Wildmane",
+   "body": "Your path leads back to Thunder Bluff, where Nara Wildmane is waiting. She expects to hear how things went with the discs and whether they served your purpose. Speak with her there to report what happened.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I need to speak with?",
+   "aliases": [
+    "who is waiting",
+    "who wants to see me",
+    "nara wildmane"
+   ],
+   "answer": "You need to speak with Nara Wildmane in Thunder Bluff."
+  },
+  {
+   "q": "Where is Nara Wildmane?",
+   "aliases": [
+    "nara wildmane location",
+    "where to go",
+    "thunder bluff"
+   ],
+   "answer": "Nara Wildmane is in Thunder Bluff."
+  },
+  {
+   "q": "What does Nara Wildmane want to know?",
+   "aliases": [
+    "why return to thunder bluff",
+    "what about the discs",
+    "discs"
+   ],
+   "answer": "She wants to know whether you were able to use the discs to your advantage, or if it all came to nothing."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "discs",
+  "nara wildmane",
+  "return",
+  "speak",
+  "thunder bluff"
+ ],
+ "related": [
+  "zone:thunderbluff"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Thunder Bluff"
+ ]
+}

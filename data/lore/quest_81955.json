@@ -1,0 +1,67 @@
+{
+ "key": "quest:81955",
+ "type": "quest",
+ "name": "A Mind of Metal",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81955
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Garion Wendell in Stormwind's Mage Quarter seeks magical works to grow the library's collection. You are asked to bring any such writings you find to add to the shelves.",
+ "sections": [
+  {
+   "title": "Books for the Library",
+   "body": "Magical writings uncovered across Azeroth are gathered by Garion Wendell in Stormwind. He hopes to expand what the library knows, and he welcomes any such works you can bring him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do these writings go?",
+   "aliases": [
+    "where does this go",
+    "which library"
+   ],
+   "answer": "They go to Garion Wendell in Stormwind's Mage Quarter to expand the library's collection."
+  },
+  {
+   "q": "What kind of works are they looking for?",
+   "aliases": [
+    "what to bring",
+    "what books"
+   ],
+   "answer": "The library is looking for magical works that can add to its knowledge."
+  },
+  {
+   "q": "Can I bring more than one?",
+   "aliases": [
+    "bring more",
+    "more magical works"
+   ],
+   "answer": "Yes, Garion Wendell welcomes any further magical works you discover."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "collection",
+  "garion wendell",
+  "knowledge",
+  "library",
+  "mage quarter",
+  "magical works",
+  "mind of metal",
+  "stormwind"
+ ],
+ "related": [
+  "subzone:mage-quarter",
+  "zone:stormwind"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Mind of Metal"
+ ]
+}

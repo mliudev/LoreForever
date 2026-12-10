@@ -1,0 +1,77 @@
+{
+ "key": "quest:93678",
+ "type": "quest",
+ "name": "Abridged Notes on Draenethyst",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93678
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Azore has finished transcribing Gimashi's notes on draenethyst, and he needs you to carry them to Magtoor. The mage's study points to a pure sphere of draenethyst, far stronger than the shards, that the Burning Blade sought for portals and demonic summoning. Magtoor waits at the Harborage in the Swamp of Sorrows for word of what the notes reveal.",
+ "sections": [
+  {
+   "title": "Notes for the Harborage",
+   "body": "In the Swamp of Sorrows, Magtoor awaits the transcribed writings of Gimashi at the Harborage. Azore has copied what he can of the draenethyst lore, though he will not travel to the swamp himself. His reading shows that mere shards hold some energy, yet a pure sphere carries far greater power. Many passages point to portals and demonic summoning rituals, and Azore believes the Burning Blade was hunting that sphere.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Azore?",
+   "aliases": [
+    "azore mage",
+    "who wrote the notes"
+   ],
+   "answer": "Azore is the mage who transcribed Gimashi's notes on draenethyst. He sends the copy back to Magtoor at the Harborage, though he chooses not to make the journey to the Swamp of Sorrows himself."
+  },
+  {
+   "q": "What did Azore find in Gimashi's notes?",
+   "aliases": [
+    "what do the notes say",
+    "gimashi notes"
+   ],
+   "answer": "Gimashi's notes describe the energy in draenethyst shards and point to a pure sphere of far greater power. They also allude to portals and demonic summoning rituals, though Azore cannot tell where the portals lead or which demons they summon."
+  },
+  {
+   "q": "Why was the Burning Blade after draenethyst?",
+   "aliases": [
+    "burning blade draenethyst",
+    "why burning blade want sphere"
+   ],
+   "answer": "Azore's reading of the notes suggests the Burning Blade was seeking a pure sphere of draenethyst. Such a sphere holds vastly more power than ordinary shards, and the notes link it to portals and demonic summoning."
+  },
+  {
+   "q": "Where is Magtoor waiting?",
+   "aliases": [
+    "where to find magtoor",
+    "magtoor location"
+   ],
+   "answer": "Magtoor is at the Harborage in the Swamp of Sorrows. He is waiting there to hear what answers the mage found in Gimashi's notes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abridged notes on draenethyst",
+  "azore",
+  "burning blade",
+  "draenethyst",
+  "gimashi",
+  "harborage",
+  "magtoor",
+  "sphere of draenethyst",
+  "swamp of sorrows"
+ ],
+ "related": [
+  "subzone:harborage",
+  "zone:swampofsorrows",
+  "quest:93465"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Abridged Notes on Draenethyst"
+ ]
+}

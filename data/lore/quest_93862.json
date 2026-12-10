@@ -1,0 +1,65 @@
+{
+ "key": "quest:93862",
+ "type": "quest",
+ "name": "Crate Return",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93862
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are bringing an empty shipping crate back after a delivery. Sturdy containers cost a fair bit to replace, so the sender wants them returned in good condition. Bring it back intact with its signed label, and you earn a personal tip for your care.",
+ "sections": [
+  {
+   "title": "Returning the Crate",
+   "body": "After a delivery is finished, the empty crate still has value. Good shipping containers are expensive to replace, so the shipper is glad to see them come back intact. You've been asked to return the crate with its label signed and dated by the recipient. Even though the delivery itself was already paid for, bringing the container back in good shape earns a personal tip.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the shipper want the crate back?",
+   "aliases": [
+    "why return crate",
+    "crate return reason",
+    "why bring back container"
+   ],
+   "answer": "Sturdy shipping containers are expensive to replace. Returning them in good shape saves the shipper money."
+  },
+  {
+   "q": "Do I get paid for returning the crate?",
+   "aliases": [
+    "crate return pay",
+    "is there a tip",
+    "what do I get for returning it"
+   ],
+   "answer": "You were already paid for the initial delivery, but the shipper gives you a personal tip for bringing the container back in good condition."
+  },
+  {
+   "q": "What needs to be on the crate when I bring it back?",
+   "aliases": [
+    "crate label",
+    "signed label",
+    "what condition crate"
+   ],
+   "answer": "The crate needs to be in good shape with its label signed and dated by the recipient."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crate return",
+  "delivery",
+  "shipping container",
+  "shipping crate",
+  "signed label",
+  "tip"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Crate Return"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "key": "quest:5542",
+ "type": "quest",
+ "name": "Demon Dogs",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5542
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tirion Fordring asks you to thin out the plaguehounds prowling nearby. He wants twenty Plaguehound Runts, five Plaguehounds, and five Frenzied Plaguehounds slain before you return to him.",
+ "sections": [
+  {
+   "title": "The Hunt for Plaguehounds",
+   "body": "Once the beasts are slain, you are to bring word back to Tirion Fordring. The hunt calls for clearing out runts, full-grown plaguehounds, and their frenzied kin alike.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for the plaguehounds to be slain?",
+   "aliases": [
+    "who gives demon dogs",
+    "who wants plaguehounds dead"
+   ],
+   "answer": "Tirion Fordring asks you to slay the plaguehounds and return to him once it is done."
+  },
+  {
+   "q": "Which plaguehounds need to be slain?",
+   "aliases": [
+    "what to kill for demon dogs",
+    "which hounds count"
+   ],
+   "answer": "You need to slay twenty Plaguehound Runts, five Plaguehounds, and five Frenzied Plaguehounds."
+  },
+  {
+   "q": "What do you do after slaying the plaguehounds?",
+   "aliases": [
+    "where to return",
+    "who to talk to after"
+   ],
+   "answer": "You return to Tirion Fordring once all the hounds are slain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "demon dogs",
+  "frenzied plaguehound",
+  "plaguehound",
+  "plaguehound runt",
+  "tirion fordring"
+ ],
+ "related": [
+  "npc:tirion-fordring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Demon Dogs"
+ ]
+}

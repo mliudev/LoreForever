@@ -1,0 +1,67 @@
+{
+ "key": "quest:95926",
+ "type": "quest",
+ "name": "The Dark Crystal",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95926
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word has reached a seeker of rare artifacts about a strange crystal in Shaper's Terrace. The colorless stone, known as the Achromatic Crystal, may drain the elements or even life essence from its surroundings. You have been asked to travel to Shaper's Terrace and bring back a Drained Crystal Fragment for study.",
+ "sections": [
+  {
+   "title": "A Crystal in Shaper's Terrace",
+   "body": "Reports from Shaper's Terrace speak of a colorless stone with unsettling power. Those who saw the Achromatic Crystal believe it draws in the elements around it, though some fear it drains life essence instead. A collector wants a sample of this artifact to see what it can do. You are headed to Shaper's Terrace to gather a Drained Crystal Fragment from near the main crystal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Achromatic Crystal?",
+   "aliases": [
+    "achromatic crystal",
+    "what is the dark crystal",
+    "colorless crystal"
+   ],
+   "answer": "The Achromatic Crystal is a colorless stone found in Shaper's Terrace. Reports say it can drain the elements around it, or possibly life essence itself."
+  },
+  {
+   "q": "Where do I find the Drained Crystal Fragment?",
+   "aliases": [
+    "drained crystal fragment location",
+    "where is the fragment",
+    "shaper's terrace crystal"
+   ],
+   "answer": "The Drained Crystal Fragment lies near the Achromatic Crystal in Shaper's Terrace."
+  },
+  {
+   "q": "Why does the collector want a crystal fragment?",
+   "aliases": [
+    "why collect the crystal",
+    "what is the crystal for"
+   ],
+   "answer": "The collector believes the Achromatic Crystal is a powerful artifact and wants to study its applications."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "achromatic crystal",
+  "artifact",
+  "colorless crystal",
+  "drained crystal fragment",
+  "life essence",
+  "shaper's terrace",
+  "the dark crystal"
+ ],
+ "related": [
+  "subzone:shaper-s-terrace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Dark Crystal"
+ ]
+}

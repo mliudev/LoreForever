@@ -1,0 +1,76 @@
+{
+ "key": "quest:97490",
+ "type": "quest",
+ "name": "Halt the Hail",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97490
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A machinist in Winterspring has a crusher and reployer running too hot while breaking down junk for parts. To cool them down, you are asked to slay the giant Hailspite in the southern hills and bring back the frost moss growing on his crags.",
+ "sections": [
+  {
+   "title": "Overheated Machines in Winterspring",
+   "body": "Even in the snows of Winterspring, a pair of sputtering machines can run dangerously hot. A local tinker is breaking down scrap for parts, yet the crusher and reployer need something to cool them that will not melt or burn away.\n\nIn the southern hills, a giant named Hailspite roams with frosty moss clinging to his crags. That moss may be the only thing cold enough to save the work, if you can bring Hailspite down and claim it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the machinist need frost moss?",
+   "aliases": [
+    "why need moss",
+    "cooling the machines",
+    "crusher and reployer"
+   ],
+   "answer": "The machinist's crusher and reployer are running too hot while breaking down junk for parts. They need something to cool the machines down that will not melt, slide, or burn off."
+  },
+  {
+   "q": "Where is Hailspite?",
+   "aliases": [
+    "hailspite location",
+    "where to find hailspite",
+    "southern hills giant"
+   ],
+   "answer": "Hailspite roams the southern hills of Winterspring."
+  },
+  {
+   "q": "What is Hailspite?",
+   "aliases": [
+    "who is hailspite",
+    "hailspite giant"
+   ],
+   "answer": "Hailspite is a giant in the southern hills of Winterspring with frosty moss growing on his crags."
+  },
+  {
+   "q": "Why are the machines overheating in Winterspring?",
+   "aliases": [
+    "why machines hot",
+    "winterspring overheating"
+   ],
+   "answer": "The crusher and reployer are working hard to break down junk for parts, causing them to sputter and run hot despite the cold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crusher",
+  "frost moss",
+  "giant",
+  "hailspite",
+  "halt the hail",
+  "reployer",
+  "southern hills",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Halt the Hail"
+ ]
+}

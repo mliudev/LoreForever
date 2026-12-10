@@ -1,0 +1,72 @@
+{
+ "key": "quest:94308",
+ "type": "quest",
+ "name": "Craftsman's Writ: Enchanted Mageweave Pouch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94308
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Craftsman's Writ for an Enchanted Mageweave Pouch is a transferable order written in faded ink. A customer wants one Enchanted Mageweave Pouch delivered to the place marked on your map. You must keep the writ with you to finish the trade and collect payment.",
+ "sections": [
+  {
+   "title": "The Order and Delivery",
+   "body": "You need to gather one Enchanted Mageweave Pouch for the buyer who sent this note. Once you have the pouch, carry it to the delivery point marked on your map. Keep the faded writ in your pack, since you cannot complete the exchange without it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what item do i need",
+    "writ requirements"
+   ],
+   "answer": "The note asks for one Enchanted Mageweave Pouch. It also lists where to bring the pouch and what payment you will receive."
+  },
+  {
+   "q": "Where do I deliver the pouch?",
+   "aliases": [
+    "delivery location",
+    "where to turn in writ"
+   ],
+   "answer": "You bring the Enchanted Mageweave Pouch to the location marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "need writ in bag",
+    "can i destroy the writ"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the pouch to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "enchanted mageweave pouch",
+  "faded ink",
+  "mageweave pouch",
+  "order",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Enchanted Mageweave Pouch"
+ ]
+}

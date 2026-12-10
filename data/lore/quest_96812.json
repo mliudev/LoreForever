@@ -1,0 +1,73 @@
+{
+ "key": "quest:96812",
+ "type": "quest",
+ "name": "Thicker Than Water",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96812
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Danneth has agreed to take in his brother's son, Randal. He still needs time to recover, so he cannot travel to Dalaran right away. He asks you to carry word to Orphan Matron Aria that he is coming for the boy.",
+ "sections": [
+  {
+   "title": "Word for the Matron",
+   "body": "Orphan Matron Aria cares for Randal in Dalaran. Sergeant Danneth is the boy's uncle, and he is all the family Randal has left. The Sergeant is still recovering and needs time before he can take leave. He swears to keep his brother's child safe and raise him well, and he needs you to tell the Matron he is on his way.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Randal?",
+   "aliases": [
+    "who is the boy",
+    "randal orphan"
+   ],
+   "answer": "Randal is an orphan in Dalaran under the care of Orphan Matron Aria. Sergeant Danneth is his uncle and the only family he has left."
+  },
+  {
+   "q": "Why can't Sergeant Danneth go to Dalaran himself?",
+   "aliases": [
+    "why wait",
+    "why doesn't danneth go",
+    "sergeant danneth recovering"
+   ],
+   "answer": "Sergeant Danneth still needs time to recover before he can take leave. He plans to head to Dalaran as soon as he is able."
+  },
+  {
+   "q": "Who is Orphan Matron Aria?",
+   "aliases": [
+    "matron aria",
+    "where is aria"
+   ],
+   "answer": "Orphan Matron Aria looks after the orphans in Dalaran, including Randal. She is waiting to hear whether Sergeant Danneth will take the boy in."
+  },
+  {
+   "q": "What does Sergeant Danneth promise for Randal?",
+   "aliases": [
+    "danneth promise",
+    "will danneth take randal"
+   ],
+   "answer": "Sergeant Danneth promises to keep his brother's son safe and help him grow up strong."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dalaran",
+  "orphan",
+  "orphan matron aria",
+  "randal",
+  "sergeant danneth",
+  "thicker than water"
+ ],
+ "related": [
+  "subzone:dalaran"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Thicker Than Water"
+ ]
+}

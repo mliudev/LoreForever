@@ -1,0 +1,69 @@
+{
+ "key": "quest:89038",
+ "type": "quest",
+ "name": "A Monumental Task",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   89038
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Saria Fairmoon in Azshara seeks the Mark of the Queen, a magical emblem once given to House Ravencrest. The relic was last spotted near the Ravencrest Monument on the southern peninsula's cliffs. Spitelash crowd the ruins, yet recovering the gift would be a rare find.",
+ "sections": [
+  {
+   "title": "The Ravencrest Relic",
+   "body": "High on the cliffs of Azshara's southern peninsula stand the ruins of the Ravencrest Monument. Saria Fairmoon hopes you can search those broken stones for the Mark of the Queen. Long ago, Queen Azshara gave that magical emblem to the kaldorei of House Ravencrest for their steady loyalty. Now the Spitelash overrun the monument, and Saria trusts you can handle them to bring the relic back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Mark of the Queen?",
+   "aliases": [
+    "mark of the queen",
+    "queen azshara gift",
+    "ravencrest emblem"
+   ],
+   "answer": "The Mark of the Queen is a magical emblem of great beauty. Queen Azshara once gave it to the kaldorei of House Ravencrest to honor their loyalty."
+  },
+  {
+   "q": "Where is the Ravencrest Monument?",
+   "aliases": [
+    "ravencrest monument location",
+    "where to find mark of the queen"
+   ],
+   "answer": "The Ravencrest Monument sits atop the cliffs on the southern peninsula of Azshara. Its ruins are currently overrun by the Spitelash."
+  },
+  {
+   "q": "Why does Saria Fairmoon want this relic?",
+   "aliases": [
+    "why saria wants mark",
+    "saria fairmoon quest"
+   ],
+   "answer": "Saria Fairmoon considers the Mark of the Queen the find of a lifetime. She is waiting in Azshara for you to recover it from the ruins."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a monumental task",
+  "azshara",
+  "house ravencrest",
+  "kaldorei",
+  "mark of the queen",
+  "queen azshara",
+  "ravencrest monument",
+  "saria fairmoon",
+  "spitelash"
+ ],
+ "related": [
+  "zone:azshara",
+  "subzone:ravencrest-monument"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Monumental Task"
+ ]
+}

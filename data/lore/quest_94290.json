@@ -1,0 +1,66 @@
+{
+ "key": "quest:94290",
+ "type": "quest",
+ "name": "Craftsman's Writ: Mechanical Repair Kit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94290
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Craftsman's Writ: Mechanical Repair Kit calls for one Mechanical Repair Kit. The faded note names a delivery spot and promises payment on arrival. You need to keep the writ with you to settle the deal.",
+ "sections": [
+  {
+   "title": "A Faded Work Order",
+   "body": "Written in faded ink, the Craftsman's Writ: Mechanical Repair Kit sets out a simple trade. A customer wants one Mechanical Repair Kit brought to the place marked on your map, with payment waiting there. Anyone may pass the note along, though you must hold it in hand when you hand over the kit.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is requested",
+    "what do i need to bring",
+    "mechanical repair kit writ"
+   ],
+   "answer": "The writ asks for one Mechanical Repair Kit, delivered to the location marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the note states at the bottom that it is transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "keep the note",
+    "need writ to finish",
+    "deliver without writ"
+   ],
+   "answer": "You must have the writ in your possession to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "mechanical repair kit",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Mechanical Repair Kit"
+ ]
+}

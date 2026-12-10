@@ -1,0 +1,75 @@
+{
+ "key": "quest:94929",
+ "type": "quest",
+ "name": "Deliver the Second Shipment",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94929
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An urgent shipment needs to reach Demar Brant at Farholde Keep in the Riverglades. Biggs is asking you to carry it northeast through the dangerous bogs and along an old hillside road. Beyond the fork, Farholde waits on the eastern shore.",
+ "sections": [
+  {
+   "title": "The Road to Farholde",
+   "body": "Biggs has one last urgent favor to ask of you. You are to bring a vital shipment to his old acquaintance, Demar Brant, at Farholde Keep in the Riverglades. The way leads northeast through bogs full of deadly creatures, then up an old path along the northeastern hillside. At the fork in the road, you head north and then east until Farholde appears on the eastern shore.",
+   "spoiler": 0
+  },
+  {
+   "title": "Within Farholde Walls",
+   "body": "Demar Brant is surprised to receive a shipment from Biggs, whom he believed dead. He recognizes the musky scent of the swamp on the goods right away. With Farholde Keep cut off from the Alliance, these provisions are the only supplies the garrison can rely on. Grateful for the delivery, Demar invites you to rest and eat safely within the keep's walls.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to deliver this shipment?",
+   "aliases": [
+    "who gives this quest",
+    "who is biggs",
+    "who wants the shipment delivered"
+   ],
+   "answer": "Biggs is asking you to carry the urgent shipment to an old acquaintance in the Riverglades."
+  },
+  {
+   "q": "Where is Farholde Keep?",
+   "aliases": [
+    "where is farholde",
+    "how do i get to farholde keep",
+    "farholde keep location"
+   ],
+   "answer": "Farholde Keep sits along the eastern shore of the Riverglades. You reach it by heading northeast through the bogs, following an old hillside road, and taking the north then east fork."
+  },
+  {
+   "q": "Who am I bringing the shipment to?",
+   "aliases": [
+    "who is demar brant",
+    "who receives the shipment",
+    "demar brant location"
+   ],
+   "answer": "You are bringing the shipment to Demar Brant, an old acquaintance of Biggs who resides at Farholde Keep."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "biggs",
+  "deliver the second shipment",
+  "demar brant",
+  "farholde",
+  "farholde keep",
+  "riverglades",
+  "shipment"
+ ],
+ "related": [
+  "zone:riverglades",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deliver the Second Shipment"
+ ]
+}

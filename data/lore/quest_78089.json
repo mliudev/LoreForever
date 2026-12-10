@@ -1,0 +1,66 @@
+{
+ "key": "quest:78089",
+ "type": "quest",
+ "name": "Advice From Stormwind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   78089
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A dark, demonic orb has been found, and its purpose remains a mystery. Its finder cannot read its magic and sends you across the sea to Stormwind Cathedral. There, Katherine the Pure may know what the Althalaxx Orb truly is.",
+ "sections": [
+  {
+   "title": "Counsel in the Cathedral",
+   "body": "You carry the Althalaxx Orb from Kalimdor toward the Stormwind Cathedral. The relic pulses with a heavy, demonic darkness that defies easy reading. Even the one who sent you could not fathom what it is meant to do. Katherine the Pure waits in Stormwind, where her counsel may shed light on the danger.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I taking the orb to Stormwind?",
+   "aliases": [
+    "why stormwind",
+    "why katherine the pure",
+    "althalaxx orb quest"
+   ],
+   "answer": "The one who found the Althalaxx Orb knows it is demonic, but cannot discern its purpose. You are bringing it to Katherine the Pure in Stormwind Cathedral for her advice."
+  },
+  {
+   "q": "What is the Althalaxx Orb?",
+   "aliases": [
+    "what is the orb",
+    "althalaxx orb",
+    "demonic orb"
+   ],
+   "answer": "The Althalaxx Orb is a relic carrying a powerful, demonic darkness. Its true purpose is still unknown."
+  },
+  {
+   "q": "Who is Katherine the Pure?",
+   "aliases": [
+    "katherine the pure",
+    "who is katherine",
+    "where is katherine"
+   ],
+   "answer": "Katherine the Pure is in the Stormwind Cathedral. She is the one you are consulting for advice on the Althalaxx Orb."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "advice from stormwind",
+  "althalaxx orb",
+  "demonic orb",
+  "kalimdor",
+  "katherine the pure",
+  "stormwind",
+  "stormwind cathedral"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Advice From Stormwind"
+ ]
+}

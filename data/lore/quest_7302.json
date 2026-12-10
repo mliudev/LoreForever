@@ -1,0 +1,64 @@
+{
+ "key": "quest:7302",
+ "type": "quest",
+ "name": "Fallen Sky Lords",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7302
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Mulfort needs word of three missing wing commanders. He sends you to learn what happened to Wing Commander Guse. Wing Commander Jeztor is missing as well. You are also to find out what became of Wing Commander Mulverick.",
+ "sections": [
+  {
+   "title": "Three Missing Commanders",
+   "body": "Wing Commander Guse is one of three commanders whose fate remains unknown. Wing Commander Jeztor has also vanished. No word has come from Wing Commander Mulverick either. Commander Mulfort wants you to uncover what became of each of them, and to report back once you have your answers.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help here?",
+   "aliases": [
+    "who gives this quest",
+    "who is commander mulfort",
+    "who wants this"
+   ],
+   "answer": "Commander Mulfort is the one asking you to look into the missing commanders. He expects you to report back to him once you learn what happened."
+  },
+  {
+   "q": "Who are the missing commanders?",
+   "aliases": [
+    "who am i looking for",
+    "which wing commanders",
+    "fallen sky lords targets"
+   ],
+   "answer": "You are searching for Wing Commander Guse, Wing Commander Jeztor, and Wing Commander Mulverick. Commander Mulfort wants to know what became of all three."
+  },
+  {
+   "q": "What do I do after finding out what happened?",
+   "aliases": [
+    "where do i go after",
+    "who do i report to",
+    "how does this finish"
+   ],
+   "answer": "Once you learn what became of the three wing commanders, return to Commander Mulfort. He is waiting for your report."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "commander mulfort",
+  "fallen sky lords",
+  "wing commander guse",
+  "wing commander jeztor",
+  "wing commander mulverick"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fallen Sky Lords"
+ ]
+}
