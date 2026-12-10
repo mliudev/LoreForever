@@ -458,9 +458,9 @@ jobs:
           mkdir -p dist
           gh release download "$TAG" -R "$GH_REPO" -p LoreForever.zip -D dist
           cd dist
-          python3 -c 'import json, pathlib, sys
-          proofs = sorted(pathlib.Path("proofs").glob("core-proof-*/core-proof.json"),
-                          key=lambda p: int(p.parent.name.rsplit("-", 1)[-1]))
+          python3 -c 'import json, pathlib, re, sys
+          proofs = sorted(pathlib.Path("proofs").rglob("core-proof.json"),
+                          key=lambda p: (int(m.group(1)) if (m := re.search(r"-(\d+)$", p.parent.name)) else 0))
           if not proofs:
               sys.exit("core-proof.json artifact missing under dist/proofs")
           proof = json.load(proofs[-1].open(encoding="utf-8"))
