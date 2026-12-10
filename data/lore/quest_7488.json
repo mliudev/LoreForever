@@ -1,0 +1,67 @@
+{
+ "key": "quest:7488",
+ "type": "quest",
+ "name": "Lethtendris's Web",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7488
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Latronicus Moonspear waits for Lethtendris' Web at Feathermoon Stronghold in Feralas. You are asked to bring the web to him there.",
+ "sections": [
+  {
+   "title": "The Web for Feathermoon",
+   "body": "In Feralas, the stronghold of Feathermoon stands ready to receive Lethtendris' Web. Latronicus Moonspear is the one who seeks it there, and you are the traveler carrying it to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Lethtendris' Web?",
+   "aliases": [
+    "who is latronicus moonspear",
+    "who wants the web",
+    "who do i bring it to"
+   ],
+   "answer": "Latronicus Moonspear is waiting for Lethtendris' Web."
+  },
+  {
+   "q": "Where is Latronicus Moonspear?",
+   "aliases": [
+    "where to bring lethtendris web",
+    "feathermoon stronghold location",
+    "where is he"
+   ],
+   "answer": "You can find Latronicus Moonspear at Feathermoon Stronghold in Feralas."
+  },
+  {
+   "q": "What do I need to do with Lethtendris' Web?",
+   "aliases": [
+    "what to do with web",
+    "lethtendris web quest",
+    "where does the web go"
+   ],
+   "answer": "You need to bring Lethtendris' Web to Latronicus Moonspear at Feathermoon Stronghold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feathermoon stronghold",
+  "feralas",
+  "latronicus moonspear",
+  "lethtendris' web",
+  "lethtendris's web"
+ ],
+ "related": [
+  "subzone:feathermoon-stronghold-classic",
+  "zone:feralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Lethtendris's Web"
+ ]
+}

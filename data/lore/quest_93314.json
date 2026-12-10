@@ -1,0 +1,74 @@
+{
+ "key": "quest:93314",
+ "type": "quest",
+ "name": "The Gods of the Summit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93314
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jereman senses a deep wrongness on Hyjal Summit that she has not felt in centuries. Having tasted the Wild King's magic, she knows he must be stopped. You are asked to explore the mountain's reaches so the other Wild Gods there might still be saved.",
+ "sections": [
+  {
+   "title": "Wrongness on the Mountain",
+   "body": "Jereman's feathers bristle as she looks upon Hyjal Summit, for an old dread hangs over the peaks. She has felt the Wild King's magic firsthand, and she fears for the other Wild Gods who dwell here. Before anything can be done, you must search the Undergrove, the Southern Peaks, and the labyrinth to see what awaits.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help on Hyjal Summit?",
+   "aliases": [
+    "who gives this quest",
+    "who is jereman"
+   ],
+   "answer": "Jereman is the one calling on you here. She senses a wrongness on the mountain that she has not felt in centuries."
+  },
+  {
+   "q": "Why does Jereman want the Wild King stopped?",
+   "aliases": [
+    "why stop wild king",
+    "wild king magic"
+   ],
+   "answer": "Jereman has felt the Wild King's magic firsthand and knows he must be stopped. She fears for the other Wild Gods who live on Hyjal Summit."
+  },
+  {
+   "q": "Where do you need to search on Hyjal Summit?",
+   "aliases": [
+    "where to explore",
+    "hyjal summit areas"
+   ],
+   "answer": "You need to explore three parts of Hyjal Summit: the Undergrove, the Southern Peaks, and the labyrinth."
+  },
+  {
+   "q": "Who are you trying to save?",
+   "aliases": [
+    "who are the wild gods",
+    "save wild gods"
+   ],
+   "answer": "Jereman hopes to save the other Wild Gods who reside on Hyjal Summit before it is too late."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "hyjal summit",
+  "jereman",
+  "southern peaks",
+  "the gods of the summit",
+  "undergrove",
+  "wild gods",
+  "wild king"
+ ],
+ "related": [
+  "dungeon:hyjal-summit",
+  "npc:jereman"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Gods of the Summit"
+ ]
+}

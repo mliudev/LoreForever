@@ -1,0 +1,67 @@
+{
+ "key": "quest:94318",
+ "type": "quest",
+ "name": "Craftsman's Writ: Greater Fire Protection Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94318
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded ink writ calls for one Greater Fire Protection Potion. The note names both a delivery point and the payment waiting there. Since the writ is transferable, whoever carries it can fill the order.",
+ "sections": [
+  {
+   "title": "Filling the Order",
+   "body": "You need to gather one Greater Fire Protection Potion and bring it to the place marked on your map. Keep the writ with you, because the buyer will not settle the payment without it. Once you hand over the potion and show the note, the trade is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what potion needed",
+    "craftsman writ items",
+    "greater fire protection potion writ"
+   ],
+   "answer": "The note asks for one Greater Fire Protection Potion. You must bring it to the delivery point marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable. Anyone holding it can make the delivery and collect the payment."
+  },
+  {
+   "q": "Do I need to keep the note with me?",
+   "aliases": [
+    "need writ in bag",
+    "must have writ",
+    "complete transaction without writ"
+   ],
+   "answer": "You must have the writ in your possession when you arrive. Without it, you cannot complete the trade at the delivery point."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "fire protection",
+  "greater fire protection potion",
+  "payment",
+  "potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Greater Fire Protection Potion"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:3602",
+ "type": "quest",
+ "name": "Azsharite",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3602
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Loramus seeks twenty pieces of Crystallized Azsharite from southern Azshara. The deposits are well hidden, so he sends a Felhound along to help you sniff them out. Once you gather the crystals, you bring them back to him.",
+ "sections": [
+  {
+   "title": "Crystals in southern Azshara",
+   "body": "Hidden across southern Azshara lie deposits of Crystallized Azsharite. Loramus wants twenty of these crystals gathered and brought back to him. You have a Felhound at your side to sniff out where the veins are concealed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Crystallized Azsharite?",
+   "aliases": [
+    "who gives this quest",
+    "who is asking for azsharite",
+    "loramus"
+   ],
+   "answer": "Loramus is asking for the Crystallized Azsharite, and you return the crystals to him once you have twenty."
+  },
+  {
+   "q": "Where do I find Crystallized Azsharite?",
+   "aliases": [
+    "azsharite location",
+    "where is azsharite",
+    "where to look"
+   ],
+   "answer": "You can find deposits of Crystallized Azsharite in southern Azshara."
+  },
+  {
+   "q": "How do I find the hidden deposits?",
+   "aliases": [
+    "felhound",
+    "how to sniff out azsharite",
+    "find azsharite"
+   ],
+   "answer": "You can use the Felhound to sniff out where the deposits are hidden."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "azsharite",
+  "crystallized azsharite",
+  "felhound",
+  "loramus"
+ ],
+ "related": [
+  "zone:azshara"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Azsharite"
+ ]
+}

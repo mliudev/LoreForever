@@ -1,0 +1,70 @@
+{
+ "key": "quest:4001",
+ "type": "quest",
+ "name": "What Is Going On?",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4001
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word of Princess Moira Bronzebeard's kidnapping needs to reach Thrall in Orgrimmar. Gor'shak told you that Kharan Mighthammer is locked in a nearby cell. You are going to question Kharan and bring what you learn to the Warchief.",
+ "sections": [
+  {
+   "title": "A Prisoner Nearby",
+   "body": "Kharan Mighthammer sits in a cell close by, held where Gor'shak said you would find him. He knows about the kidnapping of Princess Moira Bronzebeard. Once you hear his account, you will carry that news all the way to Thrall in Orgrimmar.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Kharan Mighthammer?",
+   "aliases": [
+    "where is kharan",
+    "kharan location",
+    "find kharan mighthammer"
+   ],
+   "answer": "Kharan Mighthammer is being held in a cell nearby, just as Gor'shak mentioned."
+  },
+  {
+   "q": "Who do I report to in Orgrimmar?",
+   "aliases": [
+    "who to talk to in orgrimmar",
+    "where to take the information",
+    "thrall orgrimmar"
+   ],
+   "answer": "You are taking the information about Princess Moira Bronzebeard's kidnapping to Thrall in Orgrimmar."
+  },
+  {
+   "q": "What am I asking Kharan Mighthammer about?",
+   "aliases": [
+    "why talk to kharan",
+    "what does kharan know",
+    "moira bronzebeard kidnapping"
+   ],
+   "answer": "You are speaking with Kharan Mighthammer to gather information about Princess Moira Bronzebeard's kidnapping."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cell",
+  "gor'shak",
+  "kharan mighthammer",
+  "kidnapping",
+  "moira bronzebeard",
+  "orgrimmar",
+  "thrall"
+ ],
+ "related": [
+  "npc:thrall",
+  "zone:orgrimmar",
+  "quest:4341"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: What Is Going On?"
+ ]
+}

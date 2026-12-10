@@ -1,0 +1,83 @@
+{
+ "key": "quest:7481",
+ "type": "quest",
+ "name": "Elven Legends",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7481
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sage Korolusk at Camp Mojache seeks a lost elven master named Telmius Dreamseeker. Years ago, Telmius fled the ruin of Quel'Thalas carrying ancient elven artifacts. The trail leads to Feralas, where he may have taken shelter inside Dire Maul. Korolusk needs you to search those halls and recover whatever knowledge Telmius brought with him.",
+ "sections": [
+  {
+   "title": "The Trail to Dire Maul",
+   "body": "The search for Telmius Dreamseeker has crossed half the world. From the ruins of Quel'Thalas, trackers followed his path through the Burning Steppes and across the sea to Feralas. Now Sage Korolusk suspects the elven master entered Eldre'Thalas, the ancient halls known today as Dire Maul. Whether Telmius still lives or not, the knowledge he carried cannot be left behind. You are to search Dire Maul for any sign of him and bring what you learn back to Camp Mojache.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Telmius Dreamseeker?",
+   "aliases": [
+    "telmius dreamseeker",
+    "who is telmius",
+    "lost elven master"
+   ],
+   "answer": "Telmius Dreamseeker is an elven master who fled the devastation of Quel'Thalas several years ago. He took several ancient elven artifacts with him when he left."
+  },
+  {
+   "q": "Where did the search for Telmius lead?",
+   "aliases": [
+    "where did telmius go",
+    "telmius trail",
+    "how did he get to feralas"
+   ],
+   "answer": "The trail ran from the ruins of Quel'Thalas through the Burning Steppes and across the sea to Feralas. Sage Korolusk now suspects he sought shelter in Dire Maul."
+  },
+  {
+   "q": "What is Eldre'Thalas?",
+   "aliases": [
+    "eldre'thalas",
+    "what is eldrethalas",
+    "dire maul old name"
+   ],
+   "answer": "Eldre'Thalas is the older name for the halls now known as Dire Maul in Feralas."
+  },
+  {
+   "q": "Who do I report to after searching Dire Maul?",
+   "aliases": [
+    "who gives elven legends",
+    "sage korolusk",
+    "where to report"
+   ],
+   "answer": "You report back to Sage Korolusk at Camp Mojache in Feralas with whatever information you find."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "burning steppes",
+  "camp mojache",
+  "dire maul",
+  "eldre'thalas",
+  "elven artifacts",
+  "elven legends",
+  "feralas",
+  "quel'thalas",
+  "sage korolusk",
+  "telmius dreamseeker"
+ ],
+ "related": [
+  "subzone:dire-maul",
+  "subzone:camp-mojache",
+  "zone:feralas",
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Elven Legends"
+ ]
+}

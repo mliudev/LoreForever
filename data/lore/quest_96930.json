@@ -1,0 +1,66 @@
+{
+ "key": "quest:96930",
+ "type": "quest",
+ "name": "The Capricious Corvid",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96930
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ketharas needs stronger magic than his own to face Ve'han Talongrasp. His druid powers have faded, so he sends you back up the mountain to seek the Curious Crow. She is a capricious spirit of the wilds, yet her wisdom may help you win the aid of Hyjal's divine denizens.",
+ "sections": [
+  {
+   "title": "Seeking the Mountain Spirit",
+   "body": "The staff Velician snatched could be the key to matching Ve'han Talongrasp's strength. Ketharas admits his own druid magic is no longer enough to stop such a threat. He asks you to climb the mountain again and speak with the Curious Crow you met before. Though the spirits of the wilds are unpredictable even in dark times, you need her help to reach the mountain's divine denizens.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Ketharas need the crow's help?",
+   "aliases": [
+    "why go to the crow",
+    "why can't ketharas help"
+   ],
+   "answer": "Ketharas says his powers as a druid are not what they once were. He believes you will need aid from the divine denizens of the mountain to stop Ve'han Talongrasp."
+  },
+  {
+   "q": "What is the Curious Crow like?",
+   "aliases": [
+    "who is the curious crow",
+    "capricious corvid"
+   ],
+   "answer": "She is a wise spirit of the wilds who lives up the mountain. Like other wild spirits, she can be capricious and challenging, even when facing a dire threat."
+  },
+  {
+   "q": "Why does the stolen staff matter?",
+   "aliases": [
+    "velician staff",
+    "what is the staff for"
+   ],
+   "answer": "Velician snatched a staff that Ketharas thinks could be the key to countering the strength Ve'han Talongrasp now commands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "capricious corvid",
+  "curious crow",
+  "druid",
+  "hyjal",
+  "ketharas",
+  "ve'han talongrasp",
+  "velician"
+ ],
+ "related": [
+  "npc:ketharas",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Capricious Corvid"
+ ]
+}

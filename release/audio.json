@@ -2,28 +2,28 @@
   "_readme": "Which zip on the public repo's \"audio\" release holds each voice pack's recordings, which aren't in its git history (LOR-133). scripts/release.sh writes it with each release (scripts/audio_assets.py manifest); the release workflow puts the recordings back from it (fetch). Don't edit it by hand.",
   "packs": {
     "LoreForever_Voice_Default": {
-      "asset": "LoreForever_Voice_Default-d43e92e554cd7749.zip",
-      "fingerprint": "d43e92e554cd774939323f3ec9932e148d5d176bbe866447bb6ccb8d1a4935c4",
-      "files": 308,
-      "bytes": 144791686
+      "asset": "LoreForever_Voice_Default-e5f0db48ce4eecd0.zip",
+      "fingerprint": "e5f0db48ce4eecd0dcf8ad48f2afabbc4e3216ea2f9c737ef874bcb87b55df6d",
+      "files": 309,
+      "bytes": 145607490
     },
     "LoreForever_Voice_Default_Alliance": {
-      "asset": "LoreForever_Voice_Default_Alliance-c431e0da60b5997c.zip",
-      "fingerprint": "c431e0da60b5997c85c1b5acc51e143569c64b6971104ec9e6b57080b2c97423",
-      "files": 595,
-      "bytes": 181499033
+      "asset": "LoreForever_Voice_Default_Alliance-1530ae301092af77.zip",
+      "fingerprint": "1530ae301092af77f01ede87a1972bb7771da343691a625d095eeb00e4a8945b",
+      "files": 599,
+      "bytes": 183023121
     },
     "LoreForever_Voice_Default_Horde": {
-      "asset": "LoreForever_Voice_Default_Horde-b81c08072caa2037.zip",
-      "fingerprint": "b81c08072caa203750a3e3a70ae51f23a9ade3423ea5419c4602c3ec059d7502",
-      "files": 475,
-      "bytes": 146914839
+      "asset": "LoreForever_Voice_Default_Horde-800d984f101335c3.zip",
+      "fingerprint": "800d984f101335c36647d7a3c233a171957c2c288b4fce73a4c93db798894ada",
+      "files": 476,
+      "bytes": 147399306
     },
     "LoreForever_Voice_QuestGivers_Start": {
-      "asset": "LoreForever_Voice_QuestGivers_Start-14df7f5e93d857af.zip",
-      "fingerprint": "14df7f5e93d857afc627d255754e05e5539d1506405df2df546d733c8f912602",
-      "files": 710,
-      "bytes": 81668286
+      "asset": "LoreForever_Voice_QuestGivers_Start-d3c45b26816ddc3f.zip",
+      "fingerprint": "d3c45b26816ddc3f777a89b6a9cfd04b0313b25aa280d8b7b5128830c308090e",
+      "files": 712,
+      "bytes": 81734988
     }
   }
 }

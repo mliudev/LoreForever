@@ -1,0 +1,84 @@
+{
+ "key": "quest:7341",
+ "type": "quest",
+ "name": "A Fair Trade",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7341
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kolark, a bounty hunter from Thunderbluff, has plenty of thorium-headed arrows but no shells. He refuses to use a bow and wants to trade his arrows for thorium shells.",
+ "sections": [
+  {
+   "title": "An Even Exchange",
+   "body": "The Tauren hunter Kolark has traveled far across the South Seas. Along the way, he came upon a supply of thorium-headed arrows. Yet he has run out of thorium shells, and he will not touch a flimsy bow. He offers you an even trade, your thorium shells for his arrows.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Kolark?",
+   "aliases": [
+    "who is this guy",
+    "kolark bounty hunter",
+    "kolark"
+   ],
+   "answer": "Kolark is a Tauren bounty hunter from Thunderbluff who has traveled much of the world, including the South Seas."
+  },
+  {
+   "q": "Why does Kolark want to trade his arrows?",
+   "aliases": [
+    "why trade arrows",
+    "why no bow",
+    "thorium arrows trade"
+   ],
+   "answer": "Kolark has an endless supply of thorium-headed arrows, but he has run out of thorium shells. As a self-respecting Tauren, he refuses to use a flimsy bow."
+  },
+  {
+   "q": "Where did Kolark get the thorium-headed arrows?",
+   "aliases": [
+    "where arrows from",
+    "south seas arrows"
+   ],
+   "answer": "He discovered the thorium-headed arrows during his journeys across the South Seas."
+  },
+  {
+   "q": "What is the deal Kolark is offering?",
+   "aliases": [
+    "what is the trade",
+    "fair trade deal",
+    "thorium shells for arrows"
+   ],
+   "answer": "He offers an even exchange of his thorium-headed arrows for your thorium shells."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Tauren",
+   "text": "As a Tauren, you share Kolark's pride in avoiding what he calls a flimsy bow, though he still needs thorium shells to keep hunting."
+  }
+ ],
+ "keywords": [
+  "bounty hunter",
+  "fair trade",
+  "kolark",
+  "south seas",
+  "tauren",
+  "thorium arrows",
+  "thorium shells",
+  "thunderbluff"
+ ],
+ "related": [
+  "topic:tauren",
+  "subzone:south-seas",
+  "topic:hunter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Fair Trade"
+ ]
+}

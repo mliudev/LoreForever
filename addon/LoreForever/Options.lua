@@ -1495,6 +1495,8 @@ local function buildSpokenQolControls(p, aL, aR, relayout, addCheck)
       end },
   })
   p.mutedNpcsRow = mutedNpcsRow
+  local mutedNpcsHint = makeNote(aR, L["Right-click the narration player while an NPC is speaking to mute them."])
+  p.mutedNpcsHint = mutedNpcsHint
 
   function p.SyncBgSound()
     bgSoundCb:SetChecked(ns.Voice and ns.Voice.SoundInBackground and ns.Voice.SoundInBackground() or false)
@@ -1558,6 +1560,7 @@ local function buildSpokenQolControls(p, aL, aR, relayout, addCheck)
     narratorOnlyRow = narratorOnlyRow,
     excludedQuestsRow = excludedQuestsRow,
     mutedNpcsRow = mutedNpcsRow,
+    mutedNpcsHint = mutedNpcsHint,
   }
 end
 
@@ -1617,6 +1620,23 @@ function Options.Create()
   reload:RegisterForClicks("AnyUp", "AnyDown")
   reload:Hide()
   p.reload = reload
+
+  local whatsNewBtn = themedButton(header, L["What's new"])
+  whatsNewBtn:SetSize(96, 24)
+  fit(whatsNewBtn, 90)
+  setTip(whatsNewBtn, L["What's new"],
+    L["Open the What's new summary for this version in Your Chronicle."])
+  whatsNewBtn:SetScript("OnClick", function()
+    if ns.WhatsNew and ns.WhatsNew.Show then ns.WhatsNew.Show() end
+  end)
+  p.whatsNew = whatsNewBtn
+
+  local function placeHeaderButtons()
+    whatsNewBtn:ClearAllPoints()
+    local rightX = reload:IsShown() and -(16 + (tonumber(reload:GetWidth()) or 120) + 8) or -16
+    whatsNewBtn:SetPoint("TOPRIGHT", header, "TOPRIGHT", rightX, -16)
+  end
+  placeHeaderButtons()
 
   -- 6-Tab Bar -------------------------------------------------------------------------------------------------------
   local tabBar = CreateFrame("Frame", nil, p)
@@ -2078,7 +2098,8 @@ function Options.Create()
     rowEntry(qol.skipRepeatableRow, nil, 0, 4),
     rowEntry(qol.narratorOnlyRow, nil, 0, 6),
     rowEntry(qol.excludedQuestsRow, nil, 2, 6),
-    rowEntry(qol.mutedNpcsRow, nil, 2, 6),
+    rowEntry(qol.mutedNpcsRow, nil, 2, 2),
+    noteEntry(qol.mutedNpcsHint, 0, 6),
     headingEntry(npcVoiceHead, 12),
     { frame = npcVoiceRow, gapAfter = 4, place = function(y, w) npcVoiceRow:Show(); npcVoiceRow:ClearAllPoints(); npcVoiceRow:SetPoint("TOPLEFT", 0, -y); return dropRowLayout(npcVoiceRow, npcVoiceLabel, npcVoiceBtn, w) end },
     noteEntry(npcVoiceNote, 2, 6, function()
@@ -2694,6 +2715,7 @@ function Options.Create()
       fit(reload, 120)
     end
     reload:SetShown(pending)
+    placeHeaderButtons()
   end
   langBtn:SetScript("OnClick", function()
     local all, id = langItems()
@@ -2758,6 +2780,16 @@ function Options.Create()
     L["Now and then at login, a tip in chat about something Lore Forever can do."])
   local updateRow = addCheck(gR, "updateNotice", L["Tell me when a new version is out"],
     L["One chat line when a newer Lore Forever is out, with how to update. At most once every two weeks."]:format(ns.COMPANION_NAME))
+  local whatsNewGeneralBtn = themedButton(gR, L["What's new"])
+  whatsNewGeneralBtn:SetSize(110, 24)
+  fit(whatsNewGeneralBtn, 96)
+  setTip(whatsNewGeneralBtn, L["What's new"],
+    L["Open the What's new summary for this version in Your Chronicle."])
+  whatsNewGeneralBtn:SetScript("OnClick", function()
+    if ns.WhatsNew and ns.WhatsNew.Show then ns.WhatsNew.Show() end
+  end)
+  p.whatsNewGeneral = whatsNewGeneralBtn
+  local whatsNewRow = buttonsRow(gR, { whatsNewGeneralBtn })
 
   local generalLeftEntries = {
     headingEntry(langHead, 0),
@@ -2785,6 +2817,7 @@ function Options.Create()
     rowEntry(chatLinksRow),
     rowEntry(tipsRow),
     rowEntry(updateRow),
+    { frame = whatsNewRow, gapAfter = 10, place = function(y, w) whatsNewRow:Show(); whatsNewRow:ClearAllPoints(); whatsNewRow:SetPoint("TOPLEFT", 0, -y); return whatsNewRow.Layout(w) end },
   }
   generalTab.layout = function(w)
     layoutColumns(generalTab, w,
@@ -2936,6 +2969,7 @@ function Options.Create()
     self.updateSize()
     self.updateNpcVoice()
     self.voice.Update()
+    placeHeaderButtons()
     layoutTabs(tonumber(self.GetWidth and self:GetWidth()) or 600)
     self.SelectTab(Options.activeTab or "audio")
   end)
@@ -2984,6 +3018,20 @@ function Options.Open()
   elseif _G.InterfaceOptionsFrame_OpenToCategory and Options.panel then
     InterfaceOptionsFrame_OpenToCategory(Options.panel)
   end
+end
+
+function Options.Close()
+  local p, win = Options.panel, _G.SettingsPanel or _G.InterfaceOptionsFrame
+  if not (p and p:IsShown()) then return false end
+  if win and win:IsShown() and _G.HideUIPanel and not (ns.Context and ns.Context.GamepadUI and ns.Context.GamepadUI()) then
+    HideUIPanel(win)
+    return true
+  end
+  if not (ns.Context and ns.Context.GamepadUI and ns.Context.GamepadUI()) then
+    p:Hide()
+    return true
+  end
+  return false
 end
 
 -- Right-click on the minimap button: close the settings window if it's showing Lore Forever's page,

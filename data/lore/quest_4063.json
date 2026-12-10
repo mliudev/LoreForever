@@ -1,0 +1,67 @@
+{
+ "key": "quest:4063",
+ "type": "quest",
+ "name": "The Rise of the Machines",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4063
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lotwil wants Golem Lord Argelmach slain and his head brought back. You also need ten Intact Elemental Cores from the Ragereaver Golems and Warbringer Constructs that guard him.",
+ "sections": [
+  {
+   "title": "The Golem Lord's Guard",
+   "body": "Golem Lord Argelmach does not stand alone. Ragereaver Golems and Warbringer Constructs protect him from anyone who approaches. Lotwil is waiting for you to strike down Argelmach and bring back his head. Along the way, you need ten Intact Elemental Cores from the constructs guarding him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Lotwil asking you to slay?",
+   "aliases": [
+    "who to kill",
+    "argelmach",
+    "target"
+   ],
+   "answer": "Lotwil wants you to find and slay Golem Lord Argelmach. You must bring Argelmach's head back to him."
+  },
+  {
+   "q": "What do you need from the golems?",
+   "aliases": [
+    "intact elemental cores",
+    "how many cores",
+    "golem cores"
+   ],
+   "answer": "You need ten Intact Elemental Cores. They come from the Ragereaver Golems and Warbringer Constructs."
+  },
+  {
+   "q": "Which constructs guard Golem Lord Argelmach?",
+   "aliases": [
+    "who protects argelmach",
+    "ragereaver golems",
+    "warbringer constructs"
+   ],
+   "answer": "Ragereaver Golems and Warbringer Constructs protect Golem Lord Argelmach."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argelmach",
+  "constructs",
+  "golem lord argelmach",
+  "golems",
+  "intact elemental cores",
+  "lotwil",
+  "ragereaver golems",
+  "warbringer constructs"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Rise of the Machines"
+ ]
+}

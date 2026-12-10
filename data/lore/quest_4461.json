@@ -1,0 +1,68 @@
+{
+ "key": "quest:4461",
+ "type": "quest",
+ "name": "Corrupted Whipper Root",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4461
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A corrupted whipper root stands before you, in need of cleansing. Three Cenarion plant salves are used to treat the blighted plant.",
+ "sections": [
+  {
+   "title": "The Blighted Root",
+   "body": "You stand before a corrupted whipper root. Cenarion plant salves are meant to tend to its sickness, and three of them are needed for the work.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Healthy Bloom",
+   "body": "When you work three Cenarion plant salves into the whipper root, the blight falls away at once. The plant opens into healthy, living bloom.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is used on the corrupted whipper root?",
+   "aliases": [
+    "how to cleanse whipper root",
+    "whipper root salve",
+    "what does whipper root need"
+   ],
+   "answer": "You use Cenarion plant salves on the corrupted whipper root."
+  },
+  {
+   "q": "How many Cenarion plant salves does the whipper root need?",
+   "aliases": [
+    "how many salves",
+    "whipper root salve count"
+   ],
+   "answer": "The corrupted whipper root requires three Cenarion plant salves."
+  },
+  {
+   "q": "What is wrong with the whipper root?",
+   "aliases": [
+    "why treat whipper root",
+    "corrupted whipper root"
+   ],
+   "answer": "The whipper root is corrupted and needs Cenarion plant salves to be cleansed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion",
+  "cenarion plant salve",
+  "corrupted plant",
+  "corrupted whipper root",
+  "plant salve",
+  "whipper root"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corrupted Whipper Root"
+ ]
+}

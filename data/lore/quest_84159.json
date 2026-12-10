@@ -1,0 +1,68 @@
+{
+ "key": "quest:84159",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84159
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers a rare piece of armor in exchange for a favor. He wants venom from the spiders and scorpions of Silithus, along with gold and Shadowcraft Bracers. If you gather what he asks for, he will make the trade.",
+ "sections": [
+  {
+   "title": "Mokvar's Bargain",
+   "body": "In Orgrimmar, Mokvar claims to hold armor unlike any you have seen. He is willing to part with it, but only for a price. To earn it, you need fifteen venom samples drawn from the spiders and scorpions of Silithus. Bring those samples back to Orgrimmar with twenty gold and a set of Shadowcraft Bracers, and the armor is yours.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "who is mokvar",
+    "where is mokvar"
+   ],
+   "answer": "Mokvar is in Orgrimmar, offering a trade for a rare piece of armor."
+  },
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "what do i need",
+    "mokvar items",
+    "an earnest proposition items"
+   ],
+   "answer": "He asks for fifteen Silithus Venom Samples, twenty gold, and a set of Shadowcraft Bracers."
+  },
+  {
+   "q": "Where do the venom samples come from?",
+   "aliases": [
+    "silithus venom samples",
+    "where to find venom"
+   ],
+   "answer": "The venom comes from the spiders and scorpions that inhabit Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an earnest proposition",
+  "armor",
+  "mokvar",
+  "orgrimmar",
+  "shadowcraft bracers",
+  "silithus",
+  "silithus venom samples",
+  "venom"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

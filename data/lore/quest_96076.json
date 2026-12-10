@@ -1,0 +1,70 @@
+{
+ "key": "quest:96076",
+ "type": "quest",
+ "name": "In Demand - Ancient Elven Curiosities",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96076
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pix Xizzix in Booty Bay seeks magical relics from the ruined city of Dire Maul. His employers want three curiosities from the old elven halls for their magical research. He will pay generously if you bring them back.",
+ "sections": [
+  {
+   "title": "Relics from Dire Maul",
+   "body": "The ruined elven city of Eldre'Thalas, now known as Dire Maul, holds three prizes for Pix Xizzix. His buyers want a Felvine Seed from Alzzin the Wildshaper in the eastern wing. In the western wing, Prince Tortheldrin holds an Ancient Memento. King Gordok keeps an Earthstone Diamond Pinky Ring in the northern wing, and Pix Xizzix awaits all three in Booty Bay.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the elven curiosities?",
+   "aliases": [
+    "who is pix xizzix",
+    "who wants dire maul relics"
+   ],
+   "answer": "Pix Xizzix in Booty Bay is looking for the relics on behalf of his employers."
+  },
+  {
+   "q": "Why do his employers want these items?",
+   "aliases": [
+    "why collect elven curios",
+    "what are the relics for"
+   ],
+   "answer": "Pix Xizzix says his employers want the curiosities for some kind of magical research."
+  },
+  {
+   "q": "Where do you find the three curiosities?",
+   "aliases": [
+    "where are the dire maul relics",
+    "which wings in dire maul"
+   ],
+   "answer": "You can find the Felvine Seed with Alzzin the Wildshaper in the eastern wing of Dire Maul. Prince Tortheldrin holds the Ancient Memento in the western wing, and King Gordok has the Earthstone Diamond Pinky Ring in the northern wing."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alzzin the wildshaper",
+  "ancient memento",
+  "booty bay",
+  "dire maul",
+  "earthstone diamond pinky ring",
+  "eldre'thalas",
+  "elven curiosities",
+  "felvine seed",
+  "king gordok",
+  "pix xizzix",
+  "prince tortheldrin"
+ ],
+ "related": [
+  "subzone:booty-bay",
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: In Demand - Ancient Elven Curiosities"
+ ]
+}

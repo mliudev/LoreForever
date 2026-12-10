@@ -6,12 +6,13 @@
 -- Each can be loaded once a session, so this loads the next unused one only when the world map is up to show what it
 -- brings, and as few times as it can: most talks make no pin, and every look spends one of the slots.
 --
---   After a talk (the talk key coming up, or a question sent from the Ask box), a look with the map up: WAIT seconds
---   after the talk when the map was up at the talk; from SOON seconds when it was opened after it, at once, and once
---   more at WAIT only if that brought nothing. A look at WAIT settles the talk: her pin came, or there was none. A new
---   talk never moves a look that is already due. With no talk waiting, a look on the map's first opening of the
---   session and then once an hour (QUIET: pins made in her window or on the phone). Never in combat, never two within
---   GAP.
+--   After a talk (the talk key coming up, or a question sent from the Ask box / /lore ask), a look with the map up:
+--   WAIT seconds after the talk when the map was up at the talk; from SOON seconds when it was opened after it, at
+--   once, and once more at WAIT only if that brought nothing. With the map closed, at most one background look runs
+--   at BG_DELAY to refresh minimap pins when live slots allow. A look at WAIT settles the talk: her pin came, or there
+--   was none. A new talk never moves a look that is already due. With no talk waiting, quiet MapShown() uses adaptive
+--   miss backoff (8/30/120/300/600 s, reset to 8 s on a hit or talk) and stops spending automatic slots once only
+--   QUIET_RESERVE remain. Never in combat, never two within GAP.
 --
 -- Willo says /reload after a pin she wrote too late for the look at WAIT (core.py, _pin_waits_for_reload), and her
 -- journey data says so (pinLook). An older Willo doesn't: for hers the add-on keeps 1.7.0's way for the newest talk, a
@@ -29,9 +30,10 @@
 -- 11/10: a look after each talk (two with the map up) used every slot, so Mike's pin 6 h into a session waited for a
 -- /reload. 1.7.0 looked at 6 s and 25 s and again at the next opening: two or three looks a talk, the slots gone at
 -- talk 4 with the map up. Now one a talk, two for a map opened after it and still up 12 s after it. Her pin reaches
--- the minimap with the next opening of the map. QUIET is an hour: a look on every opening after 10 quiet minutes still used the slots
--- up within 2 h of an ordinary evening (the Architect, 11/10). For a pin made in her window with no talk in game
--- waiting, her reply says how to see it now: a /reload.
+-- the minimap with a single background look (when the map stays closed and above BG_RESERVE) or on the next map open.
+-- Quiet MapShown() uses adaptive miss backoff (8 -> 30 -> 120 -> 300/600 s, reset to 8 s on a hit or Talked()) with
+-- a QUIET_RESERVE slot floor so idle map opens never exhaust slots. For a pin made outside the game with live pins
+-- loaded, her reply says to open the map in-game.
 --
 -- What it loads sets LoreForeverWilloLive = {generated, chars = {[key] = {pins}}, historyChars = {[install] = {...}}},
 -- Data.lua's pins only. Newer than what the game has, its pins replace those in LoreForeverJourneyData and the maps
@@ -51,7 +53,9 @@ ns.PinsLive = PinsLive
 -- later; a look only at 25 s never ran and he /reloaded. LAND and EXPECT: 1.7.0's second look and how long it kept a
 -- talk open, for a Willo without pinLook.
 local SOON, WAIT, LAND, EXPECT, GAP = 6, 12, 25, 40, 3
-local QUIET_SHORT, QUIET_MED, QUIET_LONG = 15, 120, 600
+local QUIET_SHORT, QUIET_RETRY, QUIET_MED, QUIET_LONG, QUIET_MAX = 8, 30, 120, 300, 600
+local QUIET_RESERVE = 5
+local BG_RESERVE, BG_DELAY = 8, 10
 -- LADDER: a talk's looks, in seconds from its key, with a Willo that stamps the talks she has answered (pinLook 3) and
 -- doesn't write her own (pinLadder, addon_writer.PIN_LADDER: hers wins). A talk waits until a look settles it, however
 -- long the map stays shut (the Architect's hold on #4543: one forgotten after 5 minutes lost a pin she'd made).
@@ -59,11 +63,13 @@ local LADDER = { 9, 16, 30 }
 local MAX_TALKS = 8
 
 local used = {}             -- slots loaded this session
-local lastLook, inCombatWait, toldSpent = nil, false, false
+local lastLook, inCombatWait, bgCombatWait, syncCombatWait, toldSpent = nil, false, false, false, false
+local idleMisses = 0
 -- Talks a look hasn't settled yet, oldest first: {at = GetTime(), wall = time() (this PC's clock, the one her files are
 -- stamped with), next = when its next look may run, or onOpen = true: at the next opening of the map}.
 local talks = {}
 local timer, pending = 0, nil   -- the newest scheduled look and when it runs; older ones do nothing
+local bgTimer, bgPending = 0, nil
 
 local function now() return (GetTime and GetTime()) or 0 end
 local function api(name)
@@ -159,18 +165,45 @@ function PinsLive.Slots()
   return out
 end
 
--- Adaptive MapShown cooldown: fast (15 s) while plenty of live slots remain, tapering to 120 s / 600 s near exhaustion.
-local function quietCooldown()
+local function slotCounts()
   local slots = PinsLive.Slots()
   local total = #slots
-  if total == 0 then return QUIET_LONG end
   local avail = 0
   for _, name in ipairs(slots) do
     if not used[name] then avail = avail + 1 end
   end
-  if avail > 10 or (total <= 12 and avail > math.ceil(total * 0.5)) then return QUIET_SHORT end
-  if avail > 3 or (total <= 12 and avail > math.ceil(total * 0.2)) then return QUIET_MED end
-  return QUIET_LONG
+  return total, avail
+end
+
+local function availSlots()
+  local _, avail = slotCounts()
+  return avail
+end
+
+local function quietReserve(total)
+  if total <= 0 then return 0 end
+  if total <= 12 then return math.max(1, math.floor(total * 0.2)) end
+  return QUIET_RESERVE
+end
+
+local function bgReserve(total)
+  if total <= 0 then return 0 end
+  if total <= 12 then return math.ceil(total * 0.35) end
+  return BG_RESERVE
+end
+
+-- Adaptive MapShown cooldown: fast (8 s) on a pin hit or after Talked(), backing off on consecutive misses
+-- (8 -> 30 -> 120 -> 300 s, or 600 s near exhaustion), and skipping automatic quiet looks once only QUIET_RESERVE remain.
+local function quietCooldown()
+  local total, avail = slotCounts()
+  if total == 0 then return QUIET_MAX end
+  local lowMed = total <= 12 and math.ceil(total * 0.35) or 10
+  local lowHigh = total <= 12 and math.ceil(total * 0.25) or 8
+  if avail <= lowHigh then return QUIET_MAX end
+  if idleMisses >= 3 or avail <= lowMed then return QUIET_LONG end
+  if idleMisses == 2 then return QUIET_MED end
+  if idleMisses == 1 then return QUIET_RETRY end
+  return QUIET_SHORT
 end
 
 -- The next slot the game can still load this session, or nil.
@@ -227,6 +260,7 @@ function PinsLive.Take(live)
     end
   end
   d.pinsAt = at
+  idleMisses = 0
   local J = ns.Journey
   if J and J.PrunePinsCleared then pcall(J.PrunePinsCleared, at) end
   if ns.WorldPins and ns.WorldPins.Update then pcall(ns.WorldPins.Update) end
@@ -237,6 +271,7 @@ end
 -- Load the next slot now. True when it brought newer pins.
 function PinsLive.Look()
   if InCombatLockdown and InCombatLockdown() then inCombatWait = true; return false end
+  bgTimer, bgPending, bgCombatWait, syncCombatWait = bgTimer + 1, nil, false, false
   local name = nextSlot()
   local load = api("LoadAddOn")
   if not (name and load) then
@@ -328,29 +363,93 @@ plan = function(opening)
   if not inCombatWait and mapOpen() then plan(false) end   -- (in a fight: when it ends)
 end
 
--- The talk key came up (Strip.Ask), or a question went out from the Ask box: with the map up a look at WAIT, else from
--- SOON on the next opening. A look already due for an earlier talk keeps its time.
+-- One background look while the world map stays closed, so minimap pins update without opening the map.
+local function scheduleBg(delay)
+  if bgPending then return end
+  bgTimer, bgPending = bgTimer + 1, true
+  local mine = bgTimer
+  if C_Timer and C_Timer.After then
+    C_Timer.After(math.max(0, delay), function()
+      if mine ~= bgTimer then return end
+      bgPending = nil
+      if mapOpen() or #talks == 0 then return end
+      local total, avail = slotCounts()
+      if avail <= bgReserve(total) then return end
+      if lastLook and now() - lastLook < GAP then return end
+      if InCombatLockdown and InCombatLockdown() then
+        inCombatWait, bgCombatWait = true, true
+        return
+      end
+      PinsLive.Look()
+    end)
+  end
+end
+
+-- The talk key came up (Strip.Ask), or a question went out from the Ask box / /lore ask: with the map up a look at WAIT,
+-- else one background look for the minimap (when above BG_RESERVE) and remaining ladder steps on the next map opening.
 function PinsLive.Talked()
-  if #PinsLive.Slots() == 0 then return end
+  idleMisses = 0
+  local total, avail = slotCounts()
+  if total == 0 then return end
   local t = now()
   talks[#talks + 1] = { at = t, wall = (time and time()) or 0,
     next = t + (stamped() and first() or (mapOpen() and WAIT or SOON)) }
   if #talks > MAX_TALKS then table.remove(talks, 1) end
-  if mapOpen() then plan(false) end
+  if mapOpen() then
+    plan(false)
+  elseif avail > bgReserve(total) then
+    scheduleBg(math.max(first(), BG_DELAY))
+  end
 end
 
--- The world map opened: a look for the talks waiting, or when none has been for quietCooldown().
+-- The world map opened: a look for the talks waiting, or when none has been for quietCooldown() (above QUIET_RESERVE).
 function PinsLive.MapShown()
-  if #PinsLive.Slots() == 0 then return end
+  local total, avail = slotCounts()
+  if total == 0 then return end
   if #talks > 0 then return plan(true) end
-  if not lastLook or now() - lastLook >= quietCooldown() then PinsLive.Look() end
+  if avail <= quietReserve(total) then return end
+  if not lastLook or now() - lastLook >= quietCooldown() then
+    local took = PinsLive.Look()
+    if not took and not inCombatWait then
+      idleMisses = idleMisses + 1
+    end
+  end
 end
 
--- What the self-test and the sims read: {slots, used = how many loaded this session}.
+-- Manual fallback (/lore pins or PinsLive.Sync(say)): bypasses quietCooldown() and QUIET_RESERVE.
+-- Returns true when newer pins were loaded, false otherwise.
+function PinsLive.Sync(say)
+  if #PinsLive.Slots() == 0 then
+    if say then say(string.format(L["No live pin slots from %s yet. Type /reload after she creates a pin."], ns.COMPANION_NAME)) end
+    return false
+  end
+  idleMisses = 0
+  if InCombatLockdown and InCombatLockdown() then
+    inCombatWait, syncCombatWait = true, true
+    if say then say(L["In combat — pins will refresh once combat ends."]) end
+    return false
+  end
+  local hadSlot = nextSlot() ~= nil
+  local hadTold = toldSpent
+  local took = PinsLive.Look()
+  if took then
+    if say then say(string.format(L["%s's newest pins are now on your map."], ns.COMPANION_NAME)) end
+    return true
+  end
+  if not hadSlot then
+    if say and hadTold then say(L["To see Willo's newest pins on your map, type /reload."]) end
+    return false
+  end
+  if say then say(L["Your pins are already up to date."]) end
+  return false
+end
+
+-- What the self-test and the sims read: {slots, used, avail}.
 function PinsLive.State()
+  local total = #PinsLive.Slots()
   local n = 0
   for _ in pairs(used) do n = n + 1 end
-  return { slots = #PinsLive.Slots(), used = n }
+  return { slots = total, used = n, avail = math.max(0, total - n) }
 end
 
 local events = CreateFrame("Frame")
@@ -359,9 +458,25 @@ events:RegisterEvent("PLAYER_REGEN_ENABLED")
 events:RegisterEvent("ADDON_LOADED")
 events:SetScript("OnEvent", function(self, event, arg1)
   if event == "PLAYER_REGEN_ENABLED" then
+    local wasBg, wasSync = bgCombatWait, syncCombatWait
+    bgCombatWait, syncCombatWait = false, false
     if inCombatWait then
       inCombatWait = false
-      if mapOpen() then if #talks > 0 then plan(true) else PinsLive.Look() end end
+      if mapOpen() then
+        if #talks > 0 then
+          plan(true)
+        elseif wasSync or availSlots() > quietReserve(#PinsLive.Slots()) then
+          if not PinsLive.Look() and not inCombatWait and not wasSync then
+            idleMisses = idleMisses + 1
+          end
+        end
+      elseif wasSync then
+        PinsLive.Look()
+      elseif wasBg and #talks > 0 and availSlots() > bgReserve(#PinsLive.Slots()) then
+        if not lastLook or now() - lastLook >= GAP then
+          PinsLive.Look()
+        end
+      end
     end
     return
   end

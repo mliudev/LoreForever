@@ -1,0 +1,66 @@
+{
+ "key": "quest:3510",
+ "type": "quest",
+ "name": "The Name of the Beast",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3510
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lord Arkkoroc calls on you to slay Hetaera. He wants her bloodied, beaten, and bruised heads brought back to him.",
+ "sections": [
+  {
+   "title": "Hunting Hetaera",
+   "body": "Hetaera stands in the way, and Lord Arkkoroc has marked her for death. You are to hunt the beast down and take all three of her heads. Only when Hetaera's Bloodied Head, Hetaera's Beaten Head, and Hetaera's Bruised Head are in hand can you return to Lord Arkkoroc.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to slay Hetaera?",
+   "aliases": [
+    "who gives this quest",
+    "who wants hetaera dead",
+    "lord arkkoroc"
+   ],
+   "answer": "Lord Arkkoroc is the one asking you to slay Hetaera and bring back her heads."
+  },
+  {
+   "q": "What do I need to bring back to Lord Arkkoroc?",
+   "aliases": [
+    "hetaera heads",
+    "what to bring back",
+    "quest items"
+   ],
+   "answer": "You must bring back Hetaera's Bloodied Head, Hetaera's Beaten Head, and Hetaera's Bruised Head."
+  },
+  {
+   "q": "What happens to Hetaera?",
+   "aliases": [
+    "slay hetaera",
+    "kill hetaera"
+   ],
+   "answer": "Lord Arkkoroc asks you to slay Hetaera and take her three heads."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "hetaera",
+  "hetaera's beaten head",
+  "hetaera's bloodied head",
+  "hetaera's bruised head",
+  "lord arkkoroc",
+  "the name of the beast"
+ ],
+ "related": [
+  "npc:lord-arkkoroc"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Name of the Beast"
+ ]
+}

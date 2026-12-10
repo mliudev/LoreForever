@@ -1,0 +1,79 @@
+{
+ "key": "quest:7461",
+ "type": "quest",
+ "name": "The Madness Within",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7461
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Shen'dralar Ancient in the courtyard calls on you to end the madness holding this city. You are asked to bring down the force field around the Prison of Immol'thar, slay the demon within, and confront Prince Tortheldrin in Athenaeum. Only then can the spirits of the city finally rest.",
+ "sections": [
+  {
+   "title": "Breaking the Prison",
+   "body": "A Shen'dralar Ancient waits in the courtyard, believing the age of the immortals has long since passed. To end the madness, you must first destroy the guardians around the five pylons that power the Prison of Immol'thar. Once those pylons power down, the force field surrounding Immol'thar will fall.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Demon and the Prince",
+   "body": "With the barrier gone, you can enter the Prison of Immol'thar and destroy the foul demon at its heart. Slaying Immol'thar greatly weakens Prince Tortheldrin, leaving him open to your attack in Athenaeum. When the Prince is slain and the city's spirits are laid to rest, return to the Shen'dralar Ancient in the courtyard.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks you to do this?",
+   "aliases": [
+    "who gives this quest",
+    "who is the quest giver",
+    "shen'dralar ancient"
+   ],
+   "answer": "The Shen'dralar Ancient in the courtyard asks you to end the madness in the city."
+  },
+  {
+   "q": "How do you lower the force field around Immol'thar?",
+   "aliases": [
+    "how to lower force field",
+    "five pylons",
+    "prison of immol'thar barrier"
+   ],
+   "answer": "You must destroy the guardians surrounding the five pylons that power the Prison of Immol'thar. Once they power down, the force field dissipates."
+  },
+  {
+   "q": "Why do you need to slay Immol'thar first?",
+   "aliases": [
+    "why kill immol'thar",
+    "prince tortheldrin power"
+   ],
+   "answer": "Destroying Immol'thar greatly reduces Prince Tortheldrin's power before you confront him in Athenaeum."
+  },
+  {
+   "q": "Where is Prince Tortheldrin?",
+   "aliases": [
+    "where to find tortheldrin",
+    "athenaeum"
+   ],
+   "answer": "Prince Tortheldrin is in Athenaeum, where you confront him after slaying Immol'thar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "athenaeum",
+  "five pylons",
+  "force field",
+  "immol'thar",
+  "prince tortheldrin",
+  "prison of immol'thar",
+  "shen'dralar ancient",
+  "the madness within"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Madness Within"
+ ]
+}

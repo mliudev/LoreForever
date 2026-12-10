@@ -3773,9 +3773,9 @@
     "zone:blastedlands": {
       "1": [
         {
-          "duration": 125.91020408163266,
-          "file": "Audio/Transport/full_zone_blastedlands-9771f2ed48199da7dd71/1-0000.mp3",
-          "sha256": "5429f635f87f5b6d08b4fabfa0e69eebadfe960ff93abcc988db13c884bec50e",
+          "duration": 135.9673469387755,
+          "file": "Audio/Transport/full_zone_blastedlands-8c2b9c1965b563321096/1-0000.mp3",
+          "sha256": "127cf7f1269b885ed419ebca7e5a66f07f761ae84849770ace5dd208b79cf3f1",
           "start": 0
         }
       ],
@@ -3787,12 +3787,12 @@
         ]
       },
       "fullHash": "d4b471",
-      "generation": "2ede059aca7a85cd00f0",
+      "generation": "e1c9beee2a916a60624e",
       "hash": "7fb091",
       "source": {
-        "duration": 125.936327,
+        "duration": 135.941167,
         "file": null,
-        "sha256": "9771f2ed48199da7dd717c23675a9cf0e81093ade6e6468d3fe5582327784897"
+        "sha256": "8c2b9c1965b56332109644e9dd471dd27479bd30ee7a6992a8731b00a7109483"
       },
       "text": "Blasted Lands. In the Blasted Lands, Nethergarde Keep watches a wasteland scarred by the Dark Portal. Red clay and barren rock cover the former Black Morass, while demons and Dreadmaul ogres still threaten the region. Once, the Blasted Lands belonged to the Black Morass, a stretch of dense fenland. During the First War, the warlock Gul'dan and the possessed Medivh tore open the Dark Portal and unleashed the orcish Horde. Fel energies poured through the breach. They drained the land of moisture and baked it into cracked red clay.\n\nThe Portal was destroyed at the end of the Second War. Its shockwaves scorched the ground again and turned the native stone crimson. Nethergarde Keep watches the only road into the valley from the northern bluffs. Archmage Khadgar and the Kirin Tor commissioned the stone fortress after the Second War. Its mages and soldiers are sworn to stop renewed demonic or orcish incursions.\n\nThe posting is strict. Garrison members who break its rules are banished to the Stockade in Stormwind. Dreadmaul ogres remained after Draenor's fall and keep the defenders under pressure. They raid the roads and attack the gates under fell guidance. The Tainted Scar cuts through the southwestern Blasted Lands, a cratered canyon filled with demons. After the Legion's defeat at Mount Hyjal, doomguard commander Lord Kazzak gathered wandering demons, doomguard, and felhounds under his banner. His dreadlord lieutenant, Razelikh the Defiler, directs the Shadowsworn cultists at the Altar of Storms and commands the local Dreadmaul ogres. Scholars and wanderers still brave the Blasted Lands in search of discoveries. Just inside the northern pass, Bloodmage Drazial and Bloodmage Lynnore experiment with organs from scorpids, basilisks, and boars. They use them to brew potent physical enhancers.\n\nFarther into the wastes, the draenei hermit Kum'isha seeks scattered draenethyst fragments, remnants of Draenor's shattered past. Travelers who recover them receive a reward from him."
     },
@@ -5304,6 +5304,28 @@
       1264,
       1450
     ],
+    "127cf7f1269b885ed419ebca7e5a66f07f761ae84849770ace5dd208b79cf3f1": [
+      236,
+      383,
+      539,
+      769,
+      1070,
+      1349,
+      1700,
+      1890,
+      2105,
+      2334,
+      2600,
+      2816,
+      2988,
+      3143,
+      3501,
+      3984,
+      4183,
+      4481,
+      4709,
+      4957
+    ],
     "13a803f59c872fe3aadd1c4a66f4eccf514bfbb305e50affe01b535c33dec0a5": [
       443,
       594,
@@ -6168,24 +6190,6 @@
       2252,
       2475,
       2806
-    ],
-    "5429f635f87f5b6d08b4fabfa0e69eebadfe960ff93abcc988db13c884bec50e": [
-      300,
-      442,
-      584,
-      804,
-      1088,
-      1369,
-      1688,
-      2088,
-      2306,
-      2536,
-      2843,
-      2984,
-      3405,
-      3903,
-      4219,
-      4414
     ],
     "5577bd8d9b876ea1eb534e184fbbbb3c815c374efa663b835b1846f51fcc3ac7": [
       167,
@@ -8419,11 +8423,6 @@
       "1978": 2,
       "797": 1
     },
-    "5429f635f87f5b6d08b4fabfa0e69eebadfe960ff93abcc988db13c884bec50e": {
-      "1688": 2,
-      "2843": 3,
-      "584": 1
-    },
     "5577bd8d9b876ea1eb534e184fbbbb3c815c374efa663b835b1846f51fcc3ac7": {
       "2396": 2,
       "3618": 3,
@@ -9031,6 +9030,10 @@
     {
       "file": "Audio/Transport/full_zone_westernplaguelands-bdba83c5e2d18903a675/1-0000.mp3",
       "sha256": "1e755a4a9f3776423e56cedbc2081723b95ad11acc7acfa9c8cc928cd5233f08"
+    },
+    {
+      "file": "Audio/Transport/full_zone_blastedlands-9771f2ed48199da7dd71/1-0000.mp3",
+      "sha256": "5429f635f87f5b6d08b4fabfa0e69eebadfe960ff93abcc988db13c884bec50e"
     }
   ],
   "version": 1

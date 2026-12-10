@@ -3,13 +3,12 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.32.0",
+  version = "1.33.0",
   released = "2026-12-10",
   items = {
-    { "Redesigned Chronicle & playlist drawer", "browse discoveries in illustrated 2-column cards or grid view with painted crests, instant search, filters, a right-pane playback queue, and a floating mini-playlist.", "Redesigned Chronicle & playlist drawer:" },
-    { "Optional NPC greeting & farewell voices", "replace Blizzard NPC greetings and farewells with Lore Forever voices, with a setting to keep iconic voices or replace them all.", "Optional NPC greeting & farewell voices:" },
-    { "Flexible playback controls", "mute narration cleanly, skip repeatable quests, and mute individual NPCs or quests whenever you want.", "Flexible playback controls:" },
-    { "Community lore, ForeverDB & translations", "added 200 community-contributed lore lines (58 entries), refreshed ForeverDB NPC data, and updated translations across six languages.", "Community lore, ForeverDB & translations:" },
-    { "Tab-switching fix & lore accuracy", "fixed a Chronicle tab-switching error and corrected lore in 19 entries.", "Tab-switching fix & lore accuracy:" },
+    { "Chronicle parchment polish & Found cards", "refreshed the Chronicle with a warm parchment palette, responsive 3–4 column Found cards without resize jumps, a pinned Undiscovered filter pill, and cleaner Name sorting.", "Chronicle parchment polish & Found cards:" },
+    { "Reopen What's new & quick NPC muting", "added persistent What's new buttons in Settings and a reminder that right-clicking the narration player mutes the speaking NPC.", "Reopen What's new & quick NPC muting:" },
+    { "850+ quest-giver voice clips & retakes", "published over 850 new and race/gender-matched quest-giver voice clips along with narrator retakes and place-name pronunciation fixes.", "850+ quest-giver voice clips & retakes:" },
+    { "Community lore, translations & lore accuracy", "added 239 community-contributed lore lines (52 entries), updated translations across six languages, and corrected lore in 17 entries.", "Community lore, translations & lore accuracy:" },
   },
 }

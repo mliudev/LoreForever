@@ -1,0 +1,70 @@
+{
+ "key": "quest:5212",
+ "type": "quest",
+ "name": "The Flesh Does Not Lie",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5212
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Betina Bigglezink has studied the plague for years, and she now fears it is growing stronger. In the Plaguelands, she found signs that its potency is no longer fading. She needs twenty tainted flesh samples from Stratholme to test what is happening.",
+ "sections": [
+  {
+   "title": "A Growing Plague",
+   "body": "The Forsaken apothecaries are not the only scholars watching the plague in the Plaguelands. Betina Bigglezink believed its strength was dwindling, yet her latest findings point the other way. To run more tests, she asks you to enter Stratholme and gather twenty plagued flesh samples from the recently infected creatures there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Betina Bigglezink?",
+   "aliases": [
+    "who is betina",
+    "betina bigglezink",
+    "who asks for flesh samples"
+   ],
+   "answer": "Betina Bigglezink is a researcher in the Plaguelands who has studied the plague for years. She works apart from the Forsaken apothecaries and needs fresh samples for her tests."
+  },
+  {
+   "q": "Why does Betina want plagued flesh from Stratholme?",
+   "aliases": [
+    "why stratholme",
+    "why collect plagued flesh",
+    "what are the samples for"
+   ],
+   "answer": "She discovered that the plague in the Plaguelands seems to be growing stronger instead of fading. The most potent source comes from the tainted flesh of the most recently infected, so she needs samples from Stratholme to run more tests."
+  },
+  {
+   "q": "What creatures in Stratholme have the samples?",
+   "aliases": [
+    "where to get plagued flesh",
+    "which enemies have flesh samples",
+    "stratholme flesh samples"
+   ],
+   "answer": "Any creature in Stratholme carries the plagued flesh samples Betina Bigglezink needs. You must gather twenty of them and bring them back to her."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "apothecaries",
+  "betina bigglezink",
+  "forsaken",
+  "plague",
+  "plagued flesh",
+  "plaguelands",
+  "stratholme",
+  "tainted flesh"
+ ],
+ "related": [
+  "subzone:stratholme-classic",
+  "topic:forsaken"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Flesh Does Not Lie"
+ ]
+}

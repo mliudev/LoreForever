@@ -1,0 +1,69 @@
+{
+ "key": "quest:7141",
+ "type": "quest",
+ "name": "The Battle of Alterac",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7141
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Prospector Stonehewer calls on you to enter Alterac Valley and defeat Drek'thar, the Horde general. Once Drek'thar falls, you are to return to Stonehewer in the Alterac Mountains.",
+ "sections": [
+  {
+   "title": "The Call to Alterac Valley",
+   "body": "In the Alterac Mountains, Prospector Stonehewer looks toward the fighting in Alterac Valley. The Horde general Drek'thar commands his forces there. Stonehewer asks you to enter the valley, defeat Drek'thar, and bring word back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you to Alterac Valley?",
+   "aliases": [
+    "who gives this quest",
+    "who is stonehewer",
+    "where do i return"
+   ],
+   "answer": "Prospector Stonehewer, who waits in the Alterac Mountains, sends you into Alterac Valley and asks you to return to him."
+  },
+  {
+   "q": "Who are you asked to defeat in Alterac Valley?",
+   "aliases": [
+    "who is drek'thar",
+    "who is the horde general",
+    "alterac valley target"
+   ],
+   "answer": "You are asked to defeat Drek'thar, the Horde general in Alterac Valley."
+  },
+  {
+   "q": "Where does Prospector Stonehewer wait?",
+   "aliases": [
+    "where is stonehewer",
+    "stonehewer location",
+    "where to go after"
+   ],
+   "answer": "Prospector Stonehewer waits in the Alterac Mountains for you to return after defeating Drek'thar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac mountains",
+  "alterac valley",
+  "battle of alterac",
+  "drek'thar",
+  "horde",
+  "prospector stonehewer"
+ ],
+ "related": [
+  "zone:alteracvalley",
+  "zone:alterac",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Battle of Alterac"
+ ]
+}

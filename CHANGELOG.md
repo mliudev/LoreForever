@@ -7,6 +7,16 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.33.0 (2026-12-10)
+
+- **Chronicle parchment polish & Found cards:** refreshed the Chronicle with a warm parchment palette, responsive 3–4 column Found cards without resize jumps, a pinned Undiscovered filter pill, and cleaner Name sorting.
+
+- **Reopen What's new & quick NPC muting:** added persistent What's new buttons in Settings and a reminder that right-clicking the narration player mutes the speaking NPC.
+
+- **850+ quest-giver voice clips & retakes:** published over 850 new and race/gender-matched quest-giver voice clips along with narrator retakes and place-name pronunciation fixes.
+
+- **Community lore, translations & lore accuracy:** added 239 community-contributed lore lines (52 entries), updated translations across six languages, and corrected lore in 17 entries.
+
 ## 1.32.0 (2026-12-10)
 
 - **Redesigned Chronicle & playlist drawer:** browse discoveries in illustrated 2-column cards or grid view with painted crests, instant search, filters, a right-pane playback queue, and a floating mini-playlist.

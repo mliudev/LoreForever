@@ -1,0 +1,70 @@
+{
+ "key": "quest:96075",
+ "type": "quest",
+ "name": "In Demand - Blackrock Legal Records",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96075
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pix Xizzix in Booty Bay is looking for legal records on who owns Blackrock Mountain. His employers need three documents from deep inside Blackrock Spire and Blackrock Depths to settle a property dispute. You are asked to claim them from the mountain's rulers and bring them back to Booty Bay.",
+ "sections": [
+  {
+   "title": "Papers from the mountain",
+   "body": "A property dispute over Blackrock Mountain has sent buyers looking for old papers. Pix Xizzix, a broker in Booty Bay, is offering generous pay for three records held inside the mountain. You will need to take Nefarian's Remit from General Drakkisath in the upper part of Blackrock Spire. Lower down in the spire, Overlord Wyrmthalak holds an Overseer's License. Deeper still, Emperor Thaurissan keeps a Bronzebeard Wedding Contract in Blackrock Depths.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Blackrock records?",
+   "aliases": [
+    "who is pix xizzix",
+    "who wants the documents"
+   ],
+   "answer": "Pix Xizzix in Booty Bay is looking for the documents on behalf of his employers, who will pay well for them."
+  },
+  {
+   "q": "Why do the buyers want these papers?",
+   "aliases": [
+    "why blackrock legal records",
+    "what is the property dispute"
+   ],
+   "answer": "Pix Xizzix's employers are involved in a property dispute over the ownership of Blackrock Mountain."
+  },
+  {
+   "q": "Where are the three documents?",
+   "aliases": [
+    "where to find the records",
+    "who has the documents"
+   ],
+   "answer": "General Drakkisath holds Nefarian's Remit in upper Blackrock Spire, and Overlord Wyrmthalak holds an Overseer's License in the lower spire. Emperor Thaurissan keeps the Bronzebeard Wedding Contract in Blackrock Depths."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock depths",
+  "blackrock mountain",
+  "blackrock spire",
+  "booty bay",
+  "bronzebeard wedding contract",
+  "emperor thaurissan",
+  "general drakkisath",
+  "nefarian's remit",
+  "overlord wyrmthalak",
+  "overseer's license",
+  "pix xizzix"
+ ],
+ "related": [
+  "subzone:booty-bay",
+  "subzone:blackrock-mountain"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: In Demand - Blackrock Legal Records"
+ ]
+}

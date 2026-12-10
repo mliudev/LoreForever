@@ -11,10 +11,10 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Arei needs an escort to safety through Ashenvale. Once Arei is out of danger, you are to speak with Kayneth Stillwind in Forest Song, in eastern Ashenvale.",
+ "summary": "Arei is trapped in corrupted Felwood and needs an escort to safety. Once Arei is out of danger, you are to speak with Kayneth Stillwind in Forest Song, in eastern Ashenvale.",
  "sections": [
   {
-   "title": "Through Eastern Ashenvale",
+   "title": "Word for Forest Song",
    "body": "Kayneth Stillwind waits in Forest Song, in eastern Ashenvale, for word once Arei is safe. Your part is to see Arei out of danger and then bring word to Kayneth.",
    "spoiler": 0
   }
@@ -58,7 +58,7 @@
   "kayneth stillwind"
  ],
  "related": [
-  "quest:4581",
+  "zone:felwood",
   "subzone:forest-song",
   "zone:ashenvale"
  ],

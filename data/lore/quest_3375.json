@@ -1,0 +1,68 @@
+{
+ "key": "quest:3375",
+ "type": "quest",
+ "name": "Replacement Phial",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3375
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Talvash del Kissel in Ironforge is out of spare scrying phials, and you need another one. He still has plenty of work ahead, so he agrees to brew a replacement from scratch. Bring him a mana potion, a piece of coal, and some sweet nectar to get a new phial.",
+ "sections": [
+  {
+   "title": "A New Phial",
+   "body": "In Ironforge, Talvash del Kissel is none too pleased to hear that your first Phial of Scrying is gone. He keeps no spares on hand, yet the work ahead still calls for one. To make a fresh phial, he asks you to gather a mana potion, a piece of coal, and some sweet nectar. He offers no reason for the odd mix, only promising to craft the replacement once you bring what he needs.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who makes the replacement phial?",
+   "aliases": [
+    "who gives this quest",
+    "talvash del kissel"
+   ],
+   "answer": "Talvash del Kissel in Ironforge makes the replacement Phial of Scrying."
+  },
+  {
+   "q": "What does Talvash del Kissel need for the phial?",
+   "aliases": [
+    "ingredients for phial",
+    "what to bring talvash",
+    "replacement phial items"
+   ],
+   "answer": "He asks for a mana potion, a piece of coal, and some sweet nectar."
+  },
+  {
+   "q": "Why does Talvash need a mana potion, coal, and sweet nectar?",
+   "aliases": [
+    "why those ingredients",
+    "phial recipe"
+   ],
+   "answer": "Talvash del Kissel keeps his reasons to himself and tells you not to ask."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "coal",
+  "ironforge",
+  "mana potion",
+  "phial of scrying",
+  "replacement phial",
+  "sweet nectar",
+  "talvash del kissel"
+ ],
+ "related": [
+  "npc:talvash-del-kissel",
+  "item:phial-of-scrying",
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Replacement Phial"
+ ]
+}

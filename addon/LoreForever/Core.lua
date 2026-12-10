@@ -1004,6 +1004,7 @@ SlashCmdList.LOREFOREVER = function(msg)
     say(L["/lore quests - every quest you've completed, by zone; click one to read its quest text again"])
     if ns.Companion.Installed() then
       say(string.format(L["/lore ask <question> - ask %s (the answer appears on your screen)"], ns.COMPANION_NAME))
+      say(string.format(L["/lore pins - refresh %s's map pins now"], ns.COMPANION_NAME))
       say(string.format(L["/lore sky - move %s's sky off the minimap; /lore sky reset - put it back"], ns.COMPANION_NAME))
     elseif ns.Companion.OFFER_WILLO then
       say(string.format(L["/lore willo - where to get %s, Lore Forever's free companion app"], ns.COMPANION_NAME))
@@ -1046,6 +1047,8 @@ SlashCmdList.LOREFOREVER = function(msg)
     ns.Journey.Show()
   elseif cmd == "sync" then
     ns.Journey.AskSync()
+  elseif cmd == "pins" then
+    if ns.PinsLive and ns.PinsLive.Sync then ns.PinsLive.Sync(say) end
   elseif cmd == "picture" then
     LoreForever_Picture()
   elseif cmd == "willo" and ns.Companion.OFFER_WILLO then

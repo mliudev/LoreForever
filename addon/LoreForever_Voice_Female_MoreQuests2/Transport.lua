@@ -62,7 +62,7 @@ P.transport["quest:1014"] = {
   fullHash = "ce6776",
   text = "Arugal Must Die. At the Sepulcher, Dalar Dawnweaver calls champions to face Arugal. The rogue archmage rules Shadowfang Keep, and his worgen threaten the Forsaken’s hold on Silverpine Forest. Shadowfang Keep rises above the woods, and Archmage Arugal commands the worgen within. The Forsaken have made the Sepulcher their base, yet Silverpine Forest remains dangerous and fiercely contested. Guilt and dark sorcery drove Arugal mad. He unleashed the feral worgen upon Lordaeron, and now his ravenous beasts roam the forest paths, hindering Lady Sylvanas Windrunner’s effort to secure the region. Dalar Dawnweaver knows that hunting worgen across the forest will not end the danger. Their source lies within Shadowfang Keep. You must breach the old stronghold, fight through Arugal’s worgen brood, and confront the mad wizard in his aerie. His severed head proves his death, and his defeat can break his hold over the region.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_1014-2ebd4f19e521263a8701/1-0000.mp3", duration = 68.3885714, start = 0},
+    {file = "Audio/Transport/full_quest_1014-7b4ccc25a51bf820936e/1-0000.mp3", duration = 66.6906122, start = 0},
   },
 }
 P.transport["quest:1016"] = {
@@ -3150,7 +3150,7 @@ P.transport["quest:5064"] = {
   fullHash = "e0cf13",
   text = "Grimtotem Spying. At Freewind Post, Cliffwatcher Longhorn sends you to learn what the Grimtotem are planning. Three unknown couriers visited Darkcloud Pinnacle, and guarded notes lie scattered through their village. Their words may threaten the tauren settlements of Thousand Needles. Freewind Post clings to high spires, where its defenders watch their hostile cousins. The Grimtotem have long resented the Horde and kept to strongholds atop Darkcloud Pinnacle. Then Cliffwatcher Longhorn noticed a change. Three unknown agents arrived over several weeks and met secretly with clan leaders. He suspects they brought orders or proposed alliances against Thunder Bluff's presence in the canyon. Darkcloud Pinnacle is a fortified village of sheer mesas joined by wooden rope bridges. Dense patrols of hostile Grimtotem warriors and shamans guard the way in. Longhorn's scouts found the agents' messages locked in separate chests among the central dwellings and outer bluffs. You cross the settlement to recover all three notes and take the clan's private words under its watchful eyes.",
   ["1"] = {
-    {file = "Audio/Transport/full_quest_5064-2994850e2bfb82e7e459/1-0000.mp3", duration = 69.9036735, start = 0},
+    {file = "Audio/Transport/full_quest_5064-caaa5dffb9f422216057/1-0000.mp3", duration = 68.8326531, start = 0},
   },
 }
 P.transport["quest:5088"] = {

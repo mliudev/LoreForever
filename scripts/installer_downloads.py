@@ -18,16 +18,22 @@ import time
 import zipfile
 import urllib.error
 import urllib.request
+import sys
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
+
+_SCRIPTS_DIR = Path(__file__).resolve().parent
+if str(_SCRIPTS_DIR) not in sys.path:
+    sys.path.insert(0, str(_SCRIPTS_DIR))
+
+from ops.manifest import CORE_PACKS as _CORE_PACKS
 
 try:
     from installer_inputs import SELECTIONS as SMOKE_SELECTIONS
 except ImportError:
     SMOKE_SELECTIONS = ('female', 'quests', 'original')
 
-CORE_PACKS = ['LoreForever_Voice_Default', 'LoreForever_Voice_Default_Alliance', 'LoreForever_Voice_Default_Horde',
-              'LoreForever_Voice_QuestGivers_Start']   # (the starting zones' quest givers, LOR-1408)
+CORE_PACKS = list(_CORE_PACKS)   # (the starting zones' quest givers, LOR-1408)
 # Quest dialogue: the first pack, then the rest of the game's quests (levels 21-40, 41-59, 60: voicepack.QUEST_MORE_PACKS), each
 # its own zip under CurseForge's limit. (The answers packs are retired: LOR-561.) A zip not built yet is left out.
 QUEST_PACKS = ['LoreForever_Voice_Default_Quests', 'LoreForever_Voice_Default_Quests2',

@@ -1,0 +1,70 @@
+{
+ "key": "quest:100363",
+ "type": "quest",
+ "name": "Special Deliveries",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   100363
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Dokimi at the Durotar Supply and Logistics trade hub wants you to take on crafting orders. Customers across the world pay gold for these goods, and each delivery builds your standing with the trade group. You only need to gather the items at a fair quality and bring them to the buyers.",
+ "sections": [
+  {
+   "title": "Orders for the Trade Hub",
+   "body": "Near the Crossroads in the Barrens, Dokimi runs work for Durotar Supply and Logistics. The group tracks every Craftsman's Writ you complete for buyers out in the world. You do not have to make the goods yourself, so long as they are well made when they reach the customer. Fulfill three of these writs, then bring word back to Dokimi.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Dokimi?",
+   "aliases": [
+    "who is dokimi",
+    "dokimi",
+    "durotar supply and logistics"
+   ],
+   "answer": "Dokimi is a member of Durotar Supply and Logistics at the trade hub near the Crossroads in the Barrens. Dokimi hands out crafting orders and tracks the standing you earn by filling them."
+  },
+  {
+   "q": "Do I have to craft the items myself?",
+   "aliases": [
+    "need to craft",
+    "craft items myself",
+    "crafting required"
+   ],
+   "answer": "No, you do not need to make the goods yourself. You only need to get hold of items of reasonable quality and deliver them to the customer."
+  },
+  {
+   "q": "Why should I fill Craftsman's Writs?",
+   "aliases": [
+    "why do crafting orders",
+    "craftsman's writs",
+    "what do i get"
+   ],
+   "answer": "Customers usually pay in gold for their orders. Completing three Craftsman's Writs is also recorded by Durotar Supply and Logistics and builds your esteem with the trade group."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crafting orders",
+  "craftsman's writ",
+  "crossroads",
+  "dokimi",
+  "durotar supply and logistics",
+  "special deliveries",
+  "the barrens"
+ ],
+ "related": [
+  "subzone:crossroads",
+  "zone:barrens",
+  "zone:durotar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Special Deliveries"
+ ]
+}

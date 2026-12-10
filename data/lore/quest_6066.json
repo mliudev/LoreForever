@@ -1,0 +1,72 @@
+{
+ "key": "quest:6066",
+ "type": "quest",
+ "name": "The Hunter's Path",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6066
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A fellow hunter sees you are ready to tame a beast and keep it at your side. They send you to Yaw Sharpmane in Bloodhoof Village. He can start you on the road to earning a companion of your own.",
+ "sections": [
+  {
+   "title": "The Road to a Companion",
+   "body": "Word has reached you that your skills are enough to handle a wild beast. You are sent to Bloodhoof Village to seek out Yaw Sharpmane. He is the one who can guide a young hunter toward earning a loyal pet. Speaking with him is the first step before you can bond with a creature of your own.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is yaw sharpmane?",
+   "aliases": [
+    "yaw sharpmane",
+    "who do i talk to"
+   ],
+   "answer": "Yaw Sharpmane is in Bloodhoof Village, and he can set you on the path to earning a beast companion."
+  },
+  {
+   "q": "where do i find yaw sharpmane?",
+   "aliases": [
+    "yaw sharpmane location",
+    "where to go"
+   ],
+   "answer": "You can find Yaw Sharpmane in Bloodhoof Village."
+  },
+  {
+   "q": "why am i sent to bloodhoof village?",
+   "aliases": [
+    "why bloodhoof village",
+    "what is this quest for"
+   ],
+   "answer": "You are sent there because you are ready to learn how to train a beast as your companion. Yaw Sharpmane can help you begin."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Hunter",
+   "text": "As a hunter, you are judged skilled enough to tame a beast and keep it at your side. Yaw Sharpmane in Bloodhoof Village can start you on that path."
+  }
+ ],
+ "keywords": [
+  "beast",
+  "bloodhoof village",
+  "companion",
+  "hunter",
+  "pet",
+  "the hunter's path",
+  "yaw sharpmane"
+ ],
+ "related": [
+  "npc:yaw-sharpmane",
+  "subzone:bloodhoof-village",
+  "topic:hunter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Hunter's Path"
+ ]
+}

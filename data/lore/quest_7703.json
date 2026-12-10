@@ -1,0 +1,64 @@
+{
+ "key": "quest:7703",
+ "type": "quest",
+ "name": "Unfinished Gordok Business",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7703
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Captain Kromcrush in Dire Maul wants the Gauntlet of Gordok Might back. An old story among the ogres says an elf named Tortheldrin stole it from one of the Gordok kings. Kromcrush is looking for someone to recover the gauntlet and bring it to him.",
+ "sections": [
+  {
+   "title": "The stolen gauntlet",
+   "body": "In Dire Maul, Captain Kromcrush holds to an old story about Tortheldrin, an elf who called himself a prince. Long ago, Tortheldrin stole the Gauntlet of Gordok Might from one of the Gordok kings. Now Kromcrush wants you to find that gauntlet and bring it back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Captain Kromcrush?",
+   "aliases": [
+    "who is kromcrush",
+    "captain kromcrush"
+   ],
+   "answer": "Captain Kromcrush is an ogre in Dire Maul who wants the Gauntlet of Gordok Might returned to him."
+  },
+  {
+   "q": "Who is Tortheldrin?",
+   "aliases": [
+    "who is tortheldrin",
+    "prince tortheldrin"
+   ],
+   "answer": "Tortheldrin is an elf who called himself a prince. The ogres' old story says he stole the Gauntlet of Gordok Might from one of the Gordok kings."
+  },
+  {
+   "q": "What is the Gauntlet of Gordok Might?",
+   "aliases": [
+    "gauntlet of gordok might",
+    "what is the gauntlet"
+   ],
+   "answer": "The Gauntlet of Gordok Might once belonged to one of the Gordok kings. Captain Kromcrush in Dire Maul wants it back."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "captain kromcrush",
+  "dire maul",
+  "gauntlet of gordok might",
+  "gordok",
+  "tortheldrin",
+  "unfinished gordok business"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unfinished Gordok Business"
+ ]
+}

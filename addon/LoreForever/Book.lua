@@ -462,6 +462,22 @@ function Book.Tiles(ck, f)
   if sort == "rarity" then
     for _, it in ipairs(out) do q[it.key] = it.found and Collection.Quality(it.key) or 1 end
   end
+-- Normalize a title for Sort: Name so leading quotes, ellipses, and punctuation don't sort before A-Z.
+local function sortNameKey(s)
+  local folded = (ns.UI and ns.UI.Fold and ns.UI.Fold(s)) or tostring(s or ""):lower()
+  local stripped = folded
+  while true do
+    local nextStr = stripped
+      :gsub("^[%s%p]+", "")
+      :gsub("^\226\128[\147\148\152\153\156\157\158\166]", "")
+      :gsub("^\194[\171\187]", "")
+    if nextStr == stripped then break end
+    stripped = nextStr
+  end
+  if stripped ~= "" then return stripped end
+  return folded
+end
+
   table.sort(out, function(a, b)
     if (a.found or false) ~= (b.found or false) then return a.found or false end
     if not a.found then
@@ -471,6 +487,8 @@ function Book.Tiles(ck, f)
     if sort == "rarity" and q[a.key] ~= q[b.key] then return q[a.key] > q[b.key] end
     if sort ~= "name" and a.t ~= b.t then return a.t < b.t end
     local na, nb = db[a.key].n, db[b.key].n
+    local ka, kb = sortNameKey(na), sortNameKey(nb)
+    if ka ~= kb then return ka < kb end
     if na ~= nb then return na < nb end
     return a.key < b.key
   end)
@@ -877,6 +895,39 @@ function Book.Create(f)
   Book.unheardChip = chip(chips, function()
     Book.SetFilter("story", Book.story == "any" and "unheard" or "any")
   end)
+  local undiscChip = chip(chips, function()
+    if effectivePages(Book.chapter) == "blank" then
+      Book.pages = "all"
+      Book.showUndiscovered = false
+      scrollToTop()
+      Book.RefreshPage()
+    else
+      local expanding = not Book.showUndiscovered
+      Book.showUndiscovered = expanding
+      Book.RefreshPage()
+      if expanding and Book.scroll and Book.layout and (Book.layout.blankY or 0) > 0 then
+        local sf = Book.scroll
+        local top = tonumber(sf:GetVerticalScroll()) or 0
+        local vh = tonumber(sf:GetHeight()) or FALLBACK_VIEW_H
+        if vh <= 0 then vh = FALLBACK_VIEW_H end
+        if Book.layout.blankY > top + vh - 40 then
+          local range = math.max(0, tonumber(sf:GetVerticalScrollRange()) or 0)
+          sf:SetVerticalScroll(math.min(range, math.max(0, Book.layout.blankY - 8)))
+        end
+      end
+    end
+  end)
+  undiscChip.label = undiscChip.text
+  undiscChip:SetScript("OnEnter", function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+    GameTooltip:AddLine((Book.showUndiscovered or effectivePages(Book.chapter) == "blank")
+      and L["Hide undiscovered pages in this chapter."]
+      or L["Show undiscovered pages in this chapter."])
+    GameTooltip:Show()
+  end)
+  undiscChip:SetScript("OnLeave", function() GameTooltip:Hide() end)
+  undiscChip:Hide()
+  Book.undiscButton = undiscChip
   Book.newChip = chip(chips, function()
     Book.SetFilter("pages", effectivePages(Book.chapter) == "all" and "new" or "all")
   end)
@@ -1400,11 +1451,11 @@ local function kindsIn(ck)
   return out
 end
 
--- Unified right-pane header strip (LOR-1762 2A):
+-- Unified right-pane header strip (LOR-1762 2A, LOR-1864):
 --   Row 1: Search box (left) + single Play trigger (right)
---   Row 2: Consolidated chip strip (Kind chips + inline Unheard / New / Rarity toggles), wrapping only if narrow
+--   Row 2: Consolidated chip strip (Kind chips + inline Not heard / Undiscovered (N) / New / Rarity toggles)
 --   Top-right: single compact Sort cycle chip (left of Back when present)
-local function layoutFilters(ck, cachedCounts, newCount)
+local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
   local rawW = tonumber(Book.chips:GetWidth()) or 0
   local width = rawW > 0 and math.max(240, rawW) or 460
   local present
@@ -1472,7 +1523,17 @@ local function layoutFilters(ck, cachedCounts, newCount)
     setChip(Book.rarityChip, chipLabel("rarity", Book.rarity), Book.rarity ~= "any")
   end
 
+  local showUndiscBtn = Book.View() == "cards" and (undiscCount or 0) > 0
+  if Book.undiscButton then
+    Book.undiscButton:SetShown(showUndiscBtn)
+    if showUndiscBtn then
+      local undiscActive = Book.showUndiscovered or pagesPicked == "blank"
+      setChip(Book.undiscButton, string.format(L["Undiscovered (%d)"], undiscCount), undiscActive)
+    end
+  end
+
   local statusChips = { Book.unheardChip }
+  if showUndiscBtn and Book.undiscButton then statusChips[#statusChips + 1] = Book.undiscButton end
   if showNew then statusChips[#statusChips + 1] = Book.newChip end
   if showRarity then statusChips[#statusChips + 1] = Book.rarityChip end
 
@@ -1772,7 +1833,11 @@ function Book.RefreshPage(cachedCount)
     Book.sub:SetText(string.format(L["%d of %d pages found"], counts.found, counts.total)
       .. (counts.heard > 0 and (ns.Lang.Dotted(" · ") .. string.format(L["%d heard"], counts.heard)) or ""))
   end
-  layoutFilters(ck, counts, newCount)
+  local blankN = 0
+  for _, it in ipairs(tiles) do
+    if not it.found then blankN = blankN + 1 end
+  end
+  layoutFilters(ck, counts, newCount, Book.View() == "cards" and blankN or 0)
   -- Cards view (default, LOR-1762 1A) vs compact Grid view.
   local cw = math.max(TILE_SIZE + 2 * EDGE, (Book.scroll:GetWidth() or 300) - 4)
   Book.content:SetWidth(cw)

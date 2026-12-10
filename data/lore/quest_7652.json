@@ -1,0 +1,70 @@
+{
+ "key": "quest:7652",
+ "type": "quest",
+ "name": "A Blue Light Bargain",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7652
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A trader is looking to offload Imperial plate armor recipes. He is willing to part with them in exchange for thorium bars.",
+ "sections": [
+  {
+   "title": "A Trade in Thorium",
+   "body": "You've come across someone eager to part with Imperial plate armor recipes. He treats the plans as a burden he wants off his hands. Bring him thorium bars, and the recipes are yours.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "what does he want in exchange?",
+   "aliases": [
+    "what do i need to trade",
+    "thorium bars",
+    "what is the price"
+   ],
+   "answer": "He wants thorium bars in exchange for the Imperial plate armor recipes."
+  },
+  {
+   "q": "what is he offering?",
+   "aliases": [
+    "what recipes",
+    "imperial plate",
+    "what do i get"
+   ],
+   "answer": "He is looking to part with recipes for Imperial plate armor."
+  },
+  {
+   "q": "why is he trading the recipes away?",
+   "aliases": [
+    "why offload",
+    "why give them up"
+   ],
+   "answer": "He wants to offload the recipes and is looking for someone willing to take on the burden."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, Imperial plate armor recipes are worth trading for if you have thorium bars to spare."
+  }
+ ],
+ "keywords": [
+  "a blue light bargain",
+  "blacksmithing",
+  "imperial plate",
+  "imperial plate armor",
+  "recipes",
+  "thorium",
+  "thorium bars"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Blue Light Bargain"
+ ]
+}

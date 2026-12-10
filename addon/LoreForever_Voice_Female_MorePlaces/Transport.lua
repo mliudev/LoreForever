@@ -1014,7 +1014,7 @@ P.transport["subzone:garrison-armory"] = {
   fullHash = "14c18a",
   text = "Garrison Armory. Alliance miners work the Garrison Armory southwest of Nethergarde Keep. Their ore supplies the fortress and brings wealth to Stormwind. Nethergarde Keep must hold its watch over the Dark Portal, and long supply trains from Stormwind cannot meet every need. In the Garrison Armory’s underground mine shafts, miners work under foremen with engineers at their side. Ore mined there goes to Nethergarde’s smiths and fortifications, or travels to Stormwind in trade for food, tools, and other provisions the keep needs. The Garrison Armory lies beyond Nethergarde Keep’s main walls, exposed to the red desert’s dangers. Dreadmaul ogres and wild beasts prowl the surrounding crags. Armed guards protect the workers in the tunnels, for any disruption to the mine threatens the keep’s watch over the blasted frontier.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_garrison-armory-9286d7daaf534d8757b1/1-0000.mp3", duration = 63.3730612, start = 0},
+    {file = "Audio/Transport/full_subzone_garrison-armory-2dad1aad314624c5e401/1-0000.mp3", duration = 57.7044898, start = 0},
   },
 }
 P.transport["subzone:gelkis-village"] = {
@@ -1542,7 +1542,7 @@ P.transport["subzone:mardenholde-keep"] = {
   fullHash = "64b6e2",
   text = "Mardenholde Keep. In western Lordaeron, the Scarlet Crusade holds Hearthglen from Mardenholde Keep. Highlord Taelan Fordring rules from the fortress once held by his father, Tirion. Mardenholde Keep once governed the principality of Hearthglen and the vales around it. Lord Tirion Fordring ruled from its council chambers with trusted advisors, keeping peace across the region. For generations, Lordaeron's people praised the fortress because it never fell during the Second War.\n\nThen Tirion defended the orc Eitrigg and was exiled. Governance passed to his ambitious apprentice, Barthilas, and later to Tirion's son, Taelan. Taelan inherited his father's domain on the eve of Lordaeron's destruction.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_mardenholde-keep-af54c9ee4c6678ddd4ba/1-0000.mp3", duration = 52.715102, start = 0},
+    {file = "Audio/Transport/full_subzone_mardenholde-keep-ad15763b255cafe29c25/1-0000.mp3", duration = 51.9053061, start = 0},
   },
 }
 P.transport["subzone:marris-stead"] = {

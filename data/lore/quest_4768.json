@@ -1,0 +1,66 @@
+{
+ "key": "quest:4768",
+ "type": "quest",
+ "name": "The Darkstone Tablet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4768
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Shadow Mage Vivian Lagrave seeks the Darkstone Tablet in Kargath. She yearns to study the secrets it holds. You are asked to bring the tablet to her.",
+ "sections": [
+  {
+   "title": "Secrets in Stone",
+   "body": "Etched with formulae, the Darkstone Tablet holds secrets that draw Shadow Mage Vivian Lagrave's interest. She waits in Kargath, eager to delve into what the stone reveals. Bringing the tablet to her will give her the means to begin that research.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Darkstone Tablet?",
+   "aliases": [
+    "who is asking for darkstone tablet",
+    "who wants the tablet"
+   ],
+   "answer": "Shadow Mage Vivian Lagrave wants the Darkstone Tablet. She is waiting for it in Kargath."
+  },
+  {
+   "q": "Where do I bring the Darkstone Tablet?",
+   "aliases": [
+    "where to take darkstone tablet",
+    "darkstone tablet location"
+   ],
+   "answer": "You bring the Darkstone Tablet to Kargath, where Shadow Mage Vivian Lagrave awaits it."
+  },
+  {
+   "q": "Why does Vivian Lagrave want the Darkstone Tablet?",
+   "aliases": [
+    "why vivian lagrave wants tablet",
+    "what is on the darkstone tablet"
+   ],
+   "answer": "Vivian Lagrave yearns to delve into the secrets of the Darkstone Tablet. Formulae are etched into the stone, and she wants to research them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "darkstone tablet",
+  "formulae",
+  "kargath",
+  "shadow mage",
+  "tablet",
+  "vivian lagrave"
+ ],
+ "related": [
+  "quest:4133",
+  "subzone:kargath",
+  "topic:mage"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Darkstone Tablet"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:1125",
+ "type": "quest",
+ "name": "The Spirits of Southwind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1125
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Layo Starstrike asks you to free the spirits of Southwind Village in Silithus. Tortured Druids and Tortured Sentinels remain bound there. You are sent to release eight of each and return to him at the Valor's Rest graveyard.",
+ "sections": [
+  {
+   "title": "Restless Spirits in Silithus",
+   "body": "At the Valor's Rest graveyard in Silithus, Layo Starstrike seeks help for the fallen. In Southwind Village, the spirits of Tortured Druids and Tortured Sentinels are still trapped. You are asked to free eight Tortured Druids and eight Tortured Sentinels, then return to Layo Starstrike.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for help with the spirits?",
+   "aliases": [
+    "who gives this quest",
+    "who is layo starstrike"
+   ],
+   "answer": "Layo Starstrike, at the Valor's Rest graveyard in Silithus, asks you to free the spirits in Southwind Village."
+  },
+  {
+   "q": "Which spirits are trapped in Southwind Village?",
+   "aliases": [
+    "what spirits need freeing",
+    "tortured druids and sentinels"
+   ],
+   "answer": "Tortured Druids and Tortured Sentinels are trapped there, and you are asked to free eight of each."
+  },
+  {
+   "q": "Where do I return after freeing the spirits?",
+   "aliases": [
+    "where is valor's rest",
+    "where to go after southwind village"
+   ],
+   "answer": "You return to Layo Starstrike at the Valor's Rest graveyard in Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "layo starstrike",
+  "silithus",
+  "southwind village",
+  "the spirits of southwind",
+  "tortured druids",
+  "tortured sentinels",
+  "valor's rest"
+ ],
+ "related": [
+  "subzone:southwind-village",
+  "subzone:valor-s-rest",
+  "zone:silithus",
+  "topic:druid",
+  "topic:sentinels"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Spirits of Southwind"
+ ]
+}

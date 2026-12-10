@@ -174,6 +174,7 @@ local function placeOf(m, x, y)
 end
 
 -- A zone's (or dungeon's) map by its name (for moments and pins): every zone and dungeon across worlds, cached once populated.
+local hasArt
 local byName, indexedWorlds
 local nameRev = 0
 local function ensureIndexed()
@@ -183,11 +184,16 @@ local function ensureIndexed()
     local built = byName or {}
     local seen = indexedWorlds or {}
     local added, roots = {}, {}
-    for _, r in ipairs({ world or false, 947, 946 }) do
+    local function addRoot(r)
       if r and not seen[r] and not added[r] then
         added[r] = true
         roots[#roots + 1] = r
       end
+    end
+    local worldType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.World) or WORLD
+    for _, r in ipairs({ world or false, 947, 1945, 946 }) do addRoot(r) end
+    for _, w in ipairs(try(api("GetMapChildrenInfo"), 946, worldType, true) or {}) do
+      if type(w) == "table" then addRoot(w.mapID) end
     end
     local zoneType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.Zone) or ZONE
     local dungeonType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.Dungeon) or DUNGEON
@@ -196,9 +202,12 @@ local function ensureIndexed()
     for _, t in ipairs({ zoneType, dungeonType }) do
       for _, root in ipairs(roots) do
         for _, z in ipairs(try(api("GetMapChildrenInfo"), root, t, true) or {}) do
-          if type(z.name) == "string" and not built[z.name] then
-            built[z.name] = z.mapID
-            expanded = true
+          if type(z.name) == "string" and z.mapID then
+            local prev = built[z.name]
+            if not prev or (prev ~= z.mapID and not hasArt(prev) and hasArt(z.mapID)) then
+              built[z.name] = z.mapID
+              expanded = true
+            end
           end
         end
       end
@@ -232,7 +241,7 @@ local function validLayer(L1)
 end
 
 -- True when the client has at least one map art layer and texture for map m.
-local function hasArt(m)
+hasArt = function(m)
   if not m then return false end
   if arts[m] == nil then
     local layers = try(api("GetMapArtLayers"), m)

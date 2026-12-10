@@ -1,0 +1,74 @@
+{
+ "key": "quest:6031",
+ "type": "quest",
+ "name": "Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6031
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Meilosh in Timbermaw Hold is looking for thirty Runecloth. He considers it fine material and offers something in exchange to a true friend who brings it.",
+ "sections": [
+  {
+   "title": "Cloth for Timbermaw Hold",
+   "body": "Inside Timbermaw Hold, Meilosh values Runecloth for its fine weave. You have been asked to gather thirty pieces and carry them to him. In return for your friendship, he is ready to trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Runecloth?",
+   "aliases": [
+    "who is asking for runecloth",
+    "who do i give runecloth to",
+    "meilosh"
+   ],
+   "answer": "Meilosh, who resides in Timbermaw Hold, is asking for the Runecloth."
+  },
+  {
+   "q": "How much Runecloth does Meilosh need?",
+   "aliases": [
+    "how many runecloth",
+    "runecloth count",
+    "thirty runecloth"
+   ],
+   "answer": "Meilosh asks you to bring him thirty Runecloth."
+  },
+  {
+   "q": "Where is Meilosh located?",
+   "aliases": [
+    "where is meilosh",
+    "where do i bring runecloth",
+    "timbermaw hold"
+   ],
+   "answer": "You can find Meilosh inside Timbermaw Hold."
+  },
+  {
+   "q": "Why does Meilosh want Runecloth?",
+   "aliases": [
+    "why runecloth",
+    "what does meilosh say about runecloth"
+   ],
+   "answer": "Meilosh prizes Runecloth as fine material and gladly trades for it with friends."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cloth",
+  "meilosh",
+  "runecloth",
+  "timbermaw hold",
+  "trade"
+ ],
+ "related": [
+  "subzone:timbermaw-hold"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Runecloth"
+ ]
+}

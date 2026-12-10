@@ -1,0 +1,63 @@
+{
+ "key": "quest:5022",
+ "type": "quest",
+ "name": "Better Late Than Never",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5022
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Someone in Stormwind is looking for Emma Felstone, and her whereabouts are unknown. You are asked to check with the Royal Factors of Stormwind to learn where she might be. A census officer can usually be found in City Hall.",
+ "sections": [
+  {
+   "title": "The Search in Stormwind",
+   "body": "Emma Felstone has gone missing, and no one knows where she is. The Royal Factors of Stormwind keep the city's records. You head to City Hall, where a census officer is usually on duty to help.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who am I looking for?",
+   "aliases": [
+    "emma felstone",
+    "who is emma felstone"
+   ],
+   "answer": "You are trying to learn the whereabouts of Emma Felstone."
+  },
+  {
+   "q": "where do I check for Emma Felstone?",
+   "aliases": [
+    "where to go",
+    "royal factors",
+    "city hall"
+   ],
+   "answer": "You need to check with the Royal Factors of Stormwind. A census officer is usually located in City Hall."
+  },
+  {
+   "q": "what does the census officer do?",
+   "aliases": [
+    "census officer",
+    "why city hall"
+   ],
+   "answer": "The census officer at City Hall works with the Royal Factors of Stormwind and can help you learn where Emma Felstone is."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "better late than never",
+  "census officer",
+  "city hall",
+  "emma felstone",
+  "royal factors",
+  "stormwind"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Better Late Than Never"
+ ]
+}

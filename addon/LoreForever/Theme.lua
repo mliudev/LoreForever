@@ -93,16 +93,16 @@ T.color = {
   -- differs by shape, never by colour alone.
   -- The paper is aged cream and tan (0.27.x was a brighter yellow, and Mike found it too bright), and the inks sit
   -- darker so each holds the contrast it had on the brighter page.
-  parchment = { 0.80, 0.74, 0.62, 1 },   -- the page's ground
-  paperTint = { 0.88, 0.90, 0.94, 1 },   -- QuestBG is a saturated orange; this takes it toward a softer parchment
-  paperWash = { 0.85, 0.79, 0.67, 0.60 },-- a light veil over the art, so ink stays readable on its darkest parts
+  parchment = { 0.824, 0.753, 0.616, 1 },   -- the page's ground
+  paperTint = { 0.96, 0.91, 0.80, 1 },   -- QuestBG is a saturated orange; this takes it toward a softer parchment
+  paperWash = { 0.91, 0.85, 0.72, 0.42 },-- a light veil over the art, so ink stays readable on its darkest parts
   gutter = { 0.27, 0.16, 0.04, 0.40 },   -- the shadow along the spine where two pages meet
   pageEdge = { 0.25, 0.14, 0.05, 0.26 }, -- a page's outer edges darken gently toward the edge (Media/Paper/EdgeX, EdgeY)
   pageGrain = { 0.30, 0.20, 0.10, 0.11 },-- a very light grain and a few fibres (Media/Paper/Grain)
   pageGround = { 0.12, 0.10, 0.07, 1 },  -- the window's ground at a page's rounded corners (Media/Paper/Corners)
   pageFadeTop = { 0.808, 0.714, 0.549, 1 },  -- the page as it looks under the conversation's top edge (its fade)
   pageFadeFoot = { 0.765, 0.671, 0.518, 1 }, -- and above its foot, where the page has darkened a little
-  ink = { 0.071, 0.039, 0.016, 1 },     -- body text, names
+  ink = { 0.086, 0.047, 0.020, 1 },     -- body text, names
   inkAccent = { 0.271, 0.067, 0.031, 1 }, -- titles, the row or tab you chose, what's yours (oxblood)
   inkNote = { 0.180, 0.102, 0.035, 1 },  -- sub lines, counts, notes
   inkFaded = { 0.251, 0.161, 0.067, 1 }, -- what isn't there yet (a blank page's kind), a row you can't use
@@ -122,9 +122,9 @@ T.color = {
   inkRow = { 0.45, 0.31, 0.12, 0.14 },   -- list rows on parchment
   inkFlash = { 0.271, 0.067, 0.031, 0.25 }, -- something was added
   inkNow = { 0.800, 0.620, 0.200, 0.25 },          -- what's playing, in the queue on parchment: gilt
-  cardFill = { 0.949, 0.890, 0.749, 0.85 }, -- a page's card in Found today (until the cards of V2)
+  cardFill = { 0.933, 0.875, 0.737, 0.90 }, -- a page's card in Found today (until the cards of V2)
   cardBlank = { 0.949, 0.890, 0.749, 0.45 },
-  tileFill = { 0.949, 0.890, 0.749, 0.90 }, -- a found page's card
+  tileFill = { 0.933, 0.875, 0.737, 0.94 }, -- a found page's card
   tileBlank = { 0.35, 0.16, 0.05, 0.10 },-- a page not found yet
   chipFill = { 0.741, 0.639, 0.439, 0.70 }, -- a filter chip on parchment
   chipOn = { 0.271, 0.067, 0.031, 0.9 },   -- the chosen one

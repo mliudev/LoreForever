@@ -1,0 +1,66 @@
+{
+ "key": "quest:93679",
+ "type": "quest",
+ "name": "Visions of Another",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93679
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Magtoor has been studying the notes you brought and speaking with Onku, the eldest seer. Onku has received a vision that could point the way to the draenethyst sphere. Now Magtoor wants you to join them and witness what the seer saw.",
+ "sections": [
+  {
+   "title": "The Seer's Vision",
+   "body": "Magtoor has read through the notes you delivered and brought them to Onku. The eldest seer has been granted a new vision. It may reveal where the draenethyst sphere lies. Magtoor asks you to stand with him and watch the vision unfold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Onku?",
+   "aliases": [
+    "onku",
+    "eldest seer",
+    "who is the seer"
+   ],
+   "answer": "Onku is the eldest seer working with Magtoor. He has recently received a vision that may lead to the draenethyst sphere."
+  },
+  {
+   "q": "Why does Magtoor want me to watch the vision?",
+   "aliases": [
+    "why watch vision",
+    "what is magtoor doing",
+    "magtoor vision"
+   ],
+   "answer": "Magtoor has been reading the notes you brought and discussing them with Onku. He wants to share the revelations of Onku's vision with you, since it may lead to the draenethyst sphere."
+  },
+  {
+   "q": "What is the vision about?",
+   "aliases": [
+    "visions of another",
+    "draenethyst sphere vision",
+    "what does onku see"
+   ],
+   "answer": "Onku's vision may point the way to the draenethyst sphere. You are asked to watch it alongside Magtoor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "draenethyst sphere",
+  "magtoor",
+  "notes",
+  "onku",
+  "seer",
+  "vision",
+  "visions of another"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Visions of Another"
+ ]
+}

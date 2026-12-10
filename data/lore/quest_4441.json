@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Eridan needs blessed water from the Temple of the Moon in Darnassus. He gives you Eridan's Vial to fill there. Once it is full, you bring the Vial of Blessed Water back to him.",
+ "summary": "Eridan needs blessed water from the Temple of the Moon in Darnassus. She gives you Eridan's Vial to fill there. Once it is full, you bring the Vial of Blessed Water back to her.",
  "sections": [
   {
    "title": "Water for Eridan",
@@ -60,9 +60,7 @@
  ],
  "related": [
   "zone:darnassus",
-  "subzone:temple-of-the-moon",
-  "quest:2519",
-  "quest:98397"
+  "subzone:temple-of-the-moon"
  ],
  "style": 2,
  "attribution": [

@@ -4189,9 +4189,9 @@
     "subzone:jadefire-run": {
       "1": [
         {
-          "duration": 34.220408163265304,
-          "file": "Audio/Transport/full_subzone_jadefire-run-9aade1769ddb87c1e97d/1-0000.mp3",
-          "sha256": "c1b91c48a68cdd3af66a5eb34ca3659b8db17d76e133baae881255857756fd10",
+          "duration": 31.608163265306125,
+          "file": "Audio/Transport/full_subzone_jadefire-run-febb54a67d7b9c89ae2e/1-0000.mp3",
+          "sha256": "1966fb62fa8ea84f8417d43189fb9f88517115224c81e41df542826cd3e104e0",
           "start": 0
         }
       ],
@@ -4203,12 +4203,12 @@
         ]
       },
       "fullHash": "3c9337",
-      "generation": "1d65a8895df43ca61ac7",
+      "generation": "4eb0d8a01d39f7c2789a",
       "hash": "3c9337",
       "source": {
-        "duration": 34.246531,
+        "duration": 31.582,
         "file": null,
-        "sha256": "9aade1769ddb87c1e97d9e5275ffb791ce2de9141a23a96ad46b1b40ad7e2965"
+        "sha256": "febb54a67d7b9c89ae2e486673295a7754bc0b5399621b629f808de3e1a34c4b"
       },
       "text": "Jadefire Run. Jadefire Run shelters Felwood’s strongest and most cunning satyrs in the north. Their fortified camp spreads demonic corruption through the tainted woods. In northern Felwood, Jadefire satyrs hold a stronghold among the blighted woods. Demonic structures shelter formidable spellcasters and tricksters, far stronger than those in the valley’s lesser outposts. The satyrs use dark sorcery and foul trickery against anyone who enters their territory. They seek to spread corruption farther across Kalimdor."
     },
@@ -11012,6 +11012,12 @@
       462,
       766
     ],
+    "1966fb62fa8ea84f8417d43189fb9f88517115224c81e41df542826cd3e104e0": [
+      202,
+      385,
+      590,
+      871
+    ],
     "19816f88b53e30da393f5ac328a19a626e1574a08054f3ab997c9b1ffd42e17f": [
       168,
       470,
@@ -13702,12 +13708,6 @@
     "c103097db26bb0ef4b4edde20b36f6209d455e53b6e2d66b10c3f5f832bce463": [
       423
     ],
-    "c1b91c48a68cdd3af66a5eb34ca3659b8db17d76e133baae881255857756fd10": [
-      234,
-      426,
-      649,
-      954
-    ],
     "c27e577c4991e85835d3940204fccd1c4437ccdf19eca5649d9916381b431cca": [
       260,
       485,
@@ -15904,9 +15904,6 @@
     "c0fe4fb04abc06508247e3679478400c0421ef13d4e187169f8aa9f638aa4056": {
       "390": 1
     },
-    "c1b91c48a68cdd3af66a5eb34ca3659b8db17d76e133baae881255857756fd10": {
-      "426": 1
-    },
     "c27e577c4991e85835d3940204fccd1c4437ccdf19eca5649d9916381b431cca": {
       "485": 1
     },
@@ -16452,6 +16449,10 @@
     {
       "file": "Audio/Transport/full_subzone_writhing-haunt-c12a9a805ca989d082fd/1-0000.mp3",
       "sha256": "fc782a4975010502a13615c4e586050e328eca0257188a4675b8a348052410c8"
+    },
+    {
+      "file": "Audio/Transport/full_subzone_jadefire-run-9aade1769ddb87c1e97d/1-0000.mp3",
+      "sha256": "c1b91c48a68cdd3af66a5eb34ca3659b8db17d76e133baae881255857756fd10"
     }
   ],
   "version": 1

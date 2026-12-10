@@ -237,6 +237,7 @@ function Companion.SendQuestion(q)
     C_Timer.After(PAGE_SECONDS, step)
   end
   step()
+  if ns.PinsLive and ns.PinsLive.Talked then pcall(ns.PinsLive.Talked) end
   return true
 end
 
