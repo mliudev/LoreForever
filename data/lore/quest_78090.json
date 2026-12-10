@@ -1,0 +1,70 @@
+{
+ "key": "quest:78090",
+ "type": "quest",
+ "name": "A Second Opinion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   78090
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Church of the Holy Light has an orb it cannot understand. Though the church publicly rejects warlocks in Stormwind, it quietly turns to their knowledge when demonic forces are involved. You are sent to find a warlock representative in the city and ask what the orb is.",
+ "sections": [
+  {
+   "title": "Counsel in Stormwind",
+   "body": "Inside Stormwind, a sect of warlocks operates out of its own sanctum. The Church of the Holy Light officially denies them any place in the city, yet their grasp of demonic matters makes them useful in secret. You are asked to locate the warlock sanctum and learn what their representative makes of the strange orb.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the church want help from warlocks?",
+   "aliases": [
+    "why ask warlocks",
+    "church and warlocks",
+    "why warlock help"
+   ],
+   "answer": "The Church of the Holy Light publicly rejects warlocks in Stormwind, but it quietly values their knowledge when dealing with demonic forces."
+  },
+  {
+   "q": "Where do you need to go?",
+   "aliases": [
+    "where is the warlock",
+    "warlock sanctum location",
+    "where to go"
+   ],
+   "answer": "You need to find the warlock sanctum inside Stormwind and speak with a representative there about the orb."
+  },
+  {
+   "q": "Are warlocks accepted in Stormwind?",
+   "aliases": [
+    "warlocks allowed in stormwind",
+    "stormwind warlock sect"
+   ],
+   "answer": "No, the Church of the Holy Light officially rejects their presence in the city, though a sect still operates out of a sanctum there."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a second opinion",
+  "cathedral",
+  "church of the holy light",
+  "demonic forces",
+  "orb",
+  "stormwind",
+  "warlock",
+  "warlock sanctum"
+ ],
+ "related": [
+  "topic:church-of-the-holy-light",
+  "topic:warlock",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Second Opinion"
+ ]
+}

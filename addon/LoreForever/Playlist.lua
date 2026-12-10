@@ -125,7 +125,7 @@ local function watchPlayback(estimate)
         if target.started then ns.Log.Use(target.started .. "done", ns.Log.NarrationKind(target.key)) end
       end
       UI.activeTarget, UI.resumeTarget, UI.stoppedTarget = nil, nil, nil
-      UI.speaking, UI.playingId = false, nil
+      UI.speaking, UI.playingId, UI.playingNpc = false, nil, nil
       UI.UpdateListen()
       UI.OnClipEnded()
       ns.Voice.OnNarrationEnded(target)
@@ -445,7 +445,14 @@ local function startTarget(target, fromPlaylist, keepProgress)
   end
   local clipId = lead and lead.id or target.key
   local function play(opts)
-    return fromPlaylist and ns.Voice.Play(clipId, opts) or ns.Voice.Narrate(clipId, opts)
+    local playOpts = {}
+    if type(opts) == "table" then
+      for k, v in pairs(opts) do playOpts[k] = v end
+    end
+    if not byItself then playOpts.manual = true end
+    if target.npcId ~= nil and playOpts.npcId == nil then playOpts.npcId = target.npcId end
+    if target.npcName ~= nil and playOpts.npcName == nil then playOpts.npcName = target.npcName end
+    return fromPlaylist and ns.Voice.Play(clipId, playOpts) or ns.Voice.Narrate(clipId, playOpts)
   end
   local started = play(options)
   -- A title that won't start is left out: the story plays without it (LOR-1084: a broken or partial install).
@@ -473,6 +480,7 @@ local function startTarget(target, fromPlaylist, keepProgress)
   end
   UI.speaking, UI.playingId, UI.playingLabel = true, target.id, target.label
   UI.playingKey, UI.playingStory = target.key, target.story
+  UI.playingNpc = (target.npcId or target.npcName) and { npcId = target.npcId, npcName = target.npcName } or nil
   target.fromPlaylist = fromPlaylist == true
   UI.activeTarget, UI.stoppedTarget = target, nil
   if ns.Voice.transport then UI.resumeTarget = target
@@ -480,6 +488,8 @@ local function startTarget(target, fromPlaylist, keepProgress)
   local clip = ns.Voice.lastClip   -- a recording started: name it in its report box (ClipReport.lua)
   if clip and (clip.id == target.key or (lead and clip.id == lead.id)) then
     clip.label = target.label
+    if target.npcId ~= nil and clip.npcId == nil then clip.npcId = target.npcId end
+    if target.npcName ~= nil and clip.npcName == nil then clip.npcName = target.npcName end
     if clip.id == target.key and clip.text then
       local copy = {}
       for k, v in pairs(target) do copy[k] = v end
@@ -576,7 +586,7 @@ function UI.StopAll(byYou)
   if UI.speaking and t and not t.fromPlaylist and not ns.Voice.transport then UI.stoppedTarget = t end
   ns.Voice.Stop()
   UI.playToken, UI.pl.token, UI.pl.holdAt = nil, nil, nil   -- (the queue is paused here now: UI.PlayNext's hold is over)
-  UI.speaking, UI.playingId = false, nil
+  UI.speaking, UI.playingId, UI.playingNpc = false, nil, nil
   if UI.pl.state ~= "paused" then UI.pl.state = "paused" end
   UI.UpdateListen()
 end
@@ -638,7 +648,7 @@ function UI.StopSolo()
   if not UI.speaking or UI.pl.state == "playing" then return end
   UI.RememberProgress()
   ns.Voice.Stop()
-  UI.speaking, UI.playingId, UI.playToken = false, nil, nil
+  UI.speaking, UI.playingId, UI.playToken, UI.playingNpc = false, nil, nil, nil
 end
 
 -- Play an entry's narration and show its story in the chat, so what you hear is always on screen. Pressing it
@@ -706,7 +716,16 @@ local function turnCheck(it)
     return ns.Voice.LineCheck(it)
   end
   if clock() - (it.at or clock()) > QUEST_WAIT then return L["waited too long"] end
-  if ns.Voice.OnDemand() or not ns.Voice.QuestDialogue() then return L["turned off"], true end   -- (quest voices turned off while it waited)
+  if (ns.Voice.IsMuted and ns.Voice.IsMuted()) or ns.Voice.OnDemand() or not ns.Voice.QuestDialogue() then
+    return L["turned off"], true
+  end   -- (quest voices turned off while it waited)
+  if it.target and ns.Voice.IsNpcMuted and ns.Voice.IsNpcMuted(it.target.npcId, it.target.npcName) then
+    return L["muted"], true
+  end
+  if it.quest and ((ns.Voice.IsQuestExcluded and ns.Voice.IsQuestExcluded(it.quest))
+      or (settings().skipRepeatableQuests == true and it.repeatable == true)) then
+    return L["muted"], true
+  end
   -- Taken while its quest giver was still greeting you (Voice's keepWaiting): its turn waits out the greeting.
   if it.notBefore and clock() < it.notBefore then return nil, nil, true end
   if it.how ~= "newquest" then return nil end
@@ -880,8 +899,11 @@ local function itemTarget(it, byHand)
       end
       local kind = it.pages[p]
       local passages = kind == "detail" and ns.Voice.QuestObjectivesPassage(it.quest, clip, questObjectiveText(it.quest), it.asked) or nil
+      local npcId, npcName
+      if ns.Voice and ns.Voice.QuestNpc then npcId, npcName = ns.Voice.QuestNpc(it.quest, kind) end
       local res = applyResumeTarget({ id = it.id, key = clip, label = ns.Voice.questTitles[clip] or it.label,   -- (its language's, Voice.QuestClip)
-        text = UI.QuestPageText(it.quest, kind), story = it.key, passages = passages }, it)
+        text = UI.QuestPageText(it.quest, kind), story = it.key, passages = passages,
+        npcId = npcId, npcName = npcName }, it)
       if res then return res end
     end
   end
@@ -905,7 +927,7 @@ local function goTo(i, replacing, fade)
     if prev then prev.resume, prev.resumePassage, prev.resumeAfterLead = nil, nil, nil end
     UI.RememberProgress()
     ns.Voice.Stop(fade)
-    UI.speaking, UI.playingId, UI.playToken, UI.activeTarget = false, nil, nil, nil
+    UI.speaking, UI.playingId, UI.playToken, UI.activeTarget, UI.playingNpc = false, nil, nil, nil, nil
   end
   pl.pos = i
   if pl.items[i] then
@@ -948,9 +970,9 @@ local function playCurrent(byHand)
   -- itself may be out of step by its turn (turnCheck) or restarted too often by holds (MAX_HOLD_RESTARTS). Explicit
   -- Play/Next/Previous/Jump (byHand) still replays whatever the player chooses.
   while it and not byHand do
-    if it.flight and (ns.Voice.OnDemand() or ns.Voice.autoSession[it.id]
-        or (settings().skipHeard ~= false and ns.Voice.Heard(it.id))) then
-      if ns.Voice.OnDemand() then
+    if it.flight and ((ns.Voice.IsMuted and ns.Voice.IsMuted()) or ns.Voice.OnDemand()
+        or ns.Voice.autoSession[it.id] or (settings().skipHeard ~= false and ns.Voice.Heard(it.id))) then
+      if ns.Voice.OnDemand() or (ns.Voice.IsMuted and ns.Voice.IsMuted()) then
         if not dropAtPos(it, "skipped", L["turned off"], false) then return end
       else
         goTo(pl.pos + 1)
@@ -1332,7 +1354,7 @@ function UI.DropCurrent(why)
     return
   end
   ns.Voice.Stop()
-  UI.speaking, UI.playingId, UI.playToken = false, nil, nil
+  UI.speaking, UI.playingId, UI.playToken, UI.playingNpc = false, nil, nil, nil
   table.remove(pl.items, pl.pos)
   if why then retire(cur, "skipped", why) else retire(cur, "played") end
   local nxt = pl.items[pl.pos]

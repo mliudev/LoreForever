@@ -1,0 +1,69 @@
+{
+ "key": "quest:84397",
+ "type": "quest",
+ "name": "Northern Kalimdor - A Comprehensive Guide",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84397
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "where to bring the book",
+    "who wants this guide",
+    "which library"
+   ],
+   "answer": "You bring Northern Kalimdor - A Comprehensive Guide to Oran Snakewrithe in Undercity's Magic Quarter.",
+   "q": "Where does this book go?"
+  },
+  {
+   "aliases": [
+    "why collect this book",
+    "what is it for"
+   ],
+   "answer": "Oran Snakewrithe seeks magical works to expand the library's knowledge and build its collection.",
+   "q": "Why does the library want it?"
+  },
+  {
+   "aliases": [
+    "more magical works",
+    "other books for the library"
+   ],
+   "answer": "Yes, Oran Snakewrithe asks that you bring her any other magical works you discover that might benefit the library.",
+   "q": "Do they want other books too?"
+  }
+ ],
+ "keywords": [
+  "books",
+  "collection",
+  "comprehensive guide",
+  "library",
+  "magic quarter",
+  "magical works",
+  "northern kalimdor",
+  "oran snakewrithe",
+  "undercity"
+ ],
+ "related": [
+  "subzone:magic-quarter",
+  "zone:undercity"
+ ],
+ "sections": [
+  {
+   "body": "Shelves in Undercity's Magic Quarter are always open to new magical writings. Oran Snakewrithe wants you to bring her Northern Kalimdor - A Comprehensive Guide to add to the collection. If you come across other arcane works along your travels, she welcomes those as well.",
+   "spoiler": 0,
+   "title": "Books for the Library"
+  }
+ ],
+ "summary": "Oran Snakewrithe in Undercity's Magic Quarter seeks Northern Kalimdor - A Comprehensive Guide for the library's collection. Adding such magical works helps expand the knowledge kept there.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Northern Kalimdor - A Comprehensive Guide"
+ ]
+}

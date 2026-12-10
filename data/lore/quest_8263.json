@@ -1,0 +1,68 @@
+{
+ "key": "quest:8263",
+ "type": "quest",
+ "name": "Defiler's Basic Care Package",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8263
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Defilers offer a basic care package to those who begin to prove themselves in Arathi Basin. Inside are rations and bandages made for use within the Basin alone. As your standing with them grows, they will also sell these supplies to you.",
+ "sections": [
+  {
+   "title": "Supplies for the Basin",
+   "body": "You have started to earn the trust of the Defilers through your efforts in Arathi Basin. To help you there, they grant you a care package filled with rations and bandages. These provisions work only inside the Basin itself. Keep proving your worth, and the Defilers will let you buy rations once you are Honored, and bandages once you reach Revered.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is inside the Defiler's Basic Care Package?",
+   "aliases": [
+    "care package contents",
+    "what do i get from this quest",
+    "defilers care package"
+   ],
+   "answer": "The package holds rations and bandages. You can only use them inside Arathi Basin."
+  },
+  {
+   "q": "Where can I use these rations and bandages?",
+   "aliases": [
+    "where do the supplies work",
+    "arathi basin bandages",
+    "use rations outside"
+   ],
+   "answer": "These rations and bandages work only inside Arathi Basin."
+  },
+  {
+   "q": "Can I buy more rations and bandages later?",
+   "aliases": [
+    "buy defilers rations",
+    "when can i buy bandages",
+    "honored revered supplies"
+   ],
+   "answer": "Yes, as your standing with the Defilers rises in Arathi Basin. They will sell you rations once you are Honored, and bandages once you are Revered."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi basin",
+  "bandages",
+  "defiler's basic care package",
+  "defilers",
+  "honored",
+  "rations",
+  "revered"
+ ],
+ "related": [
+  "zone:arathibasin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Defiler's Basic Care Package"
+ ]
+}

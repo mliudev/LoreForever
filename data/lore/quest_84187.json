@@ -1,0 +1,68 @@
+{
+ "key": "quest:84187",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84187
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion has revealed that Lord Valthalak's soul was bound within an amulet that greed split into three parts. Now a curse hangs over those who broke it, and only by rejoining the pieces can Valthalak's spell be stopped. You must carry word back to Mokvar in Orgrimmar that Bodley is his only hope of finding the rest.",
+ "sections": [
+  {
+   "title": "The Broken Amulet",
+   "body": "In Orgrimmar, Mokvar awaits news of the curse that threatens his life. Anthion can finally rest in peace, yet the danger from Lord Valthalak's spell remains. The amulet holding Valthalak's soul was divided out of greed, and its three pieces must be brought back together. You are to bring Mokvar a set of Wildheart Boots, a Wildheart Kilt, and Wildheart Spaulders, and tell him that Bodley alone can help him find what is still missing.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is there a curse on Mokvar?",
+   "aliases": [
+    "why cursed",
+    "valthalak curse",
+    "what is the curse"
+   ],
+   "answer": "Lord Valthalak's soul was stored in an amulet that Anthion, Mokvar, and others greedily split into three parts. That act brought Valthalak's curse upon them."
+  },
+  {
+   "q": "How can Valthalak's spell be stopped?",
+   "aliases": [
+    "stop valthalak",
+    "break the curse",
+    "fix the amulet"
+   ],
+   "answer": "The only way to end Valthalak's spell is to put the three pieces of the amulet back together. Bodley is Mokvar's only hope for tracking down the remaining parts."
+  },
+  {
+   "q": "What does Mokvar want brought to him?",
+   "aliases": [
+    "what to bring mokvar",
+    "wildheart pieces",
+    "what does he need"
+   ],
+   "answer": "You need to return to Mokvar in Orgrimmar with Wildheart Boots, a Wildheart Kilt, and Wildheart Spaulders."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "curse",
+  "medallion",
+  "mokvar",
+  "orgrimmar",
+  "valthalak",
+  "wildheart"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

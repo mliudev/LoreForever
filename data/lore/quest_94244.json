@@ -1,0 +1,62 @@
+{
+ "key": "quest:94244",
+ "type": "quest",
+ "name": "Craftsman's Writ: Dark Leather Shoulders",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94244
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for a pair of Dark Leather Shoulders. Whoever holds the note can deliver the armor to the marked location for payment.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "A customer has penned a transferable order in faded ink for Dark Leather Shoulders. The note names the delivery spot and promises coin when the goods arrive. You need to carry the writ itself, or the buyer will not settle the account.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is this writ for?",
+   "aliases": [
+    "who wants dark leather shoulders",
+    "who is narkk"
+   ],
+   "answer": "The customer is Narkk, who needs the shoulderpads for his squawker to perch on. Its claws hurt his shoulder, so he is willing to pay for a sturdy pair."
+  },
+  {
+   "q": "can i give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade craftsman writ"
+   ],
+   "answer": "Yes, the note itself states that it is transferable. Anyone who holds the writ and brings the Dark Leather Shoulders can collect the payment."
+  },
+  {
+   "q": "what do i need to bring?",
+   "aliases": [
+    "what does the quest ask for",
+    "writ requirements"
+   ],
+   "answer": "You need one pair of Dark Leather Shoulders along with the writ itself. Both must be in your possession to complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "dark leather shoulders",
+  "narkk",
+  "shoulders",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Dark Leather Shoulders"
+ ]
+}

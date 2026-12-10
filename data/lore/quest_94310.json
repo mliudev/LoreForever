@@ -1,0 +1,62 @@
+{
+ "key": "quest:94310",
+ "type": "quest",
+ "name": "Craftsman's Writ: Black Mageweave Vest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94310
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A craftsman's writ in faded ink calls for one Black Mageweave Vest. It lists a delivery place and payment, and you must carry the writ with you to settle the deal.",
+ "sections": [
+  {
+   "title": "The Faded Order",
+   "body": "A customer has sent word through a transferable writ, asking for a single Black Mageweave Vest. The note names the payment on offer and marks where the goods should go. You'll need to gather the vest and keep the writ on hand until the delivery is complete.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what item is needed",
+    "black mageweave vest writ"
+   ],
+   "answer": "The faded note asks for one Black Mageweave Vest, to be brought to the place marked on your map."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is it transferable",
+    "trade writ"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable."
+  },
+  {
+   "q": "What do I need to bring to finish the deal?",
+   "aliases": [
+    "how to complete writ",
+    "need writ in bag"
+   ],
+   "answer": "You need both the Black Mageweave Vest and the writ itself in your possession when you deliver it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black mageweave vest",
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Black Mageweave Vest"
+ ]
+}

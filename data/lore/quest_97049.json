@@ -1,0 +1,64 @@
+{
+ "key": "quest:97049",
+ "type": "quest",
+ "name": "Essence of Seeping Slimes",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97049
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A researcher wants samples of Seeping Slime Essence from Shaper's Terrace. Slimes have been reported in the pools beside the colorless Achromatic Crystal. You are asked to gather eight samples for study.",
+ "sections": [
+  {
+   "title": "Samples from the Pools",
+   "body": "Word has reached your patron of strange slimes dwelling in the waters of Shaper's Terrace. They gather near the Achromatic Crystal, a colorless stone beside the pools. Eight measures of Seeping Slime Essence are needed for ongoing experiments, and the researcher promises to make the journey worth your while.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where are the seeping slimes?",
+   "aliases": [
+    "slime location",
+    "where to find seeping slimes",
+    "shaper's terrace slimes"
+   ],
+   "answer": "They live in the pools by the colorless Achromatic Crystal in Shaper's Terrace."
+  },
+  {
+   "q": "Why does the researcher want the essence?",
+   "aliases": [
+    "why collect slime essence",
+    "what is the essence for"
+   ],
+   "answer": "The researcher believes the slime essence could be useful in experiments and wants samples for study."
+  },
+  {
+   "q": "How much Seeping Slime Essence is needed?",
+   "aliases": [
+    "how many samples",
+    "how much essence"
+   ],
+   "answer": "You need to gather eight samples of Seeping Slime Essence."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "achromatic crystal",
+  "essence",
+  "seeping slime essence",
+  "shaper's terrace",
+  "slimes"
+ ],
+ "related": [
+  "subzone:shaper-s-terrace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Essence of Seeping Slimes"
+ ]
+}

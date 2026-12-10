@@ -1,0 +1,67 @@
+{
+ "key": "quest:5544",
+ "type": "quest",
+ "name": "Carrion Grubbage",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5544
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tirion Fordring asks you to hunt the Carrion Grubs and Devourers across the region. You are to slay the creatures and gather fifteen slabs of Carrion Worm Meat from them. Once you have enough, you will bring the meat back to him.",
+ "sections": [
+  {
+   "title": "Hunting the Worms",
+   "body": "The Carrion Grubs and Devourers roam the surrounding land, and Tirion Fordring needs their meat. He sends you out to track down the worms, slay them, and cut away fifteen slabs of Carrion Worm Meat. When your pack holds the full count, you return to Tirion Fordring with the harvest.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the worm meat?",
+   "aliases": [
+    "who gives carrion grubbage",
+    "who wants worm meat",
+    "tirion fordring quest"
+   ],
+   "answer": "Tirion Fordring is the one asking you to gather the meat."
+  },
+  {
+   "q": "What creatures do I need to hunt?",
+   "aliases": [
+    "what to kill",
+    "where to get carrion worm meat",
+    "which worms"
+   ],
+   "answer": "You are looking for Carrion Grubs and Devourers in the region. Slaying them lets you harvest Slabs of Carrion Worm Meat."
+  },
+  {
+   "q": "How much meat does Tirion Fordring want?",
+   "aliases": [
+    "how many slabs",
+    "how much carrion worm meat",
+    "meat count"
+   ],
+   "answer": "Tirion Fordring asks you to bring back fifteen slabs of Carrion Worm Meat."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "carrion grub",
+  "carrion grubbage",
+  "carrion worm meat",
+  "devourer",
+  "tirion fordring",
+  "worm meat"
+ ],
+ "related": [
+  "npc:tirion-fordring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Carrion Grubbage"
+ ]
+}

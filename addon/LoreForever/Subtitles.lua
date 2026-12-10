@@ -512,8 +512,8 @@ end
 
 -- What it keeps clear of while open: the quest giver's window, gossip, a book, the floating player and our small boxes
 -- near the top of the screen (Sub.Tick places it again when one opens or closes).
-local AVOID = { "QuestFrame", "GossipFrame", "ItemTextFrame", "LoreForeverMiniPlayer", "LoreForeverKeyPrompt",
-  "LoreForeverLiveAnswers", "LoreForeverGetWillo" }
+local AVOID = { "QuestFrame", "GossipFrame", "ItemTextFrame", "LoreForeverMiniPlayer", "LoreForeverMiniPlaylist",
+  "LoreForeverKeyPrompt", "LoreForeverLiveAnswers", "LoreForeverGetWillo" }
 local function avoiding()
   local out = ""
   for i, name in ipairs(AVOID) do

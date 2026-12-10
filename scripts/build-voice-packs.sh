@@ -216,6 +216,7 @@ DOWNLOADS = {
     "LoreForever_Voice_QuestGivers2": (["LoreForever_Voice_QuestGivers2"], "Quest givers' voices, levels 21-40 {v}"),
     "LoreForever_Voice_QuestGivers3": (["LoreForever_Voice_QuestGivers3"], "Quest givers' voices, levels 41-55 {v}"),
     "LoreForever_Voice_QuestGivers4": (["LoreForever_Voice_QuestGivers4"], "Quest givers' voices, levels 56+ {v}"),
+    "LoreForever_Voice_NpcGreetings": (["LoreForever_Voice_NpcGreetings"], "NPC greetings and farewells {v}"),
     # More places and people (complete stories only, voicepack.MORE_PACKS): one zip each, never in the main zip. Skipped
     # until register_full_stories.py makes the folder.
     "LoreForever_Voice_Default_MorePlaces": (["LoreForever_Voice_Default_MorePlaces"], "Male narrator: more places {v}"),

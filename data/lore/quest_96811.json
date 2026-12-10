@@ -1,0 +1,65 @@
+{
+ "key": "quest:96811",
+ "type": "quest",
+ "name": "Escaping the Shadows",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96811
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sergeant Danneth is ready to leave the caves of Serpent's Coil. He needs you to guide him safely out of the caverns and back to Nethergarde Keep.",
+ "sections": [
+  {
+   "title": "Out of the Caves",
+   "body": "Inside Serpent's Coil, Sergeant Danneth waits for a guide to lead him home. He is ready to move, and the way back leads to Nethergarde Keep. You are needed to see him through the caverns and bring him back alive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Sergeant Danneth?",
+   "aliases": [
+    "who is danneth",
+    "sergeant danneth"
+   ],
+   "answer": "Sergeant Danneth is a soldier in the caves of Serpent's Coil who needs your help to get back to Nethergarde Keep."
+  },
+  {
+   "q": "Where does Sergeant Danneth need to go?",
+   "aliases": [
+    "where to take danneth",
+    "danneth destination"
+   ],
+   "answer": "He needs to be guided out of the Serpent's Coil caves and returned to Nethergarde Keep."
+  },
+  {
+   "q": "Is Sergeant Danneth ready to leave?",
+   "aliases": [
+    "when does danneth move",
+    "danneth ready"
+   ],
+   "answer": "Yes, Sergeant Danneth is ready to set out as soon as you are."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "danneth",
+  "escaping the shadows",
+  "escort",
+  "nethergarde keep",
+  "sergeant danneth",
+  "serpent's coil"
+ ],
+ "related": [
+  "subzone:serpent-s-coil",
+  "subzone:nethergarde-keep"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Escaping the Shadows"
+ ]
+}

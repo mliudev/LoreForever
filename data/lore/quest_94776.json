@@ -1,0 +1,66 @@
+{
+ "key": "quest:94776",
+ "type": "quest",
+ "name": "Divine Grace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94776
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "High Priestess Laurena has called for you in Stormwind. Word has reached you that she waits inside the Cathedral of Light. A summons from the High Priestess herself is rare, and you are urged to go without delay.",
+ "sections": [
+  {
+   "title": "A Summons to Stormwind",
+   "body": "You are needed in the capital without delay. An urgent message sends you to the Cathedral of Light, where High Priestess Laurena wishes to speak with you in person. Such a personal call means either great fortune or grave trouble, though your deeds so far point to good news. Whatever awaits, the road to Stormwind is yours to walk now.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking to see me?",
+   "aliases": [
+    "who wants to see me",
+    "who is high priestess laurena"
+   ],
+   "answer": "High Priestess Laurena wants to speak with you in person. She is waiting for you inside the Cathedral of Light in Stormwind."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is laurena",
+    "where is cathedral of light"
+   ],
+   "answer": "You need to travel to Stormwind and enter the Cathedral of Light. High Priestess Laurena is there waiting to meet you."
+  },
+  {
+   "q": "Why does High Priestess Laurena want to speak with me?",
+   "aliases": [
+    "why does she want me",
+    "is this good or bad"
+   ],
+   "answer": "A personal call from High Priestess Laurena means something important, whether good or bad. Given your past deeds, it is likely good news."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cathedral of light",
+  "divine grace",
+  "high priestess laurena",
+  "laurena",
+  "light",
+  "stormwind"
+ ],
+ "related": [
+  "npc:high-priestess-laurena",
+  "subzone:cathedral-of-light",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Divine Grace"
+ ]
+}

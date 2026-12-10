@@ -1,0 +1,70 @@
+{
+ "key": "quest:3781",
+ "type": "quest",
+ "name": "Morrowgrain Research",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3781
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry the Arch Druid's Seed Voucher, bound for Mathrengyl Bearwalker in Darnassus. He waits in the Cenarion Enclave to receive it.",
+ "sections": [
+  {
+   "title": "The Seed Voucher",
+   "body": "The Cenarion Enclave in Darnassus is where Mathrengyl Bearwalker can be found. You have the Arch Druid's Seed Voucher in hand, and it needs to reach him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Arch Druid's Seed Voucher?",
+   "aliases": [
+    "where to go",
+    "seed voucher location",
+    "where is mathrengyl"
+   ],
+   "answer": "You take the Arch Druid's Seed Voucher to Mathrengyl Bearwalker in the Cenarion Enclave of Darnassus."
+  },
+  {
+   "q": "Who is waiting for the voucher?",
+   "aliases": [
+    "who wants the voucher",
+    "who is mathrengyl bearwalker",
+    "who receives it"
+   ],
+   "answer": "Mathrengyl Bearwalker is waiting for the Arch Druid's Seed Voucher in Darnassus."
+  },
+  {
+   "q": "Where is Mathrengyl Bearwalker?",
+   "aliases": [
+    "mathrengyl location",
+    "find mathrengyl",
+    "cenarion enclave"
+   ],
+   "answer": "Mathrengyl Bearwalker is in the Cenarion Enclave, inside Darnassus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arch druid's seed voucher",
+  "cenarion enclave",
+  "darnassus",
+  "mathrengyl bearwalker",
+  "morrowgrain research",
+  "seed voucher"
+ ],
+ "related": [
+  "npc:mathrengyl-bearwalker",
+  "subzone:cenarion-enclave",
+  "zone:darnassus",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Morrowgrain Research"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "key": "quest:5503",
+ "type": "quest",
+ "name": "Argent Dawn Commission",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5503
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Argent Dawn asks those who fight evil to wear its commission. Carrying that mark lets you gather Scourgestones from fallen Scourge and trade sets of them for an Argent Dawn Valor Token.",
+ "sections": [
+  {
+   "title": "Taking Up the Commission",
+   "body": "Anyone who fights alongside the Argent Dawn must wear its commission. Bearing that mark grants you the right to claim what the order's quartermasters offer. While you carry it, slain Scourge sometimes yield Scourgestones, the insignia of their ranks. Bringing sets of those stones back earns you an Argent Dawn Valor Token, a mark of heroism.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do I need to wear the Argent Dawn commission?",
+   "aliases": [
+    "why wear commission",
+    "what does the commission do",
+    "argent dawn commission purpose"
+   ],
+   "answer": "Wearing the commission marks you as someone fighting evil for the Argent Dawn. It lets you collect Scourgestones from fallen Scourge and claim what the order's quartermasters offer."
+  },
+  {
+   "q": "What are Scourgestones?",
+   "aliases": [
+    "scourgestones",
+    "what are scourgestones",
+    "where do scourgestones come from"
+   ],
+   "answer": "Scourgestones are marks of insignia that slain Scourge sometimes carry. You can only gather them while wearing the Argent Dawn commission."
+  },
+  {
+   "q": "What do I get for bringing back Scourgestones?",
+   "aliases": [
+    "scourgestone turn in",
+    "argent dawn valor token",
+    "what are scourgestones for"
+   ],
+   "answer": "Each set of Scourgestones you bring back earns you an Argent Dawn Valor Token. The order treats that token as a marker of heroism."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "argent dawn commission",
+  "argent dawn valor token",
+  "commission",
+  "insignia",
+  "quartermasters",
+  "scourge",
+  "scourgestones",
+  "valor token"
+ ],
+ "related": [
+  "topic:argent-dawn",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Argent Dawn Commission"
+ ]
+}

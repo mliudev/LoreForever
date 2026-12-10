@@ -1,0 +1,64 @@
+{
+ "key": "quest:1124",
+ "type": "quest",
+ "name": "Wasteland",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1124
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A letter from Rabine sends you to Silithus to find Layo Starstrike. He waits near the graveyard at Valor's Rest, and you are to speak with him and show him Rabine's Letter.",
+ "sections": [
+  {
+   "title": "Word for Valor's Rest",
+   "body": "You carry Rabine's Letter into Silithus. Near the graveyard at Valor's Rest, Layo Starstrike awaits word. Speaking with him and presenting the letter brings your journey to his door.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Layo Starstrike?",
+   "aliases": [
+    "layo starstrike",
+    "who is layo"
+   ],
+   "answer": "Layo Starstrike is the person you are sent to meet near the graveyard at Valor's Rest in Silithus. You are to speak with him and show him Rabine's Letter."
+  },
+  {
+   "q": "Where is Valor's Rest?",
+   "aliases": [
+    "valor's rest location",
+    "where to find layo starstrike"
+   ],
+   "answer": "Valor's Rest lies in Silithus. Layo Starstrike can be found near its graveyard."
+  },
+  {
+   "q": "What do I do with Rabine's Letter?",
+   "aliases": [
+    "rabine's letter",
+    "wasteland quest"
+   ],
+   "answer": "You carry Rabine's Letter to Silithus and show it to Layo Starstrike near the graveyard at Valor's Rest."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "layo starstrike",
+  "rabine's letter",
+  "silithus",
+  "valor's rest",
+  "wasteland"
+ ],
+ "related": [
+  "zone:silithus",
+  "subzone:valor-s-rest"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wasteland"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "key": "quest:93226",
+ "type": "quest",
+ "name": "Buying Friendship: Magram",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93226
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Two centaur clans are at war in Desolace, and you are asked to back the stronger side. You carry a Totem Tote to Gorhak, the Magram quartermaster in Magram Village. Siding with the Magram poses the least risk to your cause.",
+ "sections": [
+  {
+   "title": "Choosing the Stronger Clan",
+   "body": "The Magram and Gelkis clans fight a brutal war across Desolace. Though the Gelkis draw sympathy, this is not your war to settle. The Magram hold the upper hand today despite past struggles, so backing them brings the least risk.\n\nYou must carry a Totem Tote southeast to Magram Village. There, the quartermaster Gorhak waits, though he does not trust outsiders easily. Winning his favor opens the way to standing with the Magram clan.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why side with the Magram instead of the Gelkis?",
+   "aliases": [
+    "why magram",
+    "magram or gelkis",
+    "why not gelkis"
+   ],
+   "answer": "The Magram are the dominant clan in Desolace right now, despite their past struggles. Siding with them poses the least risk to your cause, even though the Gelkis draw sympathy."
+  },
+  {
+   "q": "Where is Magram Village?",
+   "aliases": [
+    "magram village location",
+    "where is gorhak",
+    "where to bring totem tote"
+   ],
+   "answer": "Magram Village lies to the southeast in Desolace. You can find the Magram quartermaster, Gorhak, waiting there."
+  },
+  {
+   "q": "Who is Gorhak?",
+   "aliases": [
+    "gorhak",
+    "magram quartermaster",
+    "who is the quartermaster"
+   ],
+   "answer": "Gorhak is the Magram clan's quartermaster in Magram Village. He is wary of outsiders and questions their business with him."
+  },
+  {
+   "q": "What is in the Totem Tote?",
+   "aliases": [
+    "totem tote",
+    "what are the totems",
+    "what am i bringing"
+   ],
+   "answer": "The Totem Tote is a bundle of carved totems meant as a gift for Gorhak to win favor with the Magram clan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "buying friendship",
+  "centaur",
+  "desolace",
+  "gelkis",
+  "gorhak",
+  "magram",
+  "magram village",
+  "totem tote"
+ ],
+ "related": [
+  "subzone:magram-village",
+  "zone:desolace",
+  "topic:centaur"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Buying Friendship: Magram"
+ ]
+}

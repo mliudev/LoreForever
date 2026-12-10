@@ -1,0 +1,74 @@
+{
+ "key": "quest:98891",
+ "type": "quest",
+ "name": "Conflict at Darkspear Islands",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98891
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Theramore Expeditionary Force keeps sending reinforcements to hold the Darkspear Islands. A Horde Warbringer wants you to break their grip on the battleground. You are asked to bring back three Darkspear Islands Marks of Honor as proof of victory.",
+ "sections": [
+  {
+   "title": "Marks on the Islands",
+   "body": "A Horde Warbringer outside the battlegrounds is calling on fighters to push back the Theramore Expeditionary Force. Those troops refuse to yield their foothold on the Darkspear Islands, and fresh soldiers keep arriving to shore up their lines. Your part is to enter the fighting, prove the Horde's strength, and return to the Warbringer with three Darkspear Islands Marks of Honor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking for marks of honor?",
+   "aliases": [
+    "who gives this quest",
+    "where do i turn in marks",
+    "horde warbringer"
+   ],
+   "answer": "A Horde Warbringer stationed outside the battlegrounds is asking for them. You bring the three Darkspear Islands Marks of Honor directly to that Warbringer."
+  },
+  {
+   "q": "who are we fighting on the darkspear islands?",
+   "aliases": [
+    "who is the enemy",
+    "theramore force",
+    "darkspear islands battle"
+   ],
+   "answer": "You are fighting the Theramore Expeditionary Force. They have established a position on the Darkspear Islands and continue to send reinforcements to hold it."
+  },
+  {
+   "q": "what do i need to bring back?",
+   "aliases": [
+    "what are the objectives",
+    "how many marks of honor",
+    "marks of honor"
+   ],
+   "answer": "You need to bring three Darkspear Islands Marks of Honor to a Horde Warbringer outside the battlegrounds as proof of your victory."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a champion of the Horde, you are called upon to show your faction's might and drive the Theramore Expeditionary Force off the Darkspear Islands."
+  }
+ ],
+ "keywords": [
+  "battleground",
+  "conflict at darkspear islands",
+  "darkspear islands",
+  "horde",
+  "horde warbringer",
+  "marks of honor",
+  "theramore expeditionary force"
+ ],
+ "related": [
+  "zone:darkspearislands",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conflict at Darkspear Islands"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:2585",
+ "type": "quest",
+ "name": "The Decisive Striker",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2585
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Drazial is asking you to gather parts from beasts of the wild. He wants three Scorpok Pincers, two Vulture Gizzards, and one Blasted Boar Lung brought to him.",
+ "sections": [
+  {
+   "title": "The Mage's Request",
+   "body": "You are to hunt down Scorpok Pincers, Vulture Gizzards, and a Blasted Boar Lung for Bloodmage Drazial. He needs three of the pincers, two of the gizzards, and a single lung. Bring all of them back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these beast parts?",
+   "aliases": [
+    "who gives this quest",
+    "who wants scorpok pincers",
+    "who is asking"
+   ],
+   "answer": "Bloodmage Drazial is the one asking you to bring him the beast parts."
+  },
+  {
+   "q": "What does Bloodmage Drazial want?",
+   "aliases": [
+    "what do i need to bring",
+    "what items for drazial",
+    "decisive striker items"
+   ],
+   "answer": "He wants three Scorpok Pincers, two Vulture Gizzards, and one Blasted Boar Lung."
+  },
+  {
+   "q": "Where do these parts go?",
+   "aliases": [
+    "who do i bring them to",
+    "where to turn in",
+    "who takes the parts"
+   ],
+   "answer": "You bring the pincers, gizzards, and lung directly to Bloodmage Drazial."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted boar lung",
+  "bloodmage drazial",
+  "scorpok pincers",
+  "the decisive striker",
+  "vulture gizzards"
+ ],
+ "related": [
+  "npc:bloodmage-drazial"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Decisive Striker"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "key": "quest:8425",
+ "type": "quest",
+ "name": "Voodoo Feathers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8425
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Fallen Hero of the Horde wishes to repay you for bringing him peace. He offers you the splendid weapons and armor he carried in life. To claim them, you are asked to travel to the Sunken Temple and slay its troll guardians for their magic feathers. Those Voodoo Feathers can restore his physical form long enough to hand over his gear.",
+ "sections": [
+  {
+   "title": "Feathers for a Fallen Hero",
+   "body": "In the Sunken Temple, six troll guardians carry magic feathers of great power. You have already earned the gratitude of the Fallen Hero of the Horde, and now he seeks to pass his old weapons and armor into your hands. Because he no longer has a body of his own, he needs those Voodoo Feathers to take physical shape once more. Bring them back to him, and he can finally grant you his gear.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the Fallen Hero want Voodoo Feathers?",
+   "aliases": [
+    "why voodoo feathers",
+    "fallen hero feathers",
+    "what do feathers do"
+   ],
+   "answer": "The Fallen Hero of the Horde no longer has a physical body. The magic feathers carried by the troll guardians can reform his body long enough for him to give you his weapons and armor."
+  },
+  {
+   "q": "Where do I find the Voodoo Feathers?",
+   "aliases": [
+    "where are voodoo feathers",
+    "sunken temple feathers",
+    "which trolls have feathers"
+   ],
+   "answer": "You can take them from the six troll guardians inside the Sunken Temple."
+  },
+  {
+   "q": "What is the Fallen Hero offering?",
+   "aliases": [
+    "fallen hero gear",
+    "voodoo feathers prize",
+    "what does he give"
+   ],
+   "answer": "He offers the weapons and armor he wore in life. Since he is a spirit now, he has no use for them and wants them in your possession."
+  },
+  {
+   "q": "Who is the Fallen Hero of the Horde?",
+   "aliases": [
+    "who is fallen hero",
+    "fallen hero lore"
+   ],
+   "answer": "He is a spirit who fought for the Horde in life and now rests in peace thanks to your honor. His old weapons and armor still await a worthy bearer."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fallen hero of the horde",
+  "gasher",
+  "hukku",
+  "loro",
+  "mijan",
+  "sunken temple",
+  "troll",
+  "voodoo feathers",
+  "zolo",
+  "zul'lor"
+ ],
+ "related": [
+  "npc:fallen-hero-of-the-horde",
+  "quest:3445",
+  "topic:troll",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Voodoo Feathers"
+ ]
+}

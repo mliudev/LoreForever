@@ -1,0 +1,70 @@
+{
+ "key": "quest:3638",
+ "type": "quest",
+ "name": "The Pledge of Secrecy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3638
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nixx Sprocketspring in Gadgetzan is offering to take you on as a Goblin Engineer. Before he will teach you the trade, he wants you to agree to the Pledge of Secrecy.",
+ "sections": [
+  {
+   "title": "Taking the Goblin Oath",
+   "body": "Once you seal the Pledge of Secrecy, you only need to speak with Nixx Sprocketspring again in Gadgetzan. That final word with him marks your commitment to Goblin Engineering.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nixx Sprocketspring?",
+   "aliases": [
+    "nixx sprocketspring",
+    "who is nixx"
+   ],
+   "answer": "Nixx Sprocketspring is the engineer in Gadgetzan who takes on new Goblin Engineers. You must speak with him once you have agreed to the Pledge of Secrecy."
+  },
+  {
+   "q": "Where do I go for this quest?",
+   "aliases": [
+    "where is nixx",
+    "gadgetzan goblin engineer"
+   ],
+   "answer": "You need to be in Gadgetzan to speak with Nixx Sprocketspring. He waits there to hear your answer after you agree to the Pledge of Secrecy."
+  },
+  {
+   "q": "What is the Pledge of Secrecy for?",
+   "aliases": [
+    "pledge of secrecy",
+    "why pledge of secrecy"
+   ],
+   "answer": "The Pledge of Secrecy is the oath you must agree to before becoming a Goblin Engineer. Sealing it shows Nixx Sprocketspring that you accept the terms."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, agreeing to the Pledge of Secrecy with Nixx Sprocketspring in Gadgetzan is how you commit to the Goblin path of your craft."
+  }
+ ],
+ "keywords": [
+  "gadgetzan",
+  "goblin",
+  "goblin engineer",
+  "goblin engineering",
+  "nixx sprocketspring",
+  "pledge of secrecy"
+ ],
+ "related": [
+  "subzone:gadgetzan",
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Pledge of Secrecy"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "key": "quest:9052",
+ "type": "quest",
+ "name": "Bloodpetal Poison",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   9052
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Torwa Pathfinder needs your help in Un'Goro Crater to brew a non-lethal toxin. He wants to pacify a great creature that lives in the crater. You must gather eight bloodcap mushrooms and eight Gorishi stings so he can make it.",
+ "sections": [
+  {
+   "title": "Ingredients in the Crater",
+   "body": "Deep in Un'Goro Crater, Torwa Pathfinder is preparing a toxin that will calm a great beast without killing it. He believes only an adventurer with keen eyes can gather what he needs. Bloodcap mushrooms grow within the bloodpetal sprouts scattered across the crater. The Gorishi stings come from giant flying wasps found inside and around the Slithering Scar to the south.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Torwa Pathfinder want this toxin?",
+   "aliases": [
+    "why make toxin",
+    "what is the toxin for",
+    "bloodpetal poison purpose"
+   ],
+   "answer": "Torwa Pathfinder wants to brew a non-lethal toxin to pacify a great creature living in Un'Goro Crater."
+  },
+  {
+   "q": "Where do bloodcap mushrooms grow?",
+   "aliases": [
+    "bloodcap location",
+    "where to find bloodcap",
+    "bloodpetal sprouts"
+   ],
+   "answer": "Bloodcap mushrooms grow within the bloodpetal sprouts found all across Un'Goro Crater."
+  },
+  {
+   "q": "Where can I find Gorishi stings?",
+   "aliases": [
+    "gorishi stings location",
+    "where are gorishi wasps",
+    "slithering scar wasps"
+   ],
+   "answer": "Gorishi stings come from the giant flying wasps inside and around the Slithering Scar in southern Un'Goro Crater."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bloodcap",
+  "bloodpetal poison",
+  "bloodpetal sprouts",
+  "gorishi stings",
+  "gorishi wasps",
+  "slithering scar",
+  "torwa pathfinder",
+  "toxin",
+  "ungoro crater"
+ ],
+ "related": [
+  "npc:torwa-pathfinder",
+  "zone:ungoro",
+  "subzone:slithering-scar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bloodpetal Poison"
+ ]
+}

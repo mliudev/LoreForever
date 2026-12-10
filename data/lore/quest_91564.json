@@ -1,0 +1,66 @@
+{
+ "key": "quest:91564",
+ "type": "quest",
+ "name": "Itching for a Fixing",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91564
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Hnaz Blunderflame has been stuck for five years, improvising everything from scratch. He needs two Mithril Casings and one Mechanical Repair Kit to fix up his gear. In return, he promises to share some unusual engineering ideas he has worked out.",
+ "sections": [
+  {
+   "title": "Improvised Engineering",
+   "body": "For five years, Hnaz Blunderflame and his companions have had to build everything from nothing. Doing any real engineering has meant constant improvisation. Now he is asking you to craft two Mithril Casings and a Mechanical Repair Kit so he can repair what they have. If you bring him the parts, he will teach you a few of the ideas he has come up with.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Hnaz Blunderflame?",
+   "aliases": [
+    "who is hnaz",
+    "hnaz blunderflame"
+   ],
+   "answer": "Hnaz Blunderflame is an engineer who has been stuck in the same place for five years, building everything from scratch."
+  },
+  {
+   "q": "What does Hnaz Blunderflame want?",
+   "aliases": [
+    "what does he need",
+    "itching for a fixing items"
+   ],
+   "answer": "He wants you to build and bring him two Mithril Casings and one Mechanical Repair Kit."
+  },
+  {
+   "q": "Why does Hnaz need those parts?",
+   "aliases": [
+    "why mithril casings",
+    "why repair kit"
+   ],
+   "answer": "He needs the parts to fix things up after five years of improvising, and he offers to share his engineering ideas in return."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, you can craft the Mithril Casings and Mechanical Repair Kit Hnaz needs, and he promises to share some unusual engineering ideas in return."
+  }
+ ],
+ "keywords": [
+  "engineering",
+  "hnaz blunderflame",
+  "improvised",
+  "mechanical repair kit",
+  "mithril casings"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Itching for a Fixing"
+ ]
+}

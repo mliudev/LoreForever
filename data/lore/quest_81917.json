@@ -1,0 +1,86 @@
+{
+ "key": "quest:81917",
+ "type": "quest",
+ "name": "Chains That Bind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81917
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Lynnore needs a way to weaken Calefactus in the Blasted Lands. The core hound is made of Fel energies and seems almost impossible to harm. If the Twilight's Hammer meant to enslave it, the Shadowsworn to the south-east may hold the answer.",
+ "sections": [
+  {
+   "title": "A Beast of Fel",
+   "body": "In the Blasted Lands, Bloodmage Lynnore has watched Calefactus during her field studies. She knows the core hound is formed from Fel energies and resists nearly every blow. Yet you have brought word that the Twilight's Hammer planned to bind the beast. That means a way to subdue it must exist.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Shadowsworn Clue",
+   "body": "To the south-east, the Shadowsworn practice dark rituals to enslave Fel creatures. Lynnore believes their members may carry something that can weaken Calefactus. She asks you to bring her five infernal chain links from the region. With those links in hand, she can begin her work.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Bloodmage Lynnore?",
+   "aliases": [
+    "who is lynnore",
+    "bloodmage lynnore",
+    "who gives chains that bind"
+   ],
+   "answer": "Bloodmage Lynnore is a researcher in the Blasted Lands who has observed Calefactus in her field studies. She is looking for a way to weaken the Fel beast."
+  },
+  {
+   "q": "What is Calefactus?",
+   "aliases": [
+    "who is calefactus",
+    "calefactus core hound",
+    "what kind of beast is calefactus"
+   ],
+   "answer": "Calefactus is a core hound made of Fel energies that roams the Blasted Lands. By all accounts, it is nearly invulnerable."
+  },
+  {
+   "q": "Why does Bloodmage Lynnore want infernal chain links?",
+   "aliases": [
+    "why infernal chain links",
+    "what are the chain links for",
+    "chains that bind quest"
+   ],
+   "answer": "She hopes the Shadowsworn carry a tool that can weaken Calefactus. Five infernal chain links give her something she can work with to subdue the beast."
+  },
+  {
+   "q": "Where are the Shadowsworn?",
+   "aliases": [
+    "where to find shadowsworn",
+    "shadowsworn location",
+    "who are the shadowsworn"
+   ],
+   "answer": "The Shadowsworn are to the south-east of Bloodmage Lynnore in the Blasted Lands. They are known for dark rituals, including the enslavement of Fel creatures."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted lands",
+  "bloodmage lynnore",
+  "calefactus",
+  "chains that bind",
+  "core hound",
+  "fel",
+  "infernal chain links",
+  "shadowsworn",
+  "twilight's hammer"
+ ],
+ "related": [
+  "npc:bloodmage-lynnore",
+  "zone:blastedlands",
+  "topic:twilight-s-hammer"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Chains That Bind"
+ ]
+}

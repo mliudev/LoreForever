@@ -1,0 +1,67 @@
+{
+ "key": "quest:98462",
+ "type": "quest",
+ "name": "Shroud of the Winter Wilds",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98462
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Evie Whirlbrew can brew a shrouding potion for you in Winterspring. She needs Chillwind Chimaera Fur and Winterspring Owl Feathers to mix it. With that potion, you can slip past the eyes of the local creatures.",
+ "sections": [
+  {
+   "title": "Brewing a Shroud",
+   "body": "Evie Whirlbrew greets you as someone who has come to her before. She asks you to gather five pieces of Chillwind Chimaera Fur and five Winterspring Owl Feathers. Once you bring those ingredients to Evie, she will mix a shrouding potion that helps hide you from the creatures of Winterspring.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Evie Whirlbrew?",
+   "aliases": [
+    "evie whirlbrew",
+    "who wants the fur",
+    "who brews the potion"
+   ],
+   "answer": "Evie Whirlbrew is the brewer in Winterspring who mixes shrouding potions. She asks you to bring her fur and feathers so she can make one for you."
+  },
+  {
+   "q": "What does the shrouding potion do?",
+   "aliases": [
+    "what is the potion for",
+    "shrouding potion effect",
+    "why need shroud"
+   ],
+   "answer": "The shrouding potion helps conceal you from the eyes of the creatures living in Winterspring."
+  },
+  {
+   "q": "What ingredients does Evie Whirlbrew need?",
+   "aliases": [
+    "what to bring evie",
+    "shroud ingredients",
+    "chimaera fur and owl feathers"
+   ],
+   "answer": "Evie Whirlbrew needs five Chillwind Chimaera Fur and five Winterspring Owl Feathers to mix the potion."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind chimaera fur",
+  "evie whirlbrew",
+  "shroud of the winter wilds",
+  "shrouding potion",
+  "winterspring",
+  "winterspring owl feathers"
+ ],
+ "related": [
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Shroud of the Winter Wilds"
+ ]
+}

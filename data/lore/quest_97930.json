@@ -1,0 +1,88 @@
+{
+ "key": "quest:97930",
+ "type": "quest",
+ "name": "Camping 101: Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97930
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Reagent Bot keeps your camp supplied with spell materials. Word of a tinkerer in Mulgore sends you to seek out Twizwick Sprocketgrind. Once your craft is proven, he can teach you to build this helpful automaton.",
+ "sections": [
+  {
+   "title": "A Tinkerer in Mulgore",
+   "body": "Skilled engineers already know how to turn out bits, bots, and bombs. Now a new piece of camp gear awaits in the Venture Co. Mine in Mulgore. You are sent to find Twizwick Sprocketgrind there, once your proficiency in the craft is clear. He can show you how to build a Reagent Bot, an automaton that keeps you and your allies supplied with materials for spells.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches the Reagent Bot?",
+   "aliases": [
+    "who teaches reagent bot",
+    "where is twizwick sprocketgrind",
+    "reagent bot trainer"
+   ],
+   "answer": "Twizwick Sprocketgrind, in the Venture Co. Mine in Mulgore, teaches engineers how to craft the Reagent Bot."
+  },
+  {
+   "q": "What does a Reagent Bot do?",
+   "aliases": [
+    "reagent bot use",
+    "what is reagent bot for",
+    "why build reagent bot"
+   ],
+   "answer": "It is an automaton for your camp that keeps you and your allies supplied with the materials needed to fuel your spells."
+  },
+  {
+   "q": "Where can you set up a camp?",
+   "aliases": [
+    "where to camp",
+    "can i camp in town",
+    "test reagent bot"
+   ],
+   "answer": "You need to head into the wilderness, since most folk do not care for camps set up in the center of town."
+  },
+  {
+   "q": "What else do you need for a camp?",
+   "aliases": [
+    "camp requirements",
+    "how to make campfire",
+    "do i need a campfire"
+   ],
+   "answer": "No camp is complete without a campfire, which most cooks can teach you to make."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, you can learn from Twizwick Sprocketgrind to craft a Reagent Bot for your camp once you have shown proficiency in your skill."
+  },
+  {
+   "target": "profession:Cooking",
+   "text": "You will need a campfire before starting up your camp, and most cooks can teach you how to make one."
+  }
+ ],
+ "keywords": [
+  "campfire",
+  "camping",
+  "engineering",
+  "mulgore",
+  "reagent bot",
+  "twizwick sprocketgrind",
+  "venture co. mine"
+ ],
+ "related": [
+  "subzone:venture-co-mine",
+  "zone:mulgore",
+  "quest:764"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Camping 101: Engineering"
+ ]
+}

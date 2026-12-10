@@ -1,0 +1,68 @@
+{
+ "key": "quest:5510",
+ "type": "quest",
+ "name": "Minion's Scourgestones",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5510
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Duke Nicholas Zverenhoff of the Argent Dawn accepts twenty Minion's Scourgestones in exchange for a valor token. These insignia are taken from lesser Scourge troops across the Plaguelands.",
+ "sections": [
+  {
+   "title": "Collecting the Insignia",
+   "body": "Lesser Scourge troops across the Plaguelands carry insignia known as Minion's Scourgestones. Even the weaker undead ranks remain dangerous, and the Argent Dawn tracks every fallen foe. Bring twenty of these scourgestones to Duke Nicholas Zverenhoff to receive an Argent Dawn valor token.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are Argent Dawn valor tokens used for?",
+   "aliases": [
+    "valor token use",
+    "what do tokens do",
+    "argent dawn tokens"
+   ],
+   "answer": "You can use them to raise your standing with the Argent Dawn, or spend them with coin at the order's quartermasters for prized items."
+  },
+  {
+   "q": "Why does standing with the Argent Dawn matter?",
+   "aliases": [
+    "argent dawn reputation",
+    "honored revered",
+    "why raise standing"
+   ],
+   "answer": "Higher standing opens up options and wares reserved for the order's honored and revered allies."
+  },
+  {
+   "q": "Where can I spend a valor token?",
+   "aliases": [
+    "where spend token",
+    "argent dawn quartermaster",
+    "buy with token"
+   ],
+   "answer": "You can bring your tokens and coin to the Argent Dawn's quartermasters to pay for their prized items."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "commission",
+  "minions scourgestones",
+  "quartermaster",
+  "scourgestones",
+  "standing",
+  "valor token"
+ ],
+ "related": [
+  "topic:argent-dawn"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Minion's Scourgestones"
+ ]
+}

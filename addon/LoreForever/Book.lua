@@ -24,29 +24,46 @@ Book.NONE = "*none"
 local KIND = { zone = "places", city = "places", dungeon = "places", subzone = "places", npc = "people",
   item = "items", quest = "quests", topic = "topics" }
 local KIND_ORDER = { places = 1, people = 2, items = 3, quests = 4, topics = 5 }
--- The filter rows, each a group of chips with one picked: { group, { values } }. Kind's "all" is every kind
--- (Book.kind nil); Lore is Of Azeroth's own pages. Rarity shows while Items is picked.
-local FILTERS = {
-  { "kind", { "all", "places", "people", "quests", "items", "topics" } },
-  { "pages", { "all", "found", "blank", "new" } },
-  { "story", { "any", "rec", "heard", "unheard" } },
-  { "rarity", { "any", "2", "3", "4" } },
-}
-local SORTS = { "found", "name", "rarity" }   -- (Rarity for items only, last)
--- What a filter row and its chips say (read through L when shown: the language pack loads after this file).
-local function rowLabel(group)
-  return ({ kind = L["Kind"], pages = L["Pages"], story = L["Story"], rarity = L["Rarity"], sort = L["Sort"] })[group]
+local function isPlainList(ck)
+  return ck == NEW or ck == SEARCH or ck == ALL or Book.extra[ck] or ck == Book.NONE
 end
+
+local function effectivePages(ck)
+  local p = Book.pages or "all"
+  if isPlainList(ck) and (p == "found" or p == "blank") then return "all" end
+  return p
+end
+Book.EffectivePages = effectivePages
+
+function Book.View()
+  local s = LoreForeverDB and LoreForeverDB.settings
+  return (s and s.foundView == "grid") and "grid" or "cards"
+end
+
+function Book.SetView(view)
+  local v = view == "grid" and "grid" or "cards"
+  local was = Book.View()
+  if type(LoreForeverDB) ~= "table" then LoreForeverDB = {} end
+  if type(LoreForeverDB.settings) ~= "table" then LoreForeverDB.settings = {} end
+  LoreForeverDB.settings.foundView = v
+  if was == v then return end
+  if Book.ResetScroll then Book.ResetScroll() end
+  Book.RefreshPage()
+end
+
+local KIND_VALUES = { "all", "places", "people", "quests", "items", "topics" }
+local RARITY_CYCLE = { "any", "2", "3", "4" }
+local SORTS = { "found", "name", "rarity" }   -- (Rarity for items only, last)
 local function chipLabel(group, v)
   if group == "kind" then
-    return ({ all = L["Everything"], places = L["Places"], people = L["People"], quests = L["Quests"], items = L["Items"],
+    return ({ all = L["All"], places = L["Places"], people = L["People"], quests = L["Quests"], items = L["Items"],
       topics = L["Lore"] })[v]
   elseif group == "pages" then
     return ({ all = L["All"], found = L["Found"], blank = L["Not yet"], new = L["New"] })[v]
   elseif group == "story" then
     return ({ any = L["Any"], rec = L["Can listen"], heard = L["Heard"], unheard = L["Not heard"] })[v]
   elseif group == "rarity" then
-    return ({ any = L["Any"], ["2"] = L["Uncommon+"], ["3"] = L["Rare+"], ["4"] = L["Epic"] })[v]
+    return ({ any = L["Rarity"], ["2"] = L["Uncommon+"], ["3"] = L["Rare+"], ["4"] = L["Epic"] })[v]
   end
   return ({ rarity = L["Rarity"], name = L["Name"], found = L["Order found"] })[v]
 end
@@ -116,6 +133,7 @@ local function blankHint(kind)
     items = L["Loot it, or hover it anywhere, to find this page."], quests = L["Take the quest to find this page."],
     topics = L["It turns up as you play."] })[kind] or ""
 end
+Book.BlankHint = blankHint
 
 -- Chapters ------------------------------------------------------------------------------------------------------
 
@@ -139,6 +157,7 @@ end
 
 local index   -- { db, chapters = { [chapter] = { keys } } }, built the first time Found opens
 local bookRev = 0
+local itemIdsByKey, itemIdsSource
 local countCache, countIdx, countStore, countStamp = {}, nil, nil, nil
 local chaptersCache, chaptersIdx, chaptersStore, chaptersStamp, chaptersHere, chaptersNew = nil, nil, nil, nil, nil, nil
 local tilesCache, tilesIdx, tilesStore, tilesStamp = {}, nil, nil, nil
@@ -177,9 +196,26 @@ function Book.Index()
   index = { db = db, who = who, mine = mine, class = class, race = race, chapters = chapters }
   return index
 end
+-- Whether an entry is reachable for the current character (faction/class/race) or already found by them.
+function Book.IsReachable(key, e)
+  e = e or (key and entries()[key])
+  if not (e and not e.hide) then return false end
+  if e.t ~= "quest" then return true end
+  local have = (ns.Collection and ns.Collection.Store and (ns.Collection.Store() or {}).found) or {}
+  if key and have[key] then return true end
+  local mine = try(UnitFactionGroup, "player")
+  mine = type(mine) == "string" and mine:lower() or nil
+  local _, class = try(UnitClass, "player")
+  local _, race = try(UnitRace, "player")
+  class, race = type(class) == "string" and class or nil, type(race) == "string" and race or nil
+  return reachable(e, mine) and forMe(e, class, race)
+end
+
 -- Build the index again on next use (Collection.Find, when a page the counts left out is found).
 function Book.Forget()
   index = nil
+  itemIdsByKey, itemIdsSource = nil, nil
+  if ns.BookLinks and ns.BookLinks.Forget then ns.BookLinks.Forget() end
   bookRev = bookRev + 1
 end
 
@@ -233,6 +269,7 @@ local function chapterKeys(ck)
 end
 
 function Book.Count(ck, stampIdx, stampStore, stampStr)
+  if ck == nil then return { found = 0, total = 0, heard = 0, kinds = {} } end
   local idx, store, stamp = stampIdx, stampStore, stampStr
   if not idx then idx, store, stamp = Book.DataStamp() end
   if countIdx ~= idx or countStore ~= store or countStamp ~= stamp then
@@ -466,6 +503,7 @@ local function scrollToTop()
   local sf = Book.scroll
   if sf and sf.SetVerticalScroll then sf:SetVerticalScroll(0) end
 end
+Book.ResetScroll = scrollToTop
 
 local function clampScroll()
   local sf = Book.scroll
@@ -481,26 +519,13 @@ function Book.CreateSide(view)
   local UI = ns.UI
   local SIDE_W = UI.SIDE_W
   local sf = CreateFrame("ScrollFrame", "LoreForeverFoundScroll", view, "UIPanelScrollFrameTemplate")
-  sf:SetPoint("TOPLEFT", 10, -120)
+  sf:SetPoint("TOPLEFT", 10, -92)   -- LOR-1762 2A: Search moved to right pane, giving Chapters full top-to-bottom room
   sf:SetPoint("BOTTOMRIGHT", view, "BOTTOMLEFT", SIDE_W - 26, UI.DOCK_H + 30)
   local content = CreateFrame("Frame", nil, sf)
   content:SetSize(SIDE_W - 40, 100)
   sf:SetScrollChild(content)
   T.PaperScroll(sf)
   Book.sideContent, Book.sideRows = content, {}
-  -- Search reads only the pages you've found: a name typed can never confirm a page you haven't.
-  local search = UI.SearchBox(view, SIDE_W - 22, function(words)
-    if #words > 0 then
-      if Book.chapter ~= SEARCH then Book.beforeSearch = Book.chapter end
-      Book.chapter = SEARCH
-      scrollToTop()
-    elseif Book.chapter == SEARCH then
-      Book.chapter = Book.beforeSearch
-    end
-    Book.Refresh()
-  end, sf, true)
-  search:SetPoint("TOPLEFT", 12, -92)
-  Book.search = search
   local note = T.Ink(view:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
   note:SetPoint("BOTTOMLEFT", 16, UI.DOCK_H + 8)
   note:SetWidth(SIDE_W - 40)
@@ -562,6 +587,7 @@ local function sideRow(i)
   row.newBg:SetPoint("CENTER", count, "CENTER", 0, 0)
   row.newBg:Hide()
   row:SetScript("OnClick", function(self)
+    if UI.ShowQueue then UI.ShowQueue(false, true) end
     if Book.search and Book.search:Active() then Book.search:Clear() end
     Book.chapter = self.ck
     Book.backTo = nil
@@ -730,21 +756,67 @@ function Book.Create(f)
   -- Storylines: "Listen to the story so far" over the list of its quests you've taken (Book.RefreshStoryline).
   Book.storyRows = {}
 
-  -- Sort: small chips at the title's right ("Sort  Name  Order found", Rarity first while Items is picked).
-  Book.sortChips = {}
-  for _, v in ipairs(SORTS) do
-    Book.sortChips[v] = chip(p, function()
-      Book.sort = v
-      scrollToTop()
-      Book.RefreshPage()
+  -- Top-right [Cards | Grid] view toggle (LOR-1762 1A): persisted in LoreForeverDB.settings.foundView.
+  local viewToggle = CreateFrame("Frame", nil, p)
+  viewToggle:SetHeight(20)
+  viewToggle.edge = T.Outline(viewToggle, "inkRim")
+  local function viewSeg(label, val, tip)
+    local b = CreateFrame("Button", nil, viewToggle)
+    b:SetHeight(20)
+    b.bg = b:CreateTexture(nil, "BACKGROUND")
+    b.bg:SetAllPoints()
+    local hl = b:CreateTexture(nil, "HIGHLIGHT")
+    hl:SetAllPoints()
+    hl:SetColorTexture(1, 0.95, 0.78, 0.25)
+    local t = b:CreateFontString(nil, "OVERLAY", T.font.label)
+    t:SetPoint("CENTER")
+    if t.SetWordWrap then t:SetWordWrap(false) end
+    if t.SetShadowColor then t:SetShadowColor(0, 0, 0, 0) end
+    t:SetText(label)
+    b.text = t
+    b:SetWidth(math.max(42, math.ceil((T.TextWidth(t) or 30) + 14)))
+    b:SetScript("OnClick", function() Book.SetView(val) end)
+    b:SetScript("OnEnter", function(self)
+      GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+      GameTooltip:AddLine(tip)
+      GameTooltip:Show()
     end)
+    b:SetScript("OnLeave", function() GameTooltip:Hide() end)
+    return b
   end
-  Book.sortLabel = ink(p:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
-  Book.sortLabel:SetPoint("TOPRIGHT", -8, -14)   -- (the title ends at it: placed before the first layout, and in Storylines)
+  local viewCards = viewSeg(L["Cards"], "cards", L["Illustrated cards view"])
+  local viewGrid = viewSeg(L["Grid"], "grid", L["Compact grid view"])
+  local viewSep = T.Area(viewToggle, "inkRim", "ARTWORK")
+  viewSep:SetSize(1, 20)
+  viewCards:SetPoint("LEFT", viewToggle, "LEFT", 0, 0)
+  viewSep:SetPoint("LEFT", viewCards, "RIGHT", 0, 0)
+  viewGrid:SetPoint("LEFT", viewSep, "RIGHT", 0, 0)
+  viewToggle:SetWidth((viewCards:GetWidth() or 46) + 1 + (viewGrid:GetWidth() or 42))
+  viewToggle:SetPoint("TOPRIGHT", -8, -10)
+  Book.viewToggle, Book.viewCards, Book.viewGrid = viewToggle, viewCards, viewGrid
 
-  -- Play these: the found pages listed (as filtered) join the playlist and it plays from the first of them. Play
-  -- what's new: the same for the chapter's New pages, or every New page on Everywhere (Book.NewHere). Shown when
-  -- there's something to play, after the filters (made with them, below). `tip` is its tooltip, or a function for it.
+  -- Sort: single compact cycle chip left of [Cards | Grid] (and left of Back when jumped from Road/Storyline).
+  local sortButton = chip(p, function()
+    local order = Book.kind == "items" and SORTS or { "found", "name" }
+    local nextSort = order[1]
+    for i, v in ipairs(order) do
+      if v == Book.sort then nextSort = order[(i % #order) + 1]; break end
+    end
+    Book.sort = nextSort
+    scrollToTop()
+    Book.RefreshPage()
+  end)
+  sortButton:SetPoint("TOPRIGHT", viewToggle, "TOPLEFT", -6, 0)
+  sortButton:SetScript("OnEnter", function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+    GameTooltip:AddLine(L["Sort"])
+    T.Tip(L["Click to change sort order"], "tipDim", true)
+    GameTooltip:Show()
+  end)
+  sortButton:SetScript("OnLeave", function() GameTooltip:Hide() end)
+  Book.sortButton = sortButton
+
+  -- Play these / Play what's new: consolidated single play trigger on Row 1 right beside Search (LOR-1762 2A).
   local function playButton(label, tip, keysOf)
     local b = T.Button(Book.chips, label, "paper")
     b:SetHeight(22)
@@ -779,7 +851,7 @@ function Book.Create(f)
 
   local title = ink(p:CreateFontString(nil, "OVERLAY", T.font.place), ACCENT)
   title:SetPoint("TOPLEFT", PAD, -12)
-  title:SetPoint("RIGHT", Book.sortLabel, "LEFT", -8, 0)
+  title:SetPoint("RIGHT", Book.sortButton, "LEFT", -8, 0)
   if title.SetWordWrap then title:SetWordWrap(false) end
   Book.title = title
   local sub = ink(p:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
@@ -787,20 +859,35 @@ function Book.Create(f)
   sub:SetPoint("RIGHT", p, "RIGHT", -PAD, 0)
   Book.sub = sub
 
-  -- Filters: a labelled row for each, one chip picked in each row.
+  -- Unified right-pane header strip (LOR-1762 2A):
+  --   Row 1: Search box on left + single Play trigger on right
+  --   Row 2: Single consolidated chip row (Kind chips + inline Unheard / New / Rarity toggles)
   local chips = CreateFrame("Frame", nil, p)
   chips:SetPoint("TOPLEFT", sub, "BOTTOMLEFT", 0, -8)
   chips:SetPoint("RIGHT", p, "RIGHT", -PAD, 0)
-  chips:SetHeight(20)
-  Book.chips, Book.filterChips, Book.filterLabels = chips, {}, {}
-  for _, row in ipairs(FILTERS) do
-    local group = row[1]
-    Book.filterLabels[group] = ink(chips:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
-    Book.filterChips[group] = {}
-    for _, v in ipairs(row[2]) do
-      Book.filterChips[group][v] = chip(chips, function() Book.SetFilter(group, v) end)
-    end
+  chips:SetHeight(50)
+  Book.chips = chips
+  Book.filterChips = { kind = {} }
+  for _, v in ipairs(KIND_VALUES) do
+    Book.filterChips.kind[v] = chip(chips, function() Book.SetFilter("kind", v) end)
   end
+  local filterSep = T.Area(chips, "inkRule", "ARTWORK")
+  filterSep:SetSize(1, 14)
+  Book.filterSep = filterSep
+  Book.unheardChip = chip(chips, function()
+    Book.SetFilter("story", Book.story == "any" and "unheard" or "any")
+  end)
+  Book.newChip = chip(chips, function()
+    Book.SetFilter("pages", effectivePages(Book.chapter) == "all" and "new" or "all")
+  end)
+  Book.rarityChip = chip(chips, function()
+    local nextVal = RARITY_CYCLE[1]
+    for i, v in ipairs(RARITY_CYCLE) do
+      if v == Book.rarity then nextVal = RARITY_CYCLE[(i % #RARITY_CYCLE) + 1]; break end
+    end
+    Book.SetFilter("rarity", nextVal)
+  end)
+
   Book.playThese = playButton(L["Play these"], L["Adds the found pages listed here to your playlist and plays them."],
     function() return Book.ListedKeys(), Book.ChapterName(Book.chapter) end)
   Book.playNew = playButton(L["Play what's new"], function()
@@ -822,23 +909,47 @@ function Book.Create(f)
   content:SetSize(300, 100)
   sf:SetScrollChild(content)
   T.PaperScroll(sf)
-  -- Bounded pools of reusable tile frames and header FontStrings for the visible viewport + buffer (not 1:1 with Book.listed).
+
+  -- Right-pane Search (LOR-1762 2A): sits directly above the list it filters. Reads only found pages.
+  local search = UI.SearchBox(chips, 210, function(words)
+    if #words > 0 then
+      if UI.ShowQueue then UI.ShowQueue(false, true) end
+      if Book.chapter ~= SEARCH then Book.beforeSearch = Book.chapter end
+      Book.chapter = SEARCH
+      scrollToTop()
+      if Book.frame and not Book.frame:IsShown() then Book.frame:Show() end
+    elseif Book.chapter == SEARCH then
+      Book.chapter = Book.beforeSearch
+    end
+    Book.Refresh()
+  end, sf, true)
+  search:SetPoint("TOPLEFT", chips, "TOPLEFT", 0, 0)
+  Book.search = search
+  -- Bounded pools of reusable tile/card frames and header FontStrings for the visible viewport + buffer (not 1:1 with Book.listed).
   Book.scroll, Book.content, Book.tiles, Book.heads = sf, content, {}, {}
+  Book.cards, Book.blankTiles = {}, {}
   if sf.EnableMouseWheel then sf:EnableMouseWheel(true) end
   sf:SetScript("OnMouseWheel", function(self, delta)
     local cur = tonumber(self:GetVerticalScroll()) or 0
     local max = math.max(0, tonumber(self:GetVerticalScrollRange()) or 0)
-    local step = 2 * (TILE_SIZE + GAP)
+    local step = (Book.layout and Book.layout.mode == "cards" and ns.BookCards)
+      and ns.BookCards.CARD_STEP or (2 * (TILE_SIZE + GAP))
     self:SetVerticalScroll(math.max(0, math.min(max, cur - (tonumber(delta) or 0) * step)))
   end)
-  sf:HookScript("OnVerticalScroll", function() if renderVisible then renderVisible() end end)
+  sf:HookScript("OnVerticalScroll", function()
+    if Book.layout and Book.layout.mode == "cards" and ns.BookCards then ns.BookCards.Render()
+    elseif renderVisible then renderVisible() end
+  end)
   sf:HookScript("OnSizeChanged", function()
-    if Book.frame and Book.frame:IsShown() and Book.layout and renderVisible then renderVisible() end
+    if Book.frame and Book.frame:IsShown() and Book.layout then
+      if Book.layout.mode == "cards" and ns.BookCards then ns.BookCards.Render()
+      elseif renderVisible then renderVisible() end
+    end
   end)
   -- The line at the foot of the page: how to read the cards, and the name of the card under the mouse.
   local foot = ink(p:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   foot:SetPoint("BOTTOMLEFT", PAD, 10)
-  foot:SetPoint("RIGHT", p, "RIGHT", -44, 0)
+  foot:SetPoint("RIGHT", p, "RIGHT", -14, 0)
   if foot.SetWordWrap then foot:SetWordWrap(false) end
   foot:SetText(L["Hover a page for its name. A blank page is still out there."])
   Book.foot = foot
@@ -854,14 +965,16 @@ function Book.Create(f)
     if UI.journeyPage then UI.journeyPage:Hide() end
     if UI.historyFrame then UI.historyFrame:Hide() end
   end)
-  p:HookScript("OnHide", function() if Book.menu then Book.menu:Hide() end end)
+  p:HookScript("OnHide", function()
+    if Book.menu then Book.menu:Hide() end
+    for _, b in ipairs(Book.tiles or {}) do if b.figure then b:SetFigure(nil) end end
+    if ns.BookCards then ns.BookCards.ReleaseFigures() end
+  end)
   -- Journey and History open over it; closing them comes back to it while the Found tab is picked.
   for _, other in ipairs({ UI.journeyPage, UI.historyFrame }) do
     if other then
       other:HookScript("OnShow", function() p:Hide() end)
-      other:HookScript("OnHide", function()
-        if Book.OnTab() and not p:IsShown() then p:Show(); Book.RefreshPage() end
-      end)
+      other:HookScript("OnHide", function() Book.RestorePage() end)
     end
   end
   ns.Collection.OnFound(function() Book.Changed() end)
@@ -926,9 +1039,72 @@ local function footHint(key)
   else
     -- (a storyline's list has no blank pages)
     local storyline = Book.extra[Book.chapter] or Book.chapter == Book.NONE
-    foot:SetText(storyline and "" or L["Hover a page for its name. A blank page is still out there."])
+    local idle = Book.View() == "cards"
+      and L["Click a card to open its page. Right-click for options."]
+      or L["Hover a page for its name. A blank page is still out there."]
+    foot:SetText(storyline and "" or idle)
     Book.NameInk(foot, nil, NOTE)
   end
+end
+Book.FootHint = footHint
+
+-- Shared hover tooltip for Grid tiles, Illustrated Codex Cards, and Storyline rows (LOR-1762 5A).
+function Book.ShowEntryTooltip(owner, key, kind, isFound, isSealed)
+  if ns.BookLinks and ns.BookLinks.ShowTooltip then
+    return ns.BookLinks.ShowTooltip(owner, key, kind, isFound, isSealed)
+  end
+  GameTooltip:SetOwner(owner, "ANCHOR_RIGHT")
+  if not isFound then
+    GameTooltip:AddLine(L["Not found yet"])
+    T.Tip(blankHint(kind), "tipDim", true)
+  else
+    local e = key and entries()[key]
+    if not e then return end
+    GameTooltip:AddLine(esc(e.n))
+    T.Tip(ns.Page.KindLabel(e.t), "tipText")
+    T.Tip(L["Click: open its page. Shift-click: add to your playlist. Right-click: options."], "tipDim", true)
+  end
+  GameTooltip:Show()
+end
+
+-- Real Blizzard icon for a discovered item entry, or nil (caller falls back to TILE_KIND.items).
+local UNKNOWN_ITEM_ICON_ID = 134400   -- Interface\Icons\INV_Misc_QuestionMark
+local function itemIdForKey(key)
+  local idx = ns.DB and ns.DB.index and ns.DB.index.itemId
+  if not idx then return nil end
+  if itemIdsSource ~= idx then
+    itemIdsSource = idx
+    itemIdsByKey = {}
+    for id, k in pairs(idx) do
+      local nid = tonumber(id)
+      if nid and nid > 0 and type(k) == "string" then
+        local prev = itemIdsByKey[k]
+        if not prev or nid < prev then itemIdsByKey[k] = nid end
+      end
+    end
+  end
+  return itemIdsByKey[key]
+end
+
+function Book.ItemIcon(key)
+  local e = key and entries()[key]
+  if not (e and e.t == "item") then return nil end
+  local id = (e.m and tonumber(e.m.id)) or itemIdForKey(key)
+  if not id or id <= 0 then return nil end
+  local icon
+  local I = _G.C_Item
+  if I and type(I.GetItemIconByID) == "function" then icon = try(I.GetItemIconByID, id) end
+  if not icon and type(_G.GetItemIcon) == "function" then icon = try(_G.GetItemIcon, id) end
+  if not icon then
+    local fn = (I and I.GetItemInfoInstant) or _G.GetItemInfoInstant
+    if type(fn) == "function" then
+      local ok, _, _, _, _, tex = pcall(fn, id)
+      if ok then icon = tex end
+    end
+  end
+  if type(icon) == "number" and icon > 0 and icon ~= UNKNOWN_ITEM_ICON_ID then return icon end
+  if type(icon) == "string" and icon ~= "" then return icon end
+  return nil
 end
 
 -- A card: the kind's picture, in the state of its page. Click opens the page, Shift-click adds it to the playlist,
@@ -962,24 +1138,8 @@ local function makeTile(i)
     ns.Page.Show(self.key, "found")
   end)
   b:SetScript("OnEnter", function(self)
-    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    if not self.found then
-      GameTooltip:AddLine(L["Not found yet"])
-      T.Tip(blankHint(self.kind), "tipDim", true)
-    else
-      local e = entries()[self.key]
-      GameTooltip:AddLine(esc(e.n))
-      T.Tip(ns.Page.KindLabel(e.t), "tipText")
-      local rec = ns.Collection.Found(self.key)
-      if rec and rec.place then T.Tip(string.format(L["Found at %s."], esc(rec.place)), "tipText") end
-      if heard(self.key) then T.Tip(L["You've heard this."], "tipGood") end
-      if self.state and self.state.sealed then
-        T.Tip(L["A passage here opens further along a storyline you're on."], "tipDim", true)
-      end
-      T.Tip(L["Click: open its page. Shift-click: add to your playlist. Right-click: options."], "tipDim", true)
-      footHint(self.key)
-    end
-    GameTooltip:Show()
+    Book.ShowEntryTooltip(self, self.key, self.kind, self.found, self.state and self.state.sealed)
+    if self.found then footHint(self.key) end
   end)
   b:SetScript("OnLeave", function() GameTooltip:Hide(); footHint(nil) end)
   Book.tiles[i] = b
@@ -988,7 +1148,8 @@ end
 
 local function setTile(b, it, done)
   if b.key ~= it.key and b.figure then b:SetFigure(nil) end
-  b:SetKind(TILE_KIND[it.kind])   -- (sets b.kind to the picture's kind: the page's kind, "people", goes after it)
+  local iconKind = (it.found and it.kind == "items" and Book.ItemIcon(it.key)) or TILE_KIND[it.kind]
+  b:SetKind(iconKind)   -- (sets b.kind to the picture's kind: the page's kind, "people", goes after it)
   b.key, b.kind, b.found = it.key, it.kind, it.found
   if it.found then
     b:SetState({ new = ns.Collection.IsNew(it.key), heard = heard(it.key), sealed = Book.Sealed(it.key, done) })
@@ -1027,9 +1188,22 @@ end
 -- A person's card stands them up (the whole body, in a model) while it is wholly in view: a model costs, and a card
 -- cut off by the edge of the scrolling list would draw it over the edge. Run after the cards are laid out and as the
 -- list scrolls. Releases off-screen figures first so the Model pool stays available for newly visible cards.
+function Book.Visible()
+  return (Book.frame and Book.frame:IsShown() and ns.UI and ns.UI.frame and ns.UI.frame:IsShown()) and true or false
+end
+
 function Book.UpdateFigures()
   local sf = Book.scroll
-  if not (sf and Book.frame and Book.frame:IsShown()) then return end
+  if not (sf and Book.Visible()) then
+    for _, b in ipairs(Book.tiles or {}) do if b.figure then b:SetFigure(nil) end end
+    if ns.BookCards then ns.BookCards.ReleaseFigures() end
+    return
+  end
+  if Book.layout and Book.layout.mode == "cards" and ns.BookCards then
+    for _, b in ipairs(Book.tiles or {}) do if b.figure then b:SetFigure(nil) end end
+    return ns.BookCards.UpdateFigures()
+  end
+  if ns.BookCards then ns.BookCards.ReleaseFigures() end
   local top = tonumber(sf:GetVerticalScroll()) or 0
   local height = tonumber(sf:GetHeight()) or 0
   local bottom = height > 0 and top + height or math.huge
@@ -1086,7 +1260,7 @@ end
 
 renderVisible = function(force)
   local layout = Book.layout
-  if not (layout and Book.frame and Book.frame:IsShown()) then return end
+  if not (layout and Book.Visible()) then return end
   local sf = Book.scroll
   local top = sf and tonumber(sf:GetVerticalScroll()) or 0
   local height = sf and tonumber(sf:GetHeight()) or 0
@@ -1226,11 +1400,13 @@ local function kindsIn(ck)
   return out
 end
 
--- The filter rows and the sort, laid out for the chapter: a row's label, then its chips, flowing on when narrow.
-local function layoutFilters(ck, cachedCounts)
-  local width = math.max(200, (Book.chips:GetWidth() or 300))
-  local plainList = ck == NEW or ck == SEARCH or ck == ALL or Book.extra[ck] or ck == Book.NONE
-  local storyline = Book.extra[ck] or ck == Book.NONE
+-- Unified right-pane header strip (LOR-1762 2A):
+--   Row 1: Search box (left) + single Play trigger (right)
+--   Row 2: Consolidated chip strip (Kind chips + inline Unheard / New / Rarity toggles), wrapping only if narrow
+--   Top-right: single compact Sort cycle chip (left of Back when present)
+local function layoutFilters(ck, cachedCounts, newCount)
+  local rawW = tonumber(Book.chips:GetWidth()) or 0
+  local width = rawW > 0 and math.max(240, rawW) or 460
   local present
   if cachedCounts and cachedCounts.kinds then
     local blanks = ck ~= ALL and ck ~= NEW and ck ~= SEARCH and not Book.extra[ck]
@@ -1241,78 +1417,123 @@ local function layoutFilters(ck, cachedCounts)
   else
     present = kindsIn(ck)
   end
-  local labelW = 0
-  for _, row in ipairs(FILTERS) do
-    local fs = Book.filterLabels[row[1]]
-    fs:SetText(rowLabel(row[1]))
-    labelW = math.max(labelW, math.ceil(T.TextWidth(fs) or 40))
+
+  -- Row 1: Search on left + single consolidated Play trigger on right.
+  local activePlay = (Book.playNew:IsShown() and Book.playNew) or (Book.playThese:IsShown() and Book.playThese) or nil
+  local playW = 0
+  if activePlay then
+    activePlay:ClearAllPoints()
+    activePlay:SetPoint("TOPRIGHT", Book.chips, "TOPRIGHT", 0, 0)
+    playW = (activePlay:GetWidth() or 100) + 10
   end
-  labelW = labelW + 10
-  local x, y = 0, 0
-  for _, row in ipairs(FILTERS) do
-    local group, fs = row[1], Book.filterLabels[row[1]]
-    local show = not (group == "kind" and storyline) and not (group == "rarity" and Book.kind ~= "items")
-    fs:SetShown(show)
-    local picked = group == "kind" and (Book.kind or "all") or Book[group]
-    if group == "pages" and plainList and (picked == "found" or picked == "blank") then picked = "all" end
-    for _, v in ipairs(row[2]) do
-      local b = Book.filterChips[group][v]
-      local on = show
-      if on and group == "kind" and v ~= "all" then on = present[v] or Book.kind == v end
-      if on and group == "pages" and (v == "blank" or v == "found") then on = not plainList end
-      b:SetShown(on and true or false)
-    end
-    if show then
-      if x > 0 or y < 0 then y = y - 24 end
-      x = 0
-      fs:ClearAllPoints()
-      fs:SetPoint("TOPLEFT", 0, y - 4)
-      x = labelW
-      for _, v in ipairs(row[2]) do
-        local b = Book.filterChips[group][v]
-        if b:IsShown() then
-          setChip(b, chipLabel(group, v), picked == v)
-          local w = b:GetWidth() or 40
-          if x > labelW and x + w > width then x, y = labelW, y - 24 end
-          b:ClearAllPoints()
-          b:SetPoint("TOPLEFT", x, y)
-          x = x + w + 4
-        end
-      end
-    end
+  if Book.search then
+    Book.search:Show()
+    Book.search:ClearAllPoints()
+    Book.search:SetPoint("TOPLEFT", Book.chips, "TOPLEFT", 0, 0)
+    local sw = math.max(80, math.min(250, width - playW))
+    Book.search:SetWidth(sw)
   end
-  -- Play these / Play what's new, on a line of their own under the filters.
-  local px, any = 0, false
-  for _, b in ipairs({ Book.playThese, Book.playNew }) do
-    if b:IsShown() then
-      if not any then y = y - 26; any = true end
+
+  -- Row 2: Single consolidated chip strip (Kind + separator + Unheard / New / Rarity).
+  local x, y = 0, -28
+  local pickedKind = Book.kind or "all"
+  for _, v in ipairs(KIND_VALUES) do
+    local b = Book.filterChips.kind[v]
+    local on = (v == "all") or present[v] or (Book.kind == v)
+    b:SetShown(on and true or false)
+    if on then
+      setChip(b, chipLabel("kind", v), pickedKind == v)
+      local w = b:GetWidth() or 40
+      if x > 0 and x + w > width then x, y = 0, y - 24 end
       b:ClearAllPoints()
-      b:SetPoint("TOPLEFT", px, y)
-      px = px + (b:GetWidth() or 80) + 6
+      b:SetPoint("TOPLEFT", x, y)
+      x = x + w + 4
     end
   end
+
+  -- Inline divider before status toggle chips when staying on the same row.
+  local storyActive = Book.story ~= "any"
+  local storyLabel = storyActive and chipLabel("story", Book.story) or chipLabel("story", "unheard")
+  setChip(Book.unheardChip, storyLabel, storyActive)
+  Book.unheardChip:Show()
+
+  local pagesPicked = effectivePages(ck)
+  local pagesActive = pagesPicked ~= "all"
+  local showNew = (newCount or 0) > 0 or pagesActive
+  Book.newChip:SetShown(showNew)
+  if showNew then
+    local pagesLabel = pagesActive and chipLabel("pages", pagesPicked) or chipLabel("pages", "new")
+    setChip(Book.newChip, pagesLabel, pagesActive)
+  end
+
+  local showRarity = Book.kind == "items"
+  Book.rarityChip:SetShown(showRarity)
+  if showRarity then
+    setChip(Book.rarityChip, chipLabel("rarity", Book.rarity), Book.rarity ~= "any")
+  end
+
+  local statusChips = { Book.unheardChip }
+  if showNew then statusChips[#statusChips + 1] = Book.newChip end
+  if showRarity then statusChips[#statusChips + 1] = Book.rarityChip end
+
+  local firstStatusW = statusChips[1]:GetWidth() or 50
+  if x > 0 and x + 10 + firstStatusW <= width then
+    Book.filterSep:Show()
+    Book.filterSep:ClearAllPoints()
+    Book.filterSep:SetPoint("TOPLEFT", x + 2, y - 3)
+    x = x + 9
+  else
+    Book.filterSep:Hide()
+    if x > 0 then x, y = 0, y - 24 end
+  end
+  for _, b in ipairs(statusChips) do
+    local w = b:GetWidth() or 40
+    if x > 0 and x + w > width then x, y = 0, y - 24 end
+    b:ClearAllPoints()
+    b:SetPoint("TOPLEFT", x, y)
+    x = x + w + 4
+  end
+
   Book.chips:SetHeight(22 - y)
-  -- The sort chips, left to right, ending at the page's top right corner (left of a Back there) with room for every
-  -- one of them, so Rarity appearing for items moves nothing; their label before them.
+
+  -- Top-right [Cards | Grid] toggle + Sort cycle chip (left of Back button if shown).
   local right = -8
   if Book.backButton:IsShown() then right = right - (Book.backButton:GetWidth() or 120) - 8 end
-  local total = 0
-  for _, v in ipairs(SORTS) do
-    setChip(Book.sortChips[v], chipLabel("sort", v), Book.sort == v)
-    total = total + (Book.sortChips[v]:GetWidth() or 40) + 4
+  local view = Book.View()
+  local vt = Book.viewToggle
+  if vt then
+    vt:Show()
+    vt:ClearAllPoints()
+    vt:SetPoint("TOPRIGHT", Book.frame, "TOPRIGHT", right, -10)
+    local function styleSeg(b, on)
+      local c = on and CHIP_ON or CHIP
+      b.bg:SetColorTexture(c[1], c[2], c[3], c[4])
+      local t = on and { 1, 0.93, 0.78 } or INK
+      b.text:SetTextColor(t[1], t[2], t[3], 1)
+    end
+    styleSeg(Book.viewCards, view == "cards")
+    styleSeg(Book.viewGrid, view == "grid")
+    right = right - (vt:GetWidth() or 92) - 6
   end
-  local sx = right - total + 4
-  for _, v in ipairs(SORTS) do
-    local b = Book.sortChips[v]
-    local show = v ~= "rarity" or Book.kind == "items"
-    b:SetShown(show)
-    b:ClearAllPoints()
-    b:SetPoint("TOPLEFT", Book.frame, "TOPRIGHT", sx, -10)
-    sx = sx + (b:GetWidth() or 40) + 4
+  local sb = Book.sortButton
+  sb:Show()
+  local shortLabel = chipLabel("sort", Book.sort)
+  local fullLabel = L["Sort"] .. ": " .. shortLabel
+  local paneW = tonumber(Book.frame:GetWidth()) or 480
+  setChip(sb, Book.backButton:IsShown() and shortLabel or fullLabel, false)
+  local availForTitle = paneW - PAD + right - (sb:GetWidth() or 0) - 8
+  if not Book.backButton:IsShown() and ((sb:GetWidth() or 0) > 165 or availForTitle < 135) then
+    setChip(sb, shortLabel, false)
+    availForTitle = paneW - PAD + right - (sb:GetWidth() or 0) - 8
   end
-  Book.sortLabel:SetText(rowLabel("sort"))
-  Book.sortLabel:ClearAllPoints()
-  Book.sortLabel:SetPoint("TOPRIGHT", Book.frame, "TOPRIGHT", right - total - 2, -14)
+  if availForTitle < 120 then
+    setChip(sb, L["Sort"], false)
+  end
+  sb:ClearAllPoints()
+  sb:SetPoint("TOPRIGHT", Book.frame, "TOPRIGHT", right, -10)
+  Book.title:ClearAllPoints()
+  Book.title:SetPoint("TOPLEFT", PAD, -12)
+  Book.title:SetPoint("RIGHT", sb, "LEFT", -8, 0)
 end
 
 -- Where a jump from another bookmark goes back to: { tab, label, page = a page's Snapshot to open there } or nil.
@@ -1397,10 +1618,7 @@ local function storyRow(i)
     ns.Page.SetBackTo("storyline")
   end)
   r:SetScript("OnEnter", function(self)
-    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-    GameTooltip:AddLine(esc(entries()[self.key].n))
-    T.Tip(L["Click: open its page. Shift-click: add to your playlist. Right-click: options."], "tipDim", true)
-    GameTooltip:Show()
+    Book.ShowEntryTooltip(self, self.key, "quests", true, self.sealed and true or false)
   end)
   r:SetScript("OnLeave", function() GameTooltip:Hide() end)
   Book.storyRows[i] = r
@@ -1417,14 +1635,24 @@ local function refreshStoryline(ck)
     Book.storyMode = true
     for _, b in ipairs(Book.tiles) do b.key, b.x, b.y = nil, nil, nil; b:Hide() end
     for _, h in ipairs(Book.heads) do h:Hide() end
-    for _, row in ipairs(FILTERS) do
-      Book.filterLabels[row[1]]:Hide()
-      for _, b in pairs(Book.filterChips[row[1]]) do b:Hide() end
-    end
-    for _, b in pairs(Book.sortChips) do b:Hide() end
-    Book.sortLabel:SetText("")
+    if ns.BookCards then ns.BookCards.Hide() end
+    for _, b in pairs(Book.filterChips.kind) do b:Hide() end
+    Book.filterSep:Hide()
+    Book.unheardChip:Hide()
+    Book.newChip:Hide()
+    Book.rarityChip:Hide()
+    Book.sortButton:Hide()
+    if Book.viewToggle then Book.viewToggle:Hide() end
+    if Book.search then Book.search:Hide() end
     Book.playThese:Hide()
     Book.playNew:Hide()
+  end
+  Book.title:ClearAllPoints()
+  Book.title:SetPoint("TOPLEFT", PAD, -12)
+  if Book.backButton:IsShown() then
+    Book.title:SetPoint("RIGHT", Book.backButton, "LEFT", -8, 0)
+  else
+    Book.title:SetPoint("RIGHT", Book.frame, "RIGHT", -PAD, 0)
   end
   local keys = ck ~= Book.NONE and Book.StoryKeys() or {}
   Book.listed = {}
@@ -1450,6 +1678,7 @@ local function refreshStoryline(ck)
     local e = entries()[k]
     local r = storyRow(i)
     r.key = k
+    r.sealed = Book.Sealed(k, done)
     r:SetWidth(cw)
     r:ClearAllPoints()
     r:SetPoint("TOPLEFT", 0, -y)
@@ -1477,11 +1706,33 @@ local function refreshStoryline(ck)
   Book.empty:SetShown(emptyText ~= nil)
 end
 
-function Book.RefreshPage(cachedCount)
-  if not (Book.frame and Book.frame:IsShown()) then return end
+-- The chapter Found opens on: the one picked last, else where you are, else the first one.
+local function defaultChapter()
   local ck = Book.chapter
+  if ck and (ck == NEW or ck == SEARCH or ck == ALL or Book.Index().chapters[ck]) then
+    if ck ~= NEW or ns.Collection.NewCount() > 0 then return ck end
+  end
+  local here = hereChapter()
+  if here then return here end
+  for _, row in ipairs(Book.Chapters()) do
+    if row.ck ~= ALL then return row.ck end
+  end
+  return AZEROTH
+end
+
+function Book.RefreshPage(cachedCount)
+  if not Book.Visible() then
+    Book.UpdateFigures()
+    return
+  end
+  local ck = Book.chapter
+  if not ck then
+    ck = (ns.UI and ns.UI.tab == "story") and ((ns.Road and ns.Road.story) or Book.NONE) or defaultChapter()
+    Book.chapter = ck
+  end
   if Book.renderedChapter ~= ck then
     Book.renderedChapter = ck
+    Book.showUndiscovered = false
     scrollToTop()
   end
   Book.title:SetText(esc(Book.ChapterName(ck)))
@@ -1497,9 +1748,17 @@ function Book.RefreshPage(cachedCount)
   for _, t in ipairs(tiles) do
     if t.found and ns.UI.CanQueue(t.key) then playable = true; break end
   end
-  Book.playThese:SetShown(playable)
-  local newOnes = ck ~= NEW and #Book.NewHere(ck) > 0
-  Book.playNew:SetShown(newOnes)
+  local newKeys = ck ~= NEW and Book.NewHere(ck) or {}
+  local newCount = #newKeys
+  local newPlayable = false
+  for _, k in ipairs(newKeys) do
+    if ns.UI.CanQueue(k) then newPlayable = true; break end
+  end
+  local filtered = Book.kind ~= nil or Book.story ~= "any" or effectivePages(ck) ~= "all" or ck == SEARCH
+  -- Consolidated Play trigger (LOR-1762 2A): offer "Play what's new" only when at least one new page is narrated and unfiltered.
+  local showPlayNew = newPlayable and not filtered
+  Book.playNew:SetShown(showPlayNew)
+  Book.playThese:SetShown(playable and not showPlayNew)
   -- Counts: the chapter's here, and per kind above each row of cards (a search, New pages or a storyline: what's
   -- listed, since a storyline never says how many pages it has).
   local plain = ck == SEARCH or ck == NEW or ck == Book.NONE or Book.extra[ck]
@@ -1513,19 +1772,61 @@ function Book.RefreshPage(cachedCount)
     Book.sub:SetText(string.format(L["%d of %d pages found"], counts.found, counts.total)
       .. (counts.heard > 0 and (ns.Lang.Dotted(" · ") .. string.format(L["%d heard"], counts.heard)) or ""))
   end
-  layoutFilters(ck, counts)
-  -- The cards, a row for each kind of page and as many to a line as fit.
+  layoutFilters(ck, counts, newCount)
+  -- Cards view (default, LOR-1762 1A) vs compact Grid view.
   local cw = math.max(TILE_SIZE + 2 * EDGE, (Book.scroll:GetWidth() or 300) - 4)
-  local cols = math.max(1, math.floor((cw - 2 * EDGE + GAP) / (TILE_SIZE + GAP)))
   Book.content:SetWidth(cw)
+  local done = try(ns.Context.Done)
+  layoutVersion = layoutVersion + 1
+  if Book.View() == "cards" and ns.BookCards then
+    for _, b in ipairs(Book.tiles) do
+      if b.figure then b:SetFigure(nil) end
+      b.key, b.x, b.y = nil, nil, nil
+      b:Hide()
+    end
+    for _, h in ipairs(Book.heads) do h:Hide() end
+    renderedVersion, renderedFirstRow, renderedLastRow, renderedFirstHead, renderedLastHead = nil, nil, nil, nil, nil
+    local foundN, blankN = 0, 0
+    for _, it in ipairs(tiles) do
+      if it.found then foundN = foundN + 1 else blankN = blankN + 1 end
+    end
+    local emptyText
+    if #tiles == 0 then
+      if ck == SEARCH then emptyText = ns.UI.NoMatchText(Book.search) .. " " .. L["Search reads only the pages you've found."]
+      elseif ck == Book.NONE then
+        emptyText = L["No storylines yet. Take quests, and the storylines you're on are listed here."]
+      elseif ns.Collection.Counts() == 0 then
+        emptyText = L["Your chronicle is still blank. Pages fill in as you travel, meet people, take quests and find things."]
+      else emptyText = L["No pages like that here yet."] end
+    elseif foundN == 0 and blankN > 0 and effectivePages(ck) ~= "blank" then
+      if Book.kind ~= nil or (counts and counts.found > 0) then
+        emptyText = L["No pages like that here yet."]
+      else
+        emptyText = L["No pages found in this chapter yet."]
+      end
+    end
+    Book.empty:SetWidth(cw)
+    Book.empty:SetText(emptyText or "")
+    Book.empty:SetShown(emptyText ~= nil)
+    local emptyH = emptyText and (tonumber(Book.empty.GetStringHeight and Book.empty:GetStringHeight()) or 0) or 0
+    local emptyBottom = emptyText and (4 + (emptyH > 0 and emptyH or 32)) or 0
+    local layout = ns.BookCards.BuildLayout(ck, tiles, cw, layoutVersion, done, emptyBottom)
+    Book.layout = layout
+    Book.content:SetHeight(layout.totalHeight)
+    clampScroll()
+    ns.BookCards.Render(true)
+    return
+  end
+
+  if ns.BookCards then ns.BookCards.Hide() end
+  local cols = math.max(1, math.floor((cw - 2 * EDGE + GAP) / (TILE_SIZE + GAP)))
   local groups = {}
   for _, it in ipairs(tiles) do
     local g = groups[it.kind]
     if not g then g = {}; groups[it.kind] = g end
     g[#g + 1] = it
   end
-  layoutVersion = layoutVersion + 1
-  local layout = { version = layoutVersion, headers = {}, rows = {}, width = cw, done = try(ns.Context.Done) }
+  local layout = { mode = "grid", version = layoutVersion, headers = {}, rows = {}, width = cw, done = done }
   local top = 0
   for _, kind in ipairs(KIND_LIST) do
     local g = groups[kind]
@@ -1581,20 +1882,6 @@ function Book.Refresh()
   Book.RefreshPage(counts and counts[Book.chapter])
 end
 
--- The chapter Found opens on: the one picked last, else where you are, else the first one.
-local function defaultChapter()
-  local ck = Book.chapter
-  if ck and (ck == NEW or ck == SEARCH or ck == ALL or Book.Index().chapters[ck]) then
-    if ck ~= NEW or ns.Collection.NewCount() > 0 then return ck end
-  end
-  local here = hereChapter()
-  if here then return here end
-  for _, row in ipairs(Book.Chapters()) do
-    if row.ck ~= ALL then return row.ck end
-  end
-  return AZEROTH
-end
-
 function Book.ShowPage(cachedCount)
   if not Book.frame then return end
   Book.frame:Show()
@@ -1614,6 +1901,16 @@ end
 
 function Book.HidePage()
   if Book.frame then Book.frame:Hide() end
+end
+
+function Book.RestorePage()
+  local p, UI = Book.frame, ns.UI
+  if not (p and UI) or p:IsShown() then return end
+  if not Book.OnTab() or not (UI.frame and UI.frame:IsShown()) or Book.chapter == nil then return end
+  if (UI.journeyPage and UI.journeyPage:IsShown()) or (UI.historyFrame and UI.historyFrame:IsShown())
+      or (UI.storyPage and UI.storyPage:IsShown()) or (UI.plView and UI.plView:IsShown()) then return end
+  p:Show()
+  Book.RefreshPage()
 end
 
 function Book.IsShown() return Book.frame and Book.frame:IsShown() or false end
@@ -1654,6 +1951,7 @@ function Book.Changed()
   pending = true
   C_Timer.After(0.3, function()
     pending = nil
+    if not (UI.frame and UI.frame:IsShown() and Book.OnTab()) then return end
     if UI.tab == "story" then pcall(ns.Road.RefreshStories) end
     pcall(Book.Refresh)
   end)

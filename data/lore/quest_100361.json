@@ -1,0 +1,70 @@
+{
+ "key": "quest:100361",
+ "type": "quest",
+ "name": "You're Hired!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   100361
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Durotar Supply and Logistics has fallen behind schedule near the Crossroads. Dokimi needs someone to deliver three stocked crates to get the trade hub back on track. Extra coin and recognition await anyone willing to put in the legwork.",
+ "sections": [
+  {
+   "title": "Behind Schedule",
+   "body": "The trade hub near the Crossroads in the Barrens is running late on its shipments. Dokimi, who handles deliveries for Durotar Supply and Logistics, normally pays only by the crate. Now the hub can spare extra coin for someone who will finish three more deliveries and help them catch up.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Dokimi?",
+   "aliases": [
+    "who is dokimi",
+    "dokimi",
+    "durotar supply and logistics"
+   ],
+   "answer": "Dokimi works at the Durotar Supply and Logistics trade hub near the Crossroads in the Barrens. You bring stocked crates there to help the hub catch up on its deliveries."
+  },
+  {
+   "q": "Why does Dokimi need help?",
+   "aliases": [
+    "why behind schedule",
+    "what happened to shipments",
+    "why deliver crates"
+   ],
+   "answer": "Durotar Supply and Logistics has fallen behind schedule. Dokimi needs three more shipments of stocked crates delivered to get the trade hub back on track."
+  },
+  {
+   "q": "What do you get for helping?",
+   "aliases": [
+    "what is the pay",
+    "extra currency",
+    "why do this quest"
+   ],
+   "answer": "Normally the hub only pays per delivery, but Dokimi can spare extra coin for the legwork. You are also promised proper recognition for your contributions."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrens",
+  "crossroads",
+  "deliveries",
+  "dokimi",
+  "durotar supply and logistics",
+  "shipments",
+  "stocked crates"
+ ],
+ "related": [
+  "subzone:crossroads",
+  "zone:barrens",
+  "zone:durotar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: You're Hired!"
+ ]
+}

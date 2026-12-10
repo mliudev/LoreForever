@@ -1,0 +1,63 @@
+{
+ "key": "quest:96989",
+ "type": "quest",
+ "name": "Your First Riding Raptor",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96989
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A troll handler offers you the chance to take the reins of your first riding raptor. These fierce beasts are intelligent and savage, and you must bond with one that chooses you in return. The companion you pick will travel the world at your side.",
+ "sections": [
+  {
+   "title": "Choosing a Fierce Companion",
+   "body": "You are invited to look over the riding raptors and find one to call your own. Most travelers underestimate how clever and dangerous these beasts can be, yet no mount is faster or more lethal once a bond is formed. The choice is yours, and the raptor must choose you in return before you head back to the handler.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "why are riding raptors considered dangerous?",
+   "aliases": [
+    "raptors savage",
+    "why raptors fierce"
+   ],
+   "answer": "Raptors are both intelligent and savage creatures. Once you bond with one, however, it becomes a fast and lethal companion."
+  },
+  {
+   "q": "how do you choose a riding raptor?",
+   "aliases": [
+    "picking a raptor",
+    "raptor quest"
+   ],
+   "answer": "You inspect the riding raptors to see which one suits you, and the beast must also choose you in return."
+  },
+  {
+   "q": "who is Gonk?",
+   "aliases": [
+    "blessings of gonk",
+    "gonk"
+   ],
+   "answer": "The handler invokes Gonk's blessing upon you and your new raptor as you set out into the world together."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bond",
+  "companion",
+  "gonk",
+  "mount",
+  "raptor",
+  "riding raptor",
+  "troll"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Your First Riding Raptor"
+ ]
+}

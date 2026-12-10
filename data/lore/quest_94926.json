@@ -1,0 +1,65 @@
+{
+ "key": "quest:94926",
+ "type": "quest",
+ "name": "Drop the Hammer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94926
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry Komuk's Maul, a heavy ogre weapon too large for anyone else to swing. It has little use to you beyond a trophy. Bringing it to Farholde Keep will show that Komuk is dead.",
+ "sections": [
+  {
+   "title": "Proof for Farholde Keep",
+   "body": "The ogre Komuk is dead, and his worn maul lies in your hands. Few outside his kind could ever lift such a massive hammer. Someone at Farholde Keep will want to know that the brute is gone.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Komuk's Maul?",
+   "aliases": [
+    "komuks maul",
+    "what is this hammer",
+    "ogre hammer"
+   ],
+   "answer": "It is a large, unwieldy, and well-worn hammer that belonged to the ogre Komuk. A creature of any other race could hardly swing it."
+  },
+  {
+   "q": "Why bring the hammer to Farholde Keep?",
+   "aliases": [
+    "why go to farholde",
+    "who wants komuks maul",
+    "farholde keep"
+   ],
+   "answer": "The maul is proof of Komuk's demise, and someone at Farholde Keep will appreciate knowing the ogre is dead."
+  },
+  {
+   "q": "Who was Komuk?",
+   "aliases": [
+    "komuk",
+    "who is komuk"
+   ],
+   "answer": "Komuk was an ogre whose massive, well-worn maul you now carry to Farholde Keep as proof of his demise."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "drop the hammer",
+  "farholde",
+  "farholde keep",
+  "horsemen",
+  "komuk",
+  "komuk's maul",
+  "ogre"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Drop the Hammer"
+ ]
+}

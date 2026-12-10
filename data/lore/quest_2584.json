@@ -1,0 +1,66 @@
+{
+ "key": "quest:2584",
+ "type": "quest",
+ "name": "Spirit of the Boar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2584
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bloodmage Drazial seeks beast parts from the wilds. He asks you to bring him three Blasted Boar Lungs, two Scorpok Pincers, and one Basilisk Brain.",
+ "sections": [
+  {
+   "title": "Parts for Bloodmage Drazial",
+   "body": "Bloodmage Drazial has need of creatures' remains, and he has turned to you to gather them. You are to hunt down boars, scorpoks, and basilisks until you have the organs and claws he requires. Once you hold three lungs, two pincers, and a single brain, you can return them to the bloodmage.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Bloodmage Drazial want?",
+   "aliases": [
+    "what does drazial need",
+    "spirit of the boar items",
+    "what to bring drazial"
+   ],
+   "answer": "Bloodmage Drazial asks for three Blasted Boar Lungs, two Scorpok Pincers, and one Basilisk Brain."
+  },
+  {
+   "q": "Who is asking for these beast parts?",
+   "aliases": [
+    "who gives spirit of the boar",
+    "who wants boar lungs",
+    "who is this for"
+   ],
+   "answer": "Bloodmage Drazial is the one who asks you to gather these remains."
+  },
+  {
+   "q": "How many Blasted Boar Lungs do I need?",
+   "aliases": [
+    "how many boar lungs",
+    "boar lungs count",
+    "lungs needed"
+   ],
+   "answer": "You need three Blasted Boar Lungs for Bloodmage Drazial."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "basilisk brain",
+  "blasted boar lungs",
+  "bloodmage drazial",
+  "scorpok pincers",
+  "spirit of the boar"
+ ],
+ "related": [
+  "npc:bloodmage-drazial"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Spirit of the Boar"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "key": "quest:939",
+ "type": "quest",
+ "name": "Flute of Xavaric",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   939
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eridan Bluewind waits in southern Felwood for the Flute of Xavaric. You are asked to bring him the flute along with five Jadefire Felbind samples. He needs both brought to him there.",
+ "sections": [
+  {
+   "title": "Samples for Eridan Bluewind",
+   "body": "Five Jadefire Felbind samples are needed alongside the Flute of Xavaric. Eridan Bluewind is waiting for you to bring them to him in southern Felwood.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Flute of Xavaric?",
+   "aliases": [
+    "who wants the flute",
+    "flute of xavaric quest giver"
+   ],
+   "answer": "Eridan Bluewind in southern Felwood wants the Flute of Xavaric brought to him."
+  },
+  {
+   "q": "What else does Eridan Bluewind need?",
+   "aliases": [
+    "what else to bring",
+    "jadefire felbind samples"
+   ],
+   "answer": "Alongside the Flute of Xavaric, Eridan Bluewind wants five Jadefire Felbind samples."
+  },
+  {
+   "q": "Where is Eridan Bluewind?",
+   "aliases": [
+    "eridan bluewind location",
+    "where to bring flute"
+   ],
+   "answer": "Eridan Bluewind is in southern Felwood."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eridan bluewind",
+  "felwood",
+  "flute of xavaric",
+  "jadefire felbind",
+  "southern felwood"
+ ],
+ "related": [
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Flute of Xavaric"
+ ]
+}

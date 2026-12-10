@@ -291,7 +291,10 @@ function UI.SearchBox(parent, width, onChange, scroll, ink)
         local back = box.savedScroll
         box.savedScroll = nil
         onChange(box.words, box)
-        if back then scroll:SetVerticalScroll(back) end
+        if back then
+          local max = scroll.GetVerticalScrollRange and tonumber(scroll:GetVerticalScrollRange())
+          scroll:SetVerticalScroll(max and math.max(0, math.min(max, back)) or back)
+        end
         return
       end
       scroll:SetVerticalScroll(0)
@@ -638,10 +641,12 @@ function UI.Create(engine)
   storyView:Hide()
   UI.storyView = storyView
   ns.Road.CreateStorySide(storyView)
-  -- The queue: opens from the player, over the left page, so the conversation stays readable while you reorder.
+  -- The queue: opens from the docked player in the wide right reading pane, leaving the left sidebar visible (LOR-1762 3A).
   local plView = CreateFrame("Frame", nil, f)
-  plView:SetAllPoints(f)
-  plView:SetFrameLevel((f:GetFrameLevel() or 1) + 25)   -- over the left page's own frames, and over a story's page (+20) and History and the Road (+20), under the bookmarks (+26)
+  plView:SetPoint("TOPLEFT", f, "TOPLEFT", CHAT_X - 4, -BOOK_TOP)
+  plView:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -BOOK_R, DOCK_H)
+  plView:SetFrameLevel((f:GetFrameLevel() or 1) + 25)   -- over Found (+18), a story's page (+20), History and the Road (+20), under the bookmarks (+26)
+  plView:EnableMouse(true)
   plView:Hide()
   UI.plView = plView
   UI.CreatePlaylist(plView)
@@ -964,6 +969,7 @@ function UI.Create(engine)
 
   f:SetScript("OnShow", function()   -- a voice sample from Options ends
     ns.Voice.StopPreview(); UI.Refresh(); ns.Log.Use("panel")
+    if ns.Book and ns.Book.UpdateFigures then ns.Book.UpdateFigures() end
   end)
   -- The floating player stands in for the docked one while the panel is closed.
   -- Closing the panel closes its Journey and History pages too, so it opens on the chat next time.
@@ -971,6 +977,7 @@ function UI.Create(engine)
     UI.ShowQueue(false)
     if UI.journeyPage then UI.journeyPage:Hide() end
     if UI.historyFrame then UI.historyFrame:Hide() end
+    if ns.Book and ns.Book.UpdateFigures then ns.Book.UpdateFigures() end
     UI.SyncPageButtons()
     UI.UpdateNowPlaying()
   end)
@@ -1233,8 +1240,12 @@ end
 function UI.EntryTarget(key)
   local e = key and UI.engine.db.entries[key]
   if not e then return nil end
+  local npcId, npcName
+  if type(key) == "string" and key:sub(1, 4) == "npc:" and ns.Voice and ns.Voice.EntryNpc then
+    npcId, npcName = ns.Voice.EntryNpc(key)
+  end
   if ns.lang and ns.lang.edition then
-    return { id = key, key = key, label = e.n, text = e.s, story = key }
+    return { id = key, key = key, label = e.n, text = e.s, story = key, npcId = npcId, npcName = npcName }
   end
   local parts = { e.n .. ".", e.s }
   local done, all = ns.Context.Done(), settings().showSpoilers
@@ -1251,6 +1262,7 @@ function UI.EntryTarget(key)
   -- with the name).
   local tid = key .. "#title"
   return { id = key, key = key, label = e.n, text = table.concat(parts, " "), story = key,
+    npcId = npcId, npcName = npcName,
     passages = passages[1] and passages or nil, title = ns.Voice.HasAudio(tid) and { id = tid, text = e.n } or nil }
 end
 
@@ -2438,15 +2450,18 @@ function UI.ShowTab(view, quiet)
   if not quiet and ns.Book and ns.Book.backTo then ns.Book.SetBackTo(nil) end   -- (a jump's way back lasts until you move on)
   if view == "narrations" or view == "library" then view = "found" end
   if view == "journey" then view = "road" end
-  UI.ShowQueue(false)
+  local queueHidSnap = UI._queueHid == "story" and UI._queueHidSnap or nil
+  UI.ShowQueue(false, true)
   local was = UI.tab
   -- A page open on Found or Storylines is remembered when you leave, so coming back to that bookmark finds it where
   -- you left it. The other bookmarks (Here, Road) close it: the ribbon you pick is what you see.
   local P = ns.Page
-  if not quiet and (was == "found" or was == "story") and was ~= view and P.IsShown() then
+  if not quiet and (was == "found" or was == "story") and was ~= view and (P.IsShown() or queueHidSnap) then
     UI.pageResume = UI.pageResume or {}
-    UI.pageResume[was] = P.Snapshot()
+    UI.pageResume[was] = P.Snapshot() or queueHidSnap
   end
+  if view ~= "here" and UI.historyFrame and UI.historyFrame:IsShown() then UI.historyFrame:Hide() end
+  if was == "road" and view ~= "road" and ns.Journey and ns.Journey.IsShown() then ns.Journey.Hide() end
   UI.tab = view
   UI.hereView:SetShown(view == "here")
   UI.foundView:SetShown(view == "found")
@@ -2457,7 +2472,6 @@ function UI.ShowTab(view, quiet)
   local here = view == "here"
   UI.historyButton:SetShown(here)
   UI.newButton:SetShown(here)
-  if not here and UI.historyFrame then UI.historyFrame:Hide() end
   UI.willoIcon:ClearAllPoints()
   UI.willoIcon:SetPoint("RIGHT", here and UI.historyButton or UI.optionsButton, "LEFT", -10, 0)
   UI.UpdateWilloIcon()
@@ -2481,8 +2495,6 @@ function UI.ShowTab(view, quiet)
   end
   if view == "road" then
     if quiet then ns.Road.RefreshSide() else ns.Road.ShowRoad() end
-  elseif was == "road" and ns.Journey.IsShown() then
-    ns.Journey.Hide()
   end
   -- Here and Road show their own pages, not the one that was open.
   if not quiet and (view == "here" or view == "road") then P.Hide() end
@@ -2736,6 +2748,7 @@ end
 function UI.ToggleHistory()
   local h = UI.historyFrame
   if h:IsShown() then return h:Hide() end
+  UI.ShowQueue(false, true)
   UI.RefreshHistory()
   if UI.journeyPage then UI.journeyPage:Hide() end
   h:Show()
@@ -2771,6 +2784,7 @@ function UI.Clear()
   finishTyping()
   UI.Archive()
   UI.historyId = nil
+  UI.ShowQueue(false, true)
   if UI.historyFrame then UI.historyFrame:Hide() end
   if UI.journeyPage then UI.journeyPage:Hide() end
   if UI.storyPage then UI.storyPage:Hide() end
@@ -3269,6 +3283,10 @@ function UI.ShowFaq(key, idx, via)
   if not ns.Lang.ValidateEdition() then return end
   local e = UI.engine.db.entries[key]
   if not (e and e.faq and e.faq[idx]) then return UI.ShowEntry(key, via) end
+  if UI.HERE_VIA[via] then
+    if UI.ShowQueue then UI.ShowQueue(false, true) end
+    if UI.tab ~= "here" and UI.ShowTab then UI.ShowTab("here") end
+  end
   local f = e.faq[idx]
   UI.engine.lastKey = key
   if via ~= "reveal" and not f.answerOnly then UI.AddMessage("user", WHITE .. esc(f.q) .. "|r") end
@@ -3313,7 +3331,10 @@ function UI.ShowEntry(key, via, asked)
   if not ns.Lang.ValidateEdition() then return end
   local e = UI.engine.db.entries[key]
   if not e or e.hide then return end   -- (withheld in the reading language: Lang.lua)
-  if UI.HERE_VIA[via] and UI.tab ~= "here" and UI.ShowTab then UI.ShowTab("here") end
+  if UI.HERE_VIA[via] then
+    if UI.ShowQueue then UI.ShowQueue(false, true) end
+    if UI.tab ~= "here" and UI.ShowTab then UI.ShowTab("here") end
+  end
   UI.engine.lastKey = key
   local link, linked = UI.Linker(key)
   local all, done = settings().showSpoilers, ns.Context.Done()
@@ -3356,6 +3377,8 @@ function UI.ShowPrimer(zk, via)
   local db = UI.engine.db
   local z, e = db.zones and db.zones[zk], ns.Engine.Readable(db, "zone:" .. zk)
   if not (z and e) then return end
+  if UI.tab ~= "here" and UI.ShowTab then UI.ShowTab("here")
+  elseif UI.ShowQueue then UI.ShowQueue(false, true) end
   if UI.frame and not UI.frame:IsShown() then UI.frame:Show() end
   UI.engine.lastKey = "zone:" .. zk
   -- Links in the summary, but no "In this answer" line: it would come between "Who you'll face" and the bosses.
@@ -3538,6 +3561,8 @@ end
 
 -- A quest with no written lore: what the quest itself says, and the story of where it happens.
 function UI.ShowQuestText(q)
+  if UI.tab ~= "here" and UI.ShowTab then UI.ShowTab("here")
+  elseif UI.ShowQueue then UI.ShowQueue(false, true) end
   local desc, obj
   if q.text then desc, obj = q.text, q.objectives else desc, obj = questLogText(q) end
   local ctx = UI.ctx or ns.Context.Snapshot()
@@ -3787,7 +3812,7 @@ end
 -- (UI.pageOpen, set and cleared by Page.lua) the row stays hidden, whatever re-flows the chat: PlaceChat and Layout call
 -- this last.
 function UI.ShowAskRow()
-  local on = not UI.pageOpen
+  local on = not UI.pageOpen and not (UI.plView and UI.plView:IsShown())
   for _, w in ipairs({ UI.msgBar, UI.input, UI.sendButton }) do
     if w then w:SetShown(on) end
   end

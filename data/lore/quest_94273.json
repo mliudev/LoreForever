@@ -1,0 +1,65 @@
+{
+ "key": "quest:94273",
+ "type": "quest",
+ "name": "Craftsman's Writ: Moonsteel Broadsword",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94273
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded-ink writ asks you for one Moonsteel Broadsword. The note names a delivery spot and promises payment when the blade arrives. Anyone holding the paper may take up the order and collect what is owed.",
+ "sections": [
+  {
+   "title": "The Faded Order",
+   "body": "You hold a transferable craftsman's writ written in faded ink. A customer wants a Moonsteel Broadsword brought to the place marked on your map. You need to keep the writ with you until the handoff, or the deal cannot be closed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the customer want?",
+   "aliases": [
+    "what item is needed",
+    "what sword do i need",
+    "moonsteel broadsword writ"
+   ],
+   "answer": "The writ asks for one Moonsteel Broadsword, delivered to the spot marked on your map."
+  },
+  {
+   "q": "Can someone else take this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable, so another bearer can fulfill it."
+  },
+  {
+   "q": "Do I need to keep the paper with me?",
+   "aliases": [
+    "keep the writ",
+    "need writ in bag",
+    "complete transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the sword to finish the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "broadsword",
+  "craftsman's writ",
+  "delivery",
+  "moonsteel broadsword",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Moonsteel Broadsword"
+ ]
+}

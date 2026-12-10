@@ -1,0 +1,80 @@
+{
+ "key": "quest:6021",
+ "type": "quest",
+ "name": "Zaeldarr the Outcast",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6021
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Caretaker Alen at Light's Hope Chapel needs you to stop Zaeldarr the Outcast. The dead troll leads a band of thieves who raid the chapel's pit by night and carry bodies west to the Undercroft. Alen wants you to end the raids and bring back Zaeldarr's head.",
+ "sections": [
+  {
+   "title": "Thieves in the Night",
+   "body": "With all the trouble already gripping the plaguelands, Light's Hope Chapel now faces grave robbers too. Under cover of dark, Zaeldarr the Outcast and his dead trolls slip into the pit below the chapel to steal bodies. They haul their stolen dead west to the Undercroft, their hidden lair. Caretaker Alen has had enough of the raids, and he is asking you to strike the Undercroft and return with Zaeldarr's head.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Zaeldarr the Outcast?",
+   "aliases": [
+    "who is zaeldarr",
+    "zaeldarr the outcast lore",
+    "big dead troll"
+   ],
+   "answer": "Zaeldarr the Outcast is a large dead troll who leads a band of undead troll thieves in the plaguelands. He and his followers raid Light's Hope Chapel at night."
+  },
+  {
+   "q": "Why does Caretaker Alen want Zaeldarr dead?",
+   "aliases": [
+    "why kill zaeldarr",
+    "caretaker alen problem",
+    "zaeldarr quest reason"
+   ],
+   "answer": "Zaeldarr's trolls steal bodies from the pit below Light's Hope Chapel under cover of night. Caretaker Alen is fed up with the thefts and wants Zaeldarr's head to put a stop to them."
+  },
+  {
+   "q": "Where do the trolls take the stolen bodies?",
+   "aliases": [
+    "where is zaeldarr",
+    "where are the bodies taken",
+    "undercroft location"
+   ],
+   "answer": "The dead trolls carry the bodies west from Light's Hope Chapel to the Undercroft. That is where Zaeldarr the Outcast and his band make their hideout."
+  },
+  {
+   "q": "Who is asking for help at Light's Hope Chapel?",
+   "aliases": [
+    "who gives this quest",
+    "caretaker alen",
+    "light's hope chapel quest"
+   ],
+   "answer": "Caretaker Alen is the one asking for help at Light's Hope Chapel. He wants you to travel to the Undercroft and bring him Zaeldarr's head."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "caretaker alen",
+  "dead trolls",
+  "light's hope chapel",
+  "plaguelands",
+  "troll thieves",
+  "undercroft",
+  "zaeldarr",
+  "zaeldarr the outcast"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel",
+  "subzone:undercroft",
+  "topic:troll"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Zaeldarr the Outcast"
+ ]
+}

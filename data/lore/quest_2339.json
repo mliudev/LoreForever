@@ -1,0 +1,82 @@
+{
+ "key": "quest:2339",
+ "type": "quest",
+ "name": "Find the Gems and Power Source",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2339
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jarkal Mossmeld in Kargath needs three gems and a power source for a necklace from Uldaman. Your journal points to a ruby, a topaz, and a sapphire scattered through the ruins. Jarkal also thinks the strongest construct inside Uldaman may hold the power source you need.",
+ "sections": [
+  {
+   "title": "Gems in the Ruins",
+   "body": "In Kargath, Jarkal Mossmeld is waiting for parts to complete a necklace. You are heading into Uldaman to recover three gems and a power source. Your journal notes that the ruby sits in a barricaded Shadowforge area. The topaz rests in an urn within a trogg area near some Alliance dwarves, while Grimlok, the trogg leader, holds the sapphire. For the power source, Jarkal points you toward the strongest construct in the ruins.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the gems and power source?",
+   "aliases": [
+    "who gives this quest",
+    "jarkal mossmeld",
+    "who is asking"
+   ],
+   "answer": "Jarkal Mossmeld in Kargath is asking for them. He needs the three gems and a power source for a necklace."
+  },
+  {
+   "q": "Where are the three gems?",
+   "aliases": [
+    "gem locations",
+    "where is the ruby",
+    "where is the topaz"
+   ],
+   "answer": "The ruby is in a barricaded Shadowforge area, and the topaz is inside an urn in a trogg area near some Alliance dwarves. Grimlok, the trogg leader, has claimed the sapphire."
+  },
+  {
+   "q": "Who is Grimlok?",
+   "aliases": [
+    "grimlok",
+    "who has the sapphire"
+   ],
+   "answer": "Grimlok is the trogg leader inside Uldaman. He has claimed the sapphire you need for the necklace."
+  },
+  {
+   "q": "Where can the power source be found?",
+   "aliases": [
+    "power source location",
+    "strongest construct"
+   ],
+   "answer": "Jarkal Mossmeld believes the power source is on the strongest construct inside Uldaman."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "grimlok",
+  "jarkal mossmeld",
+  "kargath",
+  "necklace",
+  "power source",
+  "ruby",
+  "sapphire",
+  "shadowforge",
+  "topaz",
+  "trogg",
+  "uldaman"
+ ],
+ "related": [
+  "subzone:uldaman",
+  "subzone:kargath",
+  "topic:trogg",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Find the Gems and Power Source"
+ ]
+}

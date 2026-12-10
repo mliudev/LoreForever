@@ -1,0 +1,68 @@
+{
+ "key": "quest:8152",
+ "type": "quest",
+ "name": "Rapid Escape",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8152
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Below the falls where violent rapids pour into the Plaguelands, elvish gear lies scattered among the rocks. You gather a silver-trimmed scrap of dark cloth and a broken elven weapon hilt from the water. Someone at Light's Hope Chapel may know what brought elves to these lands.",
+ "sections": [
+  {
+   "title": "Clues Below the Falls",
+   "body": "Rushing water pours over slick rocks where the rapids enter the Plaguelands. Amidst the wreckage, you spot distinct elvish regalia and broken gear. You pack away a silver-trimmed scrap of dark cloth and a shattered weapon hilt. Carrying these waterlogged remains to Light's Hope Chapel may reveal who fell here and why elves were in the area.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What was found below the falls?",
+   "aliases": [
+    "what are the clues",
+    "elvish gear in the water",
+    "waterlogged clues"
+   ],
+   "answer": "You found elvish regalia and equipment scattered across the rocks below the falls. From the water, you recovered a silver-trimmed scrap of dark cloth and a broken elven weapon hilt."
+  },
+  {
+   "q": "Where do you take the elven clues?",
+   "aliases": [
+    "where to go",
+    "who knows about the elves",
+    "rapid escape destination"
+   ],
+   "answer": "You bring the waterlogged cloth and broken hilt to Light's Hope Chapel in the Plaguelands. Someone there may recognize the gear and know about elf activity in the region."
+  },
+  {
+   "q": "Why bring the broken gear to Light's Hope Chapel?",
+   "aliases": [
+    "why go to lights hope",
+    "what does the chapel know"
+   ],
+   "answer": "The people at Light's Hope Chapel may be able to identify the fallen elf and explain what brought them to the Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dark cloth",
+  "elven weapon hilt",
+  "elvish regalia",
+  "falls",
+  "light's hope chapel",
+  "plaguelands",
+  "rapid escape",
+  "rapids"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rapid Escape"
+ ]
+}

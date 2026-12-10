@@ -1,0 +1,65 @@
+{
+ "key": "quest:5242",
+ "type": "quest",
+ "name": "A Final Blow",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5242
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Greta Mosshoof is calling for a final strike in Felwood. She wants Moora, Salia, and Shadow Lord Fel'dan dead. Bring Shadow Lord Fel'dan's head back to her as proof.",
+ "sections": [
+  {
+   "title": "Targets in Felwood",
+   "body": "In Felwood, Greta Mosshoof has named three targets for you to hunt down. First, you are to slay Moora and Salia. Shadow Lord Fel'dan is the third, and his head must be returned to Greta Mosshoof.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for this?",
+   "aliases": [
+    "who gives this quest",
+    "who do i talk to"
+   ],
+   "answer": "Greta Mosshoof in Felwood is asking for these three foes to be slain."
+  },
+  {
+   "q": "Who do I need to kill?",
+   "aliases": [
+    "what are the targets",
+    "who are the enemies"
+   ],
+   "answer": "You need to kill Moora, Salia, and Shadow Lord Fel'dan."
+  },
+  {
+   "q": "What do I bring back to Greta Mosshoof?",
+   "aliases": [
+    "what proof do i need",
+    "what do i return"
+   ],
+   "answer": "You must bring Shadow Lord Fel'dan's head to Greta Mosshoof in Felwood."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a final blow",
+  "felwood",
+  "greta mosshoof",
+  "moora",
+  "salia",
+  "shadow lord fel'dan"
+ ],
+ "related": [
+  "npc:greta-mosshoof",
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Final Blow"
+ ]
+}

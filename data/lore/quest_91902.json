@@ -1,0 +1,66 @@
+{
+ "key": "quest:91902",
+ "type": "quest",
+ "name": "A Sealed Crate",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91902
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bandits and thieves have been intercepting trade routes lately, leaving lost goods behind. You've found a sealed crate that belongs with those who can handle its return. Bringing it in helps recover what was taken from the roads.",
+ "sections": [
+  {
+   "title": "Lost Along the Roads",
+   "body": "Trade routes have grown dangerous as bandits and thieves intercept shipments. When you bring a sealed crate to the pile, the receivers are glad to see another delivery arrive. They promise payment for your trouble and ask you to bring in any other crates you find lying around. With thefts on the rise, every recovered crate helps keep the trade goods moving.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are there sealed crates lying around?",
+   "aliases": [
+    "where do these crates come from",
+    "why are crates on the road",
+    "who left the sealed crate"
+   ],
+   "answer": "Bandits and thieves have been intercepting trade routes lately. Some of the stolen shipments end up left behind along the way."
+  },
+  {
+   "q": "What should I do if I find another crate?",
+   "aliases": [
+    "what to do with more crates",
+    "can i bring more crates",
+    "other sealed crates"
+   ],
+   "answer": "You can bring any other crates you find to the same pile. Those receiving the deliveries will handle the rest and pay you for your trouble."
+  },
+  {
+   "q": "Do I get paid for bringing in the crate?",
+   "aliases": [
+    "is there payment for the crate",
+    "compensation for sealed crate",
+    "what do i get for the crate"
+   ],
+   "answer": "Yes, you receive compensation for delivering the crate to the pile. They are grateful for the help with recovering lost trade goods."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bandits",
+  "crate",
+  "delivery",
+  "sealed crate",
+  "stolen goods",
+  "thieves",
+  "trade routes"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Sealed Crate"
+ ]
+}

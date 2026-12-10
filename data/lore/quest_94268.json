@@ -1,0 +1,71 @@
+{
+ "key": "quest:94268",
+ "type": "quest",
+ "name": "Craftsman's Writ: Steel Plate Helm",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94268
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks for a Steel Plate Helm and names a place to deliver it. The note promises payment and states that anyone holding the writ may fulfill it. You need to bring both the helm and the note itself to the customer.",
+ "sections": [
+  {
+   "title": "The Faded Note",
+   "body": "Someone penned a request for one Steel Plate Helm in faded ink. The writ gives a delivery spot and promises payment to whoever brings it. Because the note is transferable, any traveler who finds it can take up the work. You must carry both the helm and the writ to complete the trade.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Delivery",
+   "body": "When you arrive with the Steel Plate Helm, the customer is relieved to see you. He feared one of the foremen might find his lost note first. Had that happened, he says, there would be no chance of him getting paid.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "what does the writ ask for?",
+   "aliases": [
+    "what is requested",
+    "writ item",
+    "steel plate helm writ"
+   ],
+   "answer": "The writ asks for one Steel Plate Helm. It also lists a delivery location and promises payment."
+  },
+  {
+   "q": "can anyone complete this writ?",
+   "aliases": [
+    "is writ transferable",
+    "who can do this writ",
+    "transferable note"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Anyone who holds it can make the delivery."
+  },
+  {
+   "q": "do i need to keep the writ?",
+   "aliases": [
+    "need writ in bag",
+    "keep the note",
+    "complete transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the Steel Plate Helm. Without it, the customer will not complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded note",
+  "payment",
+  "steel plate helm",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Steel Plate Helm"
+ ]
+}

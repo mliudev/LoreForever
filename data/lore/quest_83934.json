@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Pix Xizzix asks you to recover coin stolen from his brothers in Booty Bay. The money matters to the venture they came from Kezan to start.",
+ "summary": "Pix Xizzix asks you to recover coin stolen from her brothers in Booty Bay. The money matters to the venture they came from Kezan to start.",
  "sections": [
   {
    "title": "A Stolen Start",
-   "body": "Pix Xizzix in Booty Bay seeks help after pirates stole the startup money he and his brothers brought from Kezan. Their backers at home expect the venture to succeed, so he offers payment for any of the coin you recover. He asks you to bring him a Tarnished Undermine Real.",
+   "body": "Pix Xizzix in Booty Bay seeks help after pirates stole the startup money she and her brothers brought from Kezan. Their backers at home expect the venture to succeed, so she offers payment for any of the coin you recover. She asks you to bring her a Tarnished Undermine Real.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "who is pix",
     "xizzix"
    ],
-   "answer": "Pix Xizzix is one of a group of brothers from Kezan who came to start a business venture."
+   "answer": "Pix Xizzix came from Kezan with her brothers to start a business venture."
   },
   {
    "q": "Why does Pix want the coin back?",
@@ -36,7 +36,7 @@
     "stolen money",
     "pix money"
    ],
-   "answer": "Pirates stole the startup money Pix and his brothers brought for their business venture. Their backers at home are not understanding."
+   "answer": "Pirates stole the startup money Pix and her brothers brought for their business venture. Their backers at home are not understanding."
   },
   {
    "q": "What coin is Pix looking for?",
@@ -45,7 +45,7 @@
     "undermine coin",
     "which coin"
    ],
-   "answer": "Pix asks you to bring him a Tarnished Undermine Real."
+   "answer": "Pix asks you to bring her a Tarnished Undermine Real."
   },
   {
    "q": "Where should I bring the coin?",
@@ -63,7 +63,7 @@
     "barter goods",
     "what for coin"
    ],
-   "answer": "Pix says he and his brothers will make it worth your while and have goods to barter."
+   "answer": "Pix says she and her brothers will make it worth your while and have goods to barter."
   }
  ],
  "angles": [],

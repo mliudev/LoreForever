@@ -1,0 +1,79 @@
+{
+ "key": "quest:97197",
+ "type": "quest",
+ "name": "Fragment of the Firelands",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97197
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Alaana Stormwalker in Mulgore wants a sample from the elemental creatures of Blackrock Depths. Word from Muln says the barrier between Azeroth and the elemental plane has been damaged deep inside Blackrock Mountain. Giants and other creatures from the Firelands are slipping through, and Alaana hopes to study a fragment taken from one of them.",
+ "sections": [
+  {
+   "title": "A Breach Beneath the Mountain",
+   "body": "Deep inside Blackrock Mountain, the barrier between Azeroth and the Elemental Plane is broken. Muln has brought word of this breach to Alaana Stormwalker in Mulgore. Creatures from the Firelands are crossing into this world, including giants as tall as an Anchor Pylon. Alaana wants to examine a piece of their substance, and you are asked to enter Blackrock Depths and bring back a fragment.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the fragment?",
+   "aliases": [
+    "who gives this quest",
+    "who is alaana stormwalker",
+    "where is alaana"
+   ],
+   "answer": "Alaana Stormwalker is waiting in Mulgore. She wants to study a piece of material taken from the elemental creatures inside Blackrock Depths."
+  },
+  {
+   "q": "Why are Firelands creatures in Blackrock Depths?",
+   "aliases": [
+    "why are elementals there",
+    "what happened in blackrock depths",
+    "firelands breach"
+   ],
+   "answer": "The barrier between Azeroth and the Elemental Plane has been damaged deep inside Blackrock Mountain. That breach lets creatures from the Firelands, including massive giants, cross into this reality."
+  },
+  {
+   "q": "How did Alaana hear about the breach?",
+   "aliases": [
+    "who told alaana",
+    "who is muln"
+   ],
+   "answer": "Muln told Alaana Stormwalker about the damaged barrier in the deepest depths of Blackrock Mountain."
+  },
+  {
+   "q": "What does Alaana want with the fragment?",
+   "aliases": [
+    "why does she want it",
+    "what is the sample for"
+   ],
+   "answer": "Alaana Stormwalker wants to study the material gathered from one of the Firelands creatures."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alaana stormwalker",
+  "anchor pylon",
+  "blackrock depths",
+  "blackrock mountain",
+  "elemental plane",
+  "firelands",
+  "fragment of the firelands",
+  "mulgore",
+  "muln"
+ ],
+ "related": [
+  "zone:mulgore",
+  "subzone:blackrock-mountain",
+  "topic:elemental-plane"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fragment of the Firelands"
+ ]
+}

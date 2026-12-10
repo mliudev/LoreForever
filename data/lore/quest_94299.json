@@ -1,0 +1,75 @@
+{
+ "key": "quest:94299",
+ "type": "quest",
+ "name": "Craftsman's Writ: Nightscape Shoulders",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94299
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A craftsman's writ in faded ink asks for one Nightscape Shoulders. The note names a delivery spot and promises payment for the work. Anyone may carry the writ, though you must hold it when you hand over the shoulders.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "A customer has left a written order for Nightscape Shoulders, penned in faded ink. The paper lists where to bring the piece and what the buyer will pay. Because the writ is transferable, any traveler can take up the work. You only need to keep the note with you when you deliver the shoulders to settle the trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "nightscape shoulders writ",
+    "what is requested"
+   ],
+   "answer": "The note asks for one Nightscape Shoulders. You need to gather that piece and bring it to the marked delivery spot."
+  },
+  {
+   "q": "Can I trade or pass this writ to someone else?",
+   "aliases": [
+    "is writ transferable",
+    "can i give this away",
+    "tradeable writ"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable. Anyone who holds it can complete the delivery."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "keep the note",
+    "need writ to turn in",
+    "must hold writ"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the Nightscape Shoulders. Without the paper, you cannot finish the trade."
+  },
+  {
+   "q": "Where do I deliver the shoulders?",
+   "aliases": [
+    "delivery location",
+    "where to go",
+    "where to bring it"
+   ],
+   "answer": "The note gives a delivery location, which is marked on your map. Bring the Nightscape Shoulders and the writ there to collect your payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "nightscape shoulders",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Nightscape Shoulders"
+ ]
+}

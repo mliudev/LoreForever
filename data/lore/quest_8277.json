@@ -1,0 +1,65 @@
+{
+ "key": "quest:8277",
+ "type": "quest",
+ "name": "Deadly Desert Venom",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8277
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Beetix Ficklespragg at Cenarion Hold in Silithus is asking for help. She needs eight Stonelash Scorpid Stingers and eight Sand Skitterer Fangs brought back to her.",
+ "sections": [
+  {
+   "title": "Venom from the Sands",
+   "body": "Out in Silithus, Beetix Ficklespragg waits at Cenarion Hold for venom from the desert. She is looking for an adventurer willing to bring her Stonelash Scorpid Stingers and Sand Skitterer Fangs, eight of each, and return to her once they are gathered.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking for the stingers and fangs?",
+   "aliases": [
+    "who gives deadly desert venom",
+    "who wants scorpid stingers"
+   ],
+   "answer": "Beetix Ficklespragg at Cenarion Hold in Silithus is asking for them."
+  },
+  {
+   "q": "what does Beetix Ficklespragg want?",
+   "aliases": [
+    "deadly desert venom items",
+    "how many stingers and fangs"
+   ],
+   "answer": "She wants eight Stonelash Scorpid Stingers and eight Sand Skitterer Fangs brought back to her."
+  },
+  {
+   "q": "where is Beetix Ficklespragg?",
+   "aliases": [
+    "where to find beetix",
+    "cenarion hold silithus"
+   ],
+   "answer": "Beetix Ficklespragg is at Cenarion Hold in Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beetix ficklespragg",
+  "cenarion hold",
+  "deadly desert venom",
+  "sand skitterer fangs",
+  "silithus",
+  "stonelash scorpid stingers"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deadly Desert Venom"
+ ]
+}

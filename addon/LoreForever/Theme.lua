@@ -107,6 +107,8 @@ T.color = {
   inkNote = { 0.180, 0.102, 0.035, 1 },  -- sub lines, counts, notes
   inkFaded = { 0.251, 0.161, 0.067, 1 }, -- what isn't there yet (a blank page's kind), a row you can't use
   inkGreen = { 0.037, 0.22, 0.033, 1 },  -- heard or done, only
+  inkAmber = { 0.48, 0.27, 0.03, 1 },    -- unheard narration indicator on parchment (>= 4.5:1 contrast)
+  cardPlay = { 0.20, 0.14, 0.07, 0.94 }, -- dark espresso/bronze play pill on codex cards
   inkLight = { 1, 0.929, 0.780, 1 },       -- text on an inked fill (a chosen chip, a ribbon)
   inkLink = { 0.071, 0.200, 0.420, 1 },  -- a lore link in an answer, on parchment
   inkHint = { 0.251, 0.161, 0.067, 1 },    -- a box's placeholder on parchment
@@ -142,8 +144,8 @@ T.color = {
   ribbonOn = { 0.800, 0.620, 0.200, 1 },
   ribbonOnLo = { 0.478, 0.349, 0.071, 1 },
   ribbonText = { 1, 0.929, 0.780, 1 },
-  meterRust = { 0.620, 0.161, 0.102, 1 },   -- pages found, on parchment
-  meterRustHi = { 0.800, 0.302, 0.220, 1 },
+  meterBrass = { 0.651, 0.482, 0.180, 1 },  -- pages found, on parchment: warm antique brass (LOR-1762 2A)
+  meterBrassHi = { 0.851, 0.690, 0.302, 1 },
   meterGreen = { 0.180, 0.478, 0.200, 1 },  -- pages heard
   meterGreenHi = { 0.42, 0.75, 0.35, 1 },
   meterGold = { 0.800, 0.620, 0.200, 1 },   -- on the dark ground
@@ -734,7 +736,7 @@ function T.CoverChat(page)
   page:HookScript("OnHide", function()
     local UI = ns.UI
     if not (UI and UI.scroll) then return end
-    for _, other in ipairs({ UI.historyFrame, UI.journeyPage, UI.storyPage, UI.foundPage }) do
+    for _, other in ipairs({ UI.historyFrame, UI.journeyPage, UI.storyPage, UI.foundPage, UI.plView }) do
       if other ~= page and other:IsShown() then return end
     end
     UI.scroll:Show()
@@ -1273,19 +1275,29 @@ function T.Parchment(p, side, opts)
   return p
 end
 
--- The icons of the five kinds of page. An item and a storyline are the game's own art; a place, a person and a quest are
--- drawn (T.Glyph, below), because the game has no icon for them that stays sharp and readable at card size, so only
--- those two have a texture here. A path the client lacks falls back to the question mark. T.KindIcon(kind) is the
--- texture to draw (a kind's name, or a texture path passed through).
+-- The icons of the five kinds of page (LOR-1762 Phase 2). Places, people, quests and storylines use our bundled
+-- 64x64 painterly RGBA crests under Media\Codex; items use Blizzard item icons (or INV_Misc_Bag_08 fallback).
+-- Bundled add-on paths bypass GetFileIDFromPath (which only indexes Blizzard CASC files).
+T.CODEX_ART = "Interface\\AddOns\\LoreForever\\Media\\Codex\\"
+local ADDON_TEX_PREFIX = "Interface\\AddOns\\LoreForever\\"
 T.KIND_ICON = {
+  place = T.CODEX_ART .. "PlaceCrest",
+  person = T.CODEX_ART .. "PersonFallback",
+  quest = T.CODEX_ART .. "QuestScroll",
+  storyline = T.CODEX_ART .. "LoreTome",
   item = "Interface\\Icons\\INV_Misc_Bag_08",
-  storyline = "Interface\\Icons\\INV_Misc_Book_09",
 }
 local UNKNOWN_ICON = "Interface\\Icons\\INV_Misc_QuestionMark"
 
+local function isCodexArt(path)
+  return type(path) == "string" and path:sub(1, #T.CODEX_ART) == T.CODEX_ART
+end
+
 function T.KindIcon(kind)
   local path = T.KIND_ICON[kind] or kind
+  if type(path) == "number" then return path > 0 and path or UNKNOWN_ICON end
   if type(path) ~= "string" then return UNKNOWN_ICON end
+  if path:sub(1, #ADDON_TEX_PREFIX) == ADDON_TEX_PREFIX then return path end
   return T.HasTexture(path) and path or UNKNOWN_ICON
 end
 
@@ -1409,125 +1421,10 @@ function T.Ribbon(parent, label, icon)
   return r
 end
 
--- Drawn pictures: a place (a map pin), a person (someone standing) and a quest (a gold "!" on a coin), put together from
--- discs and bars, so they stay sharp at any size on parchment, whether the page is found or blank. A piece is
--- { shape, x, y, w, h, slot } in a unit square from its top left: "o" is a disc (an ellipse when w and h differ), "-" a
--- bar; the slot picks its colour from `on` (a found page) or `off` (a blank one, in faded ink with the holes cut
--- through to the card). Colours are roles of T.color or colour tables.
--- Faded ink for a blank page, solid so pieces that overlap don't show; and the colour of a blank card, for the holes (a
--- piece can only cover another, not cut it).
-local FADED, CUT = { 0.50, 0.38, 0.22, 1 }, { 0.76, 0.67, 0.52, 1 }
-local function pinPieces()
-  -- The pin: a ground shadow, the point (bars that narrow, one px or two each, so it ends in a point at any size),
-  -- the head and the hole in it.
-  local out = { { "o", 0.28, 0.91, 0.44, 0.08, 3 } }
-  local steps = 14
-  for i = 0, steps - 1 do
-    local w = 0.58 * (1 - i / steps)
-    out[#out + 1] = { "-", 0.5 - w / 2, 0.46 + 0.44 * i / steps, w, 0.44 / steps, 1 }
-  end
-  out[#out + 1] = { "o", 0.16, 0.02, 0.68, 0.62, 1 }
-  out[#out + 1] = { "o", 0.38, 0.21, 0.24, 0.24, 2 }
-  return out
-end
-local GLYPHS = {
-  person = {
-    on = { "ink" }, off = { FADED },
-    pieces = {
-      { "o", 0.37, 0.02, 0.26, 0.26, 1 },    -- the head
-      { "o", 0.22, 0.28, 0.56, 0.28, 1 },    -- the shoulders
-      { "-", 0.30, 0.40, 0.40, 0.24, 1 },    -- the body
-      { "-", 0.20, 0.38, 0.10, 0.28, 1 },    -- the arms
-      { "-", 0.70, 0.38, 0.10, 0.28, 1 },
-      { "-", 0.32, 0.62, 0.16, 0.36, 1 },    -- the legs
-      { "-", 0.52, 0.62, 0.16, 0.36, 1 },
-    },
-  },
-  place = {
-    on = { "wax", "inkLight", { 0.18, 0.11, 0.04, 0.30 } }, off = { FADED, CUT, CUT },
-    pieces = pinPieces(),
-  },
-  quest = {
-    on = { "ink", "gilt", "ink" }, off = { FADED, CUT, FADED },
-    pieces = {
-      { "o", 0.02, 0.02, 0.96, 0.96, 1 },    -- the coin's rim
-      { "o", 0.10, 0.10, 0.80, 0.80, 2 },    -- the coin
-      { "-", 0.41, 0.22, 0.18, 0.18, 3 },    -- the "!": a stem that narrows, and its dot
-      { "-", 0.44, 0.39, 0.12, 0.14, 3 },
-      { "o", 0.42, 0.62, 0.16, 0.16, 3 },
-    },
-  },
-}
-
-local GlyphMixin = {}
-
-function GlyphMixin:Layout()
-  local spec, w, h = self.spec, self.w, self.h
-  if not (spec and w > 0 and h > 0) then return end
-  local colours = self.blank and spec.off or spec.on
-  for i, p in ipairs(spec.pieces) do
-    local t = self.parts[i]
-    if not t then
-      t = self.owner:CreateTexture(nil, "ARTWORK", nil, 1)
-      self.parts[i] = t
-    end
-    local x0, y0 = math.floor(self.x + p[2] * w + 0.5), math.floor(self.y + p[3] * h + 0.5)
-    local x1, y1 = math.floor(self.x + (p[2] + p[4]) * w + 0.5), math.floor(self.y + (p[3] + p[5]) * h + 0.5)
-    t:ClearAllPoints()
-    t:SetPoint("TOPLEFT", self.owner, "TOPLEFT", x0, -y0)
-    t:SetSize(math.max(1, x1 - x0), math.max(1, y1 - y0))
-    local c = colours[p[6]]
-    c = T.color[c] or c
-    if p[1] == "o" and self.disc then
-      t:SetTexture(T.DISC)
-      t:SetVertexColor(rgba(c))
-    else
-      t:SetColorTexture(rgba(c))
-    end
-    t:SetShown(self.shown)
-  end
-  for i = #spec.pieces + 1, #self.parts do self.parts[i]:Hide() end
-end
-
--- Where the picture sits: x, y (px from the owner's top left) and its size.
-function GlyphMixin:SetBox(x, y, w, h)
-  self.x, self.y, self.w, self.h = x, y, w, h
-  self:Layout()
-end
-
--- Draws the kind's picture; true when it has one (a place, person or quest), false (and nothing drawn) for any other.
-function GlyphMixin:SetShape(kind)
-  self.spec = GLYPHS[kind]
-  if not self.spec then self:SetShown(false) return false end
-  self:Layout()
-  return true
-end
-
-function GlyphMixin:SetBlank(blank)
-  blank = blank and true or false
-  if blank == self.blank then return end
-  self.blank = blank
-  self:Layout()
-end
-
-function GlyphMixin:SetShown(shown)
-  self.shown = shown and self.spec ~= nil and true or false
-  for _, t in ipairs(self.parts) do t:SetShown(self.shown) end
-  if self.shown then self:Layout() end
-end
-
--- The drawn pictures as regions of `owner` (a card, a chip). Give it a place with :SetBox, then :SetShape(kind).
-function T.Glyph(owner)
-  local g = { owner = owner, parts = {}, x = 0, y = 0, w = 0, h = 0, shown = false, blank = false,
-    disc = T.HasTexture(T.DISC) }
-  for k, v in pairs(GlyphMixin) do g[k] = v end
-  return g
-end
-
 -- A person's card shows the whole person, standing: a model in the card, not a head. Models cost, so a card gets one
 -- when it asks (card:SetFigure(creature display id)), from a small pool, and gives it back when it is shown nothing
 -- (SetFigure(nil)), hidden or blank. Until the model has loaded, and for good when the client has none for that id (a
--- display it doesn't know, a model it hasn't got), the card keeps its drawn figure, so it is never empty.
+-- display it doesn't know, a model it hasn't got), the card keeps its PersonFallback crest, so it is never empty.
 local FIGURE_MAX = 40   -- models alive at once: a screenful of cards
 local figures = { free = {}, made = 0 }
 
@@ -1562,7 +1459,7 @@ local function standFigure(m)
   ask(m, "SetPaused", true)
   m:SetAlpha(1)
   m.standing = true
-  tile.glyph:SetShown(false)
+  if tile.icon then tile.icon:SetShown(false) end
 end
 
 local function releaseFigure(tile)
@@ -1575,6 +1472,7 @@ local function releaseFigure(tile)
   m:ClearAllPoints()
   m:SetParent(UIParent)
   figures.free[#figures.free + 1] = m
+  if tile.icon then tile.icon:SetShown(true) end
 end
 
 local function takeFigure()
@@ -1633,23 +1531,27 @@ function TileMixin:SetKind(kind)
   if self.picture == kind then return end   -- (a list sets the same kind again at every refresh: keep the figure standing)
   self.picture = kind
   self:SetFigure(nil)
-  self.drawn = self.glyph:SetShape(kind)
-  self.glyph:SetShown(self.drawn)
-  self.icon:SetShown(not self.drawn)
-  if not self.drawn then self.icon:SetTexture(T.KindIcon(kind)) end
+  local path = T.KindIcon(kind)
+  self.icon:SetShown(true)
+  self.icon:SetTexture(path)
+  if isCodexArt(path) then
+    self.icon:SetTexCoord(0.02, 0.98, 0.02, 0.98)
+  else
+    self.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+  end
 end
 
 -- Stands the person with this creature display id in the card (nothing, or nil, takes the figure away). A blank card
--- never has one. It keeps the drawn figure when there is no model to show: no free model, no such display in the
--- client, or a model that hasn't loaded.
+-- never has one. It keeps the fallback cameo crest when there is no model to show: no free model, no such display in
+-- the client, or a model that hasn't loaded.
 function TileMixin:SetFigure(id)
   id = tonumber(id)
-  if id and (id <= 0 or not self.drawn or (self.state and self.state.blank)) then id = nil end
+  if id and (id <= 0 or self.picture ~= "person" or (self.state and self.state.blank)) then id = nil end
   if id and self.figure and self.figureID == id then return end
   if not id and not self.figure then self.figureID = nil return end
   releaseFigure(self)
   self.figureID = id
-  if self.drawn then self.glyph:SetShown(true) end
+  self.icon:SetShown(true)
   local m = id and takeFigure()
   if not m then return end
   self.figure, m.tile, m.figureID, m.standing = m, self, id, false
@@ -1675,10 +1577,9 @@ function TileMixin:SetState(s)
   T.Fill(self.bg, blank and "tileBlank" or "tileFill")
   self.edge:SetShown(not blank)
   self.icon:SetDesaturated(blank)
-  self.glyph:SetBlank(blank)
   if blank then
     self:SetFigure(nil)
-    self.icon:SetVertexColor(0.45, 0.33, 0.18, 0.55)
+    self.icon:SetVertexColor(0.55, 0.48, 0.38, 0.55)
     tileDashes(self)
   else
     self.icon:SetVertexColor(1, 1, 1, 1)
@@ -1727,14 +1628,9 @@ function T.Tile(parent, kind)
   b.over:SetFrameLevel(level + 4)
   b.dot:SetFrameLevel(level + 3)
   b.wax:SetFrameLevel(level + 3)
-  -- The drawn picture takes the icon's place.
-  b.glyph = T.Glyph(b)
-  b.glyph:SetBox(5, 5, 26, 26)
   for k, v in pairs(TileMixin) do b[k] = v end
   b:SetScript("OnSizeChanged", function(self)
     if self.state and self.state.blank then tileDashes(self) end
-    self.glyph:SetBox(5, 5, math.max(1, (tonumber(self:GetWidth()) or 36) - 10),
-      math.max(1, (tonumber(self:GetHeight()) or 36) - 10))
   end)
   b:HookScript("OnHide", function(self) self:SetFigure(nil) end)   -- a hidden card gives its model back
   b:SetKind(kind)
@@ -1748,7 +1644,7 @@ end
 --   m:SetValue(fraction)         0 to 1
 --   m:SetKind(kind)
 local METERS = {
-  found = { "meterRust", "meterRustHi", "meterTrack", "inkRule" },
+  found = { "meterBrass", "meterBrassHi", "meterTrack", "inkRule" },
   heard = { "meterGreen", "meterGreenHi", "meterTrack", "inkRule" },
   gold = { "meterGold", "meterGoldHi", "meterTrackDark", "rim" },
 }
@@ -1867,10 +1763,16 @@ end
 
 function ChipMixin:SetIcon(icon)
   self.hasIcon = icon ~= nil
-  local drawn = self.hasIcon and self.glyph:SetShape(icon)
-  self.glyph:SetShown(drawn)
-  self.icon:SetShown(self.hasIcon and not drawn)
-  if self.hasIcon and not drawn then self.icon:SetTexture(T.KindIcon(icon)) end
+  self.icon:SetShown(self.hasIcon)
+  if self.hasIcon then
+    local path = T.KindIcon(icon)
+    self.icon:SetTexture(path)
+    if isCodexArt(path) then
+      self.icon:SetTexCoord(0.02, 0.98, 0.02, 0.98)
+    else
+      self.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
+    end
+  end
   self.text:ClearAllPoints()
   self.text:SetPoint("LEFT", self.hasIcon and 20 or 6, 0)
   self.text:SetPoint("RIGHT", -6, 0)
@@ -1896,8 +1798,6 @@ function T.Chip(parent, icon, text)
   c.icon:SetSize(13, 13)
   c.icon:SetPoint("LEFT", 5, 0)
   c.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
-  c.glyph = T.Glyph(c)   -- a place, person or quest is drawn where the icon would be
-  c.glyph:SetBox(5, 3.5, 13, 13)
   c.text = T.Ink(c:CreateFontString(nil, "OVERLAY", T.font.label), "ink")
   c.text:SetJustifyH("LEFT")
   if c.text.SetWordWrap then c.text:SetWordWrap(false) end

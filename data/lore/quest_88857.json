@@ -1,0 +1,66 @@
+{
+ "key": "quest:88857",
+ "type": "quest",
+ "name": "Saving a Sentinel",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   88857
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Keldara Sunblade, a sentinel from Talrendis Point, is trapped in the Haldarr Encampment. The satyr there think she is injured, though she is only waiting for a chance to slip away. She asks you to help her escape and then bring word to Commander Truesong.",
+ "sections": [
+  {
+   "title": "Trapped Among Satyr",
+   "body": "In the Haldarr Encampment, a sentinel named Keldara Sunblade speaks to you in a low whisper. She comes from Talrendis Point and has been pretending to be hurt so the satyr will lower their guard. Your arrival gives her the opening she has been waiting for. She needs your help to get clear of the camp, and Commander Truesong at Talrendis Point is waiting for word of her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Keldara Sunblade?",
+   "aliases": [
+    "who is the sentinel",
+    "keldara sunblade"
+   ],
+   "answer": "Keldara Sunblade is a sentinel from Talrendis Point. She is caught in the Haldarr Encampment, where she pretends to be injured while waiting for a chance to escape."
+  },
+  {
+   "q": "Why is she pretending to be injured?",
+   "aliases": [
+    "why feigning injury",
+    "why is she hurt"
+   ],
+   "answer": "She wants the satyr in the Haldarr Encampment to drop their guard so she can slip away."
+  },
+  {
+   "q": "Who is Commander Truesong?",
+   "aliases": [
+    "commander truesong",
+    "who is waiting at talrendis point"
+   ],
+   "answer": "Commander Truesong is at Talrendis Point, waiting to hear that Keldara Sunblade has made it out of the Haldarr Encampment alive."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "commander truesong",
+  "haldarr encampment",
+  "keldara sunblade",
+  "satyr",
+  "saving a sentinel",
+  "sentinel",
+  "talrendis point"
+ ],
+ "related": [
+  "subzone:haldarr-encampment",
+  "topic:satyr"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving a Sentinel"
+ ]
+}

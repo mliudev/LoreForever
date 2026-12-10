@@ -1,0 +1,83 @@
+{
+ "key": "quest:92344",
+ "type": "quest",
+ "name": "Get to the Roots of It",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92344
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mathrengyl Bearwalker in Darnassus wants samples of Nordrassil's newest roots. They grow deep underground inside Blackmaw Hold, a tunnel long guarded by the furbolg. With satyrs now causing trouble there, the Cenarion Circle has a rare chance to reach those roots and study their magic.",
+ "sections": [
+  {
+   "title": "Beneath Blackmaw Hold",
+   "body": "A burrow nearby leads into Blackmaw Hold, where the furbolg have long kept outsiders away. Now satyrs have made an opening, and you can slip inside. Deep underground, near Nordrassil, newer roots are still growing where no one on the surface can reach them. Mathrengyl Bearwalker asks you to gather ten Nordrassil Root Caps so the Cenarion Circle can study their magical properties.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Mathrengyl Bearwalker want root caps?",
+   "aliases": [
+    "why gather root caps",
+    "mathrengyl bearwalker roots",
+    "nordrassil root caps"
+   ],
+   "answer": "The Cenarion Circle knows little about the magical properties of Nordrassil's newer roots. Mathrengyl Bearwalker wants ten Nordrassil Root Caps to study them."
+  },
+  {
+   "q": "Where are the newer roots of Nordrassil?",
+   "aliases": [
+    "where to find root caps",
+    "blackmaw hold roots",
+    "nordrassil roots location"
+   ],
+   "answer": "Older roots can be seen on the surface, but the newer, actively growing roots are deep underground inside Blackmaw Hold."
+  },
+  {
+   "q": "Why couldn't outsiders enter Blackmaw Hold before?",
+   "aliases": [
+    "blackmaw hold furbolg",
+    "why is blackmaw hold open",
+    "satyrs in blackmaw hold"
+   ],
+   "answer": "The furbolg fiercely guarded the burrow leading into Blackmaw Hold. Trouble with the satyrs has now made it possible to get inside."
+  },
+  {
+   "q": "Who is asking for the Nordrassil Root Caps?",
+   "aliases": [
+    "who gives this quest",
+    "who wants root caps"
+   ],
+   "answer": "Mathrengyl Bearwalker in Darnassus is asking for them on behalf of the Cenarion Circle."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackmaw hold",
+  "cenarion circle",
+  "darnassus",
+  "furbolg",
+  "mathrengyl bearwalker",
+  "nordrassil",
+  "nordrassil root caps",
+  "roots",
+  "satyr"
+ ],
+ "related": [
+  "npc:mathrengyl-bearwalker",
+  "topic:cenarion-circle",
+  "topic:nordrassil",
+  "zone:darnassus",
+  "topic:furbolg",
+  "topic:satyr"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Get to the Roots of It"
+ ]
+}

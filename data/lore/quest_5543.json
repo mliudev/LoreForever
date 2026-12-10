@@ -1,0 +1,68 @@
+{
+ "key": "quest:5543",
+ "type": "quest",
+ "name": "Blood Tinged Skies",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5543
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tirion Fordring asks you to thin the Plaguebats. Thirty of the beasts are yours to slay before you return to him.",
+ "sections": [
+  {
+   "title": "Plaguebats in the sky",
+   "body": "The Plaguebats are a threat Tirion Fordring wants answered. You are asked to bring down thirty of them and come back to him when it is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to slay the Plaguebats?",
+   "aliases": [
+    "who gives this quest",
+    "who is tirion fordring",
+    "who wants plaguebats dead"
+   ],
+   "answer": "Tirion Fordring is the one who asks you to hunt the Plaguebats and return to him."
+  },
+  {
+   "q": "How many Plaguebats do I need to slay?",
+   "aliases": [
+    "how many plaguebats",
+    "plaguebat count",
+    "slay how many"
+   ],
+   "answer": "You need to slay thirty Plaguebats before returning to Tirion Fordring."
+  },
+  {
+   "q": "What does Tirion Fordring say when I return?",
+   "aliases": [
+    "what happens when i return",
+    "tirion reaction",
+    "how does it end"
+   ],
+   "answer": "Tirion Fordring praises your decency and bravery, saying your deeds uplift him and remind him of heroes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blood tinged skies",
+  "bravery",
+  "decency",
+  "plaguebat",
+  "plaguebats",
+  "thirty",
+  "tirion fordring"
+ ],
+ "related": [
+  "npc:tirion-fordring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blood Tinged Skies"
+ ]
+}

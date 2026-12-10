@@ -1,0 +1,72 @@
+{
+ "key": "quest:4486",
+ "type": "quest",
+ "name": "The Tome of Nobility",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4486
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Duthorian Rall has sent word for you from Stormwind. He asks you to meet him in the Cathedral of Light when you are ready, and the summons sounds urgent.",
+ "sections": [
+  {
+   "title": "Word from Stormwind",
+   "body": "A summons has reached you from the Cathedral of Light in Stormwind. Duthorian Rall sent word that he needs to speak with you in person. Something important appears to be underway, and he is waiting for you to arrive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking to see me?",
+   "aliases": [
+    "who sent word",
+    "who is duthorian rall"
+   ],
+   "answer": "Duthorian Rall sent word for you to meet him in Stormwind. He is waiting at the Cathedral of Light."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is duthorian rall",
+    "where to meet him"
+   ],
+   "answer": "You are asked to travel to Stormwind and meet Duthorian Rall inside the Cathedral of Light."
+  },
+  {
+   "q": "Why does he want to see me?",
+   "aliases": [
+    "what is this about",
+    "why did he summon me"
+   ],
+   "answer": "The word brought to you was only that the matter sounded important and that something appears to be going on. Duthorian Rall will tell you more when you speak with him."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin, your deeds have drawn notice, and Duthorian Rall has called you to the Cathedral of Light."
+  }
+ ],
+ "keywords": [
+  "cathedral of light",
+  "duthorian rall",
+  "paladin",
+  "stormwind",
+  "tiza",
+  "tome of nobility"
+ ],
+ "related": [
+  "npc:duthorian-rall",
+  "subzone:cathedral-of-light",
+  "topic:paladin",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Tome of Nobility"
+ ]
+}

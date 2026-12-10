@@ -1,0 +1,67 @@
+{
+ "key": "quest:8153",
+ "type": "quest",
+ "name": "Courser Antlers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8153
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ogtinc, who lives in Azshara, is looking for a pair of Perfect Courser Antlers. He waits atop the cliffs northeast of the Ruins of Eldarath for someone to bring them.",
+ "sections": [
+  {
+   "title": "Antlers for Ogtinc",
+   "body": "Northeast of the Ruins of Eldarath, high on the cliffs of Azshara, Ogtinc makes his home. You are asked to bring him a pair of Perfect Courser Antlers.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Ogtinc?",
+   "aliases": [
+    "ogtinc location",
+    "where to find ogtinc",
+    "ogtinc azshara"
+   ],
+   "answer": "Ogtinc lives atop the cliffs northeast of the Ruins of Eldarath in Azshara."
+  },
+  {
+   "q": "What does Ogtinc want?",
+   "aliases": [
+    "courser antlers",
+    "what to bring ogtinc",
+    "perfect courser antlers"
+   ],
+   "answer": "Ogtinc is asking for a pair of Perfect Courser Antlers."
+  },
+  {
+   "q": "Where do I bring the Perfect Courser Antlers?",
+   "aliases": [
+    "who takes courser antlers",
+    "where to return antlers"
+   ],
+   "answer": "You bring the Perfect Courser Antlers to Ogtinc on the cliffs northeast of the Ruins of Eldarath."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "courser antlers",
+  "ogtinc",
+  "perfect courser antlers",
+  "ruins of eldarath"
+ ],
+ "related": [
+  "npc:ogtinc",
+  "zone:azshara",
+  "subzone:ruins-of-eldarath"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Courser Antlers"
+ ]
+}

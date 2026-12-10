@@ -1,0 +1,72 @@
+{
+ "key": "quest:3761",
+ "type": "quest",
+ "name": "Un'Goro Soil",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3761
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ghede on the Elder Rise of Thunder Bluff is waiting for twenty samples of Un'Goro Soil. You are asked to gather the earth and bring it to him.",
+ "sections": [
+  {
+   "title": "Soil for Elder Rise",
+   "body": "High above the plains, Thunder Bluff's Elder Rise is where Ghede waits for your delivery. He needs twenty samples of Un'Goro Soil brought to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Un'Goro Soil?",
+   "aliases": [
+    "who asks for ungoro soil",
+    "who do i bring soil to"
+   ],
+   "answer": "Ghede is the one waiting for the soil samples."
+  },
+  {
+   "q": "Where do I bring the Un'Goro Soil?",
+   "aliases": [
+    "where is ghede",
+    "ungoro soil location"
+   ],
+   "answer": "You bring the samples to Ghede on the Elder Rise of Thunder Bluff."
+  },
+  {
+   "q": "How much Un'Goro Soil is needed?",
+   "aliases": [
+    "how many soil samples",
+    "ungoro soil amount"
+   ],
+   "answer": "Ghede needs twenty samples of Un'Goro Soil."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Herbalism",
+   "text": "A journeyman's understanding of Herbalism will be helpful for what Arch Druid Runetotem asks of you next, though he will still find a use for you without it."
+  }
+ ],
+ "keywords": [
+  "arch druid runetotem",
+  "elder rise",
+  "ghede",
+  "herbalism",
+  "thunder bluff",
+  "un'goro soil",
+  "ungoro soil"
+ ],
+ "related": [
+  "subzone:elder-rise",
+  "zone:thunderbluff",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Un'Goro Soil"
+ ]
+}

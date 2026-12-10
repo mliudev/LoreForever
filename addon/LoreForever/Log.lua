@@ -40,6 +40,15 @@ function Log.Init()
     db.settings.voiceFillGender = true
     db.settings.fillGenderOn = 1
   end
+  -- LOR-1844: Quest voice exclusion list, seeded once with Kyle's Gone Missing! (Forever ID 99411) so
+  -- un-excluding it sticks across reloads without resurrecting.
+  db.settings.excludedQuests = type(db.settings.excludedQuests) == "table" and db.settings.excludedQuests or {}
+  if not db.settings.excludedQuestsSeeded then
+    db.settings.excludedQuests[99411] = true
+    db.settings.excludedQuestsSeeded = 1
+  end
+  -- LOR-1845: Muted NPCs ([npcId] = npcName, or ["name:" .. lower] = npcName when npcId is absent).
+  db.settings.mutedNpcs = type(db.settings.mutedNpcs) == "table" and db.settings.mutedNpcs or {}
   db.settings.pictureShortcuts, db.settings.pictureMilestones, db.settings.journeyPictureThumbnails = nil, nil, nil
   -- Read aloud, the game's text-to-speech for what had no recording, is gone (Mike, 2026-10-05: only the narrators'
   -- recordings play). Forget its setting and the one-time switch that turned it off (readAloudOff). Narration set to

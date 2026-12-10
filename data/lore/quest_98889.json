@@ -1,0 +1,68 @@
+{
+ "key": "quest:98889",
+ "type": "quest",
+ "name": "Conflict at Darkspear Islands",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98889
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Horde Warbringer calls on you to strike back at the Theramore Expeditionary Force on the Darkspear Islands. Their forces keep sending fresh troops to strengthen their hold there. The Horde needs proof of victory from that battleground.",
+ "sections": [
+  {
+   "title": "Fighting for the Islands",
+   "body": "The Theramore Expeditionary Force refuses to give up its foothold on the Darkspear Islands, and new troops keep arriving to hold the ground. A Horde Warbringer outside the battleground wants you to meet them in battle and break their grip. Bring back three Darkspear Islands Marks of Honor as proof that you drove them back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is fighting on the Darkspear Islands?",
+   "aliases": [
+    "who is there",
+    "who are we fighting",
+    "darkspear islands enemies"
+   ],
+   "answer": "The Horde is fighting the Theramore Expeditionary Force for control of the Darkspear Islands. Theramore keeps sending fresh troops to strengthen its hold on the battleground."
+  },
+  {
+   "q": "Who wants proof of victory?",
+   "aliases": [
+    "who to talk to",
+    "who gives this",
+    "horde warbringer"
+   ],
+   "answer": "A Horde Warbringer waiting outside the battlegrounds is asking for proof of your victory. You bring three Darkspear Islands Marks of Honor to the Warbringer."
+  },
+  {
+   "q": "What do I need to bring back?",
+   "aliases": [
+    "what is the proof",
+    "marks of honor",
+    "how many marks"
+   ],
+   "answer": "You need to bring back three Darkspear Islands Marks of Honor. They serve as proof that you defeated the Theramore forces on the battleground."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battleground",
+  "darkspear islands",
+  "horde",
+  "horde warbringer",
+  "marks of honor",
+  "theramore expeditionary force"
+ ],
+ "related": [
+  "zone:darkspearislands",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conflict at Darkspear Islands"
+ ]
+}

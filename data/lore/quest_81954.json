@@ -1,0 +1,69 @@
+{
+ "key": "quest:81954",
+ "type": "quest",
+ "name": "Venomous Journeys",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81954
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Owen Thadd in Undercity's Magic Quarter seeks magical works to add to the library's collection. Bringing new volumes helps expand its knowledge.",
+ "sections": [
+  {
+   "title": "Adding to the Collection",
+   "body": "Any magical writings you uncover on your travels are welcome at the library in Undercity. Owen Thadd accepts each volume you deliver to grow the shelves and deepen what the keepers know. Should you find more such works later, he is eager to receive those as well.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "what does the library want?",
+   "aliases": [
+    "what to bring",
+    "library collection",
+    "magical works"
+   ],
+   "answer": "Owen Thadd in Undercity's Magic Quarter is looking for magical works to add to the library's collection."
+  },
+  {
+   "q": "where do i bring the works?",
+   "aliases": [
+    "where is the library",
+    "who wants this",
+    "where to go"
+   ],
+   "answer": "You bring them to Owen Thadd in Undercity's Magic Quarter."
+  },
+  {
+   "q": "why does the library want these works?",
+   "aliases": [
+    "why collect books",
+    "what for"
+   ],
+   "answer": "Each new magical work you bring helps expand the library's knowledge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "collection",
+  "knowledge",
+  "library",
+  "magic quarter",
+  "magical works",
+  "owen thadd",
+  "undercity",
+  "venomous journeys"
+ ],
+ "related": [
+  "subzone:magic-quarter",
+  "zone:undercity"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Venomous Journeys"
+ ]
+}

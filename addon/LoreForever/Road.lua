@@ -869,6 +869,7 @@ end
 -- One zone's chapter page (nil: the whole road, the journey page as it was). The page for a zone shows its chapter;
 -- Its moments there shows the journey page filtered to the zone.
 function Road.Open(ck)
+  if ns.UI and ns.UI.ShowQueue then ns.UI.ShowQueue(false, true) end
   local J = ns.Journey
   Road.chapter, Road.moments = ck, false
   J.zoneOnly, J.zoneTitle = nil, nil
@@ -908,6 +909,7 @@ function Road.RefreshStories()
       r.count:SetPoint("RIGHT", -4, 0)
       r.count:SetJustifyH("RIGHT")
       r:SetScript("OnClick", function(self)
+        if ns.UI and ns.UI.ShowQueue then ns.UI.ShowQueue(false, true) end
         Road.story = self.ck
         ns.Book.chapter = self.ck
         ns.Book.ShowPage()

@@ -1,0 +1,11 @@
+## Interface: 16001
+## Title: Lore Forever: NPC greetings and farewells
+## Notes: Recorded NPC greeting, farewell, and service voices for Lore Forever.
+## Author: Mike
+## Version: 1.31.0
+## Dependencies: LoreForever
+## LoadOnDemand: 1
+## X-LoreForever-Pack: voice
+## X-LoreForever-Locale: enUS
+## X-LoreForever-Format: 1
+Clips.lua

@@ -1,0 +1,67 @@
+{
+ "key": "quest:91611",
+ "type": "quest",
+ "name": "Deadliest Catch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91611
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "At Valormok, Kurll challenges anglers to look beyond what a fishing rod can haul in. Mammoth Sharks prowl the deep waters off the northern and southern coasts, where the sea floor drops into the open ocean. These massive beasts call for a hunting party, and Kurll wants a cut of their meat.",
+ "sections": [
+  {
+   "title": "Hunting the Deep Waters",
+   "body": "Kurll at Valormok has a challenge for anyone who wants to test their skill with a line. Far out along the northern and southern coasts, where the sea floor plunges into the great ocean, Mammoth Sharks swim in the deepest waters. No ordinary rod can land them, so you are better off bringing a hunting party. If you manage to bring one down, Kurll asks for a Mammoth Shark Steak in return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do Mammoth Sharks swim?",
+   "aliases": [
+    "mammoth shark location",
+    "where to find mammoth sharks",
+    "mammoth sharks coast"
+   ],
+   "answer": "Mammoth Sharks lurk in the deepest waters off the northern and southern coasts. You will find them far out, right where the sea floor drops away into the great ocean."
+  },
+  {
+   "q": "Who is asking for Mammoth Shark Steak?",
+   "aliases": [
+    "who wants shark meat",
+    "kurll valormok",
+    "who gives deadliest catch"
+   ],
+   "answer": "Kurll at Valormok is the one asking for a cut of Mammoth Shark meat. He offers the challenge as a test of angling prowess."
+  },
+  {
+   "q": "Can you catch a Mammoth Shark alone?",
+   "aliases": [
+    "solo mammoth shark",
+    "do i need a group",
+    "mammoth shark hunting party"
+   ],
+   "answer": "Mammoth Sharks are massive creatures, too big for a fishing rod. Kurll advises bringing a hunting party to go after one."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "angling",
+  "deadliest catch",
+  "kurll",
+  "mammoth shark",
+  "mammoth shark steak",
+  "valormok"
+ ],
+ "related": [
+  "subzone:valormok"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deadliest Catch"
+ ]
+}

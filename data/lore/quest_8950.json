@@ -1,0 +1,67 @@
+{
+ "key": "quest:8950",
+ "type": "quest",
+ "name": "The Instigator's Enchantment",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8950
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Falrin Treeshaper waits inside Dire Maul for rare reagents. He asks you to bring him one Jeering Spectre's Essence, four Dark Runes, and eight Large Brilliant Shards.",
+ "sections": [
+  {
+   "title": "Reagents for Falrin Treeshaper",
+   "body": "Inside Dire Maul, Falrin Treeshaper has need of enchanted materials. Your part is to gather a Jeering Spectre's Essence, along with four Dark Runes and eight Large Brilliant Shards, and deliver them to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these reagents?",
+   "aliases": [
+    "who gives this quest",
+    "who is falrin treeshaper",
+    "who wants the shards"
+   ],
+   "answer": "Falrin Treeshaper, who is inside Dire Maul, asks for the reagents."
+  },
+  {
+   "q": "What does Falrin Treeshaper want?",
+   "aliases": [
+    "what do i need to bring",
+    "instigators enchantment items",
+    "reagents needed"
+   ],
+   "answer": "He asks for one Jeering Spectre's Essence, four Dark Runes, and eight Large Brilliant Shards."
+  },
+  {
+   "q": "Where can I find Falrin Treeshaper?",
+   "aliases": [
+    "where is falrin",
+    "falrin treeshaper location",
+    "where to bring reagents"
+   ],
+   "answer": "Falrin Treeshaper is inside Dire Maul."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dark runes",
+  "dire maul",
+  "falrin treeshaper",
+  "instigator's enchantment",
+  "jeering spectre's essence",
+  "large brilliant shards"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Instigator's Enchantment"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:3639",
+ "type": "quest",
+ "name": "Show Your Work",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3639
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nixx Sprocketspring is waiting in Gadgetzan for a shipment of explosives. You are asked to bring twenty Big Iron Bombs, twenty Solid Dynamite, and five Explosive Sheep to him there.",
+ "sections": [
+  {
+   "title": "Supplies for Gadgetzan",
+   "body": "In Gadgetzan, Nixx Sprocketspring has put out a call for heavy explosives. He is looking for twenty Big Iron Bombs and twenty Solid Dynamite. Alongside those, he needs five Explosive Sheep brought to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the explosives?",
+   "aliases": [
+    "who wants the bombs",
+    "who is nixx sprocketspring"
+   ],
+   "answer": "Nixx Sprocketspring in Gadgetzan is the one asking for the explosives."
+  },
+  {
+   "q": "Where do I bring the supplies?",
+   "aliases": [
+    "where to turn in",
+    "where is nixx"
+   ],
+   "answer": "You bring the supplies to Nixx Sprocketspring in Gadgetzan."
+  },
+  {
+   "q": "What does Nixx Sprocketspring need?",
+   "aliases": [
+    "what items needed",
+    "how many bombs"
+   ],
+   "answer": "Nixx Sprocketspring asks for twenty Big Iron Bombs, twenty Solid Dynamite, and five Explosive Sheep."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "big iron bombs",
+  "explosive sheep",
+  "gadgetzan",
+  "nixx sprocketspring",
+  "show your work",
+  "solid dynamite"
+ ],
+ "related": [
+  "subzone:gadgetzan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Show Your Work"
+ ]
+}

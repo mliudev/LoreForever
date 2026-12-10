@@ -1,0 +1,68 @@
+{
+ "key": "quest:3785",
+ "type": "quest",
+ "name": "Morrowgrain Research",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3785
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mathrengyl Bearwalker in Darnassus is looking for ten samples of Morrowgrain. You have an Evergreen Pouch, a Packet of Tharlendis Seeds, and Un'Goro Soil to try cultivating them. Once you have the Morrowgrain, he waits for you to bring it back to Darnassus.",
+ "sections": [
+  {
+   "title": "Cultivating the Morrowgrain",
+   "body": "The work begins with an Evergreen Pouch and a Packet of Tharlendis Seeds. Combine them with two samples of Un'Goro Soil to try growing Morrowgrain. Mathrengyl Bearwalker in Darnassus needs ten of these cultivated samples brought to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Morrowgrain?",
+   "aliases": [
+    "who is this for",
+    "where do I bring morrowgrain",
+    "morrowgrain quest giver"
+   ],
+   "answer": "Mathrengyl Bearwalker in Darnassus is asking for ten samples of Morrowgrain."
+  },
+  {
+   "q": "How do I get Morrowgrain?",
+   "aliases": [
+    "how to make morrowgrain",
+    "cultivate morrowgrain",
+    "evergreen pouch"
+   ],
+   "answer": "You use an Evergreen Pouch together with a Packet of Tharlendis Seeds and two samples of Un'Goro Soil to try cultivating it."
+  },
+  {
+   "q": "How much Morrowgrain does Mathrengyl Bearwalker need?",
+   "aliases": [
+    "how many morrowgrain",
+    "morrowgrain count"
+   ],
+   "answer": "He asks you to bring him ten samples of Morrowgrain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "darnassus",
+  "evergreen pouch",
+  "mathrengyl bearwalker",
+  "morrowgrain",
+  "morrowgrain research",
+  "tharlendis seeds",
+  "un'goro soil"
+ ],
+ "related": [
+  "npc:mathrengyl-bearwalker",
+  "zone:darnassus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Morrowgrain Research"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:4081",
+ "type": "quest",
+ "name": "KILL ON SIGHT: Dark Iron Dwarves",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4081
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A wanted notice in Kargath posts Warlord Goretooth's order against the Dark Iron dwarves inside Blackrock Depths. You are called to strike at the Anvilrage guardsmen, wardens, and footmen, then report to Warlord Goretooth.",
+ "sections": [
+  {
+   "title": "Orders for Blackrock Depths",
+   "body": "The Anvilrage clan holds Blackrock Depths, and Warlord Goretooth calls them vile aggressors. He asks you to venture into the depths and slay fifteen Anvilrage Guardsmen, ten Anvilrage Wardens, and five Anvilrage Footmen. When their ranks are thinned, you are to report back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you to Blackrock Depths?",
+   "aliases": [
+    "who gives this quest",
+    "warlord goretooth"
+   ],
+   "answer": "A wanted notice in Kargath sends you into Blackrock Depths on Warlord Goretooth's orders to fight the Dark Iron dwarves."
+  },
+  {
+   "q": "Which Dark Iron dwarves does Warlord Goretooth want slain?",
+   "aliases": [
+    "what to kill",
+    "anvilrage targets",
+    "which dwarves"
+   ],
+   "answer": "He wants you to slay fifteen Anvilrage Guardsmen, ten Anvilrage Wardens, and five Anvilrage Footmen."
+  },
+  {
+   "q": "Where do you go after the fighting?",
+   "aliases": [
+    "where to return",
+    "who to report to"
+   ],
+   "answer": "You return to Warlord Goretooth once the Anvilrage forces are defeated."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anvilrage footmen",
+  "anvilrage guardsmen",
+  "anvilrage wardens",
+  "blackrock depths",
+  "dark iron dwarves",
+  "kill on sight",
+  "warlord goretooth"
+ ],
+ "related": [
+  "npc:warlord-goretooth"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: KILL ON SIGHT: Dark Iron Dwarves"
+ ]
+}

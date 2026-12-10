@@ -1,0 +1,65 @@
+{
+ "key": "quest:94272",
+ "type": "quest",
+ "name": "Craftsman's Writ: Blue Glittering Axe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94272
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded craftsman's writ calls for one Blue Glittering Axe to be delivered for payment. The note marks the delivery spot on your map and states that the writ itself is transferable. You will need to keep the writ in hand to finish the exchange.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "Penned in faded ink, the writ sets out a customer's order for a single Blue Glittering Axe. It names the payment on offer and points you toward the delivery location on your map. Anyone holding the note can fulfill it, since the writing at the bottom marks the writ as transferable. Keep the paper with you when you bring the axe, or the buyer will not complete the trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is the writ for",
+    "blue glittering axe writ",
+    "what do i need"
+   ],
+   "answer": "The writ asks for one Blue Glittering Axe. You need to bring both the axe and the writ to the delivery location marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, the note at the bottom states that the writ is transferable. Anyone who holds it can make the delivery and collect the payment."
+  },
+  {
+   "q": "Where do I take the axe?",
+   "aliases": [
+    "where to deliver",
+    "delivery location",
+    "where do i go"
+   ],
+   "answer": "The writ marks the delivery location on your map. Bring the axe and the writ there to complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blue glittering axe",
+  "craftsman's writ",
+  "delivery",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Blue Glittering Axe"
+ ]
+}

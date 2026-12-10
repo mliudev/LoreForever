@@ -1,0 +1,71 @@
+{
+ "key": "quest:94333",
+ "type": "quest",
+ "name": "Craftsman's Writ: Ebon Shiv",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94333
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ requests an Ebon Shiv for a waiting customer. The note lists the delivery spot, promises payment, and can be passed to another bearer.",
+ "sections": [
+  {
+   "title": "A Faded Delivery Note",
+   "body": "Penned in faded ink, this transferable writ calls for an Ebon Shiv. You are asked to bring the dagger to the customer at the location marked on your map, with the note in hand. Payment waits at the end of the road, though the buyer is already on edge.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wrote this writ?",
+   "aliases": [
+    "who is this for",
+    "who wants the dagger"
+   ],
+   "answer": "A customer penned the note in faded ink, asking for an Ebon Shiv and naming a delivery spot and payment."
+  },
+  {
+   "q": "Can someone else deliver the dagger?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Whoever completes the delivery must still carry the writ with them."
+  },
+  {
+   "q": "What does the customer want?",
+   "aliases": [
+    "what item is needed",
+    "what is an ebon shiv"
+   ],
+   "answer": "The customer is waiting for a single Ebon Shiv dagger, delivered to the spot marked on your map."
+  },
+  {
+   "q": "Why is the merchant nervous?",
+   "aliases": [
+    "who are the crazy ones",
+    "why are merchants being killed"
+   ],
+   "answer": "The merchant has heard of a group that murders merchants in broad daylight, supposedly to make shipments arrive faster."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "dagger",
+  "delivery",
+  "ebon shiv",
+  "merchant",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Ebon Shiv"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "key": "quest:8284",
+ "type": "quest",
+ "name": "The Twilight Mystery",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8284
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Geologist Larksbane at Cenarion Hold in Silithus is looking for Twilight Tablet Fragments. She asks you to gather eight of these fragments and bring them to her.",
+ "sections": [
+  {
+   "title": "Fragments in Silithus",
+   "body": "Out in Silithus, Geologist Larksbane waits at Cenarion Hold. She needs eight Twilight Tablet Fragments, and she has called on you to collect them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who wants the Twilight Tablet Fragments?",
+   "aliases": [
+    "who gives this quest",
+    "who asks for fragments"
+   ],
+   "answer": "Geologist Larksbane at Cenarion Hold in Silithus is asking for the fragments."
+  },
+  {
+   "q": "how many Twilight Tablet Fragments does Larksbane need?",
+   "aliases": [
+    "how many fragments",
+    "tablet fragments count"
+   ],
+   "answer": "Geologist Larksbane wants you to collect eight Twilight Tablet Fragments."
+  },
+  {
+   "q": "where is Geologist Larksbane?",
+   "aliases": [
+    "find Larksbane",
+    "Larksbane location"
+   ],
+   "answer": "Geologist Larksbane is at Cenarion Hold in Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion hold",
+  "geologist larksbane",
+  "larksbane",
+  "silithus",
+  "twilight mystery",
+  "twilight tablet fragments"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Twilight Mystery"
+ ]
+}

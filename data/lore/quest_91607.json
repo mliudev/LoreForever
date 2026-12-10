@@ -1,0 +1,71 @@
+{
+ "key": "quest:91607",
+ "type": "quest",
+ "name": "Pay Dirt!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   91607
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are carrying a Humongous Crystal that is heavier than it looks. Its true nature is unknown to you, though it seems to be a real prize. You need someone with an eye for valuables to appraise what you have found.",
+ "sections": [
+  {
+   "title": "A Heavy Find",
+   "body": "This Humongous Crystal weighs far more than its size suggests. While it looks valuable, you cannot tell what kind of stone it truly is. Finding an appraiser who knows rare goods is the only way to learn its worth.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Appraiser's Verdict",
+   "body": "The appraiser recognizes the Humongous Crystal as the largest chunk of Azsharite they have ever seen. You mined it straight from a giant, and it is purer than the pieces giants usually leave behind in the hills. Glad to take the heavy prize off your hands, the appraiser offers a generous finder's fee.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Humongous Crystal?",
+   "aliases": [
+    "what is this crystal",
+    "humongous crystal",
+    "pay dirt crystal"
+   ],
+   "answer": "It is a large, unusually heavy hunk of crystal that appears to be a valuable prize. Its true nature is unknown until someone with an eye for valuables can appraise it."
+  },
+  {
+   "q": "What am I supposed to do with the Humongous Crystal?",
+   "aliases": [
+    "what to do with crystal",
+    "pay dirt",
+    "who wants the crystal"
+   ],
+   "answer": "You need to find someone with an eye for valuables to appraise the crystal and tell you what you have really found."
+  },
+  {
+   "q": "Why is the crystal so hard to carry?",
+   "aliases": [
+    "why crystal heavy",
+    "heavy crystal"
+   ],
+   "answer": "The large hunk of crystal is even heavier than it looks, making it a burden to haul around."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "appraise",
+  "azsharite",
+  "crystal",
+  "giant",
+  "humongous crystal",
+  "pay dirt"
+ ],
+ "related": [
+  "quest:3602"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Pay Dirt!"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:97319",
+ "type": "quest",
+ "name": "A Cousin Abroad",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97319
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Someone's cousin on Kalimdor has been fighting his way through the most dangerous places on the continent. Word is that he headed for Mount Hyjal next. You are asked to track him down there and make sure he is still alive.",
+ "sections": [
+  {
+   "title": "A reckless journey",
+   "body": "A relative of the one who sent you has been seeking out the worst dangers across Kalimdor. Last anyone heard, he set out for Mount Hyjal, though his kin thinks the whole affair is foolish. If your travels take you to that mountain, look for the missing cousin and see that he has survived.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where did the cousin go?",
+   "aliases": [
+    "where is the cousin",
+    "cousin location",
+    "where to find him"
+   ],
+   "answer": "He was last heard heading toward Mount Hyjal on Kalimdor. You will need to search for him somewhere on the mountain."
+  },
+  {
+   "q": "Why is he on Mount Hyjal?",
+   "aliases": [
+    "why did he go to hyjal",
+    "what is he doing there"
+   ],
+   "answer": "He has been cutting his way through the most dangerous sites on Kalimdor, and Mount Hyjal is his latest stop. His relative considers the whole venture a waste of time."
+  },
+  {
+   "q": "What am I supposed to do for this quest?",
+   "aliases": [
+    "what is the goal",
+    "cousin abroad objective"
+   ],
+   "answer": "You are asked to find the missing cousin on Mount Hyjal and make sure he has not been killed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a cousin abroad",
+  "cousin",
+  "kalimdor",
+  "missing",
+  "mount hyjal"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Cousin Abroad"
+ ]
+}

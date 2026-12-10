@@ -1,0 +1,74 @@
+{
+ "key": "quest:97029",
+ "type": "quest",
+ "name": "Eluvi'ana",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97029
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry a blade that catches the eye of an appraiser who recognizes its make. Having already seen the ancient hilt you brought before, they suspect this sword is Eluvi'ana, the twin of Eluvi'tor. Both weapons were forged by the master magesmith Luminarian, and the appraiser asks to inspect your blade.",
+ "sections": [
+  {
+   "title": "A Twin Blade",
+   "body": "After you brought in an ancient hilt, another artifact in your possession draws attention. The appraiser believes your sword is Eluvi'ana, crafted by the master magesmith Luminarian. It is thought to be the twin of Eluvi'tor, the blade that once belonged to the hilt you found. They ask to examine the weapon closely to be certain of its origin.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Appraiser's Verdict",
+   "body": "The inspection confirms that your sword is indeed Eluvi'ana. It has been missing for centuries and was long thought lost. Though its magic feels weak now, the blade still holds a deadly edge for battle. You are urged to keep the priceless artifact safe, in case a way is found to restore both twin blades.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who made Eluvi'ana?",
+   "aliases": [
+    "who forged eluviana",
+    "luminarian",
+    "who is the magesmith"
+   ],
+   "answer": "Eluvi'ana was created by a master magesmith named Luminarian. The same magesmith also forged its twin blade, Eluvi'tor."
+  },
+  {
+   "q": "What is Eluvi'tor?",
+   "aliases": [
+    "eluvitor",
+    "twin blade",
+    "ancient hilt"
+   ],
+   "answer": "Eluvi'tor is the twin blade to Eluvi'ana, also crafted by Luminarian. Its ancient hilt was brought to the appraiser earlier."
+  },
+  {
+   "q": "Why does the appraiser want to see my sword?",
+   "aliases": [
+    "why inspect blade",
+    "what is this quest"
+   ],
+   "answer": "The appraiser recognizes the craftsmanship from the ancient hilt you brought before. They want to inspect your sword to confirm whether it is the priceless artifact Eluvi'ana."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ancient hilt",
+  "artifact",
+  "eluvi'ana",
+  "eluvi'tor",
+  "eluviana",
+  "eluvitor",
+  "luminarian",
+  "magesmith",
+  "twin blades"
+ ],
+ "related": [
+  "quest:93161"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Eluvi'ana"
+ ]
+}

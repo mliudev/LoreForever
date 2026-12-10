@@ -1,0 +1,65 @@
+{
+ "key": "quest:100360",
+ "type": "quest",
+ "name": "You're Hired!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   100360
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Shipments to Three Corners in Redridge Mountains have fallen behind schedule. Marcy Baker is looking for reliable hands to carry three stocked crates and get deliveries back on track. She is offering extra coin beyond the usual pay for anyone willing to put in the legwork.",
+ "sections": [
+  {
+   "title": "Behind on Deliveries",
+   "body": "Marcy Baker needs you to bring three stocked crates to Three Corners in Redridge Mountains. Work has piled up, and the usual per-delivery pay is not enough to clear the backlog. She promises extra coin and proper recognition if you finish the run.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking for deliveries?",
+   "aliases": [
+    "who is marcy baker",
+    "who gives this quest"
+   ],
+   "answer": "Marcy Baker at Three Corners in Redridge Mountains is looking for help with late shipments."
+  },
+  {
+   "q": "what needs to be delivered?",
+   "aliases": [
+    "how many crates",
+    "what are the shipments"
+   ],
+   "answer": "You need to deliver three stocked crates to Marcy Baker at Three Corners."
+  },
+  {
+   "q": "why is she paying extra?",
+   "aliases": [
+    "what is the pay",
+    "why extra coin"
+   ],
+   "answer": "Deliveries have fallen behind schedule, so she is offering extra coin and recognition on top of the usual pay."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliveries",
+  "marcy baker",
+  "redridge mountains",
+  "shipments",
+  "stocked crates",
+  "three corners"
+ ],
+ "related": [
+  "subzone:three-corners",
+  "zone:redridge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: You're Hired!"
+ ]
+}

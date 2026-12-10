@@ -1,0 +1,67 @@
+{
+ "key": "quest:96322",
+ "type": "quest",
+ "name": "A Revenge Now Bitter",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96322
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Felflick has helped you cripple the Ashen Reign, and now the demon wants his freedom in return. You've slain their leaders and broken their hold here with his aid. Now you must speak with Felflick to settle your end of the bargain.",
+ "sections": [
+  {
+   "title": "Felflick's End of the Deal",
+   "body": "With Felflick's help, you have dismantled the Ashen Reign and struck down their leaders. The demon is pleased with how easily you carried out the slaughter. Now Felflick expects you to honor your side of the agreement and set him free.",
+   "spoiler": 0
+  },
+  {
+   "title": "Reporting to the Crow",
+   "body": "You walk away from Felflick without granting his freedom, and you tell the crow what you learned. The crow is amused that you outsmarted a demon and hopes Felflick never escapes. Hearing the name Blackthorne catches the crow's interest, though the immediate threat here is stemmed for now.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Felflick?",
+   "aliases": [
+    "felflick",
+    "who is the demon"
+   ],
+   "answer": "Felflick is a demon who helped you dismantle the Ashen Reign and take out their leaders. He now expects you to uphold your end of the deal and grant him his freedom."
+  },
+  {
+   "q": "What happened to the Ashen Reign?",
+   "aliases": [
+    "ashen reign",
+    "who are the ashen reign"
+   ],
+   "answer": "With Felflick's help, you killed their leaders and crippled their operations here."
+  },
+  {
+   "q": "Why does Felflick want to be freed?",
+   "aliases": [
+    "felflick freedom",
+    "why free felflick"
+   ],
+   "answer": "Felflick believes he has earned his freedom by helping you bring down the Ashen Reign. He is waiting for you to honor your side of the bargain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a revenge now bitter",
+  "ashen reign",
+  "blackthorne",
+  "crow",
+  "demon",
+  "felflick"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Revenge Now Bitter"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:7001",
+ "type": "quest",
+ "name": "Empty Stables",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7001
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Frostwolf Stable Master in Alterac Valley needs a Frostwolf brought back to the stables. You are given a Frostwolf Muzzle to tame a wild wolf out in the valley. Once the beast is tamed, it will follow you back to the stable master.",
+ "sections": [
+  {
+   "title": "Taming a Frostwolf",
+   "body": "Out in Alterac Valley, you seek out a Frostwolf and approach it with the Frostwolf Muzzle. Using the muzzle tames the beast so it follows at your heels. Lead the wolf back to the Frostwolf Stable Master and speak with them when you arrive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "How do I tame the Frostwolf?",
+   "aliases": [
+    "tame frostwolf",
+    "use frostwolf muzzle",
+    "how to catch frostwolf"
+   ],
+   "answer": "Find a Frostwolf in Alterac Valley and get close to it. Use the Frostwolf Muzzle when you are near the wolf to tame it."
+  },
+  {
+   "q": "What happens after the Frostwolf is tamed?",
+   "aliases": [
+    "frostwolf follow",
+    "after taming wolf",
+    "where to take frostwolf"
+   ],
+   "answer": "Once tamed, the Frostwolf will follow you back to the Frostwolf Stable Master in Alterac Valley."
+  },
+  {
+   "q": "Who do I speak with after bringing the wolf back?",
+   "aliases": [
+    "who to talk to",
+    "frostwolf stable master",
+    "finish empty stables"
+   ],
+   "answer": "Speak with the Frostwolf Stable Master once you have led the tamed Frostwolf back to them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac valley",
+  "empty stables",
+  "frostwolf",
+  "frostwolf muzzle",
+  "frostwolf stable master",
+  "tame"
+ ],
+ "related": [
+  "zone:alteracvalley"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Empty Stables"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "key": "quest:1682",
+ "type": "quest",
+ "name": "Grey Iron Weapons",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1682
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A smith has forged grey iron weapons from the new umbral ore you brought. The blades are fresh off the anvil, and you are invited to take your pick.",
+ "sections": [
+  {
+   "title": "Fresh From the Anvil",
+   "body": "The smith has been hard at work with the new umbral ore you delivered. Now a fresh batch of grey iron weapons rests by the anvil, and you may choose whichever one suits you best.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the grey iron weapons made from?",
+   "aliases": [
+    "umbral ore weapons",
+    "what ore",
+    "grey iron material"
+   ],
+   "answer": "They are forged from the new umbral ore you brought to the smith."
+  },
+  {
+   "q": "Who forged the grey iron weapons?",
+   "aliases": [
+    "who made these",
+    "the smith",
+    "who forged them"
+   ],
+   "answer": "A smith hammered them out on the anvil using the umbral ore you delivered."
+  },
+  {
+   "q": "Why are the weapons offered to me?",
+   "aliases": [
+    "why take my pick",
+    "what do i get",
+    "grey iron weapons quest"
+   ],
+   "answer": "You brought the new umbral ore to the smith, who now lets you choose one of the finished weapons."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anvil",
+  "grey iron",
+  "grey iron weapons",
+  "smith",
+  "umbral ore",
+  "weapons"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Grey Iron Weapons"
+ ]
+}

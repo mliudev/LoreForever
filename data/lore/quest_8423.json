@@ -1,0 +1,69 @@
+{
+ "key": "quest:8423",
+ "type": "quest",
+ "name": "Warrior Kinship",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8423
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Fallen Hero of the Horde wants to test your strength before asking more of you. He tells of Rexxar, who once proved his blades' sharpness by slaying a helboar in one swift blow. Now the Hero asks you to hunt seven helboar in the Blasted Lands and return to him.",
+ "sections": [
+  {
+   "title": "A Test of Strength",
+   "body": "In the Blasted Lands, the Fallen Hero of the Horde looks you over and sees a capable fighter. Before he will trust you with an honorable duty, he needs to see what you can do. He recalls how Rexxar measured his blades against the helboar, felling a beast with a single strike. Hunting seven of those creatures in the Blasted Lands will show the Hero whether your strength is enough.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to hunt helboar?",
+   "aliases": [
+    "who gives warrior kinship",
+    "fallen hero of the horde",
+    "who is the hero"
+   ],
+   "answer": "The Fallen Hero of the Horde is testing your strength. He wants to be sure of you before he asks for an honorable service."
+  },
+  {
+   "q": "Why does the Fallen Hero mention Rexxar?",
+   "aliases": [
+    "why rexxar",
+    "rexxar helboar",
+    "what did rexxar do"
+   ],
+   "answer": "It is told that Rexxar tested the sharpness of his blades by slaying a helboar with one swift strike. The Fallen Hero uses that same measure to judge your strength."
+  },
+  {
+   "q": "What do I need to do in the Blasted Lands?",
+   "aliases": [
+    "warrior kinship objective",
+    "how many helboar",
+    "where to kill helboar"
+   ],
+   "answer": "You need to slay seven helboar in the Blasted Lands and then return to the Fallen Hero of the Horde."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted lands",
+  "fallen hero of the horde",
+  "helboar",
+  "horde",
+  "rexxar",
+  "warrior kinship"
+ ],
+ "related": [
+  "npc:fallen-hero-of-the-horde",
+  "zone:blastedlands",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Warrior Kinship"
+ ]
+}

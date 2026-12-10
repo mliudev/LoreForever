@@ -27,27 +27,73 @@ local function itemTarget(it) return UI._itemTarget(it) end
 local function note(text) return UI._note(text) end
 local function showToast(text) return UI._showToast(text) end
 
--- The queue: opens above the player, over the sidebar. What's playing, what's next (reorder, remove, Clear), what
--- already played.
-local PL_ROW = 24
-local SUB_H = 13   -- a row's second line, its grey words (UI.RowTag)
+-- The queue (LOR-1762 3A): opens in the wide right reading pane, preserving the left navigation sidebar.
+-- Shows what's playing, what's next (reorder, remove, Clear all), and what already played.
+local PL_ROW = 26
+local SUB_H = 14   -- a row's second line, its grey words (UI.RowTag)
+local ROW_GAP = 4
 local QUEUE_SEARCH_FROM = 6   -- the queue gets a search box once it holds more than this
 
+local function queuePaneWidth()
+  local w = UI.plView and tonumber(UI.plView:GetWidth()) or 0
+  if w <= 0 then
+    local fw = UI.frame and tonumber(UI.frame:GetWidth()) or 820
+    w = fw - ((UI.CHAT_X or (SIDE_W + 14)) - 4) - (UI.BOOK_R or 36)
+  end
+  return math.max(320, w)
+end
+
+local function queueRowWidth()
+  return math.max(240, queuePaneWidth() - 44)
+end
+
+local function queueBackLabel()
+  local tab = UI.tab
+  if tab == "found" then return "\226\128\185 " .. string.format(L["Back to %s"], L["Found"])
+  elseif tab == "here" then return "\226\128\185 " .. L["Back to the conversation"]
+  elseif tab == "road" then return "\226\128\185 " .. L["Back to the Road"]
+  elseif tab == "story" then return "\226\128\185 " .. L["Back to Storylines"]
+  end
+  return L["Back"]
+end
+
+function UI.NowPlayLabelAndTip()
+  local pl, playing = UI.pl, UI.speaking
+  local transport = UI.TransportState()
+  if UI.PlayerSolo() then
+    if playing then
+      return transport and L["Pause"] or L["Stop"], transport and L["Pause"] or L["Stop narration"]
+    end
+    return L["Play"], L["Resume starts at the previous audio segment."]
+  end
+  if pl.state == "playing" then
+    return transport and L["Pause"] or L["Stop"], transport and L["Pause your playlist"] or L["Stop narration"]
+  end
+  return transport and L["Play"] or L["Restart"],
+    transport and L["Resume starts at the previous audio segment."] or L["Click to play it from the start"]
+end
+
 function UI.CreatePlaylist(view)
-  -- An opaque parchment sheet over the sidebar that takes the clicks, so the list underneath can't be pressed
-  -- through it.
-  local sheet = CreateFrame("Frame", nil, view)
-  sheet:SetPoint("TOPLEFT", 8, -60)
-  sheet:SetPoint("BOTTOMRIGHT", view, "BOTTOMLEFT", SIDE_W, DOCK_H)
-  sheet:SetFrameLevel(view:GetFrameLevel() or 1)
-  sheet:EnableMouse(true)
-  T.Parchment(sheet, "left")
+  -- Right-page parchment covering the right reading pane (matching History, Found and Journey) while the left
+  -- sidebar stays visible and interactive.
+  T.Parchment(view, "right")
+  T.CoverChat(view)
   -- What's written on it goes on a frame over it (a frame's own text and lines draw under its child frames).
   local page = CreateFrame("Frame", nil, view)
   page:SetAllPoints(view)
-  local close = T.InkClose(view, 20)   -- (on paper: the ink ×, not the game's red one; 11/4)
-  close:SetPoint("TOPRIGHT", view, "TOPLEFT", SIDE_W - 10, -70)
-  close:SetFrameLevel((sheet:GetFrameLevel() or 1) + 5)
+
+  local title = Header(page, L["Playlist"], true)
+  title:SetPoint("TOPLEFT", 14, -10)
+  title.rule:ClearAllPoints()
+  title.rule:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -4)
+  title.rule:SetPoint("RIGHT", page, "RIGHT", -14, 0)
+
+  local close = PanelButton(view, "paper")
+  close:SetHeight(22)
+  close:SetPoint("TOPRIGHT", view, "TOPRIGHT", -12, -8)
+  close:SetFrameLevel((view:GetFrameLevel() or 1) + 5)
+  close:SetText(L["Back"])
+  close:SetWidth(90)
   close:SetScript("OnClick", function() UI.ShowQueue(false) end)
   close:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_TOP")
@@ -56,26 +102,65 @@ function UI.CreatePlaylist(view)
   end)
   close:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
-  local head = Header(page, L["Now playing"], true)
-  head:SetPoint("TOPLEFT", 16, -72)
+  local head = T.Ink(page:CreateFontString(nil, "OVERLAY", T.font.small), "inkAccent")
+  head:SetPoint("TOPLEFT", 14, -40)
+  head:SetJustifyH("LEFT")
+  head:SetText(L["Now playing"])
   local count = Faint(page:CreateFontString(nil, "OVERLAY", T.font.small))
-  count:SetPoint("LEFT", head, "RIGHT", 6, 0)
-  local now = TextButton(view, SIDE_W - 20, 26, T.font.body, T.color.inkNow, true)
-  now:SetPoint("TOPLEFT", 10, -92)
-  now.text:SetPoint("TOPLEFT", 26, -2)
-  now.text:SetPoint("TOPRIGHT", -4, -2)
-  now.text:SetHeight(22)
+  count:SetPoint("LEFT", head, "RIGHT", 8, 0)
+
+  local now = TextButton(view, 400, 50, T.font.body, T.color.inkNow, true)
+  now:ClearAllPoints()
+  now:SetPoint("TOPLEFT", view, "TOPLEFT", 14, -56)
+  now:SetPoint("TOPRIGHT", view, "TOPRIGHT", -14, -56)
+  now:SetHeight(50)
+  now.outline = T.Outline(now, "inkRim")
+
+  local nowPlay = PanelButton(now, "paper")
+  nowPlay:SetHeight(24)
+  nowPlay:SetWidth(72)
+  nowPlay:SetPoint("RIGHT", now, "RIGHT", -10, 0)
+  nowPlay:SetText(L["Pause"])
+  nowPlay:SetScript("OnClick", function()
+    if UI.PlayerSolo() then UI.PlayerPlay() else UI.PlaylistToggle() end
+  end)
+  nowPlay:SetScript("OnEnter", function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_TOP")
+    GameTooltip:AddLine(self.tip or L["Play"])
+    GameTooltip:Show()
+  end)
+  nowPlay:SetScript("OnLeave", function() GameTooltip:Hide() end)
+
+  local icon = now:CreateTexture(nil, "ARTWORK")
+  icon:SetSize(24, 24)
+  icon:SetPoint("LEFT", 10, 0)
+  icon:SetTexture("Interface\\Buttons\\UI-SpellbookIcon-NextPage-Up")
+
+  now.text:ClearAllPoints()
+  now.text:SetPoint("TOPLEFT", 42, -7)
+  now.text:SetPoint("RIGHT", nowPlay, "LEFT", -10, 0)
+  now.text:SetHeight(18)
   if now.text.SetWordWrap then now.text:SetWordWrap(false) end
+
   local nowSub = Faint(now:CreateFontString(nil, "OVERLAY", T.font.small))
-  nowSub:SetPoint("TOPLEFT", now.text, "BOTTOMLEFT", 0, 2)
-  nowSub:SetPoint("TOPRIGHT", now.text, "BOTTOMRIGHT", 0, 2)
+  nowSub:SetPoint("TOPLEFT", now.text, "BOTTOMLEFT", 0, -2)
+  nowSub:SetPoint("RIGHT", nowPlay, "LEFT", -10, 0)
+  nowSub:SetHeight(14)
   nowSub:SetJustifyH("LEFT")
   if nowSub.SetWordWrap then nowSub:SetWordWrap(false) end
   nowSub:Hide()
-  local icon = now:CreateTexture(nil, "ARTWORK")
-  icon:SetSize(18, 18)
-  icon:SetPoint("TOPLEFT", 4, -4)
-  icon:SetTexture("Interface\\Buttons\\UI-SpellbookIcon-NextPage-Up")
+
+  local nowTrack = T.Area(now, "meterTrack", "ARTWORK")
+  nowTrack:SetPoint("BOTTOMLEFT", 42, 5)
+  nowTrack:SetPoint("RIGHT", nowPlay, "LEFT", -10, 0)
+  nowTrack:SetHeight(3)
+  nowTrack:Hide()
+  local nowFill = T.Area(now, "gilt", "OVERLAY")
+  nowFill:SetPoint("TOPLEFT", nowTrack, "TOPLEFT")
+  nowFill:SetHeight(3)
+  nowFill:SetWidth(1)
+  nowFill:Hide()
+
   -- A story outside the queue on top (UI.RefreshPlaylist): pause it or pick it up again, as the player's Play does.
   now:SetScript("OnClick", function()
     if UI.PlayerSolo() then UI.PlayerPlay() else UI.PlaylistToggle() end
@@ -91,75 +176,91 @@ function UI.CreatePlaylist(view)
   now:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
   local upHead = Header(page, L["Up next"], true)
-  upHead:SetPoint("TOPLEFT", 16, -130)
+  upHead:SetPoint("TOPLEFT", 14, -120)
+  upHead.rule:ClearAllPoints()
+  upHead.rule:SetPoint("TOPLEFT", upHead, "BOTTOMLEFT", 0, -4)
+  upHead.rule:SetPoint("RIGHT", page, "RIGHT", -14, 0)
+
   local clear = PanelButton(view, "paper")
   clear:SetHeight(20)
   clear:SetText(L["Clear all"])
   local cw = clear.GetTextWidth and tonumber(clear:GetTextWidth())
-  clear:SetWidth(math.max(66, math.min(120, (cw or 46) + 20)))   -- "Alles löschen" runs wider than the English
-  clear:SetPoint("TOPRIGHT", view, "TOPLEFT", SIDE_W - 10, -126)
+  clear:SetWidth(math.max(66, math.min(140, (cw or 46) + 22)))   -- "Alles löschen" runs wider than the English
+  clear:SetPoint("TOPRIGHT", view, "TOPRIGHT", -14, -117)
   clear:SetScript("OnClick", function() UI.QueueClearAll() end)
   clear:SetScript("OnEnter", function(self)
-    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+    GameTooltip:SetOwner(self, "ANCHOR_TOP")
     GameTooltip:AddLine(L["Empty the playlist"])
     GameTooltip:Show()
   end)
   clear:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
   local sf = CreateFrame("ScrollFrame", "LoreForeverPlaylistScroll", view, "UIPanelScrollFrameTemplate")
-  sf:SetPoint("TOPLEFT", 10, -152)
-  sf:SetPoint("BOTTOMRIGHT", view, "BOTTOMLEFT", SIDE_W - 26, DOCK_H + 30)   -- room for a two-line note under it
+  sf:SetPoint("TOPLEFT", 12, -146)
+  sf:SetPoint("BOTTOMRIGHT", view, "BOTTOMRIGHT", -30, 32)   -- room for the bottom hint note
   local content = CreateFrame("Frame", nil, sf)
-  content:SetSize(SIDE_W - 40, 100)
+  content:SetSize(queueRowWidth(), 100)
   sf:SetScrollChild(content)
   T.PaperScroll(sf)
 
-  -- Empty state: what the queue is for and how to fill it.
+  -- Empty state: centered in the wide right pane, pointing to current zone narration and Found.
   local empty = CreateFrame("Frame", nil, view)
-  empty:SetPoint("TOPLEFT", 16, -76)
-  empty:SetPoint("BOTTOMRIGHT", view, "BOTTOMLEFT", SIDE_W - 8, DOCK_H + 20)
+  empty:SetPoint("TOPLEFT", 20, -48)
+  empty:SetPoint("BOTTOMRIGHT", view, "BOTTOMRIGHT", -20, 20)
   local e1 = T.Ink(empty:CreateFontString(nil, "OVERLAY", T.font.heading), "inkAccent")
-  e1:SetPoint("TOP", 0, -20)
+  e1:SetPoint("TOP", 0, -48)
   e1:SetText(L["Your playlist is empty."])
   local e2 = Faint(empty:CreateFontString(nil, "OVERLAY", T.font.small))
   e2:SetPoint("TOP", e1, "BOTTOM", 0, -10)
-  e2:SetWidth(SIDE_W - 40)
+  e2:SetWidth(360)
   e2:SetJustifyH("CENTER")
   e2:SetText(L["Press + on any narration to add it here, or Shift-click it. They play in order, one after another."])
+  local playZone = PanelButton(empty, "paper")
+  playZone:SetHeight(24)
+  playZone:SetScript("OnClick", function() UI.PlayerPlay() end)
+  playZone:Hide()
   local go = PanelButton(empty, "paper")
-  go:SetHeight(22)
+  go:SetHeight(24)
   go:SetText(L["Open Found"])
   local gw = go.GetTextWidth and tonumber(go:GetTextWidth())
-  go:SetWidth(math.max(150, math.min(SIDE_W - 30, (gw or 120) + 24)))
-  go:SetPoint("TOP", e2, "BOTTOM", 0, -14)
+  go:SetWidth(math.max(120, math.min(220, (gw or 96) + 24)))
+  go:SetPoint("TOP", e2, "BOTTOM", 0, -16)
   go:SetScript("OnClick", function() UI.ShowTab("found") end)
 
   local note = Faint(page:CreateFontString(nil, "OVERLAY", T.font.small))
-  note:SetPoint("BOTTOMLEFT", 16, DOCK_H + 8)
-  note:SetWidth(SIDE_W - 20)
-  note:SetJustifyH("LEFT")   -- two lines in some languages, growing upwards
+  note:SetPoint("BOTTOMLEFT", 14, 10)
+  note:SetPoint("BOTTOMRIGHT", -14, 10)
+  note:SetJustifyH("LEFT")
   -- (it names the playlist button, not a "+"; a pack with the older wording keeps its own words: 11/4)
   note:SetText(ns.Lang.Reworded("Add more with the playlist button on the pages in Found.",
     "Add more with + on the pages in Found.") or L["Add more with the playlist button on the pages in Found."])
 
   -- Over "Up next" once the queue is long (UI.RefreshPlaylist): filters Up next and Earlier by title.
-  local search = UI.SearchBox(view, SIDE_W - 24, function() UI.RefreshPlaylist() end, sf, true)
-  search:SetPoint("TOPLEFT", 12, -124)
+  local search = UI.SearchBox(view, 260, function() UI.RefreshPlaylist() end, sf, true)
+  search:SetPoint("TOPLEFT", 14, -114)
+  search:SetPoint("TOPRIGHT", view, "TOPRIGHT", -14, -114)
   search:Hide()
 
-  UI.plUI = { head = head, count = count, now = now, nowSub = nowSub, upHead = upHead, clear = clear, scroll = sf,
-    content = content, empty = empty, note = note, close = close, go = go, search = search, view = view, rows = {} }
+  view:SetScript("OnSizeChanged", function(self)
+    if self:IsShown() then UI.RefreshPlaylist() end
+  end)
+
+  UI.plUI = { title = title, head = head, count = count, now = now, nowPlay = nowPlay, nowSub = nowSub,
+    nowTrack = nowTrack, nowFill = nowFill, upHead = upHead, clear = clear, scroll = sf, content = content,
+    empty = empty, e2 = e2, playZone = playZone, note = note, close = close, go = go, search = search,
+    view = view, rows = {} }
 end
 
 local function playlistRow(i)
   local P = UI.plUI
   local row = P.rows[i]
   if row then return row end
-  row = TextButton(P.content, SIDE_W - 40, PL_ROW, T.font.small, nil, true)
+  row = TextButton(P.content, queueRowWidth(), PL_ROW, T.font.control, T.color.cardFill, true)
+  row.outline = T.Outline(row, "inkRim")
   if row.text.SetWordWrap then row.text:SetWordWrap(false) end
   row.num = Faint(row:CreateFontString(nil, "OVERLAY", T.font.small))
-  row.num:SetPoint("TOPLEFT", 2, -6)
-  row.num:SetWidth(16)
+  row.num:SetPoint("TOPLEFT", 6, -6)
+  row.num:SetWidth(20)
   row.num:SetJustifyH("RIGHT")
   row:SetScript("OnClick", function(self)
     if self.index then UI.PlaylistJump(self.index) elseif self.earlier then UI.PlayEarlier(self.earlier) end
@@ -172,14 +273,16 @@ local function playlistRow(i)
     GameTooltip:Show()
   end)
   row:SetScript("OnLeave", function() GameTooltip:Hide() end)
-  -- Move up, move down and remove: small signs drawn in the page's ink (our own art, Media/Paper: Up, flipped for
-  -- down, and Cross), a faint oxblood wash under the mouse (the palette of 11/3).
+  -- Move up, move down and remove: small boxed signs drawn in the page's ink (Media/Paper: Up, flipped for down, Cross).
   local function small(art, onClick, tip, flip)
     local b = CreateFrame("Button", nil, row)
-    b:SetSize(20, 20)
+    b:SetSize(22, 22)
+    local fill = T.Area(b, "tileFill", "BACKGROUND")
+    fill:SetAllPoints()
+    b.outline = T.Outline(b, "inkRim")
     local sign = b:CreateTexture(nil, "ARTWORK")
     sign:SetTexture(T.PAPER_ART .. art)
-    sign:SetSize(14, 14)
+    sign:SetSize(12, 12)
     sign:SetPoint("CENTER")
     if flip then sign:SetTexCoord(0, 1, 1, 0) end
     sign:SetVertexColor(T.rgba(T.color.inkAccent))
@@ -188,7 +291,7 @@ local function playlistRow(i)
     T.Fill(hl, "inkHover")
     b:SetScript("OnClick", function(self) onClick(self.index) end)
     b:SetScript("OnEnter", function(self)
-      GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+      GameTooltip:SetOwner(self, "ANCHOR_TOP")
       GameTooltip:AddLine(tip)
       GameTooltip:Show()
     end)
@@ -196,11 +299,11 @@ local function playlistRow(i)
     return b
   end
   row.remove = small("Cross", function(at) UI.PlaylistRemove(at) end, L["Remove from playlist"])
-  row.remove:SetPoint("TOPRIGHT", -2, -2)
+  row.remove:SetPoint("RIGHT", row, "RIGHT", -6, 0)
   row.down = small("Up", function(at) UI.PlaylistMove(at, 1) end, L["Move down"], true)
-  row.down:SetPoint("RIGHT", row.remove, "LEFT", -2, 0)
+  row.down:SetPoint("RIGHT", row.remove, "LEFT", -4, 0)
   row.up = small("Up", function(at) UI.PlaylistMove(at, -1) end, L["Move up"])
-  row.up:SetPoint("RIGHT", row.down, "LEFT", -2, 0)
+  row.up:SetPoint("RIGHT", row.down, "LEFT", -4, 0)
   -- The row's few grey words on a line of their own (UI.RowTag; Design Lead, #3600).
   row.sub = Faint(row:CreateFontString(nil, "OVERLAY", T.font.small))
   if row.sub.SetWordWrap then row.sub:SetWordWrap(false) end
@@ -271,18 +374,45 @@ function UI.QueueLine(limit)
   end
 end
 
+local function updateNowBar(P)
+  if not (P and P.nowTrack and P.nowFill) then return end
+  local pl = UI.pl
+  local transport = UI.TransportState()
+  local share
+  if transport and transport.duration and transport.duration > 0 then
+    share = transport.offset / transport.duration
+  elseif #pl.items > 0 and not UI.PlayerSolo() then
+    share = UI.ListLineShare()
+  end
+  local show = share ~= nil and P.now:IsShown()
+  P.nowTrack:SetShown(show)
+  P.nowFill:SetShown(show)
+  if not show then return end
+  local w = tonumber(P.nowTrack:GetWidth()) or 0
+  if w <= 2 then w = math.max(100, queuePaneWidth() - 170) end
+  P.nowFill:SetWidth(math.max(1, w * math.min(1, math.max(0, share))))
+end
+
 function UI.RefreshPlaylist()
   local P, pl = UI.plUI, UI.pl
   if not P then return end
+  -- Update contextual back button ("‹ Back to Found" etc.) and keep it neatly sized for every locale.
+  local backText = queueBackLabel()
+  P.close:SetText(backText)
+  local bw = P.close.GetTextWidth and tonumber(P.close:GetTextWidth())
+  P.close:SetWidth(math.max(76, math.min(240, (bw or 80) + 22)))
+
   local n, cur = #pl.items, pl.items[pl.pos]
   -- A story outside the queue, playing or paused, is on top as what plays (Mike, 2026-10-19: "show the current
   -- narration in the queue and to be able to clear the queue"); the queue's own current item waits under Up next.
   -- Earlier stays for the session (LOR-1388), so the list shows with only that too.
   local solo = UI.PlayerSolo()
+  local hasNow = solo ~= nil or cur ~= nil
   local list = n > 0 or solo ~= nil or #pl.earlier > 0
-  for _, w in ipairs({ P.head, P.head.rule, P.count, P.now, P.upHead, P.upHead.rule, P.clear, P.scroll }) do
+  for _, w in ipairs({ P.head, P.count, P.upHead, P.upHead.rule, P.clear, P.scroll }) do
     w:SetShown(list)
   end
+  P.now:SetShown(list and hasNow)
   P.note:SetShown(list)
   P.empty:SetShown(not list)
   -- A search box over "Up next" when the queue is long, or while it's in use; the list moves down for it.
@@ -290,22 +420,53 @@ function UI.RefreshPlaylist()
   local searching = list and search:Active()
   local boxShown = list and (searching or n > QUEUE_SEARCH_FROM)
   search:SetShown(boxShown)
-  local nowTag   -- (the Now playing row's grey words, set below: a second line, and the list moves down for it)
-  local drop = boxShown and 28 or 0
+  local nowTag   -- (the Now playing row's grey words, set below)
+  local rw = queueRowWidth()
+  P.content:SetWidth(rw)
   local function place()
-    local d = drop + (nowTag and SUB_H + 4 or 0)
-    P.search:SetPoint("TOPLEFT", 12, -124 - (nowTag and SUB_H + 4 or 0))
-    P.upHead:SetPoint("TOPLEFT", 16, -130 - d)
-    P.clear:SetPoint("TOPRIGHT", P.view, "TOPLEFT", SIDE_W - 10, -126 - d)
-    P.scroll:SetPoint("TOPLEFT", 10, -152 - d)
-    P.now:SetHeight(26 + (nowTag and SUB_H or 0))
-    P.nowSub:SetShown(nowTag and true or false)
+    local nowH = hasNow and (nowTag and 50 or 38) or 0
+    if hasNow then P.now:SetHeight(nowH) end
+    P.nowSub:SetShown(hasNow and nowTag ~= nil)
     P.nowSub:SetText(nowTag and esc(nowTag) or "")
+    local y = hasNow and (56 + nowH + 10) or 60
+    if boxShown then
+      P.search:ClearAllPoints()
+      P.search:SetPoint("TOPLEFT", 14, -y)
+      P.search:SetPoint("TOPRIGHT", P.view, "TOPRIGHT", -14, -y)
+      y = y + 30
+    end
+    P.upHead:ClearAllPoints()
+    P.upHead:SetPoint("TOPLEFT", 14, -y)
+    P.clear:ClearAllPoints()
+    P.clear:SetPoint("TOPRIGHT", P.view, "TOPRIGHT", -14, -y + 3)
+    P.scroll:ClearAllPoints()
+    P.scroll:SetPoint("TOPLEFT", 12, -(y + 24))
+    P.scroll:SetPoint("BOTTOMRIGHT", P.view, "BOTTOMRIGHT", -30, 32)
   end
-  place()
   if not list then
     if search:Active() then search:Clear() end
     for _, r in ipairs(P.rows) do r:Hide() end
+    -- Empty state buttons: offer "Play <Current Zone>" beside "Open Found" when the current zone has narration.
+    local zt = UI.ZoneTarget and UI.ZoneTarget()
+    local canZone = zt and zt.label and ns.Voice and ns.Voice.HasAudio and ns.Voice.HasAudio(zt.key)
+    P.playZone:SetShown(canZone and true or false)
+    local gw = P.go.GetTextWidth and tonumber(P.go:GetTextWidth())
+    local goW = math.max(110, math.min(200, (gw or 90) + 24))
+    P.go:SetWidth(goW)
+    P.go:ClearAllPoints()
+    if canZone then
+      P.playZone:SetText(string.format(L["Play %s"], esc(zt.label)))
+      local pw = P.playZone.GetTextWidth and tonumber(P.playZone:GetTextWidth())
+      local playW = math.max(110, math.min(240, (pw or 110) + 24))
+      P.playZone:SetWidth(playW)
+      local totalW = playW + 10 + goW
+      P.playZone:ClearAllPoints()
+      P.playZone:SetPoint("TOPLEFT", P.e2, "BOTTOM", -math.floor(totalW / 2), -16)
+      P.go:SetPoint("LEFT", P.playZone, "RIGHT", 10, 0)
+    else
+      P.go:SetPoint("TOP", P.e2, "BOTTOM", 0, -16)
+    end
+    updateNowBar(P)
     return
   end
   if solo then
@@ -313,6 +474,11 @@ function UI.RefreshPlaylist()
     P.count:SetText("")
     P.now.full = solo.label
     P.now.text:SetText(INK .. esc(solo.label) .. "|r")   -- (on its gilt row: inkNow)
+    local transport = UI.TransportState()
+    if transport and transport.duration and transport.duration > 0 then
+      local function stamp(s) return string.format("%d:%02d", math.floor(s / 60), math.floor(s % 60)) end
+      nowTag = stamp(transport.offset) .. " / " .. stamp(transport.duration)
+    end
   elseif cur then
     P.head:SetText(pl.state == "playing" and L["Now playing"] or (pl.state == "waiting" and L["Plays next"] or L["Paused"]))
     P.count:SetText(string.format(L["%d of %d"], pl.pos, n))
@@ -326,7 +492,14 @@ function UI.RefreshPlaylist()
     P.now.text:SetText("")
   end
 
-  place()
+  if hasNow then
+    local lbl, tip = UI.NowPlayLabelAndTip()
+    P.nowPlay:SetText(lbl)
+    P.nowPlay.tip = tip
+    local nw = P.nowPlay.GetTextWidth and tonumber(P.nowPlay:GetTextWidth())
+    P.nowPlay:SetWidth(math.max(64, math.min(130, (nw or 46) + 22)))
+  end
+
   -- Up next (numbered, with reorder and remove), then the earlier ones, played or skipped (greyed; click to hear one).
   -- While searching, only matching items show (Earlier only if one of them matches), and the move arrows hide: moving
   -- past items you can't see would be guesswork.
@@ -334,9 +507,17 @@ function UI.RefreshPlaylist()
   -- Rows Stop holds say "Stopped" (the Design Lead's (g)): from the stopped one on, while the list is stopped.
   local stoppedFrom = pl.state == "paused" and n > 0 and (pl.holdAt and UI.PlaylistIndex(pl.holdAt.id) or pl.pos) or nil
   local specs = {}
+  local upCount = 0
   for i = math.max(1, solo and pl.pos or pl.pos + 1), n do
-    if hit(pl.items[i]) then specs[#specs + 1] = { index = i } end
+    if hit(pl.items[i]) then
+      specs[#specs + 1] = { index = i }
+      upCount = upCount + 1
+    end
   end
+  P.upHead:SetText(upCount > 0 and string.format("%s (%d)", L["Up next"], upCount) or L["Up next"])
+  place()
+  updateNowBar(P)
+
   -- Earlier, newest first: this list's played ones, then the session's (pl.earlier: played, or skipped and why).
   local earlier = {}
   for i = pl.pos - 1, 1, -1 do
@@ -346,7 +527,7 @@ function UI.RefreshPlaylist()
     if hit(it) then earlier[#earlier + 1] = { earlier = k, done = true } end
   end
   if #earlier > 0 then
-    specs[#specs + 1] = { header = L["Earlier"] }
+    specs[#specs + 1] = { header = string.format("%s (%d)", L["Earlier"], #earlier) }
     for _, s in ipairs(earlier) do specs[#specs + 1] = s end
   end
   if searching and #specs == 0 then specs[1] = { note = UI.NoMatchText(search) }
@@ -358,38 +539,58 @@ function UI.RefreshPlaylist()
     local row = playlistRow(r)
     row:ClearAllPoints()
     row:SetPoint("TOPLEFT", 0, -y)
+    row:SetWidth(rw)
     row.index, row.earlier = s.index, s.earlier
     local item = s.index and pl.items[s.index] or s.earlier and pl.earlier[s.earlier]
     row.full = item and item.label
     row:EnableMouse(item ~= nil)
     local upcoming = item and not s.done and s.index ~= nil
-    -- Arrows only where they can move something (the first can't go above what's playing, the last can't go lower).
+    -- Card chrome on upcoming tracks, lighter tint on Earlier, plain on section headers & notes.
+    if row.bg then
+      if upcoming then
+        T.Fill(row.bg, "cardFill")
+        row.bg:Show()
+      elseif item and s.done then
+        T.Fill(row.bg, "cardBlank")
+        row.bg:Show()
+      else
+        row.bg:Hide()
+      end
+    end
+    if row.outline then row.outline:SetShown(upcoming and true or false) end
+    -- Arrows only where they can move something (PlaylistMove forbids moving index <= pl.pos).
     row.up:SetShown(upcoming and not searching and s.index > pl.pos + 1 or false)
-    row.down:SetShown(upcoming and not searching and s.index < n or false)
+    row.down:SetShown(upcoming and not searching and s.index > pl.pos and s.index < n or false)
     row.remove:SetShown(upcoming or false)
     row.up.index, row.down.index, row.remove.index = s.index, s.index, s.index
     row.num:SetText(s.index and tostring(s.index) or "")
     local tag = item and not (s.header or s.note) and UI.RowTag(item, s.done, stoppedFrom and s.index and s.index >= stoppedFrom)
-    local h = tag and PL_ROW + SUB_H or PL_ROW
+    local h = (s.header or s.note) and 22 or (tag and (PL_ROW + SUB_H + 2) or (PL_ROW + 2))
     row:SetHeight(h)
     row.text:ClearAllPoints()
-    row.text:SetPoint("TOPLEFT", item and 22 or 4, -2)
-    row.text:SetPoint("TOPRIGHT", upcoming and -70 or -4, -2)
-    row.text:SetHeight(PL_ROW - 4)
+    row.text:SetPoint("TOPLEFT", s.index and 30 or (item and 10 or 4), -4)
+    row.text:SetPoint("TOPRIGHT", upcoming and -88 or -8, -4)
+    row.text:SetHeight(18)
     row.sub:ClearAllPoints()
-    row.sub:SetPoint("TOPLEFT", row.text, "BOTTOMLEFT", 0, 2)
-    row.sub:SetPoint("TOPRIGHT", row, "TOPRIGHT", -4, -(PL_ROW - 2))
+    row.sub:SetPoint("TOPLEFT", row.text, "BOTTOMLEFT", 0, -1)
+    row.sub:SetPoint("TOPRIGHT", upcoming and -88 or -8, -23)
     row.sub:SetShown(tag and true or false)
     row.sub:SetText(tag and esc(tag) or "")
     if s.header then
+      row.text:SetFontObject(T.font.small)
+      T.PaperText(row.text, "inkAccent")
       row.text:SetText(INK_ACCENT .. esc(s.header) .. "|r")
     elseif s.note then
+      row.text:SetFontObject(T.font.small)
+      T.PaperText(row.text, "inkFaded")
       row.text:SetText(INK_FADED .. esc(s.note) .. "|r")
     else
+      row.text:SetFontObject(T.font.body)
+      T.PaperText(row.text, s.done and "inkFaded" or "ink")
       row.text:SetText((s.done and INK_FADED or INK) .. esc(item.label) .. "|r")
     end
     row:Show()
-    y = y + h + (s.header and 4 or 0)
+    y = y + h + (s.header and 2 or ROW_GAP)
   end
   for r = #specs + 1, #P.rows do P.rows[r]:Hide() end
   P.content:SetHeight(math.max(y, 10))
@@ -497,7 +698,7 @@ function UI.PlayerClearStory()
   if not t then return false end
   if UI.speaking then
     ns.Voice.Stop()
-    UI.playToken, UI.speaking, UI.playingId = nil, false, nil
+    UI.playToken, UI.speaking, UI.playingId, UI.playingNpc = nil, false, nil, nil
   end
   UI.progress[t.key] = nil
   UI.activeTarget, UI.resumeTarget, UI.stoppedTarget = nil, nil, nil
@@ -518,6 +719,8 @@ function UI.PlayerOpenStory()
   end
   if not UI.frame:IsShown() then UI.frame:Show() end
   if key and UI.engine.db.entries[key] then
+    if UI.tab ~= "here" and UI.ShowTab then UI.ShowTab("here")
+    elseif UI.ShowQueue then UI.ShowQueue(false, true) end
     if idx then UI.ShowFaq(key, idx, "player") else UI.ShowEntry(key, "player") end
   end
 end
@@ -555,6 +758,49 @@ function UI.ReportableClip()
   if not (c and type(c.pack) == "string" and c.pack:find("^LoreForever_Voice_")) then return nil end
   if UI.speaking and not playingTargetClip(c) then return nil end
   return c
+end
+
+local function lastMatches(t, cur, last)
+  if not last then return false end
+  if UI.speaking then return last.id == UI.playingKey end
+  if t then return last.id == t.key end
+  if cur then return last.id == cur.key or (cur.target and last.id == cur.target.key) end
+  return true
+end
+
+local function menuQuestId(t, cur, last)
+  local function qidFrom(v)
+    if type(v) ~= "table" then return nil end
+    return tonumber(v.quest)
+      or tonumber(tostring(v.id or ""):match("^questtext:(%d+):"))
+      or tonumber(tostring(v.key or ""):match("^quest:(%d+)#"))
+      or tonumber(tostring(v.id or ""):match("^quest:(%d+)#"))
+      or tonumber(tostring(v.story or ""):match("^quest:(%d+)$"))
+  end
+  local q = qidFrom(t) or (UI.speaking and tonumber(tostring(UI.playingId or ""):match("^questtext:(%d+):")))
+    or qidFrom(cur)
+  if q then return q end
+  if lastMatches(t, cur, last) then
+    return tonumber(tostring(last.id or ""):match("^quest:(%d+)#"))
+  end
+  return nil
+end
+
+local function menuNpc(t, cur, last, qid)
+  if t and (t.npcId or t.npcName) then return t.npcId, t.npcName end
+  if UI.speaking and UI.playingNpc and (UI.playingNpc.npcId or UI.playingNpc.npcName) then
+    return UI.playingNpc.npcId, UI.playingNpc.npcName
+  end
+  if cur and cur.target and (cur.target.npcId or cur.target.npcName) then
+    return cur.target.npcId, cur.target.npcName
+  end
+  if lastMatches(t, cur, last) and (last.npcId or last.npcName) then
+    return last.npcId, last.npcName
+  end
+  if qid and ns.Voice and ns.Voice.QuestNpc then
+    return ns.Voice.QuestNpc(qid)
+  end
+  return nil, nil
 end
 
 -- Right-click on a player: Clear queue, whether the floating player shows while the panel is closed, and reporting
@@ -595,11 +841,28 @@ local function playerMenu(p)
     end)
     -- Subtitles: the words of what plays, at the bottom of the screen (Subtitles.lua, LOR-344). Options has the same tick.
     m.subtitles = item(5, function() ns.Subtitles.Set(not ns.Subtitles.On()) end)
+    m.muteQuest = item(6, function()
+      local qid = m.questId
+      if not (qid and ns.Voice and ns.Voice.SetQuestExcluded) then return end
+      local muted = ns.Voice.SetQuestExcluded(qid, not ns.Voice.IsQuestExcluded(qid))
+      local title = ns.Voice.QuestTitle and ns.Voice.QuestTitle(qid) or ("Quest #" .. qid)
+      DEFAULT_CHAT_FRAME:AddMessage(T.CHAT_PREFIX .. string.format(
+        muted and L["Muted quest: %s."] or L["Unmuted quest: %s."], title))
+    end)
+    m.muteNpc = item(7, function()
+      if not ((m.npcId or m.npcName) and ns.Voice and ns.Voice.SetNpcMuted) then return end
+      local nowMuted = ns.Voice.SetNpcMuted(m.npcId, m.npcName, not ns.Voice.IsNpcMuted(m.npcId, m.npcName))
+      local label = m.npcName or ("NPC #" .. tostring(m.npcId))
+      DEFAULT_CHAT_FRAME:AddMessage(T.CHAT_PREFIX .. string.format(
+        nowMuted and L["Muted %s. Use /lore unmute or Options > Audio to unmute."] or L["Unmuted %s."], label))
+    end)
+    m.items = { m.clear, m.story, m.float, m.report, m.subtitles, m.muteQuest, m.muteNpc }
     m:SetScript("OnHide", nil)
     m:Hide()   -- a new frame starts shown, which made the first right-click only close it
     p.menu = m
   end
   if m:IsShown() then return m:Hide() end
+  if p.floating and UI.ShowMiniQueue then UI.ShowMiniQueue(false) end
   m:ClearAllPoints()
   m:SetPoint("BOTTOMLEFT", p, "TOPLEFT", 0, 2)
   local on = settings().floatPlayer ~= false
@@ -608,6 +871,46 @@ local function playerMenu(p)
   m.report.text:SetText((UI.ReportableClip() and "" or GREY) .. L["Report a problem with this narration"]
     .. (UI.ReportableClip() and "" or "|r"))
   m.subtitles.text:SetText((ns.Subtitles.On() and "|TInterface\\Buttons\\UI-CheckBox-Check:14|t " or "") .. L["Show subtitles"])
+
+  local pl = UI.pl
+  local cur = pl and pl.items and pl.items[pl.pos]
+  local t = UI.activeTarget or UI.stoppedTarget or (UI.TransportState and (UI.TransportState() or {}).target) or UI.resumeTarget
+  local last = ns.Voice and ns.Voice.lastClip
+  local qid = menuQuestId(t, cur, last)
+  local npcId, npcName = menuNpc(t, cur, last, qid)
+  m.questId, m.npcId, m.npcName = qid, npcId, npcName
+
+  if qid and ns.Voice and ns.Voice.IsQuestExcluded then
+    m.muteQuest.text:SetText(ns.Voice.IsQuestExcluded(qid) and L["Unmute quest"] or L["Mute this quest"])
+    m.muteQuest:Show()
+  else
+    m.muteQuest:Hide()
+  end
+
+  if (npcId or npcName) and ns.Voice and ns.Voice.IsNpcMuted then
+    local npcLabel = npcName or ("NPC #" .. tostring(npcId))
+    m.muteNpc.text:SetText(string.format(ns.Voice.IsNpcMuted(npcId, npcName) and L["Unmute %s"] or L["Mute %s"], npcLabel))
+    m.muteNpc:Show()
+  else
+    m.muteNpc:Hide()
+  end
+
+  local visible, maxW = {}, SIDE_W - 20
+  for _, b in ipairs(m.items) do
+    if b:IsShown() then
+      visible[#visible + 1] = b
+      local tw = (T.TextWidth and T.TextWidth(b.text)) or (b.text.GetStringWidth and tonumber(b.text:GetStringWidth())) or 0
+      if tw and tw + 12 > maxW then maxW = math.ceil(tw + 12) end
+    end
+  end
+  local menuW = math.max(SIDE_W - 8, maxW + 12)
+  local menuH = #visible * 24 + 12
+  m:SetSize(menuW, menuH)
+  for i, b in ipairs(visible) do
+    b:SetSize(menuW - 12, 24)
+    b:ClearAllPoints()
+    b:SetPoint("TOPLEFT", 6, -6 - (i - 1) * 24)
+  end
   m:Show()
 end
 
@@ -666,6 +969,7 @@ function UI.KeepPlayerClear()
     if p.aside then
       p.aside = nil
       placeMini(p)
+      if UI.PlaceMiniQueue then UI.PlaceMiniQueue() end
     end
     return
   end
@@ -681,6 +985,7 @@ function UI.KeepPlayerClear()
   p.aside = true
   p:ClearAllPoints()
   p:SetPoint("TOPLEFT", qf, "TOPRIGHT", 4 - ir, -it)
+  if UI.PlaceMiniQueue then UI.PlaceMiniQueue() end
 end
 
 -- The docked player is one row across the foot of the book (the floating one keeps its box of two rows): Prev, Play and
@@ -750,6 +1055,10 @@ function UI.CreatePlayer(parent, floating)
       self.aside, self.stay = nil, (_G.QuestFrame and QuestFrame:IsShown()) or nil
       local point, _, rel, x, y = self:GetPoint()
       if LoreForeverDB and LoreForeverDB.settings then LoreForeverDB.settings.miniPlayerPos = { point, rel, x, y } end
+      if UI.PlaceMiniQueue then UI.PlaceMiniQueue() end
+    end)
+    p:HookScript("OnHide", function()
+      if UI.ShowMiniQueue then UI.ShowMiniQueue(false) end
     end)
     placeMini(p)
     p:Hide()
@@ -781,10 +1090,11 @@ function UI.CreatePlayer(parent, floating)
   end
 
   -- Playlist (top right, beside the floating player's X) and the title beside it.
+  -- Floating (LOR-1762 4A): opens the compact upward mini-playlist popover without opening Your Chronicle.
+  -- Docked (LOR-1762 3A): opens the wide right-pane queue drawer inside Your Chronicle.
   p.queue = playerButton(p, L["Playlist"], function()
     if floating then
-      if not UI.frame:IsShown() then UI.frame:Show() end
-      UI.ShowQueue(true)
+      if UI.ShowMiniQueue then UI.ShowMiniQueue(not (UI.miniQueue and UI.miniQueue:IsShown())) end
     else
       UI.ShowQueue(not (UI.plView and UI.plView:IsShown()))
     end
@@ -1077,7 +1387,8 @@ local function updatePlayer(p)
   p.queue:SetText(L["Playlist"])
   fitButton(p.queue, 58)
   p.queue:SetWidth((tonumber(p.queue:GetWidth()) or 58) + 12)   -- room for the list sign
-  local open = not p.floating and UI.plView and UI.plView:IsShown()
+  local open = (p.floating and UI.miniQueue and UI.miniQueue:IsShown())
+    or (not p.floating and UI.plView and UI.plView:IsShown())
   if p.queue.LockHighlight then
     if open then p.queue:LockHighlight() else p.queue:UnlockHighlight() end
   end
@@ -1094,6 +1405,7 @@ function UI.MovePlayerBars()
   for _, p in ipairs({ UI.dock or false, UI.mini or false }) do
     if p and p:IsShown() then UI.SetPlayerBar(p, share) end
   end
+  if UI.plView and UI.plView:IsShown() then updateNowBar(UI.plUI) end
 end
 
 local function flashPlayer()
@@ -1117,23 +1429,77 @@ local function flashPlayer()
 end
 UI.FlashPlayer = flashPlayer
 
--- Open or close the queue above the docked player. Picking a tab closes it too.
-function UI.ShowQueue(show)
+-- Compact Floating Mini-Playlist Popover (LOR-1762 4A) lives in MiniPlaylist.lua (loaded after Player.lua).
+UI._updatePlayer = updatePlayer
+
+-- Open or close the right-pane queue drawer inside Your Chronicle.
+-- Temporarily hides whichever right-pane page sits underneath (Found, Story, Journey, History) so 3D models and
+-- child scrollbars cannot bleed through, and restores it when closed in place (unless `noRestore` is set for tab
+-- switches or window close).
+function UI.ShowQueue(show, noRestore)
   if not UI.plView then return end
-  if show and not UI.plView:IsShown() then ns.Log.Use("tab", "queue") end   -- usage counts (LOR-435)
-  UI.plView:SetShown(show and true or false)
-  if show then UI.RefreshPlaylist() end
+  local wasShown = UI.plView:IsShown()
+  if show then
+    local hid = UI._queueHid
+    if not wasShown then
+      ns.Log.Use("tab", "queue")   -- usage counts (LOR-435)
+      UI._queueHidSnap = nil
+      if UI.storyPage and UI.storyPage:IsShown() then
+        hid = "story"
+        UI._queueHidSnap = ns.Page and ns.Page.Snapshot and ns.Page.Snapshot() or nil
+      elseif UI.foundPage and UI.foundPage:IsShown() then
+        hid = "found"
+      elseif UI.journeyPage and UI.journeyPage:IsShown() then
+        hid = "journey"
+      elseif UI.historyFrame and UI.historyFrame:IsShown() then
+        hid = "history"
+      else
+        hid = nil
+      end
+      UI._queueHid = hid
+    end
+    -- Show plView BEFORE hiding the underlying right-pane page so Page/Book OnHide hooks and T.CoverChat
+    -- see UI.plView:IsShown() == true and neither resurrect Book.frame (3D models) nor flicker UI.scroll.
+    UI.plView:Show()
+    if not wasShown and hid then
+      if hid == "story" and UI.storyPage then UI.storyPage:Hide()
+      elseif hid == "found" and UI.foundPage then UI.foundPage:Hide()
+      elseif hid == "journey" and UI.journeyPage then UI.journeyPage:Hide()
+      elseif hid == "history" and UI.historyFrame then UI.historyFrame:Hide() end
+    end
+    UI.ShowAskRow()
+    UI.RefreshPlaylist()
+  else
+    UI.plView:Hide()
+    local hid = UI._queueHid
+    UI._queueHid, UI._queueHidSnap = nil, nil
+    -- Restore persistent tab pages (story/found) even during Chronicle OnHide so reopening restores the tab's right pane;
+    -- transient overlays (journey/history) only restore when Chronicle stays shown.
+    if not noRestore and hid then
+      if hid == "story" and UI.storyPage then
+        UI.storyPage:Show()
+      elseif hid == "found" and ns.Book and ns.Book.frame then
+        ns.Book.frame:Show()
+        if UI.frame and UI.frame:IsShown() then ns.Book.RefreshPage() end
+      elseif UI.frame and UI.frame:IsShown() then
+        if hid == "journey" and UI.journeyPage then UI.journeyPage:Show()
+        elseif hid == "history" and UI.historyFrame then UI.historyFrame:Show() end
+      end
+    end
+    UI.ShowAskRow()
+  end
   if UI.dock then updatePlayer(UI.dock) end
 end
 
 -- X forgets the current narration and closes the player across /reload. Queued stories stay for later;
 -- playing or adding a story opens the player again. Pause still keeps the current narration's place.
 function UI.ClosePlayer()
+  if UI.ShowMiniQueue then UI.ShowMiniQueue(false) end
   UI.miniClosed = true
   UI.StopAll()
   local target = UI.resumeTarget or UI.activeTarget or UI.stoppedTarget
   if target then UI.progress[target.key] = nil end
-  UI.activeTarget, UI.resumeTarget, UI.stoppedTarget = nil, nil, nil
+  UI.activeTarget, UI.resumeTarget, UI.stoppedTarget, UI.playingNpc = nil, nil, nil, nil
   UI.SavePlayback()
   UI.UpdateListen()
 end
@@ -1149,6 +1515,7 @@ function UI.UpdateNowPlaying()
     local want = settings().floatPlayer ~= false and not (UI.frame and UI.frame:IsShown()) and not UI.miniClosed
       and (UI.IsBusy() or UI.TransportState() ~= nil or #pl.items > 0)
     mini:SetShown(want and true or false)
+    if not want and UI.ShowMiniQueue then UI.ShowMiniQueue(false) end
     updatePlayer(mini)
     if not want and mini.menu then mini.menu:Hide() end
     UI.KeepPlayerClear()
@@ -1156,6 +1523,7 @@ function UI.UpdateNowPlaying()
   if ns.SetButtonsPlaying then ns.SetButtonsPlaying(UI.IsBusy()) end
   if ns.Hooks and ns.Hooks.UpdateQuestPlayButton then ns.Hooks.UpdateQuestPlayButton() end
   if UI.plView and UI.plView:IsShown() then UI.RefreshPlaylist() end
+  if UI.miniQueue and UI.miniQueue:IsShown() and UI.RefreshMiniPlaylist then UI.RefreshMiniPlaylist() end
   if ns.Subtitles then ns.Subtitles.Wake() end   -- the words of what plays (Subtitles.lua)
 end
 
