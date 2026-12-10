@@ -16,7 +16,7 @@ if [ -z "$newest" ] && [ -n "$(ls -A "$dir" 2>/dev/null)" ]; then newest="$dir";
 notes=() signed=()
 if [ -n "${NOTES:-}" ]; then printf '%s\n' "$NOTES" > "$dir/notes.md"; notes=(--notes "$dir/notes.md"); fi
 if [ "${SIGNED:-false}" = true ]; then signed=(--signed); fi
-python3 "$(dirname "$0")/release_staging.py" --commit "$(git rev-parse HEAD)" willo-release --platform "$platform" \
+python3 "${RELEASE_STAGING_PY:-$(dirname "$0")/release_staging.py}" --commit "$(git rev-parse HEAD)" willo-release --platform "$platform" \
   --manifest "$newest/$proof" --root "$newest/$file" --companion-ref "$REF" --output "$dir/metadata" \
   "${notes[@]}" "${signed[@]}"
 echo "Published $file on https://github.com/$GH_REPO/releases/tag/$TAG (not Latest)" >> "${GITHUB_STEP_SUMMARY:-/dev/null}"
