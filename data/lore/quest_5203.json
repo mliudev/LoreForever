@@ -1,0 +1,65 @@
+{
+ "key": "quest:5203",
+ "type": "quest",
+ "name": "Rescue From Jaedenar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5203
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Arko'narin is trapped inside Shadow Hold without her gear or Lightforge. You need to guide her to where her equipment is kept and keep her safe on the way out. Once you both escape, Jessir Moonbow in Felwood is waiting to hear what became of her friends.",
+ "sections": [
+  {
+   "title": "Out of Shadow Hold",
+   "body": "Shadow Hold holds both Arko'narin and the gear she needs to fight her way free. She cannot make the escape alone, so she relies on you to lead her to Lightforge and her belongings. From there, you must guard her until you both clear the hold. Afterward, Jessir Moonbow waits in Felwood for word of her friends.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I rescuing here?",
+   "aliases": [
+    "who is arkonarin",
+    "who needs rescuing"
+   ],
+   "answer": "You are helping Arko'narin escape from Shadow Hold. She is separated from Lightforge and her equipment, and she needs an escort to reach them and get out safely."
+  },
+  {
+   "q": "Where do I go after we escape?",
+   "aliases": [
+    "where is jessir moonbow",
+    "who do i report to"
+   ],
+   "answer": "You head to Felwood to find Jessir Moonbow. She is waiting to hear what happened to her friends."
+  },
+  {
+   "q": "What do we need to find inside Shadow Hold?",
+   "aliases": [
+    "where is her equipment",
+    "what is lightforge"
+   ],
+   "answer": "Arko'narin needs to reach Lightforge and her equipment before she can leave Shadow Hold. Once she has them, you protect her on the way out."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arko'narin",
+  "felwood",
+  "jessir moonbow",
+  "lightforge",
+  "rescue from jaedenar",
+  "shadow hold"
+ ],
+ "related": [
+  "subzone:shadow-hold",
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rescue From Jaedenar"
+ ]
+}

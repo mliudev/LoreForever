@@ -1,0 +1,66 @@
+{
+ "key": "quest:5236",
+ "type": "quest",
+ "name": "Return to the Bulwark",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5236
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Shadow Priestess Vandis waits at the Bulwark in the Western Plaguelands. You carry the Filled Gahrron's Withering Bottle, and she needs it brought back to her.",
+ "sections": [
+  {
+   "title": "Back to the Bulwark",
+   "body": "Your work at Gahrron's Withering is done for now, and the Filled Gahrron's Withering Bottle is ready to travel. Carry it back across the Western Plaguelands to the Bulwark, where Shadow Priestess Vandis awaits your return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the bottle?",
+   "aliases": [
+    "who wants the bottle",
+    "who is vandis"
+   ],
+   "answer": "Shadow Priestess Vandis at the Bulwark is waiting for the Filled Gahrron's Withering Bottle."
+  },
+  {
+   "q": "Where is Shadow Priestess Vandis?",
+   "aliases": [
+    "where is vandis",
+    "bulwark location"
+   ],
+   "answer": "Shadow Priestess Vandis is at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "What do you bring back to the Bulwark?",
+   "aliases": [
+    "what bottle",
+    "return to the bulwark objective"
+   ],
+   "answer": "You bring the Filled Gahrron's Withering Bottle to Shadow Priestess Vandis."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bulwark",
+  "filled gahrron's withering bottle",
+  "gahrron's withering",
+  "return to the bulwark",
+  "shadow priestess vandis",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:bulwark",
+  "zone:westernplaguelands",
+  "subzone:gahrron-s-withering"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to the Bulwark"
+ ]
+}

@@ -1,0 +1,77 @@
+{
+ "key": "quest:84150",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84150
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers you a rare trade for finer armor. She holds a set of superior bracers and will part with them for ordinary Lightforge Bracers, twenty gold, and blood from Winterspring's beasts. If you gather what she needs, she may even part with more of the set later.",
+ "sections": [
+  {
+   "title": "A Trade in Ironforge",
+   "body": "In Ironforge, Deliana has a proposition for you. She possesses a set of armor far finer than the common pieces worn by your kind, and she is willing to trade the bracers away. To claim them, you are asked to bring her ordinary Lightforge Bracers, twenty gold, and fifteen blood samples taken from the frostsabers and bears of Winterspring. Deliana admits she will not be needing the armor any time soon, and she hints that further work for her could earn you the rest of the set.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "who is deliana",
+    "deliana ironforge"
+   ],
+   "answer": "Deliana is an armorer or trader in Ironforge who holds a set of high-quality armor. She is willing to trade the pieces away in exchange for gold, ordinary armor, and favors."
+  },
+  {
+   "q": "What does Deliana want for the bracers?",
+   "aliases": [
+    "what does she want",
+    "deliana trade requirements"
+   ],
+   "answer": "Deliana asks for ordinary Lightforge Bracers, twenty gold, and fifteen blood samples from the frostsabers and bears of Winterspring."
+  },
+  {
+   "q": "Where do the blood samples come from?",
+   "aliases": [
+    "winterspring blood samples",
+    "where to get blood"
+   ],
+   "answer": "The blood samples come from the frostsabers and bears that inhabit Winterspring."
+  },
+  {
+   "q": "Can I get the rest of Deliana's armor set?",
+   "aliases": [
+    "rest of the armor",
+    "more pieces from deliana"
+   ],
+   "answer": "Deliana says she might be willing to give up the rest of the armor pieces if you are interested in doing more work for her."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor trade",
+  "bears",
+  "blood samples",
+  "deliana",
+  "frostsabers",
+  "ironforge",
+  "lightforge bracers",
+  "winterspring"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring",
+  "quest:94907",
+  "quest:90750"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

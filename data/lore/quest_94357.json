@@ -1,0 +1,70 @@
+{
+ "key": "quest:94357",
+ "type": "quest",
+ "name": "Craftsman's Writ: Cenarion Herb Bag",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94357
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks you to gather a Cenarion Herb Bag for an unnamed customer. The note lists where to bring the bag and what the buyer will pay. You must carry the writ with you to finish the trade, though anyone may pass the paper along.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "Written in faded ink, this craftsman's writ sets out a simple trade for a Cenarion Herb Bag. The customer has marked the delivery spot on your map and named the payment waiting there. Keep the note in your pack when you bring the bag, or hand the writ to someone else to fill it instead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "cenarion herb bag writ"
+   ],
+   "answer": "The writ asks for one Cenarion Herb Bag, delivered to the spot marked on your map."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is it transferable",
+    "trade writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable, so another person can take it and complete the trade."
+  },
+  {
+   "q": "Do I need to keep the note with me?",
+   "aliases": [
+    "need writ in bag",
+    "keep the writ"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the bag to complete the transaction."
+  },
+  {
+   "q": "Where do I deliver the bag?",
+   "aliases": [
+    "delivery location",
+    "where to turn in"
+   ],
+   "answer": "The note names the delivery spot and marks it on your map."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion herb bag",
+  "craftsman's writ",
+  "delivery",
+  "herb bag",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Cenarion Herb Bag"
+ ]
+}

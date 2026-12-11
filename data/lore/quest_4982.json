@@ -1,0 +1,61 @@
+{
+ "key": "quest:4982",
+ "type": "quest",
+ "name": "Bijou's Belongings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4982
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bijou needs you to recover her belongings, which she left behind in the city. She mentioned stashing them on the bottom floor, and she is waiting for you to bring them back.",
+ "sections": [
+  {
+   "title": "Missing in the City",
+   "body": "You are searching the bottom floor of the city for Bijou's belongings. She left her things stashed down there and asked you to find them and bring them back to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where did Bijou leave her belongings?",
+   "aliases": [
+    "where are bijous belongings",
+    "bijou stash location"
+   ],
+   "answer": "She mentioned stashing them on the bottom floor of the city."
+  },
+  {
+   "q": "What does Bijou want?",
+   "aliases": [
+    "who is bijou",
+    "bijou quest"
+   ],
+   "answer": "Bijou wants you to find her stashed belongings and return them to her."
+  },
+  {
+   "q": "Where should you look for Bijou's things?",
+   "aliases": [
+    "where to look for bijou",
+    "bottom floor"
+   ],
+   "answer": "You need to search the bottom floor of the city."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "belongings",
+  "bijou",
+  "bottom floor",
+  "city",
+  "stashed"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bijou's Belongings"
+ ]
+}

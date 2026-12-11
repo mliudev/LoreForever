@@ -1,0 +1,68 @@
+{
+ "key": "quest:6030",
+ "type": "quest",
+ "name": "Duke Nicholas Zverenhoff",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6030
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry a book meant for Duke Nicholas Zverenhoff. He waits at Light's Hope Chapel in the Eastern Plaguelands.",
+ "sections": [
+  {
+   "title": "The Book for Light's Hope",
+   "body": "A volume titled Studies in Spirit Speaking must reach Light's Hope Chapel. Duke Nicholas Zverenhoff awaits it there in the Eastern Plaguelands. You are the one bringing it to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Duke Nicholas Zverenhoff?",
+   "aliases": [
+    "where to find zverenhoff",
+    "zverenhoff location",
+    "where is the duke"
+   ],
+   "answer": "Duke Nicholas Zverenhoff is at Light's Hope Chapel in the Eastern Plaguelands."
+  },
+  {
+   "q": "What is Studies in Spirit Speaking?",
+   "aliases": [
+    "studies in spirit speaking",
+    "what is the book",
+    "spirit speaking book"
+   ],
+   "answer": "It is a book that you are bringing to Duke Nicholas Zverenhoff at Light's Hope Chapel."
+  },
+  {
+   "q": "Where do I take the book?",
+   "aliases": [
+    "where to deliver book",
+    "duke nicholas zverenhoff quest",
+    "who wants studies in spirit speaking"
+   ],
+   "answer": "Bring Studies in Spirit Speaking to Duke Nicholas Zverenhoff at Light's Hope Chapel, in the Eastern Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "book",
+  "duke nicholas zverenhoff",
+  "eastern plaguelands",
+  "light's hope chapel",
+  "studies in spirit speaking",
+  "zverenhoff"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Duke Nicholas Zverenhoff"
+ ]
+}

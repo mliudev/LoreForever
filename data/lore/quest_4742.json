@@ -1,0 +1,24 @@
+{
+ "key": "quest:4742",
+ "type": "quest",
+ "name": "Seal of Ascension",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4742
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [],
+ "keywords": [],
+ "related": [],
+ "sections": [],
+ "summary": "Vaelan asks you to recover three gemstones of command and bring them with the Unadorned Seal of Ascension.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Seal of Ascension"
+ ]
+}

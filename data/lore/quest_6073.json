@@ -1,0 +1,72 @@
+{
+ "key": "quest:6073",
+ "type": "quest",
+ "name": "The Hunter's Path",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6073
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are ready to tame a beast and make it your companion. Dazalar in Dolanaar can set you on the path to earning a pet of your own. Speak with him there to begin.",
+ "sections": [
+  {
+   "title": "Seeking Dazalar in Dolanaar",
+   "body": "Your skill as a hunter has grown enough to handle a beast. In Dolanaar, Dazalar teaches those who are ready to train an animal companion. Seek him out in the town to learn how to earn a pet of your own.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is dazalar?",
+   "aliases": [
+    "dazalar",
+    "who is dazalar in dolanaar"
+   ],
+   "answer": "Dazalar is a trainer in Dolanaar who can set a young hunter on the path to earning a beast companion."
+  },
+  {
+   "q": "where do i go for this quest?",
+   "aliases": [
+    "where is dazalar",
+    "dolanaar hunter quest"
+   ],
+   "answer": "You need to travel to Dolanaar and speak with Dazalar."
+  },
+  {
+   "q": "why am i sent to dazalar?",
+   "aliases": [
+    "why see dazalar",
+    "what does dazalar teach"
+   ],
+   "answer": "You have shown enough skill to handle a beast, and Dazalar can help you earn a pet of your own."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Hunter",
+   "text": "As a hunter, you are ready to take the next step in your craft by learning to tame and train a beast companion."
+  }
+ ],
+ "keywords": [
+  "beast",
+  "companion",
+  "dazalar",
+  "dolanaar",
+  "hunter",
+  "pet",
+  "the hunter's path"
+ ],
+ "related": [
+  "npc:dazalar",
+  "subzone:dolanaar",
+  "topic:hunter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Hunter's Path"
+ ]
+}

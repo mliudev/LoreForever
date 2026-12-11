@@ -1,0 +1,74 @@
+{
+ "key": "quest:3526",
+ "type": "quest",
+ "name": "Goblin Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3526
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "To study Goblin Engineering, you need to bring the Manual of Engineering Disciplines to Gadgetzan. Nixx Sprocketspring waits there to guide anyone ready to learn more.",
+ "sections": [
+  {
+   "title": "A Manual for Gadgetzan",
+   "body": "Nixx Sprocketspring in Gadgetzan is the one to see if you wish to learn Goblin Engineering. Carry the Manual of Engineering Disciplines to him, and your studies can begin.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the manual?",
+   "aliases": [
+    "where to go",
+    "where is nixx",
+    "gadgetzan manual"
+   ],
+   "answer": "Take the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan."
+  },
+  {
+   "q": "Who is Nixx Sprocketspring?",
+   "aliases": [
+    "who is nixx",
+    "nixx sprocketspring",
+    "goblin engineering"
+   ],
+   "answer": "Nixx Sprocketspring is in Gadgetzan, waiting for anyone who wants to learn more about Goblin Engineering."
+  },
+  {
+   "q": "What do I need to learn Goblin Engineering?",
+   "aliases": [
+    "how to learn goblin engineering",
+    "what item do i need",
+    "goblin engineering quest"
+   ],
+   "answer": "You need the Manual of Engineering Disciplines to bring to Nixx Sprocketspring in Gadgetzan."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, bringing the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan lets you learn more about Goblin Engineering."
+  }
+ ],
+ "keywords": [
+  "engineering",
+  "gadgetzan",
+  "goblin engineering",
+  "manual of engineering disciplines",
+  "nixx sprocketspring"
+ ],
+ "related": [
+  "subzone:gadgetzan",
+  "topic:goblin",
+  "quest:99134",
+  "quest:3633"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Goblin Engineering"
+ ]
+}

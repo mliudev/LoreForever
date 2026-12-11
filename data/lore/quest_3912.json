@@ -1,0 +1,68 @@
+{
+ "key": "quest:3912",
+ "type": "quest",
+ "name": "Meet at the Grave",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3912
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Donova has sent you to the graveyard outside Gadgetzan with the Videre Elixir. You are to use the elixir there and follow the rest of Donova's instructions to find Gaeriyan.",
+ "sections": [
+  {
+   "title": "At the Graveyard",
+   "body": "Outside Gadgetzan lies a graveyard where Donova's instructions point you next. You carry the Videre Elixir, ready to use when you arrive. Following the rest of Donova's directions there will bring you to Gaeriyan.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "where do I use the Videre Elixir?",
+   "aliases": [
+    "videre elixir location",
+    "where to use elixir",
+    "meet at the grave location"
+   ],
+   "answer": "You use the Videre Elixir at the graveyard outside Gadgetzan."
+  },
+  {
+   "q": "who gave the instructions for this quest?",
+   "aliases": [
+    "who is donova",
+    "donova instructions",
+    "who sends me to the graveyard"
+   ],
+   "answer": "Donova gave you the instructions to follow at the graveyard outside Gadgetzan."
+  },
+  {
+   "q": "who am I looking for at the graveyard?",
+   "aliases": [
+    "who is gaeriyan",
+    "find gaeriyan",
+    "who to find"
+   ],
+   "answer": "You are following Donova's instructions at the graveyard outside Gadgetzan to find Gaeriyan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "donova",
+  "gadgetzan",
+  "gaeriyan",
+  "graveyard",
+  "meet at the grave",
+  "videre elixir"
+ ],
+ "related": [
+  "subzone:gadgetzan",
+  "quest:4041"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Meet at the Grave"
+ ]
+}

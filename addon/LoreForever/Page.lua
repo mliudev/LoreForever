@@ -226,7 +226,8 @@ function Page.Create(f)
   askIn:SetScript("OnClick", function() if Page.key then UI.AskInHere(Page.key) end end)
   askIn:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_TOP")
-    GameTooltip:AddLine(L["Ask in Here"])
+    local e = Page.key and entries()[Page.key]
+    GameTooltip:AddLine(e and e.n and string.format(L["Ask about %s in Here"], esc(e.n)) or L["Ask in Here"])
     T.Tip(L["Tells its story in the conversation, with questions about it to ask."], "tipDim", true)
     GameTooltip:Show()
   end)
@@ -631,7 +632,16 @@ function Page.Layout()
   rsf:ClearAllPoints()
   rsf:SetPoint("TOPLEFT", right, "TOPLEFT", PAD, -14)
   rsf:SetPoint("BOTTOMRIGHT", Page.foot, "TOPRIGHT", -SCROLL_W + PAD, GAP)
-  local room = math.max(80, rw - PAD * 2 - (Page.pager and 250 or 0))
+  local pagerW = 0
+  if Page.pager then
+    local prevW = Page.prevButton and Page.prevButton:GetWidth() or 60
+    local nextW = Page.nextButton and Page.nextButton:GetWidth() or 60
+    local atW = math.ceil((Page.atLine and T.TextWidth(Page.atLine)) or 48)
+    pagerW = math.ceil(prevW + atW + nextW + 26)
+  end
+  local footW = (Page.foot and Page.foot.GetWidth and Page.foot:GetWidth()) or 0
+  if footW <= 0 then footW = rw - PAD * 2 end
+  local room = math.max(80, footW - pagerW)
   Page.askIn.text:SetWidth(0)
   local tw = math.ceil(T.TextWidth(Page.askIn.text) or 160)
   Page.askIn.text:SetWidth(math.min(tw, room - 12))

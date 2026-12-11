@@ -1,0 +1,69 @@
+{
+ "key": "quest:6187",
+ "type": "quest",
+ "name": "Order Must Be Restored",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6187
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller holds ground in the Eastern Plaguelands, and you are called to bring an army against him. The Horde stands ready to defend the ranger lord with their lives, so any assault will meet fierce resistance.",
+ "sections": [
+  {
+   "title": "Assault on the Ranger Lord",
+   "body": "You are sent to the Eastern Plaguelands with an army at your back. Nathanos Blightcaller waits there, and the Horde will fight to the death to protect him. You must strike the ranger lord and cut through any Horde defenders who stand in your way.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is the target in the Eastern Plaguelands?",
+   "aliases": [
+    "who am i fighting",
+    "nathanos blightcaller",
+    "target"
+   ],
+   "answer": "You are sent to assault Nathanos Blightcaller, a ranger lord in the Eastern Plaguelands."
+  },
+  {
+   "q": "Why do I need an army for this?",
+   "aliases": [
+    "why bring an army",
+    "who protects nathanos",
+    "horde defenders"
+   ],
+   "answer": "The Horde will defend Nathanos Blightcaller with their very lives, so you face both the ranger lord and his protectors."
+  },
+  {
+   "q": "Where does this assault take place?",
+   "aliases": [
+    "where to go",
+    "eastern plaguelands",
+    "location"
+   ],
+   "answer": "The assault takes place in the Eastern Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "assault",
+  "eastern plaguelands",
+  "horde",
+  "nathanos blightcaller",
+  "order must be restored",
+  "ranger lord"
+ ],
+ "related": [
+  "npc:nathanos-blightcaller",
+  "zone:easternplaguelands",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Order Must Be Restored"
+ ]
+}

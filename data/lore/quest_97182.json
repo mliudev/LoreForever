@@ -1,0 +1,76 @@
+{
+ "key": "quest:97182",
+ "type": "quest",
+ "name": "An Offering of Vengeance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97182
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You need a blessing from the Ancient Equine Spirit, trapped in Dire Maul. To earn it, you must first seek special horse feed from Nathanos Blightcaller in the Eastern Plaguelands. Then you must travel to Feralas, slay Tendris Warpwood to free the spirit, and offer it both the feed and the Arcanite Barding.",
+ "sections": [
+  {
+   "title": "Freeing the Spirit",
+   "body": "Nathanos Blightcaller in the Eastern Plaguelands may hold the special horse feed you need for a spirit horse. Once you have it, your path leads to Dire Maul in Feralas. There, Tendris Warpwood stands in the way of the Ancient Equine Spirit. Slaying Tendris Warpwood frees the spirit, and the feed will soothe it so you can offer the Arcanite Barding and hope for its blessing.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I get the special horse feed?",
+   "aliases": [
+    "spirit horse feed",
+    "nathanos horse feed",
+    "where is horse feed"
+   ],
+   "answer": "Nathanos Blightcaller in the Eastern Plaguelands may be able to provide the special horse feed."
+  },
+  {
+   "q": "How do I free the Ancient Equine Spirit?",
+   "aliases": [
+    "free ancient equine spirit",
+    "tendris warpwood",
+    "where is equine spirit"
+   ],
+   "answer": "You must travel to Dire Maul in Feralas and slay Tendris Warpwood to free the Ancient Equine Spirit."
+  },
+  {
+   "q": "What do I give the Ancient Equine Spirit?",
+   "aliases": [
+    "arcanite barding",
+    "soothe spirit horse",
+    "equine spirit blessing"
+   ],
+   "answer": "First you soothe the freed spirit with the special horse feed. Then you give it the Arcanite Barding and hope it grants its blessing."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an offering of vengeance",
+  "ancient equine spirit",
+  "arcanite barding",
+  "dire maul",
+  "eastern plaguelands",
+  "feralas",
+  "horse feed",
+  "nathanos blightcaller",
+  "spirit horse",
+  "tendris warpwood"
+ ],
+ "related": [
+  "quest:7643",
+  "subzone:dire-maul",
+  "zone:feralas",
+  "npc:nathanos-blightcaller",
+  "zone:easternplaguelands",
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Offering of Vengeance"
+ ]
+}

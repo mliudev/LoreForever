@@ -1,0 +1,81 @@
+{
+ "key": "quest:97180",
+ "type": "quest",
+ "name": "Ott's Finest Work",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97180
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ott has finished crafting your Arcanite Barding, and he wants Danitha Morr to inspect it. Though he usually forges weapons, the smith takes pride in this piece and thanks you and your fellow paladins for your trust. Take the barding to Danitha Morr at Bandarion Keep.",
+ "sections": [
+  {
+   "title": "Inspection at Bandarion Keep",
+   "body": "At Bandarion Keep, Danitha Morr is waiting to see what Ott has made. The smith works out on the fringes of Forsaken territory, where he mostly crafts weapons. Yet he took on this commission for you and your fellow paladins, and he asks you to pass along his thanks to Danitha Morr. Bring the Arcanite Barding to her so she can judge the work.",
+   "spoiler": 0
+  },
+  {
+   "title": "Danitha Morr's Verdict",
+   "body": "Danitha Morr finds the Arcanite Barding impressive, and she praises Ott's skill and humility. With her order's numbers growing, she hopes to bring the smith into permanent service rather than leave his talent on the fringes of Forsaken territory. The barding is fit for a fine mount, yet she notes that you are not seeking to empower an ordinary steed.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ott?",
+   "aliases": [
+    "who is ott",
+    "ott smith",
+    "ott location"
+   ],
+   "answer": "Ott is a smith who works on the fringes of Forsaken territory. He mostly crafts weapons, though he made the Arcanite Barding for you and your fellow paladins."
+  },
+  {
+   "q": "Where do I take the Arcanite Barding?",
+   "aliases": [
+    "where is danitha morr",
+    "bandarion keep",
+    "where to go"
+   ],
+   "answer": "Take the Arcanite Barding to Danitha Morr at Bandarion Keep for inspection."
+  },
+  {
+   "q": "Why did Ott make this barding?",
+   "aliases": [
+    "why arcanite barding",
+    "ott commission"
+   ],
+   "answer": "Ott completed the Arcanite Barding as a commission for you and your fellow paladins, with Danitha Morr's approval."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin, Ott thanks you and your fellow paladins for trusting him with this commission, and Danitha Morr awaits the barding at Bandarion Keep."
+  }
+ ],
+ "keywords": [
+  "arcanite barding",
+  "bandarion keep",
+  "danitha morr",
+  "forsaken",
+  "ott",
+  "ott's finest work",
+  "paladin"
+ ],
+ "related": [
+  "subzone:bandarion-keep",
+  "topic:paladin",
+  "topic:forsaken",
+  "quest:7630",
+  "quest:92472"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ott's Finest Work"
+ ]
+}

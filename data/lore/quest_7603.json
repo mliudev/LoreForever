@@ -1,0 +1,68 @@
+{
+ "key": "quest:7603",
+ "type": "quest",
+ "name": "Kroshius' Infernal Core",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7603
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Niby the Almighty wants the core of the infernal Kroshius from Shatter Scar Vale in Felwood. You are asked to find his remains, wake him with Fel Fire, and bring back Kroshius' Infernal Core.",
+ "sections": [
+  {
+   "title": "Waking the Infernal",
+   "body": "Shatter Scar Vale in Felwood holds the remains of Kroshius. Niby the Almighty sends you there to seek them out. Once you find the remains, you are to use the Fel Fire nearby and wait for the infernal to stir. When Kroshius wakes, it falls to you to slay him and carry Kroshius' Infernal Core back to Niby in Felwood.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where are Kroshius' remains?",
+   "aliases": [
+    "where is kroshius",
+    "kroshius location",
+    "shatter scar vale kroshius"
+   ],
+   "answer": "Kroshius' remains lie in Shatter Scar Vale in Felwood."
+  },
+  {
+   "q": "How do I wake Kroshius?",
+   "aliases": [
+    "wake kroshius",
+    "use fel fire",
+    "summon kroshius"
+   ],
+   "answer": "Once you find his remains in Shatter Scar Vale, use the Fel Fire nearby and wait for him to return."
+  },
+  {
+   "q": "Who wants Kroshius' Infernal Core?",
+   "aliases": [
+    "who gives kroshius quest",
+    "niby the almighty",
+    "where to return kroshius core"
+   ],
+   "answer": "Niby the Almighty in Felwood is waiting for you to bring back Kroshius' Infernal Core."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fel fire",
+  "felwood",
+  "infernal core",
+  "kroshius",
+  "niby the almighty",
+  "shatter scar vale"
+ ],
+ "related": [
+  "zone:felwood",
+  "subzone:shatter-scar-vale"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Kroshius' Infernal Core"
+ ]
+}

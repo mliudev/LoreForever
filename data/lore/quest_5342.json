@@ -1,0 +1,68 @@
+{
+ "key": "quest:5342",
+ "type": "quest",
+ "name": "The Last Barov",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5342
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Alexi Barov wants Weldon Barov dead. Weldon is at Chillwind Camp, in Alliance territory. Alexi asks you to bring back Weldon's head, though Alliance guards will likely protect him.",
+ "sections": [
+  {
+   "title": "The Price on Weldon",
+   "body": "At Chillwind Camp, Alliance forces hold the ground around Weldon Barov. Alexi Barov sends you into that territory to assassinate Weldon and return with his head. Weldon will likely be well protected, so reaching him means facing the Alliance.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who does Alexi Barov want killed?",
+   "aliases": [
+    "who is the target",
+    "who is weldon barov",
+    "who to kill"
+   ],
+   "answer": "Alexi Barov wants you to assassinate Weldon Barov and bring back his head."
+  },
+  {
+   "q": "Where is Weldon Barov?",
+   "aliases": [
+    "where to find weldon",
+    "chillwind camp",
+    "where is he"
+   ],
+   "answer": "Weldon Barov is at Chillwind Camp, which is Alliance territory."
+  },
+  {
+   "q": "What kind of danger is at Chillwind Camp?",
+   "aliases": [
+    "is weldon guarded",
+    "alliance protection",
+    "who protects weldon"
+   ],
+   "answer": "Weldon Barov will likely be well protected by Alliance forces at Chillwind Camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alexi barov",
+  "alliance",
+  "assassinate",
+  "chillwind camp",
+  "last barov",
+  "weldon barov"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Last Barov"
+ ]
+}

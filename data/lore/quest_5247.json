@@ -1,0 +1,69 @@
+{
+ "key": "quest:5247",
+ "type": "quest",
+ "name": "Fragments of the Past",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5247
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aurora Skycaller waits near the Northpass Tower in the Eastern Plaguelands. She is asking you to bring her an Enchanted Thorium Bar, five Crystal Restore, and a Vial of Dire Water.",
+ "sections": [
+  {
+   "title": "Supplies for Aurora Skycaller",
+   "body": "Near the Northpass Tower in the Eastern Plaguelands, Aurora Skycaller needs specific materials brought to her. You are gathering an Enchanted Thorium Bar along with five Crystal Restore. A Vial of Dire Water is also among the goods she seeks.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these supplies?",
+   "aliases": [
+    "who gives this quest",
+    "who is aurora skycaller",
+    "who wants the bar"
+   ],
+   "answer": "Aurora Skycaller is the one asking for these supplies near the Northpass Tower."
+  },
+  {
+   "q": "Where is Aurora Skycaller located?",
+   "aliases": [
+    "where to find aurora skycaller",
+    "where do i go",
+    "aurora skycaller location"
+   ],
+   "answer": "You can find Aurora Skycaller near the Northpass Tower in the Eastern Plaguelands."
+  },
+  {
+   "q": "What does Aurora Skycaller need?",
+   "aliases": [
+    "what do i need to bring",
+    "fragments of the past items",
+    "what supplies"
+   ],
+   "answer": "She needs an Enchanted Thorium Bar, five Crystal Restore, and a Vial of Dire Water."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aurora skycaller",
+  "crystal restore",
+  "eastern plaguelands",
+  "enchanted thorium bar",
+  "fragments of the past",
+  "northpass tower",
+  "vial of dire water"
+ ],
+ "related": [
+  "subzone:northpass-tower",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fragments of the Past"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "key": "quest:5063",
+ "type": "quest",
+ "name": "Cap of the Scarlet Savant",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5063
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Malyfous Darkhammer can craft the Cap of the Scarlet Savant for you. To have it made, you must gather rare materials and pay his fee.",
+ "sections": [
+  {
+   "title": "Materials for the Cap",
+   "body": "The Cap of the Scarlet Savant requires four kinds of rare goods before Malyfous Darkhammer will begin his work. You need to bring him one Pristine Hide of the Beast, five Frayed Abomination Stitchings, eight Arcane Crystals, and five Enchanted Scarlet Thread. Alongside those materials, he also asks for fifty gold pieces to craft the piece.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who crafts the Cap of the Scarlet Savant?",
+   "aliases": [
+    "who makes cap of the scarlet savant",
+    "scarlet savant crafter"
+   ],
+   "answer": "Malyfous Darkhammer crafts the Cap of the Scarlet Savant once you bring him the required materials and fifty gold pieces."
+  },
+  {
+   "q": "What materials does Malyfous Darkhammer need?",
+   "aliases": [
+    "cap of the scarlet savant mats",
+    "what do i need for scarlet savant cap"
+   ],
+   "answer": "He needs one Pristine Hide of the Beast, five Frayed Abomination Stitchings, eight Arcane Crystals, and five Enchanted Scarlet Thread."
+  },
+  {
+   "q": "How much gold does the crafting cost?",
+   "aliases": [
+    "scarlet savant cap gold cost",
+    "how much to pay malyfous"
+   ],
+   "answer": "Malyfous Darkhammer charges fifty gold pieces to craft the cap."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcane crystals",
+  "cap of the scarlet savant",
+  "enchanted scarlet thread",
+  "frayed abomination stitchings",
+  "malyfous darkhammer",
+  "pristine hide of the beast",
+  "scarlet savant"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Cap of the Scarlet Savant"
+ ]
+}

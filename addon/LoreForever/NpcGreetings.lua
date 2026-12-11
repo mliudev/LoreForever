@@ -10,7 +10,7 @@ ns.NpcGreetings = NG
 
 local CHUNK_SIZE = 200
 local TRANSITION_DEBOUNCE = 0.2
-local COOLDOWN_SECONDS = 15
+local BYE_COOLDOWN_SECONDS = 15
 local ANTI_REPEAT_CAP = 3
 local GENDER = { [2] = "male", [3] = "female" }
 local CHILD_MODELS = {
@@ -26,7 +26,6 @@ local muteGen = 0
 local showSeq = 0
 local activeNpc
 local pendingCloseToken
-local lastGreet = {}
 local lastBye = {}
 local recentClips = {}
 
@@ -365,7 +364,7 @@ end
 
 local function playClip(voiceId, cat, guid, cooldowns)
   local t = now()
-  if cooldowns[guid] and (t - cooldowns[guid]) < COOLDOWN_SECONDS then return false end
+  if cooldowns and cooldowns[guid] and (t - cooldowns[guid]) < BYE_COOLDOWN_SECONDS then return false end
   local clip = pickClip(voiceId, cat)
   if not clip then return false end
   local V = ns.Voice
@@ -373,7 +372,7 @@ local function playClip(voiceId, cat, guid, cooldowns)
   local ok, willPlay, handle = pcall(_G.PlaySoundFile, clip.path, V.Channel())
   if ok and willPlay then
     V.greetHandle = handle
-    cooldowns[guid] = t
+    if cooldowns then cooldowns[guid] = t end
     return true
   end
   return false
@@ -408,7 +407,7 @@ function NG.OnShow(kind)
     activeNpc = { guid = guid, npcId = npcId, npcName = npcName, voiceKey = voiceId, set = set, openedAt = now() }
     if sameWindowNpc or not canPlay(kind) then return end
     if set and not allMuted(set.greet) then return end
-    played = playClip(voiceId, kind == "svc" and "svc" or "greet", guid, lastGreet)
+    played = playClip(voiceId, kind == "svc" and "svc" or "greet", guid, nil)
   end
   local syncVoice, syncSet = resolveVoiceWithSet("npc", handleVoice)
   if syncVoice then

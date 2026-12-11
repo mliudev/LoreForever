@@ -1,0 +1,64 @@
+{
+ "key": "quest:97446",
+ "type": "quest",
+ "name": "Your First Riding Kodo",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97446
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A riding kodo is waiting for you to choose as your first mount. These mighty beasts have carried ancestors across the plains for generations, and a loyal companion will serve you well on the road ahead.",
+ "sections": [
+  {
+   "title": "Choosing a Riding Kodo",
+   "body": "You are asked to look over the riding kodos and pick one for your travels. Each beast is steadfast and noble, raised from a line that has borne travelers across the open plains for ages. Once you decide, your chosen kodo will be yours to care for under the guidance of the Earthmother.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are riding kodos so valued?",
+   "aliases": [
+    "why kodos",
+    "kodo mounts",
+    "are kodos loyal"
+   ],
+   "answer": "Riding kodos have carried ancestors across the plains for generations. They are steadfast, mighty, and loyal mounts for long travels."
+  },
+  {
+   "q": "What do I need to do here?",
+   "aliases": [
+    "what to do",
+    "how to get kodo",
+    "kodo quest"
+   ],
+   "answer": "You need to inspect the riding kodos and choose the one you want as your first mount."
+  },
+  {
+   "q": "What happens after I pick a kodo?",
+   "aliases": [
+    "after choosing kodo",
+    "which kodo to pick"
+   ],
+   "answer": "You are given the kodo you chose, and you are asked to take good care of each other."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "earthmother",
+  "first mount",
+  "kodo",
+  "mount",
+  "plains",
+  "riding kodo"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Your First Riding Kodo"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:964",
+ "type": "quest",
+ "name": "Skeletal Fragments",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   964
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Apothecary Dithers at the Bulwark needs fifteen skeletal fragments. You are asked to gather them in the Western Plaguelands and bring them back to him.",
+ "sections": [
+  {
+   "title": "At the Bulwark",
+   "body": "In the Western Plaguelands, Apothecary Dithers is waiting at the Bulwark. He has asked you to collect fifteen skeletal fragments and deliver them to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the skeletal fragments?",
+   "aliases": [
+    "who asks for skeletal fragments",
+    "who is dithers",
+    "skeletal fragments quest giver"
+   ],
+   "answer": "Apothecary Dithers is asking for the skeletal fragments. He is waiting for them at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "Where do I bring the skeletal fragments?",
+   "aliases": [
+    "where is apothecary dithers",
+    "where to turn in skeletal fragments",
+    "bulwark location"
+   ],
+   "answer": "You bring the skeletal fragments to Apothecary Dithers at the Bulwark in the Western Plaguelands."
+  },
+  {
+   "q": "How many skeletal fragments does Apothecary Dithers need?",
+   "aliases": [
+    "how many fragments",
+    "skeletal fragments count",
+    "how many do i need"
+   ],
+   "answer": "Apothecary Dithers needs fifteen skeletal fragments."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "apothecary dithers",
+  "bulwark",
+  "fragments",
+  "skeletal fragments",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:bulwark",
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Skeletal Fragments"
+ ]
+}

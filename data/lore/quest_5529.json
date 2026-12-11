@@ -1,0 +1,65 @@
+{
+ "key": "quest:5529",
+ "type": "quest",
+ "name": "Plagued Hatchlings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5529
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Betina Bigglezink at Light's Hope Chapel wants you to slay twenty Plagued Hatchlings. Once you have thinned their numbers, you are to return to her at the chapel.",
+ "sections": [
+  {
+   "title": "Hatchlings Near the Chapel",
+   "body": "Plagued Hatchlings are the target of this hunt. Betina Bigglezink waits at Light's Hope Chapel for word that twenty of them have been slain. Return to her at the chapel once the work is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends me after the Plagued Hatchlings?",
+   "aliases": [
+    "who gives this quest",
+    "who is Betina Bigglezink",
+    "where do I return"
+   ],
+   "answer": "Betina Bigglezink at Light's Hope Chapel asks you to slay the Plagued Hatchlings and return to her."
+  },
+  {
+   "q": "How many Plagued Hatchlings do I need to slay?",
+   "aliases": [
+    "how many hatchlings",
+    "plagued hatchlings count"
+   ],
+   "answer": "Betina Bigglezink asks you to slay twenty Plagued Hatchlings."
+  },
+  {
+   "q": "Where do I find Betina Bigglezink?",
+   "aliases": [
+    "where is Betina Bigglezink",
+    "Light's Hope Chapel"
+   ],
+   "answer": "Betina Bigglezink is at Light's Hope Chapel."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "betina bigglezink",
+  "hatchlings",
+  "light's hope chapel",
+  "plagued",
+  "plagued hatchlings"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Plagued Hatchlings"
+ ]
+}

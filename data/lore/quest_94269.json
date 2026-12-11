@@ -1,0 +1,62 @@
+{
+ "key": "quest:94269",
+ "type": "quest",
+ "name": "Craftsman's Writ: Inlaid Mithril Cylinder",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94269
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks you to bring one Inlaid Mithril Cylinder to a customer. The writ names the delivery spot and the payment, and it can be passed on to someone else. You carry the paper with you when you make the delivery to claim your share.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "Someone has written an order in faded ink for one Inlaid Mithril Cylinder. The paper sets out where to bring the piece and what the buyer will pay. Anyone holding the writ can step in to fill it, so you keep the note on you until the handoff is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "what does this writ ask for?",
+   "aliases": [
+    "what do i need for this writ",
+    "inlaid mithril cylinder writ"
+   ],
+   "answer": "The note asks for one Inlaid Mithril Cylinder, delivered to the spot marked for the buyer."
+  },
+  {
+   "q": "can i give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade craftsman writ"
+   ],
+   "answer": "Yes, the note states that the writ is transferable, so another person can take it and fill the order."
+  },
+  {
+   "q": "do i need to keep the writ with me?",
+   "aliases": [
+    "keep writ in bag",
+    "need writ to turn in"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the cylinder to complete the deal."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "inlaid mithril cylinder",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Inlaid Mithril Cylinder"
+ ]
+}

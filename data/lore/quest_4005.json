@@ -1,0 +1,75 @@
+{
+ "key": "quest:4005",
+ "type": "quest",
+ "name": "Aquementas",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4005
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "J.D. Collie in Marshal's Refuge needs a completed totem from the sands of Tanaris. You carry the Book of Aquor, the Silvery Claws, and the Irontree Heart. With the book, you can summon Aquementas in the desert and claim the finished totem.",
+ "sections": [
+  {
+   "title": "The Summoning in Tanaris",
+   "body": "A long journey south to Tanaris awaits you with three rare reagents in hand. By reading from the Book of Aquor alongside the Silvery Claws and the Irontree Heart, you will call forth Aquementas. Once the totem is complete, carry it back to J.D. Collie at Marshal's Refuge.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the completed totem?",
+   "aliases": [
+    "who to turn in aquementas",
+    "who is j.d. collie"
+   ],
+   "answer": "J.D. Collie in Marshal's Refuge is waiting for the completed totem."
+  },
+  {
+   "q": "Where do I summon Aquementas?",
+   "aliases": [
+    "aquementas location",
+    "where to use book of aquor"
+   ],
+   "answer": "You must travel to Tanaris and use the Book of Aquor there to summon Aquementas."
+  },
+  {
+   "q": "What do I need to bring to Tanaris?",
+   "aliases": [
+    "aquementas items",
+    "reagents for aquementas"
+   ],
+   "answer": "You need the Book of Aquor, the Silvery Claws, and the Irontree Heart."
+  },
+  {
+   "q": "What do I do after summoning Aquementas?",
+   "aliases": [
+    "aquementas next step",
+    "after summoning aquementas"
+   ],
+   "answer": "Once you have the completed totem, take it to J.D. Collie in Marshal's Refuge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aquementas",
+  "book of aquor",
+  "irontree heart",
+  "j.d. collie",
+  "marshal's refuge",
+  "silvery claws",
+  "tanaris",
+  "totem"
+ ],
+ "related": [
+  "zone:tanaris",
+  "subzone:marshal-s-refuge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Aquementas"
+ ]
+}

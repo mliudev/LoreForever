@@ -1,0 +1,67 @@
+{
+ "key": "quest:6567",
+ "type": "quest",
+ "name": "The Champion of the Horde",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6567
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Warchief sends you to seek out Rexxar in the wilds of Desolace. He has told you where to look, along the paths between the Stonetalon Mountains and Feralas.",
+ "sections": [
+  {
+   "title": "The Search in Desolace",
+   "body": "Rexxar wanders the paths of Desolace, and the Warchief wants you to find him. You already know where his trail lies, between the Stonetalon Mountains and Feralas. Follow those roads until you cross paths with him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Rexxar?",
+   "aliases": [
+    "rexxar location",
+    "where is rexxar",
+    "search desolace"
+   ],
+   "answer": "You can find Rexxar along the paths of Desolace, between the Stonetalon Mountains and Feralas."
+  },
+  {
+   "q": "Who sent me to look for Rexxar?",
+   "aliases": [
+    "who gave this quest",
+    "who wants rexxar"
+   ],
+   "answer": "The Warchief instructed you to seek out Rexxar and told you where he roams."
+  },
+  {
+   "q": "Which regions border the paths where Rexxar travels?",
+   "aliases": [
+    "desolace borders",
+    "between stonetalon and feralas"
+   ],
+   "answer": "The paths of Desolace lie between the Stonetalon Mountains and Feralas."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "champion of the horde",
+  "desolace",
+  "feralas",
+  "rexxar",
+  "stonetalon mountains",
+  "warchief"
+ ],
+ "related": [
+  "zone:desolace",
+  "zone:stonetalon",
+  "zone:feralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Champion of the Horde"
+ ]
+}

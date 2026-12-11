@@ -1,0 +1,67 @@
+{
+ "key": "quest:6186",
+ "type": "quest",
+ "name": "The Blightcaller Cometh",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6186
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Word of Nathanos Marris must reach Stormwind. You are bound for the city to tell Highlord Bolvar Fordragon what became of him.",
+ "sections": [
+  {
+   "title": "Word for Stormwind",
+   "body": "Highlord Bolvar Fordragon awaits news in Stormwind. You carry word of Nathanos Marris and the fate he met, and the Highlord needs to hear it from you directly.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I supposed to speak with in Stormwind?",
+   "aliases": [
+    "who do I talk to",
+    "where do I go in Stormwind",
+    "who wants this news"
+   ],
+   "answer": "You need to speak with Highlord Bolvar Fordragon in Stormwind."
+  },
+  {
+   "q": "What am I telling Bolvar Fordragon?",
+   "aliases": [
+    "what is the news",
+    "what happened to Nathanos Marris",
+    "why am I going to Stormwind"
+   ],
+   "answer": "You are bringing Highlord Bolvar Fordragon word of the fate of Nathanos Marris."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is Bolvar Fordragon",
+    "which city",
+    "where to go"
+   ],
+   "answer": "You must travel to Stormwind to deliver your report to Highlord Bolvar Fordragon."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blightcaller",
+  "bolvar fordragon",
+  "highlord bolvar fordragon",
+  "nathanos marris",
+  "stormwind",
+  "the blightcaller cometh"
+ ],
+ "related": [
+  "npc:bolvar-fordragon"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Blightcaller Cometh"
+ ]
+}

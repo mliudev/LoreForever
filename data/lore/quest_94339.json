@@ -1,0 +1,66 @@
+{
+ "key": "quest:94339",
+ "type": "quest",
+ "name": "Craftsman's Writ: Field Repair Bot 74A",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94339
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Field Repair Bot 74A to be delivered to a customer. It lists the delivery spot, the payment, and a note that the writ can change hands. You will need to bring both the bot and the writ itself to settle the deal.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Written in faded ink, this Craftsman's Writ asks for a single Field Repair Bot 74A. The note names the delivery spot and sets out the payment waiting there. Anyone holding the paper can take up the work, since the bottom line marks it as transferable. To finish the exchange, you have to carry the writ with you when you hand over the bot.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is needed",
+    "field repair bot 74a writ",
+    "what to deliver"
+   ],
+   "answer": "The writ asks for one Field Repair Bot 74A, delivered to the customer's marked location."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is this transferable",
+    "can i trade the writ",
+    "who can do this"
+   ],
+   "answer": "Yes, a line at the bottom of the note marks the writ as transferable."
+  },
+  {
+   "q": "Do I need to keep the writ on me?",
+   "aliases": [
+    "keep the writ",
+    "need writ in bag",
+    "how to complete transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the bot to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "field repair bot 74a",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Field Repair Bot 74A"
+ ]
+}

@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Warlord Goretooth in Kargath wants three Blackrock leaders dead. He sends you after Highlord Omokk, War Master Voone, and Overlord Wyrmthalak. You are also to recover Important Blackrock Documents and return to him in Kargath.",
+ "summary": "Warlord Goretooth's Command orders three Blackrock leaders slain. It directs you after Highlord Omokk, War Master Voone, and Overlord Wyrmthalak. You are also to recover Important Blackrock Documents and bring them to Warlord Goretooth in Kargath.",
  "sections": [
   {
    "title": "Orders from Kargath",
-   "body": "From Kargath, Warlord Goretooth directs you to cut down the Blackrock command. Highlord Omokk is the first target on his list. War Master Voone and Overlord Wyrmthalak must fall as well. Once you have the Important Blackrock Documents in hand, you are to bring them back to Kargath.",
+   "body": "Written orders bearing Warlord Goretooth's name call for the Blackrock command to fall. Highlord Omokk is the first target listed, alongside War Master Voone and Overlord Wyrmthalak. Any Important Blackrock Documents you seize along the way go straight back to Kargath.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "quest giver",
     "where is goretooth"
    ],
-   "answer": "Warlord Goretooth gives you these orders in Kargath, and you return to him there when the work is done."
+   "answer": "These orders come from a written command bearing Warlord Goretooth's name rather than from Goretooth in person. You return to Warlord Goretooth in Kargath once the work is done."
   },
   {
    "q": "Who do I need to kill?",

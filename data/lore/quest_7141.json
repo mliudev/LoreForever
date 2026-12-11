@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "The Call to Alterac Valley",
-   "body": "In the Alterac Mountains, Prospector Stonehewer looks toward the fighting in Alterac Valley. The Horde general Drek'thar commands his forces there. Stonehewer asks you to enter the valley, defeat Drek'thar, and bring word back to him.",
+   "body": "In the Alterac Mountains, Prospector Stonehewer looks toward the fighting in Alterac Valley. The Horde general Drek'thar commands his forces there. Stonehewer asks you to enter the valley, defeat Drek'thar, and bring word back to her.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "who is stonehewer",
     "where do i return"
    ],
-   "answer": "Prospector Stonehewer, who waits in the Alterac Mountains, sends you into Alterac Valley and asks you to return to him."
+   "answer": "Prospector Stonehewer, who waits in the Alterac Mountains, sends you into Alterac Valley and asks you to return to her."
   },
   {
    "q": "Who are you asked to defeat in Alterac Valley?",

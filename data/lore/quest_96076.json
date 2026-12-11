@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Pix Xizzix in Booty Bay seeks magical relics from the ruined city of Dire Maul. His employers want three curiosities from the old elven halls for their magical research. He will pay generously if you bring them back.",
+ "summary": "Pix Xizzix in Booty Bay seeks magical relics from the ruined city of Dire Maul. Her employers want three curiosities from the old elven halls for their magical research. She will pay generously if you bring them back.",
  "sections": [
   {
    "title": "Relics from Dire Maul",
-   "body": "The ruined elven city of Eldre'Thalas, now known as Dire Maul, holds three prizes for Pix Xizzix. His buyers want a Felvine Seed from Alzzin the Wildshaper in the eastern wing. In the western wing, Prince Tortheldrin holds an Ancient Memento. King Gordok keeps an Earthstone Diamond Pinky Ring in the northern wing, and Pix Xizzix awaits all three in Booty Bay.",
+   "body": "The ruined elven city of Eldre'Thalas, now known as Dire Maul, holds three prizes for Pix Xizzix. Her buyers want a Felvine Seed from Alzzin the Wildshaper in the eastern wing. In the western wing, Prince Tortheldrin holds an Ancient Memento. King Gordok keeps an Earthstone Diamond Pinky Ring in the northern wing, and Pix Xizzix awaits all three in Booty Bay.",
    "spoiler": 0
   }
  ],
@@ -26,15 +26,15 @@
     "who is pix xizzix",
     "who wants dire maul relics"
    ],
-   "answer": "Pix Xizzix in Booty Bay is looking for the relics on behalf of his employers."
+   "answer": "Pix Xizzix in Booty Bay is looking for the relics on behalf of her employers."
   },
   {
-   "q": "Why do his employers want these items?",
+   "q": "Why do her employers want these items?",
    "aliases": [
     "why collect elven curios",
     "what are the relics for"
    ],
-   "answer": "Pix Xizzix says his employers want the curiosities for some kind of magical research."
+   "answer": "Pix Xizzix says her employers want the curiosities for some kind of magical research."
   },
   {
    "q": "Where do you find the three curiosities?",
