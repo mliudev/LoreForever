@@ -1,0 +1,67 @@
+{
+ "key": "quest:5067",
+ "type": "quest",
+ "name": "Leggings of Arcana",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5067
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Malyfous Darkhammer can craft the Leggings of Arcana for you. To have them made, you need to gather rare materials and bring them back to him. He also asks for fifty gold pieces to cover the crafting.",
+ "sections": [
+  {
+   "title": "Materials for the Leggings",
+   "body": "Creating the Leggings of Arcana requires several components. Malyfous Darkhammer needs one Pristine Hide of the Beast and five Frayed Abomination Stitchings. You must also bring him five Arcanite Bars and five Frostwhisper's Embalming Fluid. Alongside the materials, he asks for fifty gold pieces for his work.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who crafts the Leggings of Arcana?",
+   "aliases": [
+    "who makes leggings of arcana",
+    "malyfous darkhammer",
+    "who to bring materials to"
+   ],
+   "answer": "Malyfous Darkhammer crafts the Leggings of Arcana once you bring him the required materials and gold."
+  },
+  {
+   "q": "What materials do I need for the Leggings of Arcana?",
+   "aliases": [
+    "leggings of arcana mats",
+    "what items needed",
+    "leggings of arcana requirements"
+   ],
+   "answer": "You need one Pristine Hide of the Beast, five Frayed Abomination Stitchings, five Arcanite Bars, and five Frostwhisper's Embalming Fluid."
+  },
+  {
+   "q": "How much gold does Malyfous Darkhammer charge?",
+   "aliases": [
+    "leggings of arcana cost",
+    "how much gold",
+    "crafting fee"
+   ],
+   "answer": "Malyfous Darkhammer charges fifty gold pieces to craft the Leggings of Arcana."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanite bars",
+  "frayed abomination stitchings",
+  "frostwhisper's embalming fluid",
+  "leggings of arcana",
+  "malyfous darkhammer",
+  "pristine hide of the beast"
+ ],
+ "related": [
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Leggings of Arcana"
+ ]
+}

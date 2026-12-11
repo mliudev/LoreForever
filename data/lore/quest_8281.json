@@ -1,0 +1,64 @@
+{
+ "key": "quest:8281",
+ "type": "quest",
+ "name": "Stepping Up Security",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8281
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Windcaller Proudhorn at Cenarion Hold in Silithus is calling on you to thin out the Dredge Crushers. He wants twenty of the creatures slain.",
+ "sections": [
+  {
+   "title": "Threats Around Cenarion Hold",
+   "body": "Out in Silithus, Cenarion Hold faces trouble from the Dredge Crushers. Windcaller Proudhorn needs you to cut down twenty of them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking for help?",
+   "aliases": [
+    "who gives this quest",
+    "windcaller proudhorn"
+   ],
+   "answer": "Windcaller Proudhorn at Cenarion Hold in Silithus is the one asking for your aid."
+  },
+  {
+   "q": "what do i need to slay?",
+   "aliases": [
+    "what to kill",
+    "dredge crushers"
+   ],
+   "answer": "Windcaller Proudhorn wants you to slay twenty Dredge Crushers."
+  },
+  {
+   "q": "where is windcaller proudhorn?",
+   "aliases": [
+    "proudhorn location",
+    "where cenarion hold"
+   ],
+   "answer": "Windcaller Proudhorn is at Cenarion Hold in Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion hold",
+  "dredge crushers",
+  "silithus",
+  "stepping up security",
+  "windcaller proudhorn"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Stepping Up Security"
+ ]
+}

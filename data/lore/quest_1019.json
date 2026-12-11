@@ -1,0 +1,73 @@
+{
+ "key": "quest:1019",
+ "type": "quest",
+ "name": "The New Frontier",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1019
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Cenarion Circle is calling for explorers to venture into the frontiers of Kalimdor. Arch Druid Fandral Staghelm awaits word at the Cenarion Enclave in Darnassus. You are asked to speak with him about this call.",
+ "sections": [
+  {
+   "title": "Call of the Enclave",
+   "body": "In Darnassus, the Cenarion Enclave is the gathering place for the Cenarion Circle. Arch Druid Fandral Staghelm is there now, looking for those willing to answer the Circle's call. He wants to speak with you about exploring the frontiers of Kalimdor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I need to speak with?",
+   "aliases": [
+    "who is fandral staghelm",
+    "who gives this quest",
+    "who am i meeting"
+   ],
+   "answer": "You need to speak with Arch Druid Fandral Staghelm."
+  },
+  {
+   "q": "Where can I find Fandral Staghelm?",
+   "aliases": [
+    "fandral location",
+    "where is cenarion enclave",
+    "where to go in darnassus"
+   ],
+   "answer": "Arch Druid Fandral Staghelm is at the Cenarion Enclave in Darnassus."
+  },
+  {
+   "q": "What is the Cenarion Circle asking for?",
+   "aliases": [
+    "what is this quest about",
+    "why go to darnassus",
+    "cenarion circle call"
+   ],
+   "answer": "The Cenarion Circle has issued a call to explore the frontiers of Kalimdor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arch druid",
+  "cenarion circle",
+  "cenarion enclave",
+  "darnassus",
+  "fandral staghelm",
+  "frontiers",
+  "kalimdor",
+  "the new frontier"
+ ],
+ "related": [
+  "npc:fandral-staghelm",
+  "subzone:cenarion-enclave",
+  "zone:darnassus",
+  "topic:cenarion-circle",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The New Frontier"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "key": "quest:1126",
+ "type": "quest",
+ "name": "Hive in the Tower",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1126
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Layo Starstrike waits at the Valor's Rest graveyard in Silithus for word from Southwind Village. He wants you to climb the village tower and find a way to rouse the silithid hive. Whatever strange thing you uncover there, you are to carry back to him.",
+ "sections": [
+  {
+   "title": "The Tower at Southwind",
+   "body": "At Valor's Rest in Silithus, Layo Starstrike is looking to the tower of Southwind Village. He needs someone to climb that tower and find a way to stir the silithid hive into activity. Should you uncover anything unusual in the process, you are to bring it straight back to him at the graveyard.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help at Valor's Rest?",
+   "aliases": [
+    "who gives this quest",
+    "who is layo starstrike",
+    "who asks for this"
+   ],
+   "answer": "Layo Starstrike is at the Valor's Rest graveyard in Silithus. He is the one asking you to climb the tower at Southwind Village."
+  },
+  {
+   "q": "What do I need to do at Southwind Village?",
+   "aliases": [
+    "what happens at southwind village",
+    "what is in the tower",
+    "southwind tower"
+   ],
+   "answer": "You need to climb the tower in Southwind Village and find a way to stir the silithid hive into activity."
+  },
+  {
+   "q": "What should I bring back to Layo Starstrike?",
+   "aliases": [
+    "what do i bring back",
+    "what am i looking for",
+    "unusual item"
+   ],
+   "answer": "Layo Starstrike asks you to bring back anything unusual you uncover while trying to stir the silithid hive."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "hive in the tower",
+  "layo starstrike",
+  "silithid",
+  "silithus",
+  "southwind village",
+  "tower",
+  "valor's rest"
+ ],
+ "related": [
+  "zone:silithus",
+  "subzone:southwind-village",
+  "subzone:valor-s-rest"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Hive in the Tower"
+ ]
+}

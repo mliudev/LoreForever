@@ -1,0 +1,71 @@
+{
+ "key": "quest:97001",
+ "type": "quest",
+ "name": "Sawyer's Legacy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97001
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A ledger tucked inside a wardrobe holds the business and family records of the Sawyers. Its pages show a family skilled in woodworking, and they name Abigail Sawyer among their kin. You carry the Sawyer Family Ledger to her in Undercity's War Quarter.",
+ "sections": [
+  {
+   "title": "The Sawyer Family Ledger",
+   "body": "Personal notes and unfinished entries sit between accounts of hay, lumber, draft animals, and land. The figures reveal that the Sawyers turned timber into weapons, tools, furniture, and wagons. Among the relatives listed in the book is Abigail Sawyer, who waits in Undercity's War Quarter. Bringing her the ledger puts her family's surviving records back into her hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Abigail Sawyer?",
+   "aliases": [
+    "abigail sawyer",
+    "who is abigail",
+    "sawyer relative"
+   ],
+   "answer": "Abigail Sawyer is a relative named in the Sawyer Family Ledger. She is in the War Quarter of Undercity."
+  },
+  {
+   "q": "What is in the Sawyer Family Ledger?",
+   "aliases": [
+    "what is the ledger",
+    "sawyer ledger contents",
+    "what does the book say"
+   ],
+   "answer": "The ledger records trades in hay, lumber, draft animals, and land, along with personal, unfinished notes. It also lists family members and shows the Sawyers crafted weapons, tools, furniture, and wagons from timber."
+  },
+  {
+   "q": "Where do I take the ledger?",
+   "aliases": [
+    "where to turn in sawyer's legacy",
+    "where is abigail sawyer",
+    "ledger location"
+   ],
+   "answer": "You take the Sawyer Family Ledger to Abigail Sawyer in Undercity's War Quarter."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abigail sawyer",
+  "ledger",
+  "sawyer",
+  "sawyer family ledger",
+  "sawyer's legacy",
+  "timber",
+  "undercity",
+  "war quarter",
+  "wardrobe"
+ ],
+ "related": [
+  "zone:undercity",
+  "subzone:war-quarter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Sawyer's Legacy"
+ ]
+}

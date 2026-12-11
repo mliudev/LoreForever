@@ -1,0 +1,69 @@
+{
+ "key": "quest:8278",
+ "type": "quest",
+ "name": "Noggle's Last Hope",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8278
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Beetix Ficklespragg waits at Cenarion Hold in Silithus for someone to bring back beast parts. Beetix needs three Stonelash Pincer Stingers, three Stonelash Flayer Stingers, and three Rock Stalker Fangs.",
+ "sections": [
+  {
+   "title": "Supplies for Cenarion Hold",
+   "body": "Cenarion Hold stands in Silithus, where Beetix Ficklespragg is looking for an adventurer willing to hunt. You are asked to gather stingers from both Stonelash Pincers and Stonelash Flayers, along with fangs from Rock Stalkers. Three of each kind will satisfy what Beetix has requested.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help with this quest?",
+   "aliases": [
+    "who gives noggle's last hope",
+    "who is beetix ficklespragg",
+    "quest giver"
+   ],
+   "answer": "Beetix Ficklespragg is the one asking for help, waiting at Cenarion Hold in Silithus."
+  },
+  {
+   "q": "Where do I find Beetix Ficklespragg?",
+   "aliases": [
+    "beetix location",
+    "where is beetix",
+    "cenarion hold"
+   ],
+   "answer": "You can find Beetix Ficklespragg at Cenarion Hold in Silithus."
+  },
+  {
+   "q": "What does Beetix Ficklespragg want?",
+   "aliases": [
+    "what do i gather",
+    "noggle's last hope items",
+    "stingers and fangs"
+   ],
+   "answer": "Beetix wants three Stonelash Pincer Stingers, three Stonelash Flayer Stingers, and three Rock Stalker Fangs."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beetix ficklespragg",
+  "cenarion hold",
+  "noggle's last hope",
+  "rock stalker",
+  "silithus",
+  "stonelash flayer",
+  "stonelash pincer"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Noggle's Last Hope"
+ ]
+}

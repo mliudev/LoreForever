@@ -1,0 +1,66 @@
+{
+ "key": "quest:89015",
+ "type": "quest",
+ "name": "Deadliest Catch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   89015
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Berdun Cliffbrew at Talrendis Point in Azshara wants a Mammoth Shark Steak. These huge sharks swim far out in the deepest waters off the northern and southern coasts, where no fishing rod can land them. Berdun prefers dry land, so he is asking you to hunt one with other anglers and bring back a cut of the meat.",
+ "sections": [
+  {
+   "title": "Deep Waters Off Azshara",
+   "body": "Far beyond the shore, where the sea floor drops into the great ocean, Mammoth Sharks prowl the northern and southern coasts. No ordinary angler can haul one in with a rod, and Berdun Cliffbrew has no wish to try. The dwarf keeps his boots on dry land at Talrendis Point, since a beast that size could swallow him whole. He hopes you will gather other anglers, hunt a shark, and bring him a fresh steak.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do Mammoth Sharks swim?",
+   "aliases": [
+    "mammoth shark location",
+    "where to find mammoth sharks"
+   ],
+   "answer": "They lurk in the deepest waters off the northern and southern coasts, far out where the sea floor drops away into the great ocean."
+  },
+  {
+   "q": "Why won't Berdun Cliffbrew hunt the sharks himself?",
+   "aliases": [
+    "who is berdun cliffbrew",
+    "why berdun stays on land"
+   ],
+   "answer": "Berdun is a dwarf who prefers dry land, and he knows a Mammoth Shark could swallow him in one bite. He waits at Talrendis Point in Azshara for an angler braver than he is."
+  },
+  {
+   "q": "Can you catch a Mammoth Shark with a fishing rod?",
+   "aliases": [
+    "fishing rod mammoth shark",
+    "how to catch mammoth shark"
+   ],
+   "answer": "No, they are far too big to land with a rod. Berdun advises taking a group of anglers with you to hunt one."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "angler",
+  "azshara",
+  "berdun cliffbrew",
+  "deadliest catch",
+  "mammoth shark",
+  "mammoth shark steak",
+  "talrendis point"
+ ],
+ "related": [
+  "zone:azshara",
+  "topic:dwarf"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deadliest Catch"
+ ]
+}

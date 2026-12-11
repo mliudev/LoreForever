@@ -1,0 +1,63 @@
+{
+ "key": "quest:6566",
+ "type": "quest",
+ "name": "What the Wind Carries",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6566
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thrall has word from the Eastern Kingdom and asks you to sit and hear it. He greets you as an old acquaintance and bids you listen to what has reached him.",
+ "sections": [
+  {
+   "title": "Word from the East",
+   "body": "Thrall welcomes you back and turns his mind to the Eastern Kingdom. He asks you to take a seat and listen to the news the wind has brought.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is asking me to listen?",
+   "aliases": [
+    "who gives this quest",
+    "who is thrall"
+   ],
+   "answer": "Thrall greets you again and asks you to sit and listen to what he has to share."
+  },
+  {
+   "q": "what does thrall want me to do?",
+   "aliases": [
+    "what is this quest",
+    "what do i do here"
+   ],
+   "answer": "He asks you to sit down and listen to the news he has received."
+  },
+  {
+   "q": "where is the news from?",
+   "aliases": [
+    "what news",
+    "eastern kingdom news"
+   ],
+   "answer": "Thrall says the word he has for you comes from the Eastern Kingdom."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eastern kingdom",
+  "listen",
+  "news",
+  "thrall",
+  "wind"
+ ],
+ "related": [
+  "npc:thrall"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: What the Wind Carries"
+ ]
+}

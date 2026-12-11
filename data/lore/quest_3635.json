@@ -1,0 +1,74 @@
+{
+ "key": "quest:3635",
+ "type": "quest",
+ "name": "Gnome Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3635
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have a chance to study Gnome Engineering. Take the Manual of Engineering Disciplines to Oglethorpe Obnoticus in Booty Bay to learn more.",
+ "sections": [
+  {
+   "title": "To Oglethorpe Obnoticus",
+   "body": "The Manual of Engineering Disciplines points you toward Gnome Engineering. Oglethorpe Obnoticus is the one to see if you want to learn more. He waits in Booty Bay, ready to take the manual from your hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches Gnome Engineering?",
+   "aliases": [
+    "who is the trainer",
+    "gnome engineering trainer",
+    "who do i talk to"
+   ],
+   "answer": "Oglethorpe Obnoticus in Booty Bay is the one to see if you wish to learn more about Gnome Engineering."
+  },
+  {
+   "q": "Where is Oglethorpe Obnoticus?",
+   "aliases": [
+    "oglethorpe location",
+    "where to go",
+    "where is he"
+   ],
+   "answer": "Oglethorpe Obnoticus is in Booty Bay."
+  },
+  {
+   "q": "What do I need to bring to Oglethorpe Obnoticus?",
+   "aliases": [
+    "what item do i need",
+    "manual of engineering disciplines",
+    "what to bring"
+   ],
+   "answer": "You need to bring the Manual of Engineering Disciplines to Oglethorpe Obnoticus in Booty Bay."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, bringing the Manual of Engineering Disciplines to Oglethorpe Obnoticus in Booty Bay is your path to learning Gnome Engineering."
+  }
+ ],
+ "keywords": [
+  "booty bay",
+  "engineering",
+  "gnome",
+  "gnome engineering",
+  "manual of engineering disciplines",
+  "oglethorpe obnoticus"
+ ],
+ "related": [
+  "subzone:booty-bay",
+  "topic:gnome",
+  "quest:99134"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Gnome Engineering"
+ ]
+}

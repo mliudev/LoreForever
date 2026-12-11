@@ -1,0 +1,66 @@
+{
+ "key": "quest:5307",
+ "type": "quest",
+ "name": "Corruption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5307
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Seril Scourgebane needs you to hunt down the Black Guard Swordsmith inside Stratholme. You are to destroy the swordsmith, claim the Insignia of the Black Guard, and bring it back to him.",
+ "sections": [
+  {
+   "title": "The Black Guard Swordsmith",
+   "body": "The Insignia of the Black Guard lies in the hands of a dangerous foe within Stratholme. Seril Scourgebane asks you to seek out the Black Guard Swordsmith there and end him. Once the swordsmith falls, you will recover the insignia and return it to Seril Scourgebane.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the insignia?",
+   "aliases": [
+    "who gives this quest",
+    "who is seril scourgebane",
+    "who wants the insignia"
+   ],
+   "answer": "Seril Scourgebane is the one asking you to recover the Insignia of the Black Guard."
+  },
+  {
+   "q": "Where is the Black Guard Swordsmith?",
+   "aliases": [
+    "where to find swordsmith",
+    "black guard swordsmith location",
+    "where is he"
+   ],
+   "answer": "The Black Guard Swordsmith is in Stratholme."
+  },
+  {
+   "q": "What do I need to bring back?",
+   "aliases": [
+    "what to recover",
+    "what does seril want",
+    "insignia of the black guard"
+   ],
+   "answer": "You need to destroy the Black Guard Swordsmith, take the Insignia of the Black Guard, and return it to Seril Scourgebane."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black guard swordsmith",
+  "corruption",
+  "insignia of the black guard",
+  "seril scourgebane",
+  "stratholme"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corruption"
+ ]
+}

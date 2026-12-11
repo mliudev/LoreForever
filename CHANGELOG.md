@@ -7,6 +7,14 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.34.0 (2026-12-11)
+
+- **Rapid NPC greeting replay & cleaner prompt layout:** clicking an NPC again replays their greeting reliably, and prompt buttons size cleanly to fit their labels.
+
+- **New quest narration clips:** published new narrated quest clips across the default and female voice packs.
+
+- **Community lore, translations & lore accuracy:** added 209 community-contributed lore lines (49 entries), updated translations across six languages, and corrected lore in 16 entries.
+
 ## 1.33.0 (2026-12-10)
 
 - **Chronicle parchment polish & Found cards:** refreshed the Chronicle with a warm parchment palette, responsive 3–4 column Found cards without resize jumps, a pinned Undiscovered filter pill, and cleaner Name sorting.

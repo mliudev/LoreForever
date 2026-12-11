@@ -1,0 +1,65 @@
+{
+ "key": "quest:5048",
+ "type": "quest",
+ "name": "Good Natured Emma",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5048
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Janice Felstone has made a package for Emma Felstone. You are asked to find Ol' Emma in Stormwind and see if she is the same woman. If she is, you can give her the parcel.",
+ "sections": [
+  {
+   "title": "A Parcel for Stormwind",
+   "body": "Somewhere in Stormwind lives a woman known as Ol' Emma. Janice Felstone prepared a package in hopes it might reach Emma Felstone. You are to seek out Ol' Emma in the city and learn whether the two are one and the same. If she is indeed Emma Felstone, she may be glad to receive what Janice made for her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ol' Emma?",
+   "aliases": [
+    "ol emma",
+    "who is emma felstone",
+    "emma in stormwind"
+   ],
+   "answer": "Ol' Emma is a woman in Stormwind who may be Emma Felstone. You are asked to find her and see if she is the one Janice Felstone's package is meant for."
+  },
+  {
+   "q": "Who made the package for Emma?",
+   "aliases": [
+    "who is janice felstone",
+    "janice felstone package",
+    "who sent the parcel"
+   ],
+   "answer": "Janice Felstone made the package. She hopes it will reach Emma Felstone if Ol' Emma turns out to be her."
+  },
+  {
+   "q": "Where do I find Ol' Emma?",
+   "aliases": [
+    "ol emma location",
+    "where is ol emma",
+    "stormwind emma"
+   ],
+   "answer": "Ol' Emma is in Stormwind. You need to track her down there and find out if she is Emma Felstone."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "emma felstone",
+  "good natured emma",
+  "janice felstone",
+  "ol' emma",
+  "package",
+  "stormwind"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Good Natured Emma"
+ ]
+}

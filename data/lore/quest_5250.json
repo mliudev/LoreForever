@@ -1,0 +1,64 @@
+{
+ "key": "quest:5250",
+ "type": "quest",
+ "name": "Starfall",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5250
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your teacher is too busy with studies to visit Winterspring, northeast of Felwood. Ancient elven ruins lie in that harsh land, and you are sent to explore them. Look for Wynd Nightchaser in Starfall, and tell him who sent you.",
+ "sections": [
+  {
+   "title": "The Ruins of Winterspring",
+   "body": "Northeast of Felwood, Winterspring holds many ancient elven ruins in a harsh and secret land. Your teacher cannot leave their studies to travel there, so the journey falls to you. Once you reach Starfall, seek out Wynd Nightchaser, who spends most of his time there and knows the area well.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Winterspring?",
+   "aliases": [
+    "winterspring location",
+    "how to get to winterspring"
+   ],
+   "answer": "Winterspring lies to the northeast of Felwood. It is a harsh land filled with ancient elven ruins."
+  },
+  {
+   "q": "Who is Wynd Nightchaser?",
+   "aliases": [
+    "wynd nightchaser",
+    "where is wynd nightchaser"
+   ],
+   "answer": "Wynd Nightchaser spends most of his time in Starfall and knows a great deal about the area. Tell him you are a student of your teacher."
+  },
+  {
+   "q": "Why am I going to Starfall?",
+   "aliases": [
+    "why go to starfall",
+    "starfall quest"
+   ],
+   "answer": "Your teacher is too busy with studies to travel to Winterspring. You are going to study the ancient elven ruins and speak with Wynd Nightchaser."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "elven ruins",
+  "felwood",
+  "starfall",
+  "winterspring",
+  "wynd nightchaser"
+ ],
+ "related": [
+  "zone:winterspring",
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Starfall"
+ ]
+}

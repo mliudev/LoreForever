@@ -3,12 +3,11 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.33.0",
-  released = "2026-12-10",
+  version = "1.34.0",
+  released = "2026-12-11",
   items = {
-    { "Chronicle parchment polish & Found cards", "refreshed the Chronicle with a warm parchment palette, responsive 3–4 column Found cards without resize jumps, a pinned Undiscovered filter pill, and cleaner Name sorting.", "Chronicle parchment polish & Found cards:" },
-    { "Reopen What's new & quick NPC muting", "added persistent What's new buttons in Settings and a reminder that right-clicking the narration player mutes the speaking NPC.", "Reopen What's new & quick NPC muting:" },
-    { "850+ quest-giver voice clips & retakes", "published over 850 new and race/gender-matched quest-giver voice clips along with narrator retakes and place-name pronunciation fixes.", "850+ quest-giver voice clips & retakes:" },
-    { "Community lore, translations & lore accuracy", "added 239 community-contributed lore lines (52 entries), updated translations across six languages, and corrected lore in 17 entries.", "Community lore, translations & lore accuracy:" },
+    { "Rapid NPC greeting replay & cleaner prompt layout", "clicking an NPC again replays their greeting reliably, and prompt buttons size cleanly to fit their labels.", "Rapid NPC greeting replay & cleaner prompt layout:" },
+    { "New quest narration clips", "published new narrated quest clips across the default and female voice packs.", "New quest narration clips:" },
+    { "Community lore, translations & lore accuracy", "added 209 community-contributed lore lines (49 entries), updated translations across six languages, and corrected lore in 16 entries.", "Community lore, translations & lore accuracy:" },
   },
 }

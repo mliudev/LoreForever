@@ -1,0 +1,70 @@
+{
+ "key": "quest:97186",
+ "type": "quest",
+ "name": "Manna-Enriched Horse Feed",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97186
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller in the Eastern Plaguelands knows how to sustain beasts no longer of this world. You need feed for the spirit of a horse, and he agrees to prepare it. In return, he demands twenty Enriched Manna Biscuits from the Argent Dawn and fifty gold for his time.",
+ "sections": [
+  {
+   "title": "Feed for a Spirit Horse",
+   "body": "You have come to the Eastern Plaguelands seeking food for an incorporeal horse. Nathanos Blightcaller has long reared creatures that belong to the next world, so he knows how to keep them fed. He will make the feed you need, but only for a price. You must bring him twenty Enriched Manna Biscuits from the Argent Dawn, the only ones who sell them, along with fifty gold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who can make feed for a spirit horse?",
+   "aliases": [
+    "who makes horse feed",
+    "nathanos blightcaller horse feed",
+    "where to get spirit horse feed"
+   ],
+   "answer": "Nathanos Blightcaller in the Eastern Plaguelands knows how to sustain beasts no longer of this world and can prepare the feed."
+  },
+  {
+   "q": "Where do you get Enriched Manna Biscuits?",
+   "aliases": [
+    "enriched manna biscuits location",
+    "who sells manna biscuits",
+    "argent dawn biscuits"
+   ],
+   "answer": "The Argent Dawn is the only group that sells Enriched Manna Biscuits."
+  },
+  {
+   "q": "What does Nathanos Blightcaller want in return?",
+   "aliases": [
+    "what does nathanos want",
+    "horse feed cost",
+    "fifty gold nathanos"
+   ],
+   "answer": "He asks for twenty Enriched Manna Biscuits and fifty gold for his time."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "eastern plaguelands",
+  "enriched manna biscuits",
+  "fifty gold",
+  "manna-enriched horse feed",
+  "nathanos blightcaller",
+  "spirit horse"
+ ],
+ "related": [
+  "npc:nathanos-blightcaller",
+  "zone:easternplaguelands",
+  "topic:argent-dawn"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Manna-Enriched Horse Feed"
+ ]
+}

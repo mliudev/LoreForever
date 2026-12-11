@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Warlord Goretooth has marked the Dark Iron forces in Blackrock Depths for death. He wants you to slay ten Anvilrage Medics, ten Anvilrage Soldiers, and ten Anvilrage Officers, then return to him.",
+ "summary": "A wanted notice in Kargath posts Warlord Goretooth's order marking the Dark Iron forces in Blackrock Depths for death. You are called to slay ten Anvilrage Medics, ten Anvilrage Soldiers, and ten Anvilrage Officers, then report to Warlord Goretooth.",
  "sections": [
   {
    "title": "Orders for Blackrock Depths",
@@ -27,7 +27,7 @@
     "who is warlord goretooth",
     "who wants them dead"
    ],
-   "answer": "Warlord Goretooth is the one calling for the Dark Iron forces to be destroyed. You return to him once the fighting is done."
+   "answer": "A wanted notice in Kargath calls for the Dark Iron forces in Blackrock Depths to be destroyed on Warlord Goretooth's orders. You return to Warlord Goretooth once the fighting is done."
   },
   {
    "q": "Where do I need to go?",

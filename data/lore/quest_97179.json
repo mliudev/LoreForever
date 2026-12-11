@@ -1,0 +1,82 @@
+{
+ "key": "quest:97179",
+ "type": "quest",
+ "name": "Collection of Goods",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97179
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ott in Hillsbrad Foothills needs rare supplies to craft your barding. He asks for runecloth, arcanite bars, Arthas' Tears, and Stratholme holy water, along with gold for his labor. While you gather the materials, he will begin making the saddle and stirrups.",
+ "sections": [
+  {
+   "title": "Supplies for the Barding",
+   "body": "In Hillsbrad Foothills, Ott is ready to build a saddle and stirrups for your mount. To finish the barding itself, he needs forty bolts of runecloth for the lining and six arcanite bars for the plating. He also asks for ten Arthas' Tears and five vials of Stratholme holy water to attune and imbue the armor. Once you bring these goods and one hundred and fifty gold for his work, he can complete the barding.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these supplies?",
+   "aliases": [
+    "who is ott",
+    "who wants the barding",
+    "where do i bring the goods"
+   ],
+   "answer": "Ott in Hillsbrad Foothills is the craftsman making your barding, saddle, and stirrups. You bring the materials and his fee to him there."
+  },
+  {
+   "q": "What materials does Ott need for the barding?",
+   "aliases": [
+    "what do i need to gather",
+    "barding materials",
+    "collection of goods items"
+   ],
+   "answer": "Ott needs forty runecloth for the lining and six arcanite bars for the plating. He also requires ten Arthas' Tears and five vials of Stratholme holy water."
+  },
+  {
+   "q": "Why does Ott ask for gold?",
+   "aliases": [
+    "why 150 gold",
+    "what is the gold for",
+    "ott fee"
+   ],
+   "answer": "Ott charges one hundred and fifty gold for his labor. That fee also covers the saddle and stirrups that go with the barding."
+  },
+  {
+   "q": "Why does the barding need Arthas' Tears and holy water?",
+   "aliases": [
+    "why arthas tears",
+    "why stratholme holy water",
+    "spiritual attunement"
+   ],
+   "answer": "Ott uses Arthas' Tears for spiritual attunement and Stratholme holy water for spiritual imbuement. Both are part of preparing the barding."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanite",
+  "arthas' tears",
+  "barding",
+  "collection of goods",
+  "hillsbrad foothills",
+  "ott",
+  "runecloth",
+  "saddle",
+  "stratholme holy water"
+ ],
+ "related": [
+  "zone:hillsbrad",
+  "subzone:stratholme-classic",
+  "quest:6031",
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Collection of Goods"
+ ]
+}

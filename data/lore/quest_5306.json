@@ -1,0 +1,68 @@
+{
+ "key": "quest:5306",
+ "type": "quest",
+ "name": "Snakestone of the Shadow Huntress",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5306
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kilram sends you into Blackrock Spire to hunt down Shadow Hunter Vosh'gajin. You are to slay her, take Vosh'gajin's Snakestone, and bring it back to him.",
+ "sections": [
+  {
+   "title": "Into Blackrock Spire",
+   "body": "Shadow Hunter Vosh'gajin holds Vosh'gajin's Snakestone within Blackrock Spire. Kilram wants her slain and the snakestone brought back to him. Travel to the spire, end her, and return with the stone.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for Vosh'gajin's Snakestone?",
+   "aliases": [
+    "who gives this quest",
+    "who is kilram",
+    "who wants the snakestone"
+   ],
+   "answer": "Kilram is the one asking you to recover Vosh'gajin's Snakestone and bring it back to him."
+  },
+  {
+   "q": "Where is Shadow Hunter Vosh'gajin?",
+   "aliases": [
+    "where to find vosh'gajin",
+    "vosh'gajin location",
+    "where is the snakestone"
+   ],
+   "answer": "Shadow Hunter Vosh'gajin is in Blackrock Spire."
+  },
+  {
+   "q": "What do you need to bring back to Kilram?",
+   "aliases": [
+    "what to recover",
+    "snakestone quest",
+    "what does kilram want"
+   ],
+   "answer": "You need to slay Shadow Hunter Vosh'gajin, recover Vosh'gajin's Snakestone, and return to Kilram."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "kilram",
+  "shadow hunter vosh'gajin",
+  "snakestone",
+  "snakestone of the shadow huntress",
+  "vosh'gajin",
+  "vosh'gajin's snakestone"
+ ],
+ "related": [
+  "topic:hunter"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Snakestone of the Shadow Huntress"
+ ]
+}

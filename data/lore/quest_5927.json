@@ -1,0 +1,76 @@
+{
+ "key": "quest:5927",
+ "type": "quest",
+ "name": "Heeding the Call",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5927
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Turak Runetotem waits for you on the Elder Rise of Thunder Bluff. A call to serve nature has brought you to his side, and he has words for those ready to take a larger step.",
+ "sections": [
+  {
+   "title": "A Summons to Elder Rise",
+   "body": "High on the Elder Rise of Thunder Bluff, Turak Runetotem awaits your arrival. You have been called to seek him out and hear what he has to say. Stand before him when you are ready to listen.",
+   "spoiler": 0
+  },
+  {
+   "title": "Turak's Counsel",
+   "body": "Turak Runetotem welcomes you as one of Cenarius' children, called to serve nature. Animals and plants are both friends and charges, and preserving balance protects them as well as yourself. Your first step into this wider world is to learn the ways of the bear and gain strength of body and heart.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Turak Runetotem?",
+   "aliases": [
+    "where is turak runetotem",
+    "turak runetotem location",
+    "who to speak with"
+   ],
+   "answer": "Turak Runetotem is on the Elder Rise of Thunder Bluff."
+  },
+  {
+   "q": "What does Turak Runetotem want?",
+   "aliases": [
+    "why am i talking to turak",
+    "what is heeding the call about"
+   ],
+   "answer": "Turak Runetotem is waiting to speak with you about taking a larger step into the world."
+  },
+  {
+   "q": "Who is Cenarius mentioned here?",
+   "aliases": [
+    "why does turak mention cenarius",
+    "children of cenarius"
+   ],
+   "answer": "Turak Runetotem speaks of Cenarius' children as those who carry the call to serve nature and preserve balance for animals and plants."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "balance",
+  "bear",
+  "cenarius",
+  "elder rise",
+  "heeding the call",
+  "nature",
+  "thunder bluff",
+  "turak runetotem"
+ ],
+ "related": [
+  "npc:turak-runetotem",
+  "subzone:elder-rise",
+  "zone:thunderbluff",
+  "topic:cenarius",
+  "quest:6001"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Heeding the Call"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:4985",
+ "type": "quest",
+ "name": "The Wildlife Suffers Too",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4985
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mulgris Deepriver asks you to destroy eight Diseased Grizzlies in the Western Plaguelands. He waits at the Writhing Haunt for word that the bears are gone.",
+ "sections": [
+  {
+   "title": "At the Writhing Haunt",
+   "body": "At the Writhing Haunt in the Western Plaguelands, Mulgris Deepriver needs the Diseased Grizzlies cleared out. He sends you to destroy eight of the bears. When the work is done, you return to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks you to destroy the bears?",
+   "aliases": [
+    "who gives this quest",
+    "who is mulgris deepriver",
+    "who wants the grizzlies dead"
+   ],
+   "answer": "Mulgris Deepriver asks you to destroy the Diseased Grizzlies. He is waiting at the Writhing Haunt in the Western Plaguelands."
+  },
+  {
+   "q": "Where is Mulgris Deepriver?",
+   "aliases": [
+    "mulgris deepriver location",
+    "where to find mulgris",
+    "writhing haunt location"
+   ],
+   "answer": "Mulgris Deepriver is at the Writhing Haunt in the Western Plaguelands."
+  },
+  {
+   "q": "How many Diseased Grizzlies need to be destroyed?",
+   "aliases": [
+    "how many bears",
+    "diseased grizzlies count",
+    "how many grizzlies"
+   ],
+   "answer": "You need to destroy eight Diseased Grizzlies before returning to Mulgris Deepriver."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bears",
+  "diseased grizzlies",
+  "mulgris deepriver",
+  "the wildlife suffers too",
+  "western plaguelands",
+  "writhing haunt"
+ ],
+ "related": [
+  "zone:westernplaguelands",
+  "subzone:writhing-haunt"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Wildlife Suffers Too"
+ ]
+}

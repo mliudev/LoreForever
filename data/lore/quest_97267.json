@@ -1,0 +1,68 @@
+{
+ "key": "quest:97267",
+ "type": "quest",
+ "name": "Unsullied Owl Statuette",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97267
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You found the Unsullied Owl Statuette deep inside the Barrow Deeps. The figurine is carved from unusual, durable stone, with two sapphires set into its eyes. A faint hum of magic and a dying glow still linger in the gemstones, and the Watchers outside the tunnels may want to see it.",
+ "sections": [
+  {
+   "title": "A Carving from the Deeps",
+   "body": "Inside the Barrow Deeps, an unusual owl figurine caught your eye. The Unsullied Owl Statuette is carved from durable stone, with a pair of sapphires socketed into its eyes. A small hum of magic accompanies the fading glow of the two gemstones. Outside the tunnels, the Watchers keep vigil, and they are likely to take an interest in what you have found.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Unsullied Owl Statuette?",
+   "aliases": [
+    "unsullied owl statuette",
+    "what is this figurine",
+    "owl statuette"
+   ],
+   "answer": "It is an owl figurine carved from unusual, durable stone, with two sapphires set into its eyes. A faint hum of magic and a dying glow still come from the gemstones."
+  },
+  {
+   "q": "Where does the Unsullied Owl Statuette come from?",
+   "aliases": [
+    "where did i find owl statuette",
+    "owl statuette location",
+    "barrow deeps statuette"
+   ],
+   "answer": "You discovered the figurine while exploring the Barrow Deeps."
+  },
+  {
+   "q": "Who wants the Unsullied Owl Statuette?",
+   "aliases": [
+    "who to give owl statuette to",
+    "unsullied owl statuette quest",
+    "watchers barrow deeps"
+   ],
+   "answer": "The Watchers standing vigil outside the Barrow Deeps tunnels would likely be interested in your discovery."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrow deeps",
+  "magic",
+  "owl figurine",
+  "owl statuette",
+  "sapphires",
+  "unsullied owl statuette",
+  "watchers"
+ ],
+ "related": [
+  "dungeon:the-barrow-deeps"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unsullied Owl Statuette"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:6762",
+ "type": "quest",
+ "name": "Rabine Saturna",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6762
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent to speak with Rabine Saturna in the village of Nighthaven, deep within Moonglade. Moonglade sits between Felwood and Winterspring, and a path out of Timbermaw Hold leads into it. She awaits you there.",
+ "sections": [
+  {
+   "title": "The Road to Nighthaven",
+   "body": "The village of Nighthaven lies in Moonglade, where Rabine Saturna waits to speak with you. To reach Moonglade, you must travel between Felwood and Winterspring. A path out of Timbermaw Hold opens the way into the valley.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Rabine Saturna?",
+   "aliases": [
+    "rabine saturna location",
+    "where to find rabine saturna"
+   ],
+   "answer": "Rabine Saturna is in the village of Nighthaven, inside Moonglade."
+  },
+  {
+   "q": "How do I get to Moonglade?",
+   "aliases": [
+    "path to moonglade",
+    "where is moonglade"
+   ],
+   "answer": "Moonglade lies between Felwood and Winterspring. You can reach it through a path out of Timbermaw Hold."
+  },
+  {
+   "q": "Where is Nighthaven?",
+   "aliases": [
+    "nighthaven location",
+    "find nighthaven"
+   ],
+   "answer": "Nighthaven is a village in Moonglade, which sits between Felwood and Winterspring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "felwood",
+  "moonglade",
+  "nighthaven",
+  "rabine saturna",
+  "timbermaw hold",
+  "winterspring"
+ ],
+ "related": [
+  "subzone:nighthaven",
+  "subzone:timbermaw-hold",
+  "zone:felwood",
+  "zone:winterspring",
+  "quest:5921",
+  "quest:1123"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rabine Saturna"
+ ]
+}

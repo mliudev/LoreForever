@@ -1,0 +1,70 @@
+{
+ "key": "quest:5160",
+ "type": "quest",
+ "name": "The Matron Protectorate",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5160
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Awbee needs you to carry one of his scales across the sea to Kalimdor. His flight dwells in the cold wilds of Winterspring, inside the caves of Mazthoril. There, you are to reach Haleh, the matron protectorate, so she can scry what Awbee has seen and felt.",
+ "sections": [
+  {
+   "title": "Journey to Mazthoril",
+   "body": "From a doomed place, Awbee sends you to find Haleh in the frozen land of Winterspring. Deep within the caves of Mazthoril, cobalt runes mark the icy floor. Holding Awbee's scale and standing upon one of those runes will carry you to the matron protectorate. Once you reach her, she can scry the scale to learn what Awbee has witnessed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Haleh?",
+   "aliases": [
+    "haleh",
+    "matron protectorate",
+    "who is the matron protectorate"
+   ],
+   "answer": "Haleh is the matron protectorate of Awbee's flight, reached through the caves of Mazthoril in Winterspring."
+  },
+  {
+   "q": "How do I reach Haleh in Mazthoril?",
+   "aliases": [
+    "how to find haleh",
+    "mazthoril runes",
+    "cobalt runes"
+   ],
+   "answer": "Hold Awbee's scale and stand upon one of the cobalt runes on the icy floors of Mazthoril. The rune will transport you to Haleh."
+  },
+  {
+   "q": "Why does Awbee want me to give Haleh his scale?",
+   "aliases": [
+    "why give scale",
+    "awbee scale",
+    "what does haleh do with the scale"
+   ],
+   "answer": "Awbee wants Haleh to scry his scale so she can learn what he has seen and felt in the doomed place where he is."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "awbee",
+  "cobalt runes",
+  "haleh",
+  "kalimdor",
+  "matron protectorate",
+  "mazthoril",
+  "scale",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring",
+  "subzone:mazthoril"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Matron Protectorate"
+ ]
+}

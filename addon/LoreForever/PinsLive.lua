@@ -56,6 +56,7 @@ local SOON, WAIT, LAND, EXPECT, GAP = 6, 12, 25, 40, 3
 local QUIET_SHORT, QUIET_RETRY, QUIET_MED, QUIET_LONG, QUIET_MAX = 8, 30, 120, 300, 600
 local QUIET_RESERVE = 5
 local BG_RESERVE, BG_DELAY = 8, 10
+local POST_PIN_COOLDOWN, POST_PIN_GRACE, POST_PIN_OPEN_DELAY = 2, 60, 10
 -- LADDER: a talk's looks, in seconds from its key, with a Willo that stamps the talks she has answered (pinLook 3) and
 -- doesn't write her own (pinLadder, addon_writer.PIN_LADDER: hers wins). A talk waits until a look settles it, however
 -- long the map stays shut (the Architect's hold on #4543: one forgotten after 5 minutes lost a pin she'd made).
@@ -65,6 +66,7 @@ local MAX_TALKS = 8
 local used = {}             -- slots loaded this session
 local lastLook, inCombatWait, bgCombatWait, syncCombatWait, toldSpent = nil, false, false, false, false
 local idleMisses = 0
+local lastTakeAt, watchTimer, watchPending, watchRunning = nil, 0, false, false
 -- Talks a look hasn't settled yet, oldest first: {at = GetTime(), wall = time() (this PC's clock, the one her files are
 -- stamped with), next = when its next look may run, or onOpen = true: at the next opening of the map}.
 local talks = {}
@@ -202,6 +204,8 @@ local function quietCooldown()
   if avail <= lowHigh then return QUIET_MAX end
   if idleMisses >= 3 or avail <= lowMed then return QUIET_LONG end
   if idleMisses == 2 then return QUIET_MED end
+  local age = lastTakeAt and (now() - lastTakeAt)
+  if age and age >= 0 and age <= POST_PIN_GRACE and idleMisses < 2 then return POST_PIN_COOLDOWN end
   if idleMisses == 1 then return QUIET_RETRY end
   return QUIET_SHORT
 end
@@ -237,6 +241,44 @@ local function replace(into, from)
   end
 end
 
+local function hasLivePins(live)
+  if type(live) ~= "table" then return false end
+  if type(live.chars) == "table" then
+    for _, e in pairs(live.chars) do
+      if type(e) == "table" and type(e.pins) == "table" and #e.pins > 0 then return true end
+    end
+  end
+  if type(live.accountPins) == "table" and #live.accountPins > 0 then return true end
+  return false
+end
+
+-- One gentle follow-up check while the World Map stays open after a pin arrives, so UNDO clicked with the map open
+-- clears without /reload, stopping once a change is taken or the map closes and respecting BG_RESERVE.
+local function scheduleWatchFollowUp(delay)
+  if watchPending then return end
+  local total, avail = slotCounts()
+  if total == 0 or avail <= bgReserve(total) then return end
+  watchTimer, watchPending = watchTimer + 1, true
+  local mine = watchTimer
+  if C_Timer and C_Timer.After then
+    C_Timer.After(math.max(0, delay), function()
+      if mine ~= watchTimer then return end
+      watchPending = false
+      if not mapOpen() or #talks > 0 then return end
+      local tot, av = slotCounts()
+      if av <= bgReserve(tot) then return end
+      if lastLook and now() - lastLook < GAP then return end
+      if InCombatLockdown and InCombatLockdown() then return end
+      watchRunning = true
+      local ok, took = pcall(PinsLive.Look)
+      watchRunning = false
+      if ok and not took and not inCombatWait then
+        idleMisses = idleMisses + 1
+      end
+    end)
+  end
+end
+
 -- Pins Willo handed over: taken when newer than the game's. True when they were.
 function PinsLive.Take(live)
   local d = _G.LoreForeverJourneyData
@@ -261,10 +303,15 @@ function PinsLive.Take(live)
   end
   d.pinsAt = at
   idleMisses = 0
+  lastTakeAt = now()
+  watchTimer, watchPending = watchTimer + 1, false
   local J = ns.Journey
   if J and J.PrunePinsCleared then pcall(J.PrunePinsCleared, at) end
   if ns.WorldPins and ns.WorldPins.Update then pcall(ns.WorldPins.Update) end
   if J and J.FocusMap and J.focus then pcall(J.FocusMap, J.focus) end
+  if not watchRunning and mapOpen() and hasLivePins(live) then
+    scheduleWatchFollowUp(POST_PIN_OPEN_DELAY)
+  end
   return true
 end
 
@@ -272,6 +319,7 @@ end
 function PinsLive.Look()
   if InCombatLockdown and InCombatLockdown() then inCombatWait = true; return false end
   bgTimer, bgPending, bgCombatWait, syncCombatWait = bgTimer + 1, nil, false, false
+  if not watchRunning then watchTimer, watchPending = watchTimer + 1, false end
   local name = nextSlot()
   local load = api("LoadAddOn")
   if not (name and load) then

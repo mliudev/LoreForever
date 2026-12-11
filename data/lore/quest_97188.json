@@ -1,0 +1,66 @@
+{
+ "key": "quest:97188",
+ "type": "quest",
+ "name": "Learning to Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97188
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Binjy Featherwhistle offers to teach you how to pilot a mechanostrider, for a fee. Once you have trained with him, his sister Milli will give you your first mount without charge. After that, you can buy any other mounts you want, though other riding creatures require their own trainers.",
+ "sections": [
+  {
+   "title": "Training with Binjy Featherwhistle",
+   "body": "You have grown seasoned enough as an adventurer to learn mechanostrider riding. Binjy Featherwhistle is ready to instruct you as soon as you bring enough gold. Each kind of creature in the world calls for its own riding skill and its own trainer. When Binjy finishes your lessons, he sends you to his sister Milli, who will outfit you with a mount.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches me to ride a mechanostrider?",
+   "aliases": [
+    "who is the riding trainer",
+    "binjy featherwhistle",
+    "where do i learn riding"
+   ],
+   "answer": "Binjy Featherwhistle teaches you how to pilot a mechanostrider. You will need to bring enough gold to pay for his lessons."
+  },
+  {
+   "q": "How do I get my first mount?",
+   "aliases": [
+    "free mount",
+    "who is milli",
+    "where do i get a mechanostrider"
+   ],
+   "answer": "Once you complete your training with Binjy Featherwhistle, his sister Milli will give you a mount for free. After that, you can buy additional mounts whenever you like."
+  },
+  {
+   "q": "Can I ride other creatures after this training?",
+   "aliases": [
+    "other mounts",
+    "different riding skills",
+    "ride other animals"
+   ],
+   "answer": "No, other creatures out in the world each require their own riding skill. You will need to find separate trainers for them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "apprentice riding",
+  "binjy featherwhistle",
+  "learning to ride",
+  "mechanostrider",
+  "milli",
+  "mount",
+  "riding skill"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Learning to Ride"
+ ]
+}

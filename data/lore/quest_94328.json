@@ -1,0 +1,66 @@
+{
+ "key": "quest:94328",
+ "type": "quest",
+ "name": "Craftsman's Writ: Mithril Spurs",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94328
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded craftsman's writ calls for a pair of Mithril Spurs, with a delivery point and payment noted on the page. Because the writ is transferable, any adventurer who holds it and brings the spurs to the marked spot can settle the order.",
+ "sections": [
+  {
+   "title": "An Open Order",
+   "body": "Written in faded ink, this craftsman's writ sets out a straightforward trade for Mithril Spurs. The customer has marked a delivery location and agreed upon payment, leaving the work open to whoever carries the note. You need only gather the spurs and bring both the goods and the writ to the appointed place to complete the deal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is needed",
+    "craftsman's writ mithril spurs",
+    "what do i need to get"
+   ],
+   "answer": "The writ asks for one pair of Mithril Spurs, delivered to the location marked on your map."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, the note at the bottom states that the writ is transferable, so another traveler can carry it and fulfill the order."
+  },
+  {
+   "q": "What do I need to finish the delivery?",
+   "aliases": [
+    "how to complete writ",
+    "do i need to keep the writ",
+    "delivery requirements"
+   ],
+   "answer": "You must have the Mithril Spurs and keep the writ itself in your possession when you reach the marked location."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "mithril spurs",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Mithril Spurs"
+ ]
+}
