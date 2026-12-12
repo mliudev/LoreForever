@@ -1,0 +1,74 @@
+{
+ "key": "quest:81764",
+ "type": "quest",
+ "name": "The Mysterious Merchant",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81764
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A mysterious merchant has arrived in Kalimdor with dangerous artifacts, including an Echoing Orb. Shaw and his spies tracked him to the Theramore Inn in Dustwallow Marsh. You are sent alone to recover the orb before enemies take notice.",
+ "sections": [
+  {
+   "title": "A Quiet Journey",
+   "body": "Word of the Echoing Orb comes from Shaw's spies, who found the mysterious merchant staying at the Theramore Inn in Dustwallow Marsh. He is looking to offload a collection of dangerous artifacts, and the orb is believed to be among them. You travel alone and keep your silence, so no enemy learns what you seek.",
+   "spoiler": 0
+  },
+  {
+   "title": "At the Theramore Inn",
+   "body": "When you reach the Theramore Inn, an ally sent by Katherine greets you with urgent news. The mysterious merchant has already slipped away, and the chase must continue at once.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are you sent alone?",
+   "aliases": [
+    "why go alone",
+    "why no backup",
+    "why keep it secret"
+   ],
+   "answer": "You travel alone and speak to no one so that enemies do not notice your interest in the Echoing Orb."
+  },
+  {
+   "q": "Where is the mysterious merchant staying?",
+   "aliases": [
+    "merchant location",
+    "where to find merchant",
+    "theramore inn"
+   ],
+   "answer": "Shaw's spies tracked the merchant to the Theramore Inn in Dustwallow Marsh, on the continent of Kalimdor."
+  },
+  {
+   "q": "What does the merchant have?",
+   "aliases": [
+    "what is he selling",
+    "echoing orb",
+    "merchant artifacts"
+   ],
+   "answer": "He is looking to sell a collection of dangerous artifacts, and he is believed to hold an Echoing Orb."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "artifacts",
+  "dustwallow marsh",
+  "echoing orb",
+  "kalimdor",
+  "mysterious merchant",
+  "shaw",
+  "theramore inn"
+ ],
+ "related": [
+  "zone:dustwallow",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Mysterious Merchant"
+ ]
+}

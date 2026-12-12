@@ -1,0 +1,73 @@
+{
+ "key": "quest:7641",
+ "type": "quest",
+ "name": "The Work of Grimand Elmore",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7641
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Grimand Elmore awaits you in Stormwind's Dwarven District to discuss crafting barding. Lord Shadowbreaker has already sent word ahead of your arrival. Grimand promises the finest barding in all of Azeroth, though he warns it will not come cheap or easy.",
+ "sections": [
+  {
+   "title": "Meeting Grimand Elmore",
+   "body": "In the Dwarven District of Stormwind, Grimand Elmore is ready to craft the barding you need. Lord Shadowbreaker sent word ahead so he would expect you. Grimand claims Grayson will back him up that no finer barding is made anywhere in Azeroth. Yet he warns from the start that it will be neither cheap nor easy.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Grimand Elmore?",
+   "aliases": [
+    "grimand elmore location",
+    "where to find grimand"
+   ],
+   "answer": "Grimand Elmore is in Stormwind's Dwarven District."
+  },
+  {
+   "q": "Who sent me to Grimand Elmore?",
+   "aliases": [
+    "who sent word to grimand",
+    "lord shadowbreaker"
+   ],
+   "answer": "Lord Shadowbreaker sent word ahead to Grimand Elmore that you would be coming to see him."
+  },
+  {
+   "q": "What does Grimand Elmore make?",
+   "aliases": [
+    "grimand elmore barding",
+    "what does grimand craft"
+   ],
+   "answer": "Grimand Elmore crafts barding, and he claims Grayson will back him up that you will not find better anywhere in Azeroth."
+  },
+  {
+   "q": "What does Grimand Elmore say about the cost?",
+   "aliases": [
+    "is grimand barding expensive",
+    "grimand barding cost"
+   ],
+   "answer": "Grimand Elmore warns that making the barding will be neither cheap nor easy."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barding",
+  "dwarven district",
+  "grayson",
+  "grimand elmore",
+  "lord shadowbreaker",
+  "stormwind"
+ ],
+ "related": [
+  "quest:1700",
+  "subzone:dwarven-district"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Work of Grimand Elmore"
+ ]
+}

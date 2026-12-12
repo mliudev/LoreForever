@@ -1,0 +1,72 @@
+{
+ "key": "quest:8429",
+ "type": "quest",
+ "name": "Battle of Warsong Gulch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8429
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Horde Warbringer outside the battlegrounds awaits news from Warsong Gulch. You are asked to bring three Warsong Gulch Marks of Honor to show your deeds there.",
+ "sections": [
+  {
+   "title": "Marks for the Warbringer",
+   "body": "Outside the battlegrounds, a Horde Warbringer stands ready to hear how the fighting goes in Warsong Gulch. Bring three Warsong Gulch Marks of Honor to report what you have achieved on the field.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Warsong Gulch Marks of Honor?",
+   "aliases": [
+    "who do i bring marks to",
+    "horde warbringer",
+    "who asks for marks"
+   ],
+   "answer": "A Horde Warbringer outside the battlegrounds asks for them."
+  },
+  {
+   "q": "How many Marks of Honor are needed?",
+   "aliases": [
+    "how many marks",
+    "warsong gulch marks of honor",
+    "marks count"
+   ],
+   "answer": "You need to bring three Warsong Gulch Marks of Honor."
+  },
+  {
+   "q": "Why does the Warbringer want these marks?",
+   "aliases": [
+    "warsong gulch quest",
+    "news from warsong gulch",
+    "why bring marks"
+   ],
+   "answer": "The Horde Warbringer seeks news from Warsong Gulch, and the marks show what you have done there."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a fighter for the Horde, a Horde Warbringer outside the battlegrounds awaits your news and three Warsong Gulch Marks of Honor."
+  }
+ ],
+ "keywords": [
+  "battlegrounds",
+  "horde",
+  "horde warbringer",
+  "warsong gulch",
+  "warsong gulch marks of honor"
+ ],
+ "related": [
+  "zone:warsonggulch",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Battle of Warsong Gulch"
+ ]
+}

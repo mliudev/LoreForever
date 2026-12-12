@@ -807,7 +807,7 @@ end
 -- UpdateQuestLogButton). drag: the quest window's, which Shift-drag moves.
 local function loreButton(parent, name, drag)
   local b = CreateFrame("Button", name, parent, "UIPanelButtonTemplate")
-  ns.Theme.ApplyButtonFonts(b)
+  ns.Theme.SkinButton(b, "primary")
   b:SetSize(60, 20)
   b:SetText(L["Lore"])
   b:SetFrameLevel((parent:GetFrameLevel() or 1) + 5)

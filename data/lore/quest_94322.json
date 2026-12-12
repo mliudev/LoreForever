@@ -1,0 +1,65 @@
+{
+ "key": "quest:94322",
+ "type": "quest",
+ "name": "Craftsman's Writ: Limited Invulnerability Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94322
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded-ink Craftsman's Writ calls for one Limited Invulnerability Potion. The note names a delivery spot and a promised payment, and it can pass from one hand to another. You need the potion and the writ itself to settle the deal.",
+ "sections": [
+  {
+   "title": "A Transferable Order",
+   "body": "Written in faded ink, this Craftsman's Writ sets out a simple trade. A customer wants one Limited Invulnerability Potion brought to the marked spot, with payment waiting at the end. Because the writ is transferable, anyone who holds it may fill the order. Keep the note with you when you bring the potion, or the trade cannot be completed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is requested",
+    "craftsman writ potion",
+    "limited invulnerability potion writ"
+   ],
+   "answer": "The writ asks for one Limited Invulnerability Potion, delivered to the spot marked on your map."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ",
+    "give writ away"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "What do you need to finish the trade?",
+   "aliases": [
+    "how to complete writ",
+    "do i need the note"
+   ],
+   "answer": "You must carry both the Limited Invulnerability Potion and the writ itself when you reach the delivery spot."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "limited invulnerability potion",
+  "payment",
+  "potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Limited Invulnerability Potion"
+ ]
+}

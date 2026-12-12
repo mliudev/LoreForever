@@ -177,6 +177,7 @@ end
 local hasArt
 local byName, indexedWorlds
 local nameRev = 0
+local enCache = {}
 local function ensureIndexed()
   local here = try(api("GetBestMapForUnit"), "player")
   local world = ancestor(here, WORLD)
@@ -226,13 +227,81 @@ function Map.IndexVersion()
   return byName and nameRev or 0
 end
 
-function Map.ZoneNamed(name)
-  if type(name) ~= "string" then return nil end
-  ensureIndexed()
-  return byName and byName[name] or nil
+local function normZone(s)
+  if type(s) ~= "string" then return nil end
+  local k = lower(s):gsub("^%s+", ""):gsub("%s+$", "")
+  return k ~= "" and k or nil
 end
 
-function Map.Name(m) local i = info(m) return i and i.name end
+local function ensureEnIndexed()
+  local db = ns.DB
+  local idx, zones = db and db.index, db and db.zones
+  if enCache.byEn and enCache.rev == nameRev and enCache.idx == idx and enCache.zones == zones then
+    return enCache.byEn
+  end
+  if not byName then return nil end
+  local built = {}
+  local function record(nameStr, mid)
+    local k = normZone(nameStr)
+    if not k or not mid then return end
+    local function put(key)
+      if not key or key == "" then return end
+      local prev = built[key]
+      if not prev or (prev ~= mid and not hasArt(prev) and hasArt(mid)) then
+        built[key] = mid
+      end
+    end
+    put(k)
+    local noThe = k:gsub("^the%s+", "")
+    if noThe ~= k then put(noThe) end
+  end
+  for zname, mid in pairs(byName) do record(zname, mid) end
+  if idx then
+    if type(idx.mapId) == "table" then
+      for mid, zk in pairs(idx.mapId) do
+        if type(mid) == "number" and type(zk) == "string" and info(mid) then
+          local slug = zk:match("^zone:(.+)$")
+          local z = slug and type(zones) == "table" and zones[slug]
+          local e = type(db.entries) == "table" and db.entries[zk]
+          if type(z) == "table" then record(z.en or z.n, mid) end
+          if type(e) == "table" then record(e.en or e.n, mid) end
+        end
+      end
+    end
+    local getArea = api("GetAreaInfo")
+    if type(getArea) == "function" and type(idx.areaName) == "table" then
+      for id, english in pairs(idx.areaName) do
+        if type(english) == "string" and english ~= "" then
+          local ok, loc = pcall(getArea, id)
+          if ok and type(loc) == "string" and loc ~= "" then
+            local lk = normZone(loc)
+            local lm = byName[loc] or (lk and (built[lk] or built[(lk:gsub("^the%s+", ""))]))
+            if lm then record(english, lm) end
+          end
+        end
+      end
+    end
+  end
+  enCache.byEn, enCache.rev, enCache.idx, enCache.zones = built, nameRev, idx, zones
+  return built
+end
+
+function Map.ZoneNamed(name)
+  if type(name) ~= "string" or name == "" then return nil end
+  ensureIndexed()
+  if not byName then return nil end
+  if byName[name] then return byName[name] end
+  local en = ensureEnIndexed()
+  if not en then return nil end
+  local k = normZone(name)
+  return k and (en[k] or en[(k:gsub("^the%s+", ""))]) or nil
+end
+
+function Map.Name(m)
+  local i = info(m)
+  if i and i.name then return i.name end
+  return ns.DungeonMap and ns.DungeonMap.FloorName and ns.DungeonMap.FloorName(m) or nil
+end
 function Map.Continent(m) return ancestor(m, CONTINENT) end
 
 local function validLayer(L1)
@@ -247,7 +316,12 @@ hasArt = function(m)
     local layers = try(api("GetMapArtLayers"), m)
     local L1 = type(layers) == "table" and layers[1]
     local tex = validLayer(L1) and try(api("GetMapArtLayerTextures"), m, 1)
-    arts[m] = type(tex) == "table" and #tex > 0
+    if type(tex) == "table" and #tex > 0 then
+      arts[m] = true
+    else
+      local dtiles = ns.DungeonMap and ns.DungeonMap.TilesFor and ns.DungeonMap.TilesFor(m)
+      arts[m] = type(dtiles) == "table" and #dtiles > 0
+    end
   end
   return arts[m]
 end
@@ -323,24 +397,8 @@ local function dungeonSpot(name)
 end
 
 local function zoneMapNamed(enName)
-  if type(enName) ~= "string" or enName == "" then return nil end
   local zm = Map.ZoneNamed(enName)
   if zm and hasArt(zm) then return zm end
-  local db = ns.DB
-  local idx = db and db.index
-  local getArea = api("GetAreaInfo")
-  if idx and type(idx.areaName) == "table" and type(getArea) == "function" then
-    local want = lower(enName)
-    for id, english in pairs(idx.areaName) do
-      if lower(english) == want then
-        local ok, loc = pcall(getArea, id)
-        if ok and type(loc) == "string" and loc ~= "" then
-          local lm = Map.ZoneNamed(loc)
-          if lm and hasArt(lm) then return lm end
-        end
-      end
-    end
-  end
 end
 
 local function dbParentZone(name, focus)
@@ -477,6 +535,14 @@ local function art(f, m, W, H)
   local layers = try(api("GetMapArtLayers"), m)
   local L1 = type(layers) == "table" and layers[1]
   local tex = L1 and try(api("GetMapArtLayerTextures"), m, 1)
+  local fromClient = validLayer(L1) and type(tex) == "table" and #tex > 0
+  if not fromClient then
+    local dtiles = ns.DungeonMap and ns.DungeonMap.TilesFor and ns.DungeonMap.TilesFor(m)
+    if type(dtiles) == "table" and #dtiles > 0 then
+      L1 = { layerWidth = 1002, layerHeight = 668, tileWidth = 256, tileHeight = 256 }
+      tex = dtiles
+    end
+  end
   local n, pieces = 0, 0
   if validLayer(L1) and type(tex) == "table" then
     local sx, sy = W / L1.layerWidth, H / L1.layerHeight
@@ -487,6 +553,8 @@ local function art(f, m, W, H)
         t = f.surface:CreateTexture(nil, "BORDER")
         f.tiles[i] = t
       end
+      if t.SetDesaturated then t:SetDesaturated(false) end
+      t:SetVertexColor(1, 1, 1, 1)
       t:SetSize(L1.tileWidth * sx, L1.tileHeight * sy)
       t:ClearAllPoints()
       t:SetPoint("TOPLEFT", ((i - 1) % cols) * L1.tileWidth * sx, -math.floor((i - 1) / cols) * L1.tileHeight * sy)
@@ -494,7 +562,7 @@ local function art(f, m, W, H)
       t:Show()
       n = i
     end
-    if n > 0 then pieces = explored(f, m, L1, sx, sy) end
+    if n > 0 and fromClient then pieces = explored(f, m, L1, sx, sy) end
   end
   for i = n + 1, #f.tiles do f.tiles[i]:Hide() end
   if pieces == 0 then
@@ -1423,4 +1491,4 @@ function Map.Focus(f, moments, focus, whole, animate)
 end
 
 -- For the sim: forget cached map info (a test changes C_Map).
-function Map.Reset() infos, rects, arts, zonesOf, byName, indexedWorlds, nameRev, placed = {}, {}, {}, {}, nil, nil, nameRev + 1, {} end
+function Map.Reset() infos, rects, arts, zonesOf, byName, enCache, indexedWorlds, nameRev, placed = {}, {}, {}, {}, nil, {}, nil, nameRev + 1, {} end

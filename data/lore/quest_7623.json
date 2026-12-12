@@ -1,0 +1,68 @@
+{
+ "key": "quest:7623",
+ "type": "quest",
+ "name": "Lord Banehollow",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7623
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You need to speak with Lord Banehollow in Jaedenar. First, you buy Shadowy Potions from Gorzeeki in the Burning Steppes to make the journey through Jaedenar.",
+ "sections": [
+  {
+   "title": "Reaching Lord Banehollow",
+   "body": "Getting to Lord Banehollow takes preparation before you set out. Gorzeeki, who is in the Burning Steppes, sells Shadowy Potions. With those potions in hand, you can travel through Jaedenar and speak with Lord Banehollow.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sells the Shadowy Potions?",
+   "aliases": [
+    "where to buy shadowy potions",
+    "gorzeeki location",
+    "shadowy potions seller"
+   ],
+   "answer": "Gorzeeki in the Burning Steppes sells Shadowy Potions."
+  },
+  {
+   "q": "Where is Lord Banehollow?",
+   "aliases": [
+    "lord banehollow location",
+    "find lord banehollow",
+    "where is banehollow"
+   ],
+   "answer": "Lord Banehollow is in Jaedenar. You need Shadowy Potions to travel through Jaedenar and speak with him."
+  },
+  {
+   "q": "What are the Shadowy Potions for?",
+   "aliases": [
+    "why need shadowy potions",
+    "shadowy potions use",
+    "how to get through jaedenar"
+   ],
+   "answer": "You use the Shadowy Potions to travel through Jaedenar so you can speak with Lord Banehollow."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "banehollow",
+  "burning steppes",
+  "gorzeeki",
+  "jaedenar",
+  "lord banehollow",
+  "shadowy potions"
+ ],
+ "related": [
+  "zone:burningsteppes",
+  "subzone:jaedenar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Lord Banehollow"
+ ]
+}

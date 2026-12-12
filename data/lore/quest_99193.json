@@ -1,0 +1,66 @@
+{
+ "key": "quest:99193",
+ "type": "quest",
+ "name": "A Donation of Mageweave",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99193
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The High Order's mages are eager to study mageweave cloth, a fabric common across Azeroth. They are asking travelers to bring sixty pieces of the cloth to aid their research. Your generosity will be noted by the High Order.",
+ "sections": [
+  {
+   "title": "Cloth for the High Order",
+   "body": "Scholars among the mages have taken a keen interest in the properties of mageweave cloth. Though the fabric is widespread on Azeroth, they need sixty pieces of it to carry on their studies. Bringing them a bundle of mageweave helps their work and earns the notice of the High Order.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do the mages want mageweave cloth?",
+   "aliases": [
+    "why donate mageweave",
+    "mageweave studies"
+   ],
+   "answer": "Their mages are studying the properties of mageweave cloth, which is common across Azeroth."
+  },
+  {
+   "q": "How much mageweave cloth do they need?",
+   "aliases": [
+    "how many mageweave",
+    "sixty mageweave"
+   ],
+   "answer": "They are asking for a donation of sixty pieces of mageweave cloth."
+  },
+  {
+   "q": "Who notices if you donate the cloth?",
+   "aliases": [
+    "high order mageweave",
+    "who is this for"
+   ],
+   "answer": "The High Order takes note of anyone generous enough to bring the sixty pieces."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azeroth",
+  "donation",
+  "high order",
+  "mages",
+  "mageweave",
+  "mageweave cloth",
+  "sixty pieces"
+ ],
+ "related": [
+  "quest:92596",
+  "topic:mage"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Donation of Mageweave"
+ ]
+}

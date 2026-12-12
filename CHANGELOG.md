@@ -7,6 +7,14 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.35.0 (2026-12-12)
+
+- **Chronicle dungeon maps & classic tome buttons:** explore dungeon interiors with interactive map tabs in the Chronicle, framed by refreshed classic tome buttons.
+
+- **1,060 new quest-giver voice clips & Korean support:** added 1,060 new quest-giver voice clips, expanded dwarf male greeting voices, added Korean text support, and updated readable books.
+
+- **Community lore, translations & map pin fixes:** added 139 community-contributed lore lines (49 entries), updated translations across six languages, and fixed map pin matching on non-English clients.
+
 ## 1.34.0 (2026-12-11)
 
 - **Rapid NPC greeting replay & cleaner prompt layout:** clicking an NPC again replays their greeting reliably, and prompt buttons size cleanly to fit their labels.

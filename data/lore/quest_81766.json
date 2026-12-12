@@ -1,0 +1,71 @@
+{
+ "key": "quest:81766",
+ "type": "quest",
+ "name": "The Bloody Missive",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81766
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A bloody missive has fallen into your hands, and it must reach Katherine the Pure. She awaits word at the Cathedral of Light in Stormwind.",
+ "sections": [
+  {
+   "title": "Word for the Cathedral",
+   "body": "You carry a bloody missive through the streets of Stormwind toward the Cathedral of Light. Katherine the Pure is the one who must read it.",
+   "spoiler": 0
+  },
+  {
+   "title": "Katherine's Concern",
+   "body": "Katherine the Pure sees at once that the missive was a trap, and she is glad you made it back unharmed. Her thoughts turn to Aeonas, hoping he is resourceful enough to stay out of the same danger.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the bloody missive?",
+   "aliases": [
+    "where to bring missive",
+    "bloody missive quest",
+    "who wants the missive"
+   ],
+   "answer": "You bring the missive to Katherine the Pure at the Cathedral of Light in Stormwind."
+  },
+  {
+   "q": "Who is waiting for the missive?",
+   "aliases": [
+    "who is katherine the pure",
+    "katherine the pure"
+   ],
+   "answer": "Katherine the Pure awaits the missive at the Cathedral of Light in Stormwind."
+  },
+  {
+   "q": "Where is the Cathedral of Light?",
+   "aliases": [
+    "cathedral of light location",
+    "where is cathedral of light"
+   ],
+   "answer": "The Cathedral of Light is in Stormwind."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "bloody missive",
+  "cathedral of light",
+  "katherine the pure",
+  "missive",
+  "stormwind"
+ ],
+ "related": [
+  "subzone:cathedral-of-light",
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Bloody Missive"
+ ]
+}

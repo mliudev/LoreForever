@@ -1,0 +1,67 @@
+{
+ "key": "quest:7624",
+ "type": "quest",
+ "name": "Ulathek the Traitor",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7624
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lord Banehollow in Jaedenar wants Ulathek dealt with. You are sent to confront Ulathek and bring back The Traitor's Heart.",
+ "sections": [
+  {
+   "title": "Lord Banehollow's Demand",
+   "body": "In Jaedenar, Lord Banehollow seeks Ulathek's end. You are to confront Ulathek, take The Traitor's Heart, and carry it back to Lord Banehollow.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Ulathek confronted?",
+   "aliases": [
+    "who gives this quest",
+    "who wants ulathek",
+    "lord banehollow"
+   ],
+   "answer": "Lord Banehollow in Jaedenar wants Ulathek confronted and The Traitor's Heart brought to him."
+  },
+  {
+   "q": "Where do I bring The Traitor's Heart?",
+   "aliases": [
+    "where to take the heart",
+    "where is lord banehollow",
+    "jaedenar"
+   ],
+   "answer": "You bring The Traitor's Heart to Lord Banehollow in Jaedenar."
+  },
+  {
+   "q": "What am I supposed to do?",
+   "aliases": [
+    "quest objective",
+    "what is ulathek the traitor",
+    "how to deal with ulathek"
+   ],
+   "answer": "You are to confront Ulathek and then deliver The Traitor's Heart to Lord Banehollow in Jaedenar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "jaedenar",
+  "lord banehollow",
+  "the traitor's heart",
+  "ulathek",
+  "ulathek the traitor"
+ ],
+ "related": [
+  "subzone:jaedenar",
+  "quest:7623"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ulathek the Traitor"
+ ]
+}

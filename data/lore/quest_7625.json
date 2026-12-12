@@ -1,0 +1,66 @@
+{
+ "key": "quest:7625",
+ "type": "quest",
+ "name": "Xorothian Stardust",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7625
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gorzeeki Wildeyes in the Burning Steppes is looking for Xorothian Stardust. Only Ur'dan has it for sale, and Gorzeeki needs someone to fetch it.",
+ "sections": [
+  {
+   "title": "Stardust for Gorzeeki",
+   "body": "Ur'dan sells the Xorothian Stardust that Gorzeeki Wildeyes wants. You are sent to purchase the dust from Ur'dan and deliver it to Gorzeeki in the Burning Steppes.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Xorothian Stardust?",
+   "aliases": [
+    "who wants stardust",
+    "who is this for",
+    "gorzeeki wildeyes"
+   ],
+   "answer": "Gorzeeki Wildeyes in the Burning Steppes is asking for Xorothian Stardust."
+  },
+  {
+   "q": "Where do you get Xorothian Stardust?",
+   "aliases": [
+    "where to buy stardust",
+    "who sells xorothian stardust",
+    "ur'dan"
+   ],
+   "answer": "You can purchase Xorothian Stardust from Ur'dan."
+  },
+  {
+   "q": "Where is Gorzeeki Wildeyes?",
+   "aliases": [
+    "gorzeeki location",
+    "where to bring stardust",
+    "burning steppes"
+   ],
+   "answer": "Gorzeeki Wildeyes is in the Burning Steppes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "burning steppes",
+  "gorzeeki wildeyes",
+  "stardust",
+  "ur'dan",
+  "xorothian stardust"
+ ],
+ "related": [
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Xorothian Stardust"
+ ]
+}

@@ -1,0 +1,72 @@
+{
+ "key": "quest:4004",
+ "type": "quest",
+ "name": "The Princess Saved?",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4004
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thrall is waiting for your report. You have news to bring back to the Warchief.",
+ "sections": [
+  {
+   "title": "Word for the Warchief",
+   "body": "You are on your way back to Thrall with what you have learned. The Warchief expects your report on the matter.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Looming Threat",
+   "body": "Thrall is taken aback by the news you bring. As Magni's years dwindle, an unborn Dark Iron could become the ruler of Ironforge. Thrall dismisses you so he can confer with Sylvanas and Cairne.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I reporting to?",
+   "aliases": [
+    "who do i talk to",
+    "who wants this"
+   ],
+   "answer": "You are returning to Thrall with the information you have gathered."
+  },
+  {
+   "q": "What do I need to do now?",
+   "aliases": [
+    "what is next",
+    "where do i go"
+   ],
+   "answer": "You only need to return to Thrall and present your report."
+  },
+  {
+   "q": "Why does Thrall need this news?",
+   "aliases": [
+    "why thrall care",
+    "what is this about"
+   ],
+   "answer": "Thrall asked you to look into this matter and is waiting to hear what you found."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cairne",
+  "dark iron",
+  "ironforge",
+  "magni",
+  "sylvanas",
+  "the princess saved",
+  "thrall"
+ ],
+ "related": [
+  "npc:thrall",
+  "zone:ironforge",
+  "quest:170"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Princess Saved?"
+ ]
+}

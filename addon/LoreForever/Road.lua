@@ -570,6 +570,11 @@ local function build()
   T.Parchment(p, "right")
   p:Hide()
   local c = { frame = p, kinds = {}, seals = {}, meters = {} }
+  c.backButton = T.Button(p, "", "paper")
+  c.backButton:SetHeight(22)
+  c.backButton:SetPoint("TOPRIGHT", p, "TOPRIGHT", -PAD, -12)
+  c.backButton:SetScript("OnClick", function() Road.GoBack() end)
+  c.backButton:Hide()
   c.title = ink(p, T.font.place, "inkAccent")
   if c.title.SetWordWrap then c.title:SetWordWrap(false) end
   c.sub = ink(p, T.font.body, "inkNote")
@@ -668,11 +673,24 @@ function Road.RefreshChapter()
   local trailPts = J.TrailPoints and J.TrailPoints(ch) or {}
   local trailLastT = trailPts[#trailPts] and trailPts[#trailPts].t or 0
   c.sig = table.concat({ ck, ch and ch.events and #ch.events or 0, J.eventRev or 0, #trailPts, trailLastT,
-    d.n or 0, d.count.found, d.count.heard, stamp }, "|")
+    d.n or 0, d.count.found, d.count.heard, stamp, tostring(Road.backTo and Road.backTo.label or "") }, "|")
   if c.renderedSig == c.sig and c.renderedW == pw and c.renderedH == ph then return end
 
-  -- The header: the zone, where it comes in your road.
-  put(c.title, p, PAD, 14, inner)
+  -- The header: the zone, where it comes in your road, and optional Back button when jumped from Found/Page.
+  if c.backButton then
+    c.backButton:SetShown(Road.backTo ~= nil)
+    if Road.backTo then
+      c.backButton:SetText("\226\128\185 " .. Road.backTo.label)
+      c.backButton:SetWidth(math.max(70, math.floor((T.TextWidth(c.backButton:GetFontString()) or 90) + 24)))
+    end
+  end
+  c.title:ClearAllPoints()
+  c.title:SetPoint("TOPLEFT", p, "TOPLEFT", PAD, -14)
+  if c.backButton and c.backButton:IsShown() then
+    c.title:SetPoint("RIGHT", c.backButton, "LEFT", -8, 0)
+  else
+    c.title:SetWidth(math.max(10, inner))
+  end
   c.title:SetText(esc(d.name))
   local y = 14 + math.max(textH(c.title, 22), 22) + 4
   put(c.sub, p, PAD, y, inner)
@@ -759,6 +777,21 @@ function Road.RefreshChapter()
   -- The map: beside the counts, or under them on a narrow page; as large as the room allows.
   local rx, ry, rw = PAD, leftBottom + 12, inner
   if wide then rx, ry, rw = PAD + lw + GAP, top, inner - lw - GAP end
+  if ns.DungeonMap and ns.DungeonMap.ForChapter and ns.DungeonMap.ForChapter(ck) then
+    if c.map then c.map:Hide() end
+    for _, s in ipairs(c.legend.swatches) do s.dot:Hide(); s.text:Hide() end
+    c.legend.note:Hide()
+    c.legend.missing:Hide()
+    if not c.dungeonMap then
+      c.dungeonMap = ns.DungeonMap.CreateWidget(p, {
+        onExpand = function() ns.DungeonMap.ShowBigMap() end,
+      })
+    end
+    ns.DungeonMap.RefreshWidget(c.dungeonMap, ck, rx, ry, rw, math.max(250, ph - ry - PAD))
+    c.renderedSig, c.renderedW, c.renderedH = c.sig, pw, ph
+    return
+  end
+  if c.dungeonMap then c.dungeonMap:Hide() end
   local mapW = math.min(rw, MAP_MAX, math.floor((ph - ry - LEGEND_H - PAD) / ASPECT))
   local drawn = mapW >= MAP_MIN and ns.JourneyMap and showMap(c, d, mapW)
   c.renderedSig, c.renderedW, c.renderedH = c.sig, pw, ph
@@ -868,8 +901,24 @@ end
 
 -- One zone's chapter page (nil: the whole road, the journey page as it was). The page for a zone shows its chapter;
 -- Its moments there shows the journey page filtered to the zone.
-function Road.Open(ck)
+function Road.SetBackTo(to)
+  Road.backTo = to
+  if Road.ChapterOpen() then Road.RefreshChapter() end
+end
+
+function Road.GoBack()
+  local to = Road.backTo
+  if not to then return end
+  Road.backTo = nil
+  if ns.DungeonMap and ns.DungeonMap.HideBigMap then ns.DungeonMap.HideBigMap() end
+  if to.tab and ns.UI and ns.UI.ShowTab then ns.UI.ShowTab(to.tab) end
+  if to.page and ns.Page and ns.Page.Restore then ns.Page.Restore(to.page) end
+end
+
+function Road.Open(ck, keepBack)
   if ns.UI and ns.UI.ShowQueue then ns.UI.ShowQueue(false, true) end
+  if not keepBack then Road.backTo = nil end
+  if ns.DungeonMap and ns.DungeonMap.HideBigMap and ck ~= Road.chapter then ns.DungeonMap.HideBigMap() end
   local J = ns.Journey
   Road.chapter, Road.moments = ck, false
   J.zoneOnly, J.zoneTitle = nil, nil

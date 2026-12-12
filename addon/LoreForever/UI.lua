@@ -969,11 +969,14 @@ function UI.Create(engine)
     C_Timer.After(0.2, UI.HideCompletion)
   end)
   UI.input = eb
-  local send = PanelButton(f, "paper")
-  send:SetSize(56, 24)
+  local send = PanelButton(f, "primary")
   send:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -30 - SHIFT_R, 16 + FOOT)
   UI.sendButton = send
   send:SetText(L["Send"])
+  send:SetSize(math.max(56, math.ceil((T.TextWidth(send:GetFontString()) or 40) + 18)), 24)
+  eb:ClearAllPoints()
+  eb:SetPoint("BOTTOMLEFT", CHAT_X + 8, 16 + FOOT)
+  eb:SetPoint("BOTTOMRIGHT", send, "BOTTOMLEFT", -10, 0)
   send:SetScript("OnClick", function() eb:GetScript("OnEnterPressed")(eb) end)
   UI.CreateCompletion(f, eb)
 
@@ -2458,6 +2461,8 @@ end
 function UI.ShowTab(view, quiet)
   if view == "playlist" then return UI.ShowQueue(true) end
   if not quiet and ns.Book and ns.Book.backTo then ns.Book.SetBackTo(nil) end   -- (a jump's way back lasts until you move on)
+  if not quiet and ns.Road and ns.Road.backTo and view ~= "road" then ns.Road.SetBackTo(nil) end
+  if not quiet and view ~= "road" and ns.DungeonMap and ns.DungeonMap.HideBigMap then ns.DungeonMap.HideBigMap() end
   if view == "narrations" or view == "library" then view = "found" end
   if view == "journey" then view = "road" end
   local queueHidSnap = UI._queueHid == "story" and UI._queueHidSnap or nil
@@ -3836,14 +3841,18 @@ function UI.PlaceChat(top)
   UI.scroll:SetPoint("BOTTOMRIGHT", UI.frame, "BOTTOMRIGHT", -34 - SHIFT_R, 128 + FOOT)
   -- The message box starts where the conversation does.
   local f = UI.frame
-  if UI.input then
-    UI.input:ClearAllPoints()
-    UI.input:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", CHAT_X + 8, 16 + FOOT)
-    UI.input:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -96 - SHIFT_R, 16 + FOOT)
-  end
   if UI.sendButton then
     UI.sendButton:ClearAllPoints()
     UI.sendButton:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -30 - SHIFT_R, 16 + FOOT)
+  end
+  if UI.input then
+    UI.input:ClearAllPoints()
+    UI.input:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", CHAT_X + 8, 16 + FOOT)
+    if UI.sendButton then
+      UI.input:SetPoint("BOTTOMRIGHT", UI.sendButton, "BOTTOMLEFT", -10, 0)
+    else
+      UI.input:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -96 - SHIFT_R, 16 + FOOT)
+    end
   end
   UI.ShowAskRow()
   UI.PlaceNext()

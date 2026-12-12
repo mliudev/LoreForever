@@ -1,0 +1,65 @@
+{
+ "key": "quest:7498",
+ "type": "quest",
+ "name": "Garona: A Study on Stealth and Treachery",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7498
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A missing tome, Garona: A Study on Stealth and Treachery, needs to be brought back to its rightful owners. They are looking for lost books and welcome any more tomes you might find along the way.",
+ "sections": [
+  {
+   "title": "A Missing Tome",
+   "body": "The rightful owners of Garona: A Study on Stealth and Treachery want the book returned to them. They are glad to take back any missing tomes you come across, and they offer new favors in return as time goes on.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I supposed to do for this quest?",
+   "aliases": [
+    "what to do",
+    "garona book quest"
+   ],
+   "answer": "You need to bring Garona: A Study on Stealth and Treachery back to its rightful owners."
+  },
+  {
+   "q": "Do the owners want other books too?",
+   "aliases": [
+    "more tomes",
+    "other missing books"
+   ],
+   "answer": "Yes, they ask you to bring back any other missing tomes you find."
+  },
+  {
+   "q": "Why should I bring back more tomes later?",
+   "aliases": [
+    "why return tomes",
+    "what do they give"
+   ],
+   "answer": "As time passes, the owners change and add new favors for those who return missing tomes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "book",
+  "garona",
+  "owners",
+  "return",
+  "stealth",
+  "tome",
+  "treachery"
+ ],
+ "related": [
+  "quest:366"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Garona: A Study on Stealth and Treachery"
+ ]
+}

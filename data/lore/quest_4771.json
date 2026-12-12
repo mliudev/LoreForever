@@ -1,0 +1,63 @@
+{
+ "key": "quest:4771",
+ "type": "quest",
+ "name": "Dawn's Gambit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4771
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Betina Bigglezink sends you into the Scholomance with Dawn's Gambit. You are to place it in the Viewing Room, defeat Vectus, and return to her.",
+ "sections": [
+  {
+   "title": "Into the Viewing Room",
+   "body": "Inside the Scholomance, the Viewing Room waits for Dawn's Gambit. Betina Bigglezink wants you to set it down there and bring down Vectus. Once Vectus falls, she expects you back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for Dawn's Gambit?",
+   "aliases": [
+    "who gives dawns gambit",
+    "who sent me here"
+   ],
+   "answer": "Betina Bigglezink sent you into the Scholomance with Dawn's Gambit. She expects you to return to her once Vectus is defeated."
+  },
+  {
+   "q": "Where does Dawn's Gambit go?",
+   "aliases": [
+    "where to place dawns gambit",
+    "viewing room"
+   ],
+   "answer": "You are to place Dawn's Gambit in the Viewing Room of the Scholomance."
+  },
+  {
+   "q": "Who do I need to defeat in the Scholomance?",
+   "aliases": [
+    "who is vectus",
+    "defeat vectus"
+   ],
+   "answer": "Betina Bigglezink wants you to defeat Vectus in the Scholomance before returning to her."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "betina bigglezink",
+  "dawn's gambit",
+  "scholomance",
+  "vectus",
+  "viewing room"
+ ],
+ "related": [
+  "subzone:scholomance-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dawn's Gambit"
+ ]
+}

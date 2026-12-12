@@ -1,0 +1,75 @@
+{
+ "key": "quest:97183",
+ "type": "quest",
+ "name": "Blessed Arcanite Barding",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97183
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Blessed Arcanite Barding glows hot in your pack after the Ancient Equine Spirit accepts your offering. You now carry it back to Danitha Morr at Bandarion Keep in Tirisfal Glades.",
+ "sections": [
+  {
+   "title": "Returning to Bandarion Keep",
+   "body": "Power fills the air as the barding rests upon the Ancient Equine Spirit. The saddle vanishes from the horse and settles into your pack, still radiating heat through the leather. Your offering of vengeance has been accepted, and the barding is blessed. Danitha Morr awaits your return at Bandarion Keep in Tirisfal Glades.",
+   "spoiler": 0
+  },
+  {
+   "title": "Words from Danitha Morr",
+   "body": "Danitha Morr welcomes your return and praises your progress for their fledgling order. You will use the Blessed Arcanite Barding to harness your charger in a final challenge. Before that moment arrives, you still face one last struggle and must craft one final item.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I bringing the Blessed Arcanite Barding to?",
+   "aliases": [
+    "who do i return this to",
+    "where is danitha morr"
+   ],
+   "answer": "You are bringing the Blessed Arcanite Barding to Danitha Morr. She waits for you at Bandarion Keep in Tirisfal Glades."
+  },
+  {
+   "q": "How did the barding become blessed?",
+   "aliases": [
+    "why is the barding hot",
+    "ancient equine spirit blessing"
+   ],
+   "answer": "You placed the barding on the Ancient Equine Spirit as an offering of vengeance. The spirit accepted the offering, and the barding now glows with heat inside your pack."
+  },
+  {
+   "q": "Where is Bandarion Keep?",
+   "aliases": [
+    "bandarion keep location",
+    "where to go in tirisfal"
+   ],
+   "answer": "Bandarion Keep stands in Tirisfal Glades. That is where Danitha Morr awaits your return with the barding."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ancient equine spirit",
+  "arcanite",
+  "bandarion keep",
+  "blessed arcanite barding",
+  "charger",
+  "danitha morr",
+  "tirisfal glades",
+  "vengeance"
+ ],
+ "related": [
+  "subzone:bandarion-keep",
+  "zone:tirisfal",
+  "quest:7643",
+  "quest:7630",
+  "quest:7644"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blessed Arcanite Barding"
+ ]
+}

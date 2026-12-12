@@ -1,0 +1,66 @@
+{
+ "key": "quest:81765",
+ "type": "quest",
+ "name": "Elrick, Paladin of the Silver Hand",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81765
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elrick, a paladin of the Silver Hand, is waiting to speak with you. You can learn more about his situation by talking with him.",
+ "sections": [
+  {
+   "title": "A Word with Elrick",
+   "body": "You head over to hear what Elrick has to say. Thugs have been threatening him and those with him, leaving him shaken. He is grateful for your arrival and ready to tell you more.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Elrick?",
+   "aliases": [
+    "who is elrick",
+    "elrick paladin",
+    "silver hand paladin"
+   ],
+   "answer": "Elrick is a paladin of the Silver Hand. He has been threatened by thugs and is waiting to speak with you."
+  },
+  {
+   "q": "What am I supposed to do here?",
+   "aliases": [
+    "what do i do",
+    "elrick quest",
+    "speak with elrick"
+   ],
+   "answer": "You need to speak with Elrick to learn more about what is happening."
+  },
+  {
+   "q": "Why is Elrick afraid?",
+   "aliases": [
+    "why is he scared",
+    "thugs elrick",
+    "what happened to elrick"
+   ],
+   "answer": "Thugs threatened Elrick and those with him, and he feared they would be killed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "elrick",
+  "light",
+  "paladin",
+  "silver hand",
+  "thugs"
+ ],
+ "related": [
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Elrick, Paladin of the Silver Hand"
+ ]
+}

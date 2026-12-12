@@ -31,6 +31,8 @@
   <Script file="Own.lua"/>
   <Script file="Down.lua"/>
   <Script file="JourneyMap.lua"/>
+  <Script file="DungeonMaps.lua"/>
+  <Script file="DungeonMap.lua"/>
   <Script file="WorldPins.lua"/>
   <Script file="PinsLive.lua"/>
   <Script file="PinArrive.lua"/>

@@ -1,0 +1,73 @@
+{
+ "key": "quest:7642",
+ "type": "quest",
+ "name": "Collection of Goods",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7642
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Grimand Elmore in Stormwind's Dwarven District is gathering rare supplies. He asks you for forty Runecloth, six Arcanite Bars, and ten Arthas' Tears. Five vials of Stratholme Holy Water and one hundred fifty gold are also needed.",
+ "sections": [
+  {
+   "title": "Supplies for Grimand Elmore",
+   "body": "In the Dwarven District of Stormwind, Grimand Elmore waits for a heavy shipment. You are asked to gather cloth, metal, herbs, holy water, and gold for him. The full delivery includes forty Runecloth, six Arcanite Bars, and ten Arthas' Tears, along with five Stratholme Holy Water vials and one hundred fifty gold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these goods?",
+   "aliases": [
+    "who wants the supplies",
+    "who is grimand elmore",
+    "where do i bring the goods"
+   ],
+   "answer": "Grimand Elmore in the Dwarven District of Stormwind is asking for these supplies."
+  },
+  {
+   "q": "Where can I find Grimand Elmore?",
+   "aliases": [
+    "grimand elmore location",
+    "where is grimand",
+    "dwarven district grimand"
+   ],
+   "answer": "Grimand Elmore is in the Dwarven District of Stormwind."
+  },
+  {
+   "q": "What supplies does Grimand Elmore need?",
+   "aliases": [
+    "what items needed",
+    "collection of goods list",
+    "what to bring grimand"
+   ],
+   "answer": "He asks for forty Runecloth, six Arcanite Bars, ten Arthas' Tears, five vials of Stratholme Holy Water, and one hundred fifty gold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanite bar",
+  "arthas' tears",
+  "collection of goods",
+  "dwarven district",
+  "grimand elmore",
+  "runecloth",
+  "stormwind",
+  "stratholme holy water"
+ ],
+ "related": [
+  "quest:1700",
+  "subzone:dwarven-district",
+  "subzone:stratholme-classic",
+  "quest:6031",
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Collection of Goods"
+ ]
+}

@@ -1,0 +1,65 @@
+{
+ "key": "quest:98892",
+ "type": "quest",
+ "name": "Conflict at Darkspear Islands",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98892
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fighting rages across the Darkspear Islands against the Theramore Expeditionary Force. You are called to aid the effort and push the defenders toward victory.",
+ "sections": [
+  {
+   "title": "The Fight on the Islands",
+   "body": "The Theramore Expeditionary Force presses its campaign in the Darkspear Islands, and the battle shows no sign of slowing. Every contribution you make in the field helps turn the tide and brings the defenders closer to victory.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are we fighting in the Darkspear Islands?",
+   "aliases": [
+    "who is the enemy",
+    "darkspear islands enemies",
+    "theramore expeditionary force"
+   ],
+   "answer": "You are fighting the Theramore Expeditionary Force across the Darkspear Islands."
+  },
+  {
+   "q": "Why does my help matter here?",
+   "aliases": [
+    "why do this quest",
+    "what is at stake",
+    "why help darkspear islands"
+   ],
+   "answer": "The battle in the Darkspear Islands is ongoing, and your contributions bring the defenders closer to victory over the Theramore Expeditionary Force."
+  },
+  {
+   "q": "Where does this conflict take place?",
+   "aliases": [
+    "where is this",
+    "darkspear islands location"
+   ],
+   "answer": "The fighting takes place in the Darkspear Islands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "conflict at darkspear islands",
+  "darkspear islands",
+  "theramore",
+  "theramore expeditionary force",
+  "victory"
+ ],
+ "related": [
+  "zone:darkspearislands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conflict at Darkspear Islands"
+ ]
+}

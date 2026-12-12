@@ -160,9 +160,17 @@ local function cjkSpace(s)
     :gsub("\239[\188-\191][\128-\191]", " "):gsub("\227\128[\128-\191]", " "))
 end
 
--- Chinese has no spaces between words, so a run of Han characters (U+3400-U+9FFF) is its overlapping pairs:
--- "暴风城的历史" is 暴风 风城 城的 的历 历史, and a name inside a sentence matches the name asked for. A lone character
--- stays itself. Calls add(word, isHan) for each word of w, with anything around the Han run as it is.
+-- Chinese and Korean have no intra-word spaces for compounds or attached particles, so runs of Han characters
+-- (U+3400-U+9FFF) or Hangul syllables (U+AC00-U+D7AF) emit overlapping pairs:
+-- "暴风城的历史" -> 暴风 风城 城的 的历 历史; "스톰윈드의" -> 스톰 톰윈 윈드 드의. A lone syllable/character stays itself.
+-- Calls add(word, isCjk) for each word of w, with anything around the run as it is.
+local function isCjkRunChar(c)
+  if #c ~= 3 then return false end
+  local b, b2, b3 = c:byte(1, 3)
+  if (b >= 228 and b <= 233) or (b == 227 and b2 >= 144) then return true end
+  return (b == 234 and b2 >= 176) or b == 235 or b == 236 or (b == 237 and (b2 < 158 or (b2 == 158 and b3 <= 175)))
+end
+
 local function hanWords(w, add)
   local run, other = {}, {}
   local function flush()
@@ -172,8 +180,7 @@ local function hanWords(w, add)
     run = {}
   end
   for c in w:gmatch("[\1-\127\192-\255][\128-\191]*") do
-    local b, b2 = c:byte(1, 2)
-    if #c == 3 and ((b >= 228 and b <= 233) or (b == 227 and b2 >= 144)) then
+    if isCjkRunChar(c) then
       if #other > 0 then flush() end
       run[#run + 1] = c
     else
@@ -195,7 +202,7 @@ local function tokenize(text, keepStop, noBigrams)
   end
   text = unpunct(Engine.lower(cjkSpace(text or ""))):gsub("'s%f[%A]", ""):gsub("'", ""):gsub("[^%w%s\128-\255]", " ")
   for w in text:gmatch("[%w\128-\255]+") do
-    if w:find("[\227-\233]") then hanWords(w, add) else add(w) end
+    if w:find("[\227-\237]") then hanWords(w, add) else add(w) end
   end
   -- Joined bigrams catch "van cleef" -> "vancleef", "sentinel hill" -> "sentinelhill". Han pairs are bigrams already.
   for i = 1, noBigrams and 0 or #raw - 1 do

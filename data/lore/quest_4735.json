@@ -1,0 +1,68 @@
+{
+ "key": "quest:4735",
+ "type": "quest",
+ "name": "Egg Collection",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4735
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tinkee Steamboil at Flame Crest needs dragon eggs from the Burning Steppes. She asks you to bring her eight Collected Dragon Eggs along with the Collectronic Module.",
+ "sections": [
+  {
+   "title": "Eggs for Flame Crest",
+   "body": "At Flame Crest in the Burning Steppes, Tinkee Steamboil is waiting for your return. You are to gather eight Collected Dragon Eggs and keep the Collectronic Module safe until both reach her hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for dragon eggs?",
+   "aliases": [
+    "who wants dragon eggs",
+    "tinkee steamboil quest",
+    "egg collection quest giver"
+   ],
+   "answer": "Tinkee Steamboil is the one asking for the dragon eggs. You can find her at Flame Crest in the Burning Steppes."
+  },
+  {
+   "q": "Where is Tinkee Steamboil located?",
+   "aliases": [
+    "where is tinkee steamboil",
+    "flame crest location",
+    "where to bring eggs"
+   ],
+   "answer": "Tinkee Steamboil is at Flame Crest in the Burning Steppes."
+  },
+  {
+   "q": "What do I need to bring to Tinkee Steamboil?",
+   "aliases": [
+    "what does egg collection need",
+    "how many dragon eggs",
+    "collectronic module"
+   ],
+   "answer": "You need to bring eight Collected Dragon Eggs and the Collectronic Module to Tinkee Steamboil at Flame Crest."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "burning steppes",
+  "collectronic module",
+  "dragon eggs",
+  "egg collection",
+  "flame crest",
+  "tinkee steamboil"
+ ],
+ "related": [
+  "zone:burningsteppes",
+  "subzone:flame-crest"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Egg Collection"
+ ]
+}

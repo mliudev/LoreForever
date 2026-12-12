@@ -1,0 +1,66 @@
+{
+ "key": "quest:5167",
+ "type": "quest",
+ "name": "Legplates of the Chromatic Defier",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5167
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jeziba the 'Sculptor' can forge the Legplates of the Chromatic Defier if you gather the needed materials. You must bring him a Chromatic Carapace, Brilliant Chromatic Scales, Blood of Heroes, and Skin of Shadow.",
+ "sections": [
+  {
+   "title": "Materials for the Sculptor",
+   "body": "Forging the Legplates of the Chromatic Defier requires rare components brought to Jeziba the 'Sculptor'. He asks you for one Chromatic Carapace and ten Brilliant Chromatic Scales. Alongside those scales, you need to deliver ten Blood of Heroes and five Skin of Shadow.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is forging the Legplates of the Chromatic Defier?",
+   "aliases": [
+    "who makes legplates",
+    "who is jeziba",
+    "chromatic defier crafter"
+   ],
+   "answer": "Jeziba the 'Sculptor' is the one who can forge the Legplates of the Chromatic Defier once you bring him the materials."
+  },
+  {
+   "q": "What materials does Jeziba need for the legplates?",
+   "aliases": [
+    "legplates materials",
+    "what do i need for chromatic defier",
+    "jeziba items"
+   ],
+   "answer": "Jeziba asks for one Chromatic Carapace, ten Brilliant Chromatic Scales, ten Blood of Heroes, and five Skin of Shadow."
+  },
+  {
+   "q": "How many scales and blood does Jeziba ask for?",
+   "aliases": [
+    "how many chromatic scales",
+    "how much blood of heroes",
+    "skin of shadow count"
+   ],
+   "answer": "You need to bring him ten Brilliant Chromatic Scales, ten Blood of Heroes, five Skin of Shadow, and one Chromatic Carapace."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blood of heroes",
+  "brilliant chromatic scales",
+  "chromatic carapace",
+  "jeziba",
+  "legplates of the chromatic defier",
+  "skin of shadow",
+  "the sculptor"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Legplates of the Chromatic Defier"
+ ]
+}

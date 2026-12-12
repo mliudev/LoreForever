@@ -1,0 +1,63 @@
+{
+ "key": "quest:7027",
+ "type": "quest",
+ "name": "Empty Stables",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7027
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Stable Master in Alterac Valley needs an Alterac Ram brought back. You have been given a Stormpike Training Collar to tame one of the beasts in the valley. Once the ram is tamed, it will follow you back to the stables.",
+ "sections": [
+  {
+   "title": "Taming the Ram",
+   "body": "Out in Alterac Valley, wild Alterac Rams roam the grounds. You carry a Stormpike Training Collar meant to bring one of them to heel. Approach a ram and slip the collar on to tame it, then lead the beast back to the Stable Master.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find an Alterac Ram?",
+   "aliases": [
+    "alterac ram location",
+    "where are the rams"
+   ],
+   "answer": "Alterac Rams are found in Alterac Valley."
+  },
+  {
+   "q": "How do I tame the Alterac Ram?",
+   "aliases": [
+    "how to tame ram",
+    "stormpike training collar"
+   ],
+   "answer": "Get close to an Alterac Ram and use the Stormpike Training Collar on it. Once tamed, the ram follows you back to the Stable Master."
+  },
+  {
+   "q": "Who do I bring the ram to?",
+   "aliases": [
+    "who wants the ram",
+    "stable master"
+   ],
+   "answer": "Lead the tamed Alterac Ram back to the Stable Master and speak with them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac ram",
+  "alterac valley",
+  "empty stables",
+  "stable master",
+  "stormpike training collar"
+ ],
+ "related": [
+  "zone:alteracvalley"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Empty Stables"
+ ]
+}

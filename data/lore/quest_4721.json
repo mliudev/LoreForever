@@ -1,0 +1,66 @@
+{
+ "key": "quest:4721",
+ "type": "quest",
+ "name": "Wild Guardians",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4721
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Trull Failbane in Felwood asks you to hunt ten Berserk Owlbeasts in Winterspring. He waits in Felwood for you to deal with the beasts.",
+ "sections": [
+  {
+   "title": "The Hunt in Winterspring",
+   "body": "Winterspring is where the Berserk Owlbeasts roam, and Trull Failbane wants ten of them hunted. He sends you out from Felwood to track the beasts down.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for this hunt?",
+   "aliases": [
+    "who gives wild guardians",
+    "who is trull failbane"
+   ],
+   "answer": "Trull Failbane is the one asking for the hunt. He waits for you in Felwood."
+  },
+  {
+   "q": "Where do I find Berserk Owlbeasts?",
+   "aliases": [
+    "where are berserk owlbeasts",
+    "owlbeast location",
+    "winterspring owlbeasts"
+   ],
+   "answer": "You can find Berserk Owlbeasts in Winterspring."
+  },
+  {
+   "q": "How many Berserk Owlbeasts do I need to hunt?",
+   "aliases": [
+    "how many owlbeasts",
+    "wild guardians count"
+   ],
+   "answer": "Trull Failbane wants you to hunt ten Berserk Owlbeasts."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "berserk owlbeasts",
+  "felwood",
+  "owlbeasts",
+  "trull failbane",
+  "wild guardians",
+  "winterspring"
+ ],
+ "related": [
+  "zone:felwood",
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Guardians"
+ ]
+}

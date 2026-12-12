@@ -3,11 +3,11 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.34.0",
-  released = "2026-12-11",
+  version = "1.35.0",
+  released = "2026-12-12",
   items = {
-    { "Rapid NPC greeting replay & cleaner prompt layout", "clicking an NPC again replays their greeting reliably, and prompt buttons size cleanly to fit their labels.", "Rapid NPC greeting replay & cleaner prompt layout:" },
-    { "New quest narration clips", "published new narrated quest clips across the default and female voice packs.", "New quest narration clips:" },
-    { "Community lore, translations & lore accuracy", "added 209 community-contributed lore lines (49 entries), updated translations across six languages, and corrected lore in 16 entries.", "Community lore, translations & lore accuracy:" },
+    { "Chronicle dungeon maps & classic tome buttons", "explore dungeon interiors with interactive map tabs in the Chronicle, framed by refreshed classic tome buttons.", "Chronicle dungeon maps & classic tome buttons:" },
+    { "1,060 new quest-giver voice clips & Korean support", "added 1,060 new quest-giver voice clips, expanded dwarf male greeting voices, added Korean text support, and updated readable books.", "1,060 new quest-giver voice clips & Korean support:" },
+    { "Community lore, translations & map pin fixes", "added 139 community-contributed lore lines (49 entries), updated translations across six languages, and fixed map pin matching on non-English clients.", "Community lore, translations & map pin fixes:" },
   },
 }

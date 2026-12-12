@@ -1,0 +1,64 @@
+{
+ "key": "quest:5166",
+ "type": "quest",
+ "name": "Breastplate of the Chromatic Flight",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5166
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jeziba the 'Sculptor' can forge the Breastplate of the Chromatic Flight for you. To make it, you need to gather rare materials and bring them to him.",
+ "sections": [
+  {
+   "title": "Materials for the Breastplate",
+   "body": "The work calls for one Chromatic Carapace and ten Brilliant Chromatic Scales. You also need to bring ten Blood of Heroes and ten Frayed Abomination Stitchings to Jeziba the 'Sculptor'. Once you deliver all of these, he can forge the Breastplate of the Chromatic Flight.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who makes the Breastplate of the Chromatic Flight?",
+   "aliases": [
+    "who forges chromatic breastplate",
+    "who is jeziba"
+   ],
+   "answer": "Jeziba the 'Sculptor' forges the Breastplate of the Chromatic Flight once you bring him the required materials."
+  },
+  {
+   "q": "What materials do I need for the Breastplate of the Chromatic Flight?",
+   "aliases": [
+    "chromatic breastplate mats",
+    "what does jeziba need",
+    "breastplate of the chromatic flight materials"
+   ],
+   "answer": "You need one Chromatic Carapace, ten Brilliant Chromatic Scales, ten Blood of Heroes, and ten Frayed Abomination Stitchings."
+  },
+  {
+   "q": "Who do I bring the materials to?",
+   "aliases": [
+    "where to bring chromatic carapace",
+    "who takes blood of heroes"
+   ],
+   "answer": "You bring all of the materials to Jeziba the 'Sculptor'."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blood of heroes",
+  "breastplate of the chromatic flight",
+  "brilliant chromatic scales",
+  "chromatic carapace",
+  "frayed abomination stitchings",
+  "jeziba",
+  "sculptor"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Breastplate of the Chromatic Flight"
+ ]
+}

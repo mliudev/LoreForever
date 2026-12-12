@@ -290,7 +290,11 @@ local function dropDown(name, parent, width)
   function list.Toggle(items, current, onChoose)
     if list:IsShown() then list:Hide() else list.Open(items, current, onChoose) end
   end
-  btn:SetScript("OnHide", function() list:Hide() end)
+  if btn.HookScript then
+    btn:HookScript("OnHide", function() list:Hide() end)
+  else
+    btn:SetScript("OnHide", function() list:Hide() end)
+  end
   return btn, list
 end
 
@@ -1610,7 +1614,7 @@ function Options.Create()
   local reload = CreateFrame("Button", "LoreForeverReloadButton", p, "SecureActionButtonTemplate, UIPanelButtonTemplate")
   reload:SetSize(120, 24)
   reload:SetPoint("TOPRIGHT", p, "TOPRIGHT", -16, -16)
-  T.ApplyButtonFonts(reload)
+  T.SkinButton(reload, "primary")
   reload:SetText(L["Reload now"])
   fit(reload, 120)
   if reload.SetAttribute then

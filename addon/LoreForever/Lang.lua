@@ -1082,7 +1082,7 @@ function Lang.ApplyEdition(db, pair)
     local old = original[key]
     if type(t) == "table" and old and text(t.s) then
       -- Only supplied prose belongs to this edition. Metadata is copied separately, never stock prose/FAQ aliases.
-      local e = { n = text(t.n) and t.n or L["Story"], s = t.s, sec = {}, faq = {},
+      local e = { n = text(t.n) and t.n or L["Story"], en = old.en or old.n, s = t.s, sec = {}, faq = {},
         t = old.t, z = old.z, m = old.m, fv = old.fv, src = old.src, rel = {} }
       local seen = {}
       for _, f in ipairs(type(t.faq) == "table" and t.faq or {}) do
@@ -1116,7 +1116,7 @@ function Lang.ApplyEdition(db, pair)
       local z, ze = oldZones[e.z], db.entries["zone:" .. e.z]
       local bosses = {}
       for _, k in ipairs(z.b or {}) do if db.entries[k] then bosses[#bosses + 1] = k end end
-      db.zones[e.z] = { n = ze and ze.n or L["Place"], t = z.t, lv = z.lv, tier = z.tier, fa = z.fa, b = bosses }
+      db.zones[e.z] = { n = ze and ze.n or L["Place"], en = z.en or z.n, t = z.t, lv = z.lv, tier = z.tier, fa = z.fa, b = bosses }
     end
   end
   for k, z in pairs(index.zone or {}) do if db.zones[z] then db.index.zone[k] = z end end

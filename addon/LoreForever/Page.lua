@@ -233,6 +233,25 @@ function Page.Create(f)
   end)
   askIn:SetScript("OnLeave", function() GameTooltip:Hide() end)
   Page.askIn = askIn
+  local whereOnMap = UI.TextButton(foot, 140, 20, T.font.body, nil, true)
+  whereOnMap.text:ClearAllPoints()
+  whereOnMap.text:SetPoint("LEFT", 6, 0)
+  if whereOnMap.text.SetWordWrap then whereOnMap.text:SetWordWrap(false) end
+  whereOnMap.text:SetText(T.code.inkLink .. L["Where on Map"] .. " \226\128\186|r")
+  whereOnMap:SetScript("OnClick", function()
+    if Page.key and ns.DungeonMap and ns.DungeonMap.OpenEntryOnMap then
+      ns.DungeonMap.OpenEntryOnMap(Page.key, Page.Snapshot())
+    end
+  end)
+  whereOnMap:SetScript("OnEnter", function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_TOP")
+    GameTooltip:AddLine(L["Where on Map"])
+    T.Tip(L["Show this entry on the dungeon map in Road."], "tipDim", true)
+    GameTooltip:Show()
+  end)
+  whereOnMap:SetScript("OnLeave", function() GameTooltip:Hide() end)
+  whereOnMap:Hide()
+  Page.whereOnMap = whereOnMap
   local nxt = T.Button(foot, L["Next"] .. " \226\128\186", "paper")
   nxt:SetHeight(22)
   fitWidth(nxt, 60)
@@ -642,10 +661,28 @@ function Page.Layout()
   local footW = (Page.foot and Page.foot.GetWidth and Page.foot:GetWidth()) or 0
   if footW <= 0 then footW = rw - PAD * 2 end
   local room = math.max(80, footW - pagerW)
+  local showWhere = Page.whereOnMap and ns.DungeonMap and ns.DungeonMap.AnchorForKey and ns.DungeonMap.AnchorForKey(key) ~= nil
+  if Page.whereOnMap then
+    Page.whereOnMap:SetShown(showWhere and true or false)
+  end
+  local whereW = 0
+  if showWhere then
+    Page.whereOnMap.text:SetWidth(0)
+    local ww = math.ceil(T.TextWidth(Page.whereOnMap.text) or 90)
+    whereW = math.min(ww + 12, math.max(76, math.floor(room * 0.46)))
+    Page.whereOnMap.text:SetWidth(whereW - 12)
+    Page.whereOnMap:SetWidth(whereW)
+  end
+  local askRoom = showWhere and math.max(60, room - whereW - 6) or room
   Page.askIn.text:SetWidth(0)
   local tw = math.ceil(T.TextWidth(Page.askIn.text) or 160)
-  Page.askIn.text:SetWidth(math.min(tw, room - 12))
-  Page.askIn:SetWidth(math.min(tw, room - 12) + 12)
+  local askW = math.min(tw, askRoom - 12) + 12
+  Page.askIn.text:SetWidth(math.min(tw, askRoom - 12))
+  Page.askIn:SetWidth(askW)
+  if showWhere then
+    Page.whereOnMap:ClearAllPoints()
+    Page.whereOnMap:SetPoint("LEFT", Page.askIn, "RIGHT", 4, 0)
+  end
   local width = math.max(160, lw - PAD * 2 - SCROLL_W)
   local rwidth = math.max(160, rw - PAD * 2 - SCROLL_W)
   lcontent:SetWidth(width)

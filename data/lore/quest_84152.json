@@ -1,0 +1,78 @@
+{
+ "key": "quest:84152",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84152
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge holds a set of armor far finer than ordinary rogue gear. She will trade the bracers for a set of Shadowcraft Bracers, twenty gold, and fifteen blood samples from Winterspring's frostsabers and bears. If you want the finer piece, you must brave the northern snows.",
+ "sections": [
+  {
+   "title": "A Trade in Ironforge",
+   "body": "Inside Ironforge, Deliana offers a rare bargain to a skilled rogue. She possesses a superior set of armor and is willing to part with the bracers. To claim them, you must bring her ordinary Shadowcraft Bracers and twenty gold. She also needs fifteen blood samples taken from the frostsabers and bears of Winterspring, as their blood holds properties she currently requires.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "who is deliana",
+    "deliana ironforge",
+    "who wants winterspring blood"
+   ],
+   "answer": "Deliana is a figure in Ironforge who holds a set of armor of much higher quality than ordinary rogue gear. She is willing to trade the bracers in exchange for a favor."
+  },
+  {
+   "q": "What does Deliana want from Winterspring?",
+   "aliases": [
+    "winterspring blood samples",
+    "what beasts in winterspring",
+    "frostsaber bear blood"
+   ],
+   "answer": "She asks for fifteen blood samples from the frostsabers and bears that roam Winterspring. She says their blood has properties she needs at the moment."
+  },
+  {
+   "q": "What else do I need for the trade?",
+   "aliases": [
+    "what to bring deliana",
+    "shadowcraft bracers trade",
+    "how much gold deliana"
+   ],
+   "answer": "Along with the fifteen Winterspring blood samples, you must bring Deliana a set of ordinary Shadowcraft Bracers and twenty gold."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Rogue",
+   "text": "As a rogue, Deliana's offer is meant for you, since she holds armor much like your own Shadowcraft gear but of far higher quality."
+  }
+ ],
+ "keywords": [
+  "bears",
+  "blood samples",
+  "deliana",
+  "earnest proposition",
+  "frostsaber",
+  "ironforge",
+  "rogue",
+  "shadowcraft bracers",
+  "winterspring"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring",
+  "quest:94907",
+  "quest:90750"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}
