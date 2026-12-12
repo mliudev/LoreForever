@@ -1,0 +1,69 @@
+{
+ "key": "quest:96476",
+ "type": "quest",
+ "name": "In Search of Aeonas",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96476
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aeonas the Vindicated may be somewhere in Felwood. He mentioned the woods before he went missing, and the Emerald Sanctuary in the southern trees is the place to start looking. You are heading there to ask around and see if anyone has seen him.",
+ "sections": [
+  {
+   "title": "The Road to Felwood",
+   "body": "Word of Aeonas the Vindicated points toward Felwood, and the trail begins at the Emerald Sanctuary. The small settlement sits in the southern reaches of those woods. You are headed there to ask the locals for any sign of him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Aeonas the Vindicated?",
+   "aliases": [
+    "where is aeonas",
+    "aeonas location",
+    "find aeonas"
+   ],
+   "answer": "He mentioned Felwood, so he may be somewhere in those woods. The Emerald Sanctuary in the southern part of Felwood is the best place to ask after him."
+  },
+  {
+   "q": "Where is the Emerald Sanctuary?",
+   "aliases": [
+    "emerald sanctuary location",
+    "where emerald sanctuary",
+    "felwood sanctuary"
+   ],
+   "answer": "The Emerald Sanctuary is a small settlement in the southern portion of Felwood."
+  },
+  {
+   "q": "What am I looking for in Felwood?",
+   "aliases": [
+    "in search of aeonas",
+    "what to do",
+    "search for aeonas"
+   ],
+   "answer": "You are looking for any sign of Aeonas the Vindicated. Ask around at the Emerald Sanctuary to see if anyone has seen him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "aeonas the vindicated",
+  "emerald sanctuary",
+  "felwood",
+  "search",
+  "settlement"
+ ],
+ "related": [
+  "quest:79970",
+  "subzone:emerald-sanctuary",
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: In Search of Aeonas"
+ ]
+}

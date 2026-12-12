@@ -1,0 +1,65 @@
+{
+ "key": "quest:4132",
+ "type": "quest",
+ "name": "Operation: Death to Angerforge",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4132
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Warlord Goretooth has one final charge for you, and it leads into Blackrock Depths. General Angerforge, a Dark Iron commander, led the attacks on the hundred and ninth division of the K.E.F. and slaughtered Goretooth's forces. Now the warlord wants you to travel into the depths and slay him.",
+ "sections": [
+  {
+   "title": "The Dark Iron Commander",
+   "body": "Warlord Goretooth's forces have suffered heavy losses at the hands of the Dark Iron. General Angerforge coordinated the strikes against the hundred and ninth division of the K.E.F. and brought about their slaughter. Having proven yourself in earlier work, you are sent into Blackrock Depths to bring him down and return to Goretooth once he falls.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is General Angerforge?",
+   "aliases": [
+    "angerforge",
+    "who is angerforge"
+   ],
+   "answer": "General Angerforge is a Dark Iron commander inside Blackrock Depths. He coordinated the attacks on the hundred and ninth division of the K.E.F. and the slaughter of Warlord Goretooth's forces."
+  },
+  {
+   "q": "Who is asking me to slay Angerforge?",
+   "aliases": [
+    "who gives this quest",
+    "warlord goretooth"
+   ],
+   "answer": "Warlord Goretooth is sending you on this final charge. You are to return to him once General Angerforge is slain."
+  },
+  {
+   "q": "Where do I find General Angerforge?",
+   "aliases": [
+    "where is angerforge",
+    "angerforge location"
+   ],
+   "answer": "General Angerforge is in Blackrock Depths."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "109th division",
+  "blackrock depths",
+  "dark iron",
+  "general angerforge",
+  "k.e.f.",
+  "operation death to angerforge",
+  "warlord goretooth"
+ ],
+ "related": [
+  "npc:warlord-goretooth"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Operation: Death to Angerforge"
+ ]
+}

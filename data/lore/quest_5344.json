@@ -1,0 +1,68 @@
+{
+ "key": "quest:5344",
+ "type": "quest",
+ "name": "The Last Barov",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5344
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Weldon Barov wants Alexi Barov dead. He asks you to travel to the Bulwark, kill Alexi, and bring back his head. The Bulwark is Horde territory, so Alexi will likely have strong Horde guards around him.",
+ "sections": [
+  {
+   "title": "Blood at the Bulwark",
+   "body": "Alexi Barov is at the Bulwark behind Horde lines. Weldon Barov has marked him for death and wants his head as proof. Reaching Alexi means walking into Horde territory, where he will likely have heavy protection.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants Alexi Barov dead?",
+   "aliases": [
+    "who gives this quest",
+    "weldon barov",
+    "who wants alexi killed"
+   ],
+   "answer": "Weldon Barov wants Alexi Barov assassinated and asks for his head."
+  },
+  {
+   "q": "Where is Alexi Barov?",
+   "aliases": [
+    "where to find alexi",
+    "alexi barov location",
+    "bulwark"
+   ],
+   "answer": "Alexi Barov is at the Bulwark, which lies in Horde territory."
+  },
+  {
+   "q": "What is guarding Alexi Barov?",
+   "aliases": [
+    "is alexi guarded",
+    "bulwark guards",
+    "horde protection"
+   ],
+   "answer": "Because the Bulwark is Horde territory, Alexi Barov is likely well protected by Horde forces."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alexi barov",
+  "assassinate",
+  "bulwark",
+  "horde",
+  "the last barov",
+  "weldon barov"
+ ],
+ "related": [
+  "subzone:bulwark",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Last Barov"
+ ]
+}

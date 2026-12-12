@@ -1,0 +1,65 @@
+{
+ "key": "quest:99199",
+ "type": "quest",
+ "name": "A Donation of Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99199
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Windshapers are short on cloth, and runecloth is what they need most. You have helped them before, and they are asking you to bring sixty runecloth to keep their work going.",
+ "sections": [
+  {
+   "title": "Cloth for the Windshapers",
+   "body": "The Windshapers are struggling to keep up with their need for cloth. Runecloth is in high demand right now, and they are counting on your help once again. They are asking for an initial donation of sixty runecloth to support their work.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for runecloth?",
+   "aliases": [
+    "who wants runecloth",
+    "windshapers donation"
+   ],
+   "answer": "The Windshapers are asking for runecloth. They are working hard to keep up with their need for cloth, and runecloth is in high demand."
+  },
+  {
+   "q": "How much runecloth do the Windshapers need?",
+   "aliases": [
+    "how many runecloth",
+    "sixty runecloth"
+   ],
+   "answer": "They are asking for an initial donation of sixty runecloth."
+  },
+  {
+   "q": "Can you donate more runecloth later?",
+   "aliases": [
+    "more runecloth",
+    "additional runecloth"
+   ],
+   "answer": "Yes, once you have made this donation, they will accept additional runecloth donations from you in the future."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cloth",
+  "donation",
+  "runecloth",
+  "sixty",
+  "windshapers"
+ ],
+ "related": [
+  "quest:92595",
+  "quest:6031",
+  "quest:7825"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Donation of Runecloth"
+ ]
+}

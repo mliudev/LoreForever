@@ -1,0 +1,64 @@
+{
+ "key": "quest:6982",
+ "type": "quest",
+ "name": "Coldtooth Supplies",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6982
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Alliance Quartermaster in Dun Baldar needs Coldtooth Supplies for the troops. Ten bundles of these supplies are waiting to be gathered and brought back to the stronghold. Every crate you recover helps keep the Alliance forces provisioned.",
+ "sections": [
+  {
+   "title": "Provisions for Dun Baldar",
+   "body": "Alliance troops in Dun Baldar are short on gear, and the quartermaster is sorting every crate that comes in. You are asked to bring back ten Coldtooth Supplies so they can be readied for the soldiers. Once the bundles reach the stronghold, the quartermaster can put them straight into the hands of the Alliance's own fighters.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Coldtooth Supplies?",
+   "aliases": [
+    "who wants coldtooth supplies",
+    "who do i bring supplies to"
+   ],
+   "answer": "The Alliance Quartermaster in Dun Baldar is asking for them."
+  },
+  {
+   "q": "How many Coldtooth Supplies are needed?",
+   "aliases": [
+    "how many supplies",
+    "coldtooth supplies count"
+   ],
+   "answer": "You need to bring ten Coldtooth Supplies to the quartermaster."
+  },
+  {
+   "q": "What are the Coldtooth Supplies used for?",
+   "aliases": [
+    "why does alliance want supplies",
+    "what are supplies for"
+   ],
+   "answer": "The Alliance Quartermaster will go through them and get them ready for the Alliance's own troops."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "alliance quartermaster",
+  "coldtooth supplies",
+  "dun baldar",
+  "supplies",
+  "troops"
+ ],
+ "related": [
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Coldtooth Supplies"
+ ]
+}

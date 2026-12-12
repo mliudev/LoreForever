@@ -1,0 +1,81 @@
+{
+ "key": "quest:93684",
+ "type": "quest",
+ "name": "The Found One",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93684
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A vision from Onku points to a lone draenei wandering the Blasted Lands. Your ally asks you to travel south and help this stranger. Most lost ones there are hostile and mindless, much like those at Fallow Sanctuary. Yet this wanderer may be different.",
+ "sections": [
+  {
+   "title": "A Lone Wanderer",
+   "body": "South of Fallow Sanctuary, the Blasted Lands are home to lost ones who have grown hostile and mindless. Your ally believed every draenei there had met the same grim fate. Now Onku's vision speaks of a single draenei still searching the wasteland for draenethyst. You are asked to track down this wanderer and offer whatever aid you can.",
+   "spoiler": 0
+  },
+  {
+   "title": "Meeting in the Wastes",
+   "body": "The lone draenei in the Blasted Lands is Kum'isha, who has been searching the dust for draenethyst. When you approach and speak of it, Kum'isha is taken aback. He wonders how an outsider could possibly know anything about such a thing.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the lone draenei?",
+   "aliases": [
+    "where to find draenei",
+    "blasted lands draenei location"
+   ],
+   "answer": "The lone draenei is wandering the Blasted Lands, south of Fallow Sanctuary, searching for draenethyst."
+  },
+  {
+   "q": "Who had the vision about this draenei?",
+   "aliases": [
+    "who is onku",
+    "onku vision"
+   ],
+   "answer": "Onku had a vision of a lone draenei wandering the wasteland."
+  },
+  {
+   "q": "What are the lost ones in the Blasted Lands like?",
+   "aliases": [
+    "lost ones blasted lands",
+    "fallow sanctuary lost ones"
+   ],
+   "answer": "The lost ones seen in the Blasted Lands are hostile and mindless, much like the ones at Fallow Sanctuary."
+  },
+  {
+   "q": "What is the draenei looking for?",
+   "aliases": [
+    "draenethyst",
+    "what does the draenei want"
+   ],
+   "answer": "The lone draenei is searching the Blasted Lands for draenethyst."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blasted lands",
+  "draenei",
+  "draenethyst",
+  "fallow sanctuary",
+  "kum'isha",
+  "lost ones",
+  "onku",
+  "the found one"
+ ],
+ "related": [
+  "zone:blastedlands",
+  "subzone:fallow-sanctuary",
+  "quest:1124"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Found One"
+ ]
+}

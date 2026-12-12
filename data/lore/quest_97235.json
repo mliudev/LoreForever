@@ -1,0 +1,68 @@
+{
+ "key": "quest:97235",
+ "type": "quest",
+ "name": "A Ring of Gems",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97235
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nelanna Keeneye needs enchanted metal in Winterspring to forge rings for the Watchers. She already holds the gemstones, yet the rings will be useless without eight Enchanted Thorium Bars. Bring her the metal, and you may choose first from the finished rings.",
+ "sections": [
+  {
+   "title": "Rings for the Watchers",
+   "body": "Word of your deeds in the Barrow Deeps has reached Nelanna Keeneye in Winterspring. The Watchers have commissioned her to craft rings that will strengthen their ranks. She has gathered the gemstones for the work, though the metal she needs is still missing. Eight Enchanted Thorium Bars will let her finish the forging, and she promises you the first choice among the rings she makes.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Nelanna Keeneye?",
+   "aliases": [
+    "who is nelanna",
+    "nelanna keeneye"
+   ],
+   "answer": "Nelanna Keeneye is a crafter working for the Watchers in Winterspring. She has been commissioned to forge rings to empower their ranks."
+  },
+  {
+   "q": "Why does she need Enchanted Thorium Bars?",
+   "aliases": [
+    "why enchanted thorium",
+    "what are the bars for"
+   ],
+   "answer": "She already has the gemstones for the rings, but they will be of no use without enchanted metal. Eight Enchanted Thorium Bars will allow her to forge the rings."
+  },
+  {
+   "q": "Why is she offering me the first ring?",
+   "aliases": [
+    "why first pick",
+    "why does she trust me"
+   ],
+   "answer": "She has heard others praise your deeds in the Barrow Deeps. Because of that, she wants to give you the first choice among the rings she crafts."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a ring of gems",
+  "barrow deeps",
+  "enchanted thorium bars",
+  "gemstones",
+  "nelanna keeneye",
+  "rings",
+  "watchers",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring",
+  "dungeon:the-barrow-deeps",
+  "quest:92102"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Ring of Gems"
+ ]
+}

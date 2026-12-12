@@ -1,0 +1,74 @@
+{
+ "key": "quest:93834",
+ "type": "quest",
+ "name": "Burrow Beetles",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93834
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Dala Fairmaw needs help clearing burrow beetles out of the den. The beetles have been digging there more than in their own burrows, and they are quick to dart into the dark. Dala wants you to squash them as you climb and bring back ten burrow beetle bits for a meal.",
+ "sections": [
+  {
+   "title": "Pests in the Den",
+   "body": "Burrow beetles have become a nuisance in the den, digging through it more than their own tunnels. The locals swing clubs whenever they spot the creatures skulking past, yet the beetles are fast and use the dark as cover. They are hard to see until you are right on top of them, and then they dart away. Dala Fairmaw asks you to squash any you find as you climb and gather ten burrow beetle bits so they can be turned into a meal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the burrow beetles cleared out?",
+   "aliases": [
+    "who gives this quest",
+    "who is dala fairmaw",
+    "who asks for beetle bits"
+   ],
+   "answer": "Dala Fairmaw asks you to squash the burrow beetles and bring back ten of their bits."
+  },
+  {
+   "q": "Why are the burrow beetles a problem?",
+   "aliases": [
+    "why kill burrow beetles",
+    "what are the beetles doing",
+    "why are they a bane"
+   ],
+   "answer": "The beetles have been digging in the den more than in their own burrows, and they are quick to skulk away into the dark."
+  },
+  {
+   "q": "What does Dala Fairmaw do with the beetle bits?",
+   "aliases": [
+    "why collect beetle bits",
+    "what are burrow beetle bits for",
+    "why squash beetles"
+   ],
+   "answer": "Dala Fairmaw plans to take the crushed shells and make a meal out of them."
+  },
+  {
+   "q": "Why are burrow beetles hard to catch?",
+   "aliases": [
+    "why are they hard to see",
+    "burrow beetles running away"
+   ],
+   "answer": "They hide in the dark, and they are hard to spot until you are standing right on them, at which point they dart away."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beetles",
+  "burrow beetle bits",
+  "burrow beetles",
+  "dala fairmaw",
+  "den",
+  "meal",
+  "shells"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Burrow Beetles"
+ ]
+}

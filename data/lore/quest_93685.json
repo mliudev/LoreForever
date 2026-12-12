@@ -1,0 +1,77 @@
+{
+ "key": "quest:93685",
+ "type": "quest",
+ "name": "To Serve Kum'isha",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93685
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "who is kumisha",
+    "kum'isha",
+    "the collector"
+   ],
+   "answer": "Kum'isha the Collector is someone in the Blasted Lands who is looking for a Flawless Draenethyst Sphere. He promises great riches to anyone who brings him one.",
+   "q": "Who is Kum'isha the Collector?"
+  },
+  {
+   "aliases": [
+    "flawless draenethyst sphere location",
+    "where is the sphere",
+    "where to find sphere"
+   ],
+   "answer": "You can find a Flawless Draenethyst Sphere in the Blasted Lands. Any creature in those lands might be holding one.",
+   "q": "Where do I find a Flawless Draenethyst Sphere?"
+  },
+  {
+   "aliases": [
+    "why sphere rare",
+    "draenethyst sphere rarity"
+   ],
+   "answer": "It is one of the rarest crystals in all of Azeroth. Draenei have spent whole lifetimes searching for just one, only to meet horrible fates.",
+   "q": "Why is the Flawless Draenethyst Sphere so rare?"
+  },
+  {
+   "aliases": [
+    "kum'isha reward",
+    "what do i get",
+    "riches from kum'isha"
+   ],
+   "answer": "Kum'isha promises riches beyond your wildest dreams if you bring him a Flawless Draenethyst Sphere.",
+   "q": "What does Kum'isha offer for the sphere?"
+  }
+ ],
+ "keywords": [
+  "blasted lands",
+  "crystal",
+  "draenei",
+  "draenethyst",
+  "flawless draenethyst sphere",
+  "kum'isha",
+  "kum'isha the collector"
+ ],
+ "related": [
+  "zone:blastedlands",
+  "quest:123"
+ ],
+ "sections": [
+  {
+   "body": "Across the Blasted Lands, any creature might be carrying a Flawless Draenethyst Sphere. Kum'isha the Collector warns you that this gem is among the rarest crystals in all of Azeroth. Many draenei have died searching for even one, their purpose left unfinished. Yet you have chosen to help him, and great wealth awaits if you bring a sphere back to him.",
+   "spoiler": 0,
+   "title": "The Rarest Crystal"
+  }
+ ],
+ "summary": "Kum'isha the Collector seeks a Flawless Draenethyst Sphere in the Blasted Lands. He doubts you grasp how rare such a crystal is, for draenei have spent lifetimes hunting one and met grim fates. Still, if you find one on your travels, he promises riches beyond your wildest dreams.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: To Serve Kum'isha"
+ ]
+}

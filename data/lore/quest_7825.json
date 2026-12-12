@@ -1,0 +1,67 @@
+{
+ "key": "quest:7825",
+ "type": "quest",
+ "name": "Additional Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7825
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thunder Bluff's need for runecloth never ends. If you can spare another twenty runecloth, you will earn recognition for your ongoing service to the city. Without heroes stepping forward to help, the people of Thunder Bluff would suffer.",
+ "sections": [
+  {
+   "title": "Supplies for Thunder Bluff",
+   "body": "The people of Thunder Bluff rely on a steady supply of runecloth. Whenever you bring another twenty runecloth, they will see that your continued efforts are recognized. Your help keeps the city from suffering.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Thunder Bluff need?",
+   "aliases": [
+    "what do they want",
+    "runecloth needed",
+    "thunder bluff supplies"
+   ],
+   "answer": "Thunder Bluff has a constant need for runecloth. Bringing another twenty runecloth helps keep the city supplied."
+  },
+  {
+   "q": "Why does Thunder Bluff ask for more runecloth?",
+   "aliases": [
+    "why more runecloth",
+    "why do they need runecloth",
+    "additional runecloth"
+   ],
+   "answer": "Their need for runecloth never stops, and they rely on heroes to keep them from suffering. Anyone who brings another twenty runecloth is recognized for their ongoing efforts."
+  },
+  {
+   "q": "What do you get for bringing the runecloth?",
+   "aliases": [
+    "what is the reward",
+    "why turn in runecloth",
+    "recognition thunder bluff"
+   ],
+   "answer": "You are recognized for your continuing efforts on behalf of Thunder Bluff."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "additional runecloth",
+  "recognition",
+  "runecloth",
+  "supplies",
+  "thunder bluff"
+ ],
+ "related": [
+  "zone:thunderbluff",
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Additional Runecloth"
+ ]
+}

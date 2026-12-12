@@ -1,0 +1,78 @@
+{
+ "key": "quest:7562",
+ "type": "quest",
+ "name": "Mor'zul Bloodbringer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7562
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your mastery over the dark arts has grown enough to bind an infamous dreadsteed. To summon the beast from its home, you are sent to speak with Mor'zul Bloodbringer near the Altar of Storms in the Burning Steppes. Such a ritual demands great power and resources, and only a warlock willing to face peril can see it through.",
+ "sections": [
+  {
+   "title": "The Camp by the Altar",
+   "body": "Near the Altar of Storms in the Burning Steppes, Mor'zul Bloodbringer keeps his camp and studies the dark energies of that place. You have been sent to seek him out because your command of otherworldly beings has grown strong enough for a far greater prize. Summoning a dreadsteed of Xoroth from its home is no small matter, and Mor'zul warns that mastering one will cost blood, sweat, and gold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Mor'zul Bloodbringer?",
+   "aliases": [
+    "mor'zul location",
+    "where to find mor'zul",
+    "mor'zul burning steppes"
+   ],
+   "answer": "Mor'zul Bloodbringer is camped near the Altar of Storms in the Burning Steppes."
+  },
+  {
+   "q": "Why am I sent to speak with Mor'zul Bloodbringer?",
+   "aliases": [
+    "why talk to mor'zul",
+    "mor'zul quest",
+    "dreadsteed quest"
+   ],
+   "answer": "Your mastery over the dark arts and otherworldly beings has grown strong enough to attempt binding a dreadsteed of Xoroth. Mor'zul Bloodbringer knows what the summoning ritual requires."
+  },
+  {
+   "q": "What does Mor'zul Bloodbringer want?",
+   "aliases": [
+    "what does mor'zul ask for",
+    "dreadsteed cost",
+    "mor'zul requirements"
+   ],
+   "answer": "Mor'zul Bloodbringer warns that mastering a dreadsteed of Xoroth is perilous and demands great power, resources, blood, sweat, and gold."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Warlock",
+   "text": "As a warlock, your deep delvings into the dark arts and mastery over otherworldly beings have earned you the chance to bind a dreadsteed of Xoroth."
+  }
+ ],
+ "keywords": [
+  "altar of storms",
+  "burning steppes",
+  "dark arts",
+  "dreadsteed",
+  "dreadsteed of xoroth",
+  "mor'zul bloodbringer",
+  "ritual",
+  "warlock"
+ ],
+ "related": [
+  "zone:burningsteppes",
+  "subzone:altar-of-storms-burning-steppes",
+  "topic:warlock",
+  "quest:7631",
+  "quest:81885"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mor'zul Bloodbringer"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:5145",
+ "type": "quest",
+ "name": "Dragonscale Leatherworking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5145
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thorkaf Dragoneye teaches Dragonscale Leatherworking in the Badlands. He asks you to bring two Tough Scorpid Breastplates, two Tough Scorpid Gloves, and ten Worn Dragonscales. Choosing his craft closes the door to Elemental Leatherworking and Tribal Leatherworking.",
+ "sections": [
+  {
+   "title": "The Dragonscale Craft",
+   "body": "In the Badlands, you stand before a lasting choice in your leatherworking. Thorkaf Dragoneye will share the secrets of Dragonscale Leatherworking only if you prove your skill with scorpid armor and dragonscales. To earn his teaching, you must gather a pair of Tough Scorpid Breastplates, a pair of Tough Scorpid Gloves, and ten Worn Dragonscales. Once you take up this art, Elemental Leatherworking and Tribal Leatherworking are barred to you for good.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Thorkaf Dragoneye?",
+   "aliases": [
+    "thorkaf dragoneye location",
+    "where is thorkaf"
+   ],
+   "answer": "Thorkaf Dragoneye is in the Badlands."
+  },
+  {
+   "q": "What does Thorkaf Dragoneye ask for?",
+   "aliases": [
+    "dragonscale leatherworking materials",
+    "what do i need to bring"
+   ],
+   "answer": "He asks for two Tough Scorpid Breastplates, two Tough Scorpid Gloves, and ten Worn Dragonscales."
+  },
+  {
+   "q": "Can I learn Elemental or Tribal Leatherworking too?",
+   "aliases": [
+    "can i learn all leatherworking",
+    "elemental and tribal leatherworking"
+   ],
+   "answer": "No. Learning Dragonscale Leatherworking prevents you from learning Elemental Leatherworking and Tribal Leatherworking."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "badlands",
+  "dragonscale leatherworking",
+  "elemental leatherworking",
+  "thorkaf dragoneye",
+  "tough scorpid breastplate",
+  "tough scorpid gloves",
+  "tribal leatherworking",
+  "worn dragonscale"
+ ],
+ "related": [
+  "zone:badlands",
+  "quest:5143",
+  "quest:5144",
+  "quest:5141"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dragonscale Leatherworking"
+ ]
+}

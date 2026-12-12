@@ -1,0 +1,67 @@
+{
+ "key": "quest:81762",
+ "type": "quest",
+ "name": "Some Good News",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81762
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An ally has made contact with a friend and is preparing to leave for the meeting. Another orb has surfaced in Kalimdor, and they cannot be in two places at once. You are asked to go in their stead and speak with Katherine the Pure at the Cathedral of Light in Stormwind.",
+ "sections": [
+  {
+   "title": "A New Orb in Kalimdor",
+   "body": "Reports of another orb in Kalimdor have reached Stormwind. Your ally plans to meet a friend soon and cannot follow the lead in person. They want you to take their place and look into the matter. Katherine the Pure waits at the Cathedral of Light to give you further instructions.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Katherine the Pure?",
+   "aliases": [
+    "where is katherine",
+    "katherine the pure location",
+    "cathedral of light"
+   ],
+   "answer": "Katherine the Pure is at the Cathedral of Light in Stormwind."
+  },
+  {
+   "q": "Why am I being sent to Kalimdor?",
+   "aliases": [
+    "why kalimdor",
+    "what is the new orb",
+    "why go instead"
+   ],
+   "answer": "Another orb has surfaced in Kalimdor, and your ally is leaving to meet a friend. Because they cannot be in two places at once, they ask you to follow up on the orb in their stead."
+  },
+  {
+   "q": "What happens when I speak with Katherine the Pure?",
+   "aliases": [
+    "what does katherine say",
+    "further instructions"
+   ],
+   "answer": "Katherine the Pure greets you again and offers to get you caught up with further instructions."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cathedral of light",
+  "further instructions",
+  "kalimdor",
+  "katherine the pure",
+  "orb",
+  "stormwind"
+ ],
+ "related": [
+  "subzone:cathedral-of-light",
+  "quest:1094"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Some Good News"
+ ]
+}

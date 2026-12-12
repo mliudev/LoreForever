@@ -1,0 +1,69 @@
+{
+ "key": "quest:5144",
+ "type": "quest",
+ "name": "Elemental Leatherworking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5144
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sarah Tanner in Searing Gorge asks you to gather elemental reagents for her. She wants two Heart of Fire, two Globe of Water, two Core of Earth, and two Breath of Wind. Mastering these arts bars you from Dragonscale Leatherworking and Tribal Leatherworking.",
+ "sections": [
+  {
+   "title": "The Elemental Path",
+   "body": "In Searing Gorge, Sarah Tanner teaches the Elemental Leatherworking arts to those who prove their commitment. She asks for two Heart of Fire and two Globe of Water. She also requires two Core of Earth and two Breath of Wind. Choosing this path is a lasting decision. It closes off both Dragonscale Leatherworking and Tribal Leatherworking.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches Elemental Leatherworking?",
+   "aliases": [
+    "elemental leatherworking trainer",
+    "where to learn elemental leatherworking"
+   ],
+   "answer": "Sarah Tanner in Searing Gorge teaches the Elemental Leatherworking arts."
+  },
+  {
+   "q": "What does Sarah Tanner ask for?",
+   "aliases": [
+    "elemental leatherworking items",
+    "what do i need to bring"
+   ],
+   "answer": "She asks you to bring two Heart of Fire, two Globe of Water, two Core of Earth, and two Breath of Wind."
+  },
+  {
+   "q": "Can I learn other leatherworking paths after this?",
+   "aliases": [
+    "dragonscale or tribal leatherworking",
+    "can i switch leatherworking"
+   ],
+   "answer": "No, choosing Elemental Leatherworking prevents you from learning Dragonscale Leatherworking and Tribal Leatherworking."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "breath of wind",
+  "core of earth",
+  "dragonscale leatherworking",
+  "elemental leatherworking",
+  "globe of water",
+  "heart of fire",
+  "sarah tanner",
+  "searing gorge",
+  "tribal leatherworking"
+ ],
+ "related": [
+  "zone:searinggorge",
+  "quest:5141",
+  "quest:5143"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Elemental Leatherworking"
+ ]
+}

@@ -2185,7 +2185,7 @@ do
 
     -- The footer: when it was saved, then Copy my journey record (JourneyRecord.lua) and Update my journey, each as
     -- wide as its label, clear of the panel's resize grip (it sits over this corner and takes clicks 28 in from it).
-    local sync = ns.Theme.SkinButton(CreateFrame("Button", "LoreForeverJourneySync", view, "UIPanelButtonTemplate"), "paper")
+    local sync = ns.Theme.SkinButton(CreateFrame("Button", "LoreForeverJourneySync", view, "UIPanelButtonTemplate"), "primary")
     sync:SetSize(150, 22)
     sync:SetPoint("BOTTOMRIGHT", -18, 8)
     sync:SetText(L["Update my journey"])
@@ -3439,7 +3439,7 @@ end
 
 -- Options › Keep the quest text you see (Capture.lua): off keeps no new game text.
 local function keeping() return not ns.Capture or ns.Capture.On() end
-local function room() return not ns.Capture or ns.Capture.Room("text") end
+local function room(kind) return not ns.Capture or ns.Capture.Room(kind or "text") end
 
 -- Gossip text is game text (lore sources): kept for every NPC, once per distinct text, the player's name taken out.
 -- Capture.NoteGossip notes who the NPC is (its id) and who saw it, for sharing at /contribute.
@@ -3468,6 +3468,11 @@ local function onBookBegin()
 end
 
 local function onBookPage()
+  local title = try(ItemTextGetItem)
+  local scrubbed = usable(title) and ns.Log.ScrubName(title) or nil
+  if not book or (scrubbed and book.title ~= scrubbed) then
+    book = scrubbed and { title = scrubbed } or nil
+  end
   if not book then return end
   -- Letters players wrote have a creator (known by now); they're private, not lore.
   if try(ItemTextGetCreator) then book = nil return end
@@ -3491,7 +3496,7 @@ local function onBookPage()
   if not keeping() then return end
   if ns.Capture and ns.Capture.ReadableText and not ns.Capture.ReadableText(text) then return end
   if ns.HistoryArchive then ns.HistoryArchive.Text("book", book.key, page, text) end
-  if not (books[book.key] and books[book.key][page]) and not room() then return end
+  if not (books[book.key] and books[book.key][page]) and not room("book") then return end
   books[book.key] = books[book.key] or {}
   books[book.key][page] = text
   if ns.Capture then pcall(ns.Capture.NoteBook, book.key, page, text) end

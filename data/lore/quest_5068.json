@@ -1,0 +1,68 @@
+{
+ "key": "quest:5068",
+ "type": "quest",
+ "name": "Breastplate of Bloodthirst",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5068
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Malyfous Darkhammer can forge the Breastplate of Bloodthirst for you if you bring him the rare materials he needs. He asks for a Pristine Hide of the Beast, Frayed Abomination Stitchings, Arcanite Bars, and Skin of Shadow, along with fifty gold pieces for the work.",
+ "sections": [
+  {
+   "title": "Materials for the Forge",
+   "body": "The Breastplate of Bloodthirst demands uncommon components before Malyfous Darkhammer will set to work. You need to gather one Pristine Hide of the Beast, ten Frayed Abomination Stitchings, five Arcanite Bars, and five Skin of Shadow. Along with those materials, Malyfous requires fifty gold pieces to craft the armor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who makes the Breastplate of Bloodthirst?",
+   "aliases": [
+    "who crafts breastplate of bloodthirst",
+    "malyfous darkhammer",
+    "who to talk to"
+   ],
+   "answer": "Malyfous Darkhammer crafts the Breastplate of Bloodthirst once you bring him the required materials and fifty gold pieces."
+  },
+  {
+   "q": "What materials do I need for the Breastplate of Bloodthirst?",
+   "aliases": [
+    "breastplate of bloodthirst mats",
+    "ingredients for breastplate",
+    "what to bring malyfous"
+   ],
+   "answer": "You need one Pristine Hide of the Beast, ten Frayed Abomination Stitchings, five Arcanite Bars, and five Skin of Shadow."
+  },
+  {
+   "q": "How much gold does the Breastplate of Bloodthirst cost?",
+   "aliases": [
+    "breastplate of bloodthirst gold cost",
+    "how much gold",
+    "crafting fee"
+   ],
+   "answer": "Malyfous Darkhammer charges fifty gold pieces to craft the Breastplate of Bloodthirst, in addition to the materials."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanite bars",
+  "breastplate of bloodthirst",
+  "fifty gold",
+  "frayed abomination stitchings",
+  "malyfous darkhammer",
+  "pristine hide of the beast",
+  "skin of shadow"
+ ],
+ "related": [
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Breastplate of Bloodthirst"
+ ]
+}

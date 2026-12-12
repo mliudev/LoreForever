@@ -1,0 +1,77 @@
+{
+ "key": "quest:84161",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84161
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Orgrimmar, Mokvar offers to trade a rare piece of armor for an ordinary set of bracers. To earn the exchange, you must gather fifteen Silithus Venom Samples from the spiders and scorpions of Silithus. He also asks for twenty gold and a set of Dreadmist Bracers.",
+ "sections": [
+  {
+   "title": "Mokvar's Trade in Orgrimmar",
+   "body": "Mokvar stands in Orgrimmar with a piece of armor he claims you have never seen. He is willing to part with it if you do him a favor in return. You need to bring him fifteen Silithus Venom Samples, twenty gold, and a set of Dreadmist Bracers. The venom must be drawn from the spiders and scorpions that inhabit Silithus.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the venom?",
+   "aliases": [
+    "who is mokvar",
+    "who gives this quest"
+   ],
+   "answer": "Mokvar in Orgrimmar is the one asking for the venom. He offers a piece of armor in exchange for your help."
+  },
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "what do i need to bring",
+    "mokvar requirements"
+   ],
+   "answer": "Mokvar wants fifteen Silithus Venom Samples, twenty gold, and a set of Dreadmist Bracers."
+  },
+  {
+   "q": "Where do the venom samples come from?",
+   "aliases": [
+    "where to get silithus venom",
+    "venom samples location"
+   ],
+   "answer": "The venom is drawn from the spiders and scorpions that inhabit Silithus."
+  },
+  {
+   "q": "What does Mokvar offer in return?",
+   "aliases": [
+    "what do i get",
+    "mokvar trade"
+   ],
+   "answer": "Mokvar offers to trade a piece of armor he claims you have never seen before in exchange for the bracers, venom, and gold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "bracers",
+  "dreadmist bracers",
+  "mokvar",
+  "orgrimmar",
+  "scorpions",
+  "silithus",
+  "silithus venom samples",
+  "spiders"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

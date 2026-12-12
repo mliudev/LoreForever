@@ -1,0 +1,82 @@
+{
+ "key": "quest:92070",
+ "type": "quest",
+ "name": "A Lost Memento",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92070
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You've found a torn Feathered Charm Necklace made by a furbolg child. Its charms and rough handiwork suggest it holds sentimental value for one of the Blackmaw. Finding the owner may bring it back to where it belongs.",
+ "sections": [
+  {
+   "title": "A Child's Handiwork",
+   "body": "The Feathered Charm Necklace lies with a torn leather strap, strung with feathers, acorn shells, and colorful pebbles. Its small size and rough craftsmanship point to a furbolg child's handiwork. Someone among the Blackmaw may value it deeply, so you set out to find its owner.",
+   "spoiler": 0
+  },
+  {
+   "title": "Returning the Necklace",
+   "body": "When you bring the Feathered Charm Necklace to a Blackmaw mother, she snatches it from your hands and runs a paw over each charm. She knows her cub Nama would never have lost her favorite necklace, and the truth of her cub's fate settles over her. Composing herself, she thanks you for letting her know and asks to be left alone.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Feathered Charm Necklace?",
+   "aliases": [
+    "what is this necklace",
+    "feathered charm necklace",
+    "lost memento item"
+   ],
+   "answer": "It is a small, roughly made necklace with a torn leather strap. It is decorated with scraps of feathers, acorn shells, and colorful pebbles."
+  },
+  {
+   "q": "Who made the necklace?",
+   "aliases": [
+    "who crafted the necklace",
+    "whose handiwork is this",
+    "who made it"
+   ],
+   "answer": "Its ornamentation points to a furbolg, while its small size and rough quality indicate a child's handiwork."
+  },
+  {
+   "q": "Who are you looking for?",
+   "aliases": [
+    "who owns the necklace",
+    "where to return necklace",
+    "who wants this"
+   ],
+   "answer": "You are searching for the owner among the Blackmaw furbolgs so you can return the necklace."
+  },
+  {
+   "q": "Why does the necklace matter?",
+   "aliases": [
+    "why return the necklace",
+    "why is it important",
+    "sentimental value"
+   ],
+   "answer": "The necklace appears to hold sentimental value for one of the Blackmaw."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a lost memento",
+  "blackmaw",
+  "cub",
+  "feathered charm necklace",
+  "furbolg",
+  "nama",
+  "necklace"
+ ],
+ "related": [
+  "topic:furbolg"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Lost Memento"
+ ]
+}

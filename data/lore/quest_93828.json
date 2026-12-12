@@ -1,0 +1,78 @@
+{
+ "key": "quest:93828",
+ "type": "quest",
+ "name": "Herbs of the Hollow",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93828
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fennar Mossmane needs dry herbs in Barkskin Burrow. The damp air by the spring keeps his own bundles from drying. He asks you to gather ten dried strands hung where the roots let air through, so he can weave wraps and wards to keep their spirits strong.",
+ "sections": [
+  {
+   "title": "Drying Herbs in the Burrow",
+   "body": "The air beside the spring in Barkskin Burrow stays too damp for curing plants. When Fennar Mossmane's kin come back from the wild, they hang their packs along the roots where the breeze can reach. Fennar asks you to gather ten of those dried herb strands from around the den. Once he has them, he plans to weave wraps and wards to keep their spirits strong.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Fennar Mossmane?",
+   "aliases": [
+    "fennar mossmane",
+    "who wants the herbs",
+    "quest giver"
+   ],
+   "answer": "Fennar Mossmane is a member of the kin in Barkskin Burrow who weaves wraps and wards from dried herbs. He stays near the spring, where the air is too damp to cure the plants himself."
+  },
+  {
+   "q": "Why can't Fennar dry the herbs himself?",
+   "aliases": [
+    "why herbs not dry",
+    "damp air spring",
+    "why need dried herbs"
+   ],
+   "answer": "The air near the spring in Barkskin Burrow is too damp for herbs to dry. Other members of his kin hang their packs among the roots elsewhere in the den where the air moves freely."
+  },
+  {
+   "q": "Where are the dried herbs?",
+   "aliases": [
+    "where to find herbs",
+    "dried hanging herbs location",
+    "barkskin burrow herbs"
+   ],
+   "answer": "The dried herb strands hang throughout Barkskin Burrow wherever the roots allow good airflow. Fennar's kin leave their packs there after returning from the wild."
+  },
+  {
+   "q": "What will Fennar do with the herbs?",
+   "aliases": [
+    "why does he want herbs",
+    "wraps and wards",
+    "herbs purpose"
+   ],
+   "answer": "Fennar Mossmane plans to weave wraps and wards from the dried herbs. He uses those wards to keep his kin's spirits strong."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "dried hanging herbs",
+  "fennar mossmane",
+  "herbs of the hollow",
+  "the den",
+  "wards",
+  "wraps"
+ ],
+ "related": [
+  "subzone:barkskin-burrow",
+  "quest:1089"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Herbs of the Hollow"
+ ]
+}

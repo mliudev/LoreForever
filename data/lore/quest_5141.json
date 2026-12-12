@@ -1,0 +1,71 @@
+{
+ "key": "quest:5141",
+ "type": "quest",
+ "name": "Dragonscale Leatherworking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5141
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Peter Galen in Azshara teaches the Dragonscale Leatherworking arts to those who prove their craft. He asks you to bring him two Tough Scorpid Breastplates, two Tough Scorpid Gloves, and ten Worn Dragonscales. Choosing this path closes the door to Elemental Leatherworking and Tribal Leatherworking.",
+ "sections": [
+  {
+   "title": "The Dragonscale Path",
+   "body": "In Azshara, Peter Galen holds the knowledge of the Dragonscale Leatherworking arts. Earning his instruction means delivering a pair of Tough Scorpid Breastplates, a pair of Tough Scorpid Gloves, and ten Worn Dragonscales. The choice is permanent, as taking up this specialty bars you from Elemental Leatherworking and Tribal Leatherworking.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches Dragonscale Leatherworking?",
+   "aliases": [
+    "where to learn dragonscale leatherworking",
+    "peter galen location",
+    "dragonscale trainer"
+   ],
+   "answer": "Peter Galen in Azshara teaches the Dragonscale Leatherworking arts."
+  },
+  {
+   "q": "What do I need to bring Peter Galen?",
+   "aliases": [
+    "dragonscale leatherworking materials",
+    "what items for dragonscale",
+    "worn dragonscales"
+   ],
+   "answer": "You need to bring him two Tough Scorpid Breastplates, two Tough Scorpid Gloves, and ten Worn Dragonscales."
+  },
+  {
+   "q": "Can I learn other leatherworking specialties too?",
+   "aliases": [
+    "elemental leatherworking",
+    "tribal leatherworking",
+    "change leatherworking specialty"
+   ],
+   "answer": "No, completing this instruction prevents you from learning Elemental Leatherworking and Tribal Leatherworking."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azshara",
+  "dragonscale leatherworking",
+  "elemental leatherworking",
+  "peter galen",
+  "tough scorpid breastplate",
+  "tough scorpid gloves",
+  "tribal leatherworking",
+  "worn dragonscale"
+ ],
+ "related": [
+  "zone:azshara",
+  "quest:5143",
+  "quest:5144"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dragonscale Leatherworking"
+ ]
+}

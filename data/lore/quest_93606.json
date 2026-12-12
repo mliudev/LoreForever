@@ -1,0 +1,76 @@
+{
+ "key": "quest:93606",
+ "type": "quest",
+ "name": "Not on Squealing Terms",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93606
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A quarrel between two quilboar needs settling in Desolace. You are asked to bring Quolga a Benevolent Bouquet and the Virulent Blood of Agamaggan. The flowers for that bouquet grow in the Forlorn Gardens near Shen'dralas.",
+ "sections": [
+  {
+   "title": "A Quarrel in Desolace",
+   "body": "Quolga, a quilboar thornweaver, is at odds with Kog'thug. To smooth things over, you set out to gather blooms from the Forlorn Gardens near Shen'dralas in Desolace. Once you have the Benevolent Bouquet and the Virulent Blood of Agamaggan, you can bring them to Quolga and see if the peace holds.",
+   "spoiler": 0
+  },
+  {
+   "title": "An Unamused Thornweaver",
+   "body": "Quolga is not fooled when you arrive with the gifts. The thornweaver knows Kog'thug never apologizes face-to-face and realizes he sent you to fetch the flowers too. With a heavy sigh, Quolga gives up a trinket that lost its power weeks ago. The thornweaver keeps the Virulent Blood of Agamaggan, leaves you with the flowers, and sends you away.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find the flowers for the Benevolent Bouquet?",
+   "aliases": [
+    "benevolent bouquet location",
+    "where are the flowers",
+    "forlorn gardens"
+   ],
+   "answer": "The flowers for the Benevolent Bouquet grow in the Forlorn Gardens, near Shen'dralas in Desolace."
+  },
+  {
+   "q": "Who is Quolga?",
+   "aliases": [
+    "who is quolga",
+    "quolga thornweaver"
+   ],
+   "answer": "Quolga is a quilboar thornweaver who is in a quarrel with Kog'thug."
+  },
+  {
+   "q": "What do I need to bring to Quolga?",
+   "aliases": [
+    "what does quolga want",
+    "not on squealing terms items"
+   ],
+   "answer": "You need to bring Quolga a Benevolent Bouquet and the Virulent Blood of Agamaggan."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "benevolent bouquet",
+  "desolace",
+  "forlorn gardens",
+  "kog'thug",
+  "quilboar",
+  "quolga",
+  "shen'dralas",
+  "virulent blood of agamaggan"
+ ],
+ "related": [
+  "zone:desolace",
+  "zone:shendralas",
+  "topic:quilboar",
+  "topic:agamaggan",
+  "quest:93341"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Not on Squealing Terms"
+ ]
+}

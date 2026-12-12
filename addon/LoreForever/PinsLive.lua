@@ -10,9 +10,9 @@
 --   WAIT seconds after the talk when the map was up at the talk; from SOON seconds when it was opened after it, at
 --   once, and once more at WAIT only if that brought nothing. With the map closed, at most one background look runs
 --   at BG_DELAY to refresh minimap pins when live slots allow. A look at WAIT settles the talk: her pin came, or there
---   was none. A new talk never moves a look that is already due. With no talk waiting, quiet MapShown() uses adaptive
---   miss backoff (8/30/120/300/600 s, reset to 8 s on a hit or talk) and stops spending automatic slots once only
---   QUIET_RESERVE remain. Never in combat, never two within GAP.
+--   was none. A new talk never moves a look that is already due. With no talk waiting, quiet MapShown() stays fast
+--   (8 -> 15 s) while plenty of slots remain (reset to 8 s on a hit or talk), backs off to 300/600 s only when slots
+--   get low, and stops spending automatic slots once only QUIET_RESERVE remain. Never in combat, never two within GAP.
 --
 -- Willo says /reload after a pin she wrote too late for the look at WAIT (core.py, _pin_waits_for_reload), and her
 -- journey data says so (pinLook). An older Willo doesn't: for hers the add-on keeps 1.7.0's way for the newest talk, a
@@ -31,8 +31,8 @@
 -- /reload. 1.7.0 looked at 6 s and 25 s and again at the next opening: two or three looks a talk, the slots gone at
 -- talk 4 with the map up. Now one a talk, two for a map opened after it and still up 12 s after it. Her pin reaches
 -- the minimap with a single background look (when the map stays closed and above BG_RESERVE) or on the next map open.
--- Quiet MapShown() uses adaptive miss backoff (8 -> 30 -> 120 -> 300/600 s, reset to 8 s on a hit or Talked()) with
--- a QUIET_RESERVE slot floor so idle map opens never exhaust slots. For a pin made outside the game with live pins
+-- Quiet MapShown() stays responsive (8 -> 15 s, reset to 8 s on a hit or Talked()) while plenty of slots remain,
+-- backing off to 300/600 s only when slots get low, with a QUIET_RESERVE slot floor so idle map opens never exhaust slots. For a pin made outside the game with live pins
 -- loaded, her reply says to open the map in-game.
 --
 -- What it loads sets LoreForeverWilloLive = {generated, chars = {[key] = {pins}}, historyChars = {[install] = {...}}},
@@ -53,7 +53,7 @@ ns.PinsLive = PinsLive
 -- later; a look only at 25 s never ran and he /reloaded. LAND and EXPECT: 1.7.0's second look and how long it kept a
 -- talk open, for a Willo without pinLook.
 local SOON, WAIT, LAND, EXPECT, GAP = 6, 12, 25, 40, 3
-local QUIET_SHORT, QUIET_RETRY, QUIET_MED, QUIET_LONG, QUIET_MAX = 8, 30, 120, 300, 600
+local QUIET_SHORT, QUIET_RETRY, QUIET_LONG, QUIET_MAX = 8, 15, 300, 600
 local QUIET_RESERVE = 5
 local BG_RESERVE, BG_DELAY = 8, 10
 local POST_PIN_COOLDOWN, POST_PIN_GRACE, POST_PIN_OPEN_DELAY = 2, 60, 10
@@ -194,19 +194,19 @@ local function bgReserve(total)
   return BG_RESERVE
 end
 
--- Adaptive MapShown cooldown: fast (8 s) on a pin hit or after Talked(), backing off on consecutive misses
--- (8 -> 30 -> 120 -> 300 s, or 600 s near exhaustion), and skipping automatic quiet looks once only QUIET_RESERVE remain.
+-- Adaptive MapShown cooldown: fast (8 s) on a pin hit or after Talked(), capped at QUIET_RETRY (15 s) while plenty of
+-- slots remain (avail > lowMed) so desktop/slow pins load reliably on map open; backing off to 300/600 s only when
+-- slots get low, and skipping automatic quiet looks once only QUIET_RESERVE remain.
 local function quietCooldown()
   local total, avail = slotCounts()
   if total == 0 then return QUIET_MAX end
   local lowMed = total <= 12 and math.ceil(total * 0.35) or 10
   local lowHigh = total <= 12 and math.ceil(total * 0.25) or 8
   if avail <= lowHigh then return QUIET_MAX end
-  if idleMisses >= 3 or avail <= lowMed then return QUIET_LONG end
-  if idleMisses == 2 then return QUIET_MED end
+  if avail <= lowMed then return QUIET_LONG end
   local age = lastTakeAt and (now() - lastTakeAt)
   if age and age >= 0 and age <= POST_PIN_GRACE and idleMisses < 2 then return POST_PIN_COOLDOWN end
-  if idleMisses == 1 then return QUIET_RETRY end
+  if idleMisses >= 1 then return QUIET_RETRY end
   return QUIET_SHORT
 end
 

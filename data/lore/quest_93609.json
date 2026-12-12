@@ -1,0 +1,73 @@
+{
+ "key": "quest:93609",
+ "type": "quest",
+ "name": "Forlorn Necklace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93609
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Forlorn Necklace is in your hands, though its magic has faded away. Taking it from the quilboar proved easy enough without that power. Now you must bring it back to Mithera at the temple of Shen'dralas in Desolace.",
+ "sections": [
+  {
+   "title": "A Drained Relic",
+   "body": "At the temple of Shen'dralas in Desolace, Mithera waits for word. You carry the Forlorn Necklace, recovered from the quilboar, yet every trace of its magic is gone. Without that power, claiming it was simple, though the loss bodes ill.",
+   "spoiler": 0
+  },
+  {
+   "title": "Mithera's Grief",
+   "body": "Mithera recognizes the Forlorn Necklace at once as her daughter's. She had feared the worst, and she marvels that the quilboar kept it in such good care. Yet feeling no magic left inside, she fights back tears and asks for time to think.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Forlorn Necklace?",
+   "aliases": [
+    "where is mithera",
+    "forlorn necklace turn in",
+    "where to go"
+   ],
+   "answer": "You bring the Forlorn Necklace to Mithera at the temple of Shen'dralas in Desolace."
+  },
+  {
+   "q": "Who had the Forlorn Necklace?",
+   "aliases": [
+    "where did the necklace come from",
+    "who took the necklace"
+   ],
+   "answer": "The quilboar held the Forlorn Necklace, though its drained magic made it easy to take from them."
+  },
+  {
+   "q": "Does the Forlorn Necklace still have magic?",
+   "aliases": [
+    "is the necklace magical",
+    "necklace power"
+   ],
+   "answer": "No, the magic inside the Forlorn Necklace is completely gone."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "desolace",
+  "forlorn necklace",
+  "mithera",
+  "necklace",
+  "quilboar",
+  "shen'dralas",
+  "shendralas"
+ ],
+ "related": [
+  "zone:desolace",
+  "zone:shendralas",
+  "topic:quilboar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Forlorn Necklace"
+ ]
+}

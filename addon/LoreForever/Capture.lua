@@ -50,7 +50,7 @@ local SITE = "https://loreforeverwow.com/contribute"
 local V = 1
 local MAX_CODE = 8000
 local SAY_PER_NPC, SAY_TOTAL = 12, 1500
-local MAX_QUESTS, MAX_TEXTS = 3000, 4000
+local MAX_QUESTS, MAX_TEXTS, BOOK_HEADROOM = 3000, 4000, 500
 local SAY_KIND = { CHAT_MSG_MONSTER_SAY = "say", CHAT_MSG_MONSTER_YELL = "yell" }
 local SPOT_ROLE = { MERCHANT_SHOW = "merchant", TRAINER_SHOW = "trainer", TAXIMAP_OPENED = "flight" }
 local MAX_SPOTS = 300
@@ -328,19 +328,29 @@ end
 
 -- Size -------------------------------------------------------------------------------------------------------------------
 
+local sayCount
 local function sizes()
-  local quests, texts = count(LoreForeverDB.quests), 0
+  local quests, texts, booksCount = count(LoreForeverDB.quests), 0, 0
   local t = LoreForeverDB.texts or {}
   for _, kind in ipairs({ "gossip", "books", "say" }) do
-    for _, lines in pairs(type(t[kind]) == "table" and t[kind] or {}) do texts = texts + count(lines) end
+    for _, lines in pairs(type(t[kind]) == "table" and t[kind] or {}) do
+      local n = count(lines)
+      texts = texts + n
+      if kind == "books" then booksCount = booksCount + n end
+    end
   end
-  return quests, texts
+  return quests, texts, booksCount
 end
 
--- Over the cap: quests a release now ships go first, then lines already sent. Returns whether there's room now.
-function Capture.Prune()
+local function textCap(forKind)
+  return forKind == "say" and (MAX_TEXTS - BOOK_HEADROOM) or MAX_TEXTS
+end
+
+-- Over the cap: quests a release now ships go first, then lines already sent (say before gossip/books), and for a book
+-- page unsent say lines too so high-volume NPC chatter cannot starve books. Returns whether there's room now.
+function Capture.Prune(forKind)
   local c = db()
-  local quests, texts = sizes()
+  local quests, texts, booksCount = sizes()
   local function sentQuest(id, rec)
     if not c then return false end
     for field, part in pairs(QUEST_FIELDS) do
@@ -359,26 +369,66 @@ function Capture.Prune()
       end
     end
   end
-  if c and texts >= MAX_TEXTS then
-    local drop = {}
+  local cap = textCap(forKind)
+  if c and texts >= cap then
+    local byKind = { say = {}, gossip = {}, book = {} }
     Capture.EachLine(function(key, kind, ref, part, text, where, field)
-      if kind ~= "quest" and c.sent[key] and texts >= MAX_TEXTS then
-        if ns.HistoryArchive then ns.HistoryArchive.Text(kind, ref, part, where[field]) end
-        drop[#drop + 1] = { where, field }
-        texts = texts - 1
+      if kind ~= "quest" and c.sent[key] and byKind[kind] then
+        byKind[kind][#byKind[kind] + 1] = { kind = kind, ref = ref, part = part, where = where, field = field }
       end
     end)
-    for _, d in ipairs(drop) do d[1][d[2]] = nil end
+    for _, k in ipairs({ "say", "gossip", "book" }) do
+      for _, d in ipairs(byKind[k]) do
+        if texts < cap then break end
+        if ns.HistoryArchive then ns.HistoryArchive.Text(d.kind, d.ref, d.part, d.where[d.field]) end
+        d.where[d.field] = nil
+        texts = texts - 1
+        if d.kind == "say" then sayCount = nil end
+        if d.kind == "book" then booksCount = booksCount - 1 end
+      end
+    end
   end
-  return quests < MAX_QUESTS and texts < MAX_TEXTS
+  if forKind == "book" and texts >= cap then
+    local said = LoreForeverDB.texts and LoreForeverDB.texts.say
+    if type(said) == "table" then
+      local sayDrop = {}
+      for npcId, lines in pairs(said) do
+        if type(lines) == "table" then
+          for h, rec in pairs(lines) do
+            sayDrop[#sayDrop + 1] = { npcId = npcId, h = h, t = type(rec) == "table" and tonumber(rec.t) or 0, lines = lines }
+          end
+        end
+      end
+      table.sort(sayDrop, function(a, b) return a.t < b.t end)
+      for _, d in ipairs(sayDrop) do
+        if texts < cap then break end
+        if ns.HistoryArchive then ns.HistoryArchive.Text("say", d.npcId, d.h, d.lines[d.h]) end
+        d.lines[d.h] = nil
+        if next(d.lines) == nil then said[d.npcId] = nil end
+        texts = texts - 1
+        sayCount = nil
+      end
+    end
+  end
+  if forKind == "book" then
+    return texts < cap or booksCount < BOOK_HEADROOM
+  end
+  return quests < MAX_QUESTS and texts < cap
 end
 
 local function room(kind)
-  local quests, texts = sizes()
-  if (kind == "quest" and quests < MAX_QUESTS) or (kind ~= "quest" and texts < MAX_TEXTS) then return true end
-  Capture.Prune()
-  quests, texts = sizes()
-  return (kind == "quest" and quests < MAX_QUESTS) or (kind ~= "quest" and texts < MAX_TEXTS)
+  local quests, texts, booksCount = sizes()
+  if kind == "quest" then
+    if quests < MAX_QUESTS then return true end
+    Capture.Prune(kind)
+    quests = sizes()
+    return quests < MAX_QUESTS
+  end
+  local cap = textCap(kind)
+  if texts < cap or (kind == "book" and booksCount < BOOK_HEADROOM) then return true end
+  Capture.Prune(kind)
+  _, texts, booksCount = sizes()
+  return texts < cap or (kind == "book" and booksCount < BOOK_HEADROOM)
 end
 Capture.Room = room
 
@@ -457,7 +507,7 @@ function Capture.Init()
   if type(d) ~= "table" then return end
   d.quests = type(d.quests) == "table" and d.quests or {}
   d.texts = type(d.texts) == "table" and d.texts or {}
-  for _, k in ipairs({ "gossip", "books", "say", "npcs" }) do
+  for _, k in ipairs({ "gossip", "books", "say", "npcs", "objects" }) do
     d.texts[k] = type(d.texts[k]) == "table" and d.texts[k] or {}
   end
   local c = type(d.capture) == "table" and d.capture or {}
@@ -508,13 +558,21 @@ function Capture.NoteQuest(id, rec, parts)
   if lacks then db().missing["quest:" .. id] = true end
 end
 
--- Journey.lua onGossip kept a gossip text: who the NPC is (its id from the GUID, sex, creature type) and who saw it.
+-- Journey.lua onGossip kept a gossip text: who the NPC or clickable object is (its id from the GUID) and who saw it.
 function Capture.NoteGossip(name, h)
   local kind, id = ns.Giver.ParseGUID(call(_G.UnitGUID, "npc"))
   local npcs = LoreForeverDB.texts.npcs
   if npcs and kind == "npc" then
     npcs[name] = { id = id, sex = ns.Giver.Sex("npc"), ctype = ns.Giver.CreatureType("npc") }
     if ns.HistoryArchive then ns.HistoryArchive.Text("npc", name, nil, npcs[name]) end
+  elseif kind == "object" and id then
+    local objects = LoreForeverDB.texts.objects
+    if not objects then
+      objects = {}
+      LoreForeverDB.texts.objects = objects
+    end
+    objects[name] = { id = id }
+    if ns.HistoryArchive then ns.HistoryArchive.Text("object", name, nil, objects[name]) end
   end
   Capture.Note("gossip:" .. name .. "#" .. h, "gossip", name, true)
 end
@@ -544,7 +602,6 @@ local function groupNames()
   return out
 end
 
-local sayCount
 function Capture.OnSay(event, text, sender, ...)
   if not (Capture.On() and db() and usable(text)) then return end
   local kind, id = ns.Giver.ParseGUID(select(10, ...))   -- the 12th argument is the speaker's GUID

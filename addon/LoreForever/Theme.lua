@@ -332,7 +332,7 @@ function T.SetLanguageFonts(locale)
     end
     local ctrlSpec = fontSpecs[T.font.control]
     local paperSize = ((ctrlSpec and ctrlSpec.size) or 12) + (BUMP_ROLES.control and 1 or 0)
-    for _, pname in ipairs({ "LoreForeverPaperButton", "LoreForeverPaperButtonOff" }) do
+    for _, pname in ipairs({ "LoreForeverPaperButton", "LoreForeverPaperButtonOff", "LoreForeverPrimaryButton" }) do
       local pf = _G[pname]
       if pf and pf.GetFont then
         if not fontSpecs[pname] then
@@ -645,6 +645,25 @@ function T.SetChatFont(eb)
   return eb
 end
 
+-- Burnished Crimson CTA label: warm gold ink with subtle dark shadow for high contrast on crimson wood.
+function T.PrimaryButtonFont()
+  local base = _G[T.font.control] or GameFontNormal
+  if T.primaryFont or not (CreateFont and base) then return T.primaryFont end
+  local f = _G["LoreForeverPrimaryButton"] or CreateFont("LoreForeverPrimaryButton")
+  if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
+  if f.GetFont and not fontSpecs["LoreForeverPrimaryButton"] then
+    local pfile, psize, pflags = f:GetFont()
+    local ctrlSpec = fontSpecs[T.font.control]
+    fontSpecs["LoreForeverPrimaryButton"] = { file = (ctrlSpec and ctrlSpec.file) or pfile,
+      size = (ctrlSpec and ctrlSpec.size) or psize or 12, flags = (ctrlSpec and ctrlSpec.flags) or pflags or "" }
+  end
+  f:SetTextColor(1.0, 0.847, 0.400, 1)
+  if f.SetShadowColor then f:SetShadowColor(0.08, 0.02, 0.01, 0.80) end
+  if f.SetShadowOffset then f:SetShadowOffset(1, -1) end
+  T.primaryFont = f
+  return f
+end
+
 function T.ApplyButtonFonts(b)
   if not (b and b.SetNormalFontObject) then return b end
   local normal = _G[T.font.control] or GameFontNormal
@@ -656,15 +675,170 @@ function T.ApplyButtonFonts(b)
   return b
 end
 
--- kind: nil (a dark stone button), "primary" (the raised one), or "paper" (a button with words on the book's page:
--- no fill, a thin ink edge, an oxblood label, a faint oxblood wash under the mouse; the palette of 11/3; the edge in
--- ink, not tan, since 11/4: a tan one read as switched off).
+local PLAQUE_PALETTES = {
+  vellum = {
+    bot = { 0.804, 0.643, 0.361, 1 }, top = { 0.969, 0.914, 0.784, 1 },
+    botOff = { 0.72, 0.63, 0.46, 0.65 }, topOff = { 0.82, 0.75, 0.60, 0.65 },
+    rim = { 0.298, 0.137, 0.055, 1 }, rimOff = { 0.43, 0.28, 0.15, 0.55 },
+    hi = { 1.0, 0.988, 0.933, 0.90 }, lo = { 0.376, 0.165, 0.047, 0.48 },
+    stud = { 0.788, 0.616, 0.231, 1 }, studOff = { 0.50, 0.40, 0.25, 0.55 },
+  },
+  primary = {
+    bot = { 0.275, 0.039, 0.024, 1 }, top = { 0.545, 0.118, 0.086, 1 },
+    botOff = { 0.16, 0.08, 0.07, 0.85 }, topOff = { 0.24, 0.12, 0.10, 0.85 },
+    rim = { 0.788, 0.616, 0.231, 1 }, rimOff = { 0.55, 0.47, 0.35, 0.45 },
+    hi = { 1.0, 0.863, 0.569, 0.48 }, lo = { 0.137, 0.020, 0.008, 0.72 },
+    stud = { 0.910, 0.760, 0.330, 1 }, studOff = { 0.50, 0.43, 0.30, 0.50 },
+  },
+  wax = {
+    bot = { 0.267, 0.063, 0.031, 1 }, top = { 0.420, 0.114, 0.067, 1 },
+    botOff = { 0.18, 0.10, 0.08, 0.75 }, topOff = { 0.25, 0.14, 0.11, 0.75 },
+    rim = { 0.788, 0.616, 0.231, 1 }, rimOff = { 0.55, 0.47, 0.35, 0.45 },
+    hi = { 1.0, 0.863, 0.569, 0.38 }, lo = { 0.10, 0.02, 0.01, 0.68 },
+    stud = { 0.86, 0.70, 0.30, 1 }, studOff = { 0.50, 0.43, 0.30, 0.50 },
+  },
+  dark = {
+    bot = { 0.110, 0.078, 0.043, 1 }, top = { 0.208, 0.153, 0.086, 1 },
+    botOff = { 0.10, 0.08, 0.06, 0.65 }, topOff = { 0.16, 0.13, 0.10, 0.65 },
+    rim = { 0.788, 0.616, 0.231, 1 }, rimOff = { 0.45, 0.36, 0.18, 0.45 },
+    hi = { 1.0, 0.839, 0.471, 0.30 }, lo = { 0.0, 0.0, 0.0, 0.72 },
+    stud = { 0.788, 0.616, 0.231, 1 }, studOff = { 0.45, 0.36, 0.20, 0.45 },
+  },
+}
+
+local function makeEdge(f, layer, sub)
+  local t = f:CreateTexture(nil, layer or "BORDER", nil, sub or 0)
+  t:SetColorTexture(1, 1, 1, 1)
+  return t
+end
+
+local function dimColor(c, factor)
+  return { c[1] * factor, c[2] * factor, c[3] * factor, c[4] or 1 }
+end
+
+local STUD_REST = {
+  { "TOPLEFT", 2, -2 },
+  { "TOPRIGHT", -2, -2 },
+  { "BOTTOMLEFT", 2, 2 },
+  { "BOTTOMRIGHT", -2, 2 },
+}
+
+local function renderPlaque(b)
+  local pal = PLAQUE_PALETTES[b._plaqueStyle] or PLAQUE_PALETTES.dark
+  local enabled = not (b.IsEnabled and not b:IsEnabled())
+  local pressed = enabled and b._pressed and true or false
+  if not enabled then b._pressed = false end
+  if b.skinBg then
+    local bot = enabled and (pressed and dimColor(pal.bot, 0.82) or pal.bot) or pal.botOff
+    local top = enabled and (pressed and dimColor(pal.top, 0.82) or pal.top) or pal.topOff
+    T.Gradient(b.skinBg, "VERTICAL", bot, top)
+    b.skinBg:SetShown(true)
+  end
+  if b.rim then setRim(b, enabled and pal.rim or pal.rimOff) end
+  if b.bevel then
+    local hi, lo
+    if not enabled then
+      hi = { pal.hi[1], pal.hi[2], pal.hi[3], (pal.hi[4] or 1) * 0.35 }
+      lo = { pal.lo[1], pal.lo[2], pal.lo[3], (pal.lo[4] or 1) * 0.35 }
+    elseif pressed then
+      hi = pal.lo
+      lo = { pal.hi[1], pal.hi[2], pal.hi[3], (pal.hi[4] or 1) * 0.55 }
+    else
+      hi = pal.hi
+      lo = pal.lo
+    end
+    b.bevel.top:SetColorTexture(hi[1], hi[2], hi[3], hi[4])
+    b.bevel.left:SetColorTexture(hi[1], hi[2], hi[3], hi[4] * 0.85)
+    b.bevel.bottom:SetColorTexture(lo[1], lo[2], lo[3], lo[4])
+    b.bevel.right:SetColorTexture(lo[1], lo[2], lo[3], lo[4] * 0.85)
+  end
+  if b.studs then
+    local sc = enabled and pal.stud or pal.studOff
+    local sz = b._studSize or 3
+    local d = pressed and 1 or 0
+    for i, s in ipairs(b.studs) do
+      local p = STUD_REST[i]
+      s:SetSize(sz, sz)
+      s:ClearAllPoints()
+      s:SetPoint(p[1], p[2] + d, p[3] - d)
+      s:SetColorTexture(sc[1], sc[2], sc[3], sc[4])
+    end
+  end
+  return pal
+end
+
+function T.StylePlaque(b, style, studSize)
+  b._plaqueStyle = style
+  if studSize then b._studSize = studSize end
+  return renderPlaque(b)
+end
+
+function T.AttachPlaque(b, style, opts)
+  opts = opts or {}
+  b._studSize = opts.studSize or b._studSize or 3
+  local bg = opts.bg or b:CreateTexture(nil, "BACKGROUND")
+  bg:SetPoint("TOPLEFT", 1, -1)
+  bg:SetPoint("BOTTOMRIGHT", -1, 1)
+  b.skinBg = bg
+  if not b.rim then
+    local top, bottom, left, right = rimTex(b), rimTex(b), rimTex(b), rimTex(b)
+    top:SetPoint("TOPLEFT"); top:SetPoint("TOPRIGHT"); top:SetHeight(1)
+    bottom:SetPoint("BOTTOMLEFT"); bottom:SetPoint("BOTTOMRIGHT"); bottom:SetHeight(1)
+    left:SetPoint("TOPLEFT"); left:SetPoint("BOTTOMLEFT"); left:SetWidth(1)
+    right:SetPoint("TOPRIGHT"); right:SetPoint("BOTTOMRIGHT"); right:SetWidth(1)
+    b.rim = { top, bottom, left, right }
+  end
+  if not b.bevel then
+    local bt, bl, bb, br = makeEdge(b, "BORDER", 2), makeEdge(b, "BORDER", 2), makeEdge(b, "BORDER", 2), makeEdge(b, "BORDER", 2)
+    bt:SetPoint("TOPLEFT", 1, -1); bt:SetPoint("TOPRIGHT", -1, -1); bt:SetHeight(1)
+    bl:SetPoint("TOPLEFT", 1, -1); bl:SetPoint("BOTTOMLEFT", 1, 1); bl:SetWidth(1)
+    bb:SetPoint("BOTTOMLEFT", 1, 1); bb:SetPoint("BOTTOMRIGHT", -1, 1); bb:SetHeight(1)
+    br:SetPoint("TOPRIGHT", -1, -1); br:SetPoint("BOTTOMRIGHT", -1, 1); br:SetWidth(1)
+    b.bevel = { top = bt, left = bl, bottom = bb, right = br }
+  end
+  if not opts.noStuds and not b.studs then
+    local tl, tr, bl, br = makeEdge(b, "ARTWORK", 2), makeEdge(b, "ARTWORK", 2), makeEdge(b, "ARTWORK", 2), makeEdge(b, "ARTWORK", 2)
+    tl:SetPoint("TOPLEFT", 2, -2)
+    tr:SetPoint("TOPRIGHT", -2, -2)
+    bl:SetPoint("BOTTOMLEFT", 2, 2)
+    br:SetPoint("BOTTOMRIGHT", -2, 2)
+    b.studs = { tl, tr, bl, br }
+  end
+  if not b._plaqueHooked and b.HookScript then
+    b._plaqueHooked = true
+    b:HookScript("OnMouseDown", function(self)
+      if self.IsEnabled and not self:IsEnabled() then return end
+      self._pressed = true
+      renderPlaque(self)
+    end)
+    b:HookScript("OnMouseUp", function(self)
+      if not self._pressed then return end
+      self._pressed = false
+      renderPlaque(self)
+    end)
+    b:HookScript("OnHide", function(self)
+      if not self._pressed then return end
+      self._pressed = false
+      renderPlaque(self)
+    end)
+    b:HookScript("OnEnable", function(self) renderPlaque(self) end)
+    b:HookScript("OnDisable", function(self)
+      self._pressed = false
+      renderPlaque(self)
+    end)
+  end
+  return T.StylePlaque(b, style, opts.studSize)
+end
+
+-- Option 1A Tome Hybrid:
+--   kind == "paper"   -> Tier 2 Engraved Antique Vellum bevel + 4 gilt corner studs + #4b150b ink
+--   kind == "primary" -> Tier 1 Burnished Crimson gradient + gilt rim + warm gold label
+--   kind == nil       -> Tier 4 Tarnished Brass bevel on dark stone chrome
 function T.SkinButton(b, kind)
   if not b or b.themed then return b end
   b.themed = true
   local paper = kind == "paper"
   b.paper = paper
-  -- The template's three-part art (parentKeys Left/Middle/Right), or its normal/pushed/disabled textures.
   for _, k in ipairs({ "Left", "Middle", "Right" }) do
     local t = rawget(b, k)
     if type(t) == "table" and t.SetAlpha then t:SetAlpha(0) end
@@ -673,52 +847,27 @@ function T.SkinButton(b, kind)
     local t = b[get] and b[get](b)
     if type(t) == "table" and t.SetAlpha then t:SetAlpha(0) end
   end
-  local bg = b:CreateTexture(nil, "BACKGROUND")
-  bg:SetPoint("TOPLEFT", 1, -1)
-  bg:SetPoint("BOTTOMRIGHT", -1, 1)
-  T.Fill(bg, kind == "primary" and "buttonHi" or "button")
-  bg:SetShown(not paper)
-  b.skinBg = bg
-  -- A soft top half, so it reads as raised rather than flat.
-  local sheen = b:CreateTexture(nil, "BORDER")
-  sheen:SetPoint("TOPLEFT", 1, -1)
-  sheen:SetPoint("RIGHT", -1, 0)
-  sheen:SetPoint("BOTTOM", b, "CENTER", 0, 0)
-  sheen:SetColorTexture(1, 1, 1, 0.04)
-  sheen:SetShown(not paper)
-  -- A 1px gold rim.
-  local top, bottom, left, right = rimTex(b), rimTex(b), rimTex(b), rimTex(b)
-  top:SetPoint("TOPLEFT"); top:SetPoint("TOPRIGHT"); top:SetHeight(1)
-  bottom:SetPoint("BOTTOMLEFT"); bottom:SetPoint("BOTTOMRIGHT"); bottom:SetHeight(1)
-  left:SetPoint("TOPLEFT"); left:SetPoint("BOTTOMLEFT"); left:SetWidth(1)
-  right:SetPoint("TOPRIGHT"); right:SetPoint("BOTTOMRIGHT"); right:SetWidth(1)
-  b.rim = { top, bottom, left, right }
-  local on = paper and T.color.inkButton or (kind == "primary" and T.color.rimHover or T.color.rim)
-  local off = paper and T.color.inkRule or T.color.rimOff
-  setRim(b, on)
+  local style = (kind == "primary" and "primary") or (paper and "vellum") or "dark"
+  T.AttachPlaque(b, style)
   local hl = b:CreateTexture(nil, "HIGHLIGHT")
-  hl:SetPoint("TOPLEFT", 1, -1)
-  hl:SetPoint("BOTTOMRIGHT", -1, 1)
-  local ox = T.color.inkAccent
-  if paper then hl:SetColorTexture(ox[1], ox[2], ox[3], 0.08) else T.Fill(hl, "hover") end
+  hl:SetPoint("TOPLEFT", 2, -2)
+  hl:SetPoint("BOTTOMRIGHT", -2, 2)
+  if paper then hl:SetColorTexture(1.0, 0.96, 0.82, 0.25) else hl:SetColorTexture(1.0, 0.88, 0.50, 0.14) end
   if b.SetHighlightTexture then b:SetHighlightTexture(hl) end
-  -- (the label's font objects, so the game's hover and disabled fonts don't turn it gold or white again, and
-  -- non-paper buttons also use our private language-aware font objects instead of raw Blizzard globals)
-  if paper and b.SetNormalFontObject and T.PaperButtonFont() then
+  if kind == "primary" and b.SetNormalFontObject and T.PrimaryButtonFont() then
+    b:SetNormalFontObject(T.primaryFont)
+    if b.SetHighlightFontObject then b:SetHighlightFontObject(T.primaryFont) end
+    if b.SetDisabledFontObject then b:SetDisabledFontObject(_G[T.font.hint] or GameFontDisable) end
+  elseif paper and b.SetNormalFontObject and T.PaperButtonFont() then
     b:SetNormalFontObject(T.paperFont)
     if b.SetHighlightFontObject then b:SetHighlightFontObject(T.paperFont) end
     if b.SetDisabledFontObject then b:SetDisabledFontObject(T.paperFontOff) end
   elseif not paper then
     T.ApplyButtonFonts(b)
   end
-  if b.HookScript then
-    b:HookScript("OnEnable", function(self) setRim(self, on) end)
-    b:HookScript("OnDisable", function(self) setRim(self, off) end)
-  end
   return b
 end
 
--- A themed push button with a label.
 function T.Button(parent, label, kind)
   local b = CreateFrame("Button", nil, parent, "UIPanelButtonTemplate")
   if label then b:SetText(label) end
@@ -851,28 +1000,23 @@ end
 -- parchment, as Found's are (a pick looks the same everywhere, the palette of 11/3): a tan chip, oxblood once picked,
 -- its label light on it.
 function T.TabDecor(tab, ink)
-  if tab.top then return end
+  if tab._tabDecor then return end
+  tab._tabDecor = true
   tab.ink = ink and true or false
-  local top = tab:CreateTexture(nil, "BACKGROUND", nil, 1)
-  top:SetAllPoints()
-  if ink then
-    T.Fill(top, "chipOn")
-    tab.chip = T.Area(tab, "chipFill", "BACKGROUND")
-    tab.chip:SetAllPoints()
-  else
-    T.Gradient(top, "VERTICAL", { 1, 0.82, 0, 0 }, "tabTop")
-    tab.rim = T.Outline(tab, "rule")
-  end
-  tab.top = top
+  T.AttachPlaque(tab, tab.ink and "vellum" or "dark", { studSize = 2 })
 end
 
 function T.SetTabSelected(tab, selected)
   selected = selected and true or false
   if tab.bg then tab.bg:SetShown(false) end
-  if tab.top then tab.top:SetShown(selected) end
-  if tab.rim then tab.rim:SetShown(selected) end
+  if tab._tabDecor then
+    T.StylePlaque(tab, selected and (tab.ink and "wax" or "primary") or (tab.ink and "vellum" or "dark"), 2)
+  else
+    if tab.top then tab.top:SetShown(selected) end
+    if tab.rim then tab.rim:SetShown(selected) end
+    if tab.chip then tab.chip:SetShown(not selected) end
+  end
   if tab.on then tab.on:SetShown(selected) end
-  if tab.chip then tab.chip:SetShown(not selected) end
   if tab.text and tab.text.SetTextColor then
     local role = tab.ink and (selected and "inkLight" or "ink") or (selected and "gold" or "tabText")
     tab.text:SetTextColor(rgba(T.color[role]))
@@ -880,12 +1024,16 @@ function T.SetTabSelected(tab, selected)
   tab.selected = selected
 end
 
--- A themed push button showing that its page is open (Journey, History): the selected tab's gold fill and a bright rim.
 function T.SetButtonSelected(b, selected)
   if not (b and b.skinBg) then return end
   selected = selected and true or false
-  T.Fill(b.skinBg, selected and "tabOn" or "button")
-  setRim(b, selected and T.color.rimHover or T.color.rim)
+  T.StylePlaque(b, selected and "primary" or "dark")
+  if selected and b.SetNormalFontObject and T.PrimaryButtonFont() then
+    b:SetNormalFontObject(T.primaryFont)
+    if b.SetHighlightFontObject then b:SetHighlightFontObject(T.primaryFont) end
+  elseif not selected and not b.paper then
+    T.ApplyButtonFonts(b)
+  end
   b.selected = selected
 end
 
@@ -1063,8 +1211,11 @@ function T.RoundButton(parent, size, look)
   label:SetAlpha(0)
   if b.SetFontString then b:SetFontString(label) end
   b.labelText = label
-  b:SetScript("OnMouseDown", function(self) self.disc:SetPoint("TOPLEFT", 2.5, -2.5) end)
+  b:SetScript("OnMouseDown", function(self)
+    if not (self.IsEnabled and not self:IsEnabled()) then self.disc:SetPoint("TOPLEFT", 2.5, -2.5) end
+  end)
   b:SetScript("OnMouseUp", function(self) self.disc:SetPoint("TOPLEFT", 1.5, -1.5) end)
+  b:SetScript("OnHide", function(self) self.disc:SetPoint("TOPLEFT", 1.5, -1.5) end)
   if look then
     b.ring:SetTexture(T.RING)
     b.ring:SetPoint("TOPLEFT")
@@ -1075,6 +1226,7 @@ function T.RoundButton(parent, size, look)
     if T.HasTexture(T.ARROW) then b.signs.play[1].file = T.ARROW end
     b:SetScript("OnMouseDown", nil)
     b:SetScript("OnMouseUp", nil)
+    b:SetScript("OnHide", nil)
     b:HookScript("OnEnter", function(self) self.hover = true; T.SetIcon(self, self.icon) end)
     b:HookScript("OnLeave", function(self) self.hover = false; T.SetIcon(self, self.icon) end)
     b:HookScript("OnEnable", function(self) T.SetIcon(self, self.icon) end)
@@ -1781,16 +1933,16 @@ end
 
 function ChipMixin:SetActive(on)
   self.active = on and true or false
-  T.Fill(self.bg, self.active and "chipOn" or "chipFill")
+  T.StylePlaque(self, self.active and "wax" or "vellum", 2)
   T.Ink(self.text, self.active and "inkLight" or "ink")
 end
 
 function T.Chip(parent, icon, text)
   local c = CreateFrame("Button", nil, parent)
   c:SetHeight(20)
-  c.bg = T.Area(c, "chipFill", "BACKGROUND")
-  c.bg:SetAllPoints()
-  c.rim = T.Outline(c, "inkRule")
+  c.bg = c:CreateTexture(nil, "BACKGROUND")
+  c.bg:SetPoint("TOPLEFT", 1, -1); c.bg:SetPoint("BOTTOMRIGHT", -1, 1)
+  T.AttachPlaque(c, "vellum", { bg = c.bg, studSize = 2 })
   local hl = c:CreateTexture(nil, "HIGHLIGHT")
   hl:SetAllPoints()
   hl:SetColorTexture(1, 0.95, 0.75, 0.25)

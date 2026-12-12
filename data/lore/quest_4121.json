@@ -1,0 +1,74 @@
+{
+ "key": "quest:4121",
+ "type": "quest",
+ "name": "Precarious Predicament",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4121
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Grark Lorkrub is your prisoner, and Lexlort expects him on the far side of Blackrock Mountain. You are taking him out of the Burning Steppes and into the Searing Gorge, where Lexlort's men are waiting. You will hand over both the prisoner and your Thorium Shackles when you arrive.",
+ "sections": [
+  {
+   "title": "Across the Mountain",
+   "body": "Lexlort is waiting in the Searing Gorge to take Grark Lorkrub into custody. You must lead your prisoner out of the Burning Steppes and through Blackrock Mountain to reach his men. Once you arrive on the other side, you will also give your Thorium Shackles back to Lexlort.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where am I taking Grark Lorkrub?",
+   "aliases": [
+    "where to take grark",
+    "grark lorkrub destination",
+    "where is lexlort"
+   ],
+   "answer": "You are escorting Grark Lorkrub from the Burning Steppes, through Blackrock Mountain, and into the Searing Gorge. Lexlort has his men waiting there to take him into custody."
+  },
+  {
+   "q": "Who is waiting for the prisoner?",
+   "aliases": [
+    "who is lexlort",
+    "who takes grark",
+    "custody of grark"
+   ],
+   "answer": "Lexlort has his men waiting on the Searing Gorge side of Blackrock Mountain. He will take Grark Lorkrub into custody once you arrive."
+  },
+  {
+   "q": "What happens to the Thorium Shackles?",
+   "aliases": [
+    "thorium shackles",
+    "keep shackles",
+    "hand over shackles"
+   ],
+   "answer": "You are required to hand your Thorium Shackles over to Lexlort when you deliver Grark Lorkrub."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "burning steppes",
+  "escort",
+  "grark lorkrub",
+  "lexlort",
+  "precarious predicament",
+  "prisoner",
+  "searing gorge",
+  "thorium shackles"
+ ],
+ "related": [
+  "zone:burningsteppes",
+  "subzone:blackrock-mountain",
+  "zone:searinggorge",
+  "quest:4122",
+  "quest:95033"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Precarious Predicament"
+ ]
+}

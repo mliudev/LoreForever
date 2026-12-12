@@ -74,7 +74,7 @@ PACKS = ["LoreForever_Voice_Default", "LoreForever_Voice_Default_Alliance", "Lor
 # separate pack").
 RELEASE_PACKS = ["LoreForever_Lang_deDE", "LoreForever_Lang_esES", "LoreForever_Lang_frFR", "LoreForever_Lang_ptBR",
                  "LoreForever_Lang_ruRU", "LoreForever_Lang_ukUA", "LoreForever_Lang_itIT", "LoreForever_Lang_zhCN",
-                 "LoreForever_Lang_roRO", "LoreForever_Lang_svSE", "LoreForever_Lang_plPL",
+                 "LoreForever_Lang_roRO", "LoreForever_Lang_svSE", "LoreForever_Lang_plPL", "LoreForever_Lang_koKR",
                  "LoreForever_Voice_Default_ukUA",
                  "LoreForever_Voice_Default_Quests", "LoreForever_Voice_Female",
                  "LoreForever_Voice_Female_Alliance", "LoreForever_Voice_Female_Horde",
@@ -128,6 +128,7 @@ RELEASE_PACKS = ["LoreForever_Lang_deDE", "LoreForever_Lang_esES", "LoreForever_
                  "LoreForever_Voice_Default_MoreQuests1_zhCN", "LoreForever_Voice_Female_MoreQuests1_zhCN",
                  "LoreForever_Voice_Default_MoreQuests2_zhCN", "LoreForever_Voice_Female_MoreQuests2_zhCN",
                  "LoreForever_Voice_Default_MoreQuests3_zhCN", "LoreForever_Voice_Female_MoreQuests3_zhCN",
+                 "LoreForever_Voice_Default_koKR",
                  "LoreForever_Voice_Default_Quests_deDE", "LoreForever_Voice_Female_Quests_deDE",
                  "LoreForever_Voice_Default_Quests_esES", "LoreForever_Voice_Female_Quests_esES",
                  "LoreForever_Voice_Default_Quests_frFR", "LoreForever_Voice_Female_Quests_frFR",

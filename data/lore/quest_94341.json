@@ -1,0 +1,66 @@
+{
+ "key": "quest:94341",
+ "type": "quest",
+ "name": "Craftsman's Writ: Sniper Scope",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94341
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded-ink writ asks you for one Sniper Scope. The note names a delivery spot and a payment, and it can be passed on to another hand. You are to bring both the scope and the writ itself to the buyer.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Someone has written out an order in faded ink for a single Sniper Scope. The paper lists where to bring it and what they will pay, and it notes that anyone holding the writ may fill it. To settle the deal, you need to gather the scope and carry it to the marked spot with the writ still in hand. Whoever waits there wants no chatter, only the goods.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "sniper scope writ",
+    "what is requested"
+   ],
+   "answer": "The note asks for one Sniper Scope. You also have to keep the writ itself with you until the handoff."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is it transferable",
+    "give writ to friend",
+    "tradeable writ"
+   ],
+   "answer": "Yes, the writing at the bottom states that the writ is transferable, so another person can take it and fill the order."
+  },
+  {
+   "q": "Where do I take the Sniper Scope?",
+   "aliases": [
+    "where to deliver",
+    "delivery location",
+    "who buys the scope"
+   ],
+   "answer": "The note gives a delivery spot, which is marked on your map. The buyer there is brief and expects you to hand over the goods and leave."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "order",
+  "sniper scope",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Sniper Scope"
+ ]
+}

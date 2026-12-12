@@ -1,0 +1,63 @@
+{
+ "key": "quest:5305",
+ "type": "quest",
+ "name": "Sweet Serenity",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5305
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lilith wants you to travel to Stratholme and slay the Crimson Hammersmith. You are to recover the Crimson Hammersmith's Apron and bring it back to her.",
+ "sections": [
+  {
+   "title": "The Hammersmith in Stratholme",
+   "body": "Inside Stratholme, the Crimson Hammersmith holds the apron Lilith is after. You will need to cut him down, take the Crimson Hammersmith's Apron, and return to Lilith.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the apron?",
+   "aliases": [
+    "who is lilith",
+    "who gives sweet serenity"
+   ],
+   "answer": "Lilith is the one asking you to recover the Crimson Hammersmith's Apron and bring it back to her."
+  },
+  {
+   "q": "Where is the Crimson Hammersmith?",
+   "aliases": [
+    "crimson hammersmith location",
+    "where to find crimson hammersmith"
+   ],
+   "answer": "The Crimson Hammersmith is in Stratholme."
+  },
+  {
+   "q": "What do I need to bring back to Lilith?",
+   "aliases": [
+    "sweet serenity objective",
+    "what does lilith want"
+   ],
+   "answer": "You need to recover the Crimson Hammersmith's Apron from Stratholme and return it to Lilith."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crimson hammersmith",
+  "crimson hammersmith's apron",
+  "lilith",
+  "stratholme",
+  "sweet serenity"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Sweet Serenity"
+ ]
+}

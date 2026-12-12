@@ -1,0 +1,78 @@
+{
+ "key": "quest:92102",
+ "type": "quest",
+ "name": "Praise",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92102
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Veteran of the Third War, a lost soul drawn by your care, asks to meet you in Mount Hyjal. His presence clings to his strongest bond with the living, and his memories are returning. With the Embroidered Scabbard, you can meet him at Mourning's Rest beside a broken cannon near a ruined cliffside tower.",
+ "sections": [
+  {
+   "title": "A meeting at Mourning's Rest",
+   "body": "Your attention to the carvings and the pieces of history you carry have brought the Veteran of the Third War here. He remembers his old rivalry with Tobin, beating him to the salt flats and losing to him on the raceway. Now his thoughts turn to Mourning's Rest in Mount Hyjal, where his last battle took place. He waits for you beside a broken cannon near the destroyed tower on the cliff, ready to appear when you use the Embroidered Scabbard.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking to meet me?",
+   "aliases": [
+    "who is the spirit",
+    "who is this veteran",
+    "lost soul"
+   ],
+   "answer": "A Veteran of the Third War is speaking to you as a lost soul. His presence is tied to his strongest bond with the living, and your care for his fading wishes brought him here."
+  },
+  {
+   "q": "Where do I meet the Veteran of the Third War?",
+   "aliases": [
+    "where is mournings rest",
+    "broken cannon location",
+    "where to go"
+   ],
+   "answer": "You can meet him in Mourning's Rest in Mount Hyjal, the site of his last battle. Look for the broken cannon near the destroyed tower on the cliff, and use the Embroidered Scabbard there."
+  },
+  {
+   "q": "Who is Tobin?",
+   "aliases": [
+    "tobin",
+    "salt flats",
+    "raceway"
+   ],
+   "answer": "Tobin is someone the Veteran of the Third War remembers from his past. The Veteran recalls beating Tobin to the salt flats and being beaten by him on the raceway."
+  },
+  {
+   "q": "Why can the Veteran of the Third War appear now?",
+   "aliases": [
+    "why is he here",
+    "how did he appear"
+   ],
+   "answer": "His presence was drawn by a hand contemplating the carvings and the fragments of history you already know. Now his memories are growing clearer."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "embroidered scabbard",
+  "mount hyjal",
+  "mourning's rest",
+  "praise",
+  "third war",
+  "tobin",
+  "veteran of the third war"
+ ],
+ "related": [
+  "subzone:mourning-s-rest",
+  "zone:hyjal",
+  "topic:third-war"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Praise"
+ ]
+}

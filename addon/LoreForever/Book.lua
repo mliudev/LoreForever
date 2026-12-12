@@ -730,20 +730,20 @@ end
 local function chip(parent, onClick)
   local b = ns.UI.TextButton(parent, 40, 20, T.font.label)
   local bg = b:CreateTexture(nil, "BACKGROUND")
-  bg:SetAllPoints()
+  bg:SetPoint("TOPLEFT", 1, -1); bg:SetPoint("BOTTOMRIGHT", -1, 1)
   b.bg = bg
+  T.AttachPlaque(b, "vellum", { bg = bg, studSize = 2 })
   b.text:SetJustifyH("CENTER")
-  b.text:SetPoint("TOPLEFT", 4, -1)
-  b.text:SetPoint("BOTTOMRIGHT", -4, 1)
+  b.text:SetPoint("TOPLEFT", 6, -1)
+  b.text:SetPoint("BOTTOMRIGHT", -6, 1)
   if b.text.SetWordWrap then b.text:SetWordWrap(false) end
   b:SetScript("OnClick", onClick)
   return b
 end
 local function setChip(b, label, on)
   b.text:SetText(label)
-  b:SetWidth(math.max(36, math.floor((T.TextWidth(b.text) or 30) + 16)))
-  local c = on and CHIP_ON or CHIP
-  b.bg:SetColorTexture(c[1], c[2], c[3], c[4])
+  b:SetWidth(math.max(38, math.floor((T.TextWidth(b.text) or 30) + 18)))
+  T.StylePlaque(b, on and "wax" or "vellum", 2)
   local t = on and { 1, 0.93, 0.78 } or INK
   b.text:SetTextColor(t[1], t[2], t[3], 1)
   if b.text.SetShadowColor then b.text:SetShadowColor(0, 0, 0, 0) end
@@ -782,7 +782,8 @@ function Book.Create(f)
     local b = CreateFrame("Button", nil, viewToggle)
     b:SetHeight(20)
     b.bg = b:CreateTexture(nil, "BACKGROUND")
-    b.bg:SetAllPoints()
+    b.bg:SetPoint("TOPLEFT", 1, -1); b.bg:SetPoint("BOTTOMRIGHT", -1, 1)
+    T.AttachPlaque(b, "vellum", { bg = b.bg, noStuds = true })
     local hl = b:CreateTexture(nil, "HIGHLIGHT")
     hl:SetAllPoints()
     hl:SetColorTexture(1, 0.95, 0.78, 0.25)
@@ -834,20 +835,41 @@ function Book.Create(f)
   sortButton:SetScript("OnLeave", function() GameTooltip:Hide() end)
   Book.sortButton = sortButton
 
+  -- Lore Map › jump button (UC6): shown on dungeon chapters with Blizzard CASC maps.
+  local loreMapButton = T.Button(p, L["Lore Map"] .. " \226\128\186", "paper")
+  loreMapButton:SetHeight(22)
+  loreMapButton:SetWidth(math.max(82, math.ceil((T.TextWidth(loreMapButton:GetFontString()) or 64) + 20)))
+  loreMapButton:SetScript("OnClick", function()
+    if Book.chapter and ns.DungeonMap and ns.DungeonMap.OpenChapter then
+      ns.DungeonMap.OpenChapter(Book.chapter, {
+        mode = "atlas",
+        backTo = { tab = "found", label = L["Back to Found"] },
+      })
+    end
+  end)
+  loreMapButton:SetScript("OnEnter", function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
+    GameTooltip:AddLine(L["Lore Map"])
+    T.Tip(L["Open this dungeon's Lore Atlas in Road."], "tipDim", true)
+    GameTooltip:Show()
+  end)
+  loreMapButton:SetScript("OnLeave", function() GameTooltip:Hide() end)
+  loreMapButton:Hide()
+  Book.loreMapButton = loreMapButton
+
   -- Play these / Play what's new: consolidated single play trigger on Row 1 right beside Search (LOR-1762 2A).
   local function playButton(label, tip, keysOf)
-    local b = T.Button(Book.chips, label, "paper")
+    local b = T.Button(Book.chips, label, "primary")
     b:SetHeight(22)
-    -- The play mark before the words, in the label's oxblood (the board's "▶ Play these"; Design Lead, 11/4).
     local mark = b:CreateTexture(nil, "ARTWORK")
     mark:SetSize(12, 12)
     mark:SetPoint("LEFT", 9, 0)
     if T.HasTexture(T.ARROW) then
       mark:SetTexture(T.ARROW)
       if mark.SetDesaturated then mark:SetDesaturated(true) end
-      mark:SetVertexColor(T.rgba(T.color.inkAccent))
+      mark:SetVertexColor(1.0, 0.847, 0.400, 1)
     else
-      mark:SetColorTexture(T.rgba(T.color.inkAccent))
+      mark:SetColorTexture(1.0, 0.847, 0.400, 1)
       mark:SetSize(7, 7)
     end
     local fs = b.GetFontString and b:GetFontString()
@@ -856,6 +878,10 @@ function Book.Create(f)
       fs:SetPoint("LEFT", mark, "RIGHT", 3, 0)
     end
     b:SetWidth(math.max(70, math.floor((T.TextWidth(fs) or 60) + 36)))
+    if b.HookScript then
+      b:HookScript("OnEnable", function() mark:SetAlpha(1) end)
+      b:HookScript("OnDisable", function() mark:SetAlpha(0.4) end)
+    end
     b:SetScript("OnClick", function() Book.Play(keysOf()) end)
     b:SetScript("OnEnter", function(self)
       GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
@@ -1567,8 +1593,7 @@ local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
     vt:ClearAllPoints()
     vt:SetPoint("TOPRIGHT", Book.frame, "TOPRIGHT", right, -10)
     local function styleSeg(b, on)
-      local c = on and CHIP_ON or CHIP
-      b.bg:SetColorTexture(c[1], c[2], c[3], c[4])
+      T.StylePlaque(b, on and "wax" or "vellum")
       local t = on and { 1, 0.93, 0.78 } or INK
       b.text:SetTextColor(t[1], t[2], t[3], 1)
     end
@@ -1592,9 +1617,20 @@ local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
   end
   sb:ClearAllPoints()
   sb:SetPoint("TOPRIGHT", Book.frame, "TOPRIGHT", right, -10)
+  local leftMost = sb
+  local lm = Book.loreMapButton
+  local showLoreMap = lm and ns.DungeonMap and ns.DungeonMap.ForChapter and ns.DungeonMap.ForChapter(ck) ~= nil
+  if lm then
+    lm:SetShown(showLoreMap and true or false)
+    if showLoreMap then
+      lm:ClearAllPoints()
+      lm:SetPoint("TOPRIGHT", sb, "TOPLEFT", -6, -1)
+      leftMost = lm
+    end
+  end
   Book.title:ClearAllPoints()
   Book.title:SetPoint("TOPLEFT", PAD, -12)
-  Book.title:SetPoint("RIGHT", sb, "LEFT", -8, 0)
+  Book.title:SetPoint("RIGHT", leftMost, "LEFT", -8, 0)
 end
 
 -- Where a jump from another bookmark goes back to: { tab, label, page = a page's Snapshot to open there } or nil.
@@ -1703,6 +1739,7 @@ local function refreshStoryline(ck)
     Book.newChip:Hide()
     Book.rarityChip:Hide()
     Book.sortButton:Hide()
+    if Book.loreMapButton then Book.loreMapButton:Hide() end
     if Book.viewToggle then Book.viewToggle:Hide() end
     if Book.search then Book.search:Hide() end
     Book.playThese:Hide()

@@ -1,0 +1,67 @@
+{
+ "key": "quest:5204",
+ "type": "quest",
+ "name": "Retribution of the Light",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5204
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are sent back to Jaedenar to slay the succubus Rakaiah and recover the Remains of Trey Lightforge. Both the demon's death and the recovery of those remains stand between you and finishing what was asked.",
+ "sections": [
+  {
+   "title": "Back into Jaedenar",
+   "body": "Jaedenar awaits your return, and the succubus Rakaiah stands in your way. You are to slay Rakaiah first, then seek out the Remains of Trey Lightforge.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Rakaiah?",
+   "aliases": [
+    "rakaiah",
+    "who is the succubus",
+    "rakaiah jaedenar"
+   ],
+   "answer": "Rakaiah is a succubus in Jaedenar whom you are sent to kill."
+  },
+  {
+   "q": "Where do I go for this quest?",
+   "aliases": [
+    "where to go",
+    "jaedenar location",
+    "retribution of the light"
+   ],
+   "answer": "You are sent back to Jaedenar to face Rakaiah and search for the Remains of Trey Lightforge."
+  },
+  {
+   "q": "What am I looking for in Jaedenar?",
+   "aliases": [
+    "trey lightforge",
+    "remains of trey lightforge",
+    "what to find"
+   ],
+   "answer": "You are looking for the Remains of Trey Lightforge, after killing the succubus Rakaiah."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "jaedenar",
+  "rakaiah",
+  "remains of trey lightforge",
+  "retribution of the light",
+  "succubus",
+  "trey lightforge"
+ ],
+ "related": [
+  "subzone:jaedenar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Retribution of the Light"
+ ]
+}
