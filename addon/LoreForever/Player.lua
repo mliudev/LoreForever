@@ -623,26 +623,21 @@ local function playerButton(parent, label, onClick, tip, kind)
   return b
 end
 
--- Fit a button to its label, at least `min` wide.
-local function fitButton(b, min)
-  local tw = b.GetTextWidth and tonumber(b:GetTextWidth())
-  b:SetWidth(math.max(min, (tw or min - 20) + 20))
-end
-
--- The player's previous and next, and its 10-second jumps: round, a dark fill in the gold rim, a gold sign (the
--- palette of 11/3), all one size (Design Lead, 11/4). A jump's sign is a curved arrow round a small gold "10".
-local TRANSPORT, TRANSPORT_GAP = 26, 6
+-- The player's previous and next, and its 10-second jumps: unified Tome square tarnished-brass plaques (24x24),
+-- flanking a 26x26 crimson Play/Pause/Stop center plaque (LOR-1905 4A).
+local TRANSPORT, TRANSPORT_PLAY, TRANSPORT_GAP = 24, 26, 6
 local function arrowButton(parent, dir, tip, onClick)
-  local b = T.RoundButton(parent, TRANSPORT, "stone")
-  T.SetIcon(b, dir == "Prev" and "prev" or dir == "Next" and "next" or dir)
+  local b = T.TransportButton(parent, TRANSPORT, "dark")
+  local icon = dir == "Prev" and "prev" or dir == "Next" and "next" or dir
   if dir == "back10" or dir == "forward10" then
     local ten = b:CreateFontString(nil, "OVERLAY", T.font.digits)
     ten:SetText("10")
-    ten:SetTextColor(T.rgba(T.color.gold))
+    ten:SetTextColor(T.rgba(T.color.goldPlaque or T.color.gold))
     if ten.SetShadowColor then ten:SetShadowColor(0, 0, 0, 0) end
-    ten:SetPoint("CENTER", 0.5, -1)
+    ten:SetPoint("CENTER", 0, -0.5)
     b.ten = ten
   end
+  T.SetIcon(b, icon)
   b:SetScript("OnClick", onClick)
   b:HookScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_TOP")
@@ -992,7 +987,7 @@ end
 -- Next (and the 10-second jumps, when the recording has them), then what plays with its line under it and "2 of 4"
 -- beside it, the report quill and the Playlist button. Placed again when the jumps appear or go.
 -- where the controls end (without and with the jumps): 8 in, then the buttons with even gaps
-local DOCK_LEFT = 8 + 2 * TRANSPORT + 28 + 2 * TRANSPORT_GAP
+local DOCK_LEFT = 8 + 2 * TRANSPORT + TRANSPORT_PLAY + 2 * TRANSPORT_GAP
 local DOCK_LEFT_JUMPS = DOCK_LEFT + 2 * (TRANSPORT + TRANSPORT_GAP)
 
 local function dockLayout(p, jumps)
@@ -1077,7 +1072,7 @@ function UI.CreatePlayer(parent, floating)
   if floating then
     local close = CreateFrame("Button", nil, p, "UIPanelCloseButton")
     close:SetSize(20, 20)
-    close:SetPoint("TOPRIGHT", -6, -7)
+    close:SetPoint("TOPRIGHT", -6, -8)
     close:SetScript("OnClick", function() UI.ClosePlayer() end)
     close:SetScript("OnEnter", function(self)
       GameTooltip:SetOwner(self, "ANCHOR_TOP")
@@ -1099,19 +1094,24 @@ function UI.CreatePlayer(parent, floating)
       UI.ShowQueue(not (UI.plView and UI.plView:IsShown()))
     end
   end, L["Your playlist"])
+  p.queue:SetHeight(24)
   p.queue.tip2 = L["What's playing and what's next: reorder, remove or clear. Add with + or Shift-click."]
   if floating then p.queue:SetPoint("TOPRIGHT", -32, -6)   -- 6 px clear of the X
   else p.queue:SetPoint("RIGHT", p, "RIGHT", -30, 0) end     -- clear of the window's resize corner
-  -- A small list sign before "Playlist": three gold lines.
+  -- A small list sign before "Playlist": three gold lines centered to text cap height.
   p.queue.lines = {}
   for i = 1, 3 do
     local ln = T.Area(p.queue, "gold", "ARTWORK")
     ln:SetSize(8, 1.5)
-    ln:SetPoint("LEFT", 7, 4 - (i - 1) * 4)
+    ln:SetPoint("LEFT", 8, 3.5 - (i - 1) * 3.5)
     p.queue.lines[i] = ln
   end
   local qfs = p.queue.GetFontString and p.queue:GetFontString()
-  if qfs then qfs:ClearAllPoints(); qfs:SetPoint("CENTER", 6, 0) end
+  if qfs then
+    qfs:ClearAllPoints()
+    qfs:SetPoint("LEFT", p.queue, "LEFT", 20, 0)
+    qfs:SetJustifyH("LEFT")
+  end
   local title = TextButton(p, 100, 22, T.font.control)
   title:SetPoint("TOPLEFT", 4, -6)
   title:SetPoint("RIGHT", p.queue, "LEFT", -4, 0)
@@ -1173,7 +1173,7 @@ function UI.CreatePlayer(parent, floating)
   -- Prev · Play/Pause/Stop (a round gold button) · Next, then where you are in the playlist.
   p.prev = arrowButton(p, "Prev", L["Previous narration"], function() UI.PlaylistPrev() end)
   p.prev:SetPoint("BOTTOMLEFT", 5, 5)
-  p.play = T.RoundButton(p, 28)
+  p.play = T.TransportButton(p, TRANSPORT_PLAY, "primary")
   p.play:SetScript("OnClick", function() UI.PlayerPlay() end)
   p.play:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_TOP")
@@ -1385,12 +1385,14 @@ local function updatePlayer(p)
   -- (just its name by the list sign: a count after it read as part of the name, "Playlist 1"; the playlist itself
   -- says "1 of 4". Design Lead, 11/4)
   p.queue:SetText(L["Playlist"])
-  fitButton(p.queue, 58)
-  p.queue:SetWidth((tonumber(p.queue:GetWidth()) or 58) + 12)   -- room for the list sign
+  local qfs = p.queue.GetFontString and p.queue:GetFontString()
+  local tw = (qfs and T.TextWidth(qfs)) or (p.queue.GetTextWidth and tonumber(p.queue:GetTextWidth())) or 46
+  p.queue:SetWidth(math.max(72, math.ceil(tw + 28)))
   local open = (p.floating and UI.miniQueue and UI.miniQueue:IsShown())
     or (not p.floating and UI.plView and UI.plView:IsShown())
-  if p.queue.LockHighlight then
-    if open then p.queue:LockHighlight() else p.queue:UnlockHighlight() end
+  T.SetButtonSelected(p.queue, open)
+  for _, ln in ipairs(p.queue.lines or {}) do
+    T.Fill(ln, open and "goldPlaque" or "gold")
   end
   if p.prev.SetEnabled then p.prev:SetEnabled(list) end
   if p.next.SetEnabled then p.next:SetEnabled(list) end

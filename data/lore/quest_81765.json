@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "A Word with Elrick",
-   "body": "You head over to hear what Elrick has to say. Thugs have been threatening him and those with him, leaving him shaken. He is grateful for your arrival and ready to tell you more.",
+   "body": "You step up to hear what Elrick has to tell you. Whatever news the paladin of the Silver Hand carries, you will need to hear it from him directly.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "elrick paladin",
     "silver hand paladin"
    ],
-   "answer": "Elrick is a paladin of the Silver Hand. He has been threatened by thugs and is waiting to speak with you."
+   "answer": "Elrick is a paladin of the Silver Hand who is waiting to speak with you."
   },
   {
    "q": "What am I supposed to do here?",
@@ -45,7 +45,7 @@
     "thugs elrick",
     "what happened to elrick"
    ],
-   "answer": "Thugs threatened Elrick and those with him, and he feared they would be killed."
+   "answer": "It is actually Innkeeper Janene who is terrified, fearing the thugs who attack would kill everyone inside before you step in."
   }
  ],
  "angles": [],
@@ -56,9 +56,7 @@
   "silver hand",
   "thugs"
  ],
- "related": [
-  "topic:light"
- ],
+ "related": [],
  "style": 2,
  "attribution": [
   "In-game quest text: Elrick, Paladin of the Silver Hand"

@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Turak Runetotem waits for you on the Elder Rise of Thunder Bluff. A call to serve nature has brought you to his side, and he has words for those ready to take a larger step.",
+ "summary": "Turak Runetotem waits for you on the Elder Rise of Thunder Bluff. Word has reached you that he wishes to speak with you about the next step in your druid training.",
  "sections": [
   {
    "title": "A Summons to Elder Rise",
@@ -48,7 +48,7 @@
     "why does turak mention cenarius",
     "children of cenarius"
    ],
-   "answer": "Turak Runetotem speaks of Cenarius' children as those who carry the call to serve nature and preserve balance for animals and plants."
+   "answer": "Cenarius is the ancient demigod who guards the wilds and guides the druids. Turak Runetotem speaks of Cenarius' children as those called to serve nature and preserve balance for animals and plants."
   }
  ],
  "angles": [],
@@ -66,8 +66,7 @@
   "npc:turak-runetotem",
   "subzone:elder-rise",
   "zone:thunderbluff",
-  "topic:cenarius",
-  "quest:6001"
+  "topic:cenarius"
  ],
  "style": 2,
  "attribution": [

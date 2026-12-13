@@ -497,6 +497,12 @@ check("panel", {
   end,
 })
 
+local function firstShown(pool)
+  for _, w in ipairs(pool or {}) do
+    if w:IsShown() then return w end
+  end
+end
+
 check("Found tab", {
   function(c)
     if not ns.UI.frame:IsShown() then ns.UI.frame:Show() end
@@ -504,19 +510,15 @@ check("Found tab", {
   end,
   function(c)
     local UI, B = ns.UI, ns.Book
-    local first, tile
-    for _, r in ipairs(B.sideRows or {}) do
-      if r:IsShown() then first = r break end
-    end
-    for _, t in ipairs(B.tiles or {}) do
-      if t:IsShown() then tile = t break end
-    end
+    local first = firstShown(B.sideRows)
+    local cardsView = B.View and B.View() == "cards" and ns.BookCards ~= nil
+    local page = cardsView and (firstShown(B.cards) or firstShown(B.blankTiles)) or firstShown(B.tiles)
     local extra = {}
     if UI.tab ~= "found" or UI.hereView:IsShown() then extra[#extra + 1] = "the Here list shows instead" end
     if not first and ns.Collection.Counts() > 0 then extra[#extra + 1] = "no chapters, though pages are found" end
     local items = { { "list", UI.foundView }, { "search box", B.search }, { "pages", B.frame } }
     if first then items[#items + 1] = { "first chapter", first, true, true } end
-    items[#items + 1] = tile and { "first page", tile, false, true } or { "note", B.empty, true }
+    items[#items + 1] = page and { "first page", page, false, true } or { "note", B.empty, true }
     widgets("Found tab", items, c.box, extra)
     UI.ShowTab("here")
   end,

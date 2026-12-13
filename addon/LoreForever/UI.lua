@@ -501,11 +501,11 @@ function UI.Create(engine)
   -- so German and Portuguese fit. Narrating the area is the player's Play (bottom left).
   local function headerButton(label, onClick, anchor, kind)
     local b = PanelButton(f, kind)
-    b:SetHeight(22)
+    b:SetHeight(24)
     b:SetText(label)
     local tw = b.GetTextWidth and tonumber(b:GetTextWidth())
     b:SetWidth(math.max(64, (tw or 50) + 24))
-    if anchor then b:SetPoint("RIGHT", anchor, "LEFT", -6, 0) else b:SetPoint("TOPRIGHT", -14, -30) end
+    if anchor then b:SetPoint("RIGHT", anchor, "LEFT", -6, 0) else b:SetPoint("TOPRIGHT", -14, -29) end
     b:SetScript("OnClick", onClick)
     return b
   end
@@ -514,8 +514,8 @@ function UI.Create(engine)
   -- minimap button had no way to see there was any.
   -- Round, in the gold rim on a dark fill, as Willo's orb beside it is (Design Lead, 11/4: one shape for the icons).
   local gear = CreateFrame("Button", nil, f)
-  gear:SetSize(26, 26)
-  gear:SetPoint("TOPRIGHT", -14, -28)
+  gear:SetSize(24, 24)
+  gear:SetPoint("TOPRIGHT", -14, -29)
   local gearFill = gear:CreateTexture(nil, "BACKGROUND")
   gearFill:SetPoint("TOPLEFT", 1, -1)
   gearFill:SetPoint("BOTTOMRIGHT", -1, 1)
@@ -970,13 +970,14 @@ function UI.Create(engine)
   end)
   UI.input = eb
   local send = PanelButton(f, "primary")
-  send:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -30 - SHIFT_R, 16 + FOOT)
+  send:SetFrameLevel((f:GetFrameLevel() or 1) + 3)
+  send:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -BOOK_R - 14, 14 + FOOT)
   UI.sendButton = send
   send:SetText(L["Send"])
-  send:SetSize(math.max(56, math.ceil((T.TextWidth(send:GetFontString()) or 40) + 18)), 24)
+  send:SetSize(math.max(56, math.ceil((T.TextWidth(send:GetFontString()) or 40) + 20)), 28)
   eb:ClearAllPoints()
   eb:SetPoint("BOTTOMLEFT", CHAT_X + 8, 16 + FOOT)
-  eb:SetPoint("BOTTOMRIGHT", send, "BOTTOMLEFT", -10, 0)
+  eb:SetPoint("BOTTOMRIGHT", send, "BOTTOMLEFT", -10, 2)
   send:SetScript("OnClick", function() eb:GetScript("OnEnterPressed")(eb) end)
   UI.CreateCompletion(f, eb)
 
@@ -1467,6 +1468,7 @@ function UI.UpdateListen()
   UI.UpdateNowPlaying()
   if UI.completion and UI.completion:IsShown() then UI.LayoutCompletion() end
   if ns.Page and ns.Page.UpdateListen then ns.Page.UpdateListen() end
+  if ns.Book and ns.Book.UpdateListen then ns.Book.UpdateListen() end
   local op = ns.Options and ns.Options.panel
   if op and op.Waiting and op.IsShown and op:IsShown() then op.Waiting() end
   ns.Book.Changed()   -- heard: not new any more
@@ -1502,7 +1504,7 @@ function UI.UpdateListen()
       add.key, add.idx = qk, qi
       add.id = qi and (faqID(qk, qi)) or qk
       add.action = can and UI.QueueAction(add.id) or nil
-      T.SetPill(b.pill, UI.IsPlayingTarget(t), can, add.action == "remove" or add.action == "stop")
+      T.SetPill(b.pill, UI.IsPlayingTarget(t) or add.action == "stop", can, add.action == "remove" or add.action == "stop")
       b.queue:Hide()
     elseif b.frame:IsShown() and t and not b.isHero then
       local recorded = ns.Voice.HasAudio(t.key) and ns.Voice.CanPlay(t.key)
@@ -1529,7 +1531,7 @@ function UI.UpdateListen()
     end
     if b.isHero and b.action.target then
       local playing = UI.IsPlayingTarget(b.action.target)
-      b.action:SetText(playing and L["Stop"] or b.action.label)
+      T.SetStopButton(b.action, playing, b.action.label, "vellum")
     end
   end
 end
@@ -1686,10 +1688,13 @@ local function bubbleAt(i)
     local pill = T.Pill(f, 24)
     pill:SetPoint("TOPRIGHT", f, "TOPRIGHT", -PAD + 2, -PILL_TOP)
     local play, add = pill.play, pill.add
-    play:SetScript("OnClick", function(self) UI.ListenTo(self.target) end)
+    play:SetScript("OnClick", function(self)
+      if pill.playing and add.action == "stop" then return UI.DoQueueAction(add.key, add.idx) end
+      UI.ListenTo(self.target)
+    end)
     play.onEnter = function(self)
       GameTooltip:SetOwner(self, "ANCHOR_TOP")
-      GameTooltip:AddLine(UI.IsPlayingTarget(self.target) and L["Stop"] or L["Listen"])
+      GameTooltip:AddLine((pill.playing or UI.IsPlayingTarget(self.target)) and L["Stop"] or L["Listen"])
       local line = self.target and ns.Page and ns.Page.NarrationLine(self.target.key)
       if line then T.Tip(line, "tipText", true) end
       GameTooltip:Show()
@@ -1705,11 +1710,14 @@ local function bubbleAt(i)
     pill:Hide()
     -- The welcome card's big "hear the story" button; on a card from UI.AddCard, its own action.
     local action = PanelButton(f, "paper")
-    action:SetSize(300, 26)
+    action:SetSize(140, 24)
     action:SetPoint("BOTTOMLEFT", PAD, 8)
     action:SetScript("OnClick", function(self)
       if self.onAction then self.onAction()
-      elseif self.target then UI.PlayEntry(self.target.key, self.label) end
+      elseif self.target then
+        if UI.IsPlayingTarget(self.target) then UI.StopAll(true)
+        else UI.PlayEntry(self.target.key, self.label) end
+      end
     end)
     action:Hide()
     -- A card that can be put away (the What's new card): × at its top right.
@@ -1900,7 +1908,19 @@ function UI.Render(keepScroll)
       h = h + 36
       b.listen:Hide()
       b.action.target, b.action.label, b.action.onAction = m.target, m.actionLabel, m.onAction
-      b.action:SetText(m.actionLabel)
+      local fs = b.action.GetFontString and b.action:GetFontString()
+      if fs then
+        fs:SetWidth(0)
+        if fs.SetWordWrap then fs:SetWordWrap(false) end
+      end
+      b.action._idleWidth = nil
+      T.SetStopButton(b.action, false, m.actionLabel or "", "vellum")
+      local maxW = math.max(140, w - 2 * PAD)
+      local tw = fs and T.TextWidth(fs) or 140
+      local fitW = math.max(140, math.min(maxW, math.ceil(tw + 28)))
+      if fs and tw + 28 > maxW then fs:SetWidth(fitW - 12) end
+      b.action._idleWidth = fitW
+      b.action:SetSize(fitW, 24)
       b.action:Show()
     else
       b.listen:Hide()
@@ -3843,13 +3863,13 @@ function UI.PlaceChat(top)
   local f = UI.frame
   if UI.sendButton then
     UI.sendButton:ClearAllPoints()
-    UI.sendButton:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -30 - SHIFT_R, 16 + FOOT)
+    UI.sendButton:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -BOOK_R - 14, 14 + FOOT)
   end
   if UI.input then
     UI.input:ClearAllPoints()
     UI.input:SetPoint("BOTTOMLEFT", f, "BOTTOMLEFT", CHAT_X + 8, 16 + FOOT)
     if UI.sendButton then
-      UI.input:SetPoint("BOTTOMRIGHT", UI.sendButton, "BOTTOMLEFT", -10, 0)
+      UI.input:SetPoint("BOTTOMRIGHT", UI.sendButton, "BOTTOMLEFT", -10, 2)
     else
       UI.input:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -96 - SHIFT_R, 16 + FOOT)
     end

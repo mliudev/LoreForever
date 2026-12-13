@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "You are sent to speak with Rabine Saturna in the village of Nighthaven, deep within Moonglade. Moonglade sits between Felwood and Winterspring, and a path out of Timbermaw Hold leads into it. She awaits you there.",
+ "summary": "You are sent to speak with Rabine Saturna in the village of Nighthaven, deep within Moonglade. Moonglade sits between Felwood and Winterspring, and a path out of Timbermaw Hold leads into it. He awaits you there.",
  "sections": [
   {
    "title": "The Road to Nighthaven",
@@ -59,7 +59,7 @@
   "subzone:timbermaw-hold",
   "zone:felwood",
   "zone:winterspring",
-  "quest:5921",
+  "zone:moonglade",
   "quest:1123"
  ],
  "style": 2,

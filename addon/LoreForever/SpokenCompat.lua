@@ -11,6 +11,9 @@ local function say(msg) return Voice._say and Voice._say(msg) end
 local function now() return Voice._now and Voice._now() or (GetTime and GetTime() or 0) end
 local function talking() return Voice._talking and Voice._talking() or false end
 local function turnGap() return Voice._TURN_GAP or 1.5 end
+local function touchStrip()
+  if ns.Strip and ns.Strip.Touch then ns.Strip.Touch() end
+end
 
 -- Whether a loaded add-on's folder name, in lower case, passes match.
 local function addOnLoaded(match)
@@ -163,6 +166,17 @@ function Voice.InSpokenGrace()
     and now() < (Voice.spokenGraceUntil or 0)
 end
 
+-- Single source of truth for whether a third-party voice add-on (Spoken or a legacy/non-API-v1 quest voice
+-- add-on) is currently speaking or inside post-NPC-window dispatch grace.
+function Voice.OtherVoiceBusy()
+  if Voice.SpokenSpeaking() or Voice.InSpokenGrace() then return true end
+  if (not Voice.SpokenTimingAvailable() or Voice.otherVoice ~= "Spoken Quests")
+    and Voice.otherVoice and talking() then
+    return true
+  end
+  return false
+end
+
 function Voice.RefreshWaitingUI()
   local p = ns.Options and ns.Options.panel
   if p and p.Waiting then p.Waiting() end
@@ -197,10 +211,12 @@ function Voice.StartSpokenDispatchGrace()
   Voice.spokenGraceUntil = math.max(Voice.spokenGraceUntil or 0, now() + SPOKEN_DISPATCH_GRACE)
   local gToken = {}
   Voice.spokenGraceToken = gToken
+  touchStrip()
   if not (C_Timer and C_Timer.After) then return end
   C_Timer.After(math.max(0, Voice.spokenGraceUntil - now()) + 0.05, function()
     if Voice.spokenGraceToken ~= gToken or Voice.shuttingDown then return end
     Voice.spokenGraceToken, Voice.spokenGraceUntil = nil, 0
+    touchStrip()
     if not talking() and not Voice.SpokenSpeaking() then
       if ns.UI then
         ns.UI.Release("spoken")
@@ -224,6 +240,7 @@ local function scheduleSpokenRelease()
       ns.UI.Release("spoken")
       ns.UI.Kick()
     end
+    touchStrip()
     Voice.RefreshWaitingUI()
   end
   if C_Timer and C_Timer.After then
@@ -244,14 +261,17 @@ function Voice.HookSpoken()
       ns.UI.Hold("spoken", true)
       Voice.autoStarted = nil
     end
+    touchStrip()
     Voice.RefreshWaitingUI()
   end)
   pcall(sp.RegisterCallback, sp, "CLIP_STOPPED", function()
     if Voice.shuttingDown then return end
+    touchStrip()
     Voice.RefreshWaitingUI()
   end)
   local function onSpokenDrain()
     if Voice.shuttingDown then return end
+    touchStrip()
     Voice.RefreshWaitingUI()
     if not Voice.SpokenSpeaking() then scheduleSpokenRelease() end
   end
@@ -267,6 +287,7 @@ function Voice.HookSpoken()
         ns.UI.Kick()
       end
     end
+    touchStrip()
     Voice.RefreshWaitingUI()
   end)
 end
@@ -546,12 +567,14 @@ function Voice.OnOtherVoice(sourceKind)
     Voice.spokenReleaseToken = nil
     UI.Hold("spoken", true)
     Voice.autoStarted = nil
+    touchStrip()
     Voice.RefreshWaitingUI()
     return
   end
   Voice.talkToken = nil
   UI.Hold("othervoice", true)
   Voice.autoStarted = nil
+  touchStrip()
 end
 
 function Voice.OnSpokenLoaded()

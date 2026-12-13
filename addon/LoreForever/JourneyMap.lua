@@ -23,7 +23,7 @@ ns.JourneyMap = Map
 local L = ns.L
 local T = ns.Theme
 
-local WORLD, CONTINENT, ZONE, DUNGEON = 1, 2, 3, 4   -- UI map types
+local WORLD, CONTINENT, ZONE, DUNGEON, ORPHAN = 1, 2, 3, 4, 6   -- UI map types
 local ASPECT = 668 / 1002                -- height / width of the game's map art
 local ART_W = 1002                       -- the art's own width in pixels
 local DOT, DOT_FOCUS, HIT = 9, 12, 16    -- a bead, the one you're looking at, and the area that takes the mouse
@@ -137,6 +137,7 @@ function Map.Place(m, x, y)
         if r then p.zone, p.zx, p.zy = d, r[1] + x * (r[2] - r[1]), r[3] + y * (r[4] - r[3]) end
       end
     end
+    if not p.zx and i.mapType == ORPHAN then p.zone, p.zx, p.zy = m, x, y end
     p.cont = ancestor(m, CONTINENT)
     local r = p.cont and rect(m, p.cont)
     if r then p.cx, p.cy = r[1] + x * (r[2] - r[1]), r[3] + y * (r[4] - r[3]) end
@@ -198,12 +199,13 @@ local function ensureIndexed()
     end
     local zoneType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.Zone) or ZONE
     local dungeonType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.Dungeon) or DUNGEON
+    local orphanType = (_G.Enum and _G.Enum.UIMapType and _G.Enum.UIMapType.Orphan) or ORPHAN
     local before = next(built) ~= nil
     local expanded = false
-    for _, t in ipairs({ zoneType, dungeonType }) do
+    for _, t in ipairs({ zoneType, dungeonType, orphanType }) do
       for _, root in ipairs(roots) do
         for _, z in ipairs(try(api("GetMapChildrenInfo"), root, t, true) or {}) do
-          if type(z.name) == "string" and z.mapID then
+          if type(z.name) == "string" and z.mapID and (t ~= orphanType or hasArt(z.mapID)) then
             local prev = built[z.name]
             if not prev or (prev ~= z.mapID and not hasArt(prev) and hasArt(z.mapID)) then
               built[z.name] = z.mapID

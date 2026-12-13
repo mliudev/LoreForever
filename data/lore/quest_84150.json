@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Deliana in Ironforge offers you a rare trade for finer armor. She holds a set of superior bracers and will part with them for ordinary Lightforge Bracers, twenty gold, and blood from Winterspring's beasts. If you gather what she needs, she may even part with more of the set later.",
+ "summary": "Deliana in Ironforge offers you a rare trade for finer armor. She holds a set of superior bracers and will part with them for ordinary Lightforge Bracers, twenty gold, and blood from Winterspring's beasts.",
  "sections": [
   {
    "title": "A Trade in Ironforge",
-   "body": "In Ironforge, Deliana has a proposition for you. She possesses a set of armor far finer than the common pieces worn by your kind, and she is willing to trade the bracers away. To claim them, you are asked to bring her ordinary Lightforge Bracers, twenty gold, and fifteen blood samples taken from the frostsabers and bears of Winterspring. Deliana admits she will not be needing the armor any time soon, and she hints that further work for her could earn you the rest of the set.",
+   "body": "In Ironforge, Deliana has a proposition for you. She possesses a set of armor far finer than the common pieces worn by your kind, and she is willing to trade the bracers away. To claim them, you are asked to bring her ordinary Lightforge Bracers, twenty gold, and fifteen blood samples taken from the frostsabers and bears of Winterspring.",
    "spoiler": 0
   }
  ],
@@ -66,9 +66,7 @@
  ],
  "related": [
   "zone:ironforge",
-  "zone:winterspring",
-  "quest:94907",
-  "quest:90750"
+  "zone:winterspring"
  ],
  "style": 2,
  "attribution": [

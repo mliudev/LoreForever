@@ -21,7 +21,8 @@
 --   14     target: its reaction to you (UnitReaction, 1 hated to 8 exalted; 0 unknown) in bits 0-3, its
 --          classification in bits 4-6 (CLASSES; 7 any other), bit 7 another player
 --   15     flags (FLAG): in combat, dead or a ghost, resting, on a flight, in a raid, target dead, has a target,
---          busy (a Lore Forever narration playing, or its playlist between two)
+--          busy (a Lore Forever narration playing, its playlist between two, an arrival settling, or another voice
+--          add-on speaking/in dispatch grace)
 --   16-18  tracked quest ID: the first one watched, 0 none
 --   19     group size (GetNumGroupMembers): 0 solo
 --   20     near: the highest level among hostile nameplates in the last NEAR seconds, 0 none, 255 "??"
@@ -36,10 +37,10 @@
 --          (CreatureType ids: 1 beast, 2 dragonkin, 3 demon, 4 elemental, 5 giant, 6 undead, 7 humanoid, 8 critter,
 --          9 mechanical, 10 not specified; 0 unknown), bit 7 ownership unknown (for a Willo with skyTarget)
 --   35     CRC-8 (polynomial 0x07, start 0xFF) of bytes 10-12 and 31-34: the trailer is about this target
--- Then what a Lore Forever narration is doing (LOR-471, Strip.Narration), all zeros meaning none plays:
+-- Then what a narration is doing (LOR-471, LOR-1913, Strip.Narration), all zeros meaning none plays:
 --   36     bit 7 playing, bit 6 auto, bit 5 remaining-time mode, bits 0-3 time high bits
 --   37     the time's low byte: seconds, 0 to 4095
---   38-40  the recording playing: low 24 bits of the CRC-32 of its path (Voice.lastClip.path), 0 none
+--   38-40  the recording playing: low 24 bits of the CRC-32 of its path (Voice.lastClip.path), 0 none (or Spoken)
 --   41-42  CRC-16 of bytes 36-40
 -- Then the target's line of work (Strip.Role):
 --   43     ROLES' number in bits 0-4; for a Willo with skyTarget (LOR-1517), bits 5-7 carry controlled/yours/outOfReach
@@ -257,19 +258,31 @@ local function nearLevel()
 end
 
 local function busy()
-  local UI = ns.UI
-  if not UI then return false end
-  local ok, playing = pcall(UI.IsBusy)
-  if ok and playing then return true end
-  local pending = ns.Voice and ns.Voice.ArrivalPending
-  if not pending then return false end
-  local okA, due = pcall(pending)
-  return okA and due and true or false
+  local UI, V = ns.UI, ns.Voice
+  if UI and UI.IsBusy then
+    local ok, playing = pcall(UI.IsBusy)
+    if ok and playing then return true end
+  end
+  if V and V.ArrivalPending then
+    local okA, due = pcall(V.ArrivalPending)
+    if okA and due then return true end
+  end
+  if V and V.OtherVoiceBusy then
+    local okO, other = pcall(V.OtherVoiceBusy)
+    if okO and other then return true end
+  end
+  return false
 end
 
 function Strip.Narration()
   local UI, V = ns.UI, ns.Voice
-  if not (UI and V and (UI.speaking or (UI.pl and UI.pl.state == "playing"))) then return 0, 0, 0 end
+  if not (UI and V and (UI.speaking or (UI.pl and UI.pl.state == "playing"))) then
+    if V and V.SpokenSpeaking then
+      local okS, speaking = pcall(V.SpokenSpeaking)
+      if okS and speaking then return 128 + 64, 0, 0 end
+    end
+    return 0, 0, 0
+  end
   local flags = 128
   local okAuto, auto = pcall(V.AutoPlayingNow or function() end)
   if okAuto and auto then flags = flags + 64 end

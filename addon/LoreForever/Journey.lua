@@ -435,7 +435,8 @@ local refreshQueued
 -- Where the player is on the map now, as "mapID:x:y" (x, y in thousandths), or nil: in a dungeon, on a flight, or
 -- when the game doesn't say (or says in a secret value).
 local function spot()
-  if try(UnitOnTaxi, "player") or try(IsInInstance) then return nil end
+  local inInst, instType = try(IsInInstance)
+  if try(UnitOnTaxi, "player") or (inInst and instType ~= "pvp") then return nil end
   local M = _G.C_Map
   local m = M and try(M.GetBestMapForUnit, "player")
   if not ns.Context.Usable(m) or type(m) ~= "number" then return nil end
@@ -3194,7 +3195,7 @@ do
     local function inZone(zone)
       if not zone then return false end
       if zoneKeys[zone] == nil then zoneKeys[zone] = ns.UI.engine and ns.UI.engine:ZoneKey(zone) or false end
-      return zoneKeys[zone] == only
+      return zoneKeys[zone] == only or (ns.DungeonMap and ns.DungeonMap.MatchesZone and ns.DungeonMap.MatchesZone(only, zone))
     end
     if Journey.head then
       Journey.head:SetText(only and Journey.zoneTitle and (L["Your journey"] .. ns.Lang.Dotted(" · ") .. Journey.zoneTitle)

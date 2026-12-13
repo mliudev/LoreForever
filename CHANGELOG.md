@@ -7,6 +7,14 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.36.0 (2026-12-13)
+
+- **Tome polish & Level 60 dungeon maps:** refreshed Chronicle typography, badges, and parchment detail, and added interactive Level 60 dungeon maps with cleaner self-test previews.
+
+- **Korean narration & smarter NPC greetings:** launched Korean male and female narrator packs, routed service NPCs cleanly, and added new dwarf merchant voice lines.
+
+- **Lore fixes & six-language updates:** corrected lore across 36 entries, refreshed translations across six languages, and coordinated spoken narration cleanly with voice playback.
+
 ## 1.35.0 (2026-12-12)
 
 - **Chronicle dungeon maps & classic tome buttons:** explore dungeon interiors with interactive map tabs in the Chronicle, framed by refreshed classic tome buttons.

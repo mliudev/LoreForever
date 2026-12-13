@@ -67,8 +67,8 @@ local function chipLabel(group, v)
   end
   return ({ rarity = L["Rarity"], name = L["Name"], found = L["Order found"] })[v]
 end
-local TILE_SIZE, GAP, PAD, ROW_H = 36, 6, 16, 32
-local HEAD_H, SECTION_GAP, EDGE = 18, 10, 3   -- a kind's heading, the space after its cards, room for a ring
+local TILE_SIZE, GAP, PAD, ROW_H = 40, 6, 16, 32
+local HEAD_H, SECTION_GAP, EDGE = 22, 10, 3   -- a kind's heading, the space after its cards, room for a ring
 local BUFFER = TILE_SIZE + GAP                 -- one row above and below the viewport
 local FALLBACK_VIEW_H = 350                    -- viewport fallback before ScrollFrame height resolves
 local SEARCH_CAP = 200   -- tiles a search shows at most
@@ -77,6 +77,7 @@ local TILE_KIND = { places = "place", people = "person", items = "item", quests 
 
 -- Parchment inks (as on a story's page): the book's own (Theme.lua).
 local INK, ACCENT, NOTE = T.color.ink, T.color.inkAccent, T.color.inkNote
+local COUNT_INK = T.color.inkCount or { 0.231, 0.125, 0.055, 1 }
 local CHIP, CHIP_ON = T.color.chipFill, T.color.chipOn
 
 local function esc(s) return (tostring(s or ""):gsub("|", "||")) end
@@ -248,7 +249,9 @@ function Book.ChapterName(ck)
   if ck == Book.NONE then return L["Storylines"] end
   if Book.extra[ck] then return Book.extra[ck].name end
   local z = zones()[ck]
-  return z and z.n or ck
+  if z and z.n then return z.n end
+  local dm = ns.DungeonMap and ns.DungeonMap.ForChapter and ns.DungeonMap.ForChapter(ck)
+  return (dm and (L[dm.name] or dm.name)) or ck
 end
 
 -- One chapter's counts: { found, total, heard, first, kinds = { places = { found, total }, ... } }.
@@ -584,14 +587,14 @@ local function sideRow(i)
   row.text:SetPoint("TOPRIGHT", -48, -3)
   row.text:SetJustifyV("TOP")
   if row.text.SetWordWrap then row.text:SetWordWrap(false) end
-  local count = T.Ink(row:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
+  local count = T.Ink(row:CreateFontString(nil, "OVERLAY", T.font.small), COUNT_INK)
   count:SetPoint("TOPRIGHT", -6, -3)
   count:SetJustifyH("RIGHT")
   row.count = count
   row.sel = T.SelectMark(row)
   row.mark = T.HereMark(row)
   row.meter = T.Meter(row, "found")
-  row.meter:SetHeight(6)
+  row.meter:SetHeight(7)
   row.meter:SetPoint("BOTTOMLEFT", 6, 5)
   row.meter:SetPoint("BOTTOMRIGHT", -38, 5)
   row.gilt = T.Seal(row, "wax", 12)   -- (every place found; wax as every seal is, first of the two)
@@ -676,7 +679,7 @@ function Book.RefreshSide()
       row.seals = seals
       row.text:SetText(T.code.ink .. esc(it.label) .. "|r")
       row.count:SetText(n.found .. "/" .. n.total)
-      row.count:SetTextColor(T.rgba(NOTE))
+      row.count:SetTextColor(T.rgba(COUNT_INK))
       row.newBg:Hide()
       row.meter:Show()
       row.meter:SetProgress(n.found, n.total)
@@ -766,7 +769,7 @@ function Book.Create(f)
   -- sort to its left (Book.SetBackTo).
   local back = T.Button(p, "", "paper")
   back:SetHeight(22)
-  back:SetPoint("TOPRIGHT", -8, -8)
+  back:SetPoint("TOPRIGHT", -8, -10)
   back:SetScript("OnClick", function() Book.GoBack() end)
   back:Hide()
   Book.backButton = back
@@ -776,11 +779,10 @@ function Book.Create(f)
 
   -- Top-right [Cards | Grid] view toggle (LOR-1762 1A): persisted in LoreForeverDB.settings.foundView.
   local viewToggle = CreateFrame("Frame", nil, p)
-  viewToggle:SetHeight(20)
-  viewToggle.edge = T.Outline(viewToggle, "inkRim")
+  viewToggle:SetHeight(22)
   local function viewSeg(label, val, tip)
     local b = CreateFrame("Button", nil, viewToggle)
-    b:SetHeight(20)
+    b:SetHeight(22)
     b.bg = b:CreateTexture(nil, "BACKGROUND")
     b.bg:SetPoint("TOPLEFT", 1, -1); b.bg:SetPoint("BOTTOMRIGHT", -1, 1)
     T.AttachPlaque(b, "vellum", { bg = b.bg, noStuds = true })
@@ -806,7 +808,7 @@ function Book.Create(f)
   local viewCards = viewSeg(L["Cards"], "cards", L["Illustrated cards view"])
   local viewGrid = viewSeg(L["Grid"], "grid", L["Compact grid view"])
   local viewSep = T.Area(viewToggle, "inkRim", "ARTWORK")
-  viewSep:SetSize(1, 20)
+  viewSep:SetSize(1, 22)
   viewCards:SetPoint("LEFT", viewToggle, "LEFT", 0, 0)
   viewSep:SetPoint("LEFT", viewCards, "RIGHT", 0, 0)
   viewGrid:SetPoint("LEFT", viewSep, "RIGHT", 0, 0)
@@ -825,6 +827,7 @@ function Book.Create(f)
     scrollToTop()
     Book.RefreshPage()
   end)
+  sortButton:SetHeight(22)
   sortButton:SetPoint("TOPRIGHT", viewToggle, "TOPLEFT", -6, 0)
   sortButton:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
@@ -872,20 +875,37 @@ function Book.Create(f)
       mark:SetColorTexture(1.0, 0.847, 0.400, 1)
       mark:SetSize(7, 7)
     end
+    b.mark = mark
     local fs = b.GetFontString and b:GetFontString()
     if fs then
       fs:ClearAllPoints()
       fs:SetPoint("LEFT", mark, "RIGHT", 3, 0)
     end
     b:SetWidth(math.max(70, math.floor((T.TextWidth(fs) or 60) + 36)))
+    b._idleLabel = label
+    b._idleWidth = b:GetWidth()
+    b._keysOf = keysOf
     if b.HookScript then
-      b:HookScript("OnEnable", function() mark:SetAlpha(1) end)
-      b:HookScript("OnDisable", function() mark:SetAlpha(0.4) end)
+      b:HookScript("OnEnable", function()
+        mark:SetAlpha(1)
+        if b.stopMark then b.stopMark:SetAlpha(1) end
+      end)
+      b:HookScript("OnDisable", function()
+        mark:SetAlpha(0.4)
+        if b.stopMark then b.stopMark:SetAlpha(0.4) end
+      end)
     end
-    b:SetScript("OnClick", function() Book.Play(keysOf()) end)
+    b:SetScript("OnClick", function(self)
+      if self._isPlaying then
+        ns.UI.StopAll(true)
+      else
+        Book.Play(keysOf())
+      end
+      Book.UpdateListen()
+    end)
     b:SetScript("OnEnter", function(self)
       GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
-      GameTooltip:AddLine(label)
+      GameTooltip:AddLine(self._isPlaying and L["Stop narration"] or label)
       T.Tip(type(tip) == "function" and tip() or tip, "tipDim", true)
       GameTooltip:Show()
     end)
@@ -1203,7 +1223,7 @@ local function makeTile(i)
   b.queued:SetSize(7, 7)
   b.queued:SetPoint("TOPLEFT", 3, -3)
   T.Fill(b.queued, "inkAccent")
-  b.rarityEdge = T.Outline(b, "inkRim", "OVERLAY", 2, 1)   -- (over the card's own edge, so its cream mat stays: 11/4)
+  b.rarityEdge = T.Outline(b, "tileBrass", "OVERLAY", 2, 1)   -- (over the socket rim when item has rarity)
   b.rarityEdge:SetShown(false)
   b:SetScript("OnClick", function(self, button)
     if not self.found then return end
@@ -1232,8 +1252,16 @@ local function setTile(b, it, done)
     b:SetState({ new = ns.Collection.IsNew(it.key), heard = heard(it.key), sealed = Book.Sealed(it.key, done) })
     -- An item's rarity colours its edge, 3px (as well as its name, in the tooltip and at the foot).
     local c = Book.RarityInk(it.key)
-    b.edge:SetColor("inkRim")
-    if c then b.rarityEdge:SetColor({ c[1] * 0.85, c[2] * 0.85, c[3] * 0.85, 1 }) end
+    b.edge:SetColor("tileBrass")
+    if c then
+      local q = ns.Collection and ns.Collection.Quality and ns.Collection.Quality(it.key)
+      local qc = q and ITEM_QUALITY_COLORS and ITEM_QUALITY_COLORS[q]
+      if qc then
+        b.rarityEdge:SetColor({ qc.r, qc.g, qc.b, 1 })
+      else
+        b.rarityEdge:SetColor({ math.min(1, c[1] * 1.45 + 0.18), math.min(1, c[2] * 1.45 + 0.18), math.min(1, c[3] * 1.45 + 0.18), 1 })
+      end
+    end
     b.rarityEdge:SetShown(c ~= nil)
     local queued = ns.UI.QueuedIndex(it.key) ~= nil
     b.queued:SetShown(queued)
@@ -1248,10 +1276,49 @@ local function setTile(b, it, done)
 end
 
 local function makeHead(i)
-  local fs = ink(Book.content:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
-  if fs.SetWordWrap then fs:SetWordWrap(false) end
-  Book.heads[i] = fs
-  return fs
+  local head = CreateFrame("Frame", nil, Book.content)
+  head:SetHeight(HEAD_H)
+  local label = ink(head:CreateFontString(nil, "OVERLAY", T.font.label), ACCENT)
+  label:SetPoint("LEFT", 0, 0)
+  if label.SetWordWrap then label:SetWordWrap(false) end
+  head.label = label
+  local pill = CreateFrame("Frame", nil, head)
+  pill:SetHeight(16)
+  pill:SetPoint("LEFT", label, "RIGHT", 6, 0)
+  pill.bg = T.Area(pill, "chipFill", "BACKGROUND")
+  pill.bg:SetAllPoints()
+  pill.edge = T.Outline(pill, "inkRim")
+  pill.text = ink(pill:CreateFontString(nil, "OVERLAY", T.font.small), INK)
+  pill.text:SetJustifyH("CENTER")
+  pill.text:SetPoint("CENTER", 0, 0)
+  if pill.text.SetWordWrap then pill.text:SetWordWrap(false) end
+  head.pill = pill
+  local rule = T.Area(head, "inkRule", "ARTWORK")
+  rule:SetHeight(1)
+  rule:SetPoint("LEFT", pill, "RIGHT", 8, 0)
+  rule:SetPoint("RIGHT", head, "RIGHT", -EDGE, 0)
+  head.rule = rule
+  function head:SetHeader(title, countText, fullText)
+    self.text = fullText or title or ""
+    self.label:SetText(title or fullText or "")
+    self.label:SetWidth(math.max(20, math.ceil(T.TextWidth(self.label) or 40)))
+    local hasCount = countText and countText ~= ""
+    self.pill:SetShown(hasCount)
+    if hasCount then
+      self.pill.text:SetText(countText)
+      self.pill:SetWidth(math.max(24, math.ceil((T.TextWidth(self.pill.text) or 20) + 12)))
+      self.rule:ClearAllPoints()
+      self.rule:SetPoint("LEFT", self.pill, "RIGHT", 8, 0)
+      self.rule:SetPoint("RIGHT", self, "RIGHT", -EDGE, 0)
+    else
+      self.rule:ClearAllPoints()
+      self.rule:SetPoint("LEFT", self.label, "RIGHT", 8, 0)
+      self.rule:SetPoint("RIGHT", self, "RIGHT", -EDGE, 0)
+    end
+  end
+  function head:GetText() return self.text end
+  Book.heads[i] = head
+  return head
 end
 
 local KIND_LIST = { "places", "people", "items", "quests", "topics" }
@@ -1369,7 +1436,7 @@ renderVisible = function(force)
       head:ClearAllPoints()
       head:SetPoint("TOPLEFT", EDGE, -h.y)
       head:SetWidth(layout.width - EDGE)
-      head:SetText(h.text)
+      head:SetHeader(h.title, h.count, h.text)
       head:Show()
     end
   end
@@ -1624,7 +1691,7 @@ local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
     lm:SetShown(showLoreMap and true or false)
     if showLoreMap then
       lm:ClearAllPoints()
-      lm:SetPoint("TOPRIGHT", sb, "TOPLEFT", -6, -1)
+      lm:SetPoint("TOPRIGHT", sb, "TOPLEFT", -6, 0)
       leftMost = lm
     end
   end
@@ -1765,6 +1832,7 @@ local function refreshStoryline(ck)
     Book.playStory:ClearAllPoints()
     Book.playStory:SetPoint("TOPLEFT", 0, 0)
   end
+  Book.UpdateListen()
   Book.chips:SetHeight(playable and 24 or 1)
   local cw = math.max(200, (Book.scroll:GetWidth() or 300) - 4)
   Book.content:SetWidth(cw)
@@ -1857,6 +1925,7 @@ function Book.RefreshPage(cachedCount)
   local showPlayNew = newPlayable and not filtered
   Book.playNew:SetShown(showPlayNew)
   Book.playThese:SetShown(playable and not showPlayNew)
+  Book.UpdateListen()
   -- Counts: the chapter's here, and per kind above each row of cards (a search, New pages or a storyline: what's
   -- listed, since a storyline never says how many pages it has).
   local plain = ck == SEARCH or ck == NEW or ck == Book.NONE or Book.extra[ck]
@@ -1934,9 +2003,10 @@ function Book.RefreshPage(cachedCount)
     local g = groups[kind]
     if g then
       local kc = counts and counts.kinds[kind]
+      local countText = kc and string.format(L["%d of %d"], kc.found, kc.total) or tostring(#g)
       local headText = kc and string.format(L["%s %d of %d"], kindLabel(kind), kc.found, kc.total)
         or (kindLabel(kind) .. " " .. #g)
-      layout.headers[#layout.headers + 1] = { y = top, text = headText }
+      layout.headers[#layout.headers + 1] = { y = top, text = headText, title = kindLabel(kind), count = countText }
       top = top + HEAD_H
       local rowTop = top + EDGE
       local rowCount = math.ceil(#g / cols)
@@ -2042,6 +2112,45 @@ end
 function Book.OnTab()
   local tab = ns.UI.tab
   return tab == "found" or tab == "story"
+end
+
+-- Instant 0ms refresh of Found play-vs-stop triggers & visible cards (LOR-1905 7A).
+local QUEST_DIALOGUE_PASSAGES = { detail = true, progress = true, complete = true, objectives = true }
+
+local function keyMatchesPlayback(k, pid, pkey)
+  if pid == k or pkey == k then return true end
+  if type(pkey) ~= "string" or type(k) ~= "string" then return false end
+  local n = #k
+  if pkey:sub(1, n + 1) ~= (k .. "#") then return false end
+  local suf = pkey:sub(n + 2)
+  return suf == "title"
+    or suf:match("^section%d+$") ~= nil
+    or (k:match("^quest:%d+$") ~= nil and QUEST_DIALOGUE_PASSAGES[suf] == true)
+end
+
+local function keysPlaying(keys)
+  local UI = ns.UI
+  if not (UI and UI.speaking and type(keys) == "table") then return false end
+  local pid, pkey = UI.playingId, UI.playingKey
+  for _, k in ipairs(keys) do
+    if keyMatchesPlayback(k, pid, pkey) then return true end
+  end
+  return false
+end
+
+function Book.UpdateListen()
+  if not Book.Visible() then return end
+  for _, b in ipairs({ Book.playThese, Book.playNew, Book.playStory }) do
+    if b and b:IsShown() and b._keysOf then
+      local playing = keysPlaying(b._keysOf())
+      T.SetStopButton(b, playing, b._idleLabel, "primary")
+    elseif b and b._isPlaying then
+      T.SetStopButton(b, false, b._idleLabel, "primary")
+    end
+  end
+  if ns.BookCards and ns.BookCards.UpdateListen then
+    ns.BookCards.UpdateListen()
+  end
 end
 
 -- A page found, opened or heard: the bookmark's count now, the lists a moment later (many can arrive at once).

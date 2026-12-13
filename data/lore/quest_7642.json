@@ -60,11 +60,8 @@
   "stratholme holy water"
  ],
  "related": [
-  "quest:1700",
   "subzone:dwarven-district",
-  "subzone:stratholme-classic",
-  "quest:6031",
-  "quest:7630"
+  "subzone:stratholme-classic"
  ],
  "style": 2,
  "attribution": [

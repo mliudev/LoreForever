@@ -722,14 +722,42 @@ local function welcome()
   end
 end
 
-local SVC_INTERACTIONS = { "Merchant", "Trainer", "Taxi", "Banker", "Auctioneer", "GuildBanker", "Stablemaster", "Binder" }
-local function isServiceInteraction(kind)
+local SVC_INTERACTION_ROLES = {
+  Merchant = "merchant",
+  Trainer = "trainer",
+  Taxi = "taxi",
+  Banker = "banker",
+  Auctioneer = "auctioneer",
+  GuildBanker = "guildbanker",
+  Stablemaster = "stable",
+  Binder = "binder",
+}
+local SVC_SHOW_EVENTS = {
+  MERCHANT_SHOW = "merchant",
+  TRAINER_SHOW = "trainer",
+  TAXIMAP_OPENED = "taxi",
+  BANKFRAME_OPENED = "banker",
+  AUCTION_HOUSE_SHOW = "auctioneer",
+  GUILDBANKFRAME_OPENED = "guildbanker",
+  STABLE_SHOW = "stable",
+  BINDER_CONFIRM = "binder",
+}
+local SVC_CLOSE_EVENTS = {
+  MERCHANT_CLOSED = "merchant",
+  TRAINER_CLOSED = "trainer",
+  TAXIMAP_CLOSED = "taxi",
+  BANKFRAME_CLOSED = "banker",
+  AUCTION_HOUSE_CLOSED = "auctioneer",
+  GUILDBANKFRAME_CLOSED = "guildbanker",
+  STABLE_CLOSED = "stable",
+}
+local function serviceInteractionRole(kind)
   local E = _G.Enum and _G.Enum.PlayerInteractionType
-  if type(E) ~= "table" or kind == nil then return false end
-  for _, name in ipairs(SVC_INTERACTIONS) do
-    if E[name] ~= nil and E[name] == kind then return true end
+  if type(E) ~= "table" or kind == nil then return nil end
+  for name, role in pairs(SVC_INTERACTION_ROLES) do
+    if E[name] ~= nil and E[name] == kind then return role end
   end
-  return false
+  return nil
 end
 
 events:SetScript("OnEvent", function(_, event, arg1, ...)
@@ -880,18 +908,16 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
       end
       ns.Voice.OnTalkOver()
     end)
-  elseif event == "MERCHANT_SHOW" or event == "TRAINER_SHOW" or event == "TAXIMAP_OPENED"
-      or event == "BANKFRAME_OPENED" or event == "AUCTION_HOUSE_SHOW" or event == "GUILDBANKFRAME_OPENED"
-      or event == "STABLE_SHOW" or event == "BINDER_CONFIRM" then
-    if ns.NpcGreetings then ns.NpcGreetings.OnShow("svc") end
+  elseif SVC_SHOW_EVENTS[event] then
+    if ns.NpcGreetings then ns.NpcGreetings.OnShow(SVC_SHOW_EVENTS[event]) end
   elseif event == "PLAYER_INTERACTION_MANAGER_FRAME_SHOW" then
-    if ns.NpcGreetings and isServiceInteraction(arg1) then ns.NpcGreetings.OnShow("svc") end
-  elseif event == "MERCHANT_CLOSED" or event == "TRAINER_CLOSED" or event == "TAXIMAP_CLOSED"
-      or event == "BANKFRAME_CLOSED" or event == "AUCTION_HOUSE_CLOSED" or event == "GUILDBANKFRAME_CLOSED"
-      or event == "STABLE_CLOSED" then
-    if ns.NpcGreetings then ns.NpcGreetings.OnClosing("svc") end
+    local role = serviceInteractionRole(arg1)
+    if ns.NpcGreetings and role then ns.NpcGreetings.OnShow(role) end
+  elseif SVC_CLOSE_EVENTS[event] then
+    if ns.NpcGreetings then ns.NpcGreetings.OnClosing(SVC_CLOSE_EVENTS[event]) end
   elseif event == "PLAYER_INTERACTION_MANAGER_FRAME_HIDE" then
-    if ns.NpcGreetings and isServiceInteraction(arg1) then ns.NpcGreetings.OnClosing("svc") end
+    local role = serviceInteractionRole(arg1)
+    if ns.NpcGreetings and role then ns.NpcGreetings.OnClosing(role) end
   elseif event == "ITEM_TEXT_READY" then
     ns.Voice.ReadBookPage()   -- a book, letter or plaque page is showing
     ns.Hooks.UpdateBookButton()
@@ -1255,6 +1281,45 @@ SlashCmdList.LOREFOREVER = function(msg)
   elseif cmd == "debug" then
     ns.debug = not ns.debug
     say("debug " .. (ns.debug and "on" or "off"))
+  elseif cmd == "previewmaps" or cmd:match("^previewmaps%s") or cmd == "qa maps" or cmd:match("^qa%s+maps%s") then
+    local arg = cmd:match("^previewmaps%s*(.-)$") or cmd:match("^qa%s+maps%s*(.-)$") or ""
+    arg = arg:match("^%s*(.-)%s*$")
+    local function refreshPreview()
+      if ns.Road and ns.Road.RefreshSide then ns.Road.RefreshSide() end
+      if ns.Road and ns.Road.ChapterOpen and ns.Road.ChapterOpen() then ns.Road.RefreshChapter() end
+      if ns.DungeonMap and ns.DungeonMap.RefreshBigMap then ns.DungeonMap.RefreshBigMap() end
+    end
+    if arg == "" then
+      ns.previewMaps = not ns.previewMaps
+      if not ns.previewMaps then ns.previewMapsFull = nil end
+      refreshPreview()
+      say("previewmaps " .. (ns.previewMaps and "on" or "off"))
+    elseif arg == "on" then
+      ns.previewMaps, ns.previewMapsFull = true, nil
+      refreshPreview()
+      say("previewmaps on")
+    elseif arg == "off" then
+      ns.previewMaps, ns.previewMapsFull = nil, nil
+      refreshPreview()
+      say("previewmaps off")
+    elseif arg == "full" then
+      ns.previewMaps, ns.previewMapsFull = true, true
+      refreshPreview()
+      say("previewmaps full on")
+    else
+      local full = false
+      if arg:match("^full%s+") then full = true; arg = arg:gsub("^full%s+", "")
+      elseif arg:match("%s+full$") then full = true; arg = arg:gsub("%s+full$", "") end
+      local ck = ns.DungeonMap and ns.DungeonMap.FindChapter and ns.DungeonMap.FindChapter(arg)
+      if ck then
+        ns.previewMaps = true
+        if full then ns.previewMapsFull = true end
+        ns.DungeonMap.OpenChapter(ck, { mode = "atlas" })
+        refreshPreview()
+      else
+        say("Unknown dungeon map: " .. arg)
+      end
+    end
   elseif cmd == "qa" then
     ns.SelfTest.Run()   -- release QA in the game (SelfTest.lua); not in /lore help
   else
