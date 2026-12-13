@@ -42,6 +42,19 @@
       "live": false
     },
     {
+      "key": "korean",
+      "name": "Lore Forever - Korean",
+      "about": "Korean translations",
+      "from": "LoreForever_Lang_koKR-{v}.zip",
+      "folders": ["LoreForever_Lang_koKR"],
+      "file": "Lore Forever Korean {v}",
+      "core": "optional",
+      "requires": [],
+      "id": 1871921,
+      "slug": "lore-forever-korean",
+      "live": false
+    },
+    {
       "key": "ukua-narration",
       "name": "Lore Forever - Ukrainian Narration",
       "about": "Pekelnyj / UALL's Ukrainian narration: zone stories and answers",
@@ -1474,6 +1487,34 @@
       "id": 1793020,
       "slug": "lore-forever-female-chinese-item-and-quest-stories",
       "live": true,
+      "min_days": 1
+    },
+    {
+      "key": "male-kokr",
+      "name": "Lore Forever - Korean Narration (Male Narrator)",
+      "about": "the male narrator in Korean: zone and place stories",
+      "from": "LoreForever_Voice_Default_koKR.zip",
+      "folders": ["LoreForever_Voice_Default_koKR"],
+      "file": "Lore Forever male narrator, Korean {v}",
+      "core": "optional",
+      "requires": [],
+      "id": 1871926,
+      "slug": "lore-forever-korean-narration-male-narrator",
+      "live": false,
+      "min_days": 1
+    },
+    {
+      "key": "female-kokr",
+      "name": "Lore Forever - Korean Narration (Female Narrator)",
+      "about": "the female narrator in Korean: zone and place stories",
+      "from": "LoreForever_Voice_Female_koKR.zip",
+      "folders": ["LoreForever_Voice_Female_koKR"],
+      "file": "Lore Forever female narrator, Korean {v}",
+      "core": "optional",
+      "requires": [],
+      "id": 1871929,
+      "slug": "lore-forever-korean-narration-female-narrator",
+      "live": false,
       "min_days": 1
     },
     {
