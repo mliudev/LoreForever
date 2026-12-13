@@ -142,6 +142,7 @@ RELEASE_PACKS: tuple[str, ...] = (
     "LoreForever_Voice_Default_MoreQuests3_zhCN",
     "LoreForever_Voice_Female_MoreQuests3_zhCN",
     "LoreForever_Voice_Default_koKR",
+    "LoreForever_Voice_Female_koKR",
     "LoreForever_Voice_Default_Quests_deDE",
     "LoreForever_Voice_Female_Quests_deDE",
     "LoreForever_Voice_Default_Quests_esES",

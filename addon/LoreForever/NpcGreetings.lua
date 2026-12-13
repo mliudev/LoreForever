@@ -17,6 +17,17 @@ local CHILD_MODELS = {
   [124456] = "child-female-human",
   [124495] = "child-male-human",
 }
+local SERVICE_KINDS = {
+  svc = true,
+  merchant = true,
+  trainer = true,
+  taxi = true,
+  banker = true,
+  auctioneer = true,
+  guildbanker = true,
+  stable = true,
+  binder = true,
+}
 
 local clipsByVoice = {}
 local voicesByRG = {}
@@ -297,7 +308,7 @@ local function spokenActive(kind)
     if (V.SpokenSpeaking and V.SpokenSpeaking()) or (V.InSpokenGrace and V.InSpokenGrace()) then
       return true
     end
-    if kind ~= "svc" and V.SpokenAnyActive and V.SpokenAnyActive() then return true end
+    if not SERVICE_KINDS[kind] and V.SpokenAnyActive and V.SpokenAnyActive() then return true end
     return false
   end
   return V.otherVoice ~= nil
@@ -407,7 +418,8 @@ function NG.OnShow(kind)
     activeNpc = { guid = guid, npcId = npcId, npcName = npcName, voiceKey = voiceId, set = set, openedAt = now() }
     if sameWindowNpc or not canPlay(kind) then return end
     if set and not allMuted(set.greet) then return end
-    played = playClip(voiceId, kind == "svc" and "svc" or "greet", guid, nil)
+    local clipCat = (kind == "merchant" or kind == "svc") and "svc" or "greet"
+    played = playClip(voiceId, clipCat, guid, nil)
   end
   local syncVoice, syncSet = resolveVoiceWithSet("npc", handleVoice)
   if syncVoice then

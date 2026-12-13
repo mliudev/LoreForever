@@ -55,23 +55,131 @@ function Road.Seals(ck, stampIdx, stampStore, stampStr)
   return out
 end
 
--- The Road's chapters: the zones you've found pages in, in the order you reached them (Of Azeroth isn't a place).
-local roadChaptersOut, roadChaptersSrc, roadChaptersHere
+-- The Road's chapters: the zones you've found pages in (plus visited DungeonMaps chapters even before they have
+-- Found entries, and all DungeonMaps chapters when ns.previewMaps is enabled), in the order you reached them.
+local roadChaptersOut, roadChaptersSig, roadChaptersHere
+local function countKeys(t)
+  local n = 0
+  if type(t) == "table" then for _ in pairs(t) do n = n + 1 end end
+  return n
+end
+
 function Road.Chapters()
   local raw = ns.Book.Chapters()
-  if roadChaptersOut and roadChaptersSrc == raw then return roadChaptersOut, roadChaptersHere end
-  local out, here = {}, nil
+  local J, DM = ns.Journey, ns.DungeonMap
+  local char = J and J.Char and J.Char() or nil
+  local hereZone = (ns.Context and ns.Context.Place and ns.Context.Place().zone) or ""
+  local sig = table.concat({
+    tostring(raw), tostring(char),
+    char and char.events and #char.events or 0,
+    J and J.eventRev or 0,
+    countKeys(char and char.zones),
+    countKeys(char and char.seen and char.seen.place),
+    countKeys(char and char.seen and char.seen.boss),
+    ns.previewMaps and 1 or 0,
+    tostring(ns.DungeonMaps),
+    tostring(hereZone),
+  }, "|")
+  if roadChaptersOut and roadChaptersSig == sig then return roadChaptersOut, roadChaptersHere end
+
+  local out, seen, here = {}, {}, nil
   for _, row in ipairs(raw) do
-    if row.count and row.ck:sub(1, 1) ~= "*" then out[#out + 1] = row end
+    if row.count and row.ck:sub(1, 1) ~= "*" then
+      out[#out + 1] = row
+      seen[row.ck] = true
+    end
     if row.here then here = row.ck end
   end
+
+  local dmChapters = ns.DungeonMaps and ns.DungeonMaps.chapters
+  if dmChapters and DM and DM.MatchesZone then
+    local lower = ns.Engine and ns.Engine.lower or string.lower
+    local function noteFirst(cur, val)
+      local t = tonumber(val)
+      if t and t > 0 and (not cur or t < cur) then return t end
+      return cur
+    end
+    local extra = {}
+    for ck, chData in pairs(dmChapters) do
+      if not seen[ck] then
+        local visited, firstT = false, nil
+        if hereZone ~= "" and DM.MatchesZone(ck, hereZone) then
+          visited = true
+          if not here then here = ck end
+        end
+        for zn, zVal in pairs((char and char.zones) or {}) do
+          if DM.MatchesZone(ck, zn) then
+            visited = true
+            firstT = noteFirst(firstT, type(zVal) == "table" and (zVal.first or zVal.t) or zVal)
+          end
+        end
+        for _, e in ipairs((char and char.events) or {}) do
+          if type(e) == "table" and e.k ~= "logout" and e.k ~= "sync" and DM.MatchesZone(ck, e.z) then
+            visited = true
+            firstT = noteFirst(firstT, e.t)
+          end
+        end
+        for pk, stamp in pairs((char and char.seen and char.seen.place) or {}) do
+          local zn = type(pk) == "string" and (pk:match("^(.-)|") or pk)
+          if zn and DM.MatchesZone(ck, zn) then
+            visited = true
+            firstT = noteFirst(firstT, stamp)
+          end
+        end
+        local seenBoss = char and char.seen and char.seen.boss
+        if seenBoss then
+          for _, bName in ipairs(chData.bosses or {}) do
+            if seenBoss[bName] then
+              visited = true
+              firstT = noteFirst(firstT, seenBoss[bName])
+            end
+          end
+          for bName, stamp in pairs(seenBoss) do
+            local ak = chData.names and chData.names[lower(bName)]
+            local a = ak and chData.anchors and chData.anchors[ak]
+            if a and a.k == "boss" then
+              visited = true
+              firstT = noteFirst(firstT, stamp)
+            end
+          end
+        end
+        if visited then
+          extra[#extra + 1] = {
+            ck = ck,
+            label = ns.Book.ChapterName(ck),
+            count = { found = 0, total = 0, heard = 0, first = firstT, kinds = {} },
+            here = (ck == here) or nil,
+          }
+          seen[ck] = true
+        end
+      end
+    end
+    for _, row in ipairs(extra) do out[#out + 1] = row end
+  end
+
   -- (where you stand, with nothing found there yet, comes last)
   table.sort(out, function(a, b)
     local fa, fb = a.count.first or math.huge, b.count.first or math.huge
     if fa ~= fb then return fa < fb end
     return a.label < b.label
   end)
-  roadChaptersOut, roadChaptersSrc, roadChaptersHere = out, raw, here
+
+  if ns.previewMaps and dmChapters then
+    local prevRows = {}
+    for ck in pairs(dmChapters) do
+      if not seen[ck] then
+        prevRows[#prevRows + 1] = {
+          ck = ck,
+          label = ns.Book.ChapterName(ck),
+          count = { found = 0, total = 0, heard = 0, kinds = {} },
+        }
+      end
+    end
+    table.sort(prevRows, function(a, b) return a.label < b.label end)
+    for _, row in ipairs(prevRows) do out[#out + 1] = row end
+  end
+
+  roadChaptersOut, roadChaptersSig, roadChaptersHere = out, sig, here
   return out, here
 end
 
@@ -172,6 +280,7 @@ end
 
 local function sealText(kind, s)
   if kind == "places" then
+    if s.total == 0 then return L["Every place found: nothing recorded here yet"] end
     return s.done and L["Every place found: sealed"] or string.format(L["Every place found: %d left"], s.total - s.found)
   end
   if s.total == 0 then return L["Every story heard: nothing recorded here yet"] end
@@ -256,7 +365,8 @@ function Road.RefreshSide()
   if not l then return end
   local idx, store, stamp = ns.Book.DataStamp()
   local chapters, here = Road.Chapters()
-  local sig = table.concat({ tostring(idx), tostring(store), stamp, tostring(here or "") }, "|")
+  local sig = table.concat({ tostring(idx), tostring(store), stamp, tostring(here or ""),
+    ns.previewMaps and 1 or 0, ns.previewMapsFull and 1 or 0, #chapters, tostring(chapters) }, "|")
   if l.sig == sig and l.rowCount then
     for i = 1, l.rowCount do
       local r = l.rows[i]
@@ -437,8 +547,14 @@ end
 -- One zone's chapter, as the page shows it.
 function Road.Chapter(ck)
   local chapters = Road.Chapters()
-  local n
-  for i, c in ipairs(chapters) do if c.ck == ck then n = i end end
+  local n, rowFirst
+  for i, c in ipairs(chapters) do
+    if c.ck == ck then
+      n = i
+      rowFirst = c.count and c.count.first
+      break
+    end
+  end
   local c = ns.Book.Index().chapters[ck]
   local first, last, level
   for _, k in ipairs(c and c.keys or {}) do
@@ -448,6 +564,7 @@ function Road.Chapter(ck)
       if not last or f.t > last then last = f.t end
     end
   end
+  if not first and rowFirst and rowFirst > 0 then first = rowFirst end
   return { ck = ck, name = ns.Book.ChapterName(ck), n = n, first = first, last = last, level = level,
     count = ns.Book.Count(ck), seals = Road.Seals(ck) }
 end
@@ -673,7 +790,8 @@ function Road.RefreshChapter()
   local trailPts = J.TrailPoints and J.TrailPoints(ch) or {}
   local trailLastT = trailPts[#trailPts] and trailPts[#trailPts].t or 0
   c.sig = table.concat({ ck, ch and ch.events and #ch.events or 0, J.eventRev or 0, #trailPts, trailLastT,
-    d.n or 0, d.count.found, d.count.heard, stamp, tostring(Road.backTo and Road.backTo.label or "") }, "|")
+    d.n or 0, d.count.found, d.count.heard, stamp, tostring(Road.backTo and Road.backTo.label or ""),
+    ns.previewMaps and 1 or 0, ns.previewMapsFull and 1 or 0 }, "|")
   if c.renderedSig == c.sig and c.renderedW == pw and c.renderedH == ph then return end
 
   -- The header: the zone, where it comes in your road, and optional Back button when jumped from Found/Page.
@@ -757,8 +875,10 @@ function Road.RefreshChapter()
       k.hit:SetSize(cell - 4, textH(k.label, 11) + 2 + textH(k.value) + 4)
     end
   end
-  local rows = math.ceil(#shown / cols)
-  y = y + rows * rowH + (rows - 1) * 6 + 12
+  if #shown > 0 then
+    local rows = math.ceil(#shown / cols)
+    y = y + rows * rowH + (rows - 1) * 6 + 12
+  end
   put(c.sealHead, p, PAD, y, lw)
   y = y + textH(c.sealHead, 11) + 6
   for i, s in ipairs(c.seals) do
@@ -849,7 +969,8 @@ function Road.LayoutMoments(c, ck, zoneName, y, w)
     shown = c.momentsShown
   else
     local list = J.List and try(J.List, "all", function(_, _, zone)
-      return zone ~= nil and engine and engine:ZoneKey(zone) == ck
+      return zone ~= nil and ((engine and engine:ZoneKey(zone) == ck)
+        or (ns.DungeonMap and ns.DungeonMap.MatchesZone and ns.DungeonMap.MatchesZone(ck, zone)))
     end, most) or {}
     shown = {}
     for _, it in ipairs(list) do

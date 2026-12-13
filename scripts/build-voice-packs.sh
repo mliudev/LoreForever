@@ -354,8 +354,9 @@ DOWNLOADS = {
     # Brazilian Portuguese (LOR-567): both recast in native voices; the male narrator is back 10/19, the female one 10/21.
     "LoreForever_Voice_Default_ptBR": (["LoreForever_Voice_Default_ptBR"], "Male narrator: Português {v}"),
     "LoreForever_Voice_Female_ptBR": (["LoreForever_Voice_Female_ptBR"], "Female narrator: Português {v}"),
-    # Korean MVP (LOR-1859): single standalone core pack. Skipped until recorded.
+    # Korean MVP (LOR-1859): standalone core packs (male + female narrators).
     "LoreForever_Voice_Default_koKR": (["LoreForever_Voice_Default_koKR"], "Male narrator: 한국어 {v}"),
+    "LoreForever_Voice_Female_koKR": (["LoreForever_Voice_Female_koKR"], "Female narrator: 한국어 {v}"),
     # Their quest dialogue in those languages, the game's own quest text (LOR-226): one zip per narrator and language
     # (~320-390 MB at 48 kbps; lore.voicepack quests --locale refuses one over the limit). Skipped until recorded.
     "LoreForever_Voice_Default_Quests_deDE": (["LoreForever_Voice_Default_Quests_deDE"],

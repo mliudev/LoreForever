@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "The Camp by the Altar",
-   "body": "Near the Altar of Storms in the Burning Steppes, Mor'zul Bloodbringer keeps his camp and studies the dark energies of that place. You have been sent to seek him out because your command of otherworldly beings has grown strong enough for a far greater prize. Summoning a dreadsteed of Xoroth from its home is no small matter, and Mor'zul warns that mastering one will cost blood, sweat, and gold.",
+   "body": "By the Altar of Storms in the Burning Steppes, Mor'zul Bloodbringer keeps his camp. Your command of otherworldly beings has grown strong enough to pursue an infamous dreadsteed. Summoning the beast from its home calls for great power and resources, and Mor'zul can guide you from here.",
    "spoiler": 0
   }
  ],
@@ -68,8 +68,7 @@
   "zone:burningsteppes",
   "subzone:altar-of-storms-burning-steppes",
   "topic:warlock",
-  "quest:7631",
-  "quest:81885"
+  "quest:7631"
  ],
  "style": 2,
  "attribution": [

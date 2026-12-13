@@ -522,21 +522,44 @@ function UI.RestartTransport(target)
   return started
 end
 
--- Whether a target is what plays now: the same recording, started here or somewhere else. A quest's playlist item
--- shares its lore entry's id, but plays the quest giver's words: those must not turn the lore answer's Listen to Stop.
+-- Whether a target is what plays now: the same recording, started here or somewhere else. Quest passage keys
+-- (#detail/#progress/#complete/#objectives) match quest:<id> for unified bubble/card triggers; Page.lua keeps
+-- its separate "Listen to the story" pill idle while the quest giver speaks.
+local QUEST_DIALOGUE_PASSAGES = {
+  detail = true,
+  progress = true,
+  complete = true,
+  objectives = true,
+}
+
+local function questPassageSuffix(key, prefix)
+  if type(key) ~= "string" or type(prefix) ~= "string" then return nil end
+  if key:sub(1, #prefix + 1) ~= (prefix .. "#") then return nil end
+  local suf = key:sub(#prefix + 2)
+  return QUEST_DIALOGUE_PASSAGES[suf] and suf or nil
+end
+
 local function hasPassageKey(t, key)
-  if type(t and t.passages) ~= "table" or type(key) ~= "string" then return false end
+  if type(t) ~= "table" or type(key) ~= "string" then return false end
+  if t.title and t.title.id == key then return true end
+  if type(t.passages) ~= "table" then return false end
   for _, p in ipairs(t.passages) do
     if p.id == key then return true end
   end
   return false
 end
 
+local function matchQuestPassage(tKey, playingKey)
+  if type(tKey) ~= "string" or not tKey:match("^quest:%d+$") then return false end
+  return questPassageSuffix(playingKey, tKey) ~= nil
+end
+
 function UI.IsPlayingTarget(t)
   if not (UI.speaking and t) then return false end
-  local matchKey = UI.playingKey == t.key or hasPassageKey(t, UI.playingKey)
+  local qMatch = matchQuestPassage(t.key, UI.playingKey)
+  local matchKey = UI.playingKey == t.key or hasPassageKey(t, UI.playingKey) or qMatch
   if UI.playingKey and not matchKey then return false end
-  if UI.playingId == t.id then return true end
+  if UI.playingId == t.id or qMatch then return true end
   return t.key ~= t.id and matchKey and ns.Voice.HasAudio(UI.playingKey or t.key)
 end
 
@@ -544,10 +567,10 @@ end
 -- carries on by itself after something played by hand (LOR-1176; Mike, 11/5: "Should carry on by itself"), and a paused
 -- one stays paused. The playlist's own current item resumes it. What starts by itself never comes over a playing
 -- playlist (Voice.lua's rules), and pauses it if it ever does.
-function UI.ListenTo(target)
+function UI.ListenTo(target, forcePlay)
   if not target then return end
   local pl = UI.pl
-  if UI.IsPlayingTarget(target) then return UI.StopAll(true) end
+  if not forcePlay and UI.IsPlayingTarget(target) then return UI.StopAll(true) end
   local cur = pl.items[pl.pos]
   -- A quest page's playlist item has its lore entry's id, but pressing Listen on that lore starts another recording.
   if cur and cur.id == target.id and not cur.pages then
@@ -653,12 +676,12 @@ end
 
 -- Play an entry's narration and show its story in the chat, so what you hear is always on screen. Pressing it
 -- again while it plays stops it (without posting the story twice).
-function UI.PlayEntry(key, asked)
+function UI.PlayEntry(key, asked, forcePlay)
   local t = UI.EntryTarget(key)
   if not t then return end
-  if UI.IsPlayingTarget(t) then return UI.ListenTo(t) end
+  if not forcePlay and UI.IsPlayingTarget(t) then return UI.ListenTo(t) end
   t.asked = asked
-  UI.ListenTo(t)
+  UI.ListenTo(t, forcePlay)
 end
 
 
@@ -1619,6 +1642,17 @@ end
 -- handed it in once you have, as one playlist item that plays now, after the item you were on. Pressed on purpose, so it
 -- plays with Speak quest dialogue off (that setting is for what plays by itself): UI.QuestPageClip, asked. Pressing it
 -- while it plays stops it. Returns true when it plays or stopped; false when nothing of it is recorded.
+function UI.IsPlayingQuestDialogue(qid)
+  qid = tonumber(qid)
+  if not (qid and UI.speaking) then return false end
+  local pl = UI.pl
+  local cur = pl and pl.items and pl.items[pl.pos]
+  local key = UI.engine and UI.engine.db and UI.engine.db.index.quest[qid]
+  local id = key or ("quest:" .. qid)
+  if UI.playingId == id and cur and cur.id == id and cur.pages then return true end
+  return questPassageSuffix(UI.playingKey, "quest:" .. qid) ~= nil
+end
+
 function UI.PlayQuestDialogue(qid)
   qid = tonumber(qid)
   if not (qid and UI.engine) then return false end

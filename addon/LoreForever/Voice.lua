@@ -3364,11 +3364,17 @@ end
 -- It settles first, so walking from one quest giver to the next doesn't start it.
 function Voice.OnTalkOver()
   if Voice.shuttingDown then return end
-  if not talking() and Voice.SpokenTimingAvailable() and Voice.spokenSawNpcWindow then
-    local sawKind = Voice.spokenSawNpcWindow
-    Voice.spokenSawNpcWindow = nil
-    if Voice.SpokenAnyActive and Voice.SpokenAnyActive(type(sawKind) == "string" and sawKind or nil) then
-      Voice.StartSpokenDispatchGrace()
+  if not talking() then
+    if Voice.SpokenTimingAvailable() and Voice.spokenSawNpcWindow then
+      local sawKind = Voice.spokenSawNpcWindow
+      Voice.spokenSawNpcWindow = nil
+      if Voice.SpokenAnyActive and Voice.SpokenAnyActive(type(sawKind) == "string" and sawKind or nil) then
+        Voice.StartSpokenDispatchGrace()
+      elseif ns.Strip and ns.Strip.Touch then
+        ns.Strip.Touch()
+      end
+    elseif Voice.otherVoice and ns.Strip and ns.Strip.Touch then
+      ns.Strip.Touch()
     end
   end
   local token = {}
@@ -3376,12 +3382,18 @@ function Voice.OnTalkOver()
   C_Timer.After(settle(), function()
     if Voice.talkToken ~= token or Voice.shuttingDown then return end
     if not talking() and ns.UI then
-      if ns.UI.pl.holds.othervoice then ns.UI.Release("othervoice") end
+      local released = false
+      if ns.UI.pl.holds.othervoice then
+        ns.UI.Release("othervoice")
+        released = true
+      end
       if ns.UI.pl.holds.spoken and (not Voice.SpokenTimingAvailable()
           or (not Voice.SpokenSpeaking() and not Voice.InSpokenGrace() and not Voice.spokenReleaseToken)) then
         ns.UI.Release("spoken")
+        released = true
       end
       ns.UI.Kick()
+      if released and ns.Strip and ns.Strip.Touch then ns.Strip.Touch() end
       if Voice.RefreshWaitingUI then Voice.RefreshWaitingUI() end
     end
   end)

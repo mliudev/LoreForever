@@ -15,7 +15,8 @@ local MIN_CARD_W, MAX_COLS = 244, 4
 local PORTRAIT_SIZE = 48
 local PORTRAIT_TOP = math.floor((CARD_H - PORTRAIT_SIZE) / 2)
 local BTN_W, BTN_H = 24, 22
-local TILE_SIZE, TILE_GAP = 36, 6
+local TILE_SIZE, TILE_GAP = 40, 6
+local GOLD_PLAQUE = T.color.goldPlaque or { 1.0, 0.847, 0.400, 1 }
 local UNDISC_GAP = 10
 local BUFFER = CARD_H + CARD_GAP
 local FALLBACK_VIEW_H = 350
@@ -144,8 +145,33 @@ local function cardPlayState(key)
   local hasStory = (key and UI.StoryAudio(key)) and true or false
   local canQueue = (key and UI.CanQueue(key)) and true or false
   local action = canQueue and UI.QueueAction(key) or nil
-  local playing = (hasStory and UI.speaking and UI.playingId == key) or action == "stop"
+  local target = hasStory and UI.EntryTarget and UI.EntryTarget(key)
+  local playing = (target and UI.IsPlayingTarget and UI.IsPlayingTarget(target))
+    or (hasStory and UI.speaking and UI.playingId == key)
+    or action == "stop"
   return hasStory, canQueue, action, playing
+end
+
+local function updateCardPlay(c)
+  if not (c and c.key) then return end
+  local hasStory, canQueue, action, playing = cardPlayState(c.key)
+  local playable = hasStory or canQueue
+  local queued = canQueue and action ~= "add"
+  T.Fill(c.bg, playing and "inkNow" or "cardFill")
+  c.playBtn:SetShown(playable)
+  c.queueBtn:SetShown(canQueue)
+  if playable then
+    c.playBtn.arrow:SetShown(not playing)
+    if c.playBtn.arrow.file then c.playBtn.arrow:SetVertexColor(T.rgba(GOLD_PLAQUE)) end
+    if c.playBtn.stop then c.playBtn.stop:SetShown(playing) end
+    if canQueue then
+      T.StylePlaque(c.queueBtn, queued and "wax" or "vellum", 2)
+      c.queueBtn.text:SetText(queued and "-" or "+")
+      local qt = queued and LIGHT or INK
+      c.queueBtn.text:SetTextColor(qt[1], qt[2], qt[3], 1)
+    end
+  end
+  return playable
 end
 
 local function makeCard(i)
@@ -165,7 +191,7 @@ local function makeCard(i)
   portrait:SetSize(PORTRAIT_SIZE, PORTRAIT_SIZE)
   portrait:SetPoint("TOPLEFT", 8, -PORTRAIT_TOP)
   portrait:EnableMouse(false)
-  portrait.rarityEdge = T.Outline(portrait, "inkRim", "OVERLAY", 2, 1)
+  portrait.rarityEdge = T.Outline(portrait, "tileBrass", "OVERLAY", 2, 1)
   portrait.rarityEdge:SetShown(false)
   c.portrait = portrait
 
@@ -185,23 +211,30 @@ local function makeCard(i)
   if T.HasTexture(T.ARROW) then
     arrow:SetTexture(T.ARROW)
     if arrow.SetDesaturated then arrow:SetDesaturated(true) end
-    arrow:SetVertexColor(T.rgba(LIGHT))
+    arrow:SetVertexColor(T.rgba(GOLD_PLAQUE))
+    arrow.file = T.ARROW
   else
-    arrow:SetColorTexture(T.rgba(LIGHT))
+    arrow:SetColorTexture(T.rgba(GOLD_PLAQUE))
     arrow:SetSize(7, 7)
   end
   playBtn.arrow = arrow
+  local stopSq = playBtn:CreateTexture(nil, "OVERLAY")
+  stopSq:SetSize(8, 8)
+  stopSq:SetPoint("CENTER", 0, 0)
+  stopSq:SetColorTexture(T.rgba(GOLD_PLAQUE))
+  stopSq:Hide()
+  playBtn.stop = stopSq
   playBtn:SetScript("OnClick", function()
     if not c.key then return end
-    local hasStory, canQueue, action = cardPlayState(c.key)
-    if action == "stop" then
-      UI.DoQueueAction(c.key)
+    local hasStory, canQueue, action, playing = cardPlayState(c.key)
+    if playing then
+      if action == "stop" then UI.DoQueueAction(c.key) else UI.StopAll(true) end
     elseif hasStory then
       UI.PlayEntry(c.key)
     elseif canQueue then
       Book.Play({ c.key })
     end
-    Book.RefreshPage()
+    BookCards.UpdateListen()
   end)
   playBtn:SetScript("OnEnter", function(self)
     GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
@@ -224,6 +257,8 @@ local function makeCard(i)
   qhl:SetColorTexture(1, 0.92, 0.72, 0.22)
   local qText = queueBtn:CreateFontString(nil, "OVERLAY", T.font.label)
   qText:SetPoint("CENTER", 0, 0)
+  qText:SetJustifyH("CENTER")
+  qText:SetJustifyV("MIDDLE")
   if qText.SetShadowColor then qText:SetShadowColor(0, 0, 0, 0) end
   queueBtn.text = qText
   queueBtn:SetScript("OnClick", function()
@@ -327,26 +362,20 @@ local function setCard(c, it, done, ck)
   c.portrait:SetKind(iconKind)
   c.portrait:SetState(sealed and { sealed = true } or "found")
   local rc = Book.RarityInk(it.key)
-  c.portrait.edge:SetColor("inkRim")
-  if rc then c.portrait.rarityEdge:SetColor({ rc[1] * 0.85, rc[2] * 0.85, rc[3] * 0.85, 1 }) end
+  c.portrait.edge:SetColor("tileBrass")
+  if rc then
+    local q = ns.Collection and ns.Collection.Quality and ns.Collection.Quality(it.key)
+    local qc = q and ITEM_QUALITY_COLORS and ITEM_QUALITY_COLORS[q]
+    if qc then
+      c.portrait.rarityEdge:SetColor({ qc.r, qc.g, qc.b, 1 })
+    else
+      c.portrait.rarityEdge:SetColor({ math.min(1, rc[1] * 1.45 + 0.18), math.min(1, rc[2] * 1.45 + 0.18), math.min(1, rc[3] * 1.45 + 0.18), 1 })
+    end
+  end
   c.portrait.rarityEdge:SetShown(rc ~= nil)
 
   -- Play / Queue buttons (only when narrated/playable).
-  local hasStory, canQueue, action, playing = cardPlayState(it.key)
-  local playable = hasStory or canQueue
-  local queued = canQueue and action ~= "add"
-  T.Fill(c.bg, playing and "inkNow" or "cardFill")
-  c.playBtn:SetShown(playable)
-  c.queueBtn:SetShown(canQueue)
-  if playable then
-    c.playBtn.arrow:SetVertexColor(T.rgba(playing and T.color.playing or LIGHT))
-    if canQueue then
-      T.StylePlaque(c.queueBtn, queued and "wax" or "vellum", 2)
-      c.queueBtn.text:SetText(queued and "-" or "+")
-      local qt = queued and LIGHT or INK
-      c.queueBtn.text:SetTextColor(qt[1], qt[2], qt[3], 1)
-    end
-  end
+  local playable = updateCardPlay(c)
 
   local rightPad = playable and -(BTN_W + 13) or -8
   local isNew = ns.Collection and ns.Collection.IsNew and ns.Collection.IsNew(it.key) or false
@@ -584,6 +613,12 @@ function BookCards.Render(force)
   renderedFirstCard, renderedLastCard = firstCard, lastCard
   renderedFirstBlank, renderedLastBlank = firstBlank, lastBlank
   BookCards.UpdateFigures()
+end
+
+function BookCards.UpdateListen()
+  for _, c in ipairs(Book.cards or {}) do
+    if c:IsShown() and c.key then updateCardPlay(c) end
+  end
 end
 
 function BookCards.BuildLayout(ck, tiles, cw, version, done, emptyBottom)

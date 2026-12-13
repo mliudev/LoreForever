@@ -183,7 +183,7 @@ function Page.Create(f)
     local key = Page.key
     if not key then return end
     if IsShiftKeyDown and IsShiftKeyDown() then return UI.DoQueueAction(key) end
-    if listen.playing then UI.StopAll(true) else UI.PlayEntry(key) end
+    if listen.playing then UI.StopAll(true) else UI.PlayEntry(key, nil, true) end
   end)
   listen.play.onEnter = function(self)
     GameTooltip:SetOwner(self, "ANCHOR_BOTTOM")
@@ -542,18 +542,31 @@ local function read(content, width, y, key, e)
       local r = T.Button(c, L["Listen to the quest giver"], "paper")
       r:SetHeight(20)
       fitWidth(r, 60)
-      r:SetScript("OnClick", function() if Page.qid then ns.UI.PlayQuestDialogue(Page.qid) end end)
+      r._idleWidth = r:GetWidth()
+      r:SetScript("OnClick", function()
+        if not Page.qid then return end
+        if ns.UI.IsPlayingQuestDialogue and ns.UI.IsPlayingQuestDialogue(Page.qid) then
+          return ns.UI.StopAll(true)
+        end
+        ns.UI.PlayQuestDialogue(Page.qid)
+      end)
       r:SetScript("OnEnter", function(self)
         GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
-        GameTooltip:AddLine(L["Listen to the quest giver"])
+        local playing = Page.qid and ns.UI.IsPlayingQuestDialogue and ns.UI.IsPlayingQuestDialogue(Page.qid)
+        GameTooltip:AddLine(playing and L["Stop narration"] or L["Listen to the quest giver"])
         T.Tip(L["What they said when you took the quest, and when you handed it in."], "tipDim", true)
         GameTooltip:Show()
       end)
       r:SetScript("OnLeave", function() GameTooltip:Hide() end)
       return r
     end)
+    Page.dialogueBtn = b
+    local playing = Page.qid and ns.UI.IsPlayingQuestDialogue and ns.UI.IsPlayingQuestDialogue(Page.qid) or false
+    T.SetStopButton(b, playing, L["Listen to the quest giver"], "vellum")
     b:SetPoint("TOPLEFT", 0, y + 2)
     y = y - 20 - GAP + 2
+  else
+    Page.dialogueBtn = nil
   end
   for _, part in ipairs(kept or {}) do
     y = textLine(content, width, y, part.label, T.font.label, NOTE) + GAP - 4
@@ -811,11 +824,17 @@ end
 function Page.UpdateListen()
   local p, key = Page.listen, Page.key
   if key and Page.IsShown() and ns.UI.HeardWords(key) ~= Page.heard then Page.Layout() end   -- (story: heard words)
+  local qPlaying = false
+  if Page.dialogueBtn and Page.dialogueBtn:IsShown() and Page.qid then
+    qPlaying = ns.UI.IsPlayingQuestDialogue and ns.UI.IsPlayingQuestDialogue(Page.qid) or false
+    T.SetStopButton(Page.dialogueBtn, qPlaying, L["Listen to the quest giver"], "vellum")
+  end
   if not (p and key and p:IsShown()) then return end
   if p.offer then return T.SetPill(p, false, false, false, false) end
   local can = ns.UI.CanQueue(key) and true or false
   local action = can and ns.UI.QueueAction(key)
-  T.SetPill(p, ns.UI.IsPlayingTarget(ns.UI.EntryTarget(key)) or action == "stop", can, action == "remove" or action == "stop", true)
+  local storyPlaying = not qPlaying and (ns.UI.IsPlayingTarget(ns.UI.EntryTarget(key)) or action == "stop")
+  T.SetPill(p, storyPlaying, can, action == "remove" or action == "stop", true)
 end
 
 -- The bookmark Back returns to once no page is behind it (UI.OpenChronicle, after the page opened).

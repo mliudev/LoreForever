@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "The Faded Writ",
-   "body": "Someone has written out an order in faded ink for a single Sniper Scope. The paper lists where to bring it and what they will pay, and it notes that anyone holding the writ may fill it. To settle the deal, you need to gather the scope and carry it to the marked spot with the writ still in hand. Whoever waits there wants no chatter, only the goods.",
+   "body": "Someone has written out an order in faded ink for a single Sniper Scope. The paper lists where to bring it and what they will pay, and it notes that anyone holding the writ may fill it. To settle the deal, you need to gather the scope and carry it to the marked spot with the writ still in hand.",
    "spoiler": 0
   }
  ],
@@ -45,7 +45,7 @@
     "delivery location",
     "who buys the scope"
    ],
-   "answer": "The note gives a delivery spot, which is marked on your map. The buyer there is brief and expects you to hand over the goods and leave."
+   "answer": "The note gives a delivery spot, which is marked on your map."
   }
  ],
  "angles": [],

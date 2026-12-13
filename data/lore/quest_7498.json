@@ -42,7 +42,7 @@
     "why return tomes",
     "what do they give"
    ],
-   "answer": "As time passes, the owners change and add new favors for those who return missing tomes."
+   "answer": "As time passes, the owners adjust their offerings and add new favors for those who return missing tomes."
   }
  ],
  "angles": [],
@@ -55,9 +55,7 @@
   "tome",
   "treachery"
  ],
- "related": [
-  "quest:366"
- ],
+ "related": [],
  "style": 2,
  "attribution": [
   "In-game quest text: Garona: A Study on Stealth and Treachery"

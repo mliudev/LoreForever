@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "Across the Mountain",
-   "body": "Lexlort is waiting in the Searing Gorge to take Grark Lorkrub into custody. You must lead your prisoner out of the Burning Steppes and through Blackrock Mountain to reach his men. Once you arrive on the other side, you will also give your Thorium Shackles back to Lexlort.",
+   "body": "Lexlort's men are waiting in the Searing Gorge to take Grark Lorkrub into custody. You must lead your prisoner out of the Burning Steppes and through Blackrock Mountain to reach them. You will also give your Thorium Shackles back to Lexlort.",
    "spoiler": 0
   }
  ],
@@ -36,7 +36,7 @@
     "who takes grark",
     "custody of grark"
    ],
-   "answer": "Lexlort has his men waiting on the Searing Gorge side of Blackrock Mountain. He will take Grark Lorkrub into custody once you arrive."
+   "answer": "Lexlort has his men waiting on the Searing Gorge side of Blackrock Mountain. They will take Grark Lorkrub into custody once you arrive."
   },
   {
    "q": "What happens to the Thorium Shackles?",
@@ -64,8 +64,7 @@
   "zone:burningsteppes",
   "subzone:blackrock-mountain",
   "zone:searinggorge",
-  "quest:4122",
-  "quest:95033"
+  "quest:4122"
  ],
  "style": 2,
  "attribution": [
