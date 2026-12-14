@@ -83,7 +83,12 @@ CORE_ID, CORE_SLUG = 1715510, "lore-forever"
 MAIN_ZIP = "LoreForever.zip"   # the release's main download, the add-on's own file's source
 # The default voice the main download bundles: a project of its own must be required, or the add-on's file would drop
 # it without the CurseForge app installing it, and players would lose their narrator.
-DEFAULT_VOICE = {"LoreForever_Voice_Default", "LoreForever_Voice_Default_Alliance", "LoreForever_Voice_Default_Horde"}
+DEFAULT_VOICE = {
+    "LoreForever_Voice_Default",
+    "LoreForever_Voice_Default_Alliance",
+    "LoreForever_Voice_Default_Horde",
+    "LoreForever_Voice_QuestGivers_Start",
+}
 CAP = 480 * 1024 * 1024      # under CurseForge's upload limit (about 500 MB; 0.6.0's 388 MB went through)
 WEB_CAP = 2 * 1000 ** 3      # what the website takes by hand (2 GB), for core_upload "manual"
 PACKAGE_WITH = ["LoreForever_Voice_Female-complete.zip"]   # merged into the main zip for that one package
