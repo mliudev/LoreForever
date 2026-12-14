@@ -1,0 +1,71 @@
+{
+ "key": "quest:97006",
+ "type": "quest",
+ "name": "Notarized Claim",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97006
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Abigail Sawyer has signed the Sawyer Family Ledger and needs it brought to Royal Overseer Bauhaus. She cannot leave her shop, so she is counting on you to deliver the book to the Undercity Census in the Trade Quarter. Bauhaus must also hear how the ledger was found and brought back to her.",
+ "sections": [
+  {
+   "title": "A Signed Ledger",
+   "body": "With her note and signature added beside her name on the original page, Abigail Sawyer's family record is ready for the Undercity Census. She stays behind at her shop and asks you to carry the Sawyer Family Ledger to Royal Overseer Bauhaus in the Trade Quarter. Along with the book, Bauhaus needs an honest account of where it was found and how you were able to follow up on her story.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Abigail Sawyer?",
+   "aliases": [
+    "who is abigail",
+    "abigail sawyer lore",
+    "who wants the ledger delivered"
+   ],
+   "answer": "Abigail Sawyer is a shopkeeper who signed her family's ledger and asked you to bring it to the Undercity Census. She remained at her shop while you followed up on her story."
+  },
+  {
+   "q": "Where do I take the Sawyer Family Ledger?",
+   "aliases": [
+    "where is royal overseer bauhaus",
+    "undercity census location",
+    "where to bring ledger"
+   ],
+   "answer": "You take the Sawyer Family Ledger to Royal Overseer Bauhaus at the Undercity Census in the Trade Quarter."
+  },
+  {
+   "q": "What does Abigail want me to tell Royal Overseer Bauhaus?",
+   "aliases": [
+    "what to tell bauhaus",
+    "explain where ledger was found",
+    "what does bauhaus need to know"
+   ],
+   "answer": "She wants you to explain where the ledger was found and how it came to her while she stayed at her shop. She says you can be honest that she told her story to a stranger who had the means to follow up on it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abigail sawyer",
+  "forsaken",
+  "notarized claim",
+  "royal overseer bauhaus",
+  "sawyer family ledger",
+  "trade quarter",
+  "undercity",
+  "undercity census"
+ ],
+ "related": [
+  "zone:undercity",
+  "subzone:trade-quarter",
+  "topic:forsaken"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Notarized Claim"
+ ]
+}

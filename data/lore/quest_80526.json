@@ -1,0 +1,66 @@
+{
+ "key": "quest:80526",
+ "type": "quest",
+ "name": "Fool Me Twice",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   80526
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fahrad has uncovered the truth behind the figure you have been supplying with artifacts. That contact, known only as C, is Caius Blackwood, a magic user working with the Syndicate. Now Fahrad wants you to hear his plan to stop Caius and clear your name.",
+ "sections": [
+  {
+   "title": "A Dangerous Contact",
+   "body": "The manor has been watching the mysterious figure known as C. Fahrad now reveals that this contact is Caius Blackwood, a powerful magic user allied with the Syndicate. Caius has been collecting artifacts for an unknown purpose, and the manor recently learned that you were the one supplying them. Fahrad holds you responsible for stopping him, yet he has a plan ready. Speak with Fahrad when you are ready to hear how to set things right.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is C?",
+   "aliases": [
+    "who is c",
+    "c identity",
+    "caius blackwood"
+   ],
+   "answer": "C is Caius Blackwood, a powerful magic user who works with the Syndicate. He has been gathering artifacts for an unknown purpose."
+  },
+  {
+   "q": "Why does Fahrad want to speak with me?",
+   "aliases": [
+    "why fahrad",
+    "fahrad plan",
+    "what does fahrad want"
+   ],
+   "answer": "Fahrad discovered that you were the one supplying artifacts to Caius Blackwood. He has devised a plan to stop Caius and wants you to hear it so you can clear your name."
+  },
+  {
+   "q": "What is Caius Blackwood doing with the artifacts?",
+   "aliases": [
+    "caius artifacts",
+    "why caius gathering artifacts"
+   ],
+   "answer": "Caius Blackwood has been collecting artifacts with the Syndicate, though his exact purpose remains unknown."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "artifacts",
+  "caius blackwood",
+  "fahrad",
+  "fool me twice",
+  "syndicate",
+  "the manor"
+ ],
+ "related": [
+  "topic:syndicate"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fool Me Twice"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:7563",
+ "type": "quest",
+ "name": "Rage of Blood",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7563
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mor'zul Bloodbringer in the Burning Steppes asks you to gather Raging Beast's Blood. You are to bring thirty bottles of it back to him there.",
+ "sections": [
+  {
+   "title": "Blood for Mor'zul",
+   "body": "In the Burning Steppes, Mor'zul Bloodbringer seeks thirty bottles of Raging Beast's Blood. Once you have gathered them, you bring the bottles to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Raging Beast's Blood?",
+   "aliases": [
+    "who wants the blood",
+    "who gives rage of blood",
+    "mor'zul bloodbringer"
+   ],
+   "answer": "Mor'zul Bloodbringer in the Burning Steppes is asking for it."
+  },
+  {
+   "q": "How much Raging Beast's Blood does Mor'zul Bloodbringer want?",
+   "aliases": [
+    "how many bottles",
+    "how much blood",
+    "raging beast's blood count"
+   ],
+   "answer": "Mor'zul Bloodbringer asks for thirty bottles of Raging Beast's Blood."
+  },
+  {
+   "q": "Where do you bring the Raging Beast's Blood?",
+   "aliases": [
+    "where to take blood",
+    "where is mor'zul bloodbringer",
+    "burning steppes blood"
+   ],
+   "answer": "You bring the thirty bottles to Mor'zul Bloodbringer in the Burning Steppes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blood",
+  "burning steppes",
+  "mor'zul bloodbringer",
+  "rage of blood",
+  "raging beast's blood"
+ ],
+ "related": [
+  "quest:7562",
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rage of Blood"
+ ]
+}

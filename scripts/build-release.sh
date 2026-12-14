@@ -51,8 +51,8 @@ from pathlib import Path
 
 root = Path(sys.argv[1])
 sys.path.insert(0, str(root / "scripts"))
-from transport_assets import (TransportError, complete_only, index_fullclips, pause_split, pause_split_coverage,
-                              split_note, validate as validate_transport, whole_replaces_overview)
+from transport_assets import (TransportError, complete_only, dedup_transport, index_fullclips, pause_split,
+                              pause_split_coverage, split_note, validate as validate_transport, whole_replaces_overview)
 from load_order import LoadError, addon_files   # the .toc and the XML load files it lists, as the client reads them
 addons = root / "addon"
 dist = root / "dist"
@@ -197,7 +197,10 @@ VOICE_PACKS = []   # the bundled packs that carry recordings (X-LoreForever-Pack
 REPLACED = {}      # pack -> overview recording stems left out because a current complete story plays instead
 WHOLE_ONLY = {}    # pack -> stems of stories it holds only as a complete story, with no overview recording (LOR-424)
 SPLIT = {}         # pack -> recordings shipped as pieces split at their pauses instead (pause and resume)
-STAGE = None       # where those packs' split copies are made (transport_assets.pause_split)
+DEDUPED = {}       # pack -> Transport MP3s deduplicated via assetPack from another bundled pack in STAGE
+DEDUP_SOURCE = {"LoreForever_Voice_Default_Horde": "LoreForever_Voice_Default_Alliance"}
+STAGED_PACKS = {}  # pack -> staged (or source) directory after pause_split
+STAGE = None       # where those packs' split/deduplicated copies are made (transport_assets)
 for pack in PACKS:
     pmeta, plisted = read_toc(pack)
     if pmeta.get("Version") != version:
@@ -224,6 +227,21 @@ for pack in PACKS:
                     manifest = validate_transport(psrc)
                     pmeta, plisted = read_toc(pack, psrc)   # it may load Transport.lua now
                     print(f"{pack}: {split_note(manifest, split)}")
+            source_name = DEDUP_SOURCE.get(pack)
+            if source_name and source_name in STAGED_PACKS:
+                if STAGE is None:
+                    dist.mkdir(exist_ok=True)
+                    STAGE = Path(tempfile.mkdtemp(prefix=".pause-split-", dir=dist))
+                    atexit.register(shutil.rmtree, STAGE, True)
+                psrc, deduped_clips, DEDUPED[pack], saved_bytes = dedup_transport(
+                    psrc, STAGED_PACKS[source_name], STAGE
+                )
+                if DEDUPED[pack]:
+                    manifest = validate_transport(psrc, source_root=STAGED_PACKS[source_name].parent)
+                    pmeta, plisted = read_toc(pack, psrc)
+                    print(f"{pack}: deduplicated {len(DEDUPED[pack])} Transport MP3s "
+                          f"({len(deduped_clips)} clips, {saved_bytes / 1024**2:.1f} MB) via {source_name}")
+            STAGED_PACKS[pack] = psrc
             if stories and not cut:
                 print(f"{pack}: none of its {stories} complete stories has cut points, so they play whole "
                       "(cd pipeline && uv run python -m lore.transport cuts ../addon/<pack>)")
@@ -286,7 +304,8 @@ for folder, files in ship.items():
     for p in sorted((addons / folder).rglob("*")):
         if p.is_file() and p.resolve() not in shipped and not (
                 p.parent == addons / folder / "Audio" and p.stem.lower() in REPLACED.get(folder, ())) and (
-                p.relative_to(addons / folder).as_posix() not in SPLIT.get(folder, ())):
+                p.relative_to(addons / folder).as_posix() not in SPLIT.get(folder, ())) and (
+                p.relative_to(addons / folder).as_posix() not in DEDUPED.get(folder, ())):
             print(f"note: not shipped: {p.relative_to(root)}")
 
 # The checks below read every text file (~140 MB of Lua) with these patterns. Each file is read and scanned once, by a

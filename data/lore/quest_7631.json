@@ -1,0 +1,70 @@
+{
+ "key": "quest:7631",
+ "type": "quest",
+ "name": "Dreadsteed of Xoroth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7631
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mor'zul has set down the final ritual to call forth a Xorothian Dreadsteed. With the preparations complete, you carry his scroll of instructions and parchment infused with Xorothian stardust. You are ready to open a portal to Xoroth, defeat the beast, and bind its spirit to you.",
+ "sections": [
+  {
+   "title": "The Summoning Ritual",
+   "body": "The time has come to raise a Circle of Greater Summoning and open a gateway to Xoroth. Mor'zul has written every step onto a scroll for you to follow with care. Using the parchment infused with Xorothian stardust, you can draw a Xorothian Dreadsteed through the portal. Your aim is to defeat the steed and bind its spirit to your own.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I need to summon the Dreadsteed?",
+   "aliases": [
+    "dreadsteed ritual",
+    "how to summon dreadsteed",
+    "xorothian stardust"
+   ],
+   "answer": "You need Mor'zul's scroll of instructions and the parchment infused with Xorothian stardust. Together, they let you form a Circle of Greater Summoning and open a portal to Xoroth."
+  },
+  {
+   "q": "Who wrote the ritual instructions?",
+   "aliases": [
+    "who is mor'zul",
+    "mor'zul's instructions",
+    "who gives this"
+   ],
+   "answer": "Mor'zul wrote the ritual steps onto a scroll for you to study. He warns that every step has to be followed closely for the summoning to succeed."
+  },
+  {
+   "q": "What happens once the Dreadsteed is summoned?",
+   "aliases": [
+    "after summoning dreadsteed",
+    "bind dreadsteed spirit",
+    "defeat dreadsteed"
+   ],
+   "answer": "Once the Xorothian Dreadsteed steps through the portal, you need to defeat it. After it falls, you bind its spirit to you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "circle of greater summoning",
+  "dreadsteed",
+  "mor'zul",
+  "portal",
+  "ritual",
+  "shard pouch",
+  "xoroth",
+  "xorothian dreadsteed",
+  "xorothian stardust"
+ ],
+ "related": [
+  "quest:7625"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dreadsteed of Xoroth"
+ ]
+}

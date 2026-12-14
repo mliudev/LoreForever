@@ -1,0 +1,67 @@
+{
+ "key": "quest:7667",
+ "type": "quest",
+ "name": "Material Assistance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7667
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Sagorne Crestrider is looking for rare stones in Orgrimmar. He is asking you to bring him an Azerothian Diamond and a Pristine Black Diamond to the Valley of Wisdom.",
+ "sections": [
+  {
+   "title": "Diamonds for Sagorne Crestrider",
+   "body": "In Orgrimmar's Valley of Wisdom, Sagorne Crestrider has a request for anyone willing to help him. He asks you to gather an Azerothian Diamond and a Pristine Black Diamond and deliver them to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the diamonds?",
+   "aliases": [
+    "who is sagorne crestrider",
+    "who gives material assistance",
+    "who wants diamonds"
+   ],
+   "answer": "Sagorne Crestrider is the one asking for help in Orgrimmar's Valley of Wisdom."
+  },
+  {
+   "q": "What does Sagorne Crestrider want?",
+   "aliases": [
+    "what items needed",
+    "material assistance items",
+    "what diamonds does he need"
+   ],
+   "answer": "He wants you to bring him an Azerothian Diamond and a Pristine Black Diamond."
+  },
+  {
+   "q": "Where can I find Sagorne Crestrider?",
+   "aliases": [
+    "sagorne crestrider location",
+    "where is sagorne",
+    "where to turn in material assistance"
+   ],
+   "answer": "You can find Sagorne Crestrider in the Valley of Wisdom in Orgrimmar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azerothian diamond",
+  "material assistance",
+  "orgrimmar",
+  "pristine black diamond",
+  "sagorne crestrider",
+  "valley of wisdom"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Material Assistance"
+ ]
+}

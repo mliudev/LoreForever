@@ -1,0 +1,67 @@
+{
+ "key": "quest:5582",
+ "type": "quest",
+ "name": "Healthy Dragon Scale",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5582
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry a Healthy Dragon Scale meant for Betina Bigglezink. She waits at Light's Hope Chapel in the Eastern Plaguelands.",
+ "sections": [
+  {
+   "title": "A Scale for the Chapel",
+   "body": "Light's Hope Chapel stands in the Eastern Plaguelands, and Betina Bigglezink is there. You have a Healthy Dragon Scale to bring to her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Healthy Dragon Scale?",
+   "aliases": [
+    "who to bring scale to",
+    "betina bigglezink",
+    "where does the scale go"
+   ],
+   "answer": "Betina Bigglezink wants the Healthy Dragon Scale."
+  },
+  {
+   "q": "Where is Betina Bigglezink?",
+   "aliases": [
+    "where is betina",
+    "betina bigglezink location",
+    "where to find betina"
+   ],
+   "answer": "Betina Bigglezink is at Light's Hope Chapel in the Eastern Plaguelands."
+  },
+  {
+   "q": "Where is Light's Hope Chapel?",
+   "aliases": [
+    "lights hope chapel",
+    "where is the chapel",
+    "eastern plaguelands chapel"
+   ],
+   "answer": "Light's Hope Chapel is in the Eastern Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "betina bigglezink",
+  "dragon scale",
+  "eastern plaguelands",
+  "healthy dragon scale",
+  "light's hope chapel"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Healthy Dragon Scale"
+ ]
+}

@@ -1,0 +1,63 @@
+{
+ "key": "quest:8948",
+ "type": "quest",
+ "name": "Anthion's Old Friend",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8948
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry an incomplete Banner of Provocation bound for Dire Maul. Falrin Treeshaper waits at the library there to receive it.",
+ "sections": [
+  {
+   "title": "To the Dire Maul Library",
+   "body": "Falrin Treeshaper is in the library of Dire Maul. You are bringing him the incomplete Banner of Provocation.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Falrin Treeshaper?",
+   "aliases": [
+    "falrin treeshaper location",
+    "where is falrin"
+   ],
+   "answer": "Falrin Treeshaper is at the library in Dire Maul."
+  },
+  {
+   "q": "What do I bring to Falrin Treeshaper?",
+   "aliases": [
+    "what to bring falrin",
+    "banner of provocation quest"
+   ],
+   "answer": "You bring the incomplete Banner of Provocation to Falrin Treeshaper."
+  },
+  {
+   "q": "Where do I take the Banner of Provocation?",
+   "aliases": [
+    "where to take banner",
+    "dire maul library"
+   ],
+   "answer": "You take the incomplete Banner of Provocation to the library in Dire Maul."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anthion",
+  "banner of provocation",
+  "dire maul",
+  "falrin treeshaper",
+  "library"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Old Friend"
+ ]
+}

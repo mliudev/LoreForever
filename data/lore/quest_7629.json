@@ -1,0 +1,78 @@
+{
+ "key": "quest:7629",
+ "type": "quest",
+ "name": "Imp Delivery",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7629
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gorzeeki Wildeyes needs an imp carried into the Scholomance. You are to bring his Imp in a Jar to the alchemy lab there, then return the jar once the parchment is made.",
+ "sections": [
+  {
+   "title": "Into the Alchemy Lab",
+   "body": "Inside the Scholomance, an alchemy lab awaits the imp. There, the creature must infuse a parchment with stardust before your work is done. Gorzeeki Wildeyes prizes that old jar, and he expects it back in his hands once the parchment is ready.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you into the Scholomance?",
+   "aliases": [
+    "who gives this quest",
+    "who is gorzeeki wildeyes",
+    "who wants the imp delivered"
+   ],
+   "answer": "Gorzeeki Wildeyes sends you into the Scholomance with his Imp in a Jar."
+  },
+  {
+   "q": "Where do you take the Imp in a Jar?",
+   "aliases": [
+    "where to bring imp in a jar",
+    "where in scholomance",
+    "alchemy lab location"
+   ],
+   "answer": "You bring the Imp in a Jar to the alchemy lab inside the Scholomance."
+  },
+  {
+   "q": "What does the imp do at the alchemy lab?",
+   "aliases": [
+    "why bring imp to alchemy lab",
+    "what is the parchment",
+    "stardust parchment"
+   ],
+   "answer": "At the alchemy lab, the imp infuses the parchment with stardust to create it."
+  },
+  {
+   "q": "What do you do after the parchment is created?",
+   "aliases": [
+    "what happens after parchment",
+    "return the jar",
+    "do i keep the jar"
+   ],
+   "answer": "Once the parchment is created, you return the jar to Gorzeeki Wildeyes, who has owned it for a long time and will not part with it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alchemy lab",
+  "gorzeeki wildeyes",
+  "imp delivery",
+  "imp in a jar",
+  "j'eevee",
+  "parchment",
+  "scholomance",
+  "stardust"
+ ],
+ "related": [
+  "subzone:scholomance-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Imp Delivery"
+ ]
+}

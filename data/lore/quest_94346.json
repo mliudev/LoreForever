@@ -1,0 +1,65 @@
+{
+ "key": "quest:94346",
+ "type": "quest",
+ "name": "Craftsman's Writ: Runic Leather Headband",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94346
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Runic Leather Headband, with payment waiting at the delivery site. The note is transferable, so any traveler who carries it can fill the order. Someone in Karazhan is expecting a courier to bring the headband.",
+ "sections": [
+  {
+   "title": "An Order for Karazhan",
+   "body": "The note is written in faded ink and sets out both the delivery point and the pay. You must keep the writ in hand to settle the trade. At Karazhan, the customer awaits a courier with the Runic Leather Headband.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is this writ for?",
+   "aliases": [
+    "who wants the headband",
+    "who is the customer"
+   ],
+   "answer": "The order comes from someone at Karazhan who is waiting for a courier. They have only ever asked for things that Karazhan as a whole would use, or tools for others' trades."
+  },
+  {
+   "q": "can someone else deliver this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ"
+   ],
+   "answer": "Yes, the bottom of the note marks it as transferable. Whoever carries the writ and the Runic Leather Headband can complete the delivery."
+  },
+  {
+   "q": "what do i need to bring?",
+   "aliases": [
+    "what does the writ ask for",
+    "what items are needed"
+   ],
+   "answer": "You need one Runic Leather Headband and the writ itself. The customer will not complete the exchange unless you have the writ in your possession."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "courier",
+  "crafting order",
+  "craftsman's writ",
+  "headband",
+  "karazhan",
+  "runic leather headband",
+  "transferable"
+ ],
+ "related": [
+  "subzone:karazhan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Runic Leather Headband"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:5902",
+ "type": "quest",
+ "name": "A Plague Upon Thee",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5902
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are carrying a Barrel of Plagueland Termites to the Northridge Lumber Mill in the Western Plaguelands. The barrel belongs in the center of the mill, wherever a suitable spot can be found.",
+ "sections": [
+  {
+   "title": "At the Lumber Mill",
+   "body": "The Northridge Lumber Mill in the Western Plaguelands is where the Barrel of Plagueland Termites needs to go. You are looking for a suitable place right in the center of the mill to set it down.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I put the Barrel of Plagueland Termites?",
+   "aliases": [
+    "where to place termites",
+    "barrel of plagueland termites location",
+    "where is the spot"
+   ],
+   "answer": "You need to find a suitable spot in the center of the Northridge Lumber Mill in the Western Plaguelands."
+  },
+  {
+   "q": "Where is the Northridge Lumber Mill?",
+   "aliases": [
+    "northridge lumber mill location",
+    "northridge lumber mill"
+   ],
+   "answer": "The Northridge Lumber Mill is in the Western Plaguelands."
+  },
+  {
+   "q": "What am I doing at the Northridge Lumber Mill?",
+   "aliases": [
+    "a plague upon thee quest",
+    "what to do at northridge"
+   ],
+   "answer": "You are looking for a suitable place in the center of the mill to set down the Barrel of Plagueland Termites."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a plague upon thee",
+  "barrel of plagueland termites",
+  "northridge lumber mill",
+  "termites",
+  "western plaguelands"
+ ],
+ "related": [
+  "zone:westernplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Plague Upon Thee"
+ ]
+}

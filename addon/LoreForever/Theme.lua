@@ -179,14 +179,16 @@ local CHROME_FONT_FLAGS = "OUTLINE, SLUG"
 local PAPER_FONT_FLAGS = "SLUG"
 local ROLE_FLAGS = {
   title = CHROME_FONT_FLAGS,
-  place = CHROME_FONT_FLAGS,
-  control = CHROME_FONT_FLAGS,
-  digits = CHROME_FONT_FLAGS,
-  large = CHROME_FONT_FLAGS,
-  bodyLarge = CHROME_FONT_FLAGS,
+  place = PAPER_FONT_FLAGS,
+  banner = PAPER_FONT_FLAGS,
   heading = PAPER_FONT_FLAGS,
+  headingChrome = PAPER_FONT_FLAGS,
   answerTitle = PAPER_FONT_FLAGS,
   initial = PAPER_FONT_FLAGS,
+  control = PAPER_FONT_FLAGS,
+  digits = PAPER_FONT_FLAGS,
+  large = PAPER_FONT_FLAGS,
+  bodyLarge = PAPER_FONT_FLAGS,
   body = PAPER_FONT_FLAGS,
   small = PAPER_FONT_FLAGS,
   label = PAPER_FONT_FLAGS,
@@ -196,6 +198,7 @@ local ROLE_FLAGS = {
   quest = PAPER_FONT_FLAGS,
   questSmall = PAPER_FONT_FLAGS,
 }
+local CHROME_HEADING_ROLES = { title = true, banner = true, headingChrome = true }
 
 local function stripSlugFlags(flags)
   if type(flags) ~= "string" or flags == "" then return "" end
@@ -230,8 +233,13 @@ local function morpheus(name, size, fallback, role)
   local targetFlags = ROLE_FLAGS[role] or flags or ""
   local _, actualFlags = setFontSafe(f, file, size, targetFlags)
   f:SetTextColor(rgba(T.color.gold))
-  f:SetShadowColor(0, 0, 0, 1)
-  f:SetShadowOffset(1, -1)
+  if CHROME_HEADING_ROLES[role] then
+    if f.SetShadowColor then f:SetShadowColor(0, 0, 0, 1) end
+    if f.SetShadowOffset then f:SetShadowOffset(1, -1) end
+  else
+    if f.SetShadowColor then f:SetShadowColor(0, 0, 0, 0) end
+    if f.SetShadowOffset then f:SetShadowOffset(0, 0) end
+  end
   fontSpecs[name] = { file = file, size = size, flags = actualFlags, role = role }
   return name
 end
@@ -272,8 +280,10 @@ end
 
 T.font = {
   title = morpheus("LoreForeverFontTitle", 15, "GameFontNormal", "title"),         -- the window's name in its banner
-  place = morpheus("LoreForeverFontPlace", 18, "GameFontNormalLarge", "place"),    -- where you are
-  heading = morpheus("LoreForeverFontHeading", 15, "GameFontNormal", "heading"),     -- section headers, tabs
+  place = morpheus("LoreForeverFontPlace", 18, "GameFontNormalLarge", "place"),    -- where you are (parchment)
+  banner = morpheus("LoreForeverFontBanner", 18, "GameFontNormalLarge", "banner"), -- where you are (dark stone chrome)
+  heading = morpheus("LoreForeverFontHeading", 15, "GameFontNormal", "heading"),     -- section headers on parchment
+  headingChrome = morpheus("LoreForeverFontHeadingChrome", 15, "GameFontNormal", "headingChrome"), -- section headers on dark stone chrome
   answerTitle = morpheus("LoreForeverFontAnswer", 15, "GameFontNormal", "answerTitle"),  -- an answer's first line
   initial = morpheus("LoreForeverFontInitial", 34, "GameFontNormalHuge", "initial"),  -- a paragraph's illuminated first letter
   control = cloneFont("LoreForeverFontControl", "GameFontNormal", "control"),        -- gold labels that aren't headings
@@ -294,7 +304,7 @@ T.font = {
 local ALEGREYA_BOLD = "Interface\\AddOns\\LoreForever\\Fonts\\Alegreya-Bold.ttf"
 local ALEGREYA_SANS = "Interface\\AddOns\\LoreForever\\Fonts\\AlegreyaSans-Regular.ttf"
 local LATIN_EXT_LOCALES = { plPL = true, huHU = true, trTR = true }
-local HEADING_ROLES = { "title", "place", "heading", "answerTitle", "initial" }
+local HEADING_ROLES = { "title", "place", "banner", "heading", "headingChrome", "answerTitle", "initial" }
 local UI_ROLES = { "control", "body", "small", "label", "hint", "hintSmall", "large", "bodyLarge", "chat", "quest", "questSmall", "digits" }
 -- Alegreya Sans has a smaller x-height (458/1000 vs Friz/DejaVu) and cap-height (641/1000); +1 pt on small/body/UI
 -- roles preserves readability while keeping digits (8pt inside 26px ring), headings, and large roles untouched.
@@ -318,6 +328,9 @@ local function applyPlainFont(f, scratchName, file, size, flags)
     if (sa and sa > 0) or (sx and sx ~= 0) or (sy and sy ~= 0) then
       plain:SetShadowColor(sr, sg, sb, sa)
       if plain.SetShadowOffset then plain:SetShadowOffset(sx, sy) end
+    else
+      plain:SetShadowColor(0, 0, 0, 0)
+      if plain.SetShadowOffset then plain:SetShadowOffset(0, 0) end
     end
   end
   if f.GetSpacing and plain.SetSpacing then plain:SetSpacing(f:GetSpacing()) end
@@ -2360,87 +2373,100 @@ function T.InkClose(parent, size)
   return b
 end
 
-local PILL_SIGN = { [24] = 12, [18] = 10 }   -- the signs' box
 local function pillTint(t, c, file)
   if file then t:SetVertexColor(rgba(c)) else t:SetColorTexture(rgba(c)) end
   t:Show()
 end
 
+-- Two stud-free B1 beveled mini-plaques separated by a 2px gap (LOR-1918 18C):
+--   Row size (h <= 20):     22x20 Play/Stop ("primary") + 2px + 20x20 Queue ("vellum" / "dark") -> 44px
+--   Heading size (h >= 24): 26x24 Play/Stop ("primary") + 2px + 24x24 Queue ("vellum" / "dark") -> 52px
 function T.Pill(parent, h, stone)
   local p = CreateFrame("Frame", nil, parent)
-  p.h, p.half, p.stone = h, h >= 24 and 28 or 22, stone and true or false
-  p:SetSize(2 * p.half, h)
+  local heading = h >= 24
+  local ph = heading and 24 or 20
+  local playW = heading and 26 or 22
+  local addW = heading and 24 or 20
+  local gap = 2
+  p.h, p.half, p.stone = ph, playW, stone and true or false
+  p.playW, p.addW, p.gap = playW, addW, gap
+  p:SetSize(playW + gap + addW, ph)
   local disc = T.HasTexture(T.DISC) and T.DISC or nil
-  local function piece(layer, sub, file, left, right)
-    local t = p:CreateTexture(nil, layer, nil, sub)
-    if file then t:SetTexture(file); t:SetTexCoord(left, right, 0, 1) end
-    t.file = file
-    return t
-  end
-  p.fill = { piece("BACKGROUND", 0, disc, 0, 0.5), piece("BACKGROUND", 0), piece("BACKGROUND", 0, disc, 0.5, 1) }
-  -- (the gilt of the play half while it plays, over the fill: its round end, the run to the divider, and the other
-  -- round end when the play half is all there is)
-  p.lit = { piece("BACKGROUND", 1, disc, 0, 0.5), piece("BACKGROUND", 1), piece("BACKGROUND", 1, disc, 0.5, 1) }
-  -- (the straight run is the ring's middle column stretched, so its lines weigh what the round ends do)
-  p.edge = { piece("BORDER", 0, T.RING, 0, 0.5), piece("BORDER", 0, T.RING, 0.48, 0.52),piece("BORDER", 0, T.RING, 0.5, 1) }
-  p.divider = piece("BORDER", 1)
-  local function half()
+
+  local function miniPlaque(w, style, hlColor)
     local b = CreateFrame("Button", nil, p)
-    b:SetSize(p.half, h)
-    b:SetScript("OnEnter", function(self) p.hover = true; T.SetPill(p); if self.onEnter then self.onEnter(self) end end)
-    b:SetScript("OnLeave", function(self) p.hover = false; T.SetPill(p); if self.onLeave then self.onLeave(self) end end)
+    b:SetSize(w, ph)
+    T.AttachPlaque(b, style)
+    local hl = b:CreateTexture(nil, "HIGHLIGHT")
+    hl:SetPoint("TOPLEFT", 2, -2)
+    hl:SetPoint("BOTTOMRIGHT", -2, 2)
+    hl:SetColorTexture(rgba(hlColor))
+    if b.SetHighlightTexture then b:SetHighlightTexture(hl) end
     return b
   end
-  local s = PILL_SIGN[h] or math.floor(h * 0.47)
-  -- Play: the arrow (texture, tinted), and the stop square.
-  p.play = half()
-  local arrow = p.play:CreateTexture(nil, "ARTWORK")
-  arrow:SetSize(s, s)
+
+  local function wireHover(b)
+    b:SetScript("OnEnter", function(self) p.hover = true; T.SetPill(p); if self.onEnter then self.onEnter(self) end end)
+    b:SetScript("OnLeave", function(self) p.hover = false; T.SetPill(p); if self.onLeave then self.onLeave(self) end end)
+  end
+
+  local queueStyle = p.stone and "dark" or "vellum"
+  local playHl = { 1.0, 0.92, 0.72, 0.18 }
+  local queueHl = p.stone and { 1.0, 0.88, 0.50, 0.14 } or { 1.0, 0.96, 0.82, 0.25 }
+
+  -- Play/Stop crimson mini-plaque: centered gold/cream arrow (+1px optical) swapping to Stop square.
+  p.play = miniPlaque(playW, "primary", playHl)
+  wireHover(p.play)
+  local arrowSize = heading and 11 or 10
+  local arrow = p.play:CreateTexture(nil, "OVERLAY")
+  arrow:SetSize(arrowSize, arrowSize)
   if T.HasTexture(T.ARROW) then
     arrow:SetTexture(T.ARROW)
     if arrow.SetDesaturated then arrow:SetDesaturated(true) end
     arrow.file = T.ARROW
   else
-    arrow:SetSize(s * 0.6, s * 0.6)
+    arrow:SetSize(heading and 7 or 6, heading and 7 or 6)
   end
-  local square = p.play:CreateTexture(nil, "ARTWORK")
-  square:SetSize(math.floor(s * 0.6), math.floor(s * 0.6))
+  local stopSize = heading and 8 or 7
+  local square = p.play:CreateTexture(nil, "OVERLAY")
+  square:SetSize(stopSize, stopSize)
   p.arrow, p.square = arrow, square
-  -- The playlist: three lines of a list (the last short) and a + beside them; queued, the + loses its upright (a -).
-  p.add = half()
-  local u = s / 14
-  local function bar(w, bh, x, y)
-    local t = p.add:CreateTexture(nil, "ARTWORK")
-    t:SetSize(w * u, bh * u)
-    t:SetPoint("TOPLEFT", p.add, "CENTER", (x - 7) * u, (7 - y) * u)
-    return t
-  end
-  p.list = { bar(7, 1.6, 1.2, 2.2), bar(7, 1.6, 1.2, 6.2), bar(4, 1.6, 1.2, 10.2), bar(5, 1.6, 7.7, 9.7) }
-  p.upright = bar(1.6, 5, 10.2, 7.2)
-  -- Queued: a tick where the + was (our own art, Media/Paper/Tick); clicking takes the story out (Design Lead, 11/4).
-  p.tick = bar(6.4, 6.4, 7.6, 6.6)
+
+  -- Queue mini-plaque: crisp crossed '+' bars swapping to Tick.tga when queued.
+  p.add = miniPlaque(addW, queueStyle, queueHl)
+  wireHover(p.add)
+  local arm = heading and 11 or 9
+  local plusH = p.add:CreateTexture(nil, "OVERLAY")
+  plusH:SetSize(arm, 2)
+  plusH:SetPoint("CENTER", 0, 0)
+  local plusV = p.add:CreateTexture(nil, "OVERLAY")
+  plusV:SetSize(2, arm)
+  plusV:SetPoint("CENTER", 0, 0)
+  p.plusH, p.plusV = plusH, plusV
+  local tickSize = heading and 12 or 10
+  p.tick = p.add:CreateTexture(nil, "OVERLAY")
+  p.tick:SetSize(tickSize, tickSize)
+  p.tick:SetPoint("CENTER", 0, 0)
   p.tick:SetTexture(T.PAPER_ART .. "Tick")
   p.tick.file = true
-  p.signs = { arrow, square, p.upright, p.tick, unpack(p.list) }
-  -- A free download has this one's voice (VoiceOffer.lua, T.SetPillOffer): the play half, dimmed, a small gold arrow down.
-  local get = CreateFrame("Button", nil, p)
-  get:SetSize(p.half, h)
+
+  -- Quiet download offer button (VoiceOffer.lua, T.SetPillOffer): dimmed play arrow with gold download indicator.
+  local get = miniPlaque(playW, queueStyle, queueHl)
   get:RegisterForClicks("LeftButtonUp", "RightButtonUp")
   get:SetScript("OnEnter", function(self) p.hover = true; T.SetPill(p); ns.VoiceOffer.Tip(self, p.offer) end)
   get:SetScript("OnLeave", function() p.hover = false; T.SetPill(p); GameTooltip:Hide() end)
   get:SetScript("OnClick", function(_, button) ns.VoiceOffer.Click(button) end)
-  local dim = get:CreateTexture(nil, "ARTWORK")
+  local dim = get:CreateTexture(nil, "OVERLAY")
   dim:SetSize(arrow:GetWidth(), arrow:GetHeight())
   dim:SetPoint("CENTER", -2, 1)
-  local down = get:CreateTexture(nil, "OVERLAY")
-  local small = math.max(10, math.floor(s * 0.85))
+  local small = math.max(10, math.floor((heading and 12 or 10) * 0.85))
+  local down = get:CreateTexture(nil, "OVERLAY", nil, 2)
   down:SetSize(small, small)
-  down:SetPoint("BOTTOMRIGHT", 0, 0)
-  down:SetTexture("Interface\\Buttons\\Arrow-Down-Up")   -- (the game's own gold arrow)
-  -- A small dark round behind the arrow, so it reads on parchment as well as on the dark bar.
-  local back = get:CreateTexture(nil, "ARTWORK", nil, 1)
+  down:SetPoint("BOTTOMRIGHT", -1, 1)
+  down:SetTexture("Interface\\Buttons\\Arrow-Down-Up")
+  local back = get:CreateTexture(nil, "OVERLAY", nil, 1)
   back:SetSize(small, small)
-  back:SetPoint("CENTER", down, "CENTER", 0, 4)   -- (the arrow sits high in its art)
+  back:SetPoint("CENTER", down, "CENTER", 0, 4)
   if disc then back:SetTexture(disc); back.file = true end
   p.getBack = back
   if arrow.file then
@@ -2461,84 +2487,53 @@ end
 
 -- Sets a pill's state (any argument left out keeps what it was): playing, canAdd (the + is there at all), queued
 -- (the + is a tick) and canPlay (the play half is there; a row that can only be queued has none), then lays it out and
--- colours it. Its width is two halves or one. While it plays it keeps its size and shape: its play half fills gilt
--- with an ink stop square, and the playlist half stays (Mike's pick, 11/4, option A).
+-- colours it.
 function T.SetPill(p, playing, canAdd, queued, canPlay)
   if playing ~= nil then p.playing = playing end
   if canAdd ~= nil then p.canAdd = canAdd end
   if queued ~= nil then p.queued = queued end
   if canPlay ~= nil then p.canPlay = canPlay end
-  local h, r = p.h, p.h / 2
   local offer = p.offer and not p.playing
-  local hasPlay = p.playing or p.canPlay ~= false or (offer and true or false)
+  local hasPlay = (p.playing or p.canPlay ~= false or offer) and true or false
   local hasAdd = p.canAdd and true or false
   local two = hasPlay and hasAdd
-  local w = two and 2 * p.half or p.half
-  p:SetWidth(w)
+  local w = two and (p.playW + p.gap + p.addW) or (hasAdd and not hasPlay and p.addW) or p.playW
+  p:SetSize(w, p.h)
   p.w = w   -- (its width, for callers laying text out beside it)
   p.play:ClearAllPoints()
   p.play:SetPoint("TOPLEFT")
-  p.play:SetWidth(p.half)
+  p.play:SetSize(p.playW, p.h)
   p.play:SetShown(hasPlay and not offer)
   p.get:ClearAllPoints()
   p.get:SetPoint("TOPLEFT")
+  p.get:SetSize(p.playW, p.h)
   p.get:SetShown(offer and true or false)
   p.add:ClearAllPoints()
-  p.add:SetPoint("TOPRIGHT")
+  p.add:SetPoint(two and "TOPRIGHT" or "TOPLEFT")
+  p.add:SetSize(p.addW, p.h)
   p.add:SetShown(hasAdd)
   p.play.icon = p.playing and "stop" or "play"
-  -- The round ends, the straight run between them, and the divider.
-  local fl, fm, fr = p.fill[1], p.fill[2], p.fill[3]
-  local el, em, er = p.edge[1], p.edge[2], p.edge[3]
-  for _, t in ipairs({ fl, el }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT"); t:SetSize(r, h) end
-  for _, t in ipairs({ fr, er }) do t:ClearAllPoints(); t:SetPoint("TOPRIGHT"); t:SetSize(r, h) end
-  for _, t in ipairs({ fm, em }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT", r, 0); t:SetPoint("BOTTOMRIGHT", -r, 0) end
-  local run = w > h
-  p.divider:ClearAllPoints()
-  p.divider:SetSize(1, math.floor(h * 0.47 + 0.5))
-  p.divider:SetPoint("CENTER", p, "LEFT", p.half, 0)
-  -- Colours: the page's ink (paper) or gold on the dark (stone); while it plays, its play half gilt, an ink square.
+
   local C = T.color
-  local edge, fill, sign
-  if p.stone then
-    edge, fill, sign = p.hover and C.rimHover or C.rim, C.button, C.gold
-  else
-    local o = C.inkAccent
-    edge, sign = p.hover and o or C.inkRim, o
-    fill = p.hover and { o[1], o[2], o[3], 0.08 } or nil
-  end
-  for _, t in ipairs(p.fill) do
-    if fill then pillTint(t, fill, t.file) else t:Hide() end
-  end
-  if not run then fm:Hide() end
-  local ll, lm, lr = p.lit[1], p.lit[2], p.lit[3]
-  for _, t in ipairs(p.lit) do t:Hide() end
-  if p.playing then
-    ll:ClearAllPoints(); ll:SetPoint("TOPLEFT"); ll:SetSize(r, h); pillTint(ll, C.gilt, ll.file)
-    local reach = two and p.half or w - r   -- (to the divider, or to the far round end)
-    if reach > r then
-      lm:ClearAllPoints(); lm:SetPoint("TOPLEFT", r, 0); lm:SetSize(reach - r, h); pillTint(lm, C.gilt)
-    end
-    if not two then
-      lr:ClearAllPoints(); lr:SetPoint("TOPRIGHT"); lr:SetSize(r, h); pillTint(lr, C.gilt, lr.file)
-    end
-  end
-  for _, t in ipairs(p.edge) do pillTint(t, edge, t.file) end
-  if not run then em:Hide() end
-  if two then pillTint(p.divider, edge) else p.divider:Hide() end
-  for _, t in ipairs(p.signs) do pillTint(t, sign, t.file) end
-  if p.playing then pillTint(p.square, C.ink) end
-  -- Dimmed but plainly a button: it brightens under the mouse, like the others.
-  pillTint(p.getDim, sign, p.getDim.file)
+  local playGlyph = C.goldPlaque
+  local addGlyph = p.stone and C.goldPlaque or C.inkAccent
+  local dimSign = p.stone and C.gold or C.inkAccent
+  pillTint(p.arrow, playGlyph, p.arrow.file)
+  pillTint(p.square, playGlyph)
+  pillTint(p.plusH, addGlyph)
+  pillTint(p.plusV, addGlyph)
+  pillTint(p.tick, addGlyph, p.tick.file)
+  pillTint(p.getDim, dimSign, p.getDim.file)
   p.getDim:SetAlpha(p.hover and 0.85 or 0.55)
   pillTint(p.getBack, C.ink, p.getBack.file)
+
   p.arrow:ClearAllPoints()
-  p.arrow:SetPoint("CENTER", p.play, "CENTER", p.arrow.file and 1 or 0, 0)   -- (the arrow art sits a little left)
+  p.arrow:SetPoint("CENTER", p.play, "CENTER", p.arrow.file and 1 or 0, 0)
   p.square:ClearAllPoints()
-  p.square:SetPoint("CENTER", p.play, "CENTER")
+  p.square:SetPoint("CENTER", p.play, "CENTER", 0, 0)
   p.arrow:SetShown(not p.playing)
   p.square:SetShown(p.playing)
-  p.upright:SetShown(not p.queued)
-  p.list[4]:SetShown(not p.queued)
+  p.plusH:SetShown(not p.queued)
+  p.plusV:SetShown(not p.queued)
   p.tick:SetShown(p.queued and true or false)
 end

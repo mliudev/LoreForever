@@ -1,0 +1,69 @@
+{
+ "key": "quest:98890",
+ "type": "quest",
+ "name": "Conflict at Darkspear Islands",
+ "era": "forever",
+ "zone": "darkspearislands",
+ "meta": {
+  "ids": [
+   98890
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The fight for Darkspear Islands is underway. The Horde is working to drive away the Theramore Expeditionary Force and take control of the islands.",
+ "sections": [
+  {
+   "title": "The Fight for the Islands",
+   "body": "You are called to join the ongoing struggle in Darkspear Islands. The Theramore Expeditionary Force holds a presence there, and the Horde seeks to push them out. Your efforts will help the Horde gain control of the islands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who are we fighting at Darkspear Islands?",
+   "aliases": [
+    "who is the enemy at darkspear islands",
+    "theramore expeditionary force"
+   ],
+   "answer": "You are fighting the Theramore Expeditionary Force, who are contesting Darkspear Islands against the Horde."
+  },
+  {
+   "q": "What is the Horde trying to do here?",
+   "aliases": [
+    "why are we fighting here",
+    "horde goal darkspear islands"
+   ],
+   "answer": "The Horde is working to drive the Theramore Expeditionary Force away and gain control of Darkspear Islands."
+  },
+  {
+   "q": "Where is this fight happening?",
+   "aliases": [
+    "where is the battle",
+    "darkspear islands fight"
+   ],
+   "answer": "The fighting is taking place in Darkspear Islands, where the Horde and the Theramore Expeditionary Force are clashing."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a member of the Horde, you are fighting to drive the Theramore Expeditionary Force out of Darkspear Islands and secure them for your faction."
+  }
+ ],
+ "keywords": [
+  "conflict",
+  "darkspear islands",
+  "horde",
+  "islands",
+  "theramore expeditionary force"
+ ],
+ "related": [
+  "zone:darkspearislands",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conflict at Darkspear Islands"
+ ]
+}

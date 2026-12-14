@@ -1,0 +1,66 @@
+{
+ "key": "quest:94276",
+ "type": "quest",
+ "name": "Craftsman's Writ: Wicked Mithril Blade",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94276
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Wicked Mithril Blade. The note sets out a delivery spot on your map and the payment waiting there. Anyone holding the paper can step in to fill the order.",
+ "sections": [
+  {
+   "title": "The Open Order",
+   "body": "You carry a transferable note written in faded ink. It asks for a single Wicked Mithril Blade, to be brought to the place marked on your map. Keep the writ with you when you deliver the blade, or the buyer will not settle the payment.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "wicked mithril blade writ",
+    "craftsman writ items"
+   ],
+   "answer": "The note requests one Wicked Mithril Blade. You must bring it to the location marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade craftsman writ",
+    "give writ away"
+   ],
+   "answer": "Yes, the bottom of the note marks it as transferable. Whoever holds the paper can complete the delivery."
+  },
+  {
+   "q": "Do I need to keep the paper with me?",
+   "aliases": [
+    "keep writ in bag",
+    "need writ to turn in",
+    "lose writ"
+   ],
+   "answer": "You must have the writ in your possession when you hand over the blade. Without it, the transaction cannot be finished."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "mithril blade",
+  "payment",
+  "transferable",
+  "wicked mithril blade",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Wicked Mithril Blade"
+ ]
+}

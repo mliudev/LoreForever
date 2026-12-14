@@ -397,7 +397,10 @@ function Book.Chapters()
     return a.label < b.label
   end)
   if every.found > 0 then out[1] = { ck = ALL, label = L["Everywhere"], count = every } end
-  if here then out[#out + 1] = { ck = here, label = Book.ChapterName(here), count = Book.Count(here, idx, store, stamp), here = true } end
+  local hereCount = here and Book.Count(here, idx, store, stamp) or nil
+  if here and hereCount and hereCount.found > 0 then
+    out[#out + 1] = { ck = here, label = Book.ChapterName(here), count = hereCount, here = true }
+  end
   if new > 0 then out[#out + 1] = { ck = NEW, label = L["New pages"], new = new } end
   for _, row in ipairs(list) do out[#out + 1] = row end
   local az = Book.Count(AZEROTH, idx, store, stamp)
@@ -999,6 +1002,39 @@ function Book.Create(f)
     L["Adds the quests of it you've taken to your playlist, in the order you took them, and plays them."],
     function() return Book.StoryKeys(true), Book.ChapterName(Book.chapter) end)
 
+  do
+    local card = CreateFrame("Frame", nil, chips)
+    card.bg = T.Area(card, "cardFill", "BACKGROUND")
+    card.bg:SetAllPoints()
+    card.edge = T.Outline(card, "inkRim")
+    card.seal = T.Seal(card, "gilt", 18)
+    card.seal:SetPoint("TOPLEFT", 10, -7)
+    card.seal:SetFilled(true)
+    local badge = CreateFrame("Frame", nil, card)
+    badge:SetHeight(16)
+    badge.bg = T.Area(badge, "gilt", "BACKGROUND")
+    badge.bg:SetAllPoints()
+    badge.edge = T.Outline(badge, "inkRim")
+    local bt = ink(badge:CreateFontString(nil, "OVERLAY", T.font.small), T.color.newMarkText or INK)
+    bt:SetPoint("CENTER", 0, 0)
+    if bt.SetWordWrap then bt:SetWordWrap(false) end
+    bt:SetText(L["Completed"])
+    badge:SetWidth(math.max(58, math.ceil((T.TextWidth(bt) or 48) + 12)))
+    badge:SetPoint("LEFT", card.seal, "RIGHT", 6, 0)
+    badge.text = bt
+    card.badge = badge
+    card.pill = UI.RowPill(card)
+    card.pill:SetPoint("TOPRIGHT", -8, -6)
+    card.heading = ink(card:CreateFontString(nil, "OVERLAY", T.font.label), ACCENT)
+    if card.heading.SetWordWrap then card.heading:SetWordWrap(false) end
+    card.body = ink(card:CreateFontString(nil, "OVERLAY", T.font.small), INK)
+    if card.body.SetWordWrap then card.body:SetWordWrap(true) end
+    if card.body.SetSpacing then card.body:SetSpacing(2) end
+    card.body:SetJustifyV("TOP")
+    card:Hide()
+    Book.storyRecapCard = card
+  end
+
   local sf = CreateFrame("ScrollFrame", "LoreForeverFoundPageScroll", p, "UIPanelScrollFrameTemplate")
   sf:SetPoint("TOPLEFT", chips, "BOTTOMLEFT", 0, -8)
   sf:SetPoint("BOTTOMRIGHT", -30, 30)   -- clear of the window's resize corner and the line at the foot
@@ -1498,6 +1534,9 @@ function Book.SetFilter(group, value)
     if Book.kind ~= "items" and Book.sort == "rarity" then Book.sort = "found" end
   else
     Book[group] = value
+    if group == "pages" and value == "new" and Book.story == "unheard" then
+      Book.story = "any"
+    end
   end
   scrollToTop()
   Book.RefreshPage()
@@ -1596,12 +1635,14 @@ local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
   end
 
   -- Inline divider before status toggle chips when staying on the same row.
+  local pagesPicked = effectivePages(ck)
+  local showUnheard = pagesPicked ~= "new"
+  if not showUnheard and Book.story == "unheard" then Book.story = "any" end
   local storyActive = Book.story ~= "any"
   local storyLabel = storyActive and chipLabel("story", Book.story) or chipLabel("story", "unheard")
-  setChip(Book.unheardChip, storyLabel, storyActive)
-  Book.unheardChip:Show()
+  Book.unheardChip:SetShown(showUnheard)
+  if showUnheard then setChip(Book.unheardChip, storyLabel, storyActive) end
 
-  local pagesPicked = effectivePages(ck)
   local pagesActive = pagesPicked ~= "all"
   local showNew = (newCount or 0) > 0 or pagesActive
   Book.newChip:SetShown(showNew)
@@ -1625,27 +1666,32 @@ local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
     end
   end
 
-  local statusChips = { Book.unheardChip }
+  local statusChips = {}
+  if showUnheard then statusChips[#statusChips + 1] = Book.unheardChip end
   if showUndiscBtn and Book.undiscButton then statusChips[#statusChips + 1] = Book.undiscButton end
   if showNew then statusChips[#statusChips + 1] = Book.newChip end
   if showRarity then statusChips[#statusChips + 1] = Book.rarityChip end
 
-  local firstStatusW = statusChips[1]:GetWidth() or 50
-  if x > 0 and x + 10 + firstStatusW <= width then
-    Book.filterSep:Show()
-    Book.filterSep:ClearAllPoints()
-    Book.filterSep:SetPoint("TOPLEFT", x + 2, y - 3)
-    x = x + 9
+  if #statusChips > 0 then
+    local firstStatusW = statusChips[1]:GetWidth() or 50
+    if x > 0 and x + 10 + firstStatusW <= width then
+      Book.filterSep:Show()
+      Book.filterSep:ClearAllPoints()
+      Book.filterSep:SetPoint("TOPLEFT", x + 2, y - 3)
+      x = x + 9
+    else
+      Book.filterSep:Hide()
+      if x > 0 then x, y = 0, y - 24 end
+    end
+    for _, b in ipairs(statusChips) do
+      local w = b:GetWidth() or 40
+      if x > 0 and x + w > width then x, y = 0, y - 24 end
+      b:ClearAllPoints()
+      b:SetPoint("TOPLEFT", x, y)
+      x = x + w + 4
+    end
   else
     Book.filterSep:Hide()
-    if x > 0 then x, y = 0, y - 24 end
-  end
-  for _, b in ipairs(statusChips) do
-    local w = b:GetWidth() or 40
-    if x > 0 and x + w > width then x, y = 0, y - 24 end
-    b:ClearAllPoints()
-    b:SetPoint("TOPLEFT", x, y)
-    x = x + w + 4
   end
 
   Book.chips:SetHeight(22 - y)
@@ -1789,9 +1835,52 @@ local function storyRow(i)
   return r
 end
 
+local function storylineCompletionAndRecap(ck, done, inLog)
+  local rawId = type(ck) == "string" and ck:match("^%*sl:(.+)$")
+  if not rawId then return false, nil, nil end
+  local storylines = ns.DB and ns.DB.storylines
+  local recaps = ns.DB and ns.DB.recaps
+  local sid = (storylines and storylines[rawId] and rawId)
+    or (tonumber(rawId) and storylines and storylines[tonumber(rawId)] and tonumber(rawId))
+    or tonumber(rawId) or rawId
+  local sl = storylines and storylines[sid]
+  local r = recaps and (recaps[sid] or recaps[tostring(sid)])
+  local function isDone(qid)
+    if not qid then return false end
+    if done and done[qid] then return true end
+    return ns.Storyline and ns.Storyline.Done and ns.Storyline.Done(qid) or false
+  end
+  local allDone = false
+  if sl and type(sl.c) == "table" and #sl.c > 0 then
+    local every = true
+    for _, qid in ipairs(sl.c) do
+      if not isDone(qid) then every = false; break end
+    end
+    allDone = every or isDone(sl.c[#sl.c])
+  end
+  local recapText, recapKey
+  if r then
+    local clipBase = "recap:" .. (r.k or sid)
+    if allDone then
+      if type(r["end"]) == "table" and type(r["end"].t) == "string" and r["end"].t ~= "" then
+        recapText, recapKey = r["end"].t, clipBase .. "#end"
+      end
+    else
+      if type(r.mid) == "table" and isDone(r.mid.d) and type(r.mid.t) == "string" and r.mid.t ~= "" then
+        recapText, recapKey = r.mid.t, clipBase .. "#mid"
+      elseif type(r.before) == "table" and (inLog[r.before.a] or isDone(r.before.a)
+          or (ns.Hooks and ns.Hooks.activeQuests and ns.Hooks.activeQuests[r.before.a] ~= nil))
+          and type(r.before.t) == "string" and r.before.t ~= "" then
+        recapText, recapKey = r.before.t, clipBase .. "#before"
+      end
+    end
+  end
+  return allDone, recapText, recapKey
+end
+
 -- A storyline on Found's page (the Storylines bookmark): its quests you've taken as a named list, in the order you
--- took them, each with where it stands and a Listen; "Listen to the story so far" over it. It never says how many
--- quests the storyline has or which step one is (Storyline.lua's rule).
+-- took them, each with where it stands and a Listen; completed seal & recap summary card + "Listen to the story so far"
+-- over it. It never says how many quests the storyline has or which step one is (Storyline.lua's rule).
 local function refreshStoryline(ck)
   clearRendered()
   Book.count = nil
@@ -1805,6 +1894,7 @@ local function refreshStoryline(ck)
     Book.unheardChip:Hide()
     Book.newChip:Hide()
     Book.rarityChip:Hide()
+    if Book.undiscButton then Book.undiscButton:Hide() end
     Book.sortButton:Hide()
     if Book.loreMapButton then Book.loreMapButton:Hide() end
     if Book.viewToggle then Book.viewToggle:Hide() end
@@ -1827,18 +1917,69 @@ local function refreshStoryline(ck)
     if not playable and ns.UI.CanQueue(k) then playable = true end
   end
   Book.sub:SetText(#keys > 0 and L["Quests you take from this story are written here, in order."] or "")
-  Book.playStory:SetShown(playable)
-  if playable then
-    Book.playStory:ClearAllPoints()
-    Book.playStory:SetPoint("TOPLEFT", 0, 0)
-  end
-  Book.UpdateListen()
-  Book.chips:SetHeight(playable and 24 or 1)
   local cw = math.max(200, (Book.scroll:GetWidth() or 300) - 4)
   Book.content:SetWidth(cw)
   local done = try(ns.Context.Done)
   local inLog = {}
   for _, q in ipairs(try(ns.Context.Quests) or {}) do if q.id then inLog[q.id] = true end end
+
+  local card = Book.storyRecapCard
+  local cardH = 0
+  local allDone, recapText, recapKey = storylineCompletionAndRecap(ck, done, inLog)
+  if card and (allDone or recapText) then
+    card:ClearAllPoints()
+    card:SetPoint("TOPLEFT", 0, 0)
+    card.heading:ClearAllPoints()
+    if allDone then
+      card.seal:Show()
+      card.badge:Show()
+      card.heading:SetText(L["Story complete"])
+      card.heading:SetPoint("LEFT", card.badge, "RIGHT", 6, 0)
+    else
+      card.seal:Hide()
+      card.badge:Hide()
+      card.heading:SetText(L["The story so far"])
+      card.heading:SetPoint("LEFT", card, "TOPLEFT", 10, -16)
+    end
+    if recapKey then
+      local audioOn = ns.UI.StoryAudio(recapKey) and true or false
+      ns.UI.SetRowPill(card.pill, recapKey, nil, Book.ChapterName(ck), audioOn, recapKey)
+    else
+      ns.UI.SetRowPill(card.pill, nil, nil, nil, false, nil)
+      card.pill:Hide()
+    end
+    if card.pill:IsShown() then
+      card.heading:SetPoint("RIGHT", card.pill, "LEFT", -8, 0)
+    else
+      card.heading:SetPoint("RIGHT", card, "TOPRIGHT", -10, -16)
+    end
+    if recapText then
+      card.body:ClearAllPoints()
+      card.body:SetPoint("TOPLEFT", card, "TOPLEFT", 10, -28)
+      card.body:SetWidth(math.max(120, cw - 20))
+      card.body:SetText(esc(recapText))
+      card.body:Show()
+      local bh = tonumber(card.body:GetStringHeight()) or 36
+      cardH = 28 + bh + 10
+    else
+      card.body:Hide()
+      cardH = 32
+    end
+    card:SetSize(cw, cardH)
+    card:Show()
+  elseif card then
+    card:Hide()
+  end
+
+  local playY = cardH > 0 and -(cardH + 8) or 0
+  Book.playStory:SetShown(playable)
+  if playable then
+    Book.playStory:ClearAllPoints()
+    Book.playStory:SetPoint("TOPLEFT", 0, playY)
+  end
+  Book.UpdateListen()
+  local chipsH = (cardH > 0 and (cardH + (playable and 8 or 0)) or 0) + (playable and 24 or 0)
+  Book.chips:SetHeight(math.max(1, chipsH))
   local y = 0
   for i, k in ipairs(keys) do
     local e = entries()[k]
@@ -1879,11 +2020,12 @@ local function defaultChapter()
     if ck ~= NEW or ns.Collection.NewCount() > 0 then return ck end
   end
   local here = hereChapter()
-  if here then return here end
+  if here and Book.Count(here).found > 0 then return here end
   for _, row in ipairs(Book.Chapters()) do
     if row.ck ~= ALL then return row.ck end
   end
-  return AZEROTH
+  if ns.Collection.Counts() == 0 then return ALL end
+  return here or AZEROTH
 end
 
 function Book.RefreshPage(cachedCount)
@@ -1906,8 +2048,10 @@ function Book.RefreshPage(cachedCount)
   Book.playStory:SetShown(false)
   if storyline then return refreshStoryline(ck) end
   Book.storyMode = false
+  if Book.storyRecapCard then Book.storyRecapCard:Hide() end
   for _, r in ipairs(Book.storyRows) do r:Hide() end
   footHint(nil)
+  if effectivePages(ck) == "new" and Book.story == "unheard" then Book.story = "any" end
   local tiles = Book.Tiles(ck)
   Book.listed = tiles
   local playable = false
@@ -2150,6 +2294,10 @@ function Book.UpdateListen()
   end
   if ns.BookCards and ns.BookCards.UpdateListen then
     ns.BookCards.UpdateListen()
+  end
+  if Book.storyRecapCard and Book.storyRecapCard:IsShown() and Book.storyRecapCard.pill
+      and Book.storyRecapCard.pill:IsShown() then
+    ns.UI.SetRowPill(Book.storyRecapCard.pill)
   end
 end
 

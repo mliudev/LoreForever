@@ -92,6 +92,17 @@ def index_fullclips(index_lua):
     return dict(re.findall(r'\["([^"\\]+)"\]="([0-9a-f]{6})"', m[1])) if m else {}
 
 
+def _toc_fields(toc_path):
+    return dict(re.findall(r'^## ([^:]+):\s*(.*)$', toc_path.read_text(encoding='utf-8-sig'), re.M))
+
+
+def _toc_deps(fields, *keys):
+    deps = set()
+    for key in keys:
+        deps.update(s.strip() for s in fields.get(key, '').split(',') if s.strip())
+    return deps
+
+
 def whole_replaces_overview(pack, manifest, fullclips):
     """Clip keys whose overview recording (Audio/<stem>.mp3) the add-on never plays, given this pack's validated
     receipt and the core's fullclips that ship with it: the add-on plays the current whole-story recording instead
@@ -100,11 +111,16 @@ def whole_replaces_overview(pack, manifest, fullclips):
     pauses (chain) counts too: the add-on plays its pieces back to back."""
     if manifest is None or 'sourcePack' in manifest:
         return set()
+    pack = Path(pack)
+    tocs = list(pack.glob('*.toc'))
+    allowed_packs = {pack.name}
+    if len(tocs) == 1:
+        allowed_packs |= _toc_deps(_toc_fields(tocs[0]), 'Dependencies', 'OptionalDeps')
     out = set()
     for key, entry in manifest['clips'].items():
         text, base = entry.get('text'), entry.get('1')
         if (isinstance(entry.get('fullHash'), str) and entry['fullHash'] == fullclips.get(key)
-                and entry.get('assetPack', Path(pack).name) == Path(pack).name
+                and entry.get('assetPack', pack.name) in allowed_packs
                 and isinstance(base, list) and (len(base) == 1 or (entry.get('chain') and base)) and isinstance(base[0], dict)
                 and re.fullmatch(r'Audio/[A-Za-z0-9_.\-/]+\.mp3', str(base[0].get('file'))) and '..' not in base[0]['file']
                 and isinstance(text, str) and text.strip() and len(text.encode()) <= 65536):
@@ -424,6 +440,96 @@ def pause_split_report(pack, stage):
         return None, [], str(e)
 
 
+def dedup_transport(target_pack, source_pack, stage):
+    """Deduplicate identical Transport/ MP3s in `target_pack` against `source_pack` inside `stage`.
+
+    Compares shipped `Audio/Transport/` files byte-for-byte. Active clips whose segment MP3s all match
+    `source_pack` set `assetPack = source_pack.name` in staged `Transport.json` / `Transport.lua`, and
+    matching `retired` entries are dropped from staged `Transport.json`, stripping duplicate MP3s from
+    staged `Audio/Transport/`. Clips or retired files with differing bytes stay local.
+    Returns `(staged_pack, deduped_clips, stripped_files, saved_bytes)`."""
+    target_pack, source_pack, stage = Path(target_pack), Path(source_pack), Path(stage)
+    manifest = validate(target_pack, source_root=source_pack.parent)
+    if not manifest or 'sourcePack' in manifest:
+        return target_pack, [], set(), 0
+    tocs = list(target_pack.glob('*.toc'))
+    if len(tocs) != 1 or source_pack.name not in _toc_deps(_toc_fields(tocs[0]), 'Dependencies', 'OptionalDeps'):
+        raise TransportError(f'{target_pack.name}.toc must declare {source_pack.name} in Dependencies or OptionalDeps')
+    transport_dir = target_pack / 'Audio' / 'Transport'
+    if not transport_dir.is_dir():
+        return target_pack, [], set(), 0
+    identical = set()
+    for p in transport_dir.rglob('*'):
+        if not p.is_file():
+            continue
+        rel = p.relative_to(target_pack).as_posix()
+        other = source_pack / rel
+        if other.is_file() and not other.is_symlink() and p.read_bytes() == other.read_bytes():
+            identical.add(rel)
+    if not identical:
+        return target_pack, [], set(), 0
+
+    deduped_clips, strip_candidates, kept_files = [], set(), set()
+    for key, entry in sorted(manifest['clips'].items()):
+        seg_files = [seg['file'].replace('\\', '/') for rate in RATES if rate in entry for seg in entry[rate]]
+        if entry.get('assetPack', target_pack.name) == target_pack.name and seg_files and all(
+                f in identical for f in seg_files):
+            entry['assetPack'] = source_pack.name
+            deduped_clips.append(key)
+            strip_candidates.update(seg_files)
+        elif entry.get('assetPack', target_pack.name) == target_pack.name:
+            kept_files.update(seg_files)
+
+    kept_retired = []
+    for seg in manifest.get('retired', []):
+        rel = seg['file'].replace('\\', '/')
+        if rel in identical and rel not in kept_files:
+            strip_candidates.add(rel)
+        else:
+            kept_retired.append(seg)
+            kept_files.add(rel)
+    stripped = strip_candidates - kept_files
+    if not stripped:
+        return target_pack, [], set(), 0
+    if 'retired' in manifest:
+        if kept_retired:
+            manifest['retired'] = kept_retired
+        else:
+            manifest.pop('retired', None)
+
+    saved_bytes = sum((target_pack / rel).stat().st_size for rel in stripped)
+    copy = stage / target_pack.name
+    if target_pack.resolve() == copy.resolve():
+        for rel in stripped:
+            p = copy / rel
+            p.unlink(missing_ok=True)
+            parent = p.parent
+            stop = copy / 'Audio'
+            while parent != stop and parent.is_dir():
+                try:
+                    parent.rmdir()
+                except OSError:
+                    break
+                parent = parent.parent
+    else:
+        skip = stripped | {'Transport.json', 'Transport.lua'}
+        for p in target_pack.rglob('*'):
+            rel = p.relative_to(target_pack).as_posix()
+            if p.is_file() and rel not in skip:
+                dest = copy / rel
+                dest.parent.mkdir(parents=True, exist_ok=True)
+                try:
+                    os.link(p, dest)
+                except OSError:
+                    shutil.copyfile(p, dest)
+
+    (copy / 'Transport.json').write_text(json.dumps(manifest, ensure_ascii=False, sort_keys=True, indent=2) + '\n',
+                                         encoding='utf-8')
+    (copy / 'Transport.lua').write_text(render(target_pack.name, manifest), encoding='utf-8')
+    validate(copy, source_root=source_pack.parent)
+    return copy, deduped_clips, stripped, saved_bytes
+
+
 @dataclass
 class _PreparedValidate:
     pack: Path
@@ -516,6 +622,9 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
         if 'Transport.lua' in loaded and not lua.exists():
             # Build output, not in git (LOR-441: scripts/build_core.py): a fresh checkout's is made from the receipt here.
             lua.write_text(render(pack.name, manifest), encoding='utf-8', newline='\n')
+        fields = _toc_fields(tocs[0])
+        required_deps = _toc_deps(fields, 'Dependencies')
+        declared_deps = required_deps | _toc_deps(fields, 'OptionalDeps')
         source_pack = pack
         if 'sourcePack' in manifest:
             name = manifest['sourcePack']
@@ -524,8 +633,7 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
             source_pack = Path(source_root or pack.parent) / name
             if source_pack.is_symlink() or not source_pack.is_dir():
                 raise TransportError('missing source pack dependency')
-            fields = dict(re.findall(r'^## ([^:]+):\s*(.*)$', tocs[0].read_text(), re.M))
-            if name not in [s.strip() for s in fields.get('Dependencies', '').split(',')]:
+            if name not in required_deps:
                 raise TransportError('TOC must depend on source pack')
         # A receipt with only cut points (a pack of answers or quest dialogue in the repo) has nothing for the game to load.
         cuts_only = not manifest['clips'] and not manifest.get('retired') and not lua.exists() and not transport_dir.exists()
@@ -534,7 +642,7 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
             raise TransportError('TOC must load Transport.lua after Clips.lua')
         legacy = dict(re.findall(r'^c\["([^"\\]+)"\]\s*=\s*"([0-9a-f]{6})"',
                                  (source_pack / 'Clips.lua').read_text(encoding='utf-8'), flags=re.M))
-        used = set()
+        used, seen_segments = set(), set()
         declared = manifest.get('rates')
         actual_rates = [r for r in RATES if any(r in e for e in manifest['clips'].values() if isinstance(e, dict))]
         if declared is not None and declared != actual_rates:
@@ -550,8 +658,20 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
         for key, entry in manifest['clips'].items():
             if not isinstance(entry, dict) or key not in legacy or (key not in replacing and entry.get('hash') != legacy.get(key)):
                 raise TransportError(f'{key}: stale legacy hash')
-            if entry.get('assetPack', pack.name) != pack.name or (source_pack != pack and entry.get('assetPack') != pack.name):
-                raise TransportError(f'{key}: invalid asset pack')
+            asset_pack_name = entry.get('assetPack', pack.name)
+            if asset_pack_name == pack.name:
+                asset_pack, asset_present = pack, True
+            else:
+                if (source_pack != pack or not isinstance(asset_pack_name, str)
+                        or not re.fullmatch(r'LoreForever_Voice_[A-Za-z0-9_]+', asset_pack_name)
+                        or asset_pack_name not in declared_deps):
+                    raise TransportError(f'{key}: invalid asset pack')
+                asset_pack = Path(source_root or pack.parent) / asset_pack_name
+                if asset_pack.is_symlink():
+                    raise TransportError(f'{key}: unsafe asset pack symlink')
+                asset_present = asset_pack.is_dir()
+                if not asset_present and asset_pack_name in required_deps:
+                    raise TransportError(f'{key}: missing asset pack dependency')
             # An answer, quest dialogue or overview in pieces (pause_split): Clips.lua's hash binds it, as it does the
             # recording it replaces, so it carries no script.
             split = entry.get('chain') is not None and not entry.get('fullHash')
@@ -595,10 +715,12 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
                     content = (starts[index + 1] if index + 1 < len(starts) else source_seconds) - starts[index]
                     if seconds > 600 or abs(seconds * float(rate) - content) > .75:
                         raise TransportError(f'{key}: inconsistent segment duration')
-                    file = confined(pack, seg['file'])
-                    if file in used:
+                    file = confined(asset_pack, seg['file'])
+                    if file in seen_segments:
                         raise TransportError(f'{key}: duplicate segment file')
-                    used.add(file)
+                    seen_segments.add(file)
+                    if asset_pack == pack:
+                        used.add(file)
                     bridge_val = seg.get('bridge', 0)
                     if not split and bridge_val:
                         raise TransportError(f'{key}: only answers, quest dialogue and overviews have bridges')
@@ -608,10 +730,11 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
                             cut_errors.append(f'{key}: only complete stories are split at their pauses')
                         elif not split:
                             cut_points = cuts_map[seg['sha256']]
-                    tasks.append(('seg', key, str(file), seg['sha256'], split, bridge_val, index, seconds, probe, cut_points))
-            if entry.get('chain') is not None:
+                    if asset_present:
+                        tasks.append(('seg', key, str(file), seg['sha256'], split, bridge_val, index, seconds, probe, cut_points))
+            if entry.get('chain') is not None and asset_present:
                 chains.append((key, entry['chain'], rates,
-                               [(confined(pack, seg['file']), seg.get('bridge', 0)) for seg in arrays[0]]))
+                               [(confined(asset_pack, seg['file']), seg.get('bridge', 0)) for seg in arrays[0]]))
         if cuts_valid_err:
             raise TransportError(cuts_valid_err)
         heads = manifest.get('heads', {})
@@ -624,8 +747,9 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
             raise TransportError('Transport.lua differs from its receipt')
         for seg in manifest.get('retired', []):
             file = confined(pack, seg['file'])
-            if file in used:
+            if file in seen_segments:
                 raise TransportError('invalid retired generation receipt')
+            seen_segments.add(file)
             used.add(file)
             tasks.append(('retired', str(file), seg['sha256']))
         return _PreparedValidate(pack=pack, manifest=manifest, lua=lua, cuts_only=cuts_only, cuts=cuts, heads=heads,
@@ -653,7 +777,7 @@ def finish_validate(state, results):
                 raise TransportError(f'{key}: pieces are not one recording')
         if state.cut_errors:
             raise TransportError(state.cut_errors[0])
-        actual = {p for p in state.transport_dir.rglob('*') if p.is_file()}
+        actual = {p for p in state.transport_dir.rglob('*') if p.is_file()} if state.transport_dir.is_dir() else set()
         if actual != state.used:
             raise TransportError('unlisted or missing transport files')
         if zip_bound(state.pack) > state.limit:

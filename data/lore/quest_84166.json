@@ -1,0 +1,64 @@
+{
+ "key": "quest:84166",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84166
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers you better gear in exchange for your old armor. You have already brought her the device built by Mux, and she wants to keep you working to save her skin. Bring her a Lightforge Belt and Lightforge Gauntlets, and she will trade you finer pieces.",
+ "sections": [
+  {
+   "title": "Deliana's Bargain",
+   "body": "You kept your word and delivered Mux's device to Deliana in Ironforge. Now she wants to keep you interested in helping her stay alive. She asks you to bring a Lightforge Belt and Lightforge Gauntlets for an upgrade. In return, she promises far finer pieces.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "deliana",
+    "who is deliana in ironforge"
+   ],
+   "answer": "Deliana is in Ironforge, where she trades upgraded armor to you. She needs your help to save her skin."
+  },
+  {
+   "q": "What does Deliana want?",
+   "aliases": [
+    "what to bring deliana",
+    "deliana items"
+   ],
+   "answer": "She asks you to bring her a Lightforge Belt and Lightforge Gauntlets. In exchange, she will give you finer pieces."
+  },
+  {
+   "q": "Why is Deliana giving me better armor?",
+   "aliases": [
+    "why upgrade",
+    "deliana bargain"
+   ],
+   "answer": "You already brought her the device built by Mux. She offers this trade to keep you interested in helping her."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliana",
+  "ironforge",
+  "just compensation",
+  "lightforge belt",
+  "lightforge gauntlets",
+  "mux"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

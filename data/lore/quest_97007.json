@@ -1,0 +1,69 @@
+{
+ "key": "quest:97007",
+ "type": "quest",
+ "name": "Wood Remains",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97007
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bauhaus has stamped the Sawyer Family Ledger and updated the Royal Census records. You are carrying the notarized book back to Abigail Sawyer in the War Quarter. Along with her family's pre-war claims, you bring a warning that her duties to the commissary are not yet finished.",
+ "sections": [
+  {
+   "title": "The Notarized Ledger",
+   "body": "Abigail Sawyer awaits her family's ledger in the War Quarter. Bauhaus has placed the official royal stamp on the pages, yet the matter is not fully settled. Before Abigail can move any property into Forsaken lands, she must send word to the Royal Census. Her contracts with the War Quarter's commissary also remain unfinished, so she cannot act on her pre-war claims just yet.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Abigail Sawyer need the ledger?",
+   "aliases": [
+    "sawyer family ledger",
+    "why abigail wants ledger",
+    "abigail sawyer claims"
+   ],
+   "answer": "The ledger holds her family's pre-war ownership claims. With an official royal stamp, those records carry legal weight again."
+  },
+  {
+   "q": "What does Bauhaus want Abigail to remember?",
+   "aliases": [
+    "bauhaus warning",
+    "war quarter contracts",
+    "commissary obligations"
+   ],
+   "answer": "Bauhaus reminds her that her contractual obligations to the War Quarter's commissary are not yet fulfilled. She would be wise to wait before acting on her pre-war claims."
+  },
+  {
+   "q": "What must Abigail do before moving her property?",
+   "aliases": [
+    "moving property",
+    "royal census follow up",
+    "forsaken territories property"
+   ],
+   "answer": "She has to send a follow-up to the Royal Census before transporting any of the property into Forsaken territories."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abigail sawyer",
+  "bauhaus",
+  "forsaken",
+  "royal census",
+  "sawyer family ledger",
+  "war quarter",
+  "wood remains"
+ ],
+ "related": [
+  "subzone:war-quarter",
+  "topic:forsaken"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wood Remains"
+ ]
+}

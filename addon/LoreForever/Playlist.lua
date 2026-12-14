@@ -825,6 +825,10 @@ end
 -- quest's story can when its quest giver's words are recorded, too (UI.CanQueueQuest).
 function UI.CanQueue(key, idx)
   if not key then return false end
+  if type(key) == "string" and key:sub(1, 6) == "recap:" and not idx then
+    local t = ns.Storyline and ns.Storyline.RecapTargetForKey and ns.Storyline.RecapTargetForKey(key)
+    return t ~= nil and ns.Voice.HasAudio(key) and ns.Voice.CanPlay(key)
+  end
   local e = UI.engine and UI.engine.db.entries[key]
   if not e then return false end
   if not (ns.lang and ns.lang.edition) and not idx and e.t == "quest" and e.m
@@ -1183,6 +1187,11 @@ end
 
 -- A new item for a story (idx nil) or narrated answer, or nil when it can't be queued (a quest's story is its quest).
 local function newItem(key, idx)
+  if type(key) == "string" and key:sub(1, 6) == "recap:" and not idx then
+    local t = ns.Storyline and ns.Storyline.RecapTargetForKey and ns.Storyline.RecapTargetForKey(key)
+    if not (t and UI.CanQueue(key)) then return nil end
+    return { id = key, key = key, label = t.label, how = "recap" }
+  end
   local e = key and UI.engine.db.entries[key]
   if not e then return nil end
   local qid = not (ns.lang and ns.lang.edition) and not idx and e.t == "quest" and e.m and tonumber(e.m.id)

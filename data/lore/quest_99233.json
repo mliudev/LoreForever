@@ -1,0 +1,68 @@
+{
+ "key": "quest:99233",
+ "type": "quest",
+ "name": "Brawl at the Maul",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99233
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "There seems to be more to the Maul in Dire Maul than what first meets the eye. You are sent to speak with Griniblix the Spectator, who oversees the event from above the arena. He may know what else is going on.",
+ "sections": [
+  {
+   "title": "The Loud Spectator",
+   "body": "Above the Maul in Dire Maul, Griniblix the Spectator watches over the event. You are looking for answers about what else might be happening in the arena. Talking with Griniblix could tell you more about what lies behind it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Griniblix the Spectator?",
+   "aliases": [
+    "who is griniblix",
+    "griniblix the spectator",
+    "who oversees the maul"
+   ],
+   "answer": "Griniblix the Spectator is a loud overseer who watches over the event at the Maul in Dire Maul. You can find him above the arena."
+  },
+  {
+   "q": "Where do I find Griniblix?",
+   "aliases": [
+    "griniblix location",
+    "where is the spectator",
+    "where to go in dire maul"
+   ],
+   "answer": "He stands above the Maul in Dire Maul, overlooking the event."
+  },
+  {
+   "q": "Why am I speaking with Griniblix?",
+   "aliases": [
+    "why talk to griniblix",
+    "what is this about",
+    "more to the maul"
+   ],
+   "answer": "There appears to be more to the Maul than what is first visible, and Griniblix may know what else is happening at the event."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brawl at the maul",
+  "dire maul",
+  "griniblix",
+  "griniblix the spectator",
+  "spectator",
+  "the maul"
+ ],
+ "related": [
+  "subzone:maul-subzone",
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Brawl at the Maul"
+ ]
+}

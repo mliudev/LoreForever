@@ -391,7 +391,7 @@ function Sub.Create()
   f.band = { mid, left, right, ruleL, ruleR }
 
   -- The story's name in gold, and after a dot who speaks (a quest giver), in grey.
-  local title = f:CreateFontString(nil, "OVERLAY", T.font.heading)
+  local title = f:CreateFontString(nil, "OVERLAY", T.font.headingChrome)
   title:SetPoint("TOP", 0, -TOP_PAD)
   if title.SetWordWrap then title:SetWordWrap(false) end
   title:SetJustifyH("CENTER")

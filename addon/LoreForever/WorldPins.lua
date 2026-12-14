@@ -278,23 +278,136 @@ local function watchMinimap()
   end)
 end
 
+-- Optional TomTom CrazyArrow mirror (LOR-1900 Wave 9B): when TomTom is installed, mirror ONLY the active Willo pin to
+-- TomTom's arrow (minimap=false, world=false, persistent=false, crazy=true) so Willo's Moonwell Wisp Medallion remains
+-- the sole map icon while TomTom users still get their familiar guiding arrow. 100% pcall-guarded, module-local state
+-- only, prefers newly-added/swapped character pins over accountPins, and clears immediately when pins are emptied.
+local tomtom = { uid = nil, sig = nil, seen = nil }
+
+local function clearTomTom()
+  local uid = tomtom.uid
+  tomtom.uid, tomtom.sig = nil, nil
+  if uid == nil then return end
+  local tt = _G.TomTom
+  if type(tt) == "table" and type(tt.RemoveWaypoint) == "function" then
+    pcall(tt.RemoveWaypoint, tt, uid)
+  end
+end
+
+local function pinSig(p)
+  local s = p.spot
+  return tostring(p.key or p.title or "") .. "@" .. tostring(s.zone) .. ":" ..
+    string.format("%.4f,%.4f", s.zx, s.zy)
+end
+
+local function isValidTomTomPin(p)
+  local s = type(p) == "table" and type(p.spot) == "table" and p.spot or nil
+  return s ~= nil
+    and type(s.zone) == "number"
+    and type(s.zx) == "number" and s.zx >= 0 and s.zx <= 1
+    and type(s.zy) == "number" and s.zy >= 0 and s.zy <= 1
+end
+
+local function pickTomTomTarget(list)
+  local valid = {}
+  local currentSeen = {}
+  if type(list) == "table" then
+    for i = 1, #list do
+      local p = list[i]
+      if isValidTomTomPin(p) then
+        valid[#valid + 1] = p
+        if p.key ~= nil then currentSeen[p.key] = true end
+      end
+    end
+  end
+  local prevSeen = tomtom.seen
+  tomtom.seen = currentSeen
+  if #valid == 0 then return nil end
+
+  -- On live updates (after initial sync), prefer any newly-appeared pin (handles new char pins and in-place swaps),
+  -- prioritizing character pins over accountPins.
+  if prevSeen ~= nil then
+    local newChar, newAcct = nil, nil
+    for i = #valid, 1, -1 do
+      local p = valid[i]
+      if p.key == nil or not prevSeen[p.key] then
+        if not p.account and not newChar then newChar = p
+        elseif p.account and not newAcct then newAcct = p end
+      end
+    end
+    if newChar then return newChar end
+    if newAcct then return newAcct end
+    -- No new pin appeared: keep the currently-mirrored pin if it is still active.
+    if tomtom.sig ~= nil then
+      for i = 1, #valid do
+        if pinSig(valid[i]) == tomtom.sig then return valid[i] end
+      end
+    end
+  end
+
+  -- Cold start or fallback after active pin cleared: prefer the last character pin before accountPins.
+  for i = #valid, 1, -1 do
+    if not valid[i].account then return valid[i] end
+  end
+  return valid[#valid]
+end
+
+local function syncTomTom(list)
+  local tt = _G.TomTom
+  if type(tt) ~= "table" or type(tt.AddWaypoint) ~= "function" then
+    tomtom.uid, tomtom.sig = nil, nil
+    return
+  end
+  local target = pickTomTomTarget(list)
+  if not target then
+    clearTomTom()
+    return
+  end
+  local s = target.spot
+  local sig = pinSig(target)
+  if tomtom.uid ~= nil and tomtom.sig == sig then return end
+  clearTomTom()
+  local label = type(target.title) == "string" and target.title ~= "" and target.title or "Willo Pin"
+  local ok, uid = pcall(tt.AddWaypoint, tt, s.zone, s.zx, s.zy, {
+    title = label,
+    persistent = false,
+    minimap = false,
+    world = false,
+    crazy = true,
+    from = "Lore Forever",
+  })
+  if ok and uid ~= nil then
+    tomtom.uid = uid
+    tomtom.sig = sig
+  end
+end
+
 -- What's shown now, for the sims and the self-test: {world = beads on the world map, minimap = beads on the minimap}.
 function WorldPins.Shown() return { world = world.shown or 0, minimap = mini.shown or 0 } end
 
 -- Once the game has the character (Journey.Pins reads their pins by it): watch both maps.
 function WorldPins.Start()
   hookWorldMap()
-  if #pins() == 0 then return end
+  local list = pins()
+  if #list == 0 then
+    if tomtom.seen ~= nil then tomtom.seen = {} end
+    clearTomTom()
+    return
+  end
   watchWorld()
   watchMinimap()
   WorldPins.RefreshWorld()
   WorldPins.RefreshMinimap()
+  syncTomTom(list)
 end
 
 -- Her pins changed during play (PinsLive's hand-over, or Clear pin): both maps again, and watching them if this is the
 -- first pin of the session.
 function WorldPins.Update()
-  if #pins() > 0 then return WorldPins.Start() end
+  local list = pins()
+  if #list > 0 then return WorldPins.Start() end
+  if tomtom.seen ~= nil then tomtom.seen = {} end
+  clearTomTom()
   WorldPins.RefreshWorld()
   WorldPins.RefreshMinimap()
 end
@@ -304,6 +417,10 @@ starter:RegisterEvent("PLAYER_ENTERING_WORLD")
 starter:RegisterEvent("ADDON_LOADED")
 starter:SetScript("OnEvent", function(_, event, arg1)
   if event == "ADDON_LOADED" then
+    if arg1 == "TomTom" then
+      if world.entered then syncTomTom(pins()) end
+      return
+    end
     if world.hooked and world.driver then return end
     if arg1 == "Blizzard_WorldMap" or _G.WorldMapFrame then
       watchWorld()

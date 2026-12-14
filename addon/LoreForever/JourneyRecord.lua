@@ -500,45 +500,6 @@ function JR.Copied()
   else
     say(L["Journey record copied. Paste it at loreforeverwow.com/account to see your page: your stats, the road you took and your story."])
   end
-  if ns.Journey and ns.Journey.webLine then ns.Journey.webLine:Update(true) end
-end
-
--- Called by Journey.CreateView: the line above the footer's buttons that leads to the record's page on the website.
--- Clicking it opens the copy box, as Copy my journey record does. Update(shown) sets its text: once a record has been
--- copied, it's about pasting a newer one.
-function JR.WebLine(view)
-  local T = ns.Theme
-  local b = CreateFrame("Button", "LoreForeverJourneyWeb", view)
-  b:SetHeight(18)
-  local icon = b:CreateTexture(nil, "ARTWORK")
-  icon:SetSize(14, 14)
-  icon:SetPoint("LEFT", 4, 0)
-  local tex = "Interface\\Icons\\INV_Misc_Note_01"
-  if T.HasTexture(tex) then icon:SetTexture(tex) else icon:Hide() end
-  local text = T.Ink(b:CreateFontString(nil, "OVERLAY", T.font.small), "ink")   -- on the journey page's parchment
-  text:SetPoint("LEFT", icon, "RIGHT", 6, 0)
-  text:SetPoint("RIGHT", -2, 0)
-  text:SetJustifyH("LEFT")
-  if text.SetWordWrap then text:SetWordWrap(false) end
-  b.text = text
-  b:SetHighlightTexture("Interface\\Buttons\\UI-Common-MouseHilight", "ADD")
-  b:SetScript("OnClick", function() JR.Copy() end)
-  b:SetScript("OnEnter", function(self)
-    GameTooltip:SetOwner(self, "ANCHOR_TOP")
-    GameTooltip:AddLine(L["Your page on loreforeverwow.com"])
-    T.Tip(L["Copy your journey record and paste it at loreforeverwow.com/account to make a page you can share. Private until you say so."], "tipText", true)
-    GameTooltip:Show()
-  end)
-  b:SetScript("OnLeave", function() GameTooltip:Hide() end)
-  function b:Update(shown)
-    local again = LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.recordCopied
-      and type(_G.LoreForeverJourneyData) ~= "table"
-    text:SetText(again and (T.code.inkAccent .. L["Played some more?"] .. "|r " .. L["Paste a newer record at loreforeverwow.com/account to update your page."])
-      or (T.code.inkAccent .. L["Your page on loreforeverwow.com:"] .. "|r " .. L["your stats, the road you took and your story"]))
-    self:SetShown(shown ~= false)
-  end
-  b:Update()
-  return b
 end
 
 -- Called by Journey.CreateView: the way in for a player without Willo's profile link: a word button left of Update my
@@ -557,6 +518,7 @@ function JR.Attach(view, sync)
     GameTooltip:SetOwner(self, "ANCHOR_TOP")
     GameTooltip:AddLine(L["Copy my journey record"])
     T.Tip(L["No Willo app? Copy your journey here and paste it into your Lore Forever account to build your page."], "tipText", true)
+    T.Tip(L["Your page on loreforeverwow.com:"] .. " " .. L["your stats, the road you took and your story"] .. " (loreforeverwow.com/account)", "tipDim", true)
     GameTooltip:Show()
   end)
   b:SetScript("OnLeave", function() GameTooltip:Hide() end)

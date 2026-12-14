@@ -1,0 +1,73 @@
+{
+ "key": "quest:1015",
+ "type": "quest",
+ "name": "The New Frontier",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   1015
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Arch Druid Fandral Staghelm awaits you in Darnassus. The Cenarion Circle has sent word to explore the frontiers of Kalimdor, and he is the one to speak with at the Cenarion Enclave.",
+ "sections": [
+  {
+   "title": "A Call from Darnassus",
+   "body": "The Cenarion Circle is looking outward to the frontiers of Kalimdor. Your path leads to the Cenarion Enclave in Darnassus, where Arch Druid Fandral Staghelm receives those who answer the call.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Fandral Staghelm?",
+   "aliases": [
+    "fandral staghelm",
+    "who is arch druid",
+    "who do i talk to"
+   ],
+   "answer": "Fandral Staghelm is an Arch Druid at the Cenarion Enclave in Darnassus. He is the one to speak with about exploring the frontiers of Kalimdor."
+  },
+  {
+   "q": "Where is the Cenarion Enclave?",
+   "aliases": [
+    "cenarion enclave location",
+    "where to go in darnassus",
+    "find fandral staghelm"
+   ],
+   "answer": "The Cenarion Enclave is in Darnassus. You will find Arch Druid Fandral Staghelm there."
+  },
+  {
+   "q": "What is the Cenarion Circle asking for?",
+   "aliases": [
+    "what is the new frontier",
+    "why explore kalimdor",
+    "cenarion circle call"
+   ],
+   "answer": "The Cenarion Circle has put out a call to explore the frontiers of Kalimdor. Speaking with Arch Druid Fandral Staghelm at the Cenarion Enclave is how you answer it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arch druid",
+  "cenarion circle",
+  "cenarion enclave",
+  "darnassus",
+  "fandral staghelm",
+  "frontier",
+  "kalimdor",
+  "the new frontier"
+ ],
+ "related": [
+  "npc:fandral-staghelm",
+  "subzone:cenarion-enclave",
+  "zone:darnassus",
+  "topic:cenarion-circle",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The New Frontier"
+ ]
+}

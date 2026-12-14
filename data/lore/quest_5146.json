@@ -1,0 +1,69 @@
+{
+ "key": "quest:5146",
+ "type": "quest",
+ "name": "Elemental Leatherworking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5146
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Brumn Winterhoof in the Arathi Mountains teaches the Elemental Leatherworking arts to those who prove their craft. He asks you to bring him two Hearts of Fire, two Globes of Water, two Cores of Earth, and two Breaths of Wind. Once you take this path, you can no longer learn Dragonscale Leatherworking or Tribal Leatherworking.",
+ "sections": [
+  {
+   "title": "Path of the Elements",
+   "body": "Choosing Elemental Leatherworking sets you on a single path in the Arathi Mountains. Brumn Winterhoof will not teach his art until you bring him essences of fire, water, earth, and wind. Two of each must be placed in his hands. Once he accepts your offering, Dragonscale and Tribal Leatherworking are closed to you for good.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Brumn Winterhoof?",
+   "aliases": [
+    "brumn winterhoof location",
+    "where to find brumn winterhoof"
+   ],
+   "answer": "Brumn Winterhoof is in the Arathi Mountains."
+  },
+  {
+   "q": "What does Brumn Winterhoof want for Elemental Leatherworking?",
+   "aliases": [
+    "elemental leatherworking materials",
+    "what items needed for elemental leatherworking"
+   ],
+   "answer": "He asks for two Hearts of Fire, two Globes of Water, two Cores of Earth, and two Breaths of Wind."
+  },
+  {
+   "q": "Can I learn Dragonscale or Tribal Leatherworking after this?",
+   "aliases": [
+    "can i learn other leatherworking",
+    "switch leatherworking specialization"
+   ],
+   "answer": "No. Once you complete this path with Brumn Winterhoof, you cannot learn Dragonscale Leatherworking or Tribal Leatherworking."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi mountains",
+  "breath of wind",
+  "brumn winterhoof",
+  "core of earth",
+  "dragonscale leatherworking",
+  "elemental leatherworking",
+  "globe of water",
+  "heart of fire",
+  "tribal leatherworking"
+ ],
+ "related": [
+  "quest:5141",
+  "quest:5143",
+  "quest:5144"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Elemental Leatherworking"
+ ]
+}

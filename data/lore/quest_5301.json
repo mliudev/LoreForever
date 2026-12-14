@@ -1,0 +1,71 @@
+{
+ "key": "quest:5301",
+ "type": "quest",
+ "name": "The Art of the Armorsmith",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5301
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Okothos sets the test for any smith who hopes to become an armorsmith. You are asked to forge ornate mithril gear and bring it back to him. Only then will you earn the title of armorsmith.",
+ "sections": [
+  {
+   "title": "The Armorsmith's Test",
+   "body": "Becoming an armorsmith requires proving your skill at the anvil to Okothos. He wants four Ornate Mithril Helms, two Ornate Mithril Boots, and one Ornate Mithril Breastplate. Once you have forged every piece, you bring the finished armor back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Okothos?",
+   "aliases": [
+    "okothos",
+    "who is okothos",
+    "armorsmith trainer"
+   ],
+   "answer": "Okothos is the smith who judges whether you are ready to become an armorsmith. You bring your finished mithril pieces to him."
+  },
+  {
+   "q": "What do I need to make to become an armorsmith?",
+   "aliases": [
+    "armorsmith items",
+    "what to craft",
+    "ornate mithril"
+   ],
+   "answer": "You need to forge four Ornate Mithril Helms, two Ornate Mithril Boots, and one Ornate Mithril Breastplate. Return all of them to Okothos."
+  },
+  {
+   "q": "Who takes the finished armor?",
+   "aliases": [
+    "where to turn in",
+    "return items",
+    "who to give armor"
+   ],
+   "answer": "You bring the finished ornate mithril pieces back to Okothos."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, forging these ornate mithril pieces for Okothos is how you become an armorsmith."
+  }
+ ],
+ "keywords": [
+  "armorsmith",
+  "blacksmithing",
+  "okothos",
+  "ornate mithril",
+  "ornate mithril boots",
+  "ornate mithril breastplate",
+  "ornate mithril helm"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Art of the Armorsmith"
+ ]
+}

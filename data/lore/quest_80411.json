@@ -1,0 +1,81 @@
+{
+ "key": "quest:80411",
+ "type": "quest",
+ "name": "The Talisman of Kazdor",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   80411
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fahrad at Ravenholdt Manor wants you to steal the Talisman of Kazdor from Zul'Farrak. An intercepted letter reveals it is the final artifact Caius desires. You are to enter Zul'Farrak alone to avoid arousing Caius's suspicion, then bring the talisman back to Fahrad first.",
+ "sections": [
+  {
+   "title": "The Intercepted Letter",
+   "body": "An intercepted letter has reached Ravenholdt Manor, naming the Talisman of Kazdor as the final artifact Caius seeks. Fahrad needs you to slip into Zul'Farrak alone and claim it, just as Caius instructed. Following those orders will keep Caius from suspecting anything is wrong. Yet Fahrad does not want the talisman handed over right away. He plans to give Caius a little more than he asked for, and time is short.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Talisman of Kazdor?",
+   "aliases": [
+    "who gives this quest",
+    "who is fahrad",
+    "where do i bring the talisman"
+   ],
+   "answer": "Fahrad at Ravenholdt Manor is sending you after the Talisman of Kazdor. He wants you to bring it back to him before it ever reaches Caius."
+  },
+  {
+   "q": "Why does Fahrad want me to go into Zul'Farrak alone?",
+   "aliases": [
+    "why go alone",
+    "must i solo zulfarrak",
+    "caius instructions"
+   ],
+   "answer": "Caius expects you to work alone, as usual. Following his instructions keeps him from suspecting that Ravenholdt has intercepted his letter."
+  },
+  {
+   "q": "How does Fahrad know where the talisman is?",
+   "aliases": [
+    "how did they find it",
+    "intercepted letter",
+    "where is kazdor talisman"
+   ],
+   "answer": "Fahrad's people intercepted a recent letter meant for Caius. That letter states the Talisman of Kazdor is somewhere inside Zul'Farrak."
+  },
+  {
+   "q": "Why not deliver the talisman straight to Caius?",
+   "aliases": [
+    "why bring it to fahrad",
+    "what is fahrad planning"
+   ],
+   "answer": "Fahrad wants to see the Talisman of Kazdor at Ravenholdt Manor first. He intends to give Caius a little more than he asked for."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "caius",
+  "fahrad",
+  "intercepted letter",
+  "kazdor",
+  "ravenholdt",
+  "ravenholdt manor",
+  "talisman of kazdor",
+  "thievery",
+  "zul'farrak",
+  "zulfarrak"
+ ],
+ "related": [
+  "subzone:zul-farrak",
+  "subzone:ravenholdt-manor",
+  "topic:ravenholdt"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Talisman of Kazdor"
+ ]
+}

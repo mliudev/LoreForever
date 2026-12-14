@@ -1,0 +1,65 @@
+{
+ "key": "quest:7627",
+ "type": "quest",
+ "name": "Wheel of the Black March",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7627
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gorzeeki in the Burning Steppes is looking for six Large Brilliant Shards and twenty-five Dark Iron Ore. You have been asked to gather these materials and bring them to him there.",
+ "sections": [
+  {
+   "title": "Materials for Gorzeeki",
+   "body": "In the Burning Steppes, Gorzeeki awaits a delivery of rare materials. He needs six Large Brilliant Shards and twenty-five Dark Iron Ore brought to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants these materials?",
+   "aliases": [
+    "who is gorzeeki",
+    "who asks for this"
+   ],
+   "answer": "Gorzeeki in the Burning Steppes is the one asking for the shards and ore."
+  },
+  {
+   "q": "What does Gorzeeki need?",
+   "aliases": [
+    "what to bring",
+    "how much ore",
+    "how many shards"
+   ],
+   "answer": "Gorzeeki needs six Large Brilliant Shards and twenty-five Dark Iron Ore."
+  },
+  {
+   "q": "Where is Gorzeeki located?",
+   "aliases": [
+    "where to go",
+    "where is he",
+    "where to bring them"
+   ],
+   "answer": "You can find Gorzeeki in the Burning Steppes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "burning steppes",
+  "dark iron ore",
+  "gorzeeki",
+  "large brilliant shards",
+  "wheel of the black march"
+ ],
+ "related": [
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wheel of the Black March"
+ ]
+}

@@ -176,7 +176,7 @@ local function foldSeen(into, from)
     local mine = into[k]
     if mine == nil then into[k] = v
     elseif type(mine) == "table" and type(v) == "table" then foldSeen(mine, v)
-    elseif type(mine) == "number" and type(v) == "number" and v < mine then into[k] = v end
+    elseif type(mine) == "number" and type(v) == "number" and v > 0 and (mine <= 0 or v < mine) then into[k] = v end
   end
 end
 local KEEP_NEWER = { streak = true, lastDay = true, played = true, playedAt = true }
@@ -213,7 +213,7 @@ local function foldRecord(into, old, entry)
   end)
   for i, e in ipairs(events) do events[i] = e[1] end
   local set = { events = events }
-  for _, k in ipairs({ "seen", "trail", "flights", "kills", "tally" }) do
+  for _, k in ipairs({ "seen", "trail", "flights", "kills", "tally", "zones" }) do
     if type(old[k]) == "table" then
       set[k] = type(into[k]) == "table" and copyOf(into[k]) or {}
       if k == "kills" or k == "tally" then foldCounts(set[k], old[k]) else foldSeen(set[k], old[k]) end
@@ -1158,6 +1158,191 @@ local function noteIdentity(c)
   c.identity = id
 end
 
+-- Durable uncapped visited-zone/dungeon index (`char.zones`): written live on zone entry & boss kill, never pruned
+-- by trim(), and deterministically backfilled from events, seen.place, seen.boss, Collection, and HistoryArchive.
+do
+  local backfillSig
+
+  local function countTbl(t)
+    local n = 0
+    if type(t) == "table" then for _ in pairs(t) do n = n + 1 end end
+    return n
+  end
+
+  local function low(s)
+    return (ns.Engine and ns.Engine.lower and ns.Engine.lower(s)) or string.lower(tostring(s or ""))
+  end
+
+  local function noteZone(c, z, t, defaultNow)
+    if type(c) ~= "table" or not usable(z) then return end
+    if type(c.zones) ~= "table" then c.zones = {} end
+    local nt = tonumber(t)
+    if not nt or nt < 0 or (nt == 0 and defaultNow) then nt = defaultNow and time() or 0 end
+    local cur = c.zones[z]
+    if cur == nil then
+      c.zones[z] = nt
+    elseif type(cur) == "number" then
+      if nt > 0 and (cur <= 0 or nt < cur) then c.zones[z] = nt end
+    elseif type(cur) == "table" then
+      local ct = tonumber(cur.first or cur.t) or 0
+      if nt > 0 and (ct <= 0 or nt < ct) then cur.first = nt end
+    end
+  end
+
+  function Journey.NoteZone(c, z, t) noteZone(c, z, t, t == nil) end
+
+  local function backfillBosses(c, seenBoss)
+    if type(seenBoss) ~= "table" then return end
+    local chapters = ns.DungeonMaps and ns.DungeonMaps.chapters
+    if type(chapters) ~= "table" then return end
+    local dbZones = ns.DB and ns.DB.zones or {}
+    local dbEntries = ns.DB and ns.DB.entries or {}
+    for ck, chData in pairs(chapters) do
+      if type(chData) == "table" and usable(chData.name) then
+        local zInfo = dbZones[ck]
+        for _, bk in ipairs((zInfo and zInfo.b) or {}) do
+          local be = dbEntries[bk]
+          local bName = (be and be.n) or bk
+          if seenBoss[bName] then noteZone(c, chData.name, seenBoss[bName]) end
+        end
+        for _, bName in ipairs(chData.bosses or {}) do
+          if seenBoss[bName] then noteZone(c, chData.name, seenBoss[bName]) end
+        end
+        if chData.names then
+          for bName, stamp in pairs(seenBoss) do
+            local ak = chData.names[low(bName)]
+            local a = ak and chData.anchors and chData.anchors[ak]
+            if a and a.k == "boss" then noteZone(c, chData.name, stamp) end
+          end
+        end
+      end
+    end
+  end
+
+  function Journey.BackfillZones(c, charKey)
+    if type(c) ~= "table" then return end
+    if type(c.zones) ~= "table" then c.zones = {} end
+    charKey = charKey or (Journey.CharKey and Journey.CharKey())
+    local colChars = type(LoreForeverDB) == "table" and type(LoreForeverDB.collection) == "table"
+      and LoreForeverDB.collection.chars
+    local colStore = (charKey and type(colChars) == "table" and colChars[charKey])
+      or (c == char and ns.Collection and ns.Collection.Store and ns.Collection.Store()) or nil
+    local found = type(colStore) == "table" and type(colStore.found) == "table" and colStore.found or nil
+    local ha = type(LoreForeverDB) == "table" and type(LoreForeverDB.historyArchive) == "table"
+      and LoreForeverDB.historyArchive or nil
+    local archN = 0
+    if type(ha) == "table" and type(ha.streams) == "table" then
+      for _, s in pairs(ha.streams) do
+        if type(s) == "table" and (not charKey or s.character == charKey) and type(s.records) == "table" then
+          archN = archN + #s.records
+        end
+      end
+    end
+    local DM = ns.DungeonMap
+    local sig = table.concat({
+      tostring(c), tostring(charKey or ""),
+      type(c.events) == "table" and #c.events or 0, Journey.eventRev or 0,
+      countTbl(c.zones),
+      countTbl(type(c.seen) == "table" and c.seen.place or nil),
+      countTbl(type(c.seen) == "table" and c.seen.boss or nil),
+      countTbl(found),
+      ns.Collection and ns.Collection.Revision and ns.Collection.Revision() or 0,
+      archN,
+      tostring(ns.DB), tostring(ns.DungeonMaps), tostring(DM),
+    }, "|")
+    if backfillSig == sig then return end
+
+    for _, e in ipairs(type(c.events) == "table" and c.events or {}) do
+      if type(e) == "table" and e.k ~= "logout" and e.k ~= "sync" and usable(e.z) then
+        noteZone(c, e.z, tonumber(e.t) or 0)
+      end
+    end
+    local seen = type(c.seen) == "table" and c.seen or {}
+    for pk, stamp in pairs(type(seen.place) == "table" and seen.place or {}) do
+      if type(pk) == "string" then
+        local zn = pk:match("^(.-)|") or pk
+        if usable(zn) then noteZone(c, zn, tonumber(stamp) or 0) end
+      end
+    end
+    backfillBosses(c, seen.boss)
+
+    if found and DM and DM.CollectionVisit then
+      local db = ns.DB
+      local entriesTbl = db and db.entries or {}
+      local zonesTbl = db and db.zones or {}
+      local chapters = ns.DungeonMaps and ns.DungeonMaps.chapters or {}
+      for k, stamp in pairs(found) do
+        local e = entriesTbl[k]
+        local z = e and e.z and zonesTbl[e.z]
+        if z and usable(z.n) and z.t == "dungeon" and not chapters[e.z] then
+          local ok, t = DM.CollectionVisit(e.z, nil, k, stamp)
+          if ok then noteZone(c, z.n, t) end
+        end
+        local seenCk
+        if e and e.z and chapters[e.z] then
+          seenCk = e.z
+          local ok, t = DM.CollectionVisit(e.z, chapters[e.z], k, stamp)
+          if ok and usable(chapters[e.z].name) then noteZone(c, chapters[e.z].name, t) end
+        end
+        local a = DM.AnchorForKey and DM.AnchorForKey(k)
+        if a and a.ck and a.ck ~= seenCk and chapters[a.ck] then
+          local ok, t = DM.CollectionVisit(a.ck, chapters[a.ck], k, stamp)
+          if ok and usable(chapters[a.ck].name) then noteZone(c, chapters[a.ck].name, t) end
+        end
+        if type(stamp) == "string" then
+          local place = stamp:match("^%d*;[^;]*;[^;]*;([^;]*)")
+          if usable(place) then
+            for ck, chData in pairs(chapters) do
+              if ck ~= seenCk and (not a or ck ~= a.ck) and type(chData) == "table" and usable(chData.name) then
+                local ok, t = DM.CollectionVisit(ck, chData, k, stamp)
+                if ok then noteZone(c, chData.name, t) end
+              end
+            end
+          end
+        end
+      end
+    end
+
+    if type(ha) == "table" and type(ha.streams) == "table" then
+      for _, s in pairs(ha.streams) do
+        if type(s) == "table" and (not charKey or s.character == charKey) and type(s.records) == "table" then
+          for _, rec in ipairs(s.records) do
+            if type(rec) == "table" and type(rec.payload) == "table" then
+              if rec.kind == "event" and rec.payload.k ~= "logout" and rec.payload.k ~= "sync"
+                  and usable(rec.payload.z) then
+                noteZone(c, rec.payload.z, tonumber(rec.payload.t) or tonumber(rec.time) or 0)
+              elseif rec.kind == "snapshot" and type(rec.payload.journey) == "table" then
+                local sj = rec.payload.journey
+                for zn, zv in pairs(type(sj.zones) == "table" and sj.zones or {}) do
+                  noteZone(c, zn, type(zv) == "table" and (zv.first or zv.t) or zv)
+                end
+                local sSeen = type(sj.seen) == "table" and sj.seen or {}
+                for pk, st in pairs(type(sSeen.place) == "table" and sSeen.place or {}) do
+                  local zn = type(pk) == "string" and (pk:match("^(.-)|") or pk)
+                  if usable(zn) then noteZone(c, zn, st) end
+                end
+                backfillBosses(c, sSeen.boss)
+              end
+            end
+          end
+        end
+      end
+    end
+
+    backfillSig = table.concat({
+      tostring(c), tostring(charKey or ""),
+      type(c.events) == "table" and #c.events or 0, Journey.eventRev or 0,
+      countTbl(c.zones),
+      countTbl(type(c.seen) == "table" and c.seen.place or nil),
+      countTbl(type(c.seen) == "table" and c.seen.boss or nil),
+      countTbl(found),
+      ns.Collection and ns.Collection.Revision and ns.Collection.Revision() or 0,
+      archN,
+      tostring(ns.DB), tostring(ns.DungeonMaps), tostring(DM),
+    }, "|")
+  end
+end
+
 -- Create or update this character's record (the sheet and the server's completed list).
 local function open()
   local j = LoreForeverDB.journey
@@ -1190,6 +1375,7 @@ local function open()
   c.events = type(c.events) == "table" and c.events or {}
   c.seen = type(c.seen) == "table" and c.seen or {}
   for _, k in ipairs({ "place", "npc", "mob", "book", "boss", "rare" }) do c.seen[k] = c.seen[k] or {} end
+  c.zones = type(c.zones) == "table" and c.zones or {}
   c.kills = c.kills or {}
   if type(c.trail) ~= "table" then c.trail = nil end   -- made with the first point kept
   local info = ns.Context.Character()
@@ -1211,6 +1397,7 @@ local function open()
   needCompleted = #ids == 0 and 20 or nil
   trim(c)
   char = c
+  Journey.BackfillZones(c, key)
   pcall(tally)   -- a record from before the tally gets one now, from its events and trail
   return c
 end
@@ -1536,6 +1723,10 @@ do
       local m, x, y = e.at:match("^(%d+):(%d+):(%d+)$")
       if m then return tonumber(m), tonumber(x) / 1000, tonumber(y) / 1000, "at" end
     end
+    if ns.DungeonMap and ns.DungeonMap.SpotForEvent then
+      local dm, dx, dy = ns.DungeonMap.SpotForEvent(e)
+      if dm then return dm, dx, dy, "dungeon" end
+    end
     local t = tonumber(e.t)
     if not t or e.inst or e.k == "boss" or type(c) ~= "table" or type(c.trail) ~= "table" then return nil end
     local best, gap
@@ -1661,7 +1852,7 @@ do
   local RECAP_SESSIONS = 10           -- play sessions looked back for the Welcome back recap
   local EARLIER = 200                 -- earlier quests listed by name
   local MAP_FROM = 470                -- the narrowest page that has the map beside the list
-  local CHIPS_TOP, LIST_TOP, LIST_BOTTOM = -66, 94, 70   -- the footer: the web line, the note, then the buttons
+  local CHIPS_TOP, LIST_TOP, LIST_BOTTOM = -66, 94, 52   -- the footer: the note, then the buttons
   local BANNER_H, BANNER_GAP = 48, 6
 
   -- Each event kind's filter, and each filter's colour (its chip's dot, the row's dot and the map's).
@@ -2197,6 +2388,7 @@ do
       GameTooltip:SetOwner(self, "ANCHOR_TOP")
       GameTooltip:AddLine(L["Update my journey"])
       T.Tip(L["Saves your journey right now. The game only saves it when you log out. This reloads your interface for a few seconds."], "tipText", true)
+      T.Tip(L["Your page on loreforeverwow.com:"] .. " " .. L["your stats, the road you took and your story"] .. " (loreforeverwow.com/account)", "tipDim", true)
       GameTooltip:Show()
     end)
     sync:SetScript("OnLeave", function() GameTooltip:Hide() end)
@@ -2214,13 +2406,6 @@ do
       hover:SetAllPoints(note)
       hover:EnableMouse(true)
       Journey.archiveNote = hover
-    end
-    -- Above the note, the way to this journey's page on the website (JourneyRecord.lua, LOR-222).
-    if ns.JourneyRecord then
-      local web = ns.JourneyRecord.WebLine(view)
-      web:SetPoint("BOTTOMLEFT", 6, 50)
-      web:SetPoint("RIGHT", view, "RIGHT", -10, 0)
-      Journey.webLine = web
     end
 
     local sf = CreateFrame("ScrollFrame", "LoreForeverJourneyScroll", view, "UIPanelScrollFrameTemplate")
@@ -2272,7 +2457,7 @@ do
     if Journey.timelineHidden or not Journey.page then return end
     local parts = { Journey.head, Journey.head and Journey.head.rule, Journey.closeButton, Journey.search,
       Journey.mapButton, Journey.whoLine, Journey.numbersHit, Journey.recapBanner, Journey.syncButton, Journey.copyButton,
-      Journey.note, Journey.archiveNote, Journey.webLine, Journey.scroll, Journey.map, Journey.card, Journey.empty }
+      Journey.note, Journey.archiveNote, Journey.scroll, Journey.map, Journey.card, Journey.empty }
     for _, chip in ipairs(Journey.chips or {}) do parts[#parts + 1] = chip end
     local hidden = {}
     for _, o in pairs(parts) do
@@ -2347,7 +2532,8 @@ do
             local when = type(p.d) == "string" and p.d ~= "" and (pinned .. ", " .. p.d) or pinned
             local note = type(p.note) == "string" and p.note ~= "" and p.note or nil
             pinsList[#pinsList + 1] = { spot = spot, title = p.n, sub = note, foot = place .. " · " .. when, key = key,
-              place = type(p.s) == "string" and p.s ~= "" and p.s or nil, note = note, line = p }
+              place = type(p.s) == "string" and p.s ~= "" and p.s or nil, note = note, line = p,
+              account = (list == acct) }
           end
         end
       end
@@ -2594,10 +2780,15 @@ do
       m.related = false
       return nil
     end
-    local mid, x, y = Journey.Spot(found)
+    local mid, x, y, howSpot = Journey.Spot(found)
+    local sp = mid and ns.JourneyMap and ns.JourneyMap.Place(mid, x, y) or nil
+    if howSpot == "dungeon" and mid and not (sp and sp.zone and sp.zx) then
+      sp = sp or {}
+      sp.zone, sp.zx, sp.zy = mid, x, y
+    end
     m.related = { ev = found, where = found.s or found.z, t = tonumber(found.t), color = COLOR.quest,
       label = (found.k == "qa" and L["Quest accepted"]) or (found.k == "qt" and L["Quest done"]) or L["Quest abandoned"],
-      spot = mid and ns.JourneyMap and ns.JourneyMap.Place(mid, x, y) or nil }
+      spot = sp }
     return m.related
   end
 
@@ -3211,8 +3402,13 @@ do
       if it.ev then
         it.moment = { kind = it.kind, color = COLOR[it.kind] or COLOR.other, title = it.title, sub = it.sub,
           zoneName = it.ev.z, ev = it.ev, key = it.key, place = it.place }
-        local m, sx, sy = Journey.Spot(it.ev)
-        it.moment.spot = m and ns.JourneyMap and ns.JourneyMap.Place(m, sx, sy) or nil
+        local m, sx, sy, howSpot = Journey.Spot(it.ev)
+        local sp = m and ns.JourneyMap and ns.JourneyMap.Place(m, sx, sy) or nil
+        if howSpot == "dungeon" and m and not (sp and sp.zone and sp.zx) then
+          sp = sp or {}
+          sp.zone, sp.zx, sp.zy = m, sx, sy
+        end
+        it.moment.spot = sp
         table.insert(moments, 1, it.moment)   -- the list is newest first; the map wants time order
       end
       r.key, r.place, r.moment, r.title, r.top = it.key, it.place, it.moment, it.title, y
@@ -3288,7 +3484,6 @@ do
       end)
       Journey.archiveNote:SetScript("OnLeave", function() GameTooltip:Hide() end)
     end
-    if Journey.webLine then Journey.webLine:Update(char ~= nil) end
   end
 
   -- Welcome back ------------------------------------------------------------------------------------------------------
@@ -3411,6 +3606,8 @@ local function onPlace()
     end
   end
   if first then char.seen.place[key] = time() end
+  local zt = tonumber(first and char.seen.place[key])
+  Journey.NoteZone(char, z, (zt and zt > 0) and zt or time())
   if first or entered then
     -- fz: no place in this zone seen before (Moments.lua's first time in a zone).
     add("zone", { z = z, s = s, from = route.zone, how = how, new = first or nil, fz = firstZone or nil, inst = p.instance })
@@ -3526,6 +3723,11 @@ local function bossKill(name, key)
   if key then recentBoss[key] = now end
   if not char.seen.boss[name] then char.seen.boss[name] = now end
   local z, s = here()
+  Journey.NoteZone(char, z, now)
+  if key and ns.DB and ns.DB.entries and ns.DB.entries[key] and ns.DB.entries[key].z then
+    local dz = ns.DB.zones and ns.DB.zones[ns.DB.entries[key].z]
+    if dz and dz.t == "dungeon" and usable(dz.n) then Journey.NoteZone(char, dz.n, now) end
+  end
   add("boss", { n = name, key = key, z = z, s = s, pt = party() })
   if ns.Strip and ns.Strip.FinishedPage then ns.Strip.FinishedPage(name) end
 end
@@ -3581,6 +3783,10 @@ local function onXP(msg)
   local first = not char.seen.mob[name]
   if first then char.seen.mob[name] = time() end
   if key then return bossKill(name, key) end
+  local zNow = (here())
+  if ns.DungeonMap and ns.DungeonMap.IsBossName and ns.DungeonMap.IsBossName(name, zNow) then
+    return bossKill(name, nil)
+  end
   if not first then return end
   local z, s = here()
   add("kill", { n = name, z = z, s = s, cls = NOTABLE[cls or ""] and cls or nil, pt = ELITE[cls or ""] and party() or nil })

@@ -1,0 +1,66 @@
+{
+ "key": "quest:5463",
+ "type": "quest",
+ "name": "Menethil's Gift",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5463
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are bound for Stratholme to place the Keepsake of Remembrance upon unholy ground. There, within the city, you are asked to find Menethil's Gift.",
+ "sections": [
+  {
+   "title": "The Keepsake in Stratholme",
+   "body": "Stratholme holds unholy ground where the Keepsake of Remembrance is to be laid down. You carry the keepsake into the city to seek out Menethil's Gift and set it in its place.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Keepsake of Remembrance?",
+   "aliases": [
+    "where to place keepsake",
+    "keepsake of remembrance location",
+    "where is unholy ground"
+   ],
+   "answer": "You take the Keepsake of Remembrance to Stratholme and place it upon the unholy ground there."
+  },
+  {
+   "q": "What am I looking for in Stratholme?",
+   "aliases": [
+    "what to find in stratholme",
+    "menethil's gift location",
+    "where is menethil's gift"
+   ],
+   "answer": "You are looking for Menethil's Gift inside Stratholme, where you will set down the Keepsake of Remembrance."
+  },
+  {
+   "q": "What do I do once I find Menethil's Gift?",
+   "aliases": [
+    "what to do with keepsake",
+    "unholy ground stratholme",
+    "menethil's gift quest"
+   ],
+   "answer": "Once you reach Menethil's Gift in Stratholme, you place the Keepsake of Remembrance upon the unholy ground."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "keepsake of remembrance",
+  "menethil",
+  "menethil's gift",
+  "stratholme",
+  "unholy ground"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Menethil's Gift"
+ ]
+}

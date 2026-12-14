@@ -1,0 +1,65 @@
+{
+ "key": "quest:94347",
+ "type": "quest",
+ "name": "Craftsman's Writ: Wicked Leather Bracers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94347
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A customer's writ in faded ink calls for one Wicked Leather Bracers. It names a delivery point and a payment, and the note itself can pass from hand to hand. Bring the bracers and the writ together to settle the deal.",
+ "sections": [
+  {
+   "title": "Faded Ink on Parchment",
+   "body": "You hold a transferable writ penned in faded ink. Someone is willing to pay for one pair of Wicked Leather Bracers, and the note marks where to bring them. Keep the writ with you when you make the delivery, or the buyer will not close the trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Wicked Leather Bracers?",
+   "aliases": [
+    "who wants wicked leather bracers",
+    "who wrote this writ",
+    "customer name"
+   ],
+   "answer": "The writ does not name the customer, only the bracers they want and where to bring them."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is this writ transferable",
+    "can i trade the writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the note at the bottom states that the writ is transferable."
+  },
+  {
+   "q": "What do I need to bring to complete the delivery?",
+   "aliases": [
+    "how to finish this quest",
+    "what to bring for wicked leather bracers",
+    "delivery requirements"
+   ],
+   "answer": "You need one Wicked Leather Bracers and the writ itself in your possession when you reach the marked location."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "transferable",
+  "wicked leather bracers",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Wicked Leather Bracers"
+ ]
+}
