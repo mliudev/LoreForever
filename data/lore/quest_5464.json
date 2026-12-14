@@ -1,0 +1,64 @@
+{
+ "key": "quest:5464",
+ "type": "quest",
+ "name": "Menethil's Gift",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5464
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry a Soulbound Keepsake bound for Leonid Barthalomew in the Eastern Plaguelands. He waits there to receive what you bear.",
+ "sections": [
+  {
+   "title": "To Leonid Barthalomew",
+   "body": "Leonid Barthalomew is the one in the Eastern Plaguelands who must receive the Soulbound Keepsake. Deliver it into his hands when you arrive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Soulbound Keepsake?",
+   "aliases": [
+    "where to bring soulbound keepsake",
+    "leonid barthalomew location",
+    "menethil's gift turn in"
+   ],
+   "answer": "You bring the Soulbound Keepsake to Leonid Barthalomew in the Eastern Plaguelands."
+  },
+  {
+   "q": "Who receives the Soulbound Keepsake?",
+   "aliases": [
+    "who wants the keepsake",
+    "who is leonid barthalomew"
+   ],
+   "answer": "Leonid Barthalomew in the Eastern Plaguelands is the one who receives the Soulbound Keepsake."
+  },
+  {
+   "q": "How does Leonid Barthalomew react to the keepsake?",
+   "aliases": [
+    "why does leonid shudder",
+    "leonid reaction"
+   ],
+   "answer": "Leonid Barthalomew shudders when you bring him the Soulbound Keepsake."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eastern plaguelands",
+  "keepsake",
+  "leonid barthalomew",
+  "menethil's gift",
+  "soulbound keepsake"
+ ],
+ "related": [
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Menethil's Gift"
+ ]
+}

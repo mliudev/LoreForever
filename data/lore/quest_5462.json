@@ -1,0 +1,68 @@
+{
+ "key": "quest:5462",
+ "type": "quest",
+ "name": "The Dying, Ras Frostwhisper",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5462
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry the Keepsake of Remembrance toward Light's Hope in Eastern Plaguelands. There, Leonid Barthalomew the Revered waits to hear what you have uncovered.",
+ "sections": [
+  {
+   "title": "Word for Light's Hope",
+   "body": "Your road leads into Eastern Plaguelands, where Light's Hope stands. Seek out Leonid Barthalomew the Revered when you arrive. Show him the Keepsake of Remembrance and share all that you have found.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "where do I go for this?",
+   "aliases": [
+    "where is light's hope",
+    "where to go",
+    "which zone"
+   ],
+   "answer": "You travel to Light's Hope in Eastern Plaguelands."
+  },
+  {
+   "q": "who am I looking for at Light's Hope?",
+   "aliases": [
+    "who to talk to",
+    "who is leonid barthalomew",
+    "who do i find"
+   ],
+   "answer": "You are looking for Leonid Barthalomew the Revered."
+  },
+  {
+   "q": "what do I show Leonid Barthalomew?",
+   "aliases": [
+    "what to bring",
+    "keepsake of remembrance",
+    "what do i tell him"
+   ],
+   "answer": "You show him the Keepsake of Remembrance and tell him everything you have discovered."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "eastern plaguelands",
+  "keepsake of remembrance",
+  "leonid barthalomew the revered",
+  "light's hope",
+  "ras frostwhisper",
+  "the dying ras frostwhisper"
+ ],
+ "related": [
+  "npc:leonid-barthalomew-the-revered",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Dying, Ras Frostwhisper"
+ ]
+}

@@ -299,7 +299,7 @@ local function dropDown(name, parent, width)
 end
 
 local function makeHeading(parent, text)
-  local h = parent:CreateFontString(nil, "ARTWORK", T.font.heading)
+  local h = parent:CreateFontString(nil, "ARTWORK", T.font.headingChrome)
   h:SetTextColor(T.rgba(T.color.gold))
   wrapRegion(h)
   h:SetText(text)
@@ -495,6 +495,73 @@ local function makeCheckRow(parent, key, label, tip, english, onClick)
   end
 
   return row, cb
+end
+
+local function buildRecapsChoice(parent, onChanged)
+  local row = CreateFrame("Frame", nil, parent)
+  local label = row:CreateFontString(nil, "ARTWORK", T.font.control)
+  label:SetTextColor(T.rgba(T.color.gold))
+  wrapRegion(label)
+  label:SetPoint("TOPLEFT", 0, 0)
+  label:SetText(L["Storyline recaps"])
+  local newTag = ns.WhatsNew and ns.WhatsNew.Tag and ns.WhatsNew.Tag(row, label, "LEFT", "RIGHT", 6, 0) or nil
+
+  local desc = makeNote(row,
+    L["At a storyline's turning points, the narrator retells what you've done. \"Before final quest only\" plays only before the final quest so nothing is spoiled."],
+    T.font.small, T.color.muted)
+  desc:SetPoint("TOPLEFT", label, "BOTTOMLEFT", 0, -3)
+
+  local specs = {
+    { mode = "all", value = true, label = L["All turning points"],
+      tip = L["Retell what you've done at every turning point (never during a fight)."] },
+    { mode = "before", value = "before", label = L["Before final quest only"],
+      tip = L["Plays only before the final quest so nothing is spoiled."] },
+    { mode = "off", value = false, label = L["Off"],
+      tip = L["Never play storyline recaps automatically."] },
+  }
+  local radios = {}
+  local function sync()
+    local mode = (ns.Storyline and ns.Storyline.RecapMode and ns.Storyline.RecapMode())
+      or ((LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.recaps == false and "off")
+        or (LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.recaps == "before" and "before")
+        or "all")
+    for _, rb in ipairs(radios) do
+      rb:SetChecked(rb.mode == mode)
+    end
+  end
+
+  for i, sp in ipairs(specs) do
+    local rb = makeRadio(row, sp.label)
+    rb.mode = sp.mode
+    rb.value = sp.value
+    setTip(rb, L["Storyline recaps"] .. " · " .. sp.label, sp.tip)
+    rb:SetScript("OnClick", function()
+      if LoreForeverDB and LoreForeverDB.settings then
+        LoreForeverDB.settings.recaps = sp.value
+      end
+      sync()
+      if onChanged then onChanged() end
+    end)
+    radios[i] = rb
+  end
+
+  function row.Layout(w)
+    local tagW = (newTag and newTag:IsShown()) and 34 or 0
+    label:SetWidth(math.max(100, w - tagW))
+    local y = strHeight(label, 14) + 3
+    desc:SetWidth(math.max(120, w))
+    y = y + strHeight(desc, 13) + 5
+    for _, rb in ipairs(radios) do
+      rb:ClearAllPoints()
+      rb:SetPoint("TOPLEFT", 2, -y)
+      rb.label:SetWidth(math.max(100, w - 28))
+      y = y + math.max(20, strHeight(rb.label, 14) + 4)
+    end
+    row:SetSize(w, y)
+    return y
+  end
+
+  return { row = row, label = label, desc = desc, radios = radios, Sync = sync, newTag = newTag }
 end
 
 -- Volume + sound channel block (shared API surface kept intact for SelfTest and OnCVarUpdate/OnPreviewChanged).
@@ -1605,7 +1672,7 @@ function Options.Create()
   brand:SetTextColor(T.rgba(T.color.gold))
   brand:SetText("LORE FOREVER")
 
-  local headerTitle = header:CreateFontString(nil, "ARTWORK", T.font.place)
+  local headerTitle = header:CreateFontString(nil, "ARTWORK", T.font.banner)
   headerTitle:SetPoint("TOPLEFT", brand, "BOTTOMLEFT", 0, -1)
   headerTitle:SetTextColor(T.rgba(PALETTE.text))
   headerTitle:SetText(L["Settings"])
@@ -1887,8 +1954,8 @@ function Options.Create()
   local skipHeardRow = addCheck(aL, "skipHeard", L["Skip what you've heard"],
     L["Don't replay a narration by itself once this character has heard it. You can still play it any time."])
   local resetEntry = makeResetHeardRow(aL, function() relayout("audio") end)
-  local recapsRow = addCheck(aL, "recaps", L["Storyline recaps"],
-    L["At a storyline's turning points, the narrator retells what you've done so far. Never during a fight."])
+  local recaps = buildRecapsChoice(aL)
+  p.recaps = recaps
   local playInCombatRow, playInCombatCb = addCheck(aL, "playInCombat", L["Keep narration playing in combat"],
     L["Keep Lore Forever narration playing and advancing through combat, including in dungeons and raids."], nil,
     function(self)
@@ -2077,7 +2144,16 @@ function Options.Create()
     rowEntry(flightsRow),
     rowEntry(skipHeardRow),
     resetEntry,
-    rowEntry(recapsRow),
+    {
+      frame = recaps.row,
+      gapAfter = 6,
+      place = function(y, w)
+        recaps.row:Show()
+        recaps.row:ClearAllPoints()
+        recaps.row:SetPoint("TOPLEFT", 0, -y)
+        return recaps.row.Layout(w)
+      end,
+    },
     rowEntry(playInCombatRow),
     rowEntry(qol.bgSoundRow),
     rowEntry(qol.muteAllRow),
@@ -2863,6 +2939,7 @@ function Options.Create()
     local willoKeeps = ns.Updates and ns.Updates.WilloKeeps and ns.Updates.WilloKeeps()
     updateRow.SetBlocked(willoKeeps and L["%s keeps this up to date."]:format(ns.COMPANION_NAME) or nil)
     syncPlaybackRadios()
+    recaps.Sync()
   end
 
   local function styleTab(btn, selected)
@@ -2963,6 +3040,9 @@ function Options.Create()
     for _, cb in ipairs(self.checks) do
       cb:SetChecked(LoreForeverDB.settings[cb.key] and true or false)
       if cb.newTag then cb.newTag:SetShown(ns.WhatsNew.OptionIsNew(cb.english)) end
+    end
+    if self.recaps and self.recaps.newTag then
+      self.recaps.newTag:SetShown(ns.WhatsNew.OptionIsNew("Storyline recaps"))
     end
     self.Waiting()
     self.updateWillo()

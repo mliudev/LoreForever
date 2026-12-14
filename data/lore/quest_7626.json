@@ -1,0 +1,64 @@
+{
+ "key": "quest:7626",
+ "type": "quest",
+ "name": "Bell of Dethmoora",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7626
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gorzeeki Wildeyes in the Burning Steppes can craft a Bell of Dethmoora for you. Mor'zul has sent word to him that you need one. To make the bell, Gorzeeki asks for ten Elixirs of Shadow Power.",
+ "sections": [
+  {
+   "title": "Shadow Power in the Steppes",
+   "body": "You are seeking a Bell of Dethmoora from Gorzeeki Wildeyes in the Burning Steppes. Mor'zul has already told Gorzeeki that you have need of it. Crafting the bell demands a great deal of shadow power, so Gorzeeki asks you to bring him ten Elixirs of Shadow Power.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who makes the Bell of Dethmoora?",
+   "aliases": [
+    "who crafts bell of dethmoora",
+    "gorzeeki wildeyes bell"
+   ],
+   "answer": "Gorzeeki Wildeyes in the Burning Steppes makes the Bell of Dethmoora. Mor'zul told him that you need one."
+  },
+  {
+   "q": "What does Gorzeeki Wildeyes need?",
+   "aliases": [
+    "what to bring gorzeeki",
+    "elixirs of shadow power"
+   ],
+   "answer": "Gorzeeki asks for ten Elixirs of Shadow Power. Crafting a Bell of Dethmoora takes a great deal of shadow power."
+  },
+  {
+   "q": "Where is Gorzeeki Wildeyes?",
+   "aliases": [
+    "where to find gorzeeki",
+    "gorzeeki location"
+   ],
+   "answer": "Gorzeeki Wildeyes is in the Burning Steppes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bell of dethmoora",
+  "burning steppes",
+  "elixirs of shadow power",
+  "gorzeeki wildeyes",
+  "mor'zul",
+  "shadow power"
+ ],
+ "related": [
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bell of Dethmoora"
+ ]
+}

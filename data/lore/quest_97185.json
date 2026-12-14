@@ -1,0 +1,76 @@
+{
+ "key": "quest:97185",
+ "type": "quest",
+ "name": "Justice and Retribution",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97185
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A trial awaits you in the Great Ossuary's basement beneath Scholomance. You carry a satchel holding a divination scryer, the Spirit of Retribution, and the Blessed Enchanted Barding. By using the scryer, you will call forth accursed spirits and Death Knight Darkreaver to reclaim a fallen charger's lost soul.",
+ "sections": [
+  {
+   "title": "The Trial in Scholomance",
+   "body": "Deep in the Great Ossuary's basement inside Scholomance, you are sent to face a trial of justice. You carry a satchel with a divination scryer to summon accursed spirits from the dark. Your judgements will be tested as you disperse them. Once those spirits fall, Death Knight Darkreaver will appear to face you.",
+   "spoiler": 0
+  },
+  {
+   "title": "Reclaiming the Fallen Charger",
+   "body": "Defeating Darkreaver lets you claim the lost soul of his fallen charger. You must then offer the Spirit of Retribution and the Blessed Enchanted Barding to the steed. If you show it the path of justice and retribution, it may take its place at your side.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I use the divination scryer?",
+   "aliases": [
+    "divination scryer location",
+    "where is the great ossuary",
+    "where to use scryer"
+   ],
+   "answer": "You use the divination scryer in the heart of the Great Ossuary's basement inside Scholomance. Doing so brings forth the accursed spirits you must judge."
+  },
+  {
+   "q": "How does Death Knight Darkreaver appear?",
+   "aliases": [
+    "summon darkreaver",
+    "where is darkreaver",
+    "how to fight darkreaver"
+   ],
+   "answer": "Death Knight Darkreaver appears once you disperse the accursed spirits summoned by the divination scryer. You must defeat him to claim the lost soul of the fallen charger."
+  },
+  {
+   "q": "What do I give to Darkreaver's Fallen Charger?",
+   "aliases": [
+    "fallen charger items",
+    "blessed enchanted barding",
+    "spirit of retribution"
+   ],
+   "answer": "You give the Spirit of Retribution and the Blessed Enchanted Barding to Darkreaver's Fallen Charger. Showing it the path of justice and retribution may bring it to your side."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blessed enchanted barding",
+  "darkreaver",
+  "death knight darkreaver",
+  "divination scryer",
+  "fallen charger",
+  "great ossuary",
+  "justice and retribution",
+  "scholomance",
+  "spirit of retribution"
+ ],
+ "related": [
+  "subzone:scholomance-classic",
+  "quest:97184"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Justice and Retribution"
+ ]
+}

@@ -106,6 +106,26 @@ function DM.MatchesZone(ck, zoneName)
   return false
 end
 
+do
+  local NON_VISIT_HOW = { hover = true, quest = true, done = true, loot = true }
+  function DM.CollectionVisit(ck, chData, k, stamp)
+    if not (ck and type(stamp) == "string") then return false, 0, false end
+    local tStr, how, place = stamp:match("^(%d*);([^;]*);[^;]*;([^;]*)")
+    if not how or NON_VISIT_HOW[how] then return false, 0, false end
+    local t = tonumber(tStr) or 0
+    chData = chData or DM.ForChapter(ck)
+    local e = entries()[k]
+    local a = chData and chData.anchors and chData.anchors[k]
+    if chData and chData.wings and k == ("zone:" .. ck) then
+      return true, t, false
+    end
+    if a and k ~= ("zone:" .. ck) then return true, t, true end
+    if (e and e.z == ck) or k == ("zone:" .. ck) then return true, t, false end
+    if place and place ~= "" and DM.MatchesZone(ck, place) then return true, t, false end
+    return false, 0, false
+  end
+end
+
 function DM.FindChapter(query)
   local chapters = ns.DungeonMaps and ns.DungeonMaps.chapters
   if not (chapters and type(query) == "string") then return nil end
@@ -201,12 +221,46 @@ local function resolveEventAnchor(ck, chData, e, lastFloorId)
   return { f = fl.id, u = fl.entrance.u, v = fl.entrance.v, k = "visit" }, "zone:" .. ck
 end
 
+-- Resolve a dungeon event (e.g. from Journey.Spot) to its CASC floor mapId and (u, v) coordinates.
+function DM.SpotForEvent(e)
+  local chapters = ns.DungeonMaps and ns.DungeonMaps.chapters
+  if not (chapters and type(e) == "table" and type(e.z) == "string" and e.z ~= "") then return nil end
+  for ck, chData in pairs(chapters) do
+    if DM.MatchesZone(ck, e.z) then
+      local a = resolveEventAnchor(ck, chData, e, chData.defaultFloor)
+      if a and a.f and a.u and a.v then return a.f, a.u, a.v end
+      return nil
+    end
+  end
+end
+
+-- True when `name` matches a boss on any DungeonMaps chapter (optionally scoped to `zoneName`).
+function DM.IsBossName(name, zoneName)
+  local chapters = ns.DungeonMaps and ns.DungeonMaps.chapters
+  if not (chapters and type(name) == "string" and name ~= "") then return false end
+  local low = lower(name)
+  for ck, chData in pairs(chapters) do
+    if not zoneName or zoneName == "" or DM.MatchesZone(ck, zoneName) then
+      for _, bName in ipairs(chData.bosses or {}) do
+        if lower(bName) == low then return true end
+      end
+      local ak = chData.names and chData.names[low]
+      local a = ak and chData.anchors and chData.anchors[ak]
+      if a and a.k == "boss" then return true end
+    end
+  end
+  return false
+end
+
 -- Visited floors + multi-run summary + personal memories --------------------------------------------------------------
 
 local function collectChapterState(ck)
   local chData = DM.ForChapter(ck)
   if not chData then return nil end
   local char = ns.Journey and ns.Journey.Char and ns.Journey.Char() or nil
+  if ns.Journey and ns.Journey.BackfillZones and char then
+    ns.Journey.BackfillZones(char, ns.Journey.CharKey and ns.Journey.CharKey())
+  end
   local store = ns.Collection and ns.Collection.Store and ns.Collection.Store() or nil
   local have = (store and store.found) or {}
 
@@ -378,18 +432,25 @@ local function collectChapterState(ck)
       end
     end
   end
-  for _, bName in ipairs((zInfo and zInfo.b) or {}) do
+  for _, bk in ipairs((zInfo and zInfo.b) or {}) do
+    local be = entries()[bk]
+    local bName = (be and be.n) or bk
     seenChecked[bName] = true
     reconcileBoss(bName, seenBoss[bName])
   end
   for _, bName in ipairs(chData.bosses or {}) do
-    if not seenChecked[bName] then reconcileBoss(bName, seenBoss[bName]) end
+    if not seenChecked[bName] then
+      seenChecked[bName] = true
+      reconcileBoss(bName, seenBoss[bName])
+    end
   end
-  if not (zInfo and zInfo.b) and chData.names then
+  if chData.names then
     for bName, bTime in pairs(seenBoss) do
-      local ak = chData.names[lower(bName)]
-      local a = ak and chData.anchors and chData.anchors[ak]
-      if a and a.k == "boss" then reconcileBoss(bName, bTime) end
+      if not seenChecked[bName] then
+        local ak = chData.names[lower(bName)]
+        local a = ak and chData.anchors and chData.anchors[ak]
+        if a and a.k == "boss" then reconcileBoss(bName, bTime) end
+      end
     end
   end
 
@@ -416,12 +477,27 @@ local function collectChapterState(ck)
   end
 
   for k, stamp in pairs(have) do
-    local e = entries()[k]
-    if e and e.z == ck and k ~= ("zone:" .. ck) and chData.anchors[k] then
-      local a = chData.anchors[k]
-      markFloor(a.f)
-      local t = tonumber(type(stamp) == "string" and stamp:match("^(%d+)") or "") or 0
-      noteTime(t, nil)
+    local visited, t, anchored = DM.CollectionVisit(ck, chData, k, stamp)
+    if visited then
+      if anchored then
+        local a = chData.anchors[k]
+        markFloor(a.f)
+        noteTime(t, nil)
+        if a.k == "boss" and not bossMap[k] then
+          local e = entries()[k]
+          local dispName = (e and e.n) or a.n or k
+          bossMap[k] = {
+            id = k, key = e and k or nil,
+            floorId = a.f, u = a.u, v = a.v, kind = "boss",
+            title = dispName,
+            firstT = t, lastT = t, kills = tonumber(char and char.kills and char.kills[dispName]) or 1,
+            why = whyForKey(k, chName),
+          }
+        end
+      else
+        if not chData.wings then genericVisit = true end
+        noteTime(t, nil)
+      end
     end
   end
   if genericVisit and not anyVisit then
@@ -531,77 +607,77 @@ local function atlasPinsForFloor(ck, chData, floorId, undiscOnly, state)
   }
   local blankKindKey = { npc = "people", boss = "people", subzone = "places", dungeon = "places", item = "items", quest = "quests" }
 
-  if keys[1] then
-    for _, k in ipairs(keys) do
-      local a = chData.anchors[k]
-      if a and a.f == floorId then
-        local e = entries()[k]
-        if e then
-          local isFound = have[k] ~= nil
-          local isHeard = isFound and ns.Voice and ns.Voice.Heard and ns.Voice.Heard(k)
-          local stateName = not isFound and "unfound" or (isHeard and "heard" or "found")
-          if stateName == "unfound" then undiscTotal = undiscTotal + 1 end
-          if not undiscOnly or stateName == "unfound" then
-            local why
-            if stateName == "unfound" then
-              why = string.format(L["Explore %s."], floorName) .. " " .. (ns.Book and ns.Book.BlankHint and ns.Book.BlankHint(blankKindKey[e.t] or "places") or "")
-            else
-              local sl = ns.Page and ns.Page.Storyline and ns.Page.Storyline(k)
-              why = (sl and (L["Storyline"] .. ": " .. sl.name)) or (e.h and e.h ~= "" and e.h) or chName
-            end
-            raw[#raw + 1] = {
-              id = k, key = k, floorId = floorId, u = a.u, v = a.v,
-              state = stateName, kind = stateName,
-              title = stateName == "unfound" and (blankKinds[e.t] or L["Undiscovered"]) or e.n,
-              status = stateName == "unfound" and L["Not found yet"] or (stateName == "heard" and L["Heard"] or L["Found"]),
-              why = why,
-            }
-          end
-        end
-      end
-    end
-  else
-    local char = ns.Journey and ns.Journey.Char and ns.Journey.Char() or nil
-    local seenBoss = char and char.seen and char.seen.boss or {}
-    local activeMems = {}
-    for _, mem in ipairs((state and state.memories) or {}) do
-      if mem.id then activeMems[mem.id] = mem end
-    end
-    local floorVisited = state and state.visited and state.visited[floorId]
-    local anchorKeys = {}
-    for k, a in pairs(chData.anchors or {}) do
-      if a.f == floorId then anchorKeys[#anchorKeys + 1] = k end
-    end
-    table.sort(anchorKeys)
-    for _, k in ipairs(anchorKeys) do
-      local a = chData.anchors[k]
+  local emitted = {}
+  for _, k in ipairs(keys) do
+    local a = chData.anchors[k]
+    if a and a.f == floorId then
       local e = entries()[k]
-      local mem = activeMems[k]
-      local isBoss = a.k == "boss"
-      local isDone = have[k] ~= nil or (mem ~= nil)
-      if not isDone and isBoss and a.n and seenBoss[a.n] then isDone = true end
-      if not isDone and (a.k == "subzone" or a.k == "dungeon") and floorVisited then isDone = true end
-      local isHeard = isDone and e ~= nil and ns.Voice and ns.Voice.Heard and ns.Voice.Heard(k)
-      local stateName = not isDone and "unfound" or (isHeard and "heard" or "found")
-      if stateName == "unfound" then undiscTotal = undiscTotal + 1 end
-      if not undiscOnly or stateName == "unfound" then
-        local why
-        if stateName == "unfound" then
-          why = string.format(L["Explore %s."], floorName) .. " " .. (ns.Book and ns.Book.BlankHint and ns.Book.BlankHint(blankKindKey[a.k] or "places") or "")
-        else
-          local sl = e and ns.Page and ns.Page.Storyline and ns.Page.Storyline(k)
-          why = (sl and (L["Storyline"] .. ": " .. sl.name)) or (e and e.h and e.h ~= "" and e.h) or chName
+      if e then
+        emitted[k] = true
+        local isFound = have[k] ~= nil
+        local isHeard = isFound and ns.Voice and ns.Voice.Heard and ns.Voice.Heard(k)
+        local stateName = not isFound and "unfound" or (isHeard and "heard" or "found")
+        if stateName == "unfound" then undiscTotal = undiscTotal + 1 end
+        if not undiscOnly or stateName == "unfound" then
+          local why
+          if stateName == "unfound" then
+            why = string.format(L["Explore %s."], floorName) .. " " .. (ns.Book and ns.Book.BlankHint and ns.Book.BlankHint(blankKindKey[e.t] or "places") or "")
+          else
+            local sl = ns.Page and ns.Page.Storyline and ns.Page.Storyline(k)
+            why = (sl and (L["Storyline"] .. ": " .. sl.name)) or (e.h and e.h ~= "" and e.h) or chName
+          end
+          raw[#raw + 1] = {
+            id = k, key = k, floorId = floorId, u = a.u, v = a.v,
+            state = stateName, kind = stateName,
+            title = stateName == "unfound" and (blankKinds[e.t] or L["Undiscovered"]) or e.n,
+            status = stateName == "unfound" and L["Not found yet"] or (stateName == "heard" and L["Heard"] or L["Found"]),
+            why = why,
+          }
         end
-        local dispName = (e and e.n) or a.n or floorName
-        local doneStatus = isHeard and L["Heard"] or (have[k] and L["Found"] or (isBoss and L["Defeated"] or L["Visited"]))
-        raw[#raw + 1] = {
-          id = k, key = e and k or nil, floorId = floorId, u = a.u, v = a.v,
-          state = stateName, kind = stateName,
-          title = stateName == "unfound" and (blankKinds[a.k] or L["Undiscovered"]) or dispName,
-          status = stateName == "unfound" and L["Not found yet"] or doneStatus,
-          why = why,
-        }
       end
+    end
+  end
+
+  local char = ns.Journey and ns.Journey.Char and ns.Journey.Char() or nil
+  local seenBoss = char and char.seen and char.seen.boss or {}
+  local activeMems = {}
+  for _, mem in ipairs((state and state.memories) or {}) do
+    if mem.id then activeMems[mem.id] = mem end
+  end
+  local floorVisited = state and state.visited and state.visited[floorId]
+  local anchorKeys = {}
+  for k, a in pairs(chData.anchors or {}) do
+    if a.f == floorId and not emitted[k] then anchorKeys[#anchorKeys + 1] = k end
+  end
+  table.sort(anchorKeys)
+  for _, k in ipairs(anchorKeys) do
+    local a = chData.anchors[k]
+    local e = entries()[k]
+    local mem = activeMems[k]
+    local isBoss = a.k == "boss"
+    local isDone = have[k] ~= nil or (mem ~= nil)
+    if not isDone and isBoss and a.n and seenBoss[a.n] then isDone = true end
+    if not isDone and (a.k == "subzone" or a.k == "dungeon") and floorVisited then isDone = true end
+    local isHeard = isDone and e ~= nil and ns.Voice and ns.Voice.Heard and ns.Voice.Heard(k)
+    local stateName = not isDone and "unfound" or (isHeard and "heard" or "found")
+    if stateName == "unfound" then undiscTotal = undiscTotal + 1 end
+    if not undiscOnly or stateName == "unfound" then
+      local why
+      if stateName == "unfound" then
+        why = string.format(L["Explore %s."], floorName) .. " " .. (ns.Book and ns.Book.BlankHint and ns.Book.BlankHint(blankKindKey[a.k] or "places") or "")
+      else
+        local sl = e and ns.Page and ns.Page.Storyline and ns.Page.Storyline(k)
+        why = (sl and (L["Storyline"] .. ": " .. sl.name)) or (e and e.h and e.h ~= "" and e.h) or chName
+      end
+      local dispName = (e and e.n) or a.n or floorName
+      local doneStatus = isHeard and L["Heard"] or (have[k] and L["Found"] or (isBoss and L["Defeated"] or L["Visited"]))
+      raw[#raw + 1] = {
+        id = k, key = e and k or nil, floorId = floorId, u = a.u, v = a.v,
+        state = stateName, kind = stateName,
+        title = stateName == "unfound" and (blankKinds[a.k] or L["Undiscovered"]) or dispName,
+        status = stateName == "unfound" and L["Not found yet"] or doneStatus,
+        why = why,
+      }
     end
   end
 
@@ -960,13 +1036,22 @@ function DM.RefreshWidget(w, ck, x, y, maxW, maxH)
   local state = collectChapterState(ck)
   w.state = state
 
-  -- Pick default floor (first visited floor if any, else defaultFloor)
+  -- Pick default floor (first visited floor with memories, else first visited floor, else defaultFloor)
   if not w.floorId or DM.ChapterOfFloor(w.floorId) ~= ck then
-    local pick = chData.defaultFloor
-    for _, fl in ipairs(chData.floors) do
-      if state.visited[fl.id] then pick = fl.id; break end
+    local memFloors = {}
+    for _, mem in ipairs(state.memories or {}) do
+      if mem.floorId then memFloors[mem.floorId] = true end
     end
-    w.floorId = pick
+    local pick
+    for _, fl in ipairs(chData.floors) do
+      if state.visited[fl.id] and memFloors[fl.id] then pick = fl.id; break end
+    end
+    if not pick then
+      for _, fl in ipairs(chData.floors) do
+        if state.visited[fl.id] then pick = fl.id; break end
+      end
+    end
+    w.floorId = pick or chData.defaultFloor
   end
 
   local curFloor = floorById(chData, w.floorId)

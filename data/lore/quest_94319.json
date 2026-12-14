@@ -1,0 +1,66 @@
+{
+ "key": "quest:94319",
+ "type": "quest",
+ "name": "Craftsman's Writ: Draught of Detect Demon",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94319
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks for one Draught of Detect Demon. It names a delivery place and a payment for whoever brings the potion. You can pass the writ along to another hand, though you need to carry it yourself when you make the trade.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "A customer has sent a Craftsman's Writ written in faded ink, seeking a single Draught of Detect Demon. The note marks where to bring the potion and sets out the payment waiting there. Anyone may pass the writ to another hand, yet the paper itself must stay with you to settle the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is requested",
+    "draught of detect demon writ",
+    "what do i need to bring"
+   ],
+   "answer": "The note asks for one Draught of Detect Demon. You need to bring the potion to the place marked for delivery."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "trade craftsman's writ",
+    "pass the writ"
+   ],
+   "answer": "Yes, the writing at the bottom marks the writ as transferable. Whoever completes the exchange must still carry the note with them."
+  },
+  {
+   "q": "What do I need to complete the delivery?",
+   "aliases": [
+    "how to finish writ",
+    "what to bring for payment",
+    "delivery requirements"
+   ],
+   "answer": "You need both the Draught of Detect Demon and the writ itself in your possession. Bring them to the marked delivery location to settle the payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "draught of detect demon",
+  "payment",
+  "potion",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Draught of Detect Demon"
+ ]
+}

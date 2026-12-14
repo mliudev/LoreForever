@@ -1,0 +1,66 @@
+{
+ "key": "quest:8960",
+ "type": "quest",
+ "name": "Bodley's Unfortunate Fate",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8960
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley is missing near Blackrock Spire, and you are sent to track him down. You must travel to Blackrock Mountain and use the Extra-Dimensional Ghost Revealer to find him.",
+ "sections": [
+  {
+   "title": "Searching Blackrock Mountain",
+   "body": "Your path leads into Blackrock Mountain, where Blackrock Spire stands. Using the Extra-Dimensional Ghost Revealer there will help you uncover where Bodley has gone.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where to go",
+    "where is bodley",
+    "bodley location"
+   ],
+   "answer": "You need to travel to Blackrock Mountain and search near Blackrock Spire."
+  },
+  {
+   "q": "What is the Extra-Dimensional Ghost Revealer for?",
+   "aliases": [
+    "ghost revealer",
+    "how to find bodley",
+    "use ghost revealer"
+   ],
+   "answer": "You use the Extra-Dimensional Ghost Revealer near Blackrock Spire to find Bodley."
+  },
+  {
+   "q": "Who am I looking for?",
+   "aliases": [
+    "who is bodley",
+    "bodley",
+    "who to find"
+   ],
+   "answer": "You are looking for Bodley, who is somewhere near Blackrock Spire in Blackrock Mountain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "blackrock spire",
+  "bodley",
+  "bodley's unfortunate fate",
+  "extra-dimensional ghost revealer"
+ ],
+ "related": [
+  "subzone:blackrock-mountain"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Bodley's Unfortunate Fate"
+ ]
+}

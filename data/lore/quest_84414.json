@@ -1,0 +1,67 @@
+{
+ "key": "quest:84414",
+ "type": "quest",
+ "name": "Send Me On Me Way",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84414
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Orthas speaks as a disembodied voice in your mind, ready to leave this world behind. He asks you to watch as he moves on.",
+ "sections": [
+  {
+   "title": "A Voice in Your Mind",
+   "body": "A disembodied voice belonging to Orthas reaches into your thoughts. He tells you the time has come to get on with it and asks you to observe him as he moves on from this world.",
+   "spoiler": 0
+  },
+  {
+   "title": "What Remains Behind",
+   "body": "When Orthas finally moves on, the sight leaves you without words. You are left wondering what you have just done, with only a chest waiting before you.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Orthas?",
+   "aliases": [
+    "who is orthas",
+    "orthas voice"
+   ],
+   "answer": "Orthas is a disembodied voice that speaks directly inside your mind."
+  },
+  {
+   "q": "What does Orthas want you to do?",
+   "aliases": [
+    "what do i do for orthas",
+    "orthas quest",
+    "send me on me way"
+   ],
+   "answer": "He wants you to watch as he moves on from this world."
+  },
+  {
+   "q": "How does Orthas speak to you?",
+   "aliases": [
+    "where is orthas",
+    "orthas disembodied voice"
+   ],
+   "answer": "He has no body and speaks to you directly as a disembodied voice in your mind."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chest",
+  "disembodied voice",
+  "moves on",
+  "orthas",
+  "send me on me way"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Send Me On Me Way"
+ ]
+}

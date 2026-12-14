@@ -1,0 +1,73 @@
+{
+ "key": "quest:4181",
+ "type": "quest",
+ "name": "Goblin Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4181
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A path into goblin-style tinkering opens in Gadgetzan. You carry the Manual of Engineering Disciplines to Nixx Sprocketspring, who can teach you more. Bringing the book to him is how you begin.",
+ "sections": [
+  {
+   "title": "A Book for Gadgetzan",
+   "body": "Nixx Sprocketspring waits in Gadgetzan for engineers eager to study goblin methods. If you want to learn that craft, you bring him the Manual of Engineering Disciplines. Presenting the volume to Nixx sets you on the road to mastering his trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Nixx Sprocketspring?",
+   "aliases": [
+    "where is nixx",
+    "nixx sprocketspring location",
+    "gadgetzan engineer"
+   ],
+   "answer": "Nixx Sprocketspring is in Gadgetzan. You can seek him out there when you are ready to study goblin engineering."
+  },
+  {
+   "q": "What do I need to bring to Nixx Sprocketspring?",
+   "aliases": [
+    "what item for nixx",
+    "goblin engineering book",
+    "manual of engineering disciplines"
+   ],
+   "answer": "You need to bring him the Manual of Engineering Disciplines. Handing over that book is how you begin learning more from him."
+  },
+  {
+   "q": "Why would I visit Nixx Sprocketspring?",
+   "aliases": [
+    "who is nixx sprocketspring",
+    "what does nixx teach",
+    "learn goblin engineering"
+   ],
+   "answer": "Nixx Sprocketspring teaches goblin engineering in Gadgetzan. Bringing him the Manual of Engineering Disciplines lets you learn more of that craft."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, bringing the Manual of Engineering Disciplines to Nixx Sprocketspring in Gadgetzan opens the way to learning goblin engineering."
+  }
+ ],
+ "keywords": [
+  "engineering",
+  "gadgetzan",
+  "goblin engineering",
+  "manual of engineering disciplines",
+  "nixx sprocketspring"
+ ],
+ "related": [
+  "subzone:gadgetzan",
+  "topic:goblin",
+  "quest:3633"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Goblin Engineering"
+ ]
+}

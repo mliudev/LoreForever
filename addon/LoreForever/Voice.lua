@@ -2004,6 +2004,7 @@ function Voice.Transport(key, pack, wholeRecording)
   end
   local assetPack = row.assetPack == nil and pack or row.assetPack
   if type(assetPack) ~= "string" or not assetPack:match("^[%w_%-]+$") then return nil end
+  if assetPack ~= pack and not ns.Packs.Get(assetPack) then return nil end
   local base = row["1"]
   if not dense(base) then return nil end
   if wholeRecording and (not row.fullHash or (#base ~= 1 and not chain)) then return nil end

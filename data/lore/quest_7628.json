@@ -1,0 +1,66 @@
+{
+ "key": "quest:7628",
+ "type": "quest",
+ "name": "Doomsday Candle",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7628
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gorzeeki Wildeyes in the Burning Steppes needs thirty-five Black Dragonscales for a candle. Without those scales, starting the work could blow up the whole camp.",
+ "sections": [
+  {
+   "title": "Scales for the Candle",
+   "body": "Starting on the candle without protection puts the entire camp at risk of an explosion. Gorzeeki Wildeyes waits in the Burning Steppes, holding off on the work until you bring thirty-five Black Dragonscales.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Black Dragonscales?",
+   "aliases": [
+    "who wants dragonscales",
+    "who is gorzeeki",
+    "quest giver burning steppes"
+   ],
+   "answer": "Gorzeeki Wildeyes is asking for the scales. You can find Gorzeeki in the Burning Steppes."
+  },
+  {
+   "q": "How many Black Dragonscales does Gorzeeki need?",
+   "aliases": [
+    "how many scales",
+    "black dragonscales count",
+    "doomsday candle scales"
+   ],
+   "answer": "Gorzeeki needs thirty-five Black Dragonscales before starting on the candle."
+  },
+  {
+   "q": "Why does Gorzeeki wait to make the candle?",
+   "aliases": [
+    "why dragonscales",
+    "why blow up camp",
+    "doomsday candle danger"
+   ],
+   "answer": "Gorzeeki refuses to start on the candle without the Black Dragonscales. Making it without them could blow up the whole camp."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "black dragonscales",
+  "burning steppes",
+  "doomsday candle",
+  "dragonscales",
+  "gorzeeki wildeyes"
+ ],
+ "related": [
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Doomsday Candle"
+ ]
+}

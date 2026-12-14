@@ -82,15 +82,9 @@ function UI.CreatePlaylist(view)
   local page = CreateFrame("Frame", nil, view)
   page:SetAllPoints(view)
 
-  local title = Header(page, L["Playlist"], true)
-  title:SetPoint("TOPLEFT", 14, -10)
-  title.rule:ClearAllPoints()
-  title.rule:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -4)
-  title.rule:SetPoint("RIGHT", page, "RIGHT", -14, 0)
-
   local close = PanelButton(view, "paper")
   close:SetHeight(22)
-  close:SetPoint("TOPRIGHT", view, "TOPRIGHT", -12, -8)
+  close:SetPoint("TOPRIGHT", view, "TOPRIGHT", -14, -6)
   close:SetFrameLevel((view:GetFrameLevel() or 1) + 5)
   close:SetText(L["Back"])
   close:SetWidth(90)
@@ -102,8 +96,16 @@ function UI.CreatePlaylist(view)
   end)
   close:SetScript("OnLeave", function() GameTooltip:Hide() end)
 
+  local title = Header(page, L["Playlist"], true)
+  title:SetPoint("TOPLEFT", 14, -9)
+  title:SetPoint("RIGHT", close, "LEFT", -8, 0)
+  if title.SetWordWrap then title:SetWordWrap(false) end
+  title.rule:ClearAllPoints()
+  title.rule:SetPoint("TOPLEFT", page, "TOPLEFT", 14, -34)
+  title.rule:SetPoint("RIGHT", page, "RIGHT", -14, 0)
+
   local head = T.Ink(page:CreateFontString(nil, "OVERLAY", T.font.small), "inkAccent")
-  head:SetPoint("TOPLEFT", 14, -40)
+  head:SetPoint("TOPLEFT", 14, -44)
   head:SetJustifyH("LEFT")
   head:SetText(L["Now playing"])
   local count = Faint(page:CreateFontString(nil, "OVERLAY", T.font.small))
@@ -111,8 +113,8 @@ function UI.CreatePlaylist(view)
 
   local now = TextButton(view, 400, 50, T.font.body, T.color.inkNow, true)
   now:ClearAllPoints()
-  now:SetPoint("TOPLEFT", view, "TOPLEFT", 14, -56)
-  now:SetPoint("TOPRIGHT", view, "TOPRIGHT", -14, -56)
+  now:SetPoint("TOPLEFT", view, "TOPLEFT", 14, -60)
+  now:SetPoint("TOPRIGHT", view, "TOPRIGHT", -14, -60)
   now:SetHeight(50)
   now.outline = T.Outline(now, "inkRim")
 
@@ -205,7 +207,7 @@ function UI.CreatePlaylist(view)
 
   -- Empty state: centered in the wide right pane, pointing to current zone narration and Found.
   local empty = CreateFrame("Frame", nil, view)
-  empty:SetPoint("TOPLEFT", 20, -48)
+  empty:SetPoint("TOPLEFT", 20, -52)
   empty:SetPoint("BOTTOMRIGHT", view, "BOTTOMRIGHT", -20, 20)
   local e1 = T.Ink(empty:CreateFontString(nil, "OVERLAY", T.font.heading), "inkAccent")
   e1:SetPoint("TOP", 0, -48)
@@ -255,7 +257,7 @@ local function playlistRow(i)
   local P = UI.plUI
   local row = P.rows[i]
   if row then return row end
-  row = TextButton(P.content, queueRowWidth(), PL_ROW, T.font.control, T.color.cardFill, true)
+  row = TextButton(P.content, queueRowWidth(), PL_ROW, T.font.body, T.color.cardFill, true)
   row.outline = T.Outline(row, "inkRim")
   if row.text.SetWordWrap then row.text:SetWordWrap(false) end
   row.num = Faint(row:CreateFontString(nil, "OVERLAY", T.font.small))
@@ -428,7 +430,7 @@ function UI.RefreshPlaylist()
     if hasNow then P.now:SetHeight(nowH) end
     P.nowSub:SetShown(hasNow and nowTag ~= nil)
     P.nowSub:SetText(nowTag and esc(nowTag) or "")
-    local y = hasNow and (56 + nowH + 10) or 60
+    local y = hasNow and (60 + nowH + 10) or 64
     if boxShown then
       P.search:ClearAllPoints()
       P.search:SetPoint("TOPLEFT", 14, -y)

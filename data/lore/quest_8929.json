@@ -1,0 +1,66 @@
+{
+ "key": "quest:8929",
+ "type": "quest",
+ "name": "In Search of Anthion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8929
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion Harmon's ghost lingers at the entrance to Stratholme. You carry the Extra-Dimensional Ghost Revealer to bring him into view and speak with him.",
+ "sections": [
+  {
+   "title": "At Stratholme's Gate",
+   "body": "The Extra-Dimensional Ghost Revealer lets you see what stays hidden at Stratholme's entrance. You are to use it there and speak with the ghost of Anthion Harmon.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I find Anthion Harmon?",
+   "aliases": [
+    "where is anthion",
+    "anthion harmon location",
+    "find anthion harmon"
+   ],
+   "answer": "Anthion Harmon's ghost is at the entrance to Stratholme."
+  },
+  {
+   "q": "How do I speak with Anthion Harmon?",
+   "aliases": [
+    "how to see anthion",
+    "extra-dimensional ghost revealer",
+    "use ghost revealer"
+   ],
+   "answer": "Use the Extra-Dimensional Ghost Revealer at the entrance to Stratholme to reveal and speak with his ghost."
+  },
+  {
+   "q": "What is the Extra-Dimensional Ghost Revealer for?",
+   "aliases": [
+    "ghost revealer use",
+    "what does ghost revealer do"
+   ],
+   "answer": "You use it at the entrance to Stratholme to reveal the ghost of Anthion Harmon."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anthion",
+  "anthion harmon",
+  "extra-dimensional ghost revealer",
+  "ghost",
+  "ghost revealer",
+  "stratholme"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: In Search of Anthion"
+ ]
+}

@@ -1,0 +1,66 @@
+{
+ "key": "quest:5265",
+ "type": "quest",
+ "name": "The Argent Hold",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5265
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "For years, the Argent Hold has stayed locked to all. Now the Argent Dawn opens it to you, deeming you worthy to reach inside and claim its power.",
+ "sections": [
+  {
+   "title": "Power of the Dawn",
+   "body": "The Argent Dawn has kept the Argent Hold sealed for years. No one before you has proven worthy to reach inside and take its power. Now the lock yields, and you may open the hold to claim what waits within.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why was the Argent Hold locked?",
+   "aliases": [
+    "argent hold locked",
+    "why locked",
+    "why couldn't anyone open it"
+   ],
+   "answer": "For years, no one was deemed worthy to reach inside and take the power of the Argent Dawn. Only now has the hold been opened to you."
+  },
+  {
+   "q": "What is inside the Argent Hold?",
+   "aliases": [
+    "what's inside",
+    "argent hold contents",
+    "what do i get"
+   ],
+   "answer": "Inside the Argent Hold waits the power of the Argent Dawn, kept locked away until someone worthy could claim it."
+  },
+  {
+   "q": "Who can open the Argent Hold?",
+   "aliases": [
+    "who can open it",
+    "am i worthy",
+    "argent hold worthy"
+   ],
+   "answer": "Until today, no one was worthy to open the Argent Hold. Now it is open to you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "argent hold",
+  "locked",
+  "power",
+  "worthy"
+ ],
+ "related": [
+  "topic:argent-dawn"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Argent Hold"
+ ]
+}

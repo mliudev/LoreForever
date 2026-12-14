@@ -1,0 +1,76 @@
+{
+ "key": "quest:80453",
+ "type": "quest",
+ "name": "Best Laid Plans",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   80453
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fahrad wants you to bring the Talisman of Kazdor to Zan Shivsprocket in Ravenholdt Manor's basement. Zan will fit the artifact with a hidden device that detonates if anyone channels magic into it. The blast is meant to kill Caius or ruin his plans for the talisman.",
+ "sections": [
+  {
+   "title": "Rigging the Talisman",
+   "body": "Down in the basement of Ravenholdt Manor, Zan Shivsprocket waits for the Talisman of Kazdor. Fahrad has already arranged for him to tamper with the artifact before it reaches Caius. The device Zan plans to attach can scarcely be seen, yet it senses any magic drawn into or out of the stone. Once triggered, it explodes and either kills Caius or spoils his design.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Zan Shivsprocket?",
+   "aliases": [
+    "where is zan",
+    "zan shivsprocket"
+   ],
+   "answer": "Zan Shivsprocket works in the basement of Ravenholdt Manor. Fahrad trusts him to rig the Talisman of Kazdor with a hidden explosive device."
+  },
+  {
+   "q": "What does the device on the talisman do?",
+   "aliases": [
+    "how does the trap work",
+    "talisman mechanism"
+   ],
+   "answer": "The nearly invisible device detects any magic channeled into or out of the Talisman of Kazdor. When triggered, it detonates."
+  },
+  {
+   "q": "Why does Fahrad want the talisman rigged?",
+   "aliases": [
+    "why trap the talisman",
+    "fahrad plan caius"
+   ],
+   "answer": "Fahrad hopes the blast will kill Caius. Even if Caius survives, the explosion will ruin his plans for the Talisman of Kazdor."
+  },
+  {
+   "q": "Where do I bring the Talisman of Kazdor?",
+   "aliases": [
+    "where to go",
+    "ravenholdt basement"
+   ],
+   "answer": "You need to carry the Talisman of Kazdor down to Zan Shivsprocket in the basement of Ravenholdt Manor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "basement",
+  "best laid plans",
+  "caius",
+  "fahrad",
+  "ravenholdt manor",
+  "talisman",
+  "talisman of kazdor",
+  "zan shivsprocket"
+ ],
+ "related": [
+  "subzone:ravenholdt-manor",
+  "quest:80411",
+  "topic:ravenholdt"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Best Laid Plans"
+ ]
+}

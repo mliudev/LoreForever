@@ -1,0 +1,67 @@
+{
+ "key": "quest:3643",
+ "type": "quest",
+ "name": "Show Your Work",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3643
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Oglethorpe Obnoticus is waiting in Booty Bay for a set of crafted parts. He asks you to bring him six Mithril Tubes, an Accurate Scope, and two Advanced Target Dummies.",
+ "sections": [
+  {
+   "title": "Parts for Booty Bay",
+   "body": "Oglethorpe Obnoticus has sent word from Booty Bay. He needs an Accurate Scope, two Advanced Target Dummies, and six Mithril Tubes brought to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these parts?",
+   "aliases": [
+    "who gives this quest",
+    "who is oglethorpe",
+    "oglethorpe obnoticus"
+   ],
+   "answer": "Oglethorpe Obnoticus is the one asking for the parts. You can find him in Booty Bay."
+  },
+  {
+   "q": "Where is Oglethorpe Obnoticus?",
+   "aliases": [
+    "where to find oglethorpe",
+    "oglethorpe location",
+    "where turn in"
+   ],
+   "answer": "Oglethorpe Obnoticus is in Booty Bay."
+  },
+  {
+   "q": "What does Oglethorpe Obnoticus want?",
+   "aliases": [
+    "what items needed",
+    "show your work items",
+    "what to bring oglethorpe"
+   ],
+   "answer": "He wants six Mithril Tubes, an Accurate Scope, and two Advanced Target Dummies."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "accurate scope",
+  "advanced target dummies",
+  "booty bay",
+  "mithril tubes",
+  "oglethorpe obnoticus",
+  "show your work"
+ ],
+ "related": [
+  "subzone:booty-bay"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Show Your Work"
+ ]
+}

@@ -12,6 +12,8 @@
   <Script file="Z_badlands.lua"/>
   <Script file="Z_barrens.lua"/>
   <Script file="Z_blackfathom.lua"/>
+  <Script file="Z_blackrockdepths.lua"/>
+  <Script file="Z_blackrockspire.lua"/>
   <Script file="Z_blastedlands.lua"/>
   <Script file="Z_burningsteppes.lua"/>
   <Script file="Z_darkshore.lua"/>
@@ -44,6 +46,7 @@
   <Script file="Z_riverglades.lua"/>
   <Script file="Z_ruinsoflordaeron.lua"/>
   <Script file="Z_scarlet.lua"/>
+  <Script file="Z_scholomance.lua"/>
   <Script file="Z_searinggorge.lua"/>
   <Script file="Z_shadowfang.lua"/>
   <Script file="Z_shendralas.lua"/>
@@ -53,6 +56,7 @@
   <Script file="Z_stonetalon.lua"/>
   <Script file="Z_stormwind.lua"/>
   <Script file="Z_stranglethorn.lua"/>
+  <Script file="Z_stratholme.lua"/>
   <Script file="Z_swampofsorrows.lua"/>
   <Script file="Z_tanaris.lua"/>
   <Script file="Z_teldrassil.lua"/>

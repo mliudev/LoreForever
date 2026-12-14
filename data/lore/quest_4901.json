@@ -1,0 +1,68 @@
+{
+ "key": "quest:4901",
+ "type": "quest",
+ "name": "Guardians of the Altar",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4901
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ranshalla is attempting to reactivate the Altar of Elune, and she needs you to guard her while she works. Once the attempt is made, Erelas Ambersky in Rut'theran Village is waiting to hear what you found.",
+ "sections": [
+  {
+   "title": "Guarding the Altar",
+   "body": "At the Altar of Elune, Ranshalla is working to reactivate it. You are asked to protect her while she makes the attempt. Afterward, Erelas Ambersky in Rut'theran Village awaits your report.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Erelas Ambersky?",
+   "aliases": [
+    "erelas ambersky",
+    "who is erelas",
+    "where is erelas ambersky"
+   ],
+   "answer": "Erelas Ambersky is in Rut'theran Village, waiting for your report on what happens at the Altar of Elune."
+  },
+  {
+   "q": "Who is Ranshalla?",
+   "aliases": [
+    "ranshalla",
+    "who is ranshalla",
+    "protect ranshalla"
+   ],
+   "answer": "Ranshalla is the one attempting to reactivate the Altar of Elune, and you are asked to protect her while she works."
+  },
+  {
+   "q": "Where do I report my findings?",
+   "aliases": [
+    "where to report",
+    "rut'theran village",
+    "who to talk to after"
+   ],
+   "answer": "You report your findings to Erelas Ambersky in Rut'theran Village."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "altar of elune",
+  "elune",
+  "erelas ambersky",
+  "guardians of the altar",
+  "ranshalla",
+  "rut'theran village"
+ ],
+ "related": [
+  "subzone:rut-theran-village",
+  "topic:elune"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Guardians of the Altar"
+ ]
+}

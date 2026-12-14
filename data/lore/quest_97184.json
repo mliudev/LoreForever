@@ -1,0 +1,101 @@
+{
+ "key": "quest:97184",
+ "type": "quest",
+ "name": "The Divination Scryer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97184
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Danitha Morr needs two rare diamonds to finish a Divination Scryer at Bandarion Keep. She is using the exorcism censer from Terrordale as its catalyst, and the finished device will guide you through your final trial.",
+ "sections": [
+  {
+   "title": "Two Stones for the Scryer",
+   "body": "At Bandarion Keep in Tirisfal Glades, Danitha Morr is preparing the device for your final trial. She already has the exorcism censer you used in Terrordale to serve as its catalyst, and she can craft the housing herself.\n\nTo finish the Divination Scryer, you need to bring her an Azerothian Diamond and a Pristine Black Diamond. One white stone and one black stone reflect the dual nature of Forsaken paladins, and together they will let the scryer pierce the veil between the living and the dead.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Trial Ahead",
+   "body": "Once Danitha Morr has the diamonds, she reveals where the scryer points. Deep inside the Great Ossuary of Scholomance lie the skeletal remains of a once-noble charger, enslaved by a Scourge death knight known as the Darkreaver. She sends you to bring the Light's retribution down upon the Darkreaver, free the steed's soul, and offer it a place at your side in service of the Light.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the diamonds?",
+   "aliases": [
+    "who gives this quest",
+    "who is danitha morr",
+    "where to bring diamonds"
+   ],
+   "answer": "Danitha Morr at Bandarion Keep in Tirisfal Glades is asking for the diamonds. She is building the Divination Scryer for your final trial."
+  },
+  {
+   "q": "Why does Danitha Morr need two different diamonds?",
+   "aliases": [
+    "why white and black diamond",
+    "azerothian diamond pristine black diamond",
+    "meaning of the diamonds"
+   ],
+   "answer": "The white Azerothian Diamond and the Pristine Black Diamond represent the dual nature of Forsaken paladins. Together, they act as a beacon so the scryer can pierce the veil between the living and the dead."
+  },
+  {
+   "q": "What is the Divination Scryer made from?",
+   "aliases": [
+    "scryer components",
+    "how is the scryer built",
+    "terrordale censer"
+   ],
+   "answer": "It uses the exorcism censer you used in Terrordale as a catalyst, paired with a housing crafted by Danitha Morr and the two diamonds."
+  },
+  {
+   "q": "Where is Danitha Morr?",
+   "aliases": [
+    "bandarion keep location",
+    "where is danitha",
+    "tirisfal glades keep"
+   ],
+   "answer": "Danitha Morr is at Bandarion Keep in Tirisfal Glades."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin of the Forsaken, this is your final trial. The white and black diamonds you gather reflect the duality of your path between the living and the dead."
+  },
+  {
+   "target": "race:Undead",
+   "text": "As an undead paladin, you walk a line between undeath and the Light. Danitha Morr builds the Divination Scryer to pierce that very veil for your final trial."
+  }
+ ],
+ "keywords": [
+  "azerothian diamond",
+  "bandarion keep",
+  "danitha morr",
+  "darkreaver",
+  "divination scryer",
+  "forsaken paladin",
+  "pristine black diamond",
+  "scholomance",
+  "terrordale",
+  "tirisfal glades"
+ ],
+ "related": [
+  "subzone:bandarion-keep",
+  "zone:tirisfal",
+  "topic:paladin",
+  "topic:forsaken",
+  "subzone:terrordale",
+  "subzone:scholomance-classic",
+  "topic:light",
+  "topic:scourge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Divination Scryer"
+ ]
+}

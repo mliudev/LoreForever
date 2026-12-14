@@ -3,11 +3,11 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.36.0",
-  released = "2026-12-13",
+  version = "1.37.0",
+  released = "2026-12-14",
   items = {
-    { "Tome polish & Level 60 dungeon maps", "refreshed Chronicle typography, badges, and parchment detail, and added interactive Level 60 dungeon maps with cleaner self-test previews.", "Tome polish & Level 60 dungeon maps:" },
-    { "Korean narration & smarter NPC greetings", "launched Korean male and female narrator packs, routed service NPCs cleanly, and added new dwarf merchant voice lines.", "Korean narration & smarter NPC greetings:" },
-    { "Lore fixes & six-language updates", "corrected lore across 36 entries, refreshed translations across six languages, and coordinated spoken narration cleanly with voice playback.", "Lore fixes & six-language updates:" },
+    { "Storyline recaps, dungeon progress & waypoints", "added a 3-way Storyline recap setting, durable dungeon progress with Level 60 Road maps, Darkspear Islands Found cards, and TomTom arrow support.", "Storyline recaps, dungeon progress & waypoints:" },
+    { "Smaller download & Night Elf quest voices", "deduplicated 102 shared voice clips to shrink the core download by over 30 MB and refreshed 726 Night Elf Female quest-giver voice lines.", "Smaller download & Night Elf quest voices:" },
+    { "Community lore, translations & accuracy fixes", "added 349 community lore lines (47 entries), updated translations across six languages, corrected 12 lore entries, and fixed storyline recap matching.", "Community lore, translations & accuracy fixes:" },
   },
 }

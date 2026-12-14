@@ -220,15 +220,27 @@ end
 -- ["end"] = { d, t } }; the clip is "recap:<k>#<part>".
 local RECAP_PARTS = { "before", "mid", "end" }
 
+-- Options -> Storyline recaps: "off" (false/"off"), "before" ("before"), or "all" (true/"all"/nil).
+function Storyline.RecapMode()
+  local v = S().recaps
+  if v == false or v == "off" then return "off" end
+  if v == "before" then return "before" end
+  return "all"
+end
+
 -- The recap that accepting (how "a") or turning in (how "d") quest `id` starts: its storyline id and part number.
 -- Never the other faction's: its storyline can share this quest at another turning point (Samophlange, LOR-762).
 function Storyline.RecapFor(id, how)
+  local mode = Storyline.RecapMode()
+  if mode == "off" then return nil end
   local mine = faction()
   for sid, r in pairs(ns.DB.recaps or {}) do
     local sl = ns.DB.storylines and ns.DB.storylines[sid]
     if not (sl and sl.f and mine and sl.f ~= mine) then
       for i, part in ipairs(RECAP_PARTS) do
-        if type(r[part]) == "table" and r[part][how] == id then return sid, i end
+        if (mode ~= "before" or part == "before") and type(r[part]) == "table" and r[part][how] == id then
+          return sid, i
+        end
       end
     end
   end
@@ -241,7 +253,24 @@ local function recapTarget(sid, i)
   if not (p and sl) then return nil end
   local id = "recap:" .. (r.k or sid) .. "#" .. RECAP_PARTS[i]
   local name = Storyline.Name(sl, sl.c[#sl.c]) or sl.n
-  return { id = id, key = id, label = name, text = p.t }
+  return { id = id, key = id, story = id, label = name, text = p.t }
+end
+
+function Storyline.RecapTargetForKey(key)
+  if type(key) ~= "string" then return nil end
+  local clip, part = key:match("^recap:([^#]+)#(%a+)$")
+  local partIdx = (part == "before" and 1) or (part == "mid" and 2) or (part == "end" and 3)
+  if not (clip and partIdx) then return nil end
+  local mine = faction()
+  for sid, r in pairs(ns.DB.recaps or {}) do
+    if tostring(r.k or sid) == clip then
+      local sl = ns.DB.storylines and ns.DB.storylines[sid]
+      if not (sl and sl.f and mine and sl.f ~= mine) then
+        local t = recapTarget(sid, partIdx)
+        if t then return t end
+      end
+    end
+  end
 end
 
 -- The recap in the Lore panel, to read (and hear, when it's recorded): the chat line's link.
@@ -257,8 +286,10 @@ end
 -- story rules: never in a fight). Returns its key when it started; otherwise, or when it can't start now, the chat
 -- line's part that links to it.
 function Storyline.RecapPart(id, how)
-  if S().recaps == false then return end
+  local mode = Storyline.RecapMode()
+  if mode == "off" then return end
   local sid, i = Storyline.RecapFor(id, how)
+  if mode == "before" and i ~= 1 then return end
   local t = sid and recapTarget(sid, i)
   if not t then return end
   if ns.Voice.HasAudio(t.key) and ns.Voice.PlayNow and ns.Voice.PlayNow(t) then return nil, t.key end

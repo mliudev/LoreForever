@@ -158,7 +158,7 @@ end
 -- A section header: gold, with a thin gold rule under it so sections read as sections. `ink`: on parchment, in ink red
 -- with an ink rule.
 local function Header(parent, text, ink)
-  local fs = parent:CreateFontString(nil, "OVERLAY", T.font.heading)
+  local fs = parent:CreateFontString(nil, "OVERLAY", ink and T.font.heading or T.font.headingChrome)
   fs:SetText(text)
   fs:SetJustifyH("LEFT")
   if ink then T.Ink(fs, "inkAccent") end
@@ -560,7 +560,7 @@ function UI.Create(engine)
   bookIcon:SetSize(22, 22)
   bookIcon:SetPoint("TOPLEFT", 16, -33)
   UI.bookIcon = bookIcon
-  UI.contextLine = f:CreateFontString(nil, "OVERLAY", T.font.place)
+  UI.contextLine = f:CreateFontString(nil, "OVERLAY", T.font.banner)
   UI.contextLine:SetPoint("TOPLEFT", 44, -34)
   UI.contextLine:SetPoint("RIGHT", UI.historyButton, "LEFT", -10, 0)
   UI.contextLine:SetJustifyH("LEFT")
@@ -1252,6 +1252,9 @@ end
 -- lore answer and its quest giver's words are separate recordings. story: the entry the player's title opens
 -- (UI.PlayerOpenStory).
 function UI.EntryTarget(key)
+  if type(key) == "string" and key:sub(1, 6) == "recap:" and ns.Storyline and ns.Storyline.RecapTargetForKey then
+    return ns.Storyline.RecapTargetForKey(key)
+  end
   local e = key and UI.engine.db.entries[key]
   if not e then return nil end
   local npcId, npcName
@@ -3639,7 +3642,7 @@ local function createReport()
   f:SetFrameStrata("DIALOG")
   T.Movable(f, "report")
   table.insert(UISpecialFrames, "LoreForeverReport")
-  local title = f:CreateFontString(nil, "OVERLAY", T.font.heading)
+  local title = f:CreateFontString(nil, "OVERLAY", T.font.headingChrome)
   title:SetPoint("TOPLEFT", 16, -32)
   title:SetText(L["What was wrong with this answer?"])
   local asked = Muted(f:CreateFontString(nil, "OVERLAY", T.font.small))
@@ -3825,9 +3828,16 @@ end
 
 -- Shift-click: the entry's narration (or answer idx's) joins the playlist, or a note says why it can't.
 function UI.QueueLink(key, idx, deferStart)
-  local e = key and UI.engine.db.entries[key]
-  if not e then return end
-  local label = idx and e.faq and e.faq[idx] and e.faq[idx].q or e.n
+  local label
+  if type(key) == "string" and key:sub(1, 6) == "recap:" and not idx then
+    local t = ns.Storyline and ns.Storyline.RecapTargetForKey and ns.Storyline.RecapTargetForKey(key)
+    if not t then return end
+    label = t.label
+  else
+    local e = key and UI.engine.db.entries[key]
+    if not e then return end
+    label = idx and e.faq and e.faq[idx] and e.faq[idx].q or e.n
+  end
   if UI.QueuedIndex(idx and (faqID(key, idx)) or key) then
     return UI._note and UI._note(string.format(L["%s is already in your playlist."], esc(label)))
   end

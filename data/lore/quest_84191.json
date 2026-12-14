@@ -1,0 +1,70 @@
+{
+ "key": "quest:84191",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84191
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion Harmon reveals that Lord Valthalak's soul was bound in an amulet split into three parts. Ready at last to rest in peace, Anthion sends you back to Mokvar in Orgrimmar with word that Bodley is his only hope of finding the remaining pieces.",
+ "sections": [
+  {
+   "title": "Returning to Mokvar",
+   "body": "Before departing to rest, Anthion explains that only rejoining the broken amulet can break Lord Valthalak's spell. You are to carry that news to Mokvar in Orgrimmar along with Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders. Mokvar can then settle the gear you arranged.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Grudge and a Curse",
+   "body": "Mokvar reflects upon your return that Lord Valthalak placed this curse upon him and his companions over a mere medallion. Determined to find the remaining pieces before meeting an untimely end, Mokvar first turns to settle what you have earned.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Anthion?",
+   "aliases": [
+    "who is anthion",
+    "anthion lore"
+   ],
+   "answer": "Anthion Harmon is the spirit who gives you his parting words before resting in peace. He reveals that Lord Valthalak's soul was stored in a split amulet and sends you back to Mokvar in Orgrimmar."
+  },
+  {
+   "q": "Why do I return to Anthion?",
+   "aliases": [
+    "why return to anthion",
+    "anthion parting words"
+   ],
+   "answer": "You do not return to Anthion here; he sends you back to Mokvar in Orgrimmar instead. You carry word that Bodley is Mokvar's only hope for finding the remaining pieces, along with your Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders."
+  },
+  {
+   "q": "What does Anthion do when I return?",
+   "aliases": [
+    "what does anthion say",
+    "anthion response"
+   ],
+   "answer": "You return to Mokvar in Orgrimmar rather than Anthion, who rests in peace after giving his parting message. Anthion tells you to pass on word of Bodley and speak with Mokvar about the gear you arranged."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "anthion",
+  "anthion's parting words",
+  "bodley",
+  "curse",
+  "lord valthalak",
+  "medallion",
+  "mokvar",
+  "orgrimmar",
+  "shadowcraft"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:84175",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84175
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers to trade your Shadowcraft pieces for better gear. You have proven reliable so far, and he wants to repay your help against his predicament. Bring him a Shadowcraft Belt and Shadowcraft Gloves to begin the exchange.",
+ "sections": [
+  {
+   "title": "A Fair Exchange",
+   "body": "In Orgrimmar, Mokvar faces a difficult predicament and needs someone he can trust. Since you have proven reliable, he is willing to trade for your Shadowcraft Belt and Shadowcraft Gloves. If you both see this through, he promises to make the rest of his pieces available to you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "mokvar",
+    "who is asking",
+    "mokvar in orgrimmar"
+   ],
+   "answer": "Mokvar is someone in Orgrimmar facing a predicament who needs reliable help. He is willing to trade your Shadowcraft pieces for other items if you assist him."
+  },
+  {
+   "q": "What does Mokvar want me to bring?",
+   "aliases": [
+    "what items needed",
+    "shadowcraft pieces",
+    "what to bring mokvar"
+   ],
+   "answer": "Mokvar wants you to bring him a Shadowcraft Belt and a set of Shadowcraft Gloves in Orgrimmar. Once you bring those, he plans to make the rest of his pieces available later."
+  },
+  {
+   "q": "Why is Mokvar trading these pieces?",
+   "aliases": [
+    "why exchange shadowcraft",
+    "mokvar predicament",
+    "why does he want shadowcraft"
+   ],
+   "answer": "Mokvar wants to repay your help according to your performance while you work together to free him from his predicament."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "exchange",
+  "just compensation",
+  "mokvar",
+  "orgrimmar",
+  "shadowcraft",
+  "shadowcraft belt",
+  "shadowcraft gloves"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

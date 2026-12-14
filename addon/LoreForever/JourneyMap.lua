@@ -300,9 +300,10 @@ function Map.ZoneNamed(name)
 end
 
 function Map.Name(m)
+  local fl = ns.DungeonMap and ns.DungeonMap.FloorName and ns.DungeonMap.FloorName(m)
+  if fl then return fl end
   local i = info(m)
-  if i and i.name then return i.name end
-  return ns.DungeonMap and ns.DungeonMap.FloorName and ns.DungeonMap.FloorName(m) or nil
+  return i and i.name or nil
 end
 function Map.Continent(m) return ancestor(m, CONTINENT) end
 

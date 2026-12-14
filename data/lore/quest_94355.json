@@ -1,0 +1,69 @@
+{
+ "key": "quest:94355",
+ "type": "quest",
+ "name": "Craftsman's Writ: Tuxedo Jacket",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94355
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Tuxedo Jacket to be delivered to a waiting customer. The note sets out the delivery place and the payment, and it can be passed on to another traveler. You must carry the writ with you when you bring the garment to settle the order.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Written in faded ink, this Craftsman's Writ asks for a single Tuxedo Jacket. The customer has marked the delivery spot on your map and named the pay for the work. Keep the note in your pack when you arrive, or the buyer will not close the sale. Anyone else may also take up the order if you hand the writ along.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "tuxedo jacket writ",
+    "craftsman writ"
+   ],
+   "answer": "The writ asks for one Tuxedo Jacket, delivered to the place marked on your map. You also need to keep the writ itself with you to finish the trade."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is writ transferable",
+    "trade craftsman writ",
+    "pass on writ"
+   ],
+   "answer": "Yes, the note states at the bottom that it is transferable. Another traveler can carry the writ and complete the order."
+  },
+  {
+   "q": "Why does the customer want a Tuxedo Jacket?",
+   "aliases": [
+    "why tuxedo jacket",
+    "who wants this"
+   ],
+   "answer": "The customer needs a replacement after a recent laundry mishap. They are eager to put the blame behind them once the jacket arrives."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Tailoring",
+   "text": "As a tailor, your needlework can produce the Tuxedo Jacket the customer is waiting for."
+  }
+ ],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "tailoring",
+  "transferable",
+  "tuxedo jacket",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Tuxedo Jacket"
+ ]
+}

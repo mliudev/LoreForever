@@ -68,6 +68,7 @@ function Road.Chapters()
   local raw = ns.Book.Chapters()
   local J, DM = ns.Journey, ns.DungeonMap
   local char = J and J.Char and J.Char() or nil
+  if J and J.BackfillZones and char then J.BackfillZones(char, J.CharKey and J.CharKey()) end
   local hereZone = (ns.Context and ns.Context.Place and ns.Context.Place().zone) or ""
   local sig = table.concat({
     tostring(raw), tostring(char),
@@ -76,73 +77,112 @@ function Road.Chapters()
     countKeys(char and char.zones),
     countKeys(char and char.seen and char.seen.place),
     countKeys(char and char.seen and char.seen.boss),
+    ns.Collection and ns.Collection.Revision and ns.Collection.Revision() or 0,
     ns.previewMaps and 1 or 0,
     tostring(ns.DungeonMaps),
     tostring(hereZone),
   }, "|")
   if roadChaptersOut and roadChaptersSig == sig then return roadChaptersOut, roadChaptersHere end
 
+  local dmChapters = ns.DungeonMaps and ns.DungeonMaps.chapters
+  local lower = ns.Engine and ns.Engine.lower or string.lower
+  local colStore = ns.Collection and ns.Collection.Store and ns.Collection.Store() or nil
+  local have = (colStore and colStore.found) or {}
+  local entriesTbl = ns.DB and ns.DB.entries or {}
+  local zonesTbl = ns.DB and ns.DB.zones or {}
+
+  local function noteFirst(cur, val)
+    local t = tonumber(val)
+    if t and t > 0 and (not cur or t < cur) then return t end
+    return cur
+  end
+
+  local function dungeonVisitInfo(ck, chData)
+    if not (dmChapters and DM and DM.MatchesZone and chData) then return false, nil, false end
+    local visited, firstT, atHere = false, nil, false
+    if hereZone ~= "" and DM.MatchesZone(ck, hereZone) then
+      visited, atHere = true, true
+    end
+    for zn, zVal in pairs((char and char.zones) or {}) do
+      if DM.MatchesZone(ck, zn) then
+        visited = true
+        firstT = noteFirst(firstT, type(zVal) == "table" and (zVal.first or zVal.t) or zVal)
+      end
+    end
+    for _, e in ipairs((char and char.events) or {}) do
+      if type(e) == "table" and e.k ~= "logout" and e.k ~= "sync" and DM.MatchesZone(ck, e.z) then
+        visited = true
+        firstT = noteFirst(firstT, e.t)
+      end
+    end
+    for pk, stamp in pairs((char and char.seen and char.seen.place) or {}) do
+      local zn = type(pk) == "string" and (pk:match("^(.-)|") or pk)
+      if zn and DM.MatchesZone(ck, zn) then
+        visited = true
+        firstT = noteFirst(firstT, stamp)
+      end
+    end
+    local seenBoss = char and char.seen and char.seen.boss
+    if seenBoss then
+      local zInfo = zonesTbl[ck]
+      for _, bk in ipairs((zInfo and zInfo.b) or {}) do
+        local bName = (entriesTbl[bk] and entriesTbl[bk].n) or bk
+        if seenBoss[bName] then
+          visited = true
+          firstT = noteFirst(firstT, seenBoss[bName])
+        end
+      end
+      for _, bName in ipairs(chData.bosses or {}) do
+        if seenBoss[bName] then
+          visited = true
+          firstT = noteFirst(firstT, seenBoss[bName])
+        end
+      end
+      for bName, stamp in pairs(seenBoss) do
+        local ak = chData.names and chData.names[lower(bName)]
+        local a = ak and chData.anchors and chData.anchors[ak]
+        if a and a.k == "boss" then
+          visited = true
+          firstT = noteFirst(firstT, stamp)
+        end
+      end
+    end
+    if not visited and DM and DM.CollectionVisit then
+      for k, stamp in pairs(have) do
+        local ok, t = DM.CollectionVisit(ck, chData, k, stamp)
+        if ok then
+          visited = true
+          firstT = noteFirst(firstT, t)
+        end
+      end
+    end
+    return visited, firstT, atHere
+  end
+
   local out, seen, here = {}, {}, nil
   for _, row in ipairs(raw) do
     if row.count and row.ck:sub(1, 1) ~= "*" then
-      out[#out + 1] = row
-      seen[row.ck] = true
+      local dg = dmChapters and dmChapters[row.ck]
+      local include = true
+      if dg and not ns.previewMaps then
+        local visited, _, atHere = dungeonVisitInfo(row.ck, dg)
+        include = visited
+        if atHere and not here then here = row.ck end
+      end
+      if include then
+        out[#out + 1] = row
+        seen[row.ck] = true
+      end
     end
-    if row.here then here = row.ck end
+    if row.here and (not dmChapters or not dmChapters[row.ck] or ns.previewMaps or seen[row.ck]) then here = row.ck end
   end
 
-  local dmChapters = ns.DungeonMaps and ns.DungeonMaps.chapters
   if dmChapters and DM and DM.MatchesZone then
-    local lower = ns.Engine and ns.Engine.lower or string.lower
-    local function noteFirst(cur, val)
-      local t = tonumber(val)
-      if t and t > 0 and (not cur or t < cur) then return t end
-      return cur
-    end
     local extra = {}
     for ck, chData in pairs(dmChapters) do
       if not seen[ck] then
-        local visited, firstT = false, nil
-        if hereZone ~= "" and DM.MatchesZone(ck, hereZone) then
-          visited = true
-          if not here then here = ck end
-        end
-        for zn, zVal in pairs((char and char.zones) or {}) do
-          if DM.MatchesZone(ck, zn) then
-            visited = true
-            firstT = noteFirst(firstT, type(zVal) == "table" and (zVal.first or zVal.t) or zVal)
-          end
-        end
-        for _, e in ipairs((char and char.events) or {}) do
-          if type(e) == "table" and e.k ~= "logout" and e.k ~= "sync" and DM.MatchesZone(ck, e.z) then
-            visited = true
-            firstT = noteFirst(firstT, e.t)
-          end
-        end
-        for pk, stamp in pairs((char and char.seen and char.seen.place) or {}) do
-          local zn = type(pk) == "string" and (pk:match("^(.-)|") or pk)
-          if zn and DM.MatchesZone(ck, zn) then
-            visited = true
-            firstT = noteFirst(firstT, stamp)
-          end
-        end
-        local seenBoss = char and char.seen and char.seen.boss
-        if seenBoss then
-          for _, bName in ipairs(chData.bosses or {}) do
-            if seenBoss[bName] then
-              visited = true
-              firstT = noteFirst(firstT, seenBoss[bName])
-            end
-          end
-          for bName, stamp in pairs(seenBoss) do
-            local ak = chData.names and chData.names[lower(bName)]
-            local a = ak and chData.anchors and chData.anchors[ak]
-            if a and a.k == "boss" then
-              visited = true
-              firstT = noteFirst(firstT, stamp)
-            end
-          end
-        end
+        local visited, firstT, atHere = dungeonVisitInfo(ck, chData)
+        if atHere and not here then here = ck end
         if visited then
           extra[#extra + 1] = {
             ck = ck,

@@ -1,0 +1,62 @@
+{
+ "key": "quest:7655",
+ "type": "quest",
+ "name": "Imperial Plate Bracer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7655
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A smith asks you for twenty thorium bars in exchange for the Imperial Plate Bracer plans. You will need to bring the metal before the plans can be yours.",
+ "sections": [
+  {
+   "title": "The Bracer Plans",
+   "body": "To earn the plans for the Imperial Plate Bracer, you must gather twenty thorium bars. The smith is waiting for the metal, and nothing else stands in the way.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I need for the Imperial Plate Bracer?",
+   "aliases": [
+    "imperial plate bracer materials",
+    "how many thorium bars"
+   ],
+   "answer": "You need twenty thorium bars to trade for the bracer plans."
+  },
+  {
+   "q": "What do I get in return for the thorium bars?",
+   "aliases": [
+    "bracer plans",
+    "what does the smith give"
+   ],
+   "answer": "You receive the plans for the Imperial Plate Bracer."
+  },
+  {
+   "q": "Who is asking for the thorium bars?",
+   "aliases": [
+    "who wants thorium bars",
+    "quest giver"
+   ],
+   "answer": "A smith who holds the bracer plans is asking for twenty thorium bars."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bracer plans",
+  "imperial plate bracer",
+  "plans",
+  "smith",
+  "thorium",
+  "thorium bars"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Imperial Plate Bracer"
+ ]
+}

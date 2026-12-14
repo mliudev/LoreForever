@@ -1,0 +1,84 @@
+{
+ "key": "quest:92433",
+ "type": "quest",
+ "name": "Now We're Cooking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92433
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Hnaz Blunderflame is in Elderwild, trying to turn scraps into a decent meal. He wants something new on the menu and has his eye on Savory Stag Sliders. A goblin in Everlook holds the recipe, and stags roam the mountain nearby, so he is asking you to cook up six.",
+ "sections": [
+  {
+   "title": "Scraps on the Mountain",
+   "body": "In Elderwild, Hnaz Blunderflame is stuck working with scraps for his next meal. He wants a bit of variety, and Savory Stag Sliders are just the right size for his tiny hands. You can find the recipe with a goblin over in Everlook, while the stags on the mountain nearby can supply the meat. If you cook up six of those sliders and bring them back, Hnaz will finally have something better to serve.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Hnaz Blunderflame?",
+   "aliases": [
+    "hnaz blunderflame",
+    "who is hnaz",
+    "who asks for sliders"
+   ],
+   "answer": "Hnaz Blunderflame is in Elderwild, trying to turn scraps into something edible. He has tiny hands and is looking for a way to add some variety to his meal."
+  },
+  {
+   "q": "Where does the Savory Stag Sliders recipe come from?",
+   "aliases": [
+    "savory stag sliders recipe",
+    "where to get recipe",
+    "everlook recipe"
+   ],
+   "answer": "A goblin in Everlook has the recipe for Savory Stag Sliders. You will need to get it from them before you can cook the dish."
+  },
+  {
+   "q": "Where do you get the stag meat?",
+   "aliases": [
+    "stag meat",
+    "where are the stags",
+    "savory stag sliders meat"
+   ],
+   "answer": "Stags roam the mountain near Elderwild. Hunting them there will give you the meat needed for the sliders."
+  },
+  {
+   "q": "How many Savory Stag Sliders does Hnaz want?",
+   "aliases": [
+    "how many sliders",
+    "hnaz blunderflame sliders"
+   ],
+   "answer": "Hnaz Blunderflame is asking for six Savory Stag Sliders to bring back to him in Elderwild."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Cooking",
+   "text": "As a cook, this is right up your alley, since Hnaz needs someone who can follow a goblin's recipe and turn fresh stag meat into six Savory Stag Sliders."
+  }
+ ],
+ "keywords": [
+  "cooking",
+  "elderwild",
+  "everlook",
+  "goblin",
+  "hnaz blunderflame",
+  "now we're cooking",
+  "savory stag sliders",
+  "stag meat"
+ ],
+ "related": [
+  "subzone:elderwild",
+  "subzone:everlook",
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Now We're Cooking"
+ ]
+}

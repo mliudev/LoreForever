@@ -7,6 +7,14 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.37.0 (2026-12-14)
+
+- **Storyline recaps, dungeon progress & waypoints:** added a 3-way Storyline recap setting, durable dungeon progress with Level 60 Road maps, Darkspear Islands Found cards, and TomTom arrow support.
+
+- **Smaller download & Night Elf quest voices:** deduplicated 102 shared voice clips to shrink the core download by over 30 MB and refreshed 726 Night Elf Female quest-giver voice lines.
+
+- **Community lore, translations & accuracy fixes:** added 349 community lore lines (47 entries), updated translations across six languages, corrected 12 lore entries, and fixed storyline recap matching.
+
 ## 1.36.0 (2026-12-13)
 
 - **Tome polish & Level 60 dungeon maps:** refreshed Chronicle typography, badges, and parchment detail, and added interactive Level 60 dungeon maps with cleaner self-test previews.

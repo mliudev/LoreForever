@@ -58,7 +58,7 @@ local function createClipReport()
   table.insert(UISpecialFrames, "LoreForeverClipReport")
   local close = function() f:Hide() end
 
-  local title = f:CreateFontString(nil, "OVERLAY", T.font.heading)
+  local title = f:CreateFontString(nil, "OVERLAY", T.font.headingChrome)
   title:SetPoint("TOPLEFT", 16, -32)
   title:SetText(L["What's wrong with this narration?"])
   local about = T.Muted(f:CreateFontString(nil, "OVERLAY", T.font.small))

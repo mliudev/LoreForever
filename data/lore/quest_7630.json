@@ -1,0 +1,67 @@
+{
+ "key": "quest:7630",
+ "type": "quest",
+ "name": "Arcanite",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7630
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Gorzeeki in the Burning Steppes needs arcanite before he can craft a black lodestone for you. He asks you to bring him three Arcanite Bars. Once you deliver them, he can make the lodestone.",
+ "sections": [
+  {
+   "title": "Arcanite for Gorzeeki",
+   "body": "In the Burning Steppes, Gorzeeki is waiting on three Arcanite Bars. Without the metal, he cannot forge the black lodestone you seek. Bring the arcanite to him, and he will set to work.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Gorzeeki want?",
+   "aliases": [
+    "what does gorzeeki need",
+    "gorzeeki arcanite",
+    "how many arcanite bars"
+   ],
+   "answer": "Gorzeeki asks you to bring him three Arcanite Bars in the Burning Steppes."
+  },
+  {
+   "q": "Where is Gorzeeki?",
+   "aliases": [
+    "where to find gorzeeki",
+    "gorzeeki location",
+    "where is this quest"
+   ],
+   "answer": "Gorzeeki is in the Burning Steppes."
+  },
+  {
+   "q": "What will Gorzeeki make with the arcanite?",
+   "aliases": [
+    "what is the arcanite for",
+    "black lodestone",
+    "why does gorzeeki want arcanite"
+   ],
+   "answer": "Once Gorzeeki has the three Arcanite Bars, he can make the black lodestone for you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanite",
+  "arcanite bar",
+  "arcanite bars",
+  "black lodestone",
+  "burning steppes",
+  "gorzeeki"
+ ],
+ "related": [
+  "zone:burningsteppes"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Arcanite"
+ ]
+}

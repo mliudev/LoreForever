@@ -1,0 +1,73 @@
+{
+ "key": "quest:95769",
+ "type": "quest",
+ "name": "Threading a Solution",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95769
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Elderwild on Mount Hyjal, Kal'tinzan is struggling to keep worn clothes and blankets intact. Living rough has taken a heavy toll on the camp's supplies. She hopes a skilled tailor can bring her six bolts of Runecloth to mend what is falling apart.",
+ "sections": [
+  {
+   "title": "Worn Cloth in Elderwild",
+   "body": "Life out in Elderwild wears down everything a person owns. Tools break, and the cloth that keeps people warm and covered begins to fray. Kal'tinzan refuses to let the hardship break her spirit, yet her camp is running out of usable blankets and clothes.\n\nShe turns to you because you know your way around tailoring. If you bring six bolts of Runecloth to her on Mount Hyjal, she can mend the torn fabric and give everyone fresh, clean gear again.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mez'dan?",
+   "aliases": [
+    "who is mezdan",
+    "mezdan elderwild"
+   ],
+   "answer": "Kal'tinzan, sometimes named Mez'dan at Elderwild, is a troll living rough on Mount Hyjal. She is trying to keep her camp's spirits up while their clothes and blankets wear out."
+  },
+  {
+   "q": "What does Mez'dan need?",
+   "aliases": [
+    "what does he want",
+    "how much runecloth"
+   ],
+   "answer": "Kal'tinzan needs six bolts of Runecloth. She wants to use the cloth to mend the worn blankets and clothes in Elderwild."
+  },
+  {
+   "q": "Why does Mez'dan ask you for help?",
+   "aliases": [
+    "why ask me",
+    "why tailoring"
+   ],
+   "answer": "Kal'tinzan knows you have skill in tailoring. She is counting on you to bring the Runecloth so she can repair what has frayed."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Tailoring",
+   "text": "As a tailor, you have the exact skill Kal'tinzan needs in Elderwild. Bringing her six bolts of Runecloth lets you put your craft to use keeping people clothed and warm."
+  }
+ ],
+ "keywords": [
+  "bolts of runecloth",
+  "elderwild",
+  "hyjal",
+  "kal'tinzan",
+  "mez'dan",
+  "mount hyjal",
+  "runecloth",
+  "tailoring",
+  "threading a solution"
+ ],
+ "related": [
+  "subzone:elderwild",
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Threading a Solution"
+ ]
+}

@@ -1,0 +1,69 @@
+{
+ "key": "quest:80455",
+ "type": "quest",
+ "name": "Biding Our Time",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   80455
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "With the work finished, you need to report back to Fahrad at Ravenholdt Manor. He needs to hear that the job is done.",
+ "sections": [
+  {
+   "title": "Returning to the Manor",
+   "body": "Ravenholdt Manor awaits your return now that the work is done. Fahrad expects you to bring him word of how things went. You have only to reach the manor and speak with him.",
+   "spoiler": 0
+  },
+  {
+   "title": "Waiting for the Next Move",
+   "body": "Fahrad is pleased that everything went according to plan. Yet your service to Ravenholdt Manor is not over. He intends to watch for Caius to make his next move, and he will send for you when the time comes.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I reporting to?",
+   "aliases": [
+    "who is fahrad",
+    "who do i talk to"
+   ],
+   "answer": "You are reporting back to Fahrad at Ravenholdt Manor."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is fahrad",
+    "where to go"
+   ],
+   "answer": "You need to return to Ravenholdt Manor to notify Fahrad that the work is done."
+  },
+  {
+   "q": "Why am I going back to Ravenholdt Manor?",
+   "aliases": [
+    "why report to fahrad",
+    "what is this quest for"
+   ],
+   "answer": "The work is finished, and Fahrad needs to be notified."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "biding our time",
+  "caius",
+  "fahrad",
+  "ravenholdt",
+  "ravenholdt manor"
+ ],
+ "related": [
+  "subzone:ravenholdt-manor",
+  "topic:ravenholdt"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Biding Our Time"
+ ]
+}
