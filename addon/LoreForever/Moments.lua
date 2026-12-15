@@ -266,6 +266,199 @@ local function endsLine(id)
   return ok and type(sl) == "table" and type(sl.c) == "table" and #sl.c >= 2 and at == #sl.c
 end
 
+-- Deterministic combat-gear filter for blue loot moments (LOR-1926).
+-- Uses numeric classID / subClassID and INVTYPE_* tokens + UnitClass file token so it runs identically in every client
+-- language with zero English subtype matching and zero item-name exclude-lists.
+local EQUIP_SLOTS = {
+  INVTYPE_HEAD = { 1 },
+  INVTYPE_NECK = { 2 },
+  INVTYPE_SHOULDER = { 3 },
+  INVTYPE_CHEST = { 5 },
+  INVTYPE_ROBE = { 5 },
+  INVTYPE_WAIST = { 6 },
+  INVTYPE_LEGS = { 7 },
+  INVTYPE_FEET = { 8 },
+  INVTYPE_WRIST = { 9 },
+  INVTYPE_HAND = { 10 },
+  INVTYPE_FINGER = { 11, 12 },
+  INVTYPE_TRINKET = { 13, 14 },
+  INVTYPE_CLOAK = { 15 },
+  INVTYPE_WEAPON = { 16, 17 },
+  INVTYPE_SHIELD = { 17 },
+  INVTYPE_2HWEAPON = { 16 },
+  INVTYPE_WEAPONMAINHAND = { 16 },
+  INVTYPE_WEAPONOFFHAND = { 17 },
+  INVTYPE_HOLDABLE = { 17 },
+  INVTYPE_RANGED = { 18 },
+  INVTYPE_RANGEDRIGHT = { 18 },
+  INVTYPE_THROWN = { 18 },
+  INVTYPE_RELIC = { 18 },
+}
+local ACCESSORY_EQUIP = {
+  INVTYPE_NECK = true, INVTYPE_FINGER = true, INVTYPE_TRINKET = true, INVTYPE_HOLDABLE = true, INVTYPE_CLOAK = true,
+}
+local DUAL_WIELD = { WARRIOR = 20, ROGUE = 10, HUNTER = 20, SHAMAN = 0 }
+-- Weapon (2) and Armor (4) subClassID proficiencies matching site/lib/forever-classes.js GEAR.
+local USABLE_GEAR = {
+  [2] = {
+    [0]  = { WARRIOR = 0, PALADIN = 0, HUNTER = 0, ROGUE = 0, SHAMAN = 0 },                                       -- 1H Axes
+    [1]  = { WARRIOR = 0, PALADIN = 0, HUNTER = 0, SHAMAN = 0 },                                                  -- 2H Axes
+    [2]  = { WARRIOR = 0, HUNTER = 0, ROGUE = 0 },                                                                -- Bows
+    [3]  = { WARRIOR = 0, HUNTER = 0, ROGUE = 0 },                                                                -- Guns
+    [4]  = { WARRIOR = 0, PALADIN = 0, ROGUE = 0, PRIEST = 0, SHAMAN = 0, DRUID = 0 },                            -- 1H Maces
+    [5]  = { WARRIOR = 0, PALADIN = 0, SHAMAN = 0, DRUID = 0 },                                                   -- 2H Maces
+    [6]  = { WARRIOR = 20, PALADIN = 20, HUNTER = 20, DRUID = 20 },                                               -- Polearms
+    [7]  = { WARRIOR = 0, PALADIN = 0, HUNTER = 0, ROGUE = 0, MAGE = 0, WARLOCK = 0 },                            -- 1H Swords
+    [8]  = { WARRIOR = 0, PALADIN = 0, HUNTER = 0 },                                                              -- 2H Swords
+    [10] = { WARRIOR = 0, HUNTER = 0, PRIEST = 0, SHAMAN = 0, MAGE = 0, WARLOCK = 0, DRUID = 0 },                 -- Staves
+    [13] = { WARRIOR = 0, HUNTER = 0, ROGUE = 0, SHAMAN = 0, DRUID = 0 },                                         -- Fist Weapons
+    [15] = { WARRIOR = 0, HUNTER = 0, ROGUE = 0, PRIEST = 0, SHAMAN = 0, MAGE = 0, WARLOCK = 0, DRUID = 0 },      -- Daggers
+    [16] = { WARRIOR = 0, HUNTER = 0, ROGUE = 0 },                                                                -- Thrown
+    [18] = { WARRIOR = 0, HUNTER = 0, ROGUE = 0 },                                                                -- Crossbows
+    [19] = { PRIEST = 0, MAGE = 0, WARLOCK = 0 },                                                                 -- Wands
+  },
+  [4] = {
+    [1] = { WARRIOR = 0, PALADIN = 0, HUNTER = 0, ROGUE = 0, PRIEST = 0, SHAMAN = 0, MAGE = 0, WARLOCK = 0, DRUID = 0 }, -- Cloth
+    [2] = { WARRIOR = 0, PALADIN = 0, HUNTER = 0, ROGUE = 0, SHAMAN = 0, DRUID = 0 },                             -- Leather
+    [3] = { WARRIOR = 0, PALADIN = 0, HUNTER = 40, SHAMAN = 40 },                                                 -- Mail
+    [4] = { WARRIOR = 40, PALADIN = 40 },                                                                         -- Plate
+    [6] = { WARRIOR = 0, PALADIN = 0, SHAMAN = 0 },                                                               -- Shield
+    [7] = { PALADIN = 0 },                                                                                        -- Libram
+    [8] = { DRUID = 0 },                                                                                          -- Idol
+    [9] = { SHAMAN = 0 },                                                                                         -- Totem
+  },
+}
+
+local function itemInstant(id)
+  local I = _G.C_Item
+  local fn = (I and type(I.GetItemInfoInstant) == "function" and I.GetItemInfoInstant)
+    or (type(_G.GetItemInfoInstant) == "function" and _G.GetItemInfoInstant)
+  if not fn then return nil end
+  local ok, _, _, _, equipLoc, _, classID, subClassID = pcall(fn, id)
+  if not ok then return nil end
+  return equipLoc, classID, subClassID
+end
+
+local function itemLevelAndQuality(id)
+  local ilvl, quality, reqLevel
+  local I = _G.C_Item
+  if I and type(I.GetDetailedItemLevelInfo) == "function" then
+    local ok, v = pcall(I.GetDetailedItemLevelInfo, id)
+    if ok and type(v) == "number" and v > 0 then ilvl = v end
+  end
+  if I and type(I.GetItemQualityByID) == "function" then
+    local ok, q = pcall(I.GetItemQualityByID, id)
+    if ok and type(q) == "number" then quality = q end
+  end
+  local getInfo = (I and type(I.GetItemInfo) == "function" and I.GetItemInfo)
+    or (type(_G.GetItemInfo) == "function" and _G.GetItemInfo)
+  if getInfo then
+    local ok, _, _, q, lv, req = pcall(getInfo, id)
+    if ok then
+      if type(quality) ~= "number" and type(q) == "number" then quality = q end
+      if (type(ilvl) ~= "number" or ilvl <= 0) and type(lv) == "number" and lv > 0 then ilvl = lv end
+      if type(req) == "number" then reqLevel = req end
+    end
+  end
+  return ilvl, quality, reqLevel
+end
+
+local function numTry(fn, ...)
+  local v = try(fn, ...)
+  return v ~= nil and tonumber(v) or nil
+end
+
+local function playerClassAndLevel()
+  local classFile
+  if type(_G.UnitClass) == "function" then
+    local ok, _, cf = pcall(_G.UnitClass, "player")
+    if ok and type(cf) == "string" and cf ~= "" then classFile = cf end
+  end
+  local lv = numTry(_G.UnitLevel, "player")
+  if not lv or lv <= 0 then lv = 60 end
+  return classFile, lv
+end
+
+local function blueTargetSlots(id)
+  if type(id) ~= "number" then return nil end
+  local equipLoc, classID, subClassID = itemInstant(id)
+  if not (equipLoc and EQUIP_SLOTS[equipLoc]) then return nil end
+  if classID ~= 2 and classID ~= 4 then return nil end
+  local classFile, level = playerClassAndLevel()
+  local minLv
+  if classID == 4 and subClassID == 0 then
+    if not ACCESSORY_EQUIP[equipLoc] then return nil end
+  else
+    local subs = USABLE_GEAR[classID] and USABLE_GEAR[classID][subClassID]
+    if not subs then return nil end
+    if classFile then
+      minLv = subs[classFile]
+      if not minLv then return nil end
+    end
+  end
+  if equipLoc == "INVTYPE_WEAPONOFFHAND" and classFile then
+    local dw = DUAL_WIELD[classFile]
+    if not dw then return nil end
+    minLv = math.max(minLv or 0, dw)
+  end
+  if equipLoc == "INVTYPE_WEAPON" then
+    local dw = classFile and DUAL_WIELD[classFile]
+    if dw and level >= dw then return { 16, 17 }, equipLoc, minLv, level end
+    return { 16 }, equipLoc, minLv, level
+  end
+  return EQUIP_SLOTS[equipLoc], equipLoc, minLv, level
+end
+
+local function blueUpgradeState(id)
+  local slots, equipLoc, minLv, level = blueTargetSlots(id)
+  if not slots then return "no" end
+  local lootIlvl, _, lootReq = itemLevelAndQuality(id)
+  if minLv and level < minLv then
+    if type(lootReq) ~= "number" then return "uncached" end
+    if math.max(level, lootReq) < minLv then return "no" end
+  end
+  if type(_G.GetInventoryItemID) ~= "function" then return "yes" end
+  local checkSlots = slots
+  if equipLoc == "INVTYPE_WEAPON" and #slots == 2 then
+    local w16 = numTry(_G.GetInventoryItemID, "player", 16)
+    local w17 = numTry(_G.GetInventoryItemID, "player", 17)
+    if w16 and not w17 then
+      local w16Loc = itemInstant(w16)
+      if w16Loc == "INVTYPE_2HWEAPON" then checkSlots = { 16 } end
+    end
+  end
+  local wornIds = {}
+  for _, slot in ipairs(checkSlots) do
+    local wid = numTry(_G.GetInventoryItemID, "player", slot)
+    if not wid then return "yes" end
+    wornIds[#wornIds + 1] = wid
+  end
+  if type(lootIlvl) ~= "number" or lootIlvl <= 0 then return "uncached" end
+  for _, wid in ipairs(wornIds) do
+    local wornIlvl, wornQual = itemLevelAndQuality(wid)
+    if type(wornIlvl) ~= "number" or wornIlvl <= 0 or type(wornQual) ~= "number" then return "uncached" end
+    if wornQual < RARE or wornIlvl < lootIlvl then return "yes" end
+  end
+  return "no"
+end
+
+local function queueBlue(id, triesLeft)
+  local state = blueUpgradeState(id)
+  if state == "yes" then
+    Moments.Queue("blue", id)
+    return
+  end
+  if state == "no" then return end
+  if triesLeft > 0 and C_Timer and C_Timer.After then
+    local I = _G.C_Item
+    if I and type(I.RequestLoadItemDataByID) == "function" then pcall(I.RequestLoadItemDataByID, id) end
+    if type(_G.GetItemInfo) == "function" then pcall(_G.GetItemInfo, id) end
+    C_Timer.After(1, function() queueBlue(id, triesLeft - 1) end)
+  else
+    Moments.Queue("blue", id)
+  end
+end
+
 -- What the journey records (Journey.lua's add; not what you made).
 local function onAdded(k, e)
   local Strip = ns.Strip
@@ -282,7 +475,7 @@ local function onAdded(k, e)
     Moments.Queue("dungeon", (math.floor(time() / 86400) % 65536) * 65536 + inst % 65536)
   elseif k == "loot" then
     local ql = tonumber(e.ql) or 0
-    if ql >= EPIC then Moments.Queue("epic", e.id) elseif ql == RARE then Moments.Queue("blue", e.id) end
+    if ql >= EPIC then Moments.Queue("epic", e.id) elseif ql == RARE then queueBlue(e.id, 2) end
   elseif k == "mount" then
     Moments.Queue("mount", tonumber(e.item) or tonumber(e.id) or Strip.CRC32(tostring(e.n)))
   elseif k == "rep" then

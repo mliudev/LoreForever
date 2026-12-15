@@ -1050,7 +1050,7 @@ end
 -- Everything an edition replaces, so an edition that can't be used gives back our own data (and the language the
 -- settings ask for) rather than an empty add-on.
 local EDITION_FIELDS = { "entries", "zones", "storylines", "index", "clipHash", "answerHash", "clipNarrator",
-  "fullclips", "fullclipsLocale", "questClip", "questVoice", "search", "vectors", "count" }
+  "fullclips", "fullclipsLocale", "questClip", "questClipAlt", "questVoice", "search", "vectors", "count" }
 local function keepStock(db)
   local saved = {}
   for _, k in ipairs(EDITION_FIELDS) do saved[k] = db[k] end
@@ -1063,7 +1063,7 @@ end
 local function emptyEdition(db)
   db.entries, db.zones, db.storylines = {}, {}, {}
   db.index = { name = {}, quest = {}, questTitle = {}, area = {}, zone = {}, mob = {}, item = {}, story = {} }
-  db.clipHash, db.answerHash, db.clipNarrator, db.fullclips, db.questClip, db.questVoice = {}, {}, {}, {}, {}, {}
+  db.clipHash, db.answerHash, db.clipNarrator, db.fullclips, db.questClip, db.questClipAlt, db.questVoice = {}, {}, {}, {}, {}, {}, {}
   db.search, db.vectors, db.count = nil, nil, 0
 end
 

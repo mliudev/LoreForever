@@ -67,9 +67,14 @@ local function chipLabel(group, v)
   end
   return ({ rarity = L["Rarity"], name = L["Name"], found = L["Order found"] })[v]
 end
-local TILE_SIZE, GAP, PAD, ROW_H = 40, 6, 16, 32
+local GAP, PAD, ROW_H = 6, 16, 32
 local HEAD_H, SECTION_GAP, EDGE = 22, 10, 3   -- a kind's heading, the space after its cards, room for a ring
-local BUFFER = TILE_SIZE + GAP                 -- one row above and below the viewport
+local function tileSize()
+  return (ns.Appearance and ns.Appearance.ClassicParchment and ns.Appearance.ClassicParchment()) and 36 or 40
+end
+local function tileBuffer()
+  return tileSize() + GAP                      -- one row above and below the viewport
+end
 local FALLBACK_VIEW_H = 350                    -- viewport fallback before ScrollFrame height resolves
 local SEARCH_CAP = 200   -- tiles a search shows at most
 -- The card's picture for each kind of page (Theme.lua's T.KIND_ICON): a topic is a book.
@@ -578,8 +583,9 @@ function Book.ClearHint(view, sf, note)
   if view.HookScript then view:HookScript("OnShow", layout) end
 end
 
--- A zone's row on the left page: its name and "found/total", a found meter under them, and a seal for each earned
--- (gold: every place found; wax: every story heard, as Road.Seals counts them). The page you're on is marked and first.
+-- A zone's row on the left page: its name and "found/total", a found meter under them, and a medallion for each
+-- earned (gold: every place found; emerald with tick: every story heard, as Road.Seals counts them). The page you're on
+-- is marked and first.
 local function sideRow(i)
   local UI = ns.UI
   local row = Book.sideRows[i]
@@ -596,13 +602,14 @@ local function sideRow(i)
   row.count = count
   row.sel = T.SelectMark(row)
   row.mark = T.HereMark(row)
+  local classicParchment = ns.Appearance and ns.Appearance.ClassicParchment and ns.Appearance.ClassicParchment()
   row.meter = T.Meter(row, "found")
-  row.meter:SetHeight(7)
+  row.meter:SetHeight(classicParchment and 6 or 7)
   row.meter:SetPoint("BOTTOMLEFT", 6, 5)
   row.meter:SetPoint("BOTTOMRIGHT", -38, 5)
-  row.gilt = T.Seal(row, "wax", 12)   -- (every place found; wax as every seal is, first of the two)
+  row.gilt = T.Seal(row, "gilt", 13)   -- burnished antique gold medallion (every place found)
   row.gilt:SetPoint("BOTTOMRIGHT", -22, 3)
-  row.wax = T.Seal(row, "wax", 12)
+  row.wax = T.Seal(row, "heard", 13)   -- emerald medallion with tick (every story heard)
   row.wax:SetPoint("BOTTOMRIGHT", -4, 3)
   ns.Road.SealHover(row.gilt, row, "places")
   ns.Road.SealHover(row.wax, row, "stories")
@@ -1066,7 +1073,7 @@ function Book.Create(f)
     local cur = tonumber(self:GetVerticalScroll()) or 0
     local max = math.max(0, tonumber(self:GetVerticalScrollRange()) or 0)
     local step = (Book.layout and Book.layout.mode == "cards" and ns.BookCards)
-      and ns.BookCards.CARD_STEP or (2 * (TILE_SIZE + GAP))
+      and ns.BookCards.CARD_STEP or (2 * (tileSize() + GAP))
     self:SetVerticalScroll(math.max(0, math.min(max, cur - (tonumber(delta) or 0) * step)))
   end)
   sf:HookScript("OnVerticalScroll", function()
@@ -1245,8 +1252,9 @@ end
 -- page it is and how it is found.
 local function makeTile(i)
   local UI = ns.UI
+  local tSize = tileSize()
   local b = T.Tile(Book.content, "place")
-  b:SetSize(TILE_SIZE, TILE_SIZE)
+  b:SetSize(tSize, tSize)
   b:RegisterForClicks("LeftButtonUp", "RightButtonUp")
   -- In your playlist: a small oxblood square, edged light, at the top left (a ring, a dot, a drop and a dashed edge
   -- say the rest). Oxblood: your picks (the palette of 11/3).
@@ -1279,26 +1287,43 @@ local function makeTile(i)
   return b
 end
 
+function Book.EntryIcon(key, isFound)
+  local e = key and entries()[key]
+  if not e then return "place" end
+  if isFound ~= false and e.t == "item" then
+    local icon = Book.ItemIcon(key)
+    if icon then return icon end
+  end
+  return Book.TileKind(e.t) or "place"
+end
+
+function Book.ApplyRarityBorder(tile, key)
+  if not tile then return end
+  local classicParchment = ns.Appearance and ns.Appearance.ClassicParchment and ns.Appearance.ClassicParchment()
+  if tile.edge and tile.edge.SetColor then tile.edge:SetColor(classicParchment and "inkRim" or "tileBrass") end
+  if not tile.rarityEdge then return end
+  local c = key and Book.RarityInk(key)
+  if c then
+    local q = ns.Collection and ns.Collection.Quality and ns.Collection.Quality(key)
+    local qc = q and ITEM_QUALITY_COLORS and ITEM_QUALITY_COLORS[q]
+    if qc then
+      tile.rarityEdge:SetColor({ qc.r, qc.g, qc.b, 1 })
+    else
+      tile.rarityEdge:SetColor({ math.min(1, c[1] * 1.45 + 0.18), math.min(1, c[2] * 1.45 + 0.18), math.min(1, c[3] * 1.45 + 0.18), 1 })
+    end
+  end
+  tile.rarityEdge:SetShown(c ~= nil)
+end
+
 local function setTile(b, it, done)
   if b.key ~= it.key and b.figure then b:SetFigure(nil) end
-  local iconKind = (it.found and it.kind == "items" and Book.ItemIcon(it.key)) or TILE_KIND[it.kind]
+  local iconKind = Book.EntryIcon(it.key, it.found)
   b:SetKind(iconKind)   -- (sets b.kind to the picture's kind: the page's kind, "people", goes after it)
   b.key, b.kind, b.found = it.key, it.kind, it.found
   if it.found then
     b:SetState({ new = ns.Collection.IsNew(it.key), heard = heard(it.key), sealed = Book.Sealed(it.key, done) })
-    -- An item's rarity colours its edge, 3px (as well as its name, in the tooltip and at the foot).
-    local c = Book.RarityInk(it.key)
-    b.edge:SetColor("tileBrass")
-    if c then
-      local q = ns.Collection and ns.Collection.Quality and ns.Collection.Quality(it.key)
-      local qc = q and ITEM_QUALITY_COLORS and ITEM_QUALITY_COLORS[q]
-      if qc then
-        b.rarityEdge:SetColor({ qc.r, qc.g, qc.b, 1 })
-      else
-        b.rarityEdge:SetColor({ math.min(1, c[1] * 1.45 + 0.18), math.min(1, c[2] * 1.45 + 0.18), math.min(1, c[3] * 1.45 + 0.18), 1 })
-      end
-    end
-    b.rarityEdge:SetShown(c ~= nil)
+    -- An item's rarity colours its edge, 2px (as well as its name, in the tooltip and at the foot).
+    Book.ApplyRarityBorder(b, it.key)
     local queued = ns.UI.QueuedIndex(it.key) ~= nil
     b.queued:SetShown(queued)
     b.queuedRim:SetShown(queued)
@@ -1387,9 +1412,10 @@ function Book.UpdateFigures()
   local top = tonumber(sf:GetVerticalScroll()) or 0
   local height = tonumber(sf:GetHeight()) or 0
   local bottom = height > 0 and top + height or math.huge
+  local tSize = tileSize()
   local need = {}
   for _, b in ipairs(Book.tiles) do
-    local want = b:IsShown() and b.kind == "people" and b.found and b.y and b.y >= top and b.y + TILE_SIZE <= bottom
+    local want = b:IsShown() and b.kind == "people" and b.found and b.y and b.y >= top and b.y + tSize <= bottom
     if not want then
       b:SetFigure(nil)
     else
@@ -1414,10 +1440,11 @@ end
 
 -- Binary-search sorted row entries for the inclusive index range overlapping [minTop, maxBottom].
 local function rowBounds(rows, minTop, maxBottom)
+  local tSize = tileSize()
   local lo, hi, first = 1, #rows, #rows + 1
   while lo <= hi do
     local mid = math.floor((lo + hi) / 2)
-    if rows[mid].y + TILE_SIZE >= minTop then
+    if rows[mid].y + tSize >= minTop then
       first = mid
       hi = mid - 1
     else
@@ -1445,7 +1472,8 @@ renderVisible = function(force)
   local top = sf and tonumber(sf:GetVerticalScroll()) or 0
   local height = sf and tonumber(sf:GetHeight()) or 0
   local viewH = height > 0 and height or FALLBACK_VIEW_H
-  local minTop, maxBottom = top - BUFFER, top + viewH + BUFFER
+  local buf = tileBuffer()
+  local minTop, maxBottom = top - buf, top + viewH + buf
 
   local firstHead, lastHead
   for i, h in ipairs(layout.headers) do
@@ -2089,7 +2117,8 @@ function Book.RefreshPage(cachedCount)
   end
   layoutFilters(ck, counts, newCount, Book.View() == "cards" and blankN or 0)
   -- Cards view (default, LOR-1762 1A) vs compact Grid view.
-  local cw = math.max(TILE_SIZE + 2 * EDGE, (Book.scroll:GetWidth() or 300) - 4)
+  local tSize = tileSize()
+  local cw = math.max(tSize + 2 * EDGE, (Book.scroll:GetWidth() or 300) - 4)
   Book.content:SetWidth(cw)
   local done = try(ns.Context.Done)
   layoutVersion = layoutVersion + 1
@@ -2134,7 +2163,7 @@ function Book.RefreshPage(cachedCount)
   end
 
   if ns.BookCards then ns.BookCards.Hide() end
-  local cols = math.max(1, math.floor((cw - 2 * EDGE + GAP) / (TILE_SIZE + GAP)))
+  local cols = math.max(1, math.floor((cw - 2 * EDGE + GAP) / (tSize + GAP)))
   local groups = {}
   for _, it in ipairs(tiles) do
     local g = groups[it.kind]
@@ -2155,7 +2184,7 @@ function Book.RefreshPage(cachedCount)
       local rowTop = top + EDGE
       local rowCount = math.ceil(#g / cols)
       for r = 0, rowCount - 1 do
-        local rowY = rowTop + r * (TILE_SIZE + GAP)
+        local rowY = rowTop + r * (tSize + GAP)
         local first = r * cols + 1
         local last = math.min(#g, first + cols - 1)
         local items = {}
@@ -2166,13 +2195,13 @@ function Book.RefreshPage(cachedCount)
             kind = it.kind,
             found = it.found,
             col = j - first,
-            x = EDGE + (j - first) * (TILE_SIZE + GAP),
+            x = EDGE + (j - first) * (tSize + GAP),
             y = rowY,
           }
         end
         layout.rows[#layout.rows + 1] = { y = rowY, items = items }
       end
-      top = top + EDGE * 2 + rowCount * (TILE_SIZE + GAP) - GAP + SECTION_GAP
+      top = top + EDGE * 2 + rowCount * (tSize + GAP) - GAP + SECTION_GAP
     end
   end
   Book.layout = layout
@@ -2267,9 +2296,10 @@ local function keyMatchesPlayback(k, pid, pkey)
   local n = #k
   if pkey:sub(1, n + 1) ~= (k .. "#") then return false end
   local suf = pkey:sub(n + 2)
+  local qpart = suf:match("^(%a+):[mf]$") or suf
   return suf == "title"
     or suf:match("^section%d+$") ~= nil
-    or (k:match("^quest:%d+$") ~= nil and QUEST_DIALOGUE_PASSAGES[suf] == true)
+    or (k:match("^quest:%d+$") ~= nil and QUEST_DIALOGUE_PASSAGES[qpart] == true)
 end
 
 local function keysPlaying(keys)

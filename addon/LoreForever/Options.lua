@@ -96,7 +96,7 @@ local LANGUAGES_URL = "loreforeverwow.com/translate"
 
 -- Session-only tab memory: Audio opens on first entry; reopening Settings in the same play session returns to the
 -- last tab. Never stored in LoreForeverDB so opening/switching tabs causes zero SavedVariables mutation.
-Options.TABS = { "audio", "packs", "screen", "keys", "willo", "general" }
+Options.TABS = { "audio", "packs", "appearance", "screen", "keys", "willo", "general" }
 Options.activeTab = Options.activeTab or "audio"
 
 local PALETTE = {
@@ -1635,6 +1635,201 @@ local function buildSpokenQolControls(p, aL, aR, relayout, addCheck)
   }
 end
 
+local function makePartChoice(parent, title, options, onSelect)
+  local row = CreateFrame("Frame", nil, parent)
+  local label = row:CreateFontString(nil, "ARTWORK", T.font.control)
+  label:SetTextColor(T.rgba(T.color.gold))
+  wrapRegion(label)
+  label:SetPoint("TOPLEFT", 0, 0)
+  label:SetText(title)
+
+  local radios = {}
+  for i, opt in ipairs(options) do
+    local rb = makeRadio(row, opt.label)
+    rb.value = opt.value
+    rb.label:ClearAllPoints()
+    rb.label:SetPoint("TOPLEFT", rb, "TOPRIGHT", 4, -3)
+    if opt.tip then setTip(rb, title .. " · " .. opt.label, opt.tip) end
+    rb:SetScript("OnClick", function() onSelect(opt.value) end)
+    radios[i] = rb
+  end
+
+  local function sync(val)
+    for _, rb in ipairs(radios) do
+      rb:SetChecked(rb.value == val)
+    end
+  end
+
+  function row.Layout(w)
+    label:SetWidth(math.max(100, w))
+    local y = strHeight(label, 14) + 6
+    for _, rb in ipairs(radios) do
+      rb:ClearAllPoints()
+      rb:SetPoint("TOPLEFT", 2, -y)
+      rb.label:SetWidth(math.max(100, w - 28))
+      y = y + math.max(22, strHeight(rb.label, 14) + 8)
+    end
+    row:SetSize(w, y)
+    return y
+  end
+
+  return { row = row, label = label, radios = radios, Sync = sync }
+end
+
+local function buildAppearanceTab(p, tab, ctx)
+  local aL, aR = tab.leftCol, tab.rightCol
+
+  local PRESET_CHOICES = {
+    { value = "tome", label = L["Tome (Default)"] },
+    { value = "classic", label = L["Classic (1.34)"] },
+    { value = "custom", label = L["Custom"] },
+  }
+  local function presetLabelFor(val)
+    for _, ch in ipairs(PRESET_CHOICES) do
+      if ch.value == val then return ch.label end
+    end
+    return PRESET_CHOICES[1].label
+  end
+
+  local presetHead = makeHeading(aL, L["Style preset"])
+  local presetRow = CreateFrame("Frame", nil, aL)
+  local presetLabel = presetRow:CreateFontString(nil, "ARTWORK", T.font.body)
+  wrapRegion(presetLabel)
+  presetLabel:SetText(L["Overall look"])
+  local presetBtn, presetList = dropDown("LoreForeverAppearancePresetPick", presetRow, 175)
+  setTip(presetBtn, L["Overall look"],
+    L["Switch between the default Tome look and Classic (1.34), or customize buttons, parchment, and text rendering below."])
+
+  local partsHead = makeHeading(aL, L["Customize parts"])
+  local buttonsChoice = makePartChoice(aL, L["Buttons and controls"], {
+    { value = "tome", label = L["Tome plaques (crimson and vellum)"] },
+    { value = "classic", label = L["Classic flat (dark stone and ink outlines)"] },
+  }, function(val)
+    if ns.Appearance and ns.Appearance.SetPart then ns.Appearance.SetPart("buttons", val) end
+    p.updateAppearance()
+  end)
+
+  local parchmentChoice = makePartChoice(aL, L["Parchment and cards"], {
+    { value = "tome", label = L["Tome vellum (ParchmentTile and brass sockets)"] },
+    { value = "classic", label = L["Classic QuestBG (cream paper and flat tiles)"] },
+  }, function(val)
+    if ns.Appearance and ns.Appearance.SetPart then ns.Appearance.SetPart("parchment", val) end
+    p.updateAppearance()
+  end)
+
+  local reloadNote = makeNote(aL, L["Reload to apply button and parchment changes."], T.font.small, T.color.gold)
+  reloadNote:Hide()
+
+  local textHead = makeHeading(aR, L["Text rendering"])
+  local vecRow, vecCb = makeCheckRow(aR, "vectorText", L["Crisp vector text (GPU SLUG)"],
+    L["Off by default: standard bitmap fonts are sharpest at 1080p and scaled UI. Turn on for GPU vector text on 1440p or 4K displays."])
+  vecCb.key = nil
+  vecCb:SetScript("OnClick", function(self)
+    local want = self:GetChecked() and true or false
+    if ns.Appearance and ns.Appearance.SetPart then ns.Appearance.SetPart("vectorText", want) end
+    p.updateAppearance()
+  end)
+  local vecNote = makeNote(aR,
+    L["Off by default: standard bitmap fonts are sharpest at 1080p and scaled UI. Turn on for GPU vector text on 1440p or 4K displays."])
+
+  local codexHead = makeHeading(aR, L["Codex layout"])
+  local codexNote = makeNote(aR,
+    L["Switch between illustrated cards and compact icon grid anytime using the Cards | Grid toggle at the top right of Your Chronicle > Found."])
+
+  presetBtn:SetScript("OnClick", function()
+    local cur = ns.Appearance and ns.Appearance.Get and ns.Appearance.Get() or { preset = "tome" }
+    presetList.Toggle(PRESET_CHOICES, cur.preset, function(ch)
+      if ns.Appearance and ns.Appearance.SetPreset then ns.Appearance.SetPreset(ch.value) end
+      p.updateAppearance()
+    end)
+  end)
+
+  function p.updateAppearance()
+    local cur = ns.Appearance and ns.Appearance.Get and ns.Appearance.Get()
+      or { preset = "tome", buttons = "tome", parchment = "tome", vectorText = false }
+    presetBtn:SetText(presetLabelFor(cur.preset))
+    buttonsChoice.Sync(cur.buttons)
+    parchmentChoice.Sync(cur.parchment)
+    vecCb:SetChecked(cur.vectorText and true or false)
+    local pending = ns.Appearance and ns.Appearance.NeedsReload and ns.Appearance.NeedsReload() or false
+    reloadNote:SetShown(pending)
+    ctx.syncReloadButton()
+    ctx.relayout("appearance")
+  end
+
+  local leftEntries = {
+    ctx.headingEntry(presetHead, 0),
+    {
+      frame = presetRow,
+      gapAfter = 10,
+      place = function(y, w)
+        presetRow:Show()
+        presetRow:ClearAllPoints()
+        presetRow:SetPoint("TOPLEFT", 0, -y)
+        return ctx.dropRowLayout(presetRow, presetLabel, presetBtn, w)
+      end,
+    },
+    ctx.headingEntry(partsHead, 8),
+    {
+      frame = buttonsChoice.row,
+      gapAfter = 10,
+      place = function(y, w)
+        buttonsChoice.row:Show()
+        buttonsChoice.row:ClearAllPoints()
+        buttonsChoice.row:SetPoint("TOPLEFT", 0, -y)
+        return buttonsChoice.row.Layout(w)
+      end,
+    },
+    {
+      frame = parchmentChoice.row,
+      gapAfter = 8,
+      place = function(y, w)
+        parchmentChoice.row:Show()
+        parchmentChoice.row:ClearAllPoints()
+        parchmentChoice.row:SetPoint("TOPLEFT", 0, -y)
+        return parchmentChoice.row.Layout(w)
+      end,
+    },
+    ctx.noteEntry(reloadNote, 2, 6, function()
+      return ns.Appearance and ns.Appearance.NeedsReload and ns.Appearance.NeedsReload() or false
+    end),
+  }
+
+  local rightEntries = {
+    ctx.headingEntry(textHead, 0),
+    {
+      frame = vecRow,
+      gapAfter = 4,
+      place = function(y, w)
+        vecRow:Show()
+        vecRow:ClearAllPoints()
+        vecRow:SetPoint("TOPLEFT", 0, -y)
+        return vecRow.Layout(w)
+      end,
+    },
+    ctx.noteEntry(vecNote, 0, 12),
+    ctx.headingEntry(codexHead, 10),
+    ctx.noteEntry(codexNote, 0, 6),
+  }
+
+  tab.layout = function(w)
+    ctx.layoutColumns(tab, w,
+      function(cw) return ctx.layoutStack(aL, leftEntries, cw) end,
+      function(cw) return ctx.layoutStack(aR, rightEntries, cw) end)
+  end
+
+  p.appearance = {
+    presetBtn = presetBtn,
+    presetList = presetList,
+    buttonsRadios = buttonsChoice.radios,
+    parchmentRadios = parchmentChoice.radios,
+    reloadNote = reloadNote,
+    vectorCheck = vecCb,
+    vectorNote = vecNote,
+    codexNote = codexNote,
+  }
+end
+
 function Options.Create()
   if Options.panel then return Options.panel end
 
@@ -1709,7 +1904,7 @@ function Options.Create()
   end
   placeHeaderButtons()
 
-  -- 6-Tab Bar -------------------------------------------------------------------------------------------------------
+  -- 7-Tab Bar -------------------------------------------------------------------------------------------------------
   local tabBar = CreateFrame("Frame", nil, p)
   tabBar:SetPoint("TOPLEFT", header, "BOTTOMLEFT", 0, 0)
   tabBar:SetPoint("TOPRIGHT", header, "BOTTOMRIGHT", 0, 0)
@@ -1721,6 +1916,7 @@ function Options.Create()
   local tabSpecs = {
     { key = "audio", label = L["Audio"], scrollName = "LoreForeverOptionsScroll" },
     { key = "packs", label = L["Packs"], scrollName = "LoreForeverOptionsScrollPacks" },
+    { key = "appearance", label = L["Appearance"], scrollName = "LoreForeverOptionsScrollAppearance" },
     { key = "screen", label = L["On Screen"], scrollName = "LoreForeverOptionsScrollScreen" },
     { key = "keys", label = L["Keys"], scrollName = "LoreForeverOptionsScrollKeys" },
     { key = "willo", label = ns.COMPANION_NAME, scrollName = "LoreForeverOptionsScrollWillo" },
@@ -1887,6 +2083,20 @@ function Options.Create()
     local w = tab.sf.GetWidth and tonumber(tab.sf:GetWidth())
     if not w or w <= 0 then w = 580 end
     tab.layout(w)
+  end
+
+  local function syncReloadButton()
+    if InCombatLockdown and InCombatLockdown() then return end
+    local langPending = ns.Lang and ns.Lang.NeedsReload and ns.Lang.NeedsReload() or false
+    local appPending = ns.Appearance and ns.Appearance.NeedsReload and ns.Appearance.NeedsReload() or false
+    local pending = langPending or appPending
+    if pending then
+      local ui = langPending and ns.Lang and ns.Lang.StringsFor and ns.Lang.StringsFor(ns.Lang.Resolve()) or nil
+      reload:SetText(ui and (ui["Reload now"] or "Reload now") or L["Reload now"])
+      fit(reload, 120)
+    end
+    reload:SetShown(pending)
+    placeHeaderButtons()
   end
 
   local function dropRowLayout(row, lbl, dd, w)
@@ -2219,6 +2429,21 @@ function Options.Create()
   p.packList = Options.PackList(packsTab.child)
   voiceSection.packsList = p.packList.container
   buildPacksTab(packsTab, voiceSection, p.packList)
+
+  -- =================================================================================================================
+  -- TAB 3: APPEARANCE
+  -- =================================================================================================================
+  local appearanceTab = makeTabScroll("LoreForeverOptionsScrollAppearance")
+  p.tabFrames.appearance = appearanceTab
+  buildAppearanceTab(p, appearanceTab, {
+    headingEntry = headingEntry,
+    noteEntry = noteEntry,
+    dropRowLayout = dropRowLayout,
+    layoutColumns = layoutColumns,
+    layoutStack = layoutStack,
+    relayout = relayout,
+    syncReloadButton = syncReloadButton,
+  })
 
   -- =================================================================================================================
   -- TAB 2: ON SCREEN
@@ -2787,15 +3012,7 @@ function Options.Create()
       langHint:SetText(L["Edition unavailable. Install or enable both matching components, then reload, or select another edition or stock language here."])
     end
     langUrl.fill()
-    if InCombatLockdown and InCombatLockdown() then return end
-    local pending = ns.Lang.NeedsReload()
-    if pending then
-      local ui = ns.Lang.StringsFor(ns.Lang.Resolve())
-      reload:SetText(ui and (ui["Reload now"] or "Reload now") or L["Reload now"])
-      fit(reload, 120)
-    end
-    reload:SetShown(pending)
-    placeHeaderButtons()
+    syncReloadButton()
   end
   langBtn:SetScript("OnClick", function()
     local all, id = langItems()
@@ -2980,6 +3197,8 @@ function Options.Create()
         elseif spec.key == "packs" then
           voiceSection.Update()
           p.packList.Update()
+        elseif spec.key == "appearance" then
+          p.updateAppearance()
         elseif spec.key == "screen" then
           p.updateSize()
         elseif spec.key == "keys" then
@@ -3050,6 +3269,7 @@ function Options.Create()
     self.voice.ShowNew()
     ns.WhatsNew.Seen("options")
     self.updateLanguage()
+    self.updateAppearance()
     self.updateSize()
     self.updateNpcVoice()
     self.voice.Update()

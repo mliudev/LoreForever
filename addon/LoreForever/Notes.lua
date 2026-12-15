@@ -3,11 +3,12 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.37.0",
-  released = "2026-12-14",
+  version = "1.38.0",
+  released = "2026-12-15",
   items = {
-    { "Storyline recaps, dungeon progress & waypoints", "added a 3-way Storyline recap setting, durable dungeon progress with Level 60 Road maps, Darkspear Islands Found cards, and TomTom arrow support.", "Storyline recaps, dungeon progress & waypoints:" },
-    { "Smaller download & Night Elf quest voices", "deduplicated 102 shared voice clips to shrink the core download by over 30 MB and refreshed 726 Night Elf Female quest-giver voice lines.", "Smaller download & Night Elf quest voices:" },
-    { "Community lore, translations & accuracy fixes", "added 349 community lore lines (47 entries), updated translations across six languages, corrected 12 lore entries, and fixed storyline recap matching.", "Community lore, translations & accuracy fixes:" },
+    { "Personalized quest dialogue", "quest givers address your hero naturally by gender, race, and class across 172 dual-gender lines and curated rewrites, with Hyjal voice routing for Marn Euhorn.", "Personalized quest dialogue:" },
+    { "Chronicle medallions & page headers", "refreshed Chronicle seals to gold and emerald medallions with a hollow unheard ring, added a 48x48 entry icon on detail pages, and fixed back-page layout and portrait restore.", "Chronicle medallions & page headers:" },
+    { "CurseForge voice & language packs", "published male narrator, Polish, and Korean packs as live CurseForge downloads, refreshed translations across twelve languages, and updated narration links.", "CurseForge voice & language packs:" },
+    { "Appearance tab & Tome/Classic presets", "added Options > Appearance to pick Tome or Classic (1.34) buttons and parchment, with sharp bitmap text by default and a live crisp vector text toggle.", "Appearance tab & Tome/Classic presets:" },
   },
 }

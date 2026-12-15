@@ -51,8 +51,9 @@ from pathlib import Path
 
 root = Path(sys.argv[1])
 sys.path.insert(0, str(root / "scripts"))
-from transport_assets import (TransportError, complete_only, dedup_transport, index_fullclips, pause_split,
-                              pause_split_coverage, split_note, validate as validate_transport, whole_replaces_overview)
+from transport_assets import (TransportError, clip_ids, complete_only, dedup_transport, index_fullclips, pause_split,
+                              pause_split_coverage, split_note, stem, validate as validate_transport,
+                              whole_replaces_overview)
 from load_order import LoadError, addon_files   # the .toc and the XML load files it lists, as the client reads them
 addons = root / "addon"
 dist = root / "dist"
@@ -153,12 +154,6 @@ MAX_ZIP = 480 * 1024**2   # CurseForge's per-file upload limit
 
 def fail(msg):
     sys.exit(f"build-release: {msg}")
-
-# A clip id's recording name, as the add-on derives it (Voice.ClipPath, lore.clips.stem): zone:stormwind#faq3 ->
-# zone_stormwind__faq3.
-def stem(clip_id):
-    base, sep, part = clip_id.partition("#")
-    return re.sub(r"[^\w\-]", "_", base) + (f"__{part}" if sep else "")
 
 def read_toc(folder, where=None):
     where = where or addons / folder
@@ -311,7 +306,6 @@ for folder, files in ship.items():
 # The checks below read every text file (~140 MB of Lua) with these patterns. Each file is read and scanned once, by a
 # pool of forked workers (they inherit the patterns), in place of three passes one after another: 13 s down to ~2 s.
 AUDIO_REF = re.compile(r"(?:AddOns[\\/]+([\w\-]+)[\\/]+)?Audio[\\/]+([\w\-. ]+\.(?:mp3|ogg))", re.I)
-CLIP = re.compile(r"""\[\s*["'](\w+:[\w\-]+(?:#faq\d+|#detail|#progress|#complete|#objectives)?)["']\s*\]\s*=""")
 # Key shapes are matched exactly and case-sensitively, as whole tokens: the generated search index is a long
 # base64-like blob, and a loose "AIza..." pattern finds false hits in it.
 KEY = re.compile(r"(?<![\w-])(?:AIza[\w-]{35}|sk-(?:ant|proj)-[\w-]{20,}|sk_[0-9a-f]{40,}|sk-[A-Za-z0-9]{40,})(?![\w-])")
@@ -322,7 +316,7 @@ def scan(item):
     """(audio paths named, clip ids listed (bundled voice packs' Lua only), the first secret-looking string or None)"""
     path, _, folder = item
     body = path.read_text(encoding="utf-8", errors="replace")
-    clips = CLIP.findall(body) if folder in VOICE_PACKS and path.suffix.lower() == ".lua" else []
+    clips = clip_ids(body) if folder in VOICE_PACKS and path.suffix.lower() == ".lua" else []
     m = KEY.search(body) or NAME.search(body)
     return AUDIO_REF.findall(body), clips, m.group(0) if m else None
 import build_jobs   # sized by free memory too, so builds started together can't take it all (scripts/build_jobs.py)

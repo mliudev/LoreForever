@@ -20,6 +20,7 @@ function Log.Init()
   for k, v in pairs(ns.Options and ns.Options.DEFAULTS or {}) do
     if db.settings[k] == nil then db.settings[k] = v end
   end
+  if ns.Appearance and ns.Appearance.Init then ns.Appearance.Init(db.settings) end
   -- The minimap button used to be off by default, and defaults are written into SavedVariables, so older installs
   -- have minimap = false saved. Turn it on once; after that, switching it off in Options sticks.
   if not db.settings.minimapOn then
@@ -110,7 +111,8 @@ local KINDS = { zone = "zone", subzone = "place", npc = "person", quest = "quest
 function Log.NarrationKind(key)
   if type(key) ~= "string" then return "other" end
   if key:find("#faq%d+$") then return "answer" end
-  if key:find("^quest:%d+#%a+$") and not key:find("#title$") then return "dialogue" end
+  local qpart = key:match("^quest:%d+#(%a+):[mf]$") or key:match("^quest:%d+#(%a+)$")
+  if qpart and qpart ~= "title" then return "dialogue" end
   return KINDS[key:match("^(%a+):") or ""] or "other"
 end
 

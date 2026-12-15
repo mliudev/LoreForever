@@ -3,13 +3,14 @@
  "type": "quest",
  "name": "Rootwork",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    92016
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "60"
  },
  "summary": "The roots of Nordrassil reach deep beneath Hyjal, where demonic venom now fouls the soil. You are asked to descend into the Well of Eternity and examine those roots. What you find will show whether the World Tree can still endure.",
  "sections": [

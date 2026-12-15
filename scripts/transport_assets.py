@@ -229,9 +229,31 @@ def split_points(data, cuts, name):
 
 
 def stem(key):
-    """A clip's recording name, as the add-on derives it (Voice.ClipPath): zone:stormwind#faq3 -> zone_stormwind__faq3."""
-    base, sep, part = key.partition('#')
-    return re.sub(r'[^\w\-]', '_', base) + (f'__{part}' if sep else '')
+    """A clip's recording name, as the add-on derives it (Voice.ClipPath): '#' becomes '__', and every
+    other byte outside A-Za-z0-9_- becomes '_' (zone:stormwind#faq3 -> zone_stormwind__faq3,
+    quest:170#detail:f -> quest_170__detail_f)."""
+    return re.sub(rb'[^A-Za-z0-9_\-]', b'_', key.replace('#', '__').encode('utf-8')).decode('ascii')
+
+
+# Line-anchored Lua table assignment keyed by a clip ID (e.g. P.clips["..."] = ..., c["..."] = ...,
+# l["..."] = ..., s["..."] = ...). Shared by scripts/build-release.sh and pipeline/tests/qa_artifact.py
+# so release builds and static QA parse voice packs identically without a brittle suffix allowlist.
+_LUA_TABLE_KEY_RE = re.compile(
+    r"""^[ \t]*[A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*\[\s*(?:"((?:[^"\\\n]|\\.)+)"|'((?:[^'\\\n]|\\.)+)')\s*\]\s*=""",
+    re.M,
+)
+_CLIP_NAMESPACE_RE = re.compile(r'^[a-z]+:.+')
+_LUA_UNESCAPE_RE = re.compile(r'\\(.)')
+
+
+def clip_ids(lua_text):
+    """Unique clip IDs assigned as Lua table keys in a voice pack's Lua source, in file order."""
+    out = []
+    for dq, sq in _LUA_TABLE_KEY_RE.findall(lua_text):
+        key = _LUA_UNESCAPE_RE.sub(r'\1', dq if dq else sq)
+        if _CLIP_NAMESPACE_RE.match(key):
+            out.append(key)
+    return list(dict.fromkeys(out))
 
 
 def audio_frames(data, name):
