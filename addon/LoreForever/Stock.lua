@@ -395,10 +395,34 @@ local function questLog()
   end
   return out
 end
+local function loadedAddons()
+  local getNum = (C_AddOns and C_AddOns.GetNumAddOns) or GetNumAddOns
+  local getInfo = (C_AddOns and C_AddOns.GetAddOnInfo) or GetAddOnInfo
+  local isLoaded = (C_AddOns and C_AddOns.IsAddOnLoaded) or IsAddOnLoaded
+  if not (getNum and getInfo and isLoaded) then return nil end
+  local total = number(try(getNum)) or 0
+  local list, seen = {}, {}
+  for i = 1, total do
+    local ok, name = pcall(getInfo, i)
+    if ok and type(name) == "string" and name ~= ""
+      and not string.match(name, "^LoreForever")
+      and not string.match(name, "^Blizzard_") then
+      local okLoad, loaded = pcall(isLoaded, i)
+      if okLoad and loaded and not seen[name] then
+        seen[name] = true
+        list[#list + 1] = name
+      end
+    end
+  end
+  if #list == 0 then return nil end
+  table.sort(list, function(a, b) return string.lower(a) < string.lower(b) end)
+  while #list > 40 do table.remove(list) end
+  return list
+end
 local function partsNow()
   return { money = number(try(GetMoney)), xp = number(try(UnitXP, "player")), xpMax = number(try(UnitXPMax, "player")),
     riding = riding(), skills = skills(), gear = gear(), bags = bags(), ready = readyNow(), bars = actionBars(),
-    questLog = questLog() }
+    questLog = questLog(), addons = loadedAddons() }
 end
 local function readLater()
   if readDue or not (C_Timer and C_Timer.After) then return end
@@ -507,7 +531,7 @@ function Stock.Take(char, leaving)
     skills = parts.skills, rep = reputations(), gear = parts.gear,
     talents = keepTalents and read or (hadValid and had or nil),
     talents_t = keepTalents and now or (hadValid and hadT or nil),
-    bags = parts.bags, ready = parts.ready, bars = parts.bars, questLog = parts.questLog,
+    bags = parts.bags, ready = parts.ready, bars = parts.bars, questLog = parts.questLog, addons = parts.addons,
     bank = bankSnap and bankSnap.items or heldBank,
     bank_t = bankSnap and bankSnap.t or (heldBank and number(held.bank_t)) or nil,
     mail = mailSnap and mailSnap.items or heldMail,

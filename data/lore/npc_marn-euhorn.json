@@ -1,0 +1,79 @@
+{
+ "key": "npc:marn-euhorn",
+ "type": "npc",
+ "name": "Marn Euhorn",
+ "era": "forever",
+ "zone": "hyjal",
+ "meta": {
+  "wiki": null,
+  "refs": 1
+ },
+ "summary": "At the Summit of Eternity, Marn Euhorn works alongside Tiala Whitemane and Thisalee Crow to defend Nordrassil against the Blackthorne Pact. The tauren defender tests the Well of Eternity for taint and brews incense to calm dread around Archimonde's remains.",
+ "sections": [
+  {
+   "title": "Warding the Summit and the Well",
+   "body": "After Guardians of Hyjal fell back to the mountain's crown, Marn Euhorn helped rebuild a foothold near the World Tree. While Galvinquam Leafsyre completes ceremonies below and sends tools ahead, Marn prepares a welcome for Galvinquam, mindful of how much the mountain asks of one raised on the low plains.\n\nDeep beneath Nordrassil, demonic venom threatens the roots. Marn sends allies into the Well of Eternity both to examine Nordrassil's roots and to soak the chimaera Ghansurok's venomous heart in the waters to learn whether balance can still be restored.",
+   "spoiler": 0
+  },
+  {
+   "title": "Findings Beneath the Surface",
+   "body": "Inspection of the deep waters reveals rootshimmer along the lowest reaches, showing Nordrassil still draws from pure sources even as Blackthorne rituals threaten the mountain.\n\nYet when Ghansurok's heart meets the Well of Eternity, fel corruption reacts violently with the waters. Fearing the test may have fouled the spring itself, Marn insists on keeping the finding guarded while working to undo the taint.",
+   "spoiler": 1
+  },
+  {
+   "title": "Purifying Incense at the Peak",
+   "body": "Lingering terror clings to Archimonde's fallen form high on the mountain. To counter that dread, Marn gathers hippogryph feathers and chimaera hair from the highest unspoiled air currents and binds them into pungent resin.\n\nAllies carry his prepared incense to the remains and speak an incantation as the smoke rises. Rather than banishing what lies there, Marn's ritual steadies the spirit so defenders remember the victory.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Marn Euhorn?",
+   "aliases": [
+    "who is marn euhorn",
+    "marn euhorn",
+    "marn summit of eternity"
+   ],
+   "answer": "Marn Euhorn is a male tauren defender of the Guardians of Hyjal stationed at the Summit of Eternity near Nordrassil alongside Tiala Whitemane and Thisalee Crow."
+  },
+  {
+   "q": "What does Marn Euhorn do at the Summit of Eternity?",
+   "aliases": [
+    "what does marn do",
+    "marn euhorn well of eternity",
+    "marn incense"
+   ],
+   "answer": "Marn helps restore the summit foothold, studies corruption in Nordrassil's roots and the Well of Eternity, and crafts purifying incense to calm dread around Archimonde's remains."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Tauren",
+   "text": "As one of the Shu'halo, Marn Euhorn welcomes plains-born kin to the heights and speaks of the mountain's harsh demands with reverence."
+  }
+ ],
+ "keywords": [
+  "archimonde",
+  "blackthorne pact",
+  "guardians of hyjal",
+  "marn euhorn",
+  "mount hyjal",
+  "nordrassil",
+  "summit of eternity",
+  "well of eternity"
+ ],
+ "related": [
+  "zone:hyjal",
+  "subzone:summit-of-eternity",
+  "npc:tiala-whitemane",
+  "quest:92016",
+  "quest:92017",
+  "quest:96301",
+  "quest:96302",
+  "quest:96991"
+ ],
+ "attribution": [
+  "In-game lore: Marn Euhorn"
+ ],
+ "style": 2
+}

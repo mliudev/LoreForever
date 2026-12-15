@@ -297,10 +297,45 @@ function Voice.ClipPath(pack, id, ext)
   return "Interface\\AddOns\\" .. pack .. "\\Audio\\" .. stem .. "." .. (ext or "mp3")
 end
 
--- A quest giver's words (quest:176#detail, #progress, #complete: lore.clips), not a lore narration (nor a quest's spoken
--- title, quest:176#title: lore.titles).
+function Voice.ParseQuestClip(id)
+  if type(id) ~= "string" then return end
+  local qid, part, var = id:match("^quest:(%d+)#(%a+):([mf])$")
+  if not qid then qid, part = id:match("^quest:(%d+)#(%a+)$") end
+  if not qid or (part ~= "detail" and part ~= "progress" and part ~= "complete" and part ~= "objectives") then
+    return
+  end
+  return qid, part, var
+end
+
+-- A quest giver's words (quest:176#detail, #progress, #complete, #objectives, optionally :m/:f for UnitSex("player")),
+-- not a lore narration (nor a quest's spoken title/faq/section).
 local function isQuestClip(id)
-  return type(id) == "string" and id:find("^quest:%d+#%a+$") ~= nil and not id:find("#title$")
+  return Voice.ParseQuestClip(id) ~= nil
+end
+
+local function questClipBase(id)
+  local qid, part = Voice.ParseQuestClip(id)
+  return qid and ("quest:" .. qid .. "#" .. part) or id
+end
+
+function Voice.QuestHashMatches(id, hash)
+  if type(hash) ~= "string" or hash == "" then return false end
+  local db = ns.DB
+  if not db then return false end
+  return (type(db.questClip) == "table" and db.questClip[id] == hash)
+    or (type(db.questClipAlt) == "table" and db.questClipAlt[id] == hash)
+    or false
+end
+
+local function playerPronounSuffix()
+  local sex = ns.Giver and ns.Giver.Sex and ns.Giver.Sex("player")
+  if not sex and _G.UnitSex then
+    local ok, raw = pcall(UnitSex, "player")
+    if ok and ns.Context.Usable(raw) and type(raw) == "number" then sex = raw end
+  end
+  if sex == 2 then return ":m" end
+  if sex == 3 then return ":f" end
+  return nil
 end
 local function isNpcVoiceClip(id)
   return type(id) == "string" and id:sub(1, 9) == "npcvoice:"
@@ -579,7 +614,11 @@ function Voice.ClipCurrent(id, pack, expected)
   local data = ns.Packs.data[pack]
   if not data then return false end
   if type(data.scopedClips) == "table" and data.scopedClips[id] then return Voice.ScopedClip(id, pack) ~= nil end
-  return expected ~= nil and data.clips[id] == expected
+  if expected == nil or expected == "" then return false end
+  if isQuestClip(id) and Voice.QuestHashMatches(id, expected) then
+    return Voice.QuestHashMatches(id, data.clips[id])
+  end
+  return data.clips[id] == expected
 end
 
 -- The clip ids a pack's own words make playable (Voice.ScopedClip), whether or not our data still has a hash for
@@ -597,7 +636,7 @@ local voiceMemo, questMemo, countMemo, packMemo = {}, {}, {}, {}
 local function clipsStamp()
   local db, broken = ns.DB or {}, 0
   for _ in pairs(Voice.brokenTransport) do broken = broken + 1 end
-  return table.concat({ tostring(db.clipHash), tostring(db.questClip), tostring(db.questVoice), tostring(db.fullclips),
+  return table.concat({ tostring(db.clipHash), tostring(db.questClip), tostring(db.questClipAlt), tostring(db.questVoice), tostring(db.fullclips),
     tostring(db.entries), broken, readingLocale() }, "|")
 end
 
@@ -745,7 +784,8 @@ function Voice.InstalledPacks()
           category = "answer"
           expected = type(answer) == "string" and answer:sub(6 * tonumber(n) - 5, 6 * tonumber(n)) or nil
         elseif isQuestClip(id) then
-          category, expected = "quest", ns.DB.questClip and ns.DB.questClip[id]
+          category, expected = "quest", (ns.DB.questClip and ns.DB.questClip[id])
+            or (ns.DB.questClipAlt and ns.DB.questClipAlt[id])
         else
           category, expected = "lore", ns.DB.clipHash and ns.DB.clipHash[id]
         end
@@ -884,7 +924,7 @@ local function voiceClips(name, packs, hashes, scoped, stamp)
 end
 
 -- A voice's quest dialogue, for Voice.Refresh (the first of its packs with each page): id -> its row in questRanked.
-local function voiceQuestClips(name, packs, questHash, stamp)
+local function voiceQuestClips(name, packs, stamp)
   local key = table.concat(packs, ",") .. "|" .. stamp
   local held = questMemo[name]
   if held and held.key == key then return held.rows end
@@ -893,7 +933,7 @@ local function voiceQuestClips(name, packs, questHash, stamp)
     local data = ns.Packs.data[pack]
     local own = data and type(data.questVoice) == "table" and data.questVoice or nil
     for id, h in pairs(data and data.clips or {}) do
-      if not rows[id] and (own and isQuestClip(id) or questHash[id] == h) then
+      if not rows[id] and isQuestClip(id) and (own ~= nil or Voice.QuestHashMatches(id, h)) then
         rows[id] = { name, Voice.ClipPath(pack, id, data.ext), own or ns.DB.questVoice, own and pack or nil }
       end
     end
@@ -1052,15 +1092,15 @@ function Voice.Refresh(sameClips)
   -- Quest dialogue (quest:<id>#detail|progress|complete, from the voices' quest packs): each voice with a current
   -- recording, in list order, with the fingerprints of the words it reads ({ voice, path, fingerprint rows, and for a
   -- pack in another language its name, for Voice.QuestClip's English-client path and its words }).
-  -- Voice.QuestClip picks one when a quest window opens. An English recording is current when its hash is
-  -- ns.DB.questClip's, and reads ns.DB.questVoice's words; a quest pack in another language (LOR-226,
+  -- Voice.QuestClip picks one when a quest window opens. An English recording is current when its hash matches
+  -- ns.DB.questClip (or optional legacy ns.DB.questClipAlt), and reads ns.DB.questVoice's words; a quest pack in another language (LOR-226,
   -- LoreForever_Voice_Female_Quests_deDE) brings the fingerprints of the game's own text in its language
   -- (P.questVoice: only the parts it recorded from the current text), since the add-on's data has only the English.
-  local questRanked, questHash = {}, (ns.DB and ns.DB.questClip) or {}
+  local questRanked = {}
   for _, name in ipairs(questChain) do
     -- (Every ticked narrator's quest pages, when the speaker's gender picks among them: Voice.QuestClip.)
     if s.voiceMatchGender ~= false or questFits(name) then
-      for id, row in pairs(voiceQuestClips(name, packsOf[name], questHash, stamp)) do
+      for id, row in pairs(voiceQuestClips(name, packsOf[name], stamp)) do
         local list = questRanked[id]
         if list then list[#list + 1] = row else questRanked[id] = { row } end
       end
@@ -1402,7 +1442,10 @@ local function outdatedIn(name, data, ids)
       local quest = isQuestClip(id)
       local expected
       if quest then
-        if type(data.questVoice) ~= "table" then expected = ns.DB.questClip and ns.DB.questClip[id] end
+        if type(data.questVoice) ~= "table" then
+          expected = (ns.DB.questClip and ns.DB.questClip[id])
+            or (ns.DB.questClipAlt and ns.DB.questClipAlt[id])
+        end
       else
         expected = ns.DB.clipHash and ns.DB.clipHash[id]
       end
@@ -1496,7 +1539,7 @@ Voice.askedClips = {}
 -- A recorded narration exists for this entry with the current voice (or quest dialogue Voice.QuestClip picked).
 function Voice.HasAudio(key)
   if not ns.Lang.ValidateEdition() then return false end
-  if isQuestClip(key) and not Voice.QuestDialogue() and not Voice.askedClips[key] then return false end
+  if isQuestClip(key) and not Voice.QuestDialogue() and not Voice.askedClips[key] and not Voice.askedClips[questClipBase(key)] then return false end
   if not Voice.ready then Voice.Refresh() end
   return key ~= nil and ((Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key]) ~= nil
     or (ns.GossipVoice ~= nil and type(key) == "string" and key:sub(1, 7) == "gossip:"
@@ -1506,7 +1549,8 @@ end
 -- Recheck permission at every real audio start, including queues and restored playback targets.
 function Voice.CanPlay(key)
   if Voice.shuttingDown then return false end
-  if type(key) == "string" and key:find("#objectives$") and not Voice.QuestObjectives() then return false end
+  local _, qpart = Voice.ParseQuestClip(key)
+  if qpart == "objectives" and not Voice.QuestObjectives() then return false end
   if not ns.Lang.ValidateEdition() then return false end
   if ns.lang and ns.lang.edition then
     local base, original = (type(key) == "string" and key or ""):match("^(.-)#faq(%d+)$")
@@ -1903,7 +1947,7 @@ function Voice.ForgetQuestPages()
   for _, t in pairs(type(all) == "table" and all or {}) do
     if type(t) == "table" then
       for id in pairs(t) do
-        if type(id) == "string" and (id:find("^questtext:") or id:find("^quest:%d+#%a+$")) then t[id] = nil end
+        if type(id) == "string" and (id:find("^questtext:") or isQuestClip(id)) then t[id] = nil end
       end
     end
   end
@@ -2528,7 +2572,7 @@ end
 
 local function inferClipNpc(key)
   if type(key) ~= "string" then return nil, nil end
-  local qid, kind = key:match("^quest:(%d+)#(%a+)$")
+  local qid, kind = Voice.ParseQuestClip(key)
   if qid then return Voice.QuestNpc(tonumber(qid), kind) end
   local qonly = key:match("^quest:(%d+)$")
   if qonly then return Voice.QuestNpc(tonumber(qonly), "detail") end
@@ -3641,8 +3685,7 @@ local function giverClip(id, want, window)
     local pack = want and Voice.InLanguage(base)
     local data = pack and ensure(pack)
     local own = data and type(data.questVoice) == "table" and data.questVoice or nil
-    local hash = ns.DB and ns.DB.questClip and ns.DB.questClip[id]
-    local current = data and data.clips[id] ~= nil and (own ~= nil or data.clips[id] == hash)
+    local current = data and data.clips[id] ~= nil and (own ~= nil or Voice.QuestHashMatches(id, data.clips[id]))
     local speaker = current and type(data.speaker) == "table" and data.speaker[id]
     local race, gender = tostring(speaker or ""):match("^(%a+)%-(%a+)$")
     if gender and gender == want then
@@ -3703,7 +3746,8 @@ end
 local function pageGiver(qid, rec, kind)
   local part = QUEST_PART[kind]
   if not (part and type(rec[part]) == "string" and rec[part] ~= "") then return nil end
-  local id = "quest:" .. tostring(rec[1] or qid) .. "#" .. kind
+  local baseId = "quest:" .. tostring(rec[1] or qid) .. "#" .. kind
+  local suffix = playerPronounSuffix()
   local i = part - 1
   local seen = type(S().questSex) == "table" and S().questSex[tostring(qid)]
   local code = type(seen) == "string" and seen:sub(i, i) or ""
@@ -3711,9 +3755,12 @@ local function pageGiver(qid, rec, kind)
     code = type(rec[5]) == "string" and rec[5]:sub(i, i) or ""
   end
   local speaker = GENDER_CODE[code]
-  if speaker then return giverClip(id, speaker, false) end
-  -- the data doesn't say: the giver pack's own speaker, either gender
-  return giverClip(id, "male", false) or giverClip(id, "female", false)
+  for _, id in ipairs(suffix and { baseId .. suffix, baseId } or { baseId }) do
+    local path = speaker and giverClip(id, speaker, false)
+      or (not speaker and (giverClip(id, "male", false) or giverClip(id, "female", false)))
+    if path then return path end
+  end
+  return nil
 end
 
 function Voice.QuestSpeaker(qid, rec, kind)
@@ -3762,6 +3809,12 @@ local function pageWant(qid, rec, kind, id)
   local want = GENDER_CODE[type(seen) == "string" and seen:sub(i, i) or ""]
     or GENDER_CODE[type(rec[5]) == "string" and rec[5]:sub(i, i) or ""]
   if want then return want end
+  local suffix = playerPronounSuffix()
+  if suffix then
+    local vid = id .. suffix
+    local w = (giverClip(vid, "male", false) and "male") or (giverClip(vid, "female", false) and "female")
+    if w then return w end
+  end
   return (giverClip(id, "male", false) and "male") or (giverClip(id, "female", false) and "female") or nil
 end
 
@@ -3775,11 +3828,22 @@ end
 -- from the narrator who may. Only the data decides, never the words on screen, so the quest window, the quest log
 -- and the playlist pick the same voice. Of two that have it all, the speaker's gender and then the list pick per
 -- page (questNarrator), as before.
+local function questRankedForPlayer(pageId)
+  local ranked = Voice.questRanked or {}
+  local suffix = playerPronounSuffix()
+  if not suffix then return ranked[pageId] or {} end
+  local out = {}
+  for _, cid in ipairs({ pageId .. suffix, pageId }) do
+    for _, v in ipairs(ranked[cid] or {}) do out[#out + 1] = v end
+  end
+  return out
+end
+
 local function questReaders(qid, rec, mayRead)
   local union, has, n = {}, {}, 0
   for kind, id in pairs(questPages(qid, rec)) do
     local part = QUEST_PART[kind]
-    for _, v in ipairs(Voice.questRanked[id] or {}) do
+    for _, v in ipairs(questRankedForPlayer(id)) do
       local row = type(v[3]) == "table" and v[3][qid]
       if type(row) == "table" and type(row[part]) == "string" and row[part] ~= "" and mayRead(v[1]) then
         if not union[kind] then union[kind], n = true, n + 1 end
@@ -3802,13 +3866,27 @@ end
 -- The narrator who reads a quest: one of the speaker's gender (want) when one is ticked, else of the top narrator's
 -- family; of those, the first in list order with the most of its pages.
 local function questNarrator(qid, rec, want, fits)
-  local count, order = {}, {}
+  local count, order, seenIdx = {}, {}, {}
   for _, id in pairs(questPages(qid, rec)) do
-    for _, v in ipairs(Voice.questRanked[id] or {}) do
-      if not count[v[1]] then count[v[1]], order[#order + 1] = 0, v[1] end
-      count[v[1]] = count[v[1]] + 1
+    local seenPage = {}
+    for _, v in ipairs(questRankedForPlayer(id)) do
+      if not seenPage[v[1]] then
+        seenPage[v[1]] = true
+        if not count[v[1]] then
+          count[v[1]] = 0
+          order[#order + 1] = v[1]
+          seenIdx[v[1]] = #order
+        end
+        count[v[1]] = count[v[1]] + 1
+      end
     end
   end
+  local rank = Voice.questOrder or {}
+  table.sort(order, function(a, b)
+    local ra, rb = rank[a] or math.huge, rank[b] or math.huge
+    if ra ~= rb then return ra < rb end
+    return seenIdx[a] < seenIdx[b]
+  end)
   local allowed = {}
   for _, v in ipairs(fits) do allowed[v[1]] = true end
   local function score(name) return (want and Voice.Gender(name) == want and 1000 or 0) + count[name] end
@@ -3847,9 +3925,12 @@ local function questObjectivesClip(qid, text, wantVoice, unchecked, peek)
   if not Voice.ready then Voice.Refresh() end
   local rec = ns.DB and ns.DB.questVoice and ns.DB.questVoice[qid]
   local canon = tostring(rec and rec[1] or qid)
-  local id = "quest:" .. canon .. "#objectives"
-  local list = Voice.questRanked and Voice.questRanked[id] or {}
-  if not list[1] then return nil end
+  local baseId = "quest:" .. canon .. "#objectives"
+  local suffix = playerPronounSuffix()
+  local variantId = suffix and (baseId .. suffix) or nil
+  local varList = variantId and Voice.questRanked and Voice.questRanked[variantId] or {}
+  local baseList = Voice.questRanked and Voice.questRanked[baseId] or {}
+  if not varList[1] and not baseList[1] then return nil end
   local objFps = ns.DB and ns.DB.questObjectives and ns.DB.questObjectives[qid]
   if not objFps then return nil end
   local shown
@@ -3865,19 +3946,27 @@ local function questObjectivesClip(qid, text, wantVoice, unchecked, peek)
   end
   if not objectiveMatch(objFps, shown) then return nil end
   local family = Voice.questFits or function() return true end
-  local fits = {}
-  for _, v in ipairs(list) do
-    local allowed = not v[4] and (family(v[1]) or (wantVoice and v[1] == wantVoice))
-    if allowed then fits[#fits + 1] = v end
+  local bestByVoice, fits = {}, {}
+  for _, entry in ipairs(variantId and { { variantId, varList }, { baseId, baseList } } or { { baseId, baseList } }) do
+    local cid, rows = entry[1], entry[2]
+    for _, v in ipairs(rows) do
+      if not bestByVoice[v[1]] and not v[4] and (family(v[1]) or (wantVoice and v[1] == wantVoice)) then
+        bestByVoice[v[1]] = { v, cid }
+      end
+    end
   end
+  local rank = Voice.questOrder or {}
+  for _, item in pairs(bestByVoice) do fits[#fits + 1] = item[1] end
+  table.sort(fits, function(a, b) return (rank[a[1]] or math.huge) < (rank[b[1]] or math.huge) end)
   if not fits[1] then return nil end
-  if peek then return id end
   local order = fits
   if wantVoice and fits[1][1] ~= wantVoice then
     order = {}
     for _, v in ipairs(fits) do if v[1] == wantVoice then order[#order + 1] = v end end
     for _, v in ipairs(fits) do if v[1] ~= wantVoice then order[#order + 1] = v end end
   end
+  local id = bestByVoice[order[1][1]][2]
+  if peek then return id end
   local paths = {}
   for _, v in ipairs(order) do paths[#paths + 1] = v[2] end
   Voice.questPaths[id], Voice.questServed[id] = paths, order[1][1]
@@ -3896,9 +3985,13 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
   if not (qid and part) then return nil end
   if not Voice.ready then Voice.Refresh() end
   local rec = ns.DB and ns.DB.questVoice and ns.DB.questVoice[qid]
-  local id = "quest:" .. tostring(rec and rec[1] or qid) .. "#" .. kind
-  local list = Voice.questRanked and Voice.questRanked[id] or {}
-  rec = rec or (list[1] and list[1][3] and list[1][3][qid])
+  local baseId = "quest:" .. tostring(rec and rec[1] or qid) .. "#" .. kind
+  local suffix = playerPronounSuffix()
+  local variantId = suffix and (baseId .. suffix) or nil
+  local varList = variantId and Voice.questRanked and Voice.questRanked[variantId] or {}
+  local baseList = Voice.questRanked and Voice.questRanked[baseId] or {}
+  local anyRow = varList[1] or baseList[1]
+  rec = rec or (anyRow and anyRow[3] and anyRow[3][qid])
   if not rec then return nil end
   local window = text == nil and not unchecked   -- the quest window's own page, read from the window below
   -- Who speaks the page, a man or a woman: it picks the quest givers' recording, or, when the narrator reads the
@@ -3919,12 +4012,16 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
     local sex = window and not player and not beast and ns.Giver and ns.Giver.Sex("npc") or nil
     if window and not peek then rememberSex(qid, rec, part, sex) end
     if not beast then
-      want = (sex == 2 and "male") or (sex == 3 and "female") or pageWant(qid, rec, kind, id)
+      want = (sex == 2 and "male") or (sex == 3 and "female") or pageWant(qid, rec, kind, baseId)
     end
   end
   local speaker = Voice.QuestSpeaker(qid, rec, kind)
-  local giver, giverRows, giverPack = giverClip(id, want, window)
-  if not list[1] and not giver then return nil end
+  local giver, giverRows, giverPack, giverId
+  for _, cid in ipairs(variantId and { variantId, baseId } or { baseId }) do
+    local path, rows, pack = giverClip(cid, want, window)
+    if path then giver, giverRows, giverPack, giverId = path, rows, pack, cid break end
+  end
+  if not varList[1] and not baseList[1] and not giver then return nil end
   local shown   -- the fingerprints of the words on screen (none to check: unchecked)
   if not unchecked then
     if text == nil then
@@ -3946,7 +4043,7 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
     end
     return shown == nil
   end
-  if giver and not reads(giverRows) then giver = nil end
+  if giver and not reads(giverRows) then giver, giverId = nil, nil end
   local english = gameInEnglish() and ns.DB and ns.DB.questVoice
   local function across(v)   -- a recording in another language over the game's English page (see above)
     local row = english and v[4] and type(v[3]) == "table" and v[3][qid]
@@ -3955,12 +4052,25 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
   -- A narrator of the top narrator's family reads, or one of the speaker's gender (a woman's lines in a woman's voice
   -- when hers is ticked); the other family otherwise only fills in when the player allows it (Voice.questFits).
   local family = Voice.questFits or function() return true end
-  local fits, crossed = {}, {}
-  for _, v in ipairs(list) do
-    local allowed = family(v[1]) or (want and Voice.Gender(v[1]) == want)
-    if allowed and reads(v[3]) then fits[#fits + 1] = v
-    elseif allowed and across(v) then fits[#fits + 1], crossed[v] = v, true end
+  local bestByVoice, fits, crossed = {}, {}, {}
+  for _, entry in ipairs(variantId and { { variantId, varList }, { baseId, baseList } } or { { baseId, baseList } }) do
+    local cid, rows = entry[1], entry[2]
+    for _, v in ipairs(rows) do
+      local name = v[1]
+      if not bestByVoice[name] then
+        local allowed = family(name) or (want and Voice.Gender(name) == want)
+        if allowed and reads(v[3]) then
+          bestByVoice[name] = { v, cid, false }
+        elseif allowed and across(v) then
+          bestByVoice[name] = { v, cid, true }
+        end
+      end
+    end
   end
+  local rank = Voice.questOrder or {}
+  for _, item in pairs(bestByVoice) do fits[#fits + 1] = item[1] end
+  table.sort(fits, function(a, b) return (rank[a[1]] or math.huge) < (rank[b[1]] or math.huge) end)
+  for _, item in pairs(bestByVoice) do if item[3] then crossed[item[1]] = true end end
   -- One narrator per quest (Mike 11/15, "A, one narrator"): only a narrator questReaders lets read the quest reads
   -- this page, so a page another narrator lacks is never filled by this one, here or in the quest log.
   if fits[1] then
@@ -3984,9 +4094,8 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
     S().questNarrated = type(S().questNarrated) == "table" and S().questNarrated or {}
     S().questNarrated[tostring(qid) .. ":" .. kind] = true
   end
-  if speaker == "narrator" then giver = nil end
+  if speaker == "narrator" then giver, giverId = nil, nil end
   if not fits[1] and not giver then return nil end
-  if peek then return id end
   local order = fits
   local reader = not giver and #fits > 1 and questNarrator(qid, rec, want, fits)
   if reader and fits[1][1] ~= reader then
@@ -3994,6 +4103,8 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
     for _, v in ipairs(fits) do if v[1] == reader then order[#order + 1] = v end end
     for _, v in ipairs(fits) do if v[1] ~= reader then order[#order + 1] = v end end
   end
+  local id = giver and giverId or bestByVoice[order[1][1]][2]
+  if peek then return id end
   local paths = {}
   if giver then paths[1] = giver else for _, v in ipairs(order) do paths[#paths + 1] = v[2] end end
   -- Kept apart from Voice.active / servedBy, which list and count the lore narrations (Listen tab, Status).
@@ -4002,7 +4113,7 @@ function Voice.QuestClip(qid, kind, text, unchecked, peek)
   Voice.questWords[id], Voice.questTitles[id] = nil, nil
   if first and crossed[first] then
     local data = ns.Packs.data[first[4]] or {}
-    local said = type(data.questText) == "table" and data.questText[id]
+    local said = type(data.questText) == "table" and (data.questText[id] or data.questText[baseId])
     local named = type(data.questTitle) == "table" and data.questTitle[id:match("^quest:(%d+)#") or ""]
     -- (false: a pack from before P.questText; its words aren't known, and the English window's aren't the ones heard)
     Voice.questWords[id] = type(said) == "string" and said or false
@@ -4358,10 +4469,9 @@ end
 function Voice.SetQuestObjectives(on)
   S().questObjectives = on and true or false
   local UI = ns.UI
-  local playingObj = UI and UI.speaking and (
-    (type(UI.playingKey) == "string" and UI.playingKey:find("#objectives$") ~= nil)
-    or (Voice.lastClip and type(Voice.lastClip.id) == "string" and Voice.lastClip.id:find("#objectives$") ~= nil)
-  )
+  local _, playPart = Voice.ParseQuestClip(UI and UI.playingKey)
+  local _, lastPart = Voice.ParseQuestClip(Voice.lastClip and Voice.lastClip.id)
+  local playingObj = UI and UI.speaking and (playPart == "objectives" or lastPart == "objectives")
   if not on and playingObj then UI.StopAll() end
   if UI and UI.OnVoiceChanged then UI.OnVoiceChanged(true) end
   if ns.Hooks and ns.Hooks.UpdateQuestPlayButton then ns.Hooks.UpdateQuestPlayButton() end

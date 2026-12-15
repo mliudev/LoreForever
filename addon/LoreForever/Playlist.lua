@@ -268,8 +268,7 @@ function UI.RestorePlayback()
   if (saved.edition or "stock") ~= ns.Lang.EditionKey() then return end
   UI.miniClosed = saved.closed == true or nil
   for key, p in pairs(saved.progress) do
-    local qid, kind
-    if type(key) == "string" then qid, kind = key:match("^quest:(%d+)#(%a+)$") end
+    local qid, kind = ns.Voice.ParseQuestClip(key)
     if qid then ns.Voice.QuestClip(tonumber(qid), kind, nil, true) end
     if type(key) == "string" and validProgress(p, key) then UI.progress[key] = p end
   end
@@ -295,8 +294,7 @@ function UI.RestorePlayback()
       if restorableRow(it) then
         items[#items + 1] = it
         if i >= saved.pos and not pos then pos = #items end
-        local qid, kind
-        if it.target then qid, kind = it.target.key:match("^quest:(%d+)#(%a+)$") end
+        local qid, kind = ns.Voice.ParseQuestClip(it.target and it.target.key)
         if qid then ns.Voice.QuestClip(tonumber(qid), kind, nil, true) end   -- (a quest giver's page: its recording)
         if it.byItself then it.at = GetTime and GetTime() or 0 end   -- (its waits count from now: turnCheck)
       end
@@ -467,7 +465,8 @@ local function startTarget(target, fromPlaylist, keepProgress)
   -- A quest giver's page started for a quest with a Chronicle page (target.story, its lore entry): that page is heard,
   -- as a story is once its recording starts (Voice.Play). The page's own clip isn't kept (Voice.ForgetQuestPages), so
   -- a quest's page stayed new and unticked however often its words played, from Play what's new too (LOR-1193).
-  if target.story and target.story ~= target.key and (target.key or ""):find("^quest:%d+#%a+$") then
+  local _, qpart = ns.Voice.ParseQuestClip(target.key)
+  if target.story and target.story ~= target.key and qpart then
     ns.Voice.MarkHeard(target.story)
   end
   if fresh then
@@ -536,7 +535,8 @@ local function questPassageSuffix(key, prefix)
   if type(key) ~= "string" or type(prefix) ~= "string" then return nil end
   if key:sub(1, #prefix + 1) ~= (prefix .. "#") then return nil end
   local suf = key:sub(#prefix + 2)
-  return QUEST_DIALOGUE_PASSAGES[suf] and suf or nil
+  local part = suf:match("^(%a+):[mf]$") or suf
+  return QUEST_DIALOGUE_PASSAGES[part] and part or nil
 end
 
 local function hasPassageKey(t, key)
@@ -860,8 +860,12 @@ end
 -- Whether quest row `it` (one you added) heard recording clip already: its quest giver's page spoke by itself while this
 -- row waited (it.heard, set in playCurrent), so it doesn't play again here (the Architect, LOR-1388 change 2: Mike heard
 -- an offer twice). Only rows waiting then: one you add afterwards plays in full (#3817 review, fix 1).
+local function questHeardKey(clip)
+  return type(clip) == "string" and (clip:match("^(quest:%d+#%a+):[mf]$") or clip) or clip
+end
+
 local function rowHeard(it, clip)
-  return clip ~= nil and it.heard ~= nil and it.heard[clip] == true
+  return clip ~= nil and it.heard ~= nil and (it.heard[clip] == true or it.heard[questHeardKey(clip)] == true)
 end
 
 -- Whether every recorded page of quest row `it` from page `from` on was heard that way.
@@ -1071,7 +1075,7 @@ local function playCurrent(byHand)
         local row = pl.items[j]
         if row.quest == it.quest and row.pages and not row.book then
           row.heard = row.heard or {}
-          row.heard[target.key] = true
+          row.heard[questHeardKey(target.key)] = true
         end
       end
     end

@@ -129,6 +129,7 @@ T.color = {
   chipFill = { 0.741, 0.639, 0.439, 0.70 }, -- a filter chip on parchment
   chipOn = { 0.271, 0.067, 0.031, 0.9 },   -- the chosen one
   meterTrack = { 0.227, 0.114, 0.039, 0.42 },
+  meterTrackClassic = { 0.35, 0.16, 0.05, 0.15 },
   meterTrackDark = { 0.059, 0.047, 0.035, 1 },
   meterRim = { 0.349, 0.196, 0.082, 0.90 },
   meterCatchlight = { 1.0, 0.969, 0.878, 0.55 },
@@ -139,8 +140,11 @@ T.color = {
   goldPlaque = { 1.0, 0.847, 0.400, 1 },
   wax = { 0.620, 0.161, 0.102, 1 },         -- the seal's wax (a sealed passage, every story heard)
   waxHi = { 0.800, 0.302, 0.220, 1 },       -- its highlight
-  gilt = { 0.800, 0.620, 0.200, 1 },        -- the gold seal (every place found)
+  gilt = { 0.788, 0.604, 0.231, 1 },        -- the gold seal (#C99A3B, every place found)
+  giltRim = { 0.431, 0.310, 0.106, 1 },     -- 1px dark-bronze engraved rim (#6E4F1B)
   giltHi = { 0.922, 0.800, 0.439, 1 },
+  heardRim = { 0.620, 0.482, 0.204, 1 },    -- 1px antique gold rim (#9E7B34) on Heard Emerald Medallion
+  ringSepia = { 0.557, 0.408, 0.169, 1 },   -- hollow antique-sepia ring (#8E682B) for Unheard card status
   ringGreen = { 0.180, 0.478, 0.200, 1 },
   newMark = { 0.800, 0.620, 0.200, 1 },     -- new: a card's ring, the count on a bookmark, the New pages row (gilt)
   newMarkText = { 0.071, 0.039, 0.016, 1 }, -- a count on it
@@ -153,6 +157,8 @@ T.color = {
   ribbonText = { 1, 0.929, 0.780, 1 },
   meterBrass = { 0.784, 0.569, 0.157, 1 },  -- pages found, on parchment: burnished gold (LOR-1905 2A)
   meterBrassHi = { 0.953, 0.812, 0.463, 1 },
+  meterBrassClassic = { 0.651, 0.482, 0.180, 1 },
+  meterBrassHiClassic = { 0.851, 0.690, 0.302, 1 },
   meterGreen = { 0.180, 0.478, 0.200, 1 },  -- pages heard
   meterGreenHi = { 0.42, 0.75, 0.35, 1 },
   meterGold = { 0.800, 0.620, 0.200, 1 },   -- on the dark ground
@@ -161,6 +167,14 @@ T.color = {
 
 local function rgba(c) return c[1], c[2], c[3], c[4] or 1 end
 T.rgba = rgba
+
+local function classicButtons()
+  return ns.Appearance and ns.Appearance.ClassicButtons and ns.Appearance.ClassicButtons() or false
+end
+
+local function classicParchment()
+  return ns.Appearance and ns.Appearance.ClassicParchment and ns.Appearance.ClassicParchment() or false
+end
 
 -- Inline colour codes for the inks, made from the colours above (one place to retune them).
 for role, code in pairs({ ink = "ink", inkAccent = "inkAccent", inkNote = "inkNote", inkFaded = "inkFaded",
@@ -175,29 +189,25 @@ end
 -- QuestFont* so language font overrides (SetLanguageFonts) never mutate Blizzard globals.
 local fontSpecs = {}
 
-local CHROME_FONT_FLAGS = "OUTLINE, SLUG"
-local PAPER_FONT_FLAGS = "SLUG"
-local ROLE_FLAGS = {
-  title = CHROME_FONT_FLAGS,
-  place = PAPER_FONT_FLAGS,
-  banner = PAPER_FONT_FLAGS,
-  heading = PAPER_FONT_FLAGS,
-  headingChrome = PAPER_FONT_FLAGS,
-  answerTitle = PAPER_FONT_FLAGS,
-  initial = PAPER_FONT_FLAGS,
-  control = PAPER_FONT_FLAGS,
-  digits = PAPER_FONT_FLAGS,
-  large = PAPER_FONT_FLAGS,
-  bodyLarge = PAPER_FONT_FLAGS,
-  body = PAPER_FONT_FLAGS,
-  small = PAPER_FONT_FLAGS,
-  label = PAPER_FONT_FLAGS,
-  hint = PAPER_FONT_FLAGS,
-  hintSmall = PAPER_FONT_FLAGS,
-  chat = PAPER_FONT_FLAGS,
-  quest = PAPER_FONT_FLAGS,
-  questSmall = PAPER_FONT_FLAGS,
-}
+local function fontFlagsFor(role)
+  local vec = ns.Appearance and ns.Appearance.VectorText and ns.Appearance.VectorText() or false
+  if role == "title" or role == "primaryButton" then
+    return vec and "OUTLINE, SLUG" or "OUTLINE"
+  end
+  return vec and "SLUG" or ""
+end
+T.FontFlags = fontFlagsFor
+
+function T.RegisterFontSpec(name, file, size, role, flags)
+  if not (type(name) == "string" and file) then return end
+  fontSpecs[name] = {
+    file = file,
+    size = size or 12,
+    flags = flags ~= nil and flags or fontFlagsFor(role),
+    role = role,
+  }
+end
+
 local CHROME_HEADING_ROLES = { title = true, banner = true, headingChrome = true }
 
 local function stripSlugFlags(flags)
@@ -230,7 +240,7 @@ local function morpheus(name, size, fallback, role)
   if not file then return fallback end
   local f = _G[name] or CreateFont(name)
   if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
-  local targetFlags = ROLE_FLAGS[role] or flags or ""
+  local targetFlags = fontFlagsFor(role)
   local _, actualFlags = setFontSafe(f, file, size, targetFlags)
   f:SetTextColor(rgba(T.color.gold))
   if CHROME_HEADING_ROLES[role] then
@@ -268,7 +278,7 @@ local function cloneFont(name, baseNames, role, sizeOverride)
   local f = _G[name] or CreateFont(name)
   if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
   local targetSize = sizeOverride or size or 12
-  local targetFlags = ROLE_FLAGS[role] or flags or ""
+  local targetFlags = fontFlagsFor(role)
   local actualFlags = targetFlags
   if sizeOverride or size then
     local _, applied = setFontSafe(f, file, targetSize, targetFlags)
@@ -310,7 +320,7 @@ local UI_ROLES = { "control", "body", "small", "label", "hint", "hintSmall", "la
 -- roles preserves readability while keeping digits (8pt inside 26px ring), headings, and large roles untouched.
 local BUMP_ROLES = { small = true, label = true, hintSmall = true, body = true, control = true, hint = true, chat = true,
   quest = true, questSmall = true }
-local activeFontOverride = false
+local activeLocale
 
 local function applyPlainFont(f, scratchName, file, size, flags)
   if not (f and f.GetFont) then return end
@@ -364,8 +374,8 @@ end
 function T.SetLanguageFonts(locale)
   if not CreateFont then return end
   if locale == "ukUA" then
-    if activeFontOverride then restoreAllFonts() end
-    activeFontOverride = true
+    if activeLocale then restoreAllFonts() end
+    activeLocale = "ukUA"
     for _, role in ipairs(HEADING_ROLES) do
       local name = T.font[role]
       local f = fontObj(name)
@@ -375,7 +385,7 @@ function T.SetLanguageFonts(locale)
     return
   end
   if LATIN_EXT_LOCALES[locale] then
-    activeFontOverride = true
+    activeLocale = locale
     for _, role in ipairs(HEADING_ROLES) do
       local name = T.font[role]
       local f = fontObj(name)
@@ -397,7 +407,7 @@ function T.SetLanguageFonts(locale)
     if sub and sub.GetFont then
       if not fontSpecs.LoreForeverFontSubtitle then
         local sf, ss, sfl = sub:GetFont()
-        fontSpecs.LoreForeverFontSubtitle = { file = sf, size = ss or 16, flags = sfl or "" }
+        fontSpecs.LoreForeverFontSubtitle = { file = sf, size = ss or 16, flags = sfl or "", role = "subtitle" }
       end
       local sspec = fontSpecs.LoreForeverFontSubtitle
       applyPlainFont(sub, "LoreForeverFontSubtitleLatinExt", ALEGREYA_SANS, sspec.size, sspec.flags)
@@ -409,16 +419,28 @@ function T.SetLanguageFonts(locale)
       if pf and pf.GetFont then
         if not fontSpecs[pname] then
           local pfile, psize, pflags = pf:GetFont()
-          fontSpecs[pname] = { file = pfile, size = psize or 12, flags = pflags or "" }
+          local role = pname == "LoreForeverPrimaryButton" and "primaryButton" or "paperButton"
+          fontSpecs[pname] = { file = pfile, size = psize or 12, flags = pflags or "", role = role }
         end
         applyPlainFont(pf, pname .. "LatinExt", ALEGREYA_SANS, paperSize, fontSpecs[pname].flags)
       end
     end
     return
   end
-  if not activeFontOverride then return end
-  activeFontOverride = false
+  if not activeLocale then return end
+  activeLocale = nil
   restoreAllFonts()
+end
+
+function T.ApplyFontFlags()
+  for _, spec in pairs(fontSpecs) do
+    spec.flags = fontFlagsFor(spec.role)
+  end
+  if activeLocale == "ukUA" or LATIN_EXT_LOCALES[activeLocale] then
+    T.SetLanguageFonts(activeLocale)
+  else
+    restoreAllFonts()
+  end
 end
 
 local ADDON_TEX_PREFIX = "Interface\\AddOns\\LoreForever\\"
@@ -701,11 +723,11 @@ function T.PaperButtonFont()
     if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
     if f.GetFont then
       local pfile, psize = f:GetFont()
-      local _, actualFlags = setFontSafe(f, pfile, psize, PAPER_FONT_FLAGS)
+      local _, actualFlags = setFontSafe(f, pfile, psize, fontFlagsFor("paperButton"))
       if not fontSpecs[name] then
         local ctrlSpec = fontSpecs[T.font.control]
         fontSpecs[name] = { file = (ctrlSpec and ctrlSpec.file) or pfile,
-          size = (ctrlSpec and ctrlSpec.size) or psize or 12, flags = actualFlags }
+          size = (ctrlSpec and ctrlSpec.size) or psize or 12, flags = actualFlags, role = "paperButton" }
       end
     end
     f:SetTextColor(rgba(T.color[role]))
@@ -731,11 +753,11 @@ function T.PrimaryButtonFont()
   if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
   if f.GetFont then
     local pfile, psize = f:GetFont()
-    local _, actualFlags = setFontSafe(f, pfile, psize, CHROME_FONT_FLAGS)
+    local _, actualFlags = setFontSafe(f, pfile, psize, fontFlagsFor("primaryButton"))
     if not fontSpecs["LoreForeverPrimaryButton"] then
       local ctrlSpec = fontSpecs[T.font.control]
       fontSpecs["LoreForeverPrimaryButton"] = { file = (ctrlSpec and ctrlSpec.file) or pfile,
-        size = (ctrlSpec and ctrlSpec.size) or psize or 12, flags = actualFlags }
+        size = (ctrlSpec and ctrlSpec.size) or psize or 12, flags = actualFlags, role = "primaryButton" }
     end
   end
   f:SetTextColor(1.0, 0.847, 0.400, 1)
@@ -793,11 +815,36 @@ local function dimColor(c, factor)
   return { c[1] * factor, c[2] * factor, c[3] * factor, c[4] or 1 }
 end
 
+local CLASSIC_PLAQUES = {
+  vellum = { bg = "chipFill", rim = "inkRim", rimOff = "inkRule" },
+  wax = { bg = "chipOn", rim = "inkAccent", rimOff = "inkRule" },
+  primary = { bg = "buttonHi", bgOff = "button", rim = "rimHover", rimOff = "rimOff" },
+  dark = { bg = "button", bgOff = "button", rim = "rim", rimOff = "rimOff" },
+}
+
 local function renderPlaque(b)
   local pal = PLAQUE_PALETTES[b._plaqueStyle] or PLAQUE_PALETTES.dark
   local enabled = not (b.IsEnabled and not b:IsEnabled())
   local pressed = enabled and b._pressed and true or false
   if not enabled then b._pressed = false end
+  if classicButtons() then
+    local spec = CLASSIC_PLAQUES[b._plaqueStyle] or CLASSIC_PLAQUES.dark
+    if b.bevel then
+      for _, t in pairs(b.bevel) do t:SetShown(false) end
+    end
+    if b.skinBg then
+      local c = T.color[enabled and spec.bg or (spec.bgOff or spec.bg)]
+      if not enabled then
+        c = { c[1] * 0.72, c[2] * 0.72, c[3] * 0.72, (c[4] or 1) * 0.75 }
+      elseif pressed then
+        c = dimColor(c, 0.84)
+      end
+      b.skinBg:SetColorTexture(rgba(c))
+      b.skinBg:SetShown(true)
+    end
+    if b.rim then setRim(b, T.color[enabled and spec.rim or spec.rimOff]) end
+    return pal
+  end
   if b.skinBg then
     local bot = enabled and (pressed and dimColor(pal.bot, 0.82) or pal.bot) or pal.botOff
     local top = enabled and (pressed and dimColor(pal.top, 0.82) or pal.top) or pal.topOff
@@ -821,6 +868,7 @@ local function renderPlaque(b)
     b.bevel.left:SetColorTexture(hi[1], hi[2], hi[3], hi[4] * 0.85)
     b.bevel.bottom:SetColorTexture(lo[1], lo[2], lo[3], lo[4])
     b.bevel.right:SetColorTexture(lo[1], lo[2], lo[3], lo[4] * 0.85)
+    for _, t in pairs(b.bevel) do t:SetShown(true) end
   end
   return pal
 end
@@ -894,6 +942,51 @@ function T.SkinButton(b, kind)
   for _, get in ipairs({ "GetNormalTexture", "GetPushedTexture", "GetDisabledTexture" }) do
     local t = b[get] and b[get](b)
     if type(t) == "table" and t.SetAlpha then t:SetAlpha(0) end
+  end
+  if classicButtons() then
+    local bg = b:CreateTexture(nil, "BACKGROUND")
+    bg:SetPoint("TOPLEFT", 1, -1)
+    bg:SetPoint("BOTTOMRIGHT", -1, 1)
+    T.Fill(bg, kind == "primary" and "buttonHi" or "button")
+    bg:SetShown(not paper)
+    b.skinBg = bg
+    local sheen = b:CreateTexture(nil, "BORDER")
+    sheen:SetPoint("TOPLEFT", 1, -1)
+    sheen:SetPoint("RIGHT", -1, 0)
+    sheen:SetPoint("BOTTOM", b, "CENTER", 0, 0)
+    sheen:SetColorTexture(1, 1, 1, 0.04)
+    sheen:SetShown(not paper)
+    b.sheen = sheen
+    local top, bottom, left, right = rimTex(b), rimTex(b), rimTex(b), rimTex(b)
+    top:SetPoint("TOPLEFT"); top:SetPoint("TOPRIGHT"); top:SetHeight(1)
+    bottom:SetPoint("BOTTOMLEFT"); bottom:SetPoint("BOTTOMRIGHT"); bottom:SetHeight(1)
+    left:SetPoint("TOPLEFT"); left:SetPoint("BOTTOMLEFT"); left:SetWidth(1)
+    right:SetPoint("TOPRIGHT"); right:SetPoint("BOTTOMRIGHT"); right:SetWidth(1)
+    b.rim = { top, bottom, left, right }
+    local on = paper and T.color.inkButton or (kind == "primary" and T.color.rimHover or T.color.rim)
+    local off = paper and T.color.inkRule or T.color.rimOff
+    setRim(b, on)
+    local hl = b:CreateTexture(nil, "HIGHLIGHT")
+    hl:SetPoint("TOPLEFT", 1, -1)
+    hl:SetPoint("BOTTOMRIGHT", -1, 1)
+    local ox = T.color.inkAccent
+    if paper then hl:SetColorTexture(ox[1], ox[2], ox[3], 0.08) else T.Fill(hl, "hover") end
+    if b.SetHighlightTexture then b:SetHighlightTexture(hl) end
+    if paper and b.SetNormalFontObject and T.PaperButtonFont() then
+      b:SetNormalFontObject(T.paperFont)
+      if b.SetHighlightFontObject then b:SetHighlightFontObject(T.paperFont) end
+      if b.SetDisabledFontObject then b:SetDisabledFontObject(T.paperFontOff) end
+    elseif not paper then
+      T.ApplyButtonFonts(b)
+    end
+    if b.HookScript then
+      b:HookScript("OnEnable", function(self)
+        if self._isPlaying then return end
+        setRim(self, self.selected and T.color.rimHover or on)
+      end)
+      b:HookScript("OnDisable", function(self) setRim(self, off) end)
+    end
+    return b
   end
   local style = (kind == "primary" and "primary") or (paper and "vellum") or "dark"
   T.AttachPlaque(b, style)
@@ -1075,6 +1168,13 @@ end
 function T.SetButtonSelected(b, selected)
   if not (b and b.skinBg) then return end
   selected = selected and true or false
+  if classicButtons() then
+    T.Fill(b.skinBg, selected and "tabOn" or "button")
+    setRim(b, selected and T.color.rimHover or T.color.rim)
+    if not b.paper then T.ApplyButtonFonts(b) end
+    b.selected = selected
+    return
+  end
   T.StylePlaque(b, selected and "primary" or "dark")
   if selected and b.SetNormalFontObject and T.PrimaryButtonFont() then
     b:SetNormalFontObject(T.primaryFont)
@@ -1101,8 +1201,24 @@ function T.SetStopButton(b, playing, idleLabel, idleStyle)
     b.stopMark = sq
   end
   b._isPlaying = playing
+  local classic = classicButtons()
   local style = playing and "primary" or (idleStyle or (b.paper and "vellum") or "dark")
-  if b.skinBg then T.StylePlaque(b, style) end
+  if classic and b.skinBg then
+    if playing then
+      T.Fill(b.skinBg, "buttonHi")
+      b.skinBg:SetShown(true)
+      setRim(b, T.color.rimHover)
+    elseif b.paper then
+      b.skinBg:SetShown(false)
+      setRim(b, T.color.inkButton)
+    else
+      T.Fill(b.skinBg, style == "primary" and "buttonHi" or "button")
+      b.skinBg:SetShown(true)
+      setRim(b, style == "primary" and T.color.rimHover or T.color.rim)
+    end
+  elseif b.skinBg then
+    T.StylePlaque(b, style)
+  end
   if playing then
     if b.SetNormalFontObject and T.PrimaryButtonFont() then
       b:SetNormalFontObject(T.primaryFont)
@@ -1127,7 +1243,7 @@ function T.SetStopButton(b, playing, idleLabel, idleStyle)
       b.stopMark:Show()
     end
   else
-    if style == "primary" then
+    if style == "primary" and not classic then
       if b.SetNormalFontObject and T.PrimaryButtonFont() then
         b:SetNormalFontObject(T.primaryFont)
         if b.SetHighlightFontObject then b:SetHighlightFontObject(T.primaryFont) end
@@ -1355,6 +1471,9 @@ function T.RoundButton(parent, size, look)
 end
 
 function T.TransportButton(parent, size, style)
+  if classicButtons() then
+    return T.RoundButton(parent, style == "primary" and 28 or size, style == "dark" and "stone" or nil)
+  end
   local b = CreateFrame("Button", nil, parent)
   b:SetSize(size, size)
   b.themed, b._transport = true, true
@@ -1468,6 +1587,10 @@ function T.SetIcon(b, kind)
       t:SetAlpha(off and 0.35 or 1)
     end
   end
+  if b.ten then
+    if b.ten.SetTextColor then b.ten:SetTextColor(rgba(sign)) end
+    if b.ten.SetAlpha then b.ten:SetAlpha(off and 0.35 or 1) end
+  end
 end
 
 -- What a row that opens something ends in: "›" in the ink of the label beside it (`role`, plain ink by default). A
@@ -1568,11 +1691,12 @@ function T.Parchment(p, side, opts)
   if p.isParchment then return p end
   p.isParchment = true
   opts = opts or {}
+  local classic = classicParchment()
   local bg = p:CreateTexture(nil, "BACKGROUND")
   bg:SetAllPoints()
   T.Fill(bg, "parchment")
   p.paper = bg
-  if T.HasTexture(T.PARCHMENT_TILE) then
+  if not classic and T.HasTexture(T.PARCHMENT_TILE) then
     local paper = p:CreateTexture(nil, "BACKGROUND", nil, 1)
     paper:SetAllPoints()
     paper:SetTexture(T.PARCHMENT_TILE, "REPEAT", "REPEAT")
@@ -1596,11 +1720,12 @@ function T.Parchment(p, side, opts)
   end
   p.edge = T.Outline(p, "rim")
   -- The spine: a soft shadow along the edge that meets the other page.
+  local foldW = classic and 24 or FOLD_W
   if side == "left" or side == "right" then
-    p.fold = band(p, 3, "EdgeX", "gutter", side == "left" and "RIGHT" or "LEFT", FOLD_W, side == "left")
+    p.fold = band(p, 3, "EdgeX", "gutter", side == "left" and "RIGHT" or "LEFT", foldW, side == "left")
   end
   -- The outer edges, darker: not along the spine.
-  local w = opts.edge or EDGE_W
+  local w = opts.edge or (classic and 30 or EDGE_W)
   p.vignette = {
     top = band(p, 4, "EdgeY", "pageEdge", "TOP", w, false),
     bottom = band(p, 4, "EdgeY", "pageEdge", "BOTTOM", w, true),
@@ -1735,7 +1860,7 @@ local function RibbonSheet(r)
     return t
   end
   T.Fill(layer(0), "parchment")
-  if T.HasTexture(T.PARCHMENT_TILE) then
+  if not classicParchment() and T.HasTexture(T.PARCHMENT_TILE) then
     local paper = layer(1)
     paper:SetTexture(T.PARCHMENT_TILE, "REPEAT", "REPEAT")
     if paper.SetHorizTile then paper:SetHorizTile(true) end
@@ -1871,7 +1996,8 @@ local TileMixin = {}
 
 -- The dashed edge: 3px dashes, 3px gaps, laid out for the tile's size.
 local function tileDashes(b)
-  local w, h = tonumber(b:GetWidth()) or 40, tonumber(b:GetHeight()) or 40
+  local fallback = classicParchment() and 36 or 40
+  local w, h = tonumber(b:GetWidth()) or fallback, tonumber(b:GetHeight()) or fallback
   b.dashes = b.dashes or {}
   local n = 0
   local function dash(x, y, across, len)
@@ -1926,8 +2052,9 @@ function TileMixin:SetFigure(id)
   m:SetParent(self)
   m:SetFrameLevel(self:GetFrameLevel() + 1)
   m:ClearAllPoints()
-  m:SetPoint("TOPLEFT", self, "TOPLEFT", 4, -4)
-  m:SetPoint("BOTTOMRIGHT", self, "BOTTOMRIGHT", -4, 4)
+  local inset = classicParchment() and 3 or 4
+  m:SetPoint("TOPLEFT", self, "TOPLEFT", inset, -inset)
+  m:SetPoint("BOTTOMRIGHT", self, "BOTTOMRIGHT", -inset, inset)
   m:SetAlpha(0)   -- unseen until it has loaded: no half-dressed model, no empty card
   m.loadedEvent = false
   m:SetScript("OnModelLoaded", function(model) model.loadedEvent = true standFigure(model) end)
@@ -1942,14 +2069,18 @@ function TileMixin:SetState(s)
   local flags = type(s) == "table" and s or ((type(s) == "string" and s ~= "found") and { [s] = true } or {})
   self.state = flags
   local blank = flags.blank and true or false
+  local classic = classicParchment()
   if blank then
     T.Fill(self.bg, "tileBlank")
+  elseif classic then
+    T.Fill(self.bg, "tileFill")
   else
     T.Gradient(self.bg, "VERTICAL", "tileSocketBot", "tileSocketTop")
   end
   self.edge:SetShown(not blank)
   if self.bevel then
-    for _, t in pairs(self.bevel) do t:SetShown(not blank) end
+    local showBevel = not blank and not classic
+    for _, t in pairs(self.bevel) do t:SetShown(showBevel) end
   end
   self.icon:SetDesaturated(blank)
   if blank then
@@ -1966,12 +2097,18 @@ function TileMixin:SetState(s)
 end
 
 function T.Tile(parent, kind)
+  local classic = classicParchment()
+  local sz = classic and 36 or 40
   local b = CreateFrame("Button", nil, parent)
-  b:SetSize(40, 40)
+  b:SetSize(sz, sz)
   b.bg = b:CreateTexture(nil, "BACKGROUND")
-  b.bg:SetPoint("TOPLEFT", 1, -1)
-  b.bg:SetPoint("BOTTOMRIGHT", -1, 1)
-  b.edge = T.Outline(b, "tileBrass")
+  if classic then
+    b.bg:SetAllPoints()
+  else
+    b.bg:SetPoint("TOPLEFT", 1, -1)
+    b.bg:SetPoint("BOTTOMRIGHT", -1, 1)
+  end
+  b.edge = T.Outline(b, classic and "inkRim" or "tileBrass")
   local bt, bl, bb, br = makeEdge(b, "BORDER", 2), makeEdge(b, "BORDER", 2), makeEdge(b, "BORDER", 2), makeEdge(b, "BORDER", 2)
   bt:SetPoint("TOPLEFT", 1, -1); bt:SetPoint("TOPRIGHT", -1, -1); bt:SetHeight(1)
   bl:SetPoint("TOPLEFT", 1, -1); bl:SetPoint("BOTTOMLEFT", 1, 1); bl:SetWidth(1)
@@ -1982,9 +2119,13 @@ function T.Tile(parent, kind)
   bb:SetColorTexture(0.04, 0.02, 0.01, 0.72)
   br:SetColorTexture(0.04, 0.02, 0.01, 0.62)
   b.bevel = { top = bt, left = bl, bottom = bb, right = br }
+  if classic then
+    for _, t in pairs(b.bevel) do t:SetShown(false) end
+  end
+  local iconInset = classic and 5 or 4
   b.icon = b:CreateTexture(nil, "ARTWORK")
-  b.icon:SetPoint("TOPLEFT", 4, -4)
-  b.icon:SetPoint("BOTTOMRIGHT", -4, 4)
+  b.icon:SetPoint("TOPLEFT", iconInset, -iconInset)
+  b.icon:SetPoint("BOTTOMRIGHT", -iconInset, iconInset)
   b.icon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
   local hl = b:CreateTexture(nil, "HIGHLIGHT")
   hl:SetAllPoints()
@@ -2003,9 +2144,13 @@ function T.Tile(parent, kind)
     T.Fill(core, "dotGreen")
   end
   T.HeardTick(b.dot, 9)
-  -- Sealed: a wax disc strictly inside 2px bottom-right corner.
-  b.wax = T.Seal(b, "wax", 11)
-  b.wax:SetPoint("BOTTOMRIGHT", -2, 2)
+  -- Sealed: a wax disc at the foot (centered bottom in Classic, bottom-right in Tome).
+  b.wax = T.Seal(b, "wax", classic and 12 or 11)
+  if classic then
+    b.wax:SetPoint("BOTTOM", 0, 3)
+  else
+    b.wax:SetPoint("BOTTOMRIGHT", -2, 2)
+  end
   -- A person's model is a frame, and a frame draws over the card's own textures: the marks that must show over it
   -- (the dot, the wax, and b.over for a caller's own) sit on frames above it.
   b.over = CreateFrame("Frame", nil, b)
@@ -2034,6 +2179,11 @@ local METERS = {
   heard = { "meterGreen", "meterGreenHi", "meterTrack", "meterRim", "meterCatchlight" },
   gold = { "meterGold", "meterGoldHi", "meterTrackDark", "rim" },
 }
+local METERS_CLASSIC = {
+  found = { "meterBrassClassic", "meterBrassHiClassic", "meterTrackClassic", "inkRule" },
+  heard = { "meterGreen", "meterGreenHi", "meterTrackClassic", "inkRule" },
+  gold = { "meterGold", "meterGoldHi", "meterTrackDark", "rim" },
+}
 
 local MeterMixin = {}
 
@@ -2051,8 +2201,14 @@ function MeterMixin:SetProgress(have, total)
 end
 
 function MeterMixin:SetKind(kind)
-  local spec = type(kind) == "table" and { kind[1], kind[2], "meterTrack", "meterRim", "meterCatchlight" }
-    or METERS[kind] or METERS.found
+  local classic = classicParchment()
+  local tableSet = classic and METERS_CLASSIC or METERS
+  local spec = type(kind) == "table" and {
+    kind[1], kind[2],
+    classic and "meterTrackClassic" or "meterTrack",
+    classic and "inkRule" or "meterRim",
+    not classic and "meterCatchlight" or nil,
+  } or tableSet[kind] or tableSet.found
   T.Gradient(self.fill, "HORIZONTAL", spec[1], spec[2])
   T.Fill(self.track, spec[3])
   self.rim:SetColor(spec[4])
@@ -2067,11 +2223,12 @@ function MeterMixin:SetKind(kind)
 end
 
 function T.Meter(parent, kind)
+  local classic = classicParchment()
   local m = CreateFrame("Frame", nil, parent)
   m:SetSize(100, 8)
-  m.track = T.Area(m, "meterTrack", "BACKGROUND")
+  m.track = T.Area(m, classic and "meterTrackClassic" or "meterTrack", "BACKGROUND")
   m.track:SetAllPoints()
-  m.rim = T.Outline(m, "meterRim")
+  m.rim = T.Outline(m, classic and "inkRule" or "meterRim")
   m.catchlight = m:CreateTexture(nil, "BORDER", nil, -1)
   m.catchlight:SetPoint("TOPLEFT", m, "BOTTOMLEFT", 1, 0)
   m.catchlight:SetPoint("TOPRIGHT", m, "BOTTOMRIGHT", -1, 0)
@@ -2086,51 +2243,75 @@ function T.Meter(parent, kind)
   return m
 end
 
--- A wax seal: a round disc with a light spot on it when it's filled (earned, or a sealed passage), and a small faint
--- one when it's empty, so the two never differ by colour alone. kind "wax" (red, the default) or "gilt" (gold).
---   s:SetFilled(bool)   s:SetKind("wax" or "gilt")
+-- A seal medallion: a round disc with a highlight or engraved rim/tick when filled (earned, or a sealed passage),
+-- and an ink ring when empty so the two never differ by colour alone.
+--   kind: "wax" (red, default), "gilt" (burnished antique gold + bronze rim), "heard" (emerald + gold rim + tick)
+--   s:SetFilled(bool)   s:SetKind("wax" | "gilt" | "heard")
 -- 14 x 14 by default (the third argument, or SetSize, changes it).
+local SEAL_KINDS = {
+  wax = { base = "wax", hi = "waxHi" },
+  gilt = { base = "gilt", hi = "giltHi", rim = "giltRim" },
+  heard = { base = "dotGreen", rim = "heardRim", tick = true },
+}
 local SealMixin = {}
 
 function SealMixin:Layout()
   local size = math.min(tonumber(self:GetWidth()) or 14, tonumber(self:GetHeight()) or 14)
+  local spec = SEAL_KINDS[self.kind] or SEAL_KINDS.wax
   -- One size, earned or not, so a row's marks don't jump (Design Lead, 11/4): an empty seal is the ring it fills.
-  local inset = (self.filled or self.ring) and 0 or math.floor(size * 0.22 + 0.5)
+  local inset = (self.filled and spec.rim and T.HasTexture(T.DISC)) and 1
+    or ((self.filled or self.ring) and 0 or math.floor(size * 0.22 + 0.5))
   self.base:ClearAllPoints()
   self.base:SetPoint("TOPLEFT", inset, -inset)
   self.base:SetPoint("BOTTOMRIGHT", -inset, inset)
   self.shine:ClearAllPoints()
   self.shine:SetSize(math.max(2, size * 0.34), math.max(2, size * 0.34))
   self.shine:SetPoint("TOPLEFT", size * 0.2, -size * 0.2)
+  if self.tick then
+    local ts = math.max(7, math.floor(size * 0.68 + 0.5))
+    self.tick:SetSize(ts, ts)
+  end
 end
 
 function SealMixin:SetKind(kind)
-  self.kind = kind == "gilt" and "gilt" or "wax"
-  local base, hi = T.color[self.kind], T.color[self.kind == "gilt" and "giltHi" or "waxHi"]
+  self.kind = SEAL_KINDS[kind] and kind or "wax"
+  local spec = SEAL_KINDS[self.kind]
+  local base = T.color[spec.base]
   if self.filled then
     self.base:SetVertexColor(base[1], base[2], base[3], 1)
   else
-    local e = T.color.inkFaded   -- an empty seal is ink-coloured whichever kind: only a full one has its wax or gold
+    local e = T.color.inkFaded   -- an empty seal is ink-coloured whichever kind: only a full one has its wax, gold or emerald
     self.base:SetVertexColor(e[1], e[2], e[3], self.ring and 0.9 or 0.6)
   end
-  self.shine:SetVertexColor(hi[1], hi[2], hi[3], 0.9)
+  local hasRim = self.filled and spec.rim ~= nil and T.HasTexture(T.DISC)
+  if self.rim then
+    self.rim:SetShown(hasRim)
+    if hasRim then self.rim:SetVertexColor(rgba(T.color[spec.rim])) end
+  end
+  local hasHi = self.filled and spec.hi ~= nil
+  self.shine:SetShown(hasHi)
+  if hasHi then
+    local hi = T.color[spec.hi]
+    self.shine:SetVertexColor(hi[1], hi[2], hi[3], 0.9)
+  end
+  if self.tick then self.tick:SetShown(self.filled and spec.tick == true) end
+  self:Layout()
 end
 
 function SealMixin:SetFilled(filled)
   self.filled = filled and true or false
-  self.shine:SetShown(self.filled)
   -- (the ring is our own art; without the disc art an empty seal stays the smaller square it was)
   self.ring = not self.filled and T.HasTexture(T.DISC) and T.RING ~= nil
   if T.HasTexture(T.DISC) then self.base:SetTexture(self.ring and T.RING or T.DISC) end
   self:SetKind(self.kind)
-  self:Layout()
 end
 
 function T.Seal(parent, kind, size)
+  size = size or 14
   local s = CreateFrame("Frame", nil, parent)
-  s:SetSize(size or 14, size or 14)
-  s.base = s:CreateTexture(nil, "ARTWORK")
-  s.shine = s:CreateTexture(nil, "OVERLAY")
+  s:SetSize(size, size)
+  s.base = s:CreateTexture(nil, "ARTWORK", nil, 0)
+  s.shine = s:CreateTexture(nil, "OVERLAY", nil, 0)
   if T.HasTexture(T.DISC) then
     s.base:SetTexture(T.DISC)
     s.shine:SetTexture(T.DISC)
@@ -2138,8 +2319,12 @@ function T.Seal(parent, kind, size)
     s.base:SetColorTexture(1, 1, 1, 1)
     s.shine:SetColorTexture(1, 1, 1, 1)
   end
+  s.rim = s:CreateTexture(nil, "OVERLAY", nil, 1)
+  s.rim:SetTexture(T.RING)
+  s.rim:SetAllPoints()
+  s.tick = T.HeardTick(s, math.max(7, math.floor(size * 0.68 + 0.5)), "OVERLAY")
   for k, v in pairs(SealMixin) do s[k] = v end
-  s.kind, s.filled = kind == "gilt" and "gilt" or "wax", true
+  s.kind, s.filled = SEAL_KINDS[kind] and kind or "wax", true
   s:SetScript("OnSizeChanged", function(self) self:Layout() end)
   s:SetFilled(true)
   return s
@@ -2378,10 +2563,172 @@ local function pillTint(t, c, file)
   t:Show()
 end
 
+local PILL_SIGN_CLASSIC = { [24] = 12, [18] = 10 }
+
+local function setClassicPill(p, playing, canAdd, queued, canPlay)
+  if playing ~= nil then p.playing = playing end
+  if canAdd ~= nil then p.canAdd = canAdd end
+  if queued ~= nil then p.queued = queued end
+  if canPlay ~= nil then p.canPlay = canPlay end
+  local h, r = p.h, p.h / 2
+  local offer = p.offer and not p.playing
+  local hasPlay = p.playing or p.canPlay ~= false or (offer and true or false)
+  local hasAdd = p.canAdd and true or false
+  local two = hasPlay and hasAdd
+  local w = two and 2 * p.half or p.half
+  p:SetSize(w, h)
+  p.w = w
+  p.play:ClearAllPoints()
+  p.play:SetPoint("TOPLEFT")
+  p.play:SetWidth(p.half)
+  p.play:SetShown(hasPlay and not offer)
+  p.get:ClearAllPoints()
+  p.get:SetPoint("TOPLEFT")
+  p.get:SetShown(offer and true or false)
+  p.add:ClearAllPoints()
+  p.add:SetPoint("TOPRIGHT")
+  p.add:SetShown(hasAdd)
+  p.play.icon = p.playing and "stop" or "play"
+
+  local fl, fm, fr = p.fill[1], p.fill[2], p.fill[3]
+  local el, em, er = p.edge[1], p.edge[2], p.edge[3]
+  for _, t in ipairs({ fl, el }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT"); t:SetSize(r, h) end
+  for _, t in ipairs({ fr, er }) do t:ClearAllPoints(); t:SetPoint("TOPRIGHT"); t:SetSize(r, h) end
+  for _, t in ipairs({ fm, em }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT", r, 0); t:SetPoint("BOTTOMRIGHT", -r, 0) end
+  local run = w > h
+  p.divider:ClearAllPoints()
+  p.divider:SetSize(1, math.floor(h * 0.47 + 0.5))
+  p.divider:SetPoint("CENTER", p, "LEFT", p.half, 0)
+
+  local C = T.color
+  local edge, fill, sign
+  if p.stone then
+    edge, fill, sign = p.hover and C.rimHover or C.rim, C.button, C.gold
+  else
+    local o = C.inkAccent
+    edge, sign = p.hover and o or C.inkRim, o
+    fill = p.hover and { o[1], o[2], o[3], 0.08 } or nil
+  end
+  for _, t in ipairs(p.fill) do
+    if fill then pillTint(t, fill, t.file) else t:Hide() end
+  end
+  if not run then fm:Hide() end
+  local ll, lm, lr = p.lit[1], p.lit[2], p.lit[3]
+  for _, t in ipairs(p.lit) do t:Hide() end
+  if p.playing then
+    ll:ClearAllPoints(); ll:SetPoint("TOPLEFT"); ll:SetSize(r, h); pillTint(ll, C.newMark, ll.file)
+    local reach = two and p.half or w - r
+    if reach > r then
+      lm:ClearAllPoints(); lm:SetPoint("TOPLEFT", r, 0); lm:SetSize(reach - r, h); pillTint(lm, C.newMark)
+    end
+    if not two then
+      lr:ClearAllPoints(); lr:SetPoint("TOPRIGHT"); lr:SetSize(r, h); pillTint(lr, C.newMark, lr.file)
+    end
+  end
+  for _, t in ipairs(p.edge) do pillTint(t, edge, t.file) end
+  if not run then em:Hide() end
+  if two then pillTint(p.divider, edge) else p.divider:Hide() end
+  for _, t in ipairs(p.signs) do pillTint(t, sign, t.file) end
+  if p.playing then pillTint(p.square, C.ink) end
+  pillTint(p.getDim, sign, p.getDim.file)
+  p.getDim:SetAlpha(p.hover and 0.85 or 0.55)
+  pillTint(p.getBack, C.ink, p.getBack.file)
+  p.arrow:ClearAllPoints()
+  p.arrow:SetPoint("CENTER", p.play, "CENTER", p.arrow.file and 1 or 0, 0)
+  p.square:ClearAllPoints()
+  p.square:SetPoint("CENTER", p.play, "CENTER")
+  p.arrow:SetShown(not p.playing)
+  p.square:SetShown(p.playing)
+  p.upright:SetShown(not p.queued)
+  p.list[4]:SetShown(not p.queued)
+  p.tick:SetShown(p.queued and true or false)
+end
+
+local function createClassicPill(parent, h, stone)
+  local p = CreateFrame("Frame", nil, parent)
+  p.h, p.half, p.stone, p._classicPill = h, h >= 24 and 28 or 22, stone and true or false, true
+  p:SetSize(2 * p.half, h)
+  local disc = T.HasTexture(T.DISC) and T.DISC or nil
+  local function piece(layer, sub, file, left, right)
+    local t = p:CreateTexture(nil, layer, nil, sub)
+    if file then t:SetTexture(file); t:SetTexCoord(left, right, 0, 1) end
+    t.file = file
+    return t
+  end
+  p.fill = { piece("BACKGROUND", 0, disc, 0, 0.5), piece("BACKGROUND", 0), piece("BACKGROUND", 0, disc, 0.5, 1) }
+  p.lit = { piece("BACKGROUND", 1, disc, 0, 0.5), piece("BACKGROUND", 1), piece("BACKGROUND", 1, disc, 0.5, 1) }
+  p.edge = { piece("BORDER", 0, T.RING, 0, 0.5), piece("BORDER", 0, T.RING, 0.48, 0.52), piece("BORDER", 0, T.RING, 0.5, 1) }
+  p.divider = piece("BORDER", 1)
+  local function half()
+    local b = CreateFrame("Button", nil, p)
+    b:SetSize(p.half, h)
+    b:SetScript("OnEnter", function(self) p.hover = true; T.SetPill(p); if self.onEnter then self.onEnter(self) end end)
+    b:SetScript("OnLeave", function(self) p.hover = false; T.SetPill(p); if self.onLeave then self.onLeave(self) end end)
+    return b
+  end
+  local s = PILL_SIGN_CLASSIC[h] or math.floor(h * 0.47)
+  p.play = half()
+  local arrow = p.play:CreateTexture(nil, "ARTWORK")
+  arrow:SetSize(s, s)
+  if T.HasTexture(T.ARROW) then
+    arrow:SetTexture(T.ARROW)
+    if arrow.SetDesaturated then arrow:SetDesaturated(true) end
+    arrow.file = T.ARROW
+  else
+    arrow:SetSize(s * 0.6, s * 0.6)
+  end
+  local square = p.play:CreateTexture(nil, "ARTWORK")
+  square:SetSize(math.floor(s * 0.6), math.floor(s * 0.6))
+  p.arrow, p.square = arrow, square
+  p.add = half()
+  local u = s / 14
+  local function bar(w, bh, x, y)
+    local t = p.add:CreateTexture(nil, "ARTWORK")
+    t:SetSize(w * u, bh * u)
+    t:SetPoint("TOPLEFT", p.add, "CENTER", (x - 7) * u, (7 - y) * u)
+    return t
+  end
+  p.list = { bar(7, 1.6, 1.2, 2.2), bar(7, 1.6, 1.2, 6.2), bar(4, 1.6, 1.2, 10.2), bar(5, 1.6, 7.7, 9.7) }
+  p.upright = bar(1.6, 5, 10.2, 7.2)
+  p.plusH, p.plusV = p.list[4], p.upright
+  p.tick = bar(6.4, 6.4, 7.6, 6.6)
+  p.tick:SetTexture(T.PAPER_ART .. "Tick")
+  p.tick.file = true
+  p.signs = { arrow, square, p.upright, p.tick, unpack(p.list) }
+  local get = CreateFrame("Button", nil, p)
+  get:SetSize(p.half, h)
+  get:RegisterForClicks("LeftButtonUp", "RightButtonUp")
+  get:SetScript("OnEnter", function(self) p.hover = true; T.SetPill(p); ns.VoiceOffer.Tip(self, p.offer) end)
+  get:SetScript("OnLeave", function() p.hover = false; T.SetPill(p); GameTooltip:Hide() end)
+  get:SetScript("OnClick", function(_, button) ns.VoiceOffer.Click(button) end)
+  local dim = get:CreateTexture(nil, "ARTWORK")
+  dim:SetSize(arrow:GetWidth(), arrow:GetHeight())
+  dim:SetPoint("CENTER", -2, 1)
+  local small = math.max(10, math.floor(s * 0.85))
+  local down = get:CreateTexture(nil, "OVERLAY")
+  down:SetSize(small, small)
+  down:SetPoint("BOTTOMRIGHT", 0, 0)
+  down:SetTexture("Interface\\Buttons\\Arrow-Down-Up")
+  local back = get:CreateTexture(nil, "ARTWORK", nil, 1)
+  back:SetSize(small, small)
+  back:SetPoint("CENTER", down, "CENTER", 0, 4)
+  if disc then back:SetTexture(disc); back.file = true end
+  p.getBack = back
+  if arrow.file then
+    dim:SetTexture(T.ARROW)
+    if dim.SetDesaturated then dim:SetDesaturated(true) end
+    dim.file = true
+  end
+  p.get, p.getDim, p.getDown = get, dim, down
+  T.SetPill(p, false, true, false)
+  return p
+end
+
 -- Two stud-free B1 beveled mini-plaques separated by a 2px gap (LOR-1918 18C):
 --   Row size (h <= 20):     22x20 Play/Stop ("primary") + 2px + 20x20 Queue ("vellum" / "dark") -> 44px
 --   Heading size (h >= 24): 26x24 Play/Stop ("primary") + 2px + 24x24 Queue ("vellum" / "dark") -> 52px
 function T.Pill(parent, h, stone)
+  if classicButtons() then return createClassicPill(parent, h, stone) end
   local p = CreateFrame("Frame", nil, parent)
   local heading = h >= 24
   local ph = heading and 24 or 20
@@ -2489,6 +2836,9 @@ end
 -- (the + is a tick) and canPlay (the play half is there; a row that can only be queued has none), then lays it out and
 -- colours it.
 function T.SetPill(p, playing, canAdd, queued, canPlay)
+  if p._classicPill or classicButtons() then
+    return setClassicPill(p, playing, canAdd, queued, canPlay)
+  end
   if playing ~= nil then p.playing = playing end
   if canAdd ~= nil then p.canAdd = canAdd end
   if queued ~= nil then p.queued = queued end

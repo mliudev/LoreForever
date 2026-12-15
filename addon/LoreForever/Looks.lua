@@ -378,6 +378,7 @@ ns.NPC_LOOK = {
   ["npc:mardant-strongoak"] = 1732,
   ["npc:marek-ironheart"] = 1596,
   ["npc:marleth-barleybrew"] = 3405,
+  ["npc:marn-euhorn"] = 2739,
   ["npc:marryk-nurribit"] = 10216,
   ["npc:marshal-dughan"] = 1985,
   ["npc:marshal-marris"] = 3454,

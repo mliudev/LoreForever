@@ -3,13 +3,14 @@
  "type": "quest",
  "name": "Power Wash",
  "era": "forever",
- "zone": "general",
+ "zone": "hyjal",
  "meta": {
   "ids": [
    96301
   ],
   "wiki": null,
-  "harvested": true
+  "harvested": true,
+  "level": "60"
  },
  "summary": "You're asked to test the Venom-dripping Heart of the chimaera Ghansurok in the Well of Eternity. By soaking in the ancient waters with the heart, you can watch how they react to its poison. Afterward, you'll bring the organ back so the signs it bears can be read, revealing whether balance can still be restored or if the wound runs too deep.",
  "sections": [

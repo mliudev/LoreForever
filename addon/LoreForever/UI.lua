@@ -984,6 +984,7 @@ function UI.Create(engine)
   f:SetScript("OnShow", function()   -- a voice sample from Options ends
     ns.Voice.StopPreview(); UI.Refresh(); ns.Log.Use("panel")
     if ns.Book and ns.Book.UpdateFigures then ns.Book.UpdateFigures() end
+    if ns.Page and ns.Page.SyncFigure then ns.Page.SyncFigure() end
   end)
   -- The floating player stands in for the docked one while the panel is closed.
   -- Closing the panel closes its Journey and History pages too, so it opens on the chat next time.
@@ -992,6 +993,7 @@ function UI.Create(engine)
     if UI.journeyPage then UI.journeyPage:Hide() end
     if UI.historyFrame then UI.historyFrame:Hide() end
     if ns.Book and ns.Book.UpdateFigures then ns.Book.UpdateFigures() end
+    if ns.Page and ns.Page.SyncFigure then ns.Page.SyncFigure() end
     UI.SyncPageButtons()
     UI.UpdateNowPlaying()
   end)

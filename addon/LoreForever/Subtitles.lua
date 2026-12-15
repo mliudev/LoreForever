@@ -166,7 +166,7 @@ function Sub.TextFor(target, clip)
     if not gtext:find("%S") then return nil end
     return ns.Voice.Plain(target.label or ""), gtext
   end
-  local qkind = key:match("^quest:%d+#(%a+)$")
+  local qkind = key:match("^quest:%d+#(%a+):[mf]$") or key:match("^quest:%d+#(%a+)$")
   if not text and qkind then
     -- A recording in Lore Forever's language over the game's English page shows its own words (Voice.QuestClip);
     -- false: an older pack without them, so no subtitles rather than English words that aren't the ones heard.
@@ -348,7 +348,16 @@ local function subtitleFont()
   if f.CopyFontObject then f:CopyFontObject(base) elseif f.SetFontObject then f:SetFontObject(base) end
   local file, _, flags = base:GetFont()
   if not file then return fallback end
-  f:SetFont(file, FONT_SIZE, flags or "")
+  local wantFlags = (T and T.FontFlags and T.FontFlags("subtitle")) or (flags or "")
+  local actualFlags = wantFlags
+  if T and T.SetFontSafe then
+    _, actualFlags = T.SetFontSafe(f, file, FONT_SIZE, wantFlags)
+  else
+    f:SetFont(file, FONT_SIZE, wantFlags)
+  end
+  if T and T.RegisterFontSpec then
+    T.RegisterFontSpec(name, file, FONT_SIZE, "subtitle", actualFlags)
+  end
   f:SetTextColor(1, 1, 1, 1)
   f:SetShadowColor(0, 0, 0, 1)
   f:SetShadowOffset(1, -1)

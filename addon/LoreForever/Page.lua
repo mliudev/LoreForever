@@ -164,21 +164,31 @@ function Page.Create(f)
   back:SetScript("OnClick", function() Page.Back() end)
   Page.backButton = back
 
+  local icon = T.Tile(lp, "place")
+  icon:SetSize(48, 48)
+  icon:SetPoint("TOPLEFT", PAD, -12)
+  icon:EnableMouse(false)
+  icon.rarityEdge = T.Outline(icon, "tileBrass", "OVERLAY", 2, 1)
+  icon.rarityEdge:SetShown(false)
+  Page.icon = icon
+
   local title = ink(lp:CreateFontString(nil, "OVERLAY", T.font.place), ACCENT)
-  title:SetPoint("TOPLEFT", PAD, -14)
+  title:SetPoint("TOPLEFT", icon, "TOPRIGHT", 10, -1)
   title:SetPoint("RIGHT", back, "LEFT", -8, 0)
+  if title.SetJustifyV then title:SetJustifyV("TOP") end
   if title.SetMaxLines then title:SetMaxLines(2) end
   Page.title = title
   local sub = ink(lp:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
-  sub:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -4)
+  sub:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -3)
   sub:SetPoint("RIGHT", lp, "RIGHT", -PAD - 8, 0)
+  if sub.SetJustifyV then sub:SetJustifyV("TOP") end
   Page.sub = sub
 
   -- Listen + playlist: the story card's pill (T.Pill, 24 tall by a heading): play (or stop), and + to add it to the
   -- playlist (- to take it out); Shift-click on play adds it too (the same meaning everywhere). Who reads it and its
   -- length stand after it as text (Page.UpdateListen keeps it in step with what plays and what's queued).
   local listen = T.Pill(lp, 24)
-  listen:SetPoint("TOPLEFT", sub, "BOTTOMLEFT", -2, -6)
+  listen:SetPoint("TOPLEFT", lp, "TOPLEFT", PAD, -68)
   listen.play:SetScript("OnClick", function()
     local key = Page.key
     if not key then return end
@@ -205,9 +215,10 @@ function Page.Create(f)
   Page.listen = listen
   local length = ink(lp:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
   length:SetPoint("LEFT", listen, "RIGHT", 8, 0)
+  length:SetPoint("RIGHT", lp, "RIGHT", -PAD - 8, 0)
   Page.length = length
   local unvoiced = ink(lp:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
-  unvoiced:SetPoint("TOPLEFT", sub, "BOTTOMLEFT", 0, -10)
+  unvoiced:SetPoint("TOPLEFT", lp, "TOPLEFT", PAD, -68)
   unvoiced:SetPoint("RIGHT", lp, "RIGHT", -PAD - 8, 0)
   Page.unvoiced = unvoiced
 
@@ -298,11 +309,18 @@ function Page.Create(f)
   p:HookScript("OnShow", function()
     UI.pageOpen = true
     UI.ShowAskRow()
+    Page.SyncFigure()
   end)
   p:HookScript("OnHide", function()
+    if Page.icon then Page.icon:SetFigure(nil) end
     UI.pageOpen = nil
     UI.ShowAskRow()
   end)
+  if f and f.HookScript then
+    f:HookScript("OnHide", function()
+      if Page.icon then Page.icon:SetFigure(nil) end
+    end)
+  end
   p:HookScript("OnHide", function()
     if ns.Book and ns.Book.RestorePage then ns.Book.RestorePage() end
   end)
@@ -656,10 +674,33 @@ function Page.Layout()
   local lw, rw = Page.Place()
   local lcontent, rcontent = Page.content, Page.rcontent
   local left, right = Page.left, Page.right
+  -- Anchor Listen / Unvoiced below whichever reaches lower: Page.icon (y = -60) or Page.sub bottom (-8px).
+  local lpTop = left.GetTop and tonumber(left:GetTop())
+  local iconBot = Page.icon and Page.icon.GetBottom and tonumber(Page.icon:GetBottom())
+  local subBot = Page.sub.GetBottom and tonumber(Page.sub:GetBottom())
+  local underIcon = (lpTop and iconBot) and (lpTop - iconBot) or 60
+  local titleH = math.max(18, tonumber(Page.title.GetStringHeight and Page.title:GetStringHeight()) or 18)
+  local subText = Page.sub.GetText and Page.sub:GetText() or ""
+  local subH = (subText ~= "" and tonumber(Page.sub.GetStringHeight and Page.sub:GetStringHeight())) or 0
+  local underSub = math.max((lpTop and subBot) and (lpTop - subBot) or 0, 13 + titleH + 3 + subH)
+  local headBottom = math.max(underIcon, underSub) + 8
+  Page.listen:ClearAllPoints()
+  Page.listen:SetPoint("TOPLEFT", left, "TOPLEFT", PAD, -headBottom)
+  Page.unvoiced:ClearAllPoints()
+  Page.unvoiced:SetPoint("TOPLEFT", left, "TOPLEFT", PAD, -headBottom)
+  Page.unvoiced:SetPoint("RIGHT", left, "RIGHT", -PAD - 8, 0)
+  local pillH = tonumber(Page.listen:GetHeight()) or 24
+  local unvoicedText = Page.unvoiced.GetText and Page.unvoiced:GetText() or ""
+  local hasListen = Page.listen:IsShown()
+  local unvoicedH = (not hasListen and unvoicedText ~= ""
+    and tonumber(Page.unvoiced.GetStringHeight and Page.unvoiced:GetStringHeight())) or 0
+  local bodyTop = hasListen and (headBottom + pillH + GAP)
+    or (unvoicedText ~= "" and (headBottom + math.max(14, unvoicedH) + GAP))
+    or headBottom
   -- Where the bodies sit: under the left page's head (the story's), and above the ask line (the right page's).
   local sf, rsf = Page.scroll, Page.rscroll
   sf:ClearAllPoints()
-  sf:SetPoint("TOPLEFT", Page.listen, "BOTTOMLEFT", 0, -GAP)
+  sf:SetPoint("TOPLEFT", left, "TOPLEFT", PAD, -bodyTop)
   sf:SetPoint("BOTTOMRIGHT", left, "BOTTOMRIGHT", -PAD - SCROLL_W + 6, 10)
   rsf:ClearAllPoints()
   rsf:SetPoint("TOPLEFT", right, "TOPLEFT", PAD, -14)
@@ -707,13 +748,37 @@ function Page.Layout()
   rcontent:SetHeight(math.max(20, -ry))
 end
 
+-- Single source of truth for Page.icon's 3D portrait bust: held only while both Page and UI.frame are shown.
+function Page.SyncFigure()
+  if not Page.icon then return end
+  local ui = ns.UI and ns.UI.frame
+  local e = Page.key and entries()[Page.key]
+  local look = (Page.IsShown() and (not ui or ui:IsShown()) and e and e.t == "npc" and ns.Book and ns.Book.Look)
+    and ns.Book.Look(Page.key) or nil
+  Page.icon:SetFigure(look)
+end
+
 function Page.Refresh()
   local key = Page.key
   local e = key and entries()[key]
+  if Page.icon then Page.icon:SetFigure(nil) end
   if not e then return end
+  local B = ns.Book
+  if Page.icon then
+    local iconKind = (B and B.EntryIcon and B.EntryIcon(key, true))
+      or (e.t == "npc" and "person") or (e.t == "quest" and "quest")
+      or (e.t == "topic" and "storyline") or (e.t == "item" and "item") or "place"
+    Page.icon:SetKind(iconKind)
+    Page.icon:SetState("found")
+    if B and B.ApplyRarityBorder then
+      B.ApplyRarityBorder(Page.icon, e.t == "item" and key or nil)
+    elseif Page.icon.rarityEdge then
+      Page.icon.rarityEdge:SetShown(false)
+    end
+    Page.SyncFigure()
+  end
   Page.title:SetText(esc(e.n))
   -- (an item in its rarity colour, darkened for the paper: Book.NameInk, with Page's own set where Book has none)
-  local B = ns.Book
   if B and B.NameInk then
     ink(Page.title, ACCENT)
     B.NameInk(Page.title, key, ACCENT)
@@ -730,13 +795,14 @@ function Page.Refresh()
   Page.sub:SetText(table.concat(parts, dot))
   Page.qid = questId(e)
   Page.dialogue = Page.qid ~= nil and ns.UI.HasQuestDialogue(Page.qid)   -- a voice recorded its quest giver
-  Page.RefreshOffer()
+  Page.RefreshOffer(true)
   Page.askIn.text:SetText(T.code.inkLink .. string.format(L["Ask about %s in Here"], esc(e.n)) .. " \226\128\186|r")
   Page.UpdatePager()
+  -- Update Back button text/width BEFORE Page.Layout() so wrapped title/sub measure against the final right-edge width.
+  Page.UpdateBack()
   Page.Layout()
   if Page.scroll.SetVerticalScroll then Page.scroll:SetVerticalScroll(0) end
   if Page.rscroll.SetVerticalScroll then Page.rscroll:SetVerticalScroll(0) end
-  Page.UpdateBack()
 end
 
 -- Opens `key`'s page (and the panel). Pages opened from a page stack up for Back. A page is Found's (or Storylines',
@@ -751,8 +817,9 @@ function Page.Show(key, via)
   if not (via == "page" and Page.frame:IsShown()) then Page.backTo = nil end   -- (UI.OpenChronicle sets it after)
   Page.stack = (via == "page" and Page.frame:IsShown()) and Page.stack or {}
   if Page.stack[#Page.stack] ~= key then Page.stack[#Page.stack + 1] = key end
-  Page.key, Page.revealed = key, {}
+  Page.key, Page.revealed = nil, {}
   Page.frame:Show()
+  Page.key = key
   Page.Refresh()
   ns.Log.Use("page")
   if ns.Collection.Read(key) then ns.Book.Changed() end   -- it isn't new any more
@@ -804,9 +871,11 @@ end
 -- page's story plays, the + a tick once it's in the playlist, and no + where it can't be queued.
 -- The story's Listen for the voices this player has now: the play button, the quiet download button when a free download
 -- has its voice (VoiceOffer.lua), or the line saying it's not in their voices yet.
-function Page.RefreshOffer()
+function Page.RefreshOffer(fromRefresh)
   local key = Page.key
   if not (key and Page.listen) then return end
+  local wasListen = Page.listen:IsShown()
+  local wasUnv = Page.unvoiced.GetText and Page.unvoiced:GetText() or ""
   local target = ns.UI.EntryTarget(key)
   local voiced = target and ns.Voice.HasAudio(target.key) and true or false
   local offer = not voiced and ns.VoiceOffer.ForStory(key) or nil
@@ -819,6 +888,10 @@ function Page.RefreshOffer()
   -- A recording planned that this player can't play (not recorded yet, or its voices aren't installed).
   local planned = not voiced and not offer and ns.Voice.Current() ~= "none" and (ns.DB.clipHash or {})[key]
   Page.unvoiced:SetText(planned and L["Not in your voices yet: read it here."] or "")
+  if not fromRefresh and Page.IsShown() then
+    local nowUnv = Page.unvoiced.GetText and Page.unvoiced:GetText() or ""
+    if Page.listen:IsShown() ~= wasListen or nowUnv ~= wasUnv then Page.Layout() end
+  end
 end
 
 function Page.UpdateListen()
@@ -876,6 +949,7 @@ function Page.Restore(snap)
 end
 
 function Page.Hide()
+  if Page.icon then Page.icon:SetFigure(nil) end
   if Page.frame then Page.frame:Hide() end
 end
 

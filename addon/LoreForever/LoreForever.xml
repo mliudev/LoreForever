@@ -10,6 +10,7 @@
   <Script file="Errors.lua"/>
 
   <Script file="Theme.lua"/>
+  <Script file="Appearance.lua"/>
   <Script file="Packs.lua"/>
   <Script file="Lang.lua"/>
   <Script file="Engine.lua"/>

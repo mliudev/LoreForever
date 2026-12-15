@@ -305,7 +305,7 @@ local function makeCard(i)
   if sub.SetWordWrap then sub:SetWordWrap(false) end
   c.sub = sub
 
-  -- Line 3: Status dot/check + Heard/Unheard + clip length.
+  -- Line 3: Status dot/ring/check + Heard/Unheard + clip length.
   local dot = CreateFrame("Frame", nil, c)
   dot:SetSize(10, 10)
   dot:SetPoint("TOPLEFT", portrait, "TOPRIGHT", 8, -37)
@@ -317,6 +317,13 @@ local function makeCard(i)
     core:SetColorTexture(1, 1, 1, 1)
   end
   dot.core = core
+  local ring = dot:CreateTexture(nil, "ARTWORK")
+  ring:SetSize(9, 9)
+  ring:SetPoint("CENTER")
+  ring:SetTexture(T.RING)
+  ring:SetVertexColor(T.rgba(T.color.ringSepia))
+  ring:Hide()
+  dot.ring = ring
   dot.tick = T.HeardTick(dot, 8)
   c.statusDot = dot
 
@@ -358,21 +365,10 @@ local function setCard(c, it, done, ck)
   c.sealed = sealed
 
   -- Portrait slot: real Blizzard item icon when known, else painted .tga crest / fallback.
-  local iconKind = (it.kind == "items" and Book.ItemIcon(it.key)) or TILE_KIND[it.kind]
+  local iconKind = Book.EntryIcon(it.key, true)
   c.portrait:SetKind(iconKind)
   c.portrait:SetState(sealed and { sealed = true } or "found")
-  local rc = Book.RarityInk(it.key)
-  c.portrait.edge:SetColor("tileBrass")
-  if rc then
-    local q = ns.Collection and ns.Collection.Quality and ns.Collection.Quality(it.key)
-    local qc = q and ITEM_QUALITY_COLORS and ITEM_QUALITY_COLORS[q]
-    if qc then
-      c.portrait.rarityEdge:SetColor({ qc.r, qc.g, qc.b, 1 })
-    else
-      c.portrait.rarityEdge:SetColor({ math.min(1, rc[1] * 1.45 + 0.18), math.min(1, rc[2] * 1.45 + 0.18), math.min(1, rc[3] * 1.45 + 0.18), 1 })
-    end
-  end
-  c.portrait.rarityEdge:SetShown(rc ~= nil)
+  Book.ApplyRarityBorder(c.portrait, it.key)
 
   -- Play / Queue buttons (only when narrated/playable).
   local playable = updateCardPlay(c)
@@ -401,17 +397,22 @@ local function setCard(c, it, done, ck)
   local dur = playable and formatDur(ns.Voice and ns.Voice.ClipLength and ns.Voice.ClipLength(it.key)) or nil
   local dotSep = ns.Lang.Dotted(" · ")
   local statusText, statusColor, dotColor
+  local useRing = false
   if isHeard then
     statusText = L["Heard"] .. (dur and (dotSep .. dur) or "")
     statusColor, dotColor = GREEN, T.color.dotGreen
   elseif playable then
     statusText = L["Unheard"] .. (dur and (dotSep .. dur) or "")
-    statusColor, dotColor = AMBER, AMBER
+    statusColor, useRing = AMBER, true
   else
     statusText = L["Found"]
     statusColor, dotColor = NOTE, T.color.inkFaded
   end
-  c.statusDot.core:SetVertexColor(dotColor[1], dotColor[2], dotColor[3], 1)
+  c.statusDot.core:SetShown(not useRing)
+  if not useRing then
+    c.statusDot.core:SetVertexColor(dotColor[1], dotColor[2], dotColor[3], 1)
+  end
+  c.statusDot.ring:SetShown(useRing)
   c.statusDot.tick:SetShown(isHeard)
   c.status:ClearAllPoints()
   c.status:SetPoint("LEFT", c.statusDot, "RIGHT", 4, 0)
