@@ -26,9 +26,10 @@ with the newest release, never from a rebuild of an older tag.
 Once a project is live (approved by CurseForge), the add-on's own file leaves its folders out and lists it as a
 required or optional dependency. The app installs required dependencies with the add-on. Quest dialogue is always
 optional and excluded from the add-on's file, even before its project is live. Other bundled narration stays until
-its project is live, unless that would put the file over the limit; a required one (the default voice) also waits
-until voices.json records a file for it, so the app always has something to install in its place. A project with
-"min_days" uploads a change at most that often (its first upload never waits), so its players re-download it less.
+its project is live, unless that would put the file over the limit; live required LoreForever.zip starter projects
+must already be uploaded in voices.json with a matching folder fingerprint (upload --dir <dir> --only-main) or
+`core` fails closed before stripping them. A project with "min_days" uploads a change at most that often (its first
+upload never waits), so its players re-download it less.
 
 A "bundle" project (a narrator's Complete, 10/26) holds no narration: its file is one small add-on folder with only a
 .toc, made here, and it requires that narrator's story projects, so one click in the CurseForge app installs them all
@@ -119,6 +120,11 @@ def language_project(project: dict) -> bool:
     return all(f.startswith("LoreForever_Lang_") for f in project["folders"])
 
 
+def is_main_zip_project(project: dict) -> bool:
+    """True for starter voice projects whose folders are sliced from the add-on's main release zip (LoreForever.zip)."""
+    return MAIN_ZIP in sources(project)
+
+
 def project_locale(project: dict) -> str | None:
     """A translation project's pack id, its key in the languages manifest (LoreForever_Lang_deDE -> deDE; a second pack
     of a language, LoreForever_Lang_ruRU_LF -> ruRU-lf, lore.i18n.pack_name), so each listing gets only its own pack."""
@@ -127,10 +133,10 @@ def project_locale(project: dict) -> str | None:
     return m and m[1] + (f"-{m[2].lower()}" if m[2] else "")
 
 
-def validate_translation(zip_path: Path, project: dict, version: str) -> None:
+def validate_translation(zip_path: Path, project: dict, version: str, *, toc: Path | None = None) -> None:
     """A translation must be the pack's released version, built for the checkout's core data (the live add-on's),
     before it can reach CurseForge."""
-    index = CORE_TOC.parent / "Data" / "Index.lua"
+    index = (toc or CORE_TOC).parent / "Data" / "Index.lua"
     match = re.search(r'ns\.DB\s*=\s*\{\s*version\s*=\s*"([^"]+)"', index.read_text(encoding="utf-8"))
     if not match:
         raise Failure("core has no data version")
@@ -542,27 +548,28 @@ def brings(project: dict, projects: list[dict]) -> list[dict]:
     return [by_key[k] for k in project["requires"] if by_key[k]["live"]]
 
 
-def bundle_file(project: dict, projects: list[dict], out: Path, version: str) -> Path:
+def bundle_file(project: dict, projects: list[dict], out: Path, version: str, *, toc: Path | None = None) -> Path:
     """A bundle's file: its one folder with only a .toc, load-on-demand with nothing to load, whose Notes name the live
     projects it brings (so it changes, and goes up again, when one more goes live)."""
     folder = project["folders"][0]
-    toc = "\n".join([
-        f"## Interface: {toc_field(CORE_TOC, 'Interface')}",
+    core_toc = toc or CORE_TOC
+    toc_text = "\n".join([
+        f"## Interface: {toc_field(core_toc, 'Interface')}",
         f"## Title: {project['name']}",
         f"## Notes: Installs {project['about']}: " + ", ".join(p["name"] for p in brings(project, projects)) + ".",
-        f"## Author: {toc_field(CORE_TOC, 'Author')}",
+        f"## Author: {toc_field(core_toc, 'Author')}",
         f"## Version: {version}",
         "## Dependencies: LoreForever",
         "## LoadOnDemand: 1",
         ""])
     out.parent.mkdir(parents=True, exist_ok=True)
     with zipfile.ZipFile(out, "w", zipfile.ZIP_DEFLATED) as z:
-        z.writestr(zipfile.ZipInfo(f"{folder}/{folder}.toc", (1980, 1, 1, 0, 0, 0)), toc.encode("utf-8"))
+        z.writestr(zipfile.ZipInfo(f"{folder}/{folder}.toc", (1980, 1, 1, 0, 0, 0)), toc_text.encode("utf-8"))
     return out
 
 
 def prepare(projects: list[dict], source_dir: Path, work: Path, version: str,
-            every: list[dict] | None = None) -> list[dict]:
+            every: list[dict] | None = None, *, toc: Path | None = None) -> list[dict]:
     """Each project with an id: its file (its folders, from its release zips), or why there isn't one. A release
     without any of the project's zips is "absent" (a pack is only built once its folder exists), not an error; with
     some of them, the file has the folders those hold. A bundle's file is made here, once one project it brings is live.
@@ -576,7 +583,7 @@ def prepare(projects: list[dict], source_dir: Path, work: Path, version: str,
         if p.get("bundle"):
             if brings(p, every):
                 steps.append({"project": p, "zip": bundle_file(p, every, work / f"{p['folders'][0]}-{version}.zip",
-                                                               version)})
+                                                               version, toc=toc)})
             else:
                 steps.append({"project": p, "absent": "none of the projects it brings is live yet"})
             continue
@@ -612,7 +619,7 @@ def prepare(projects: list[dict], source_dir: Path, work: Path, version: str,
                 for part in parts:
                     part.unlink()
             if language_project(p):
-                validate_translation(out, p, version)
+                validate_translation(out, p, version, toc=toc)
         except Failure as e:
             steps.append({"project": p, "error": str(e)})
             continue
@@ -685,9 +692,9 @@ def toc_field(toc: Path, field: str) -> str:
     return m.group(1)
 
 
-def game_version(headers: Path) -> int:
+def game_version(headers: Path, toc: Path | None = None) -> int:
     """CurseForge's id for the core's game version (## Interface 16001 -> Forever 1.60.1), or the newest Forever one."""
-    iface = toc_field(CORE_TOC, "Interface")
+    iface = toc_field(toc or CORE_TOC, "Interface")
     name = f"{int(iface[:-4])}.{int(iface[-4:-2])}.{int(iface[-2:])}"
     out = run(["curl", "-sSf", "--retry", "3", "-H", f"@{headers}", f"{API}/game/wow/versions"]).stdout
     forever = [v for v in json.loads(out) if v.get("gameVersionTypeID") == FOREVER]
@@ -764,39 +771,56 @@ def summary(line: str) -> None:
 
 # --- commands ------------------------------------------------------------------------------------------------------
 
-def with_files(projects: list[dict], state: dict | None = None) -> list[dict]:
-    """The projects, a required one counting as live only once it has a file on CurseForge (voices.json): the add-on's
-    file keeps its folders until the app has something to install in their place."""
+def with_files(projects: list[dict], zip_path: Path, state: dict | None = None) -> list[dict]:
+    """Fail-closed gate for live required CurseForge projects: every live required project must have an uploaded file
+    id in voices.json, and every live required LoreForever.zip starter project's recorded fingerprint must match the
+    exact folder contents of `zip_path` before core strips its folders (LOR-1889)."""
     required = [p for p in projects if p["live"] and p["core"] == "required"]
     if not required:
         return projects
     if state is None:
-        try:
-            state = load_state()
-        except Failure as e:
-            print(f"::warning::{e}; the add-on's file keeps the required narration bundled")
-            state = {}
-    out = []
-    for p in projects:
-        if p in required and not (type(state.get(str(p["id"]), {}).get("file")) is int):
-            print(f"::warning::{p['key']} is live but has no file on CurseForge yet, so the add-on's file keeps "
-                  f"{', '.join(p['folders'])}")
-            p = {**p, "live": False}
-        out.append(p)
-    return out
+        state = load_state()
+    required_main = [p for p in required if is_main_zip_project(p)]
+    actual_fps = source_fingerprints(required_main, {MAIN_ZIP: zip_path}, "") if required_main else {}
+    for p in required:
+        pid = str(p["id"])
+        entry = state.get(pid)
+        file_id = entry.get("file") if isinstance(entry, dict) else None
+        if not (type(file_id) is int and file_id > 0):
+            raise Failure(
+                f"{p['key']} (project {p['id']}) is live and required, but {STATE_FILE} has no uploaded CurseForge "
+                f"file id; run curseforge_voices.py upload --dir <dir> --only-main before core"
+            )
+        if is_main_zip_project(p):
+            fp_row = actual_fps.get(pid)
+            actual_fp = fp_row.get("fingerprint") if isinstance(fp_row, dict) else None
+            if not actual_fp:
+                raise Failure(
+                    f"{zip_path.name} is missing required starter folders for {p['key']} ({', '.join(p['folders'])})"
+                )
+            recorded_fp = entry.get("fingerprint") if isinstance(entry, dict) else None
+            if not isinstance(recorded_fp, str) or recorded_fp != actual_fp:
+                raise Failure(
+                    f"{p['key']} (project {p['id']}) in {STATE_FILE} is stale (recorded "
+                    f"{(recorded_fp or 'missing')[:12]}, {zip_path.name} has {actual_fp[:12]}); "
+                    f"run curseforge_voices.py upload --dir <dir> --only-main before core"
+                )
+    return projects
 
 
 def cmd_core(args) -> int:
     outdir = Path(args.outdir)
+    zip_path = Path(args.zip)
     if core_upload() == "manual":
-        size = Path(args.zip).stat().st_size // MB
+        size = zip_path.stat().st_size // MB
         outdir.mkdir(parents=True, exist_ok=True)
         (outdir / "manual").write_text(f"{size}\n", encoding="utf-8")
-        print(f"CurseForge gets one package, {Path(args.zip).name} ({size} MB) with the female narrator merged in "
+        print(f"CurseForge gets one package, {zip_path.name} ({size} MB) with the female narrator merged in "
               "(curseforge_voices.py package): upload by hand on the website (release/curseforge.json, "
               "core_upload: manual)")
         return 0
-    out, rel, notes = core(Path(args.zip), outdir, with_files(load_config()))
+    state = json.loads(Path(args.state).read_text(encoding="utf-8")) if getattr(args, "state", None) else None
+    out, rel, notes = core(zip_path, outdir, with_files(load_config(), zip_path, state=state))
     (outdir / "relations.json").write_text(json.dumps(rel) + "\n", encoding="utf-8")
     (outdir / "notes.md").write_text(notes, encoding="utf-8")
     print(f"CurseForge's copy: {out} ({out.stat().st_size // MB} MB), "
@@ -832,8 +856,19 @@ def cmd_package(args) -> int:
 
 
 def cmd_upload(args) -> int:
+    only_main = bool(getattr(args, "only_main", False))
+    if only_main and args.languages:
+        raise Failure("--only-main cannot be combined with --languages")
+    toc_arg = getattr(args, "toc", None)
+    toc_path = Path(toc_arg) if toc_arg else None
+    if toc_path is not None and not toc_path.is_file():
+        raise Failure(f"--toc file not found: {toc_path}")
     projects = load_config()
-    todo = [p for p in projects if p.get("id") and not p.get("paused") and language_project(p) == args.languages]
+    todo = [
+        p for p in projects
+        if p.get("id") and not p.get("paused") and language_project(p) == args.languages
+        and (not only_main or is_main_zip_project(p))
+    ]
     if not todo:
         print("No matching pack project has a CurseForge id yet (release/curseforge.json); nothing to upload.")
         return 0
@@ -842,10 +877,12 @@ def cmd_upload(args) -> int:
         raise Failure("CF_API_TOKEN is empty, so nothing was uploaded. Set it (gh secret set CF_API_TOKEN) and rerun "
                       "this job.")
     if args.languages:
-        return upload_languages(args, todo, projects, token)
+        return upload_languages(args, todo, projects, token, toc=toc_path)
     tag = os.environ.get("TAG", "")
     if tag == NARRATION_TAG:
-        return upload_narration(args, todo, projects, token)
+        if only_main:
+            raise Failure("--only-main cannot be used with TAG=voices (starter packs upload with add-on releases)")
+        return upload_narration(args, todo, projects, token, toc=toc_path)
     if args.from_release or not args.dry_run:
         newest = newest_release()
         tag = tag or newest or ""
@@ -860,6 +897,8 @@ def cmd_upload(args) -> int:
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state(STATE_FILE)
     with tempfile.TemporaryDirectory() as tmp:
         source_dir = Path(args.dir) if args.dir else Path(tmp, "release")
+        if only_main and args.dir and not (source_dir / MAIN_ZIP).is_file():
+            raise Failure(f"{source_dir} has no {MAIN_ZIP}")
         unchanged = []
         if args.from_release:
             unchanged = unchanged_projects(todo, release_fingerprints(tag), state, version)
@@ -868,9 +907,9 @@ def cmd_upload(args) -> int:
             source_dir.mkdir(parents=True, exist_ok=True)
             if todo:
                 fetch({s for p in todo for s in sources(p, version)}, tag, source_dir)
-        steps = unchanged + (plan(prepare(todo, source_dir, Path(tmp, "files"), version, projects), state, version=version)
-                             if todo else [])
-        return send(steps, projects, state, version, token, args.dry_run, source=tag or str(source_dir))
+        steps = unchanged + (plan(prepare(todo, source_dir, Path(tmp, "files"), version, projects, toc=toc_path),
+                                  state, version=version) if todo else [])
+        return send(steps, projects, state, version, token, args.dry_run, source=tag or str(source_dir), toc=toc_path)
 
 
 LANGUAGES_TAG = "languages"
@@ -1022,14 +1061,17 @@ def _file_sha256(path: Path) -> str:
     return h.hexdigest()
 
 
-def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *, now: datetime | None = None) -> int:
+def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *, now: datetime | None = None,
+                     toc: Path | None = None) -> int:
     """Narration projects from the narration's own R2 release (scripts/release-narration.sh) or --dir:
     narration-latest.json points at the newest narration-<version>.json naming each download's newest file
     (<name>-<version>.zip, version <add-on>.<n>), and each project goes up at its newest source's or manifest's
-    version (or its configured literal r2_version in R2 voices/). One none of whose downloads is there yet is absent;
-    one whose files match what was last sent is skipped."""
+    version (or its configured literal r2_version in R2 voices/). Starter packs from LoreForever.zip upload with
+    add-on releases (release.yml --only-main) and are cleanly skipped here. One none of whose downloads is there yet
+    is absent; one whose files match what was last sent is skipped."""
     now = now or datetime.now(timezone.utc)
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state(STATE_FILE)
+    todo = [p for p in todo if not is_main_zip_project(p)]
     has_r2_version = any(p.get("r2_version") for p in todo)
     newest = "narration-manifest"
     with tempfile.TemporaryDirectory() as tmp:
@@ -1182,17 +1224,17 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
         for base, file in want.items():   # prepare() reads each source by its plain name
             if (source_dir / file).is_file() and file != base:
                 (source_dir / file).replace(source_dir / base)
-        failed = send(absent, projects, state, "", token, args.dry_run, source=NARRATION_TAG)
+        failed = send(absent, projects, state, "", token, args.dry_run, source=NARRATION_TAG, toc=toc)
         for version in sorted(set(pre_steps) | set(groups), key=lambda v: (parse_version(v) or (), v)):
             steps = list(pre_steps.get(version, []))
             if version in groups:
-                steps.extend(plan(prepare(groups[version], source_dir, Path(tmp, "files", version), version, projects),
-                                  state, now=now, version=version))
-            failed |= send(steps, projects, state, version, token, args.dry_run, source=NARRATION_TAG)
+                steps.extend(plan(prepare(groups[version], source_dir, Path(tmp, "files", version), version, projects,
+                                          toc=toc), state, now=now, version=version))
+            failed |= send(steps, projects, state, version, token, args.dry_run, source=NARRATION_TAG, toc=toc)
         return failed
 
 
-def upload_languages(args, todo: list[dict], projects: list[dict], token: str) -> int:
+def upload_languages(args, todo: list[dict], projects: list[dict], token: str, *, toc: Path | None = None) -> int:
     """Translation projects, each at its pack's own version (from R2 languages-latest.json -> manifest-<v>.json, or --dir):
     a language with no released pack is absent; one whose file is what was last sent is unchanged."""
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state("languages.json")
@@ -1245,17 +1287,18 @@ def upload_languages(args, todo: list[dict], projects: list[dict], token: str) -
                 entry = by_file.get(fname) or {}
                 fetch_public(_public_url(LANGUAGES_TAG, fname, entry.get("url")), source_dir / fname,
                              expected_sha256=entry.get("sha256"))
-        failed = send(absent, projects, state, "", token, args.dry_run, source=LANGUAGES_TAG, state_file="languages.json")
+        failed = send(absent, projects, state, "", token, args.dry_run, source=LANGUAGES_TAG, state_file="languages.json",
+                      toc=toc)
         for version, group in sorted(groups.items()):
-            steps = plan(prepare(group, source_dir, Path(tmp, "files", version), version, projects), state,
+            steps = plan(prepare(group, source_dir, Path(tmp, "files", version), version, projects, toc=toc), state,
                          version=version)
             failed |= send(steps, projects, state, version, token, args.dry_run, source=LANGUAGES_TAG,
-                           state_file="languages.json")
+                           state_file="languages.json", toc=toc)
         return failed
 
 
 def send(steps: list[dict], projects: list[dict], state: dict, version: str, token: str, dry_run: bool,
-         source: str, state_file: str = STATE_FILE) -> int:
+         source: str, state_file: str = STATE_FILE, *, toc: Path | None = None) -> int:
     failed = 0
     for s in steps:
         p = s["project"]
@@ -1283,7 +1326,7 @@ def send(steps: list[dict], projects: list[dict], state: dict, version: str, tok
         headers = Path(tmp, "headers")
         headers.write_text(f"X-Api-Token: {token}\n", encoding="utf-8")
         os.chmod(headers, 0o600)
-        game = 0 if dry_run else game_version(headers)
+        game = 0 if dry_run else game_version(headers, toc=toc)
         try:
             for s in todo:
                 p, parts = s["project"], contents(s["zip"])
@@ -1329,6 +1372,7 @@ def main(argv: list[str] | None = None) -> int:
     c = sub.add_parser("core")
     c.add_argument("zip")
     c.add_argument("outdir")
+    c.add_argument("--state", help="read the upload record from this file instead of the curseforge release")
     pk = sub.add_parser("package")
     pk.add_argument("dir", help="a folder with the release's zips")
     pk.add_argument("out")
@@ -1340,6 +1384,9 @@ def main(argv: list[str] | None = None) -> int:
     up.add_argument("--state", help="read the upload record from this file instead of the curseforge release")
     up.add_argument("--languages", action="store_true",
                     help="only translation projects, from the languages release; narration is the default")
+    up.add_argument("--only-main", action="store_true",
+                    help="only required starter projects sliced from LoreForever.zip (for release.yml)")
+    up.add_argument("--toc", help="path to LoreForever.toc for game version / data checks (default: addon/LoreForever/LoreForever.toc)")
     args = ap.parse_args(argv)
     try:
         return {"core": cmd_core, "package": cmd_package, "upload": cmd_upload}[args.cmd](args)
