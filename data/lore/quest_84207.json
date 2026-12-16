@@ -1,0 +1,67 @@
+{
+ "key": "quest:84207",
+ "type": "quest",
+ "name": "Saving the Best for Last",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84207
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar thanks you for your help and offers to trade your Shadowcraft armor for Darkmantle gear. Through your efforts, those involved have been delivered from past mistakes. He asks for your Shadowcraft Cap and Shadowcraft Tunic in exchange for new head and chest pieces.",
+ "sections": [
+  {
+   "title": "An Exchange of Armor",
+   "body": "With the trouble behind you, Mokvar is ready to settle his debt. He offers you a Darkmantle Cap and a Darkmantle Tunic to replace your Shadowcraft Cap and Shadowcraft Tunic. Once you hand over the old pieces, he parts with you wishing that the new armor brings you protection and honor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "who is mokvar",
+    "mokvar",
+    "who gives this quest"
+   ],
+   "answer": "Mokvar is the one thanking you for your efforts and offering to trade your Shadowcraft pieces for Darkmantle armor. He says he owes you a debt he may never be able to repay."
+  },
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "what do i give mokvar",
+    "shadowcraft pieces",
+    "quest items"
+   ],
+   "answer": "Mokvar asks for your Shadowcraft Cap and Shadowcraft Tunic. In exchange, he gives you a Darkmantle Cap and a Darkmantle Tunic."
+  },
+  {
+   "q": "What do I get for the Shadowcraft armor?",
+   "aliases": [
+    "what is the reward",
+    "darkmantle gear",
+    "darkmantle cap and tunic"
+   ],
+   "answer": "Mokvar gives you a Darkmantle Cap and a Darkmantle Tunic. He hopes the new head and chest armor will protect you and bring you greater honor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "darkmantle",
+  "darkmantle cap",
+  "darkmantle tunic",
+  "mokvar",
+  "shadowcraft",
+  "shadowcraft cap",
+  "shadowcraft tunic"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving the Best for Last"
+ ]
+}

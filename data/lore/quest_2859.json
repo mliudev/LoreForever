@@ -1,0 +1,67 @@
+{
+ "key": "quest:2859",
+ "type": "quest",
+ "name": "Wild Leather Leggings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2859
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jangdor Swiftstrider in Camp Mojache is looking for crafted gear and wildvines. He asks you to bring him two Turtle Scale Helms, two Turtle Scale Bracers, and two Wildvines.",
+ "sections": [
+  {
+   "title": "Materials for Jangdor Swiftstrider",
+   "body": "Camp Mojache is where Jangdor Swiftstrider waits for your return. You are to gather two Turtle Scale Helms and two Turtle Scale Bracers for him. Alongside those pieces, he also needs two Wildvines.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these materials?",
+   "aliases": [
+    "who wants turtle scale",
+    "who gives wild leather leggings",
+    "quest giver"
+   ],
+   "answer": "Jangdor Swiftstrider is the one asking for the gear and wildvines."
+  },
+  {
+   "q": "Where do I find Jangdor Swiftstrider?",
+   "aliases": [
+    "jangdor location",
+    "where is jangdor swiftstrider",
+    "where to turn in"
+   ],
+   "answer": "Jangdor Swiftstrider is in Camp Mojache."
+  },
+  {
+   "q": "What does Jangdor Swiftstrider need?",
+   "aliases": [
+    "what do i need to bring",
+    "wild leather leggings materials",
+    "items needed"
+   ],
+   "answer": "You need to bring him two Turtle Scale Helms, two Turtle Scale Bracers, and two Wildvines."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "camp mojache",
+  "jangdor swiftstrider",
+  "turtle scale bracers",
+  "turtle scale helm",
+  "wild leather leggings",
+  "wildvine"
+ ],
+ "related": [
+  "subzone:camp-mojache"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Leather Leggings"
+ ]
+}

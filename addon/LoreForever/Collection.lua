@@ -34,7 +34,7 @@ local Collection = {}
 ns.Collection = Collection
 
 local V = 1           -- the saved data's version
-local FILL = 5        -- the fill-in's version: raise it to run it again for every character (it adds, and takes back
+local FILL = 6        -- the fill-in's version: raise it to run it again for every character (it adds, and takes back
                       -- only what unheard and undone say)
                       -- 2: places, people and items by the game's ids and own names, for non-English games (11/13)
                       -- 3: stories heard aren't finds (LOR-1501): 2 had made Elwynn Forest found for a Tirisfal
@@ -44,6 +44,7 @@ local FILL = 5        -- the fill-in's version: raise it to run it again for eve
                       -- 5: nor the other choices of a quest you may do only one of (m.xg), and a group done before the
                       --    add-on counts the ones in zones you've been to (LOR-1501, 11/16): a Forsaken warrior had the
                       --    orcs' "Path of Defense" and Uzzek found in The Barrens
+                      -- 6: titled quest givers ("King Magni Bronzebeard", "High Tinker Mekkatorque", LOR-1950)
 local SLICE = 150     -- fill-in items per frame
 local PLACE_KINDS = { zone = true, city = true, dungeon = true, subzone = true }
 
@@ -237,15 +238,21 @@ local function keyOfId(index, id, kinds)
 end
 
 -- A person's or place's entry for a name, only when it's that kind (names are shared: "Moonbrook" is a place, never
--- a person).
+-- a person). Falls back to Engine:KeyForName for titled people ("King Magni Bronzebeard" -> npc:magni-bronzebeard).
+local PERSON = { npc = true }
+local ITEM = { item = true }
 local function keyOfKind(name, kinds)
   local idx = usable(name) and ns.DB.index and ns.DB.index.name
   local key = idx and idx[lower(name)]
   local e = key and entries()[key]
-  return e and kinds[e.t] and key or nil
+  if e and kinds[e.t] then return key end
+  if kinds == PERSON and ns.engine and ns.engine.KeyForName then
+    local k, how = ns.engine:KeyForName(name)
+    local ke = k and how == "exact" and entries()[k]
+    if ke and kinds[ke.t] then return k end
+  end
+  return nil
 end
-local PERSON = { npc = true }
-local ITEM = { item = true }
 
 -- The pages of the place you stand in: the zone (or city, dungeon) and the subzone.
 local function placeKeys(zone, subzone)

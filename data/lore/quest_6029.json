@@ -1,0 +1,66 @@
+{
+ "key": "quest:6029",
+ "type": "quest",
+ "name": "The Everlook Report",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6029
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry the Everlook Report bound for the Bulwark. Argent Officer Garush waits for it in Western Plaguelands.",
+ "sections": [
+  {
+   "title": "Word for the Bulwark",
+   "body": "The Everlook Report must reach Argent Officer Garush at the Bulwark in Western Plaguelands. You have been trusted to see it safely into his hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who needs the Everlook Report?",
+   "aliases": [
+    "who do i give the report to",
+    "who wants everlook report"
+   ],
+   "answer": "Argent Officer Garush is the one waiting for the Everlook Report."
+  },
+  {
+   "q": "Where is Argent Officer Garush?",
+   "aliases": [
+    "where is garush",
+    "where do i deliver the report"
+   ],
+   "answer": "Argent Officer Garush is stationed at the Bulwark in Western Plaguelands."
+  },
+  {
+   "q": "What am I carrying?",
+   "aliases": [
+    "what is this report",
+    "everlook report"
+   ],
+   "answer": "You are carrying the Everlook Report, meant for Argent Officer Garush at the Bulwark."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent officer garush",
+  "bulwark",
+  "everlook",
+  "everlook report",
+  "garush",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:bulwark",
+  "zone:westernplaguelands",
+  "subzone:everlook"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Everlook Report"
+ ]
+}

@@ -444,7 +444,7 @@ function Book.Tiles(ck, f)
     for k in pairs(have) do
       local e = db[k]
       local z = e and e.z and zs[e.z]
-      if e and KIND[e.t] and UI.SearchMatch(words, e.n, e.en, z and z.n) then keys[#keys + 1] = k end
+      if e and KIND[e.t] and UI.SearchMatch(words, e.n, e.en, z and z.n, e.al) then keys[#keys + 1] = k end
     end
   elseif Book.extra[ck] then
     keys = Book.extra[ck].keys
@@ -1279,7 +1279,7 @@ local function makeTile(i)
     ns.Page.Show(self.key, "found")
   end)
   b:SetScript("OnEnter", function(self)
-    Book.ShowEntryTooltip(self, self.key, self.kind, self.found, self.state and self.state.sealed)
+    Book.ShowEntryTooltip(self, self.key, self.kind, self.found, self.sealed)
     if self.found then footHint(self.key) end
   end)
   b:SetScript("OnLeave", function() GameTooltip:Hide(); footHint(nil) end)
@@ -1321,13 +1321,15 @@ local function setTile(b, it, done)
   b:SetKind(iconKind)   -- (sets b.kind to the picture's kind: the page's kind, "people", goes after it)
   b.key, b.kind, b.found = it.key, it.kind, it.found
   if it.found then
-    b:SetState({ new = ns.Collection.IsNew(it.key), heard = heard(it.key), sealed = Book.Sealed(it.key, done) })
+    b.sealed = Book.Sealed(it.key, done)
+    b:SetState({ new = ns.Collection.IsNew(it.key), heard = heard(it.key) })
     -- An item's rarity colours its edge, 2px (as well as its name, in the tooltip and at the foot).
     Book.ApplyRarityBorder(b, it.key)
     local queued = ns.UI.QueuedIndex(it.key) ~= nil
     b.queued:SetShown(queued)
     b.queuedRim:SetShown(queued)
   else
+    b.sealed = nil
     b:SetState("blank")
     b.rarityEdge:SetShown(false)
     b.queued:Hide()
@@ -1596,7 +1598,7 @@ local function kindsIn(ck)
       local kind = e and KIND[e.t]
       if kind and not out[kind] then
         local z = e.z and zs[e.z]
-        if ns.UI.SearchMatch(words, e.n, e.en, z and z.n) then
+        if ns.UI.SearchMatch(words, e.n, e.en, z and z.n, e.al) then
           out[kind] = true
           total = total + 1
           if total == 5 then break end

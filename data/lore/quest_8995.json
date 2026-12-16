@@ -1,0 +1,61 @@
+{
+ "key": "quest:8995",
+ "type": "quest",
+ "name": "Mea Culpa, Lord Valthalak",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8995
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Spirit of Lord Valthalak calls on you to summon Lord Valthalak himself. You carry the Brazier of Beckoning to bring him forth and Lord Valthalak's Amulet to use on his fallen body. Once that is done, the amulet goes back to the Spirit of Lord Valthalak.",
+ "sections": [
+  {
+   "title": "Summoning Lord Valthalak",
+   "body": "You are asked to use the Brazier of Beckoning to call Lord Valthalak forth. After defeating him, you use Lord Valthalak's Amulet upon his corpse. Then you bring Lord Valthalak's Amulet back to the Spirit of Lord Valthalak.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help here?",
+   "aliases": [
+    "who gives this quest",
+    "who is valthalak"
+   ],
+   "answer": "The Spirit of Lord Valthalak asks you to summon Lord Valthalak and bring back his amulet."
+  },
+  {
+   "q": "How do I summon Lord Valthalak?",
+   "aliases": [
+    "summon valthalak",
+    "brazier of beckoning"
+   ],
+   "answer": "You use the Brazier of Beckoning to bring Lord Valthalak forth."
+  },
+  {
+   "q": "What do I do with Lord Valthalak's Amulet?",
+   "aliases": [
+    "valthalak amulet",
+    "amulet use"
+   ],
+   "answer": "After Lord Valthalak falls, you use Lord Valthalak's Amulet on his corpse and then return it to the Spirit of Lord Valthalak."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brazier of beckoning",
+  "lord valthalak",
+  "lord valthalak's amulet",
+  "mea culpa",
+  "spirit of lord valthalak"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mea Culpa, Lord Valthalak"
+ ]
+}

@@ -57,6 +57,7 @@ local QUIET_SHORT, QUIET_RETRY, QUIET_LONG, QUIET_MAX = 8, 15, 300, 600
 local QUIET_RESERVE = 5
 local BG_RESERVE, BG_DELAY = 8, 10
 local POST_PIN_COOLDOWN, POST_PIN_GRACE, POST_PIN_OPEN_DELAY = 2, 60, 10
+local OPEN_WATCH_DELAY, OPEN_WATCH_MAX = 10, 3
 -- LADDER: a talk's looks, in seconds from its key, with a Willo that stamps the talks she has answered (pinLook 3) and
 -- doesn't write her own (pinLadder, addon_writer.PIN_LADDER: hers wins). A talk waits until a look settles it, however
 -- long the map stays shut (the Architect's hold on #4543: one forgotten after 5 minutes lost a pin she'd made).
@@ -64,9 +65,10 @@ local LADDER = { 9, 16, 30 }
 local MAX_TALKS = 8
 
 local used = {}             -- slots loaded this session
-local lastLook, inCombatWait, bgCombatWait, syncCombatWait, toldSpent = nil, false, false, false, false
+local lastLook, lastTalkAt, inCombatWait, bgCombatWait, syncCombatWait, toldSpent = nil, nil, false, false, false, false
 local idleMisses = 0
 local lastTakeAt, watchTimer, watchPending, watchRunning = nil, 0, false, false
+local openWatchCount = 0
 -- Talks a look hasn't settled yet, oldest first: {at = GetTime(), wall = time() (this PC's clock, the one her files are
 -- stamped with), next = when its next look may run, or onOpen = true: at the next opening of the map}.
 local talks = {}
@@ -194,13 +196,22 @@ local function bgReserve(total)
   return BG_RESERVE
 end
 
+local function lowThreshold(total)
+  if total <= 0 then return 0 end
+  return total <= 12 and math.ceil(total * 0.35) or 10
+end
+
+local function canOpenWatch(total, avail)
+  return avail > lowThreshold(total) and lastTalkAt ~= nil and (now() - lastTalkAt) <= POST_PIN_GRACE
+end
+
 -- Adaptive MapShown cooldown: fast (8 s) on a pin hit or after Talked(), capped at QUIET_RETRY (15 s) while plenty of
 -- slots remain (avail > lowMed) so desktop/slow pins load reliably on map open; backing off to 300/600 s only when
 -- slots get low, and skipping automatic quiet looks once only QUIET_RESERVE remain.
 local function quietCooldown()
   local total, avail = slotCounts()
   if total == 0 then return QUIET_MAX end
-  local lowMed = total <= 12 and math.ceil(total * 0.35) or 10
+  local lowMed = lowThreshold(total)
   local lowHigh = total <= 12 and math.ceil(total * 0.25) or 8
   if avail <= lowHigh then return QUIET_MAX end
   if avail <= lowMed then return QUIET_LONG end
@@ -252,12 +263,13 @@ local function hasLivePins(live)
   return false
 end
 
--- One gentle follow-up check while the World Map stays open after a pin arrives, so UNDO clicked with the map open
--- clears without /reload, stopping once a change is taken or the map closes and respecting BG_RESERVE.
-local function scheduleWatchFollowUp(delay)
+-- Follow-up check while the World Map stays open (post-pin UNDO watch, or bounded open-map watcher after a recent
+-- talk or rapid reopen above lowMed), stopping once the map closes and respecting slot reserves and quietCooldown.
+local function scheduleWatchFollowUp(delay, openWatch)
   if watchPending then return end
   local total, avail = slotCounts()
-  if total == 0 or avail <= bgReserve(total) then return end
+  local reserve = openWatch and lowThreshold(total) or bgReserve(total)
+  if total == 0 or avail <= reserve then return end
   watchTimer, watchPending = watchTimer + 1, true
   local mine = watchTimer
   if C_Timer and C_Timer.After then
@@ -266,14 +278,22 @@ local function scheduleWatchFollowUp(delay)
       watchPending = false
       if not mapOpen() or #talks > 0 then return end
       local tot, av = slotCounts()
-      if av <= bgReserve(tot) then return end
-      if lastLook and now() - lastLook < GAP then return end
+      local res = openWatch and lowThreshold(tot) or bgReserve(tot)
+      if av <= res then return end
+      if lastLook and now() - lastLook < GAP then
+        scheduleWatchFollowUp(GAP - (now() - lastLook), openWatch)
+        return
+      end
       if InCombatLockdown and InCombatLockdown() then return end
       watchRunning = true
       local ok, took = pcall(PinsLive.Look)
       watchRunning = false
       if ok and not took and not inCombatWait then
         idleMisses = idleMisses + 1
+        if openWatch and mapOpen() and openWatchCount < OPEN_WATCH_MAX and canOpenWatch(tot, availSlots()) then
+          openWatchCount = openWatchCount + 1
+          scheduleWatchFollowUp(math.max(OPEN_WATCH_DELAY, quietCooldown()), true)
+        end
       end
     end)
   end
@@ -303,14 +323,19 @@ function PinsLive.Take(live)
   end
   d.pinsAt = at
   idleMisses = 0
+  openWatchCount = 0
+  lastTalkAt = nil
   lastTakeAt = now()
   watchTimer, watchPending = watchTimer + 1, false
   local J = ns.Journey
   if J and J.PrunePinsCleared then pcall(J.PrunePinsCleared, at) end
   if ns.WorldPins and ns.WorldPins.Update then pcall(ns.WorldPins.Update) end
   if J and J.FocusMap and J.focus then pcall(J.FocusMap, J.focus) end
+  if type(live.pinAck) == "number" and ns.Strip and ns.Strip.PinsApplied then
+    pcall(ns.Strip.PinsApplied, live.pinAck)
+  end
   if not watchRunning and mapOpen() and hasLivePins(live) then
-    scheduleWatchFollowUp(POST_PIN_OPEN_DELAY)
+    scheduleWatchFollowUp(POST_PIN_OPEN_DELAY, false)
   end
   return true
 end
@@ -411,7 +436,18 @@ plan = function(opening)
   if not inCombatWait and mapOpen() then plan(false) end   -- (in a fight: when it ends)
 end
 
--- One background look while the world map stays closed, so minimap pins update without opening the map.
+local function bgNextDue()
+  local due
+  for _, t in ipairs(talks) do
+    local d = t.next
+    if d and (not due or d < due) then due = d end
+  end
+  if not due then return nil end
+  if lastLook then due = math.max(due, lastLook + GAP) end
+  return due
+end
+
+-- Background ladder while the world map stays closed, so minimap pins update across slow answers without opening the map.
 local function scheduleBg(delay)
   if bgPending then return end
   bgTimer, bgPending = bgTimer + 1, true
@@ -423,12 +459,19 @@ local function scheduleBg(delay)
       if mapOpen() or #talks == 0 then return end
       local total, avail = slotCounts()
       if avail <= bgReserve(total) then return end
-      if lastLook and now() - lastLook < GAP then return end
+      if lastLook and now() - lastLook < GAP then
+        scheduleBg(GAP - (now() - lastLook))
+        return
+      end
       if InCombatLockdown and InCombatLockdown() then
         inCombatWait, bgCombatWait = true, true
         return
       end
-      PinsLive.Look()
+      local took = PinsLive.Look()
+      if not took and not mapOpen() and #talks > 0 and not inCombatWait and availSlots() > bgReserve(#PinsLive.Slots()) then
+        local due = bgNextDue()
+        if due then scheduleBg(math.max(GAP, due - now())) end
+      end
     end)
   end
 end
@@ -440,6 +483,7 @@ function PinsLive.Talked()
   local total, avail = slotCounts()
   if total == 0 then return end
   local t = now()
+  lastTalkAt = t
   talks[#talks + 1] = { at = t, wall = (time and time()) or 0,
     next = t + (stamped() and first() or (mapOpen() and WAIT or SOON)) }
   if #talks > MAX_TALKS then table.remove(talks, 1) end
@@ -452,15 +496,24 @@ end
 
 -- The world map opened: a look for the talks waiting, or when none has been for quietCooldown() (above QUIET_RESERVE).
 function PinsLive.MapShown()
+  openWatchCount = 0
   local total, avail = slotCounts()
   if total == 0 then return end
   if #talks > 0 then return plan(true) end
   if avail <= quietReserve(total) then return end
-  if not lastLook or now() - lastLook >= quietCooldown() then
+  local age = lastLook and (now() - lastLook)
+  local cd = quietCooldown()
+  if not age or age >= cd then
     local took = PinsLive.Look()
     if not took and not inCombatWait then
       idleMisses = idleMisses + 1
+      if mapOpen() and openWatchCount < OPEN_WATCH_MAX and canOpenWatch(total, availSlots()) then
+        openWatchCount = openWatchCount + 1
+        scheduleWatchFollowUp(math.max(OPEN_WATCH_DELAY, quietCooldown()), true)
+      end
     end
+  elseif avail > lowThreshold(total) then
+    scheduleWatchFollowUp(math.max(GAP, cd - age), true)
   end
 end
 
@@ -521,8 +574,13 @@ events:SetScript("OnEvent", function(self, event, arg1)
       elseif wasSync then
         PinsLive.Look()
       elseif wasBg and #talks > 0 and availSlots() > bgReserve(#PinsLive.Slots()) then
+        local took = false
         if not lastLook or now() - lastLook >= GAP then
-          PinsLive.Look()
+          took = PinsLive.Look()
+        end
+        if not took and not mapOpen() and #talks > 0 and not inCombatWait and availSlots() > bgReserve(#PinsLive.Slots()) then
+          local due = bgNextDue()
+          if due then scheduleBg(math.max(GAP, due - now())) end
         end
       end
     end

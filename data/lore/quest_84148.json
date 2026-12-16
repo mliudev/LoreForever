@@ -1,0 +1,80 @@
+{
+ "key": "quest:84148",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84148
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers you a trade for finer armor. She wants fifteen Winterspring Blood Samples, twenty gold, and a set of Beaststalker's Bindings. In return, she will part with superior bracers.",
+ "sections": [
+  {
+   "title": "Deliana's Bargain in Ironforge",
+   "body": "Deliana holds a set of armor finer than the usual kind worn by your calling. She is willing to trade its bracers to you in Ironforge for ordinary Beaststalker's Bindings. To seal the deal, you must also bring her twenty gold and fifteen Winterspring Blood Samples drawn from the frostsabers and bears of Winterspring. She needs the properties of their blood now, and promises the effort will pay off.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the blood samples?",
+   "aliases": [
+    "who gives this quest",
+    "deliana location",
+    "where is deliana"
+   ],
+   "answer": "Deliana in Ironforge is the one asking for the blood samples. She wants them alongside gold and Beaststalker's Bindings."
+  },
+  {
+   "q": "Where do the blood samples come from?",
+   "aliases": [
+    "winterspring blood samples",
+    "where to find frostsabers",
+    "bear blood"
+   ],
+   "answer": "The blood samples come from the frostsabers and bears that live in Winterspring."
+  },
+  {
+   "q": "What does Deliana offer in return?",
+   "aliases": [
+    "what is the reward",
+    "why do this",
+    "deliana bracers"
+   ],
+   "answer": "Deliana offers a pair of bracers of much higher quality than ordinary armor of your calling."
+  },
+  {
+   "q": "What else does Deliana want besides the blood?",
+   "aliases": [
+    "what to bring deliana",
+    "how much gold",
+    "beaststalker's bindings"
+   ],
+   "answer": "Along with the fifteen Winterspring Blood Samples, Deliana asks for twenty gold and a set of Beaststalker's Bindings."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an earnest proposition",
+  "bears",
+  "beaststalker's bindings",
+  "deliana",
+  "frostsabers",
+  "ironforge",
+  "winterspring",
+  "winterspring blood samples"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

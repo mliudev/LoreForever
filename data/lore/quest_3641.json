@@ -1,0 +1,68 @@
+{
+ "key": "quest:3641",
+ "type": "quest",
+ "name": "Show Your Work",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3641
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tinkmaster Overspark in Ironforge has called on you to prove your craft. He is asking for six Mithril Tubes, an Accurate Scope, and two Advanced Target Dummies.",
+ "sections": [
+  {
+   "title": "Tinkmaster Overspark's Request",
+   "body": "In Ironforge, Tinkmaster Overspark is looking for proof of your skill with complex gear. To satisfy him, you will need to gather six Mithril Tubes and pair them with an Accurate Scope. Two Advanced Target Dummies round out the goods he expects you to bring.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these items?",
+   "aliases": [
+    "who wants this",
+    "who is quest giver",
+    "tinkmaster overspark"
+   ],
+   "answer": "Tinkmaster Overspark is the one asking for the gear. You can find him in Ironforge."
+  },
+  {
+   "q": "What does Tinkmaster Overspark want?",
+   "aliases": [
+    "what do i need",
+    "quest items",
+    "what to bring"
+   ],
+   "answer": "He wants six Mithril Tubes, an Accurate Scope, and two Advanced Target Dummies."
+  },
+  {
+   "q": "Where do I bring the gear?",
+   "aliases": [
+    "where to go",
+    "where is overspark",
+    "where to turn in"
+   ],
+   "answer": "Bring everything to Tinkmaster Overspark in Ironforge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "accurate scope",
+  "advanced target dummies",
+  "ironforge",
+  "mithril tubes",
+  "show your work",
+  "tinkmaster overspark"
+ ],
+ "related": [
+  "quest:2923",
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Show Your Work"
+ ]
+}

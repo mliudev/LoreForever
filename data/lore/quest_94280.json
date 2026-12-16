@@ -1,0 +1,63 @@
+{
+ "key": "quest:94280",
+ "type": "quest",
+ "name": "Craftsman's Writ: Mechanical Dragonling",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94280
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for a Mechanical Dragonling to be delivered to a customer in the field. The note lists the delivery spot and payment, and it can be passed from one carrier to another. You need to bring both the dragonling and the writ to complete the order.",
+ "sections": [
+  {
+   "title": "An Order in the Field",
+   "body": "This craftsman's writ asks for one Mechanical Dragonling and names the place where the buyer waits. You must keep the transferable note with you when you bring the device to the marked spot. There, a surveyor is already working on calculations and plans for a rocket network, hoping to avoid a long trip back to Gadgetzan for proper surveying gear.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need for this writ",
+    "mechanical dragonling writ"
+   ],
+   "answer": "The writ asks for one Mechanical Dragonling, delivered to the spot marked for the buyer. You must also carry the writ itself when you make the delivery."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ"
+   ],
+   "answer": "Yes, the note at the bottom states that the writ is transferable."
+  },
+  {
+   "q": "Why does the buyer need a Mechanical Dragonling?",
+   "aliases": [
+    "who ordered the dragonling",
+    "why mechanical dragonling"
+   ],
+   "answer": "The buyer is a surveyor who wants to scout the mountains and gather data without walking all the way back to Gadgetzan for surveying gear."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "gadgetzan",
+  "mechanical dragonling",
+  "surveying",
+  "transferable"
+ ],
+ "related": [
+  "subzone:gadgetzan"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Mechanical Dragonling"
+ ]
+}

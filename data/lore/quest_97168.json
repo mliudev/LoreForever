@@ -1,0 +1,71 @@
+{
+ "key": "quest:97168",
+ "type": "quest",
+ "name": "Material Assistance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97168
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eldrun Stormbreaker in Ironforge is building a device to pierce the shadows of Scholomance. He lacks the rare stones to finish his divination scryer. If you can spare an Azerothian Diamond and a Pristine Black Diamond, he needs your help.",
+ "sections": [
+  {
+   "title": "Diamonds for the Scryer",
+   "body": "In Ironforge, Eldrun Stormbreaker feels the weight of troubled spirits. Far to the north in Lordaeron, the Great Ossuary lies deep within Scholomance, thick with shadows. Eldrun is crafting a divination scryer to cut through that darkness, yet he cannot finish it alone. He asks you to bring him an Azerothian Diamond and a Pristine Black Diamond, though he will not fault you if the price is too steep.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Eldrun Stormbreaker?",
+   "aliases": [
+    "who is eldrun",
+    "eldrun stormbreaker",
+    "quest giver"
+   ],
+   "answer": "Eldrun Stormbreaker is a crafter in Ironforge who is building a divination scryer. He is trying to pierce the shadows inside Scholomance."
+  },
+  {
+   "q": "What does he need the diamonds for?",
+   "aliases": [
+    "why diamonds",
+    "what is the scryer for",
+    "divination scryer"
+   ],
+   "answer": "He needs an Azerothian Diamond and a Pristine Black Diamond to finish his divination scryer. The device is meant to cut through the darkness of the Great Ossuary."
+  },
+  {
+   "q": "Where is the Great Ossuary?",
+   "aliases": [
+    "great ossuary",
+    "where is scholomance",
+    "ossuary location"
+   ],
+   "answer": "The Great Ossuary lies deep within Scholomance in Lordaeron. Eldrun says it is thick with shadows."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azerothian diamond",
+  "divination scryer",
+  "eldrun stormbreaker",
+  "great ossuary",
+  "ironforge",
+  "lordaeron",
+  "pristine black diamond",
+  "scholomance"
+ ],
+ "related": [
+  "zone:ironforge",
+  "subzone:scholomance-classic",
+  "topic:lordaeron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Material Assistance"
+ ]
+}

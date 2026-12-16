@@ -1,0 +1,73 @@
+{
+ "key": "quest:87451",
+ "type": "quest",
+ "name": "Memories of Rockard",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   87451
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You hold a Carved Stone Trinket meant for Dispatch Commander Ruag in Stonard. Bring the trinket to him in the Swamp of Sorrows so he can see it.",
+ "sections": [
+  {
+   "title": "A Trinket for Stonard",
+   "body": "Stonard lies in the Swamp of Sorrows, where Dispatch Commander Ruag keeps watch. You carry a Carved Stone Trinket that needs to reach his hands.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Stoneworker's Keepsake",
+   "body": "The Carved Stone Trinket was recovered from the ogres who overran Rockard. Only a few years ago, a stoneworker crafted such keepsakes for the warriors stationed there to remind them of their families. Many of those warriors fell when Rockard was lost, and Dispatch Commander Ruag vows to pass the trinket on to any surviving kin.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Dispatch Commander Ruag?",
+   "aliases": [
+    "ruag",
+    "who is ruag",
+    "commander ruag"
+   ],
+   "answer": "Dispatch Commander Ruag is stationed in Stonard, in the Swamp of Sorrows."
+  },
+  {
+   "q": "Where do I bring the Carved Stone Trinket?",
+   "aliases": [
+    "carved stone trinket",
+    "where to take trinket",
+    "trinket quest"
+   ],
+   "answer": "You bring the Carved Stone Trinket to Dispatch Commander Ruag in Stonard, in the Swamp of Sorrows."
+  },
+  {
+   "q": "Where is Stonard?",
+   "aliases": [
+    "stonard location",
+    "find stonard"
+   ],
+   "answer": "Stonard is located in the Swamp of Sorrows."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "carved stone trinket",
+  "dispatch commander ruag",
+  "memories of rockard",
+  "rockard",
+  "stonard",
+  "swamp of sorrows"
+ ],
+ "related": [
+  "subzone:stonard",
+  "zone:swampofsorrows",
+  "topic:warrior"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Memories of Rockard"
+ ]
+}

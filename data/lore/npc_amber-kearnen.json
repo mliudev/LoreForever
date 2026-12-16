@@ -3,10 +3,13 @@
  "type": "npc",
  "name": "Amber Kearnen",
  "era": "classic",
- "zone": "stormwind",
+ "zone": "westfall",
  "meta": {
   "wiki": "Amber Kearnen",
-  "refs": 1
+  "refs": 1,
+  "aliases": [
+   "Agent Kearnen"
+  ]
  },
  "summary": "In Westfall, Amber Kearnen watches the Defias Brotherhood for SI:7. From cover, she tracks their unlawful activity for Master Mathias Shaw.",
  "sections": [

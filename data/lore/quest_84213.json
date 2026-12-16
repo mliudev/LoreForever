@@ -1,0 +1,69 @@
+{
+ "key": "quest:84213",
+ "type": "quest",
+ "name": "Rift Away",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84213
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jurgens is ready to test an experimental warp transmitter, and he needs your help. He has found two regions with the right geothermic bioflux energy, Tirisfal Glades and Westfall. Once you reach either place and signal him with his Distant Communication Device, he will meet you there to demonstrate the machine.",
+ "sections": [
+  {
+   "title": "Testing the Warp Transmitter",
+   "body": "Jurgens has built a new invention and wants to prove it can fold space between two points. He has calculated that Tirisfal Glades and Westfall both hold suitable geothermic bioflux energy. You carry his Distant Communication Device to one of those regions and send him a signal when you are in position. From there, Jurgens plans to lock onto your coordinates, join you at the site, and demonstrate what his electro transmitter can do.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Jurgens?",
+   "aliases": [
+    "who is jurgens",
+    "jurgens",
+    "who asks for this"
+   ],
+   "answer": "Jurgens is an inventor testing a warp transmitter. He is looking for someone to help him demonstrate how his machine folds space."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where to go",
+    "tirisfal or westfall",
+    "which region"
+   ],
+   "answer": "You can travel to either Tirisfal Glades or Westfall. Jurgens calculated that both regions have the geothermic bioflux energy his invention needs."
+  },
+  {
+   "q": "What is the Distant Communication Device for?",
+   "aliases": [
+    "distant communication device",
+    "remote transponder",
+    "how to signal jurgens"
+   ],
+   "answer": "You use the Distant Communication Device to send a signal to Jurgens once you reach compatible coordinates. That lets him configure his warp transmitter and meet you there."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "distant communication device",
+  "geothermic bioflux",
+  "jurgens",
+  "rift away",
+  "tirisfal glades",
+  "warp transmitter",
+  "westfall"
+ ],
+ "related": [
+  "zone:tirisfal",
+  "zone:westfall"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rift Away"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:84200",
+ "type": "quest",
+ "name": "Saving the Best for Last",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84200
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana is ready to trade your Shadowcraft gear for new Darkmantle pieces. After hearing your tale, she can finally rest easy. Hand over your Shadowcraft Cap and Shadowcraft Tunic to complete the bargain.",
+ "sections": [
+  {
+   "title": "The Final Exchange",
+   "body": "Deliana thanks you on behalf of everyone involved in your recent exploits. With the trouble settled, she hopes to sleep soundly once more. She now waits for you to bring your Shadowcraft Cap and Shadowcraft Tunic. In return, she will give you the Darkmantle Cap and Tunic as agreed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "who is deliana",
+    "deliana"
+   ],
+   "answer": "Deliana is the one offering to trade Darkmantle gear for your Shadowcraft pieces. She is grateful for your recent efforts and can now rest easy."
+  },
+  {
+   "q": "What does Deliana want in trade?",
+   "aliases": [
+    "what does she want",
+    "shadowcraft pieces",
+    "what to give deliana"
+   ],
+   "answer": "Deliana asks for your Shadowcraft Cap and Shadowcraft Tunic. She needs both pieces to fulfill your agreement."
+  },
+  {
+   "q": "What do you get from Deliana?",
+   "aliases": [
+    "what is the reward",
+    "darkmantle gear",
+    "what do i get"
+   ],
+   "answer": "In exchange for your Shadowcraft gear, Deliana gives you a new Darkmantle Cap and Tunic."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "darkmantle cap",
+  "darkmantle tunic",
+  "deliana",
+  "saving the best for last",
+  "shadowcraft cap",
+  "shadowcraft tunic"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving the Best for Last"
+ ]
+}

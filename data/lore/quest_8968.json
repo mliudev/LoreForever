@@ -1,0 +1,67 @@
+{
+ "key": "quest:8968",
+ "type": "quest",
+ "name": "The Left Piece of Lord Valthalak's Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8968
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley, waiting inside Blackrock Mountain, wants the Left Piece of Lord Valthalak's Amulet. You carry the Brazier of Beckoning to summon Jarien and Sothos and put their souls to rest. Once they fall, you must bring both the amulet piece and the brazier back to him.",
+ "sections": [
+  {
+   "title": "The Brazier of Beckoning",
+   "body": "Two restless spirits, Jarien and Sothos, stand between Bodley and the Left Piece of Lord Valthalak's Amulet. You are to use the Brazier of Beckoning to call them forth and slay them. Bodley waits inside Blackrock Mountain for both the amulet piece and the brazier to be returned to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is Bodley?",
+   "aliases": [
+    "where is Bodley",
+    "who gives this quest"
+   ],
+   "answer": "Bodley is the one waiting inside Blackrock Mountain for the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning."
+  },
+  {
+   "q": "who are Jarien and Sothos?",
+   "aliases": [
+    "jarien and sothos",
+    "who do I summon"
+   ],
+   "answer": "Jarien and Sothos are two souls you must summon with the Brazier of Beckoning and slay to claim the Left Piece of Lord Valthalak's Amulet."
+  },
+  {
+   "q": "what is the Brazier of Beckoning for?",
+   "aliases": [
+    "brazier of beckoning",
+    "how to summon jarien"
+   ],
+   "answer": "You use the Brazier of Beckoning to summon Jarien and Sothos, and then return it to Bodley inside Blackrock Mountain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "bodley",
+  "brazier of beckoning",
+  "jarien",
+  "left piece",
+  "lord valthalak",
+  "sothos",
+  "valthalak's amulet"
+ ],
+ "related": [
+  "subzone:blackrock-mountain",
+  "quest:8996"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Left Piece of Lord Valthalak's Amulet"
+ ]
+}

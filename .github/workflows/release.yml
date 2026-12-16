@@ -449,6 +449,7 @@ jobs:
           sparse-checkout: |
             scripts
             release
+            addon/LoreForever
       - uses: actions/download-artifact@v8
         with:
           pattern: 'core-proof-*'
@@ -490,6 +491,12 @@ jobs:
           # Tight '- ' bullet list for CurseForge (LOR-1648); fall back to `notes` when re-running an older tag.
           if ! python3 scripts/changelog.py curseforge "$VERSION" > notes.md; then
             python3 scripts/changelog.py notes "$VERSION" > notes.md
+          fi
+          # Sync any changed starter voice packs sliced from LoreForever.zip (male-narrator, male-horde,
+          # starter-quest-dialogue) to CurseForge and voices.json BEFORE core strips them (LOR-1889).
+          # core fails closed if any live required starter project is missing or stale in voices.json.
+          if [ "$(jq -r '.core_upload // "auto"' ci/release/curseforge.json)" = "auto" ]; then
+            python3 ci/scripts/curseforge_voices.py upload --dir dist --only-main --toc "$toc"
           fi
           # CurseForge's copy of the zip (release/curseforge.json): without the narration that's live as a CurseForge
           # project of its own, which this file then lists as a dependency, so the app installs it along with the

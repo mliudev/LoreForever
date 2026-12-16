@@ -1,0 +1,65 @@
+{
+ "key": "quest:8402",
+ "type": "quest",
+ "name": "Fight for Warsong Gulch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8402
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An Alliance Brigadier General waits outside the battlegrounds for proof of your fighting in Warsong Gulch. You are asked to bring back three Warsong Gulch Marks of Honor.",
+ "sections": [
+  {
+   "title": "Marks for the General",
+   "body": "Three Warsong Gulch Marks of Honor are needed from the fighting in Warsong Gulch. Outside the battlegrounds, an Alliance Brigadier General stands ready to receive them from you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is the Alliance Brigadier General?",
+   "aliases": [
+    "brigadier general location",
+    "where to bring marks"
+   ],
+   "answer": "The Alliance Brigadier General stands outside the battlegrounds."
+  },
+  {
+   "q": "How many Marks of Honor are needed?",
+   "aliases": [
+    "how many marks",
+    "warsong gulch marks"
+   ],
+   "answer": "You need three Warsong Gulch Marks of Honor."
+  },
+  {
+   "q": "What do I bring to the general?",
+   "aliases": [
+    "what does the general want",
+    "fight for warsong gulch quest"
+   ],
+   "answer": "You bring three Warsong Gulch Marks of Honor to an Alliance Brigadier General."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "battlegrounds",
+  "brigadier general",
+  "fight for warsong gulch",
+  "marks of honor",
+  "warsong gulch"
+ ],
+ "related": [
+  "zone:warsonggulch",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Fight for Warsong Gulch"
+ ]
+}

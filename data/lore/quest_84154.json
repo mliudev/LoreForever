@@ -1,0 +1,78 @@
+{
+ "key": "quest:84154",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84154
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "deliana",
+    "who offers this quest"
+   ],
+   "answer": "Deliana is in Ironforge, holding a set of high-quality armor she is willing to trade piece by piece.",
+   "q": "Who is Deliana?"
+  },
+  {
+   "aliases": [
+    "what do i need",
+    "bracers trade",
+    "an earnest proposition items"
+   ],
+   "answer": "She asks for Bracers of Valor, twenty gold, and fifteen Winterspring Blood Samples.",
+   "q": "What does Deliana want for the bracers?"
+  },
+  {
+   "aliases": [
+    "winterspring blood samples",
+    "where to get blood"
+   ],
+   "answer": "The blood comes from the frostsabers and bears that inhabit Winterspring.",
+   "q": "Where do the blood samples come from?"
+  },
+  {
+   "aliases": [
+    "why winterspring blood",
+    "what is the blood for"
+   ],
+   "answer": "The blood of Winterspring's frostsabers and bears has properties she needs at the moment.",
+   "q": "Why does Deliana want the blood?"
+  }
+ ],
+ "keywords": [
+  "an earnest proposition",
+  "bears",
+  "bracers of valor",
+  "deliana",
+  "frostsabers",
+  "ironforge",
+  "winterspring",
+  "winterspring blood samples"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring",
+  "quest:94907",
+  "quest:90750"
+ ],
+ "sections": [
+  {
+   "body": "Deliana holds a set of armor finer than the ordinary gear worn by those of your calling. She is ready to part with the bracers in exchange for Bracers of Valor, twenty gold, and blood drawn from the beasts of Winterspring. You will need to gather fifteen Winterspring Blood Samples from the frostsabers and bears that roam there and bring everything back to Ironforge.",
+   "spoiler": 0,
+   "title": "A Trade in Ironforge"
+  }
+ ],
+ "summary": "In Ironforge, Deliana offers to trade a pair of superior bracers for ordinary ones. She asks you to bring her Bracers of Valor, twenty gold, and fifteen Winterspring Blood Samples from the frostsabers and bears of Winterspring. She needs the blood's properties right now and promises the effort will be worth your while.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

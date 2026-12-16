@@ -1676,12 +1676,148 @@ local function makePartChoice(parent, title, options, onSelect)
   return { row = row, label = label, radios = radios, Sync = sync }
 end
 
+local function makeSwatchCard(parent, height, onClick)
+  local c = CreateFrame("Button", nil, parent)
+  c:SetHeight(height)
+  local bg = T.Area(c, "window", "BACKGROUND")
+  bg:SetAllPoints()
+  c.bg = bg
+  c.edge = T.Outline(c, "rim", "OVERLAY", 1, 0)
+  local hl = c:CreateTexture(nil, "HIGHLIGHT")
+  hl:SetAllPoints()
+  hl:SetColorTexture(1, 0.95, 0.75, 0.14)
+  c:SetScript("OnClick", onClick)
+  function c.SetSelected(on)
+    if c.edge and c.edge.SetColor then
+      c.edge:SetColor(on and "gold" or "rim")
+    end
+    c.selected = on and true or false
+  end
+  return c
+end
+
+local function makeButtonPlaqueSwatch(parent, classic, onClick)
+  local c = makeSwatchCard(parent, 40, onClick)
+  local function miniPlaque(style, label, inkRole)
+    local b = CreateFrame("Frame", nil, c)
+    b:SetHeight(22)
+    b:EnableMouse(false)
+    T.AttachPlaque(b, style, { forceClassic = classic, static = true })
+    local fs = b:CreateFontString(nil, "OVERLAY", T.font.small)
+    fs:SetPoint("CENTER", 0, 0)
+    if fs.SetJustifyH then fs:SetJustifyH("CENTER") end
+    if fs.SetWordWrap then fs:SetWordWrap(false) end
+    if fs.SetMaxLines then fs:SetMaxLines(1) end
+    fs:SetText(label)
+    if style == "vellum" then
+      T.Ink(fs, inkRole)
+    else
+      fs:SetTextColor(T.rgba(T.color[inkRole]))
+    end
+    b.fs = fs
+    return b
+  end
+  c.play = miniPlaque("primary", L["Play"], "gold")
+  c.back = miniPlaque(classic and "dark" or "vellum", L["Back"], classic and "inkLight" or "inkAccent")
+  function c.Layout(w)
+    c:SetWidth(w)
+    local bw = math.max(44, math.floor((w - 18) / 2))
+    c.play:SetSize(bw, 22)
+    c.back:SetSize(bw, 22)
+    c.play.fs:SetWidth(math.max(1, bw - 6))
+    c.back.fs:SetWidth(math.max(1, bw - 6))
+    c.play:ClearAllPoints()
+    c.play:SetPoint("RIGHT", c, "CENTER", -3, 0)
+    c.back:ClearAllPoints()
+    c.back:SetPoint("LEFT", c, "CENTER", 3, 0)
+  end
+  return c
+end
+
+local function makeParchmentSwatch(parent, classic, onClick)
+  local c = makeSwatchCard(parent, 54, onClick)
+  local paper = CreateFrame("Frame", nil, c)
+  paper:SetPoint("TOPLEFT", 2, -2)
+  paper:SetPoint("BOTTOMRIGHT", -2, 2)
+  T.Parchment(paper, nil, { round = false, edge = 6, forceClassic = classic })
+  local tile = T.Tile(paper, "place", { forceClassic = classic })
+  tile:EnableMouse(false)
+  tile:SetState("found")
+  tile:SetPoint("LEFT", paper, "LEFT", 8, 0)
+  local sample = T.Ink(paper:CreateFontString(nil, "OVERLAY", T.font.place), "inkAccent")
+  sample:SetPoint("LEFT", tile, "RIGHT", 8, 5)
+  sample:SetText("Aa")
+  local sub = T.Ink(paper:CreateFontString(nil, "OVERLAY", T.font.small), "inkNote")
+  sub:SetPoint("TOPLEFT", sample, "BOTTOMLEFT", 0, -1)
+  sub:SetText(classic and L["Cream"] or L["Vellum"])
+  c.paper, c.tile = paper, tile
+  function c.Layout(w)
+    c:SetWidth(w)
+  end
+  return c
+end
+
+local function makeFontSwatch(parent, vectorOn, label, onClick)
+  local c = makeSwatchCard(parent, 34, onClick)
+  local badge = c:CreateFontString(nil, "OVERLAY", T.font.place)
+  badge:SetPoint("LEFT", 8, 0)
+  badge:SetTextColor(T.rgba(T.color.gold))
+  badge:SetText("Aa")
+  local placeFont = _G[T.font.place]
+  if CreateFont and placeFont and placeFont.GetFont then
+    local fontName = "LoreForeverSwatchFont_" .. (vectorOn and "Slug" or "Bmp")
+    local fontObj = _G[fontName] or CreateFont(fontName)
+    local path, sz = placeFont:GetFont()
+    if path and sz then
+      if vectorOn then
+        pcall(fontObj.SetFont, fontObj, path, sz, "SLUG")
+      else
+        pcall(fontObj.SetFont, fontObj, path, sz, "")
+      end
+      badge:SetFontObject(fontObj)
+    end
+  end
+  local txt = c:CreateFontString(nil, "OVERLAY", T.font.small)
+  txt:SetPoint("LEFT", badge, "RIGHT", 8, 0)
+  txt:SetPoint("RIGHT", -6, 0)
+  txt:SetJustifyH("LEFT")
+  if txt.SetWordWrap then txt:SetWordWrap(true) end
+  if txt.SetMaxLines then txt:SetMaxLines(2) end
+  txt:SetTextColor(T.rgba(T.color.inkLight))
+  txt:SetText(label)
+  c.badge, c.txt = badge, txt
+  function c.Layout(w)
+    c:SetWidth(w)
+  end
+  return c
+end
+
+local function makeSwatchPairRow(parent, tomeCard, classicCard)
+  local row = CreateFrame("Frame", nil, parent)
+  tomeCard:SetParent(row)
+  classicCard:SetParent(row)
+  local h = math.max(tonumber(tomeCard:GetHeight()) or 40, tonumber(classicCard:GetHeight()) or 40)
+  row:SetHeight(h)
+  function row.Layout(w)
+    local cw = math.max(96, math.floor((w - 8) / 2))
+    tomeCard.Layout(cw)
+    classicCard.Layout(cw)
+    tomeCard:ClearAllPoints()
+    tomeCard:SetPoint("TOPLEFT", row, "TOPLEFT", 0, 0)
+    classicCard:ClearAllPoints()
+    classicCard:SetPoint("TOPLEFT", tomeCard, "TOPRIGHT", 8, 0)
+    row:SetSize(w, h)
+    return h
+  end
+  return row
+end
+
 local function buildAppearanceTab(p, tab, ctx)
   local aL, aR = tab.leftCol, tab.rightCol
 
   local PRESET_CHOICES = {
-    { value = "tome", label = L["Tome (Default)"] },
-    { value = "classic", label = L["Classic (1.34)"] },
+    { value = "tome", label = L["Illustrated Tome (Default)"] },
+    { value = "classic", label = L["Gilded Classic"] },
     { value = "custom", label = L["Custom"] },
   }
   local function presetLabelFor(val)
@@ -1696,39 +1832,48 @@ local function buildAppearanceTab(p, tab, ctx)
   local presetLabel = presetRow:CreateFontString(nil, "ARTWORK", T.font.body)
   wrapRegion(presetLabel)
   presetLabel:SetText(L["Overall look"])
-  local presetBtn, presetList = dropDown("LoreForeverAppearancePresetPick", presetRow, 175)
+  local presetBtn, presetList = dropDown("LoreForeverAppearancePresetPick", presetRow, 240)
+  local presetFs = presetBtn.GetFontString and presetBtn:GetFontString()
+  if presetFs and presetFs.SetWordWrap then presetFs:SetWordWrap(false) end
   setTip(presetBtn, L["Overall look"],
-    L["Switch between the default Tome look and Classic (1.34), or customize buttons, parchment, and text rendering below."])
+    L["Switch between Illustrated Tome and Gilded Classic, or customize buttons, parchment, and text rendering below."])
 
   local partsHead = makeHeading(aL, L["Customize parts"])
-  local buttonsChoice = makePartChoice(aL, L["Buttons and controls"], {
-    { value = "tome", label = L["Tome plaques (crimson and vellum)"] },
-    { value = "classic", label = L["Classic flat (dark stone and ink outlines)"] },
-  }, function(val)
-    if ns.Appearance and ns.Appearance.SetPart then ns.Appearance.SetPart("buttons", val) end
+  local function setPart(field, val)
+    if ns.Appearance and ns.Appearance.SetPart then ns.Appearance.SetPart(field, val) end
     p.updateAppearance()
-  end)
+  end
+
+  local buttonsChoice = makePartChoice(aL, L["Buttons and controls"], {
+    { value = "tome", label = L["Beveled Crimson & Vellum"] },
+    { value = "classic", label = L["Flat Dark Stone & Ink"] },
+  }, function(val) setPart("buttons", val) end)
+  local btnSwatchTome = makeButtonPlaqueSwatch(aL, false, function() setPart("buttons", "tome") end)
+  local btnSwatchClassic = makeButtonPlaqueSwatch(aL, true, function() setPart("buttons", "classic") end)
+  local btnSwatchRow = makeSwatchPairRow(aL, btnSwatchTome, btnSwatchClassic)
 
   local parchmentChoice = makePartChoice(aL, L["Parchment and cards"], {
-    { value = "tome", label = L["Tome vellum (ParchmentTile and brass sockets)"] },
-    { value = "classic", label = L["Classic QuestBG (cream paper and flat tiles)"] },
-  }, function(val)
-    if ns.Appearance and ns.Appearance.SetPart then ns.Appearance.SetPart("parchment", val) end
-    p.updateAppearance()
-  end)
+    { value = "tome", label = L["Textured Vellum & Dark Sockets"] },
+    { value = "classic", label = L["Smooth Cream Paper & Flat Tiles"] },
+  }, function(val) setPart("parchment", val) end)
+  local parSwatchTome = makeParchmentSwatch(aL, false, function() setPart("parchment", "tome") end)
+  local parSwatchClassic = makeParchmentSwatch(aL, true, function() setPart("parchment", "classic") end)
+  local parSwatchRow = makeSwatchPairRow(aL, parSwatchTome, parSwatchClassic)
 
   local reloadNote = makeNote(aL, L["Reload to apply button and parchment changes."], T.font.small, T.color.gold)
   reloadNote:Hide()
 
   local textHead = makeHeading(aR, L["Text rendering"])
-  local vecRow, vecCb = makeCheckRow(aR, "vectorText", L["Crisp vector text (GPU SLUG)"],
+  local vecRow, vecCb = makeCheckRow(aR, "vectorText", L["Smooth vector text (GPU SLUG)"],
     L["Off by default: standard bitmap fonts are sharpest at 1080p and scaled UI. Turn on for GPU vector text on 1440p or 4K displays."])
   vecCb.key = nil
   vecCb:SetScript("OnClick", function(self)
-    local want = self:GetChecked() and true or false
-    if ns.Appearance and ns.Appearance.SetPart then ns.Appearance.SetPart("vectorText", want) end
-    p.updateAppearance()
+    setPart("vectorText", self:GetChecked() and true or false)
   end)
+  local bmpFontSwatch = makeFontSwatch(aR, false, L["Sharp Bitmap (Default — Best at 1080p)"],
+    function() setPart("vectorText", false) end)
+  local vecFontSwatch = makeFontSwatch(aR, true, L["Smooth Vector Text (GPU SLUG — High-DPI / 4K)"],
+    function() setPart("vectorText", true) end)
   local vecNote = makeNote(aR,
     L["Off by default: standard bitmap fonts are sharpest at 1080p and scaled UI. Turn on for GPU vector text on 1440p or 4K displays."])
 
@@ -1750,7 +1895,13 @@ local function buildAppearanceTab(p, tab, ctx)
     presetBtn:SetText(presetLabelFor(cur.preset))
     buttonsChoice.Sync(cur.buttons)
     parchmentChoice.Sync(cur.parchment)
+    btnSwatchTome.SetSelected(cur.buttons ~= "classic")
+    btnSwatchClassic.SetSelected(cur.buttons == "classic")
+    parSwatchTome.SetSelected(cur.parchment ~= "classic")
+    parSwatchClassic.SetSelected(cur.parchment == "classic")
     vecCb:SetChecked(cur.vectorText and true or false)
+    bmpFontSwatch.SetSelected(not cur.vectorText)
+    vecFontSwatch.SetSelected(cur.vectorText and true or false)
     local pending = ns.Appearance and ns.Appearance.NeedsReload and ns.Appearance.NeedsReload() or false
     reloadNote:SetShown(pending)
     ctx.syncReloadButton()
@@ -1766,13 +1917,13 @@ local function buildAppearanceTab(p, tab, ctx)
         presetRow:Show()
         presetRow:ClearAllPoints()
         presetRow:SetPoint("TOPLEFT", 0, -y)
-        return ctx.dropRowLayout(presetRow, presetLabel, presetBtn, w)
+        return ctx.dropRowLayout(presetRow, presetLabel, presetBtn, w, 240)
       end,
     },
     ctx.headingEntry(partsHead, 8),
     {
       frame = buttonsChoice.row,
-      gapAfter = 10,
+      gapAfter = 4,
       place = function(y, w)
         buttonsChoice.row:Show()
         buttonsChoice.row:ClearAllPoints()
@@ -1781,13 +1932,33 @@ local function buildAppearanceTab(p, tab, ctx)
       end,
     },
     {
+      frame = btnSwatchRow,
+      gapAfter = 10,
+      place = function(y, w)
+        btnSwatchRow:Show()
+        btnSwatchRow:ClearAllPoints()
+        btnSwatchRow:SetPoint("TOPLEFT", 0, -y)
+        return btnSwatchRow.Layout(w)
+      end,
+    },
+    {
       frame = parchmentChoice.row,
-      gapAfter = 8,
+      gapAfter = 4,
       place = function(y, w)
         parchmentChoice.row:Show()
         parchmentChoice.row:ClearAllPoints()
         parchmentChoice.row:SetPoint("TOPLEFT", 0, -y)
         return parchmentChoice.row.Layout(w)
+      end,
+    },
+    {
+      frame = parSwatchRow,
+      gapAfter = 8,
+      place = function(y, w)
+        parSwatchRow:Show()
+        parSwatchRow:ClearAllPoints()
+        parSwatchRow:SetPoint("TOPLEFT", 0, -y)
+        return parSwatchRow.Layout(w)
       end,
     },
     ctx.noteEntry(reloadNote, 2, 6, function()
@@ -1799,12 +1970,34 @@ local function buildAppearanceTab(p, tab, ctx)
     ctx.headingEntry(textHead, 0),
     {
       frame = vecRow,
-      gapAfter = 4,
+      gapAfter = 6,
       place = function(y, w)
         vecRow:Show()
         vecRow:ClearAllPoints()
         vecRow:SetPoint("TOPLEFT", 0, -y)
         return vecRow.Layout(w)
+      end,
+    },
+    {
+      frame = bmpFontSwatch,
+      gapAfter = 4,
+      place = function(y, w)
+        bmpFontSwatch:Show()
+        bmpFontSwatch:ClearAllPoints()
+        bmpFontSwatch:SetPoint("TOPLEFT", 0, -y)
+        bmpFontSwatch.Layout(w)
+        return 34
+      end,
+    },
+    {
+      frame = vecFontSwatch,
+      gapAfter = 6,
+      place = function(y, w)
+        vecFontSwatch:Show()
+        vecFontSwatch:ClearAllPoints()
+        vecFontSwatch:SetPoint("TOPLEFT", 0, -y)
+        vecFontSwatch.Layout(w)
+        return 34
       end,
     },
     ctx.noteEntry(vecNote, 0, 12),
@@ -1823,6 +2016,9 @@ local function buildAppearanceTab(p, tab, ctx)
     presetList = presetList,
     buttonsRadios = buttonsChoice.radios,
     parchmentRadios = parchmentChoice.radios,
+    buttonSwatches = { tome = btnSwatchTome, classic = btnSwatchClassic, row = btnSwatchRow },
+    parchmentSwatches = { tome = parSwatchTome, classic = parSwatchClassic, row = parSwatchRow },
+    fontSwatches = { bitmap = bmpFontSwatch, vector = vecFontSwatch },
     reloadNote = reloadNote,
     vectorCheck = vecCb,
     vectorNote = vecNote,
@@ -2099,8 +2295,8 @@ function Options.Create()
     placeHeaderButtons()
   end
 
-  local function dropRowLayout(row, lbl, dd, w)
-    local cw = math.max(120, math.min(165, math.floor(w * 0.48)))
+  local function dropRowLayout(row, lbl, dd, w, minW)
+    local cw = minW and math.min(w, minW) or math.max(120, math.min(165, math.floor(w * 0.48)))
     dd:SetWidth(cw)
     lbl:ClearAllPoints()
     dd:ClearAllPoints()

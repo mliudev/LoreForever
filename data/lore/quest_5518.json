@@ -1,0 +1,70 @@
+{
+ "key": "quest:5518",
+ "type": "quest",
+ "name": "The Gordok Ogre Suit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5518
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Knot Thimblejack is chained inside the Gordok wing of Dire Maul. He needs supplies from you to craft a Gordok Ogre Suit. You are gathering four bolts of Runecloth, eight pieces of Rugged Leather, two Rune Threads, and Ogre Tannin.",
+ "sections": [
+  {
+   "title": "Supplies for a Captive",
+   "body": "Inside the Gordok wing of Dire Maul, a prisoner named Knot Thimblejack sits in chains. To put together a Gordok Ogre Suit, he is counting on you to bring him cloth, leather, thread, and ogre tannin. Everything you gather goes straight to him where he is held.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Knot Thimblejack?",
+   "aliases": [
+    "who is knot",
+    "knot thimblejack location",
+    "where is knot thimblejack"
+   ],
+   "answer": "Knot Thimblejack is a captive chained inside the Gordok wing of Dire Maul. He is the one asking you to bring the supplies for the Gordok Ogre Suit."
+  },
+  {
+   "q": "What supplies does Knot Thimblejack need?",
+   "aliases": [
+    "gordok ogre suit materials",
+    "what do i need for ogre suit",
+    "ogre suit mats"
+   ],
+   "answer": "He needs four bolts of Runecloth, eight pieces of Rugged Leather, two Rune Threads, and Ogre Tannin."
+  },
+  {
+   "q": "Where do I bring the supplies?",
+   "aliases": [
+    "where to find knot",
+    "where is gordok wing",
+    "where to bring ogre suit mats"
+   ],
+   "answer": "You bring everything to Knot Thimblejack, who is chained inside the Gordok wing of Dire Maul."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dire maul",
+  "gordok ogre suit",
+  "gordok wing",
+  "knot thimblejack",
+  "ogre tannin",
+  "rugged leather",
+  "rune thread",
+  "runecloth"
+ ],
+ "related": [
+  "subzone:dire-maul",
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Gordok Ogre Suit"
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "key": "quest:97447",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97447
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge has a set of fine armor she is willing to trade. She offers the bracers in exchange for ordinary Bindings of the Elements, gold, and blood from Winterspring's beasts. You can gather what she asks and bring it back to her.",
+ "sections": [
+  {
+   "title": "Deliana's Trade",
+   "body": "In Ironforge, Deliana holds a set of armor far finer than the common sort. She wants the blood of frostsabers and bears that roam Winterspring, as its properties serve her present need. Bring her fifteen blood samples along with twenty gold and a pair of Bindings of the Elements. In return, she will trade her bracers for yours.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "deliana ironforge",
+    "who gives this quest"
+   ],
+   "answer": "Deliana is a contact in Ironforge who holds a set of high-quality armor. She is willing to part with its bracers in trade."
+  },
+  {
+   "q": "What does Deliana want from Winterspring?",
+   "aliases": [
+    "winterspring blood samples",
+    "what to bring deliana"
+   ],
+   "answer": "She needs fifteen blood samples from the frostsabers and bears that live in Winterspring. She also asks for twenty gold and a pair of Bindings of the Elements."
+  },
+  {
+   "q": "Why does Deliana want the blood?",
+   "aliases": [
+    "why frostsaber blood",
+    "what is the blood for"
+   ],
+   "answer": "She says the blood of Winterspring's frostsabers and bears has properties she needs right now."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "bears",
+  "bindings of the elements",
+  "bracers",
+  "deliana",
+  "frostsabers",
+  "ironforge",
+  "winterspring",
+  "winterspring blood samples"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring",
+  "quest:94907",
+  "quest:90750"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

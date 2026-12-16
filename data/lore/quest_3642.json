@@ -1,0 +1,71 @@
+{
+ "key": "quest:3642",
+ "type": "quest",
+ "name": "The Pledge of Secrecy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3642
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Oglethrope Obnoticus in Booty Bay offers you a place as a Gnome Engineer. Before he accepts you, he asks you to sign the Pledge of Secrecy. You only need to seal the pledge and return to him in the port.",
+ "sections": [
+  {
+   "title": "A Promise in Booty Bay",
+   "body": "A sealed promise stands between you and the craft of a Gnome Engineer. In Booty Bay, Oglethrope Obnoticus waits for your word on the Pledge of Secrecy. Sign the document and speak with him again to take your place among the Gnome Engineers.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Oglethrope Obnoticus?",
+   "aliases": [
+    "who is oglethrope",
+    "oglethrope obnoticus"
+   ],
+   "answer": "Oglethrope Obnoticus is the Gnome Engineer in Booty Bay who offers you the Pledge of Secrecy. Speak with him again once you have signed it."
+  },
+  {
+   "q": "Where do I find Oglethrope Obnoticus?",
+   "aliases": [
+    "oglethrope location",
+    "where is oglethrope"
+   ],
+   "answer": "You can find Oglethrope Obnoticus in Booty Bay."
+  },
+  {
+   "q": "What do I need to do with the Pledge of Secrecy?",
+   "aliases": [
+    "how to sign pledge of secrecy",
+    "pledge of secrecy quest"
+   ],
+   "answer": "If you agree to become a Gnome Engineer, sign the Pledge of Secrecy and speak with Oglethrope Obnoticus in Booty Bay."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, signing the Pledge of Secrecy with Oglethrope Obnoticus in Booty Bay is how you agree to become a Gnome Engineer."
+  }
+ ],
+ "keywords": [
+  "booty bay",
+  "engineering",
+  "gnome",
+  "gnome engineer",
+  "oglethrope obnoticus",
+  "pledge of secrecy"
+ ],
+ "related": [
+  "subzone:booty-bay",
+  "topic:gnome",
+  "quest:3638"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Pledge of Secrecy"
+ ]
+}

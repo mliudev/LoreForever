@@ -355,12 +355,12 @@ local function subtitleFont()
   else
     f:SetFont(file, FONT_SIZE, wantFlags)
   end
-  if T and T.RegisterFontSpec then
-    T.RegisterFontSpec(name, file, FONT_SIZE, "subtitle", actualFlags)
-  end
   f:SetTextColor(1, 1, 1, 1)
   f:SetShadowColor(0, 0, 0, 1)
   f:SetShadowOffset(1, -1)
+  if T and T.RegisterFontSpec then
+    T.RegisterFontSpec(name, file, FONT_SIZE, "subtitle", actualFlags)
+  end
   return name
 end
 

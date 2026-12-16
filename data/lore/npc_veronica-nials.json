@@ -3,10 +3,13 @@
  "type": "npc",
  "name": "Veronica Nials",
  "era": "classic",
- "zone": "wetlands",
+ "zone": "arathi",
  "meta": {
   "wiki": "Veronica Nials",
-  "refs": 1
+  "refs": 1,
+  "aliases": [
+   "Captain Nials"
+  ]
  },
  "summary": "At Refuge Pointe, Captain Veronica Nials directs Stromgarde's defense as her kingdom crumbles. Her forces face Syndicate treachery and Boulderfist ogres in the Arathi Highlands.",
  "sections": [

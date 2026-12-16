@@ -1,0 +1,80 @@
+{
+ "key": "quest:97988",
+ "type": "quest",
+ "name": "Orgrimmar's Windshapers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97988
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elvish ballistae fired near the road to Quel'Thalas when the cliffs collapsed. A witness fled the falling trees and rubble, hearing harsh shen'dorei shouts of a traitor, blood, and an enemy. You are asked to carry this word to Corswyn Aseril, a windshaper skyborne in Orgrimmar's Valley of Wisdom.",
+ "sections": [
+  {
+   "title": "Word From the Road",
+   "body": "Along the road to Quel'Thalas, someone living near the cliffs heard elvish ballistae firing as the rock gave way. Bolts struck close to their home, forcing them to flee through an avalanche of trees and rubble. As they ran, they heard harsh voices in shen'dorei shouting about a traitor, blood, and an enemy. They send you to Corswyn Aseril, a windshaper skyborne in Orgrimmar's Valley of Wisdom, since the two of them once sought the same truth.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Cold Reception",
+   "body": "Corswyn Aseril offers no welcome when you arrive in Orgrimmar's Valley of Wisdom. Because you are not a windshaper skyborne, Corswyn sees no reason to bring you into the political workings of their people. Instead, Corswyn leaves you with a warning to remember that you did not stumble onto this trail from living bodies.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Corswyn Aseril?",
+   "aliases": [
+    "corswyn aseril",
+    "who is corswyn",
+    "windshaper in orgrimmar"
+   ],
+   "answer": "Corswyn Aseril is a windshaper skyborne in Orgrimmar's Valley of Wisdom. A witness from the road to Quel'Thalas once sought the same truth as Corswyn, though they are not of the same line."
+  },
+  {
+   "q": "What happened along the road to Quel'Thalas?",
+   "aliases": [
+    "what happened at the cliffs",
+    "road to quel'thalas",
+    "elvish ballistae"
+   ],
+   "answer": "Cliffs collapsed along the road to Quel'Thalas, sending down trees and rubble. At the same time, elvish ballistae fired bolts near a local home, and harsh voices shouted in shen'dorei."
+  },
+  {
+   "q": "What did the witness hear in shen'dorei?",
+   "aliases": [
+    "shen'dorei words",
+    "what did they shout",
+    "shouts in shen'dorei"
+   ],
+   "answer": "The witness heard harsh shouts in shen'dorei and caught only a few words. Those words were traitor, blood, and enemy."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Skyborne",
+   "text": "As a skyborne, you belong to the same people as Corswyn Aseril in Orgrimmar's Valley of Wisdom, where windshaper skyborne keep their own political workings."
+  }
+ ],
+ "keywords": [
+  "ballistae",
+  "corswyn aseril",
+  "orgrimmar",
+  "quel'thalas",
+  "shen'dorei",
+  "skyborne",
+  "valley of wisdom",
+  "windshaper"
+ ],
+ "related": [
+  "topic:skyborne",
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Orgrimmar's Windshapers"
+ ]
+}

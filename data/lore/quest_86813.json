@@ -1,0 +1,76 @@
+{
+ "key": "quest:86813",
+ "type": "quest",
+ "name": "Potential Panacea",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   86813
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An elder has brewed a tincture that might halt the satyr's spreading blight. You are asked to carry Bramblesnap's Panacea to Furze, who has suffered long enough, and report what happens.",
+ "sections": [
+  {
+   "title": "A Hope Against the Blight",
+   "body": "In the camps, the satyr's blight keeps spreading, and the elder believes a new tincture could finally stop it. If the remedy works, those living in the camps could stand free of corruption. You are given Bramblesnap's Panacea to bring to Furze, and the elder waits to hear how he fares.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Outcome of the Trial",
+   "body": "Bramblesnap's Panacea fails when given to Furze, leaving the elder overcome with grief. Earlier trials on beasts did not end this way, and the elder wonders whether Furze was too weak or his corruption too far along. Furze may never recover, yet the elder refuses to abandon the research and vows to keep searching for the cure.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the elder want to give the panacea to Furze?",
+   "aliases": [
+    "why furze",
+    "who is furze",
+    "why give panacea to furze"
+   ],
+   "answer": "Furze has been suffering from the satyr's blight for a long time. The elder hopes Bramblesnap's Panacea will finally relieve him and prove the tincture can keep the camps free of corruption."
+  },
+  {
+   "q": "What is Bramblesnap's Panacea?",
+   "aliases": [
+    "what is the panacea",
+    "bramblesnap panacea",
+    "what is this tincture"
+   ],
+   "answer": "It is a tincture the elder hopes will cure the satyr's spreading blight. Even if the people must remain in their camps, the elder believes it could keep them free of corruption."
+  },
+  {
+   "q": "What are the camps dealing with?",
+   "aliases": [
+    "why are they in camps",
+    "what is the blight",
+    "satyr corruption"
+   ],
+   "answer": "The camps are threatened by the satyr's ever-expanding blight. The elder is trying to find a way for everyone there to stand strong and free of corruption."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blight",
+  "bramblesnap's panacea",
+  "camps",
+  "corruption",
+  "elder",
+  "furze",
+  "potential panacea",
+  "satyr",
+  "tincture"
+ ],
+ "related": [
+  "topic:satyr",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Potential Panacea"
+ ]
+}

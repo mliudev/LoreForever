@@ -1,0 +1,69 @@
+{
+ "key": "quest:84163",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84163
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge owes you something better for bringing her the device built by Mux. She asks for your Wildheart Belt and Wildheart Gloves so she can trade them for superior pieces. It is her way of keeping you invested in helping her.",
+ "sections": [
+  {
+   "title": "Deliana's Bargain in Ironforge",
+   "body": "You have already held up your end by delivering the device that Mux built. Now Deliana wants to see that you stay committed to saving her skin. She offers to take your Wildheart Belt and Wildheart Gloves in Ironforge and give you far better ones in return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Wildheart pieces?",
+   "aliases": [
+    "who is deliana",
+    "who wants wildheart belt",
+    "deliana ironforge"
+   ],
+   "answer": "Deliana in Ironforge is asking for the belt and gloves. She promises to trade them for superior pieces because you brought her the device built by Mux."
+  },
+  {
+   "q": "What does Deliana want in Ironforge?",
+   "aliases": [
+    "what items does deliana need",
+    "wildheart belt and gloves",
+    "what to bring deliana"
+   ],
+   "answer": "Deliana asks you to bring her a Wildheart Belt and a set of Wildheart Gloves. She will trade them for far better gear."
+  },
+  {
+   "q": "Why is Deliana offering better gear?",
+   "aliases": [
+    "why does deliana trade",
+    "why is she helping",
+    "deliana motive"
+   ],
+   "answer": "You kept your word by bringing her the device built by Mux. She believes a trade is in order to keep you interested in saving her skin."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliana",
+  "gear",
+  "ironforge",
+  "just compensation",
+  "mux",
+  "trade",
+  "wildheart belt",
+  "wildheart gloves"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:4970",
+ "type": "quest",
+ "name": "Frostsaber Provisions",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4970
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rivern Frostwind needs meat in Winterspring. He is asking you to gather five Shardtooth Meats and five Chillwind Meats and bring them to him.",
+ "sections": [
+  {
+   "title": "Provisions for Rivern Frostwind",
+   "body": "In Winterspring, Rivern Frostwind is looking for meat. He wants you to bring him five Shardtooth Meats and five Chillwind Meats. Both kinds of meat are what he needs from you there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the meat?",
+   "aliases": [
+    "who is this for",
+    "who asks for meat"
+   ],
+   "answer": "Rivern Frostwind is the one asking for the meat in Winterspring."
+  },
+  {
+   "q": "What meat does Rivern Frostwind need?",
+   "aliases": [
+    "what to collect",
+    "frostsaber provisions items"
+   ],
+   "answer": "He needs five Shardtooth Meats and five Chillwind Meats."
+  },
+  {
+   "q": "Where do you bring the meat?",
+   "aliases": [
+    "where is rivern frostwind",
+    "where to go"
+   ],
+   "answer": "You bring the meat to Rivern Frostwind in Winterspring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chillwind meat",
+  "frostsaber provisions",
+  "rivern frostwind",
+  "shardtooth meat",
+  "winterspring"
+ ],
+ "related": [
+  "npc:rivern-frostwind",
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Frostsaber Provisions"
+ ]
+}

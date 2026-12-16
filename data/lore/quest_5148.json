@@ -1,0 +1,79 @@
+{
+ "key": "quest:5148",
+ "type": "quest",
+ "name": "Tribal Leatherworking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5148
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Se'Jib in Stranglethorn Vale teaches the arts of Tribal Leatherworking to those who prove their craft. He asks you to bring him a Wild Leather Vest and a Wild Leather Helmet. Choosing this path closes the door to Dragonscale Leatherworking and Elemental Leatherworking.",
+ "sections": [
+  {
+   "title": "A Choice of Craft",
+   "body": "A Wild Leather Vest and a Wild Leather Helmet are what Se'Jib expects before he shares his craft in Stranglethorn Vale. Once you prove your skill with those pieces, the arts of Tribal Leatherworking open to you. Yet that commitment is final, for learning this tradition bars you from both Dragonscale Leatherworking and Elemental Leatherworking.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches Tribal Leatherworking?",
+   "aliases": [
+    "tribal leatherworking trainer",
+    "who is se'jib"
+   ],
+   "answer": "Se'Jib in Stranglethorn Vale teaches the arts of Tribal Leatherworking. He only shares this craft after you bring him a Wild Leather Vest and a Wild Leather Helmet."
+  },
+  {
+   "q": "What does Se'Jib want for Tribal Leatherworking?",
+   "aliases": [
+    "tribal leatherworking quest items",
+    "what to bring se'jib"
+   ],
+   "answer": "Se'Jib asks for a Wild Leather Vest and a Wild Leather Helmet. Bringing both pieces to him in Stranglethorn Vale grants you access to the Tribal Leatherworking arts."
+  },
+  {
+   "q": "Can I learn other leatherworking paths too?",
+   "aliases": [
+    "dragonscale or elemental",
+    "can i switch leatherworking"
+   ],
+   "answer": "No, completing Tribal Leatherworking prevents you from learning Dragonscale Leatherworking and Elemental Leatherworking. You must be sure this is the path you want before you commit to it."
+  },
+  {
+   "q": "Where is Se'Jib?",
+   "aliases": [
+    "se'jib location",
+    "where to turn in tribal leatherworking"
+   ],
+   "answer": "Se'Jib is in Stranglethorn Vale. You can bring your Wild Leather Vest and Wild Leather Helmet to him there."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dragonscale leatherworking",
+  "elemental leatherworking",
+  "leatherworking",
+  "se'jib",
+  "stranglethorn vale",
+  "tribal leatherworking",
+  "wild leather helmet",
+  "wild leather vest"
+ ],
+ "related": [
+  "zone:stranglethorn",
+  "quest:2856",
+  "quest:2857",
+  "quest:5141",
+  "quest:5144",
+  "quest:5143"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tribal Leatherworking"
+ ]
+}

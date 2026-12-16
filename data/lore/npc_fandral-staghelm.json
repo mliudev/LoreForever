@@ -3,10 +3,13 @@
  "type": "npc",
  "name": "Fandral Staghelm",
  "era": "classic",
- "zone": "teldrassil",
+ "zone": "darnassus",
  "meta": {
   "wiki": "Fandral Staghelm",
-  "refs": 3
+  "refs": 3,
+  "aliases": [
+   "Arch Druid Fandral Staghelm"
+  ]
  },
  "summary": "From the Cenarion Enclave in Darnassus, Fandral Staghelm leads the druids of the Cenarion Circle. With Malfurion Stormrage gone into the Emerald Dream, Fandral championed Teldrassil and a forceful Kaldorei resurgence, often clashing with High Priestess Tyrande Whisperwind.",
  "sections": [

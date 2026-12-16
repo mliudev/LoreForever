@@ -1,0 +1,78 @@
+{
+ "key": "quest:93551",
+ "type": "quest",
+ "name": "Praise",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93551
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A fading spirit in Mount Hyjal has found a memory strong enough to hold him here. Watching another spirit by the lake reminded him of two friends competing to skip rocks across the water. Now he asks you to meet him at Mourning's Rest, beside a broken cannon near a ruined cliffside tower.",
+ "sections": [
+  {
+   "title": "A Memory by the Lake",
+   "body": "You have already helped the Veteran of the Third War with his fading wishes. That kindness, and the sight of two friends' memory by the water, gave him a hold on the living world. He recalls the site of his last battle in Mount Hyjal. With the Embroidered Scabbard in hand, you are to join him at Mourning's Rest, where a destroyed tower overlooks the cliff.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is the ghost asking to meet me?",
+   "aliases": [
+    "who is the veteran",
+    "who is this spirit",
+    "praise quest giver"
+   ],
+   "answer": "He is a Veteran of the Third War whose spirit lingers in Mount Hyjal. His presence clings to memories of his strongest bonds with the living."
+  },
+  {
+   "q": "Why did he remember the lake?",
+   "aliases": [
+    "why skip rocks",
+    "lake spirit memory",
+    "two friends throwing"
+   ],
+   "answer": "The sight of another spirit at the lake stirred a memory of two friends competing to see who could throw further. They never managed to skip a rock from one side to the other."
+  },
+  {
+   "q": "Where is Mourning's Rest?",
+   "aliases": [
+    "where to meet the veteran",
+    "broken cannon location",
+    "destroyed tower cliff"
+   ],
+   "answer": "Mourning's Rest lies in Mount Hyjal, at the site of the veteran's last battle. You will find him beside a broken cannon near a destroyed tower on the cliff."
+  },
+  {
+   "q": "How do I meet him there?",
+   "aliases": [
+    "embroidered scabbard use",
+    "how to summon veteran"
+   ],
+   "answer": "Use the Embroidered Scabbard near the broken cannon in Mourning's Rest to meet the Veteran of the Third War."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "broken cannon",
+  "destroyed tower",
+  "embroidered scabbard",
+  "mount hyjal",
+  "mourning's rest",
+  "praise",
+  "veteran of the third war"
+ ],
+ "related": [
+  "subzone:mourning-s-rest",
+  "zone:hyjal",
+  "topic:third-war"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Praise"
+ ]
+}

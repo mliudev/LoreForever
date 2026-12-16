@@ -1,0 +1,70 @@
+{
+ "key": "quest:97411",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97411
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Orgrimmar, Mokvar offers to trade a rare piece of armor for an ordinary set of bracers. He needs venom from the spiders and scorpions of Silithus, along with twenty gold and a pair of Lightforge Bracers. If you bring him what he asks for, the trade is yours.",
+ "sections": [
+  {
+   "title": "Venom from Silithus",
+   "body": "Mokvar waits in Orgrimmar with a piece of armor unlike anything you have seen. To earn it, you must gather fifteen samples of venom from the spiders and scorpions that roam Silithus. He also asks for twenty gold coins and a set of Lightforge Bracers to complete the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "who is mokvar",
+    "mokvar orgrimmar",
+    "quest giver"
+   ],
+   "answer": "Mokvar is in Orgrimmar, offering to trade a rare piece of armor for venom from Silithus, twenty gold, and Lightforge Bracers."
+  },
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "what do i need",
+    "mokvar items",
+    "an earnest proposition items"
+   ],
+   "answer": "Mokvar asks for fifteen Silithus Venom Samples, twenty gold, and a set of Lightforge Bracers."
+  },
+  {
+   "q": "Where does the venom come from?",
+   "aliases": [
+    "silithus venom",
+    "where to get venom",
+    "spiders and scorpions"
+   ],
+   "answer": "The venom comes from the spiders and scorpions that live in Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an earnest proposition",
+  "armor",
+  "lightforge bracers",
+  "mokvar",
+  "orgrimmar",
+  "silithus",
+  "venom"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

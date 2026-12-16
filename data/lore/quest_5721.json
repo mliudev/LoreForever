@@ -1,0 +1,70 @@
+{
+ "key": "quest:5721",
+ "type": "quest",
+ "name": "The Battle of Darrowshire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5721
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Darrowshire's town square awaits the Relic Bundle, and you are called to stand in the battle ahead. Davil Lightfire and Captain Redpath need protection while Horgus and Redpath the Corrupted are faced. Afterward, the spirit of Joseph Redpath and Pamela at her home await your word.",
+ "sections": [
+  {
+   "title": "Standing at Darrowshire Square",
+   "body": "You bring the Relic Bundle to Darrowshire's town square as the fighting begins. Davil Lightfire holds the line until Horgus falls. Captain Redpath stands alongside him until Redpath the Corrupted appears, and defeating that foe falls to you. When the square clears, Joseph Redpath's spirit appears before you return to Pamela at her home.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I place the Relic Bundle?",
+   "aliases": [
+    "where relic bundle",
+    "relic bundle location",
+    "darrowshire square"
+   ],
+   "answer": "You place the Relic Bundle at the Darrowshire town square."
+  },
+  {
+   "q": "Who needs protection during the fighting?",
+   "aliases": [
+    "who to protect",
+    "davil lightfire",
+    "captain redpath"
+   ],
+   "answer": "Davil Lightfire needs protection until Horgus falls, and Captain Redpath needs protection until Redpath the Corrupted appears."
+  },
+  {
+   "q": "Who do I speak with after Redpath the Corrupted is defeated?",
+   "aliases": [
+    "who to talk to after",
+    "joseph redpath",
+    "pamela home"
+   ],
+   "answer": "You speak with the spirit of Joseph Redpath at the town square, then speak with Pamela at her home."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battle of darrowshire",
+  "captain redpath",
+  "darrowshire",
+  "davil lightfire",
+  "horgus",
+  "joseph redpath",
+  "pamela",
+  "redpath the corrupted",
+  "relic bundle"
+ ],
+ "related": [
+  "subzone:darrowshire"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Battle of Darrowshire"
+ ]
+}

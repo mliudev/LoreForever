@@ -25,6 +25,7 @@ ns.Own = Own
 local ID_MAX, COUNT_MAX, STEPS_MAX = 0xFFFFF, 0xFFF, 0xFFF
 local GCD = 1.5   -- seconds: a cooldown this short is the global one, not the item's own
 local GEAR_SYNC_EVERY, GEAR_GEN_MAX = 30, 4095
+local COOLDOWN_SYNC_EVERY, READY_TOLERANCE = 2, 5
 
 local function try(fn, ...)
   if type(fn) ~= "function" then return nil end
@@ -41,6 +42,7 @@ local carried = {}        -- { [id] = changedAt[id] } as last carried round the 
 local queue, pos = nil, 0 -- this ask's pages and the place of the one up now
 local passive, ppos = {}, 0 -- passive bag/gear delta pages trickled between asks (LOR-1769 Wave A1b)
 local lastGearSync, gearGen = -math.huge, 0
+local lastCooldowns, lastCooldownSync = {}, -math.huge
 
 -- Whether the Willo on this PC reads these pages (LoreForeverJourneyData.skyOwn, written by Willo).
 function Own.FromWillo()
@@ -95,6 +97,7 @@ function Own.Baseline(stock)
   end
   base, changedAt, carried, queue, pos, passive, ppos = { bags = bags, gear = gear }, {}, {}, nil, 0, {}, 0
   lastGearSync, gearGen = -math.huge, 0
+  lastCooldowns, lastCooldownSync = {}, -math.huge
   bagsSeen = bagCounts()
   lastGear = worn()
   local t = now()
@@ -149,15 +152,20 @@ function Own.Start()
   if not base then return end
   Own.BagsChanged()
   local ready, slots, kinds, seen = {}, {}, {}, {}
-  local gear = worn()
+  local gear, t = worn(), now()
   lastGear = gear
-  lastGearSync = now()
+  lastGearSync = t
+  lastCooldowns = {}
+  lastCooldownSync = t
   for slot = 1, 19 do
     local id = gear[slot]
     if id > 0 and id <= ID_MAX and not seen[id] then
       seen[id] = true
       local left = itemLeft(id, slot)
-      if left then ready[#ready + 1] = readyPage(id, left) end
+      if left then
+        ready[#ready + 1] = readyPage(id, left)
+        lastCooldowns[id] = { readyAt = t + left, steps = math.min(STEPS_MAX, math.ceil(left / 10)) }
+      end
     end
     if id ~= (base.gear[slot] or 0) and id <= ID_MAX then slots[#slots + 1] = page(25, slot * 134217728 + id * 128) end
   end
@@ -165,7 +173,10 @@ function Own.Start()
     if not seen[id] and id <= ID_MAX then
       seen[id] = true
       local left = itemLeft(id)
-      if left then ready[#ready + 1] = readyPage(id, left) end
+      if left then
+        ready[#ready + 1] = readyPage(id, left)
+        lastCooldowns[id] = { readyAt = t + left, steps = math.min(STEPS_MAX, math.ceil(left / 10)) }
+      end
     end
   end
   for id, at in pairs(changedAt) do if id <= ID_MAX then kinds[#kinds + 1] = { id, at } end end
@@ -269,18 +280,81 @@ function Own.EmitGear()
   if diff then Own.SyncGear({ wake = true }) end
 end
 
--- Periodic passive gear convergence while the sky is already showing (called from Strip's scheduler, never wakes a hidden sky).
+local function collectCooldowns()
+  local out, seen, gear = {}, {}, worn()
+  for slot = 1, 19 do
+    local id = gear[slot]
+    if id > 0 and id <= ID_MAX and not seen[id] then
+      seen[id] = true
+      local left = itemLeft(id, slot)
+      if left then out[id] = left end
+    end
+  end
+  for id in pairs(bagCounts()) do
+    if id <= ID_MAX and not seen[id] then
+      seen[id] = true
+      local left = itemLeft(id)
+      if left then out[id] = left end
+    end
+  end
+  return out
+end
+
+-- Passive item-cooldown deltas on BAG_UPDATE_COOLDOWN and Own.Tick: emits 0xDA only when an item enters,
+-- significantly updates, or clears a notable cooldown (> GCD), never interfering with an active Own.Start queue.
+function Own.EmitCooldowns(opts)
+  if queue or not base or not (ns.Strip and ns.Strip.On and ns.Strip.On()) or not Own.FromWillo() then return false end
+  local t = now()
+  local current = collectCooldowns()
+  local updates = {}
+  for id, left in pairs(current) do
+    local readyAt = t + left
+    local prev = lastCooldowns[id]
+    local steps = math.min(STEPS_MAX, math.ceil(left / 10))
+    if not prev or (math.abs(readyAt - prev.readyAt) > READY_TOLERANCE
+        and not (steps == STEPS_MAX and prev.steps == STEPS_MAX)) then
+      updates[#updates + 1] = { id = id, left = left, readyAt = readyAt, steps = steps }
+    end
+  end
+  for id in pairs(lastCooldowns) do
+    if not current[id] then
+      updates[#updates + 1] = { id = id, left = 0 }
+    end
+  end
+  lastCooldownSync = t
+  if #updates == 0 then return false end
+  table.sort(updates, function(a, b) return a.id < b.id end)
+  for _, u in ipairs(updates) do
+    queuePassive("cd:" .. u.id, { key = "cd:" .. u.id, page = readyPage(u.id, u.left) })
+    if u.left > 0 then
+      lastCooldowns[u.id] = { readyAt = u.readyAt, steps = u.steps }
+    else
+      lastCooldowns[u.id] = nil
+    end
+  end
+  if opts and opts.wake then wakeStrip() end
+  return true
+end
+
+-- Periodic passive gear and cooldown convergence while the sky is already showing (never wakes a hidden sky).
 function Own.Tick()
-  if not queue and base and not Own.Pending() and now() - lastGearSync >= GEAR_SYNC_EVERY then
+  if queue or not base or Own.Pending() then return end
+  local t = now()
+  if t - lastGearSync >= GEAR_SYNC_EVERY then
     Own.SyncGear({ wake = false })
+  end
+  if t - lastCooldownSync >= COOLDOWN_SYNC_EVERY then
+    Own.EmitCooldowns({ wake = false })
   end
 end
 
 if ns.World and ns.World.Listen then
   ns.World.Listen("BAG_UPDATE_DELAYED", function() pcall(Own.EmitBags) end)
   ns.World.Listen("PLAYER_EQUIPMENT_CHANGED", function() pcall(Own.EmitGear) end)
+  ns.World.Listen("BAG_UPDATE_COOLDOWN", function() pcall(Own.EmitCooldowns, { wake = true }) end)
   ns.World.Listen("PLAYER_ENTERING_WORLD", function()
     lastGearSync = -math.huge
+    lastCooldownSync = -math.huge
     if base and hasGearDiff(worn()) then pcall(Own.SyncGear, { wake = true }) end
   end)
 end

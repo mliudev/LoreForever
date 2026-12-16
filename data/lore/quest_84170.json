@@ -1,0 +1,64 @@
+{
+ "key": "quest:84170",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84170
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge is ready to pay you back for your help so far. You have already brought her the device built by Mux. Now she offers to trade your Belt of Valor and Gauntlets of Valor for far finer armor.",
+ "sections": [
+  {
+   "title": "The Bargain in Ironforge",
+   "body": "Your work for Deliana has earned her trust, and she wants to keep you invested in saving her skin. In Ironforge, she asks you to bring her a Belt of Valor and a set of Gauntlets of Valor. In return, she promises far superior pieces of armor, though she is holding back her best gear until your work for her is finished.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is offering this trade?",
+   "aliases": [
+    "who is deliana",
+    "who gives this quest"
+   ],
+   "answer": "Deliana, who is waiting in Ironforge, offers the trade. She wants to keep you interested in helping her save her skin."
+  },
+  {
+   "q": "What does Deliana want in exchange?",
+   "aliases": [
+    "what items to bring",
+    "deliana trade items"
+   ],
+   "answer": "Deliana asks for a Belt of Valor and a set of Gauntlets of Valor. She promises to give you far superior pieces in return."
+  },
+  {
+   "q": "Why is Deliana offering better armor now?",
+   "aliases": [
+    "why is deliana rewarding me",
+    "mux device"
+   ],
+   "answer": "You kept your word and brought her the device built by Mux. She believes a trade of better armor is in order to keep you working to save her skin, though she holds back her best pieces until your work is done."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "belt of valor",
+  "deliana",
+  "gauntlets of valor",
+  "ironforge",
+  "just compensation",
+  "mux"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

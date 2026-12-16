@@ -1,0 +1,70 @@
+{
+ "key": "quest:97175",
+ "type": "quest",
+ "name": "Due Sacrifice",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97175
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Danitha sends you to Orgrimmar to buy High Priest Zayus's exorcism censer. You need the censer for a worthy cause, and Zayus expects a donation of one hundred and fifty gold in return.",
+ "sections": [
+  {
+   "title": "A Censer in Orgrimmar",
+   "body": "High Priest Zayus holds a special exorcism censer in Orgrimmar, and Danitha has already sent word that you are coming for it. Securing the censer requires a donation of one hundred and fifty gold. Zayus promises the coin will go to good work, since there are always mouths to feed and clothes to mend.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the censer?",
+   "aliases": [
+    "who sent me",
+    "who is danitha",
+    "quest giver"
+   ],
+   "answer": "Danitha sends you to Orgrimmar to acquire High Priest Zayus's exorcism censer."
+  },
+  {
+   "q": "Where is High Priest Zayus?",
+   "aliases": [
+    "where zayus",
+    "zayus location",
+    "where to go"
+   ],
+   "answer": "High Priest Zayus is in Orgrimmar."
+  },
+  {
+   "q": "Why does Zayus want gold?",
+   "aliases": [
+    "why 150 gold",
+    "zayus donation",
+    "why pay zayus"
+   ],
+   "answer": "Zayus asks for one hundred and fifty gold as a donation for parting with his censer. He says the coin will help feed people and mend clothes."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "danitha",
+  "donation",
+  "due sacrifice",
+  "exorcism censer",
+  "high priest zayus",
+  "orgrimmar",
+  "zayus"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "topic:priest",
+  "quest:2380"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Due Sacrifice"
+ ]
+}

@@ -6,7 +6,10 @@
  "zone": "hillsbrad",
  "meta": {
   "wiki": "Marcus Redpath",
-  "refs": 4
+  "refs": 4,
+  "aliases": [
+   "Marshal Redpath"
+  ]
  },
  "summary": "In Southshore, Marshal Marcus Redpath rallies patrols and bounty hunters to hold Lordaeron’s last southern coastal bastion. Ogres, murlocs, and naga press against the town.",
  "sections": [

@@ -1,0 +1,89 @@
+{
+ "key": "quest:97169",
+ "type": "quest",
+ "name": "The Darkreaver Menace",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97169
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Eldrun Stormbreaker in Ironforge's Forlorn Caverns wants Death Knight Darkreaver dead. Darkreaver rules the Great Ossuary in Scholomance and threatens to bend the spirit realm to his will. With the divination scryer you helped craft, you can draw him out and end the danger.",
+ "sections": [
+  {
+   "title": "The Threat in Scholomance",
+   "body": "Deep in Scholomance, Death Knight Darkreaver holds sway over the Great Ossuary. He means to twist the spirit realm to serve his own ends. Eldrun Stormbreaker, waiting in the Forlorn Caverns of Ironforge, seeks his head to undo the harm already done to the spirits.",
+   "spoiler": 0
+  },
+  {
+   "title": "Calling Out the Knight",
+   "body": "You carry the divination scryer you helped make into the basement of the Great Ossuary. Activating it at the heart of the chamber will summon Darkreaver's spirit minions. Once those spirits fall, the death knight himself will step forward to face you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Death Knight Darkreaver?",
+   "aliases": [
+    "who is darkreaver",
+    "darkreaver lore",
+    "what does darkreaver do"
+   ],
+   "answer": "Death Knight Darkreaver rules over the Great Ossuary in Scholomance. He threatens to twist the spirit realm to do his own bidding."
+  },
+  {
+   "q": "Why does Eldrun Stormbreaker want Darkreaver's head?",
+   "aliases": [
+    "why kill darkreaver",
+    "eldrun stormbreaker",
+    "spirit realm damage"
+   ],
+   "answer": "Eldrun Stormbreaker says only Darkreaver's death will reverse the damage done to the spirit realm."
+  },
+  {
+   "q": "How do I summon Death Knight Darkreaver?",
+   "aliases": [
+    "how to summon darkreaver",
+    "divination scryer",
+    "great ossuary basement"
+   ],
+   "answer": "You use the divination scryer in the heart of the Great Ossuary's basement in Scholomance. That calls forth his spirit minions, and defeating them brings out Darkreaver himself."
+  },
+  {
+   "q": "Where do I bring Darkreaver's head?",
+   "aliases": [
+    "where is eldrun stormbreaker",
+    "forlorn caverns ironforge",
+    "where to go after"
+   ],
+   "answer": "You bring Darkreaver's head to Eldrun Stormbreaker in the Forlorn Caverns of Ironforge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "death knight darkreaver",
+  "divination scryer",
+  "eldrun stormbreaker",
+  "forlorn caverns",
+  "great ossuary",
+  "ironforge",
+  "scholomance",
+  "spirit realm",
+  "the darkreaver menace"
+ ],
+ "related": [
+  "subzone:scholomance-classic",
+  "zone:ironforge",
+  "subzone:forlorn-cavern",
+  "quest:7646",
+  "quest:2992",
+  "quest:94768"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Darkreaver Menace"
+ ]
+}

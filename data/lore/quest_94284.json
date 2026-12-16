@@ -1,0 +1,62 @@
+{
+ "key": "quest:94284",
+ "type": "quest",
+ "name": "Craftsman's Writ: Catseye Ultra Goggles",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94284
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A hunter in the woods needs Catseye Ultra Goggles to spot prowling beasts. Predators skulk through the trees, and sharp sight is hard to keep.",
+ "sections": [
+  {
+   "title": "Sharp Eyes in the Woods",
+   "body": "You are asked to bring Catseye Ultra Goggles to a hunter waiting in the woods. With so many predators hiding among the trees, keeping a clear watch has grown difficult. The goggles are a long-awaited delivery meant to help spot danger before it strikes.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the Catseye Ultra Goggles for?",
+   "aliases": [
+    "why catseye ultra goggles",
+    "goggles purpose"
+   ],
+   "answer": "They help a hunter keep sharp eyes while watching for predators in the woods."
+  },
+  {
+   "q": "Why does the hunter need help?",
+   "aliases": [
+    "what is the problem",
+    "why trouble in woods"
+   ],
+   "answer": "Many predators skulk through the woods, making it hard to keep watch."
+  },
+  {
+   "q": "What is this craftsman's writ asking for?",
+   "aliases": [
+    "craftsman writ goggles",
+    "what do i bring"
+   ],
+   "answer": "It calls for delivering Catseye Ultra Goggles to the hunter in the woods."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "catseye ultra goggles",
+  "craftsman's writ",
+  "goggles",
+  "hunter",
+  "predators",
+  "woods"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Catseye Ultra Goggles"
+ ]
+}

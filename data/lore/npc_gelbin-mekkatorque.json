@@ -6,7 +6,10 @@
  "zone": "ironforge",
  "meta": {
   "wiki": "Gelbin Mekkatorque",
-  "refs": 2
+  "refs": 2,
+  "aliases": [
+   "High Tinker Mekkatorque"
+  ]
  },
  "summary": "In Tinker Town, Gelbin Mekkatorque leads the gnomes who live in exile in Ironforge. His inventions include the mechanostrider and the Deeprun Tram, and he guides the effort to reclaim Gnomeregan.",
  "sections": [

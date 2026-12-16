@@ -1,0 +1,72 @@
+{
+ "key": "quest:8430",
+ "type": "quest",
+ "name": "Battle of Warsong Gulch",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8430
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Horde Warbringer outside the battlegrounds calls for proof of your deeds in Warsong Gulch. Bring three Warsong Gulch Marks of Honor to show what you have fought for.",
+ "sections": [
+  {
+   "title": "Marks for the Warbringer",
+   "body": "You are asked to gather three Warsong Gulch Marks of Honor and carry them to a Horde Warbringer. The Warbringer waits outside the battlegrounds for warriors returning from the fighting.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I bring the marks to?",
+   "aliases": [
+    "who wants the marks",
+    "where is the warbringer",
+    "horde warbringer"
+   ],
+   "answer": "You bring them to a Horde Warbringer waiting outside the battlegrounds."
+  },
+  {
+   "q": "How many Warsong Gulch Marks of Honor do I need?",
+   "aliases": [
+    "how many marks",
+    "marks of honor needed",
+    "warsong gulch marks"
+   ],
+   "answer": "You need three Warsong Gulch Marks of Honor."
+  },
+  {
+   "q": "Where do these marks come from?",
+   "aliases": [
+    "where to get marks",
+    "warsong gulch marks of honor"
+   ],
+   "answer": "They are Warsong Gulch Marks of Honor, earned in Warsong Gulch."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a member of the Horde, you answer the call of a Horde Warbringer outside the battlegrounds."
+  }
+ ],
+ "keywords": [
+  "battle of warsong gulch",
+  "battlegrounds",
+  "horde",
+  "horde warbringer",
+  "warsong gulch",
+  "warsong gulch mark of honor"
+ ],
+ "related": [
+  "zone:warsonggulch",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Battle of Warsong Gulch"
+ ]
+}

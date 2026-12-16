@@ -6,7 +6,10 @@
  "zone": "barrens",
  "meta": {
   "wiki": "Monte Gazlowe",
-  "refs": 5
+  "refs": 5,
+  "aliases": [
+   "Gazlowe"
+  ]
  },
  "summary": "At Ratchet, Monte Gazlowe keeps the port open to traders from every side. He founded the town with the fortune he earned as the Horde’s chief engineer during the building of Durotar and Orgrimmar.",
  "sections": [

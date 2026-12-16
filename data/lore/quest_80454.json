@@ -1,0 +1,75 @@
+{
+ "key": "quest:80454",
+ "type": "quest",
+ "name": "One Last Drop",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   80454
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A modified talisman is ready to serve as bait in a trap near Pyrewood Village. Following Fahrad's instructions, your contact has altered the piece and needs you to leave it in Caius' dead drop at a nearby cabin. You have delivered other artifacts there before, and once this one is in place, the rest is out of your hands.",
+ "sections": [
+  {
+   "title": "Bait in the Cabin",
+   "body": "The trap is set, and only the final delivery remains. Following Fahrad's instructions, your contact has prepared a modified talisman to draw out their quarry. You have carried other artifacts to this spot before, so you know the way to the cabin near Pyrewood Village. Once you place the talisman inside the empty chest at Caius' dead drop, your part is done and what follows is out of your hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Caius' dead drop?",
+   "aliases": [
+    "where is the dead drop",
+    "caius dead drop location"
+   ],
+   "answer": "Caius' dead drop is a chest inside a cabin near Pyrewood Village."
+  },
+  {
+   "q": "Why am I leaving a talisman in the chest?",
+   "aliases": [
+    "why leave the talisman",
+    "what is the modified talisman for"
+   ],
+   "answer": "The modified talisman is bait for a trap, altered according to Fahrad's instructions."
+  },
+  {
+   "q": "Who designed the changes to the talisman?",
+   "aliases": [
+    "who is fahrad",
+    "who modified the talisman"
+   ],
+   "answer": "Fahrad provided the instructions for modifying the talisman, and your contact carried out the work."
+  },
+  {
+   "q": "What happens after I place the talisman?",
+   "aliases": [
+    "what happens next",
+    "one last drop ending"
+   ],
+   "answer": "Once you leave the modified talisman in the empty chest, your part is finished and what follows is out of your hands for now."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cabin",
+  "caius",
+  "dead drop",
+  "fahrad",
+  "modified talisman",
+  "one last drop",
+  "pyrewood village",
+  "trap"
+ ],
+ "related": [
+  "subzone:pyrewood-village",
+  "quest:94858"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: One Last Drop"
+ ]
+}

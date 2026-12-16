@@ -1,0 +1,69 @@
+{
+ "key": "quest:96529",
+ "type": "quest",
+ "name": "A Shaw Deal",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96529
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An SI:7 agent needs you to carry the Blackthorne Information to Master Mathias Shaw in Stormwind. Your earlier scouting helped their work, and now the report must reach the capital. The agent stays behind to set up further plans and expects your silence about their presence.",
+ "sections": [
+  {
+   "title": "Word for Stormwind",
+   "body": "In Stormwind, Master Mathias Shaw waits for the Blackthorne Information you have been asked to deliver. An SI:7 operative has relied on your scouting and now counts on you to keep their work quiet. They remain in the field to prepare their next moves, so no one else may learn of their presence or SI:7's hand in it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I bringing this information to?",
+   "aliases": [
+    "who is mathias shaw",
+    "where do I take the report",
+    "who gets the information"
+   ],
+   "answer": "You are bringing the Blackthorne Information to Master Mathias Shaw in Stormwind. An SI:7 agent is sending the report back to him after your scouting."
+  },
+  {
+   "q": "Why do I have to keep this secret?",
+   "aliases": [
+    "why be quiet",
+    "why not tell anyone",
+    "secrecy si7"
+   ],
+   "answer": "The agent is still setting up operations and has plans to keep on track. Speaking of their presence, their activities, or SI:7's involvement could disrupt that work."
+  },
+  {
+   "q": "What is in the report?",
+   "aliases": [
+    "what is the blackthorne information",
+    "blackthorne report",
+    "what am I carrying"
+   ],
+   "answer": "You are carrying the Blackthorne Information gathered during SI:7's scouting efforts. Master Mathias Shaw in Stormwind is waiting to receive it."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackthorne",
+  "mathias shaw",
+  "scouting",
+  "secret",
+  "shaw",
+  "si:7",
+  "stormwind"
+ ],
+ "related": [
+  "npc:mathias-shaw",
+  "quest:2300"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Shaw Deal"
+ ]
+}

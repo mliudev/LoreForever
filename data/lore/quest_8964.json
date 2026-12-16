@@ -1,0 +1,66 @@
+{
+ "key": "quest:8964",
+ "type": "quest",
+ "name": "Components of Importance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8964
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley, inside Blackrock Mountain, seeks a Brilliant Sword of Zealotry. He asks you to retrieve the blade and bring it back to him there.",
+ "sections": [
+  {
+   "title": "A Blade for Bodley",
+   "body": "You are asked to recover a Brilliant Sword of Zealotry and carry it back to Bodley. He waits inside Blackrock Mountain for the blade's return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the sword?",
+   "aliases": [
+    "who gives this quest",
+    "who wants the sword",
+    "bodley"
+   ],
+   "answer": "Bodley is the one asking for the Brilliant Sword of Zealotry. He waits inside Blackrock Mountain."
+  },
+  {
+   "q": "What do I need to find?",
+   "aliases": [
+    "what sword",
+    "brilliant sword of zealotry",
+    "quest item"
+   ],
+   "answer": "You are looking for a Brilliant Sword of Zealotry. Once you have it, you bring it back to Bodley."
+  },
+  {
+   "q": "Where is Bodley?",
+   "aliases": [
+    "where to return sword",
+    "bodley location",
+    "blackrock mountain"
+   ],
+   "answer": "Bodley is inside Blackrock Mountain. You return there with the Brilliant Sword of Zealotry."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "bodley",
+  "brilliant sword of zealotry",
+  "components of importance",
+  "sword"
+ ],
+ "related": [
+  "subzone:blackrock-mountain"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Components of Importance"
+ ]
+}

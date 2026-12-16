@@ -1,0 +1,85 @@
+{
+ "key": "quest:84138",
+ "type": "quest",
+ "name": "Frosty Favors",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84138
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Doctor Sebastian Jurgens needs an arcane book back to finish his latest experiment. He lent the book of formulas to his old colleague Nami, who now works in Winterspring. You are headed north to explain the situation and ask for its return.",
+ "sections": [
+  {
+   "title": "The Missing Formulas",
+   "body": "Sebastian Jurgens leads the Deepsea Exploration and Liquefaction Technologies Alliance, and his new device is almost ready. He is building it to locate resource-rich dimensions. To finish the work, he needs a book of arcane formulas he once lent to Nami. She continues her research in Winterspring, so you are traveling there to speak with her.",
+   "spoiler": 0
+  },
+  {
+   "title": "Meeting Nami",
+   "body": "Nami has no intention of returning Doctor Jurgens's book right away. When you bring up Sebastian's request, she calls him a piece of work and refuses to say where the formulas are. Still, she does not turn you away empty-handed, and she suggests that the two of you might make a deal.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Doctor Jurgens?",
+   "aliases": [
+    "who is sebastian jurgens",
+    "doctor jurgens",
+    "who is asking for the book"
+   ],
+   "answer": "Doctor Sebastian Jurgens is the founder, chief engineer, and lead researcher of the Deepsea Exploration and Liquefaction Technologies Alliance. He is currently working on an experimental device to locate resource-rich dimensions."
+  },
+  {
+   "q": "What does Doctor Jurgens need?",
+   "aliases": [
+    "what book does he want",
+    "why does he need the book",
+    "arcane formulas book"
+   ],
+   "answer": "He needs a book of arcane formulas that he lent to his old colleague, Nami. Without it, he cannot finish building his new dimensional device."
+  },
+  {
+   "q": "Where is Nami?",
+   "aliases": [
+    "where to find nami",
+    "nami location",
+    "who is nami"
+   ],
+   "answer": "Nami is an old colleague of Doctor Jurgens. She continues her own research in Winterspring."
+  },
+  {
+   "q": "What does Doctor Jurgens offer in return?",
+   "aliases": [
+    "what do i get",
+    "published contributor",
+    "what is offered"
+   ],
+   "answer": "If you retrieve the book of arcane formulas for him, Doctor Jurgens promises to include you as a published contributor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcane formulas",
+  "deepsea exploration",
+  "dimensions",
+  "doctor jurgens",
+  "frosty favors",
+  "nami",
+  "sebastian jurgens",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring",
+  "quest:1072",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Frosty Favors"
+ ]
+}

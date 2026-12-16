@@ -1,0 +1,77 @@
+{
+ "key": "quest:6801",
+ "type": "quest",
+ "name": "Lokholar the Ice Lord",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6801
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An emissary from Thunder Bluff seeks blood to summon Lokholar the Ice Lord against the Stormpike army. Cairne has sent this aide to help the Frostwolf Clan in a desperate hour. You are asked to slay their foes and gather enough blood for the summoning ritual. Once the elemental lord is loosed upon the Stormpike forces, victory will follow.",
+ "sections": [
+  {
+   "title": "Blood for the Ritual",
+   "body": "Cairne has sent an aide from Thunder Bluff to stand with the Frostwolf Clan in these hard times. Now the Frostwolf forces need the blood of their enemies to begin a summoning ritual. You are called upon to strike down those foes and bring their blood back. When enough has been gathered, Lokholar the Ice Lord can be loosed upon the Stormpike army to secure victory.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the blood?",
+   "aliases": [
+    "who gives this quest",
+    "who sent the emissary"
+   ],
+   "answer": "An emissary from Thunder Bluff is asking for it, sent by Cairne to assist the Frostwolf Clan."
+  },
+  {
+   "q": "Why does the Frostwolf Clan need enemy blood?",
+   "aliases": [
+    "why collect blood",
+    "what is the blood for"
+   ],
+   "answer": "The blood is needed to begin the ritual that will summon Lokholar the Ice Lord."
+  },
+  {
+   "q": "Who is Lokholar the Ice Lord?",
+   "aliases": [
+    "what is lokholar",
+    "who is the ice lord"
+   ],
+   "answer": "Lokholar the Ice Lord is an elemental lord to be loosed upon the Stormpike army."
+  },
+  {
+   "q": "Why is Thunder Bluff helping the Frostwolf Clan?",
+   "aliases": [
+    "why is cairne helping",
+    "thunder bluff frostwolf"
+   ],
+   "answer": "Cairne sent aid from Thunder Bluff to support the Frostwolf Clan during these dire times."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blood",
+  "cairne",
+  "elemental lord",
+  "frostwolf clan",
+  "ice lord",
+  "lokholar",
+  "ritual",
+  "stormpike",
+  "summoning",
+  "thunder bluff"
+ ],
+ "related": [
+  "zone:thunderbluff",
+  "quest:81885"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Lokholar the Ice Lord"
+ ]
+}

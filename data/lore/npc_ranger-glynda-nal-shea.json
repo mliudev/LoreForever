@@ -6,7 +6,10 @@
  "zone": "darkshore",
  "meta": {
   "wiki": "Ranger Glynda Nal'Shea",
-  "refs": 4
+  "refs": 4,
+  "aliases": [
+   "Sentinel Glynda Nal'Shea"
+  ]
  },
  "summary": "Near Auberdine, Ranger Glynda Nal'Shea keeps watch over Darkshore. She sends travelers against dangers on the coast and to investigate strange signs.",
  "sections": [

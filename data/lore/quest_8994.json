@@ -1,0 +1,66 @@
+{
+ "key": "quest:8994",
+ "type": "quest",
+ "name": "Final Preparations",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8994
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley waits inside Blackrock Mountain for supplies. He asks you to gather forty Blackrock Bracers and bring him a Flask of Supreme Power. Once you have them, you are to return to him inside the mountain.",
+ "sections": [
+  {
+   "title": "Supplies for Bodley",
+   "body": "Forty Blackrock Bracers and a Flask of Supreme Power are what Bodley needs. He is waiting inside Blackrock Mountain for you to bring both to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for these supplies?",
+   "aliases": [
+    "who gives this",
+    "who is bodley",
+    "who wants bracers"
+   ],
+   "answer": "Bodley is the one waiting for the supplies inside Blackrock Mountain."
+  },
+  {
+   "q": "What do I need to bring Bodley?",
+   "aliases": [
+    "what does bodley want",
+    "what items needed",
+    "final preparations items"
+   ],
+   "answer": "You need forty Blackrock Bracers and a Flask of Supreme Power."
+  },
+  {
+   "q": "Where do I find Bodley?",
+   "aliases": [
+    "bodley location",
+    "where is bodley",
+    "where to bring bracers"
+   ],
+   "answer": "Bodley is inside Blackrock Mountain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock bracers",
+  "blackrock mountain",
+  "bodley",
+  "final preparations",
+  "flask of supreme power"
+ ],
+ "related": [
+  "subzone:blackrock-mountain"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Final Preparations"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:81944",
+ "type": "quest",
+ "name": "A Newly Discovered Purpose...",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81944
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A seeker of knowledge has returned from a mountain with a totem meant for you. At a giant stone of light that fell from the sky, An'she granted them a new purpose and a vision of this meeting. They ask you to take the totem and use it in service of An'she and the light.",
+ "sections": [
+  {
+   "title": "A Vision at the Stone",
+   "body": "Up on a nearby mountain lies a giant stone of light, fallen from the sky. A traveler who came to this land seeking knowledge climbed to it and stayed in contemplation. There, An'she gave them a new sense of purpose and a vision of speaking with you. Now they offer you a totem from that vision, asking that you use it well in service of An'she and the light.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where did the totem come from?",
+   "aliases": [
+    "totem origin",
+    "who gave the totem",
+    "what is this totem"
+   ],
+   "answer": "A seeker of knowledge received a vision of giving it to you while contemplating at a giant stone of light on a nearby mountain. They ask you to use it in service of An'she and the light."
+  },
+  {
+   "q": "What is the stone on the mountain?",
+   "aliases": [
+    "stone of light",
+    "fallen stone",
+    "mountain stone"
+   ],
+   "answer": "It is a giant stone of light that fell from the sky. Contemplating there brought the traveler a new purpose and a vision of meeting you."
+  },
+  {
+   "q": "Why does the traveler give you the totem?",
+   "aliases": [
+    "why give totem",
+    "an'she vision",
+    "new purpose"
+   ],
+   "answer": "In their vision at the stone of light, An'she showed them a meeting with you and them handing over the totem. They believe you need it to serve An'she and the light."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a newly discovered purpose",
+  "an'she",
+  "light",
+  "stone of light",
+  "totem",
+  "vision"
+ ],
+ "related": [
+  "topic:light"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Newly Discovered Purpose..."
+ ]
+}

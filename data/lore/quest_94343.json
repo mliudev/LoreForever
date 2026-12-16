@@ -1,0 +1,64 @@
+{
+ "key": "quest:94343",
+ "type": "quest",
+ "name": "Craftsman's Writ: Wicked Leather Pants",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94343
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A craftsman's writ for Wicked Leather Pants has come into your hands, penned in faded ink. A customer seeks one pair of these leather pants and has noted both the payment and the place for delivery. You must gather the goods and bring them to the marked spot with the writ still in your keeping.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "The note names a delivery spot and promises payment once the customer receives one pair of Wicked Leather Pants. Its ink is faded, yet the terms at the bottom make clear that the writ itself is transferable. To settle the trade, you need to carry both the finished pants and this craftsman's writ to the place marked on your map.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the customer want?",
+   "aliases": [
+    "what item is requested",
+    "what do i need to make",
+    "wicked leather pants writ"
+   ],
+   "answer": "The customer is asking for one pair of Wicked Leather Pants. You will need to bring the pants to the delivery spot marked on your map."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, the note at the bottom states that this craftsman's writ is transferable. Whoever holds it can complete the delivery."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "keep writ in bags",
+    "do i need the note",
+    "how to complete the writ"
+   ],
+   "answer": "You must have the writ in your possession when you arrive at the marked location. Without it, the transaction cannot be finished."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "payment",
+  "transferable",
+  "wicked leather pants"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Wicked Leather Pants"
+ ]
+}

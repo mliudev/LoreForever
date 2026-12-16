@@ -1,0 +1,71 @@
+{
+ "key": "quest:84157",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84157
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Orgrimmar, Mokvar offers a rare piece of armor in trade. He wants venom from the spiders and scorpions of Silithus, along with gold and a set of Magister's Bindings. If you bring him what he asks for, he will make the exchange.",
+ "sections": [
+  {
+   "title": "Mokvar's Trade",
+   "body": "Mokvar waits in Orgrimmar with a piece of armor unlike anything you have seen. He is willing to part with it for an ordinary set of bracers, provided you help him first. He needs fifteen Silithus Venom Samples drawn from the spiders and scorpions that live there. Bring those samples, twenty gold, and a set of Magister's Bindings to Mokvar, and the armor is yours.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "where is mokvar",
+    "mokvar orgrimmar",
+    "who wants silithus venom"
+   ],
+   "answer": "Mokvar is in Orgrimmar, offering a rare piece of armor in trade. He is looking for someone seasoned enough to gather venom from Silithus."
+  },
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "what do i need to bring",
+    "silithus venom samples",
+    "magister's bindings"
+   ],
+   "answer": "Mokvar asks for fifteen Silithus Venom Samples, twenty gold, and a set of Magister's Bindings. In return, he will trade you the armor he holds."
+  },
+  {
+   "q": "Where does the venom come from?",
+   "aliases": [
+    "where to get silithus venom",
+    "spiders and scorpions silithus"
+   ],
+   "answer": "The venom comes from the spiders and scorpions that inhabit Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "bracers",
+  "magister's bindings",
+  "mokvar",
+  "orgrimmar",
+  "scorpions",
+  "silithus",
+  "silithus venom",
+  "spiders"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

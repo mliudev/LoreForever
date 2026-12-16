@@ -1,0 +1,68 @@
+{
+ "key": "quest:96992",
+ "type": "quest",
+ "name": "Resupply",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96992
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Johun \"Punchy\" Dillas needs nails and metal brackets to build a shelter in Hyjal. He has tools for the basics, but not enough fasteners to finish the walls. He asks you to search the burned Alliance buildings around the Cradle of Tranquility to the southwest.",
+ "sections": [
+  {
+   "title": "Scavenging the Ashes",
+   "body": "In Hyjal, Johun \"Punchy\" Dillas is putting together a rough shelter. His saws are not meant for fine joinery, and his hands are tired of winding cordage. To the southwest lies the Cradle of Tranquility, where Alliance buildings stand in burned-down ruins. You are to sift through the ashes there for six metal brackets and thirty nails.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Johun \"Punchy\" Dillas?",
+   "aliases": [
+    "who is punchy dillas",
+    "johun dillas"
+   ],
+   "answer": "Johun \"Punchy\" Dillas is a builder in Hyjal who is putting up a rough shelter. He has basic tools, but he is short on nails and metal brackets."
+  },
+  {
+   "q": "Where do I find the nails and brackets?",
+   "aliases": [
+    "where are the brackets",
+    "where to find nails",
+    "cradle of tranquility"
+   ],
+   "answer": "You can find them in the ashes of the burned Alliance buildings around the Cradle of Tranquility. The ruins lie southwest of Johun \"Punchy\" Dillas in Hyjal."
+  },
+  {
+   "q": "Why does Johun need metal brackets and nails?",
+   "aliases": [
+    "why does he need nails",
+    "what are the brackets for"
+   ],
+   "answer": "He needs them to fasten the walls of his shelter in Hyjal. Without them, he has to wind cordage by hand."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance",
+  "cradle of tranquility",
+  "hyjal",
+  "johun punchy dillas",
+  "metal brackets",
+  "nails",
+  "resupply"
+ ],
+ "related": [
+  "npc:johun-punchy-dillas",
+  "subzone:cradle-of-tranquility",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Resupply"
+ ]
+}

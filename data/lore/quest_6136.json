@@ -1,0 +1,64 @@
+{
+ "key": "quest:6136",
+ "type": "quest",
+ "name": "The Corpulent One",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6136
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller wants Borelgore destroyed. You are sent into the northern wastes of Eastern Plaguelands to find Borelgore and bring him down. Once he is gone, you are to return to Nathanos Blightcaller.",
+ "sections": [
+  {
+   "title": "A Hunt in the North",
+   "body": "In the northern wastes of Eastern Plaguelands, Borelgore waits to be found. Nathanos Blightcaller has sent you out to track him down and destroy him. When the deed is done, you will make your way back to Nathanos Blightcaller.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends me after Borelgore?",
+   "aliases": [
+    "who gives this quest",
+    "who asks for borelgore"
+   ],
+   "answer": "Nathanos Blightcaller sends you to find Borelgore and destroy him."
+  },
+  {
+   "q": "Where is Borelgore?",
+   "aliases": [
+    "borelgore location",
+    "where to find borelgore"
+   ],
+   "answer": "Borelgore is in the northern wastes of Eastern Plaguelands."
+  },
+  {
+   "q": "What do I do after Borelgore is destroyed?",
+   "aliases": [
+    "who to return to",
+    "after killing borelgore"
+   ],
+   "answer": "You return to Nathanos Blightcaller once Borelgore is destroyed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "borelgore",
+  "eastern plaguelands",
+  "nathanos blightcaller",
+  "northern wastes",
+  "the corpulent one"
+ ],
+ "related": [
+  "npc:nathanos-blightcaller",
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Corpulent One"
+ ]
+}
