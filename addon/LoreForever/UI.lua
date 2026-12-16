@@ -19,7 +19,7 @@ local MIN_SCORE = 2.0          -- at or above: confident enough to answer
 local GUESS_SCORE = 0.8        -- between this and MIN_SCORE: offer "did you mean" instead of guessing
 local MAX_MESSAGES = 30        -- bubbles kept in the conversation
 local W, H, SIDE_W = 820, 560, 250
-local MIN_W = 800                           -- narrowest the panel can be dragged: wide enough for both pages in full (the Road's map beside its counts)
+local MIN_W, MIN_H = 800, 560               -- narrowest/shortest the panel can be dragged: wide enough for both pages in full (the Road's map beside its counts)
 local CHAT_X = SIDE_W + 14                  -- left edge of the conversation
 local BOOK_R = 36                           -- the book's right edge, from the window's: the ribbons stand in the room it leaves
 local SHIFT_R = BOOK_R - 12                 -- how far that pulls in what used to reach the window's right edge
@@ -409,7 +409,7 @@ function UI.RestoreWindow()
   local win = LoreForeverDB and LoreForeverDB.window
   if type(win) ~= "table" then return end
   local w, h = tonumber(win.w), tonumber(win.h)
-  if w and h then f:SetSize(math.max(MIN_W, math.min(1500, w)), math.max(560, math.min(1100, h))) end
+  if w and h then f:SetSize(math.max(MIN_W, math.min(1500, w)), math.max(MIN_H, math.min(1100, h))) end
   local x, y = tonumber(win.x), tonumber(win.y)
   if x and y then
     local fw, fh = (tonumber(f:GetWidth()) or W) * scale, (tonumber(f:GetHeight()) or H) * scale
@@ -426,7 +426,7 @@ end
 -- Shared with the journey page (Journey.lua), so its rows and headers look like the rest of the panel.
 UI.TextButton, UI.Header, UI.SIDE_W, UI.CHAT_X, UI.DOCK_H = TextButton, Header, SIDE_W, CHAT_X, DOCK_H
 UI.RowPill, UI.SetRowPill = RowPill, SetRowPill
-UI.BOOK_TOP, UI.BOOK_R, UI.MIN_W = BOOK_TOP, BOOK_R, MIN_W
+UI.BOOK_TOP, UI.BOOK_R, UI.MIN_W, UI.MIN_H = BOOK_TOP, BOOK_R, MIN_W, MIN_H
 UI.RowPill, UI.SetRowPill = RowPill, SetRowPill
 
 UI.PLAYER_H, UI.STATUS_H, UI.DOCK_PLAYER_H = PLAYER_H, STATUS_H, DOCK_PLAYER_H
@@ -466,8 +466,8 @@ function UI.Create(engine)
   -- Resizable from the bottom-right corner; the sidebar keeps its width and the conversation takes the rest.
   if f.SetResizable then
     f:SetResizable(true)
-    if f.SetResizeBounds then f:SetResizeBounds(MIN_W, 560, 1500, 1100)
-    elseif f.SetMinResize then f:SetMinResize(MIN_W, 560) end
+    if f.SetResizeBounds then f:SetResizeBounds(MIN_W, MIN_H, 1500, 1100)
+    elseif f.SetMinResize then f:SetMinResize(MIN_W, MIN_H) end
     local grip = CreateFrame("Button", nil, f)
     grip:SetSize(16, 16)
     grip:SetHitRectInsets(-6, -4, -6, -4)   -- easier to grab than the 16px corner it draws
@@ -476,8 +476,58 @@ function UI.Create(engine)
     grip:SetNormalTexture("Interface\\ChatFrame\\UI-ChatIM-SizeGrabber-Up")
     grip:SetHighlightTexture("Interface\\ChatFrame\\UI-ChatIM-SizeGrabber-Highlight")
     grip:SetPushedTexture("Interface\\ChatFrame\\UI-ChatIM-SizeGrabber-Down")
-    grip:SetScript("OnMouseDown", function() GameTooltip:Hide(); anchorTopLeft(f); f:StartSizing("BOTTOMRIGHT") end)
-    grip:SetScript("OnMouseUp", function() f:StopMovingOrSizing(); UI.SaveWindow() end)
+    -- Scale-exact cursor-delta resize: Blizzard's C++ StartSizing("BOTTOMRIGHT") mixes UIParent scale and
+    -- f:GetEffectiveScale() when f:SetScale(panelScale != 1), snapping width down to 1 column (LOR-1950).
+    local dragElapsed = 0
+    local function stopSizing()
+      if not grip:GetScript("OnUpdate") then return end
+      grip:SetScript("OnUpdate", nil)
+      dragElapsed = 0
+      UI.layoutToken = (UI.layoutToken or 0) + 1
+      UI.SaveWindow()
+      UI.Layout()
+    end
+    grip:SetScript("OnMouseDown", function(_, button)
+      if button ~= "LeftButton" then return end
+      GameTooltip:Hide()
+      anchorTopLeft(f)
+      local startCX, startCY = GetCursorPosition()
+      local startW, startH = tonumber(f:GetWidth()) or W, tonumber(f:GetHeight()) or H
+      if type(startCX) ~= "number" or type(startCY) ~= "number" then return end
+      dragElapsed = 0
+      grip:SetScript("OnUpdate", function(_, elapsed)
+        dragElapsed = dragElapsed + (tonumber(elapsed) or 0)
+        local eff = f.GetEffectiveScale and tonumber(f:GetEffectiveScale())
+        if not eff or eff <= 0 then return end
+        local cx, cy = GetCursorPosition()
+        if type(cx) ~= "number" or type(cy) ~= "number" then return end
+        local dx = (cx - startCX) / eff
+        local dy = (startCY - cy) / eff
+        local maxW, maxH = 1500, 1100
+        local sw, sh = screenSize()
+        local scale = tonumber(f:GetScale()) or 1
+        local left, top = f:GetLeft(), f:GetTop()
+        if sw and sh and scale > 0 and type(left) == "number" and type(top) == "number" then
+          maxW = math.max(MIN_W, math.min(1500, math.max(startW, sw / scale - left)))
+          maxH = math.max(MIN_H, math.min(1100, math.max(startH, top)))
+        end
+        local newW = math.max(MIN_W, math.min(maxW, startW + dx))
+        local newH = math.max(MIN_H, math.min(maxH, startH + dy))
+        if newW ~= f:GetWidth() or newH ~= f:GetHeight() then
+          f:SetSize(newW, newH)
+          if dragElapsed >= 0.08 and UI.Layout then
+            dragElapsed = 0
+            UI.layoutToken = (UI.layoutToken or 0) + 1
+            UI.Layout()
+          end
+        end
+      end)
+    end)
+    grip:SetScript("OnMouseUp", function(_, button)
+      if button == "LeftButton" then stopSizing() end
+    end)
+    grip:SetScript("OnHide", stopSizing)
+    f:HookScript("OnHide", stopSizing)
     grip:SetScript("OnEnter", function(self)
       GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
       GameTooltip:AddLine(L["Drag to resize"])
@@ -543,17 +593,16 @@ function UI.Create(engine)
   end)
   gear:SetScript("OnLeave", function() GameTooltip:Hide() end)
   UI.optionsButton = gear
-  UI.newButton = headerButton(L["New chat"], function() UI.Clear() end, gear)
-  UI.historyButton = headerButton(L["History"], function() UI.ToggleHistory() end, UI.newButton)
   -- Journey opens a page over the conversation, like History. Since slice 5 the Road bookmark opens it, and this
   -- button stays hidden (made, for what anchors to it).
   UI.journeyButton = headerButton(L["Journey"], function()
     if not ns.Journey.IsShown() then ns.Log.Use("tab", "journey") end   -- usage counts (LOR-435)
     ns.Journey.Toggle()
-  end, UI.historyButton)
+  end, gear)
   UI.journeyButton:Hide()
 
   -- The title bar reads "Your Chronicle" (the banner) and where you stand: a small book, then the place and who you are.
+  -- Only Options + Willo's orb live on the dark outer stone bar (LOR-1951 2A).
   local bookIcon = f:CreateTexture(nil, "ARTWORK")
   bookIcon:SetTexture(T.KindIcon("storyline"))
   bookIcon:SetTexCoord(0.08, 0.92, 0.08, 0.92)
@@ -562,13 +611,13 @@ function UI.Create(engine)
   UI.bookIcon = bookIcon
   UI.contextLine = f:CreateFontString(nil, "OVERLAY", T.font.banner)
   UI.contextLine:SetPoint("TOPLEFT", 44, -34)
-  UI.contextLine:SetPoint("RIGHT", UI.historyButton, "LEFT", -10, 0)
+  UI.contextLine:SetPoint("RIGHT", gear, "LEFT", -10, 0)
   UI.contextLine:SetJustifyH("LEFT")
   if UI.contextLine.SetWordWrap then UI.contextLine:SetWordWrap(false) end
-  -- Willo's icon (LOR-601, Mike's pick: the title bar, in a gold ring), left of Journey for players without her
+  -- Willo's icon (LOR-601, Mike's pick: the title bar, in a gold ring), left of Options for players without her
   -- (Companion.CreateIcon); the place name ends before it while it shows (UI.UpdateWilloIcon).
   UI.willoIcon = ns.Companion.CreateIcon(f, 24)
-  UI.willoIcon:SetPoint("RIGHT", UI.historyButton, "LEFT", -10, 0)
+  UI.willoIcon:SetPoint("RIGHT", gear, "LEFT", -10, 0)
   UI.UpdateWilloIcon()
 
   -- The book. Its left page is the sidebar: a parchment page of its own, with the fold's shadow along the edge where it
@@ -585,6 +634,24 @@ function UI.Create(engine)
   chatPage:SetPoint("BOTTOMRIGHT", f, "BOTTOMRIGHT", -BOOK_R, DOCK_H)
   T.Parchment(chatPage, "right")
   UI.chatPage = chatPage
+  -- Compact vellum/paper History & New chat buttons inside the top-right corner of the Here right parchment page (LOR-1951 2A).
+  local function herePaperButton(label, onClick, anchor)
+    local b = PanelButton(f, "paper")
+    b:SetHeight(22)
+    b:SetFrameLevel((chatPage:GetFrameLevel() or 1) + 4)
+    b:SetText(label)
+    local tw = b.GetTextWidth and tonumber(b:GetTextWidth())
+    b:SetWidth(math.max(58, (tw or 46) + 20))
+    if anchor then
+      b:SetPoint("RIGHT", anchor, "LEFT", -6, 0)
+    else
+      b:SetPoint("TOPRIGHT", chatPage, "TOPRIGHT", -12, -12)
+    end
+    b:SetScript("OnClick", onClick)
+    return b
+  end
+  UI.newButton = herePaperButton(L["New chat"], function() UI.Clear() end)
+  UI.historyButton = herePaperButton(L["History"], function() UI.ToggleHistory() end, UI.newButton)
   -- What the window itself draws on that page (the suggestions' label, the message box's band) goes on a frame over
   -- it: a frame covers its parent's own text and textures.
   local chatDecor = CreateFrame("Frame", nil, f)
@@ -619,7 +686,7 @@ function UI.Create(engine)
   -- changes mention them, each until that page has been opened (WhatsNew.lua; UI.UpdateNewMarks shows them).
   UI.newMarks = {
     journey = ns.WhatsNew.Dot(UI.tabs[3]),
-    history = ns.WhatsNew.Tag(f, UI.historyButton, "BOTTOMRIGHT", "TOPRIGHT", -2, 2),
+    history = ns.WhatsNew.Tag(UI.historyButton, UI.historyButton, "BOTTOMRIGHT", "TOPRIGHT", -2, 1),
     found = ns.WhatsNew.Dot(UI.tabs[2]),
   }
   -- How many pages are new: Book.UpdateBadge writes it to the Found ribbon's count.
@@ -817,7 +884,7 @@ function UI.Create(engine)
       self:SetVerticalScroll(math.max(0, math.min(max, cur - delta * 40)))
     end)
   end
-  sf:SetPoint("TOPLEFT", CHAT_X, -64)
+  sf:SetPoint("TOPLEFT", CHAT_X, -98)
   sf:SetPoint("BOTTOMRIGHT", -34 - SHIFT_R, 128 + FOOT)
   local content = CreateFrame("Frame", nil, sf)
   content:SetSize(CHAT_W, 100)
@@ -2507,14 +2574,10 @@ function UI.ShowTab(view, quiet)
   UI.foundView:SetShown(view == "found")
   UI.roadView:SetShown(view == "road")
   UI.storyView:SetShown(view == "story")
-  -- History and New chat are the conversation's, so only Here shows them; the place line and Willo's icon then end
-  -- before the gear instead.
+  -- History and New chat live inside the Here right parchment page, so only Here shows them (LOR-1951 2A).
   local here = view == "here"
   UI.historyButton:SetShown(here)
   UI.newButton:SetShown(here)
-  UI.willoIcon:ClearAllPoints()
-  UI.willoIcon:SetPoint("RIGHT", here and UI.historyButton or UI.optionsButton, "LEFT", -10, 0)
-  UI.UpdateWilloIcon()
   local label
   for _, t in ipairs(UI.tabs) do
     t:SetOn(t.view == view)
@@ -3109,8 +3172,7 @@ function UI.UpdateWilloIcon()
   if not icon then return end
   local on = ns.Companion.OfferWillo() and true or false
   icon:SetShown(on)
-  local edge = (UI.tab == nil or UI.tab == "here") and UI.historyButton or UI.optionsButton
-  UI.contextLine:SetPoint("RIGHT", on and icon or edge, "LEFT", -10, 0)
+  UI.contextLine:SetPoint("RIGHT", on and icon or UI.optionsButton, "LEFT", -10, 0)
 end
 
 -- What Willo's icon talks about (Companion.IconLine): the story or answer on screen ({ name = }), the question the
@@ -3867,7 +3929,7 @@ end
 
 function UI.PlaceChat(top)
   if not UI.scroll then return end
-  UI.chatTop = top or UI.chatTop or -64
+  UI.chatTop = top or UI.chatTop or -98
   UI.scroll:ClearAllPoints()
   UI.scroll:SetPoint("TOPLEFT", UI.frame, "TOPLEFT", CHAT_X, UI.chatTop)
   UI.scroll:SetPoint("BOTTOMRIGHT", UI.frame, "BOTTOMRIGHT", -34 - SHIFT_R, 128 + FOOT)

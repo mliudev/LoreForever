@@ -1,0 +1,78 @@
+{
+ "key": "quest:81790",
+ "type": "quest",
+ "name": "Materials of Significance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81790
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Echoing Orb cannot be broken the same way the Althalaxx Orb was in Ashenvale. Each orb is tied to a different aspect of its master, so a new ritual is needed to weaken this one. You are given Gregory's Note and sent to gather the remaining magical components with help from allies.",
+ "sections": [
+  {
+   "title": "Components for the Ritual",
+   "body": "The method you used in Ashenvale will not shatter this Echoing Orb. A ritual can destabilize it so it can be destroyed, though some of the magical components are still missing. You have Gregory's Note to guide your search, and you will need allies at your side to gather what remains.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "why won't the old method work?",
+   "aliases": [
+    "why not ashenvale method",
+    "althalaxx orb method",
+    "why need ritual"
+   ],
+   "answer": "Each Echoing Orb is attuned to a different aspect of its master. Because of that, the way you destroyed the Althalaxx Orb in Ashenvale will not work on this one."
+  },
+  {
+   "q": "what is the ritual for?",
+   "aliases": [
+    "why do the ritual",
+    "what does ritual do",
+    "destabilize orb"
+   ],
+   "answer": "The ritual is meant to destabilize the Echoing Orb. Once it is weakened, you can destroy it."
+  },
+  {
+   "q": "how do I find the components?",
+   "aliases": [
+    "where are the materials",
+    "gregory's note",
+    "where to search"
+   ],
+   "answer": "Gregory's Note holds hints that point to where the magical components can be found. You will need to rely on those clues to track them down."
+  },
+  {
+   "q": "can I do this alone?",
+   "aliases": [
+    "need allies",
+    "solo this quest",
+    "do i need a group"
+   ],
+   "answer": "No, you will need help from allies to gather the remaining components for the ritual."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "althalaxx orb",
+  "ashenvale",
+  "echoing orb",
+  "gregory's note",
+  "magical components",
+  "materials of significance",
+  "ritual"
+ ],
+ "related": [
+  "quest:81885",
+  "zone:ashenvale"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Materials of Significance"
+ ]
+}

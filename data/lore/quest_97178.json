@@ -1,0 +1,81 @@
+{
+ "key": "quest:97178",
+ "type": "quest",
+ "name": "Ott of Tarren Mill",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97178
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your paladin's charger needs proper barding to be more than a mindless beast. That armor must be forged from the finest materials and be ready for attunement to the spirit realm. An orc smith named Ott, who works outside Tarren Mill in the Hillsbrad Foothills, has crafted fine pieces for paladins before. You are sent to find him and commission the work.",
+ "sections": [
+  {
+   "title": "A Smith in Hillsbrad",
+   "body": "Outside the village of Tarren Mill in the Hillsbrad Foothills works a modest orc smith named Ott. He has earned a fine reputation among paladins for his past craftsmanship. Now your charger needs barding of the highest quality, fit to attune with the spirit realm. Without it, the steed remains little more than a mindless beast, so you must seek Ott out and ask him to forge it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Ott?",
+   "aliases": [
+    "ott smith",
+    "who is ott of tarren mill"
+   ],
+   "answer": "Ott is a modest and unassuming orc smith who works outside Tarren Mill in the Hillsbrad Foothills. He has done superb work for paladins in the past."
+  },
+  {
+   "q": "Why does my charger need barding?",
+   "aliases": [
+    "why barding",
+    "paladin charger barding"
+   ],
+   "answer": "Without proper barding, a paladin's charger is little more than a mindless beast. The armor must be made from the finest materials and be suitable for attunement to the spirit realm."
+  },
+  {
+   "q": "Where can I find Ott?",
+   "aliases": [
+    "ott location",
+    "where is ott"
+   ],
+   "answer": "Ott is at the village of Tarren Mill in the Hillsbrad Foothills, working just outside the settlement."
+  },
+  {
+   "q": "Why go to an orc smith for paladin armor?",
+   "aliases": [
+    "orc smith paladin",
+    "why ott"
+   ],
+   "answer": "Ott has done great work for paladins in the past, and his superb craftsmanship is well-suited to forging barding that can attune to the spirit realm."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin, your charger's barding is no ordinary armor, since it must be forged from the finest materials and be ready for attunement to the spirit realm."
+  }
+ ],
+ "keywords": [
+  "barding",
+  "charger",
+  "hillsbrad foothills",
+  "orc smith",
+  "ott",
+  "paladin",
+  "spirit realm",
+  "tarren mill"
+ ],
+ "related": [
+  "subzone:tarren-mill",
+  "zone:hillsbrad",
+  "topic:paladin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ott of Tarren Mill"
+ ]
+}

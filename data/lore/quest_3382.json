@@ -1,0 +1,68 @@
+{
+ "key": "quest:3382",
+ "type": "quest",
+ "name": "A Crew Under Fire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3382
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Naga are attacking the Horizon Scout, putting Captain Vanessa Beltis, her crew and her passengers in danger. You are needed to defend them and keep the captain alive.",
+ "sections": [
+  {
+   "title": "Defending the Horizon Scout",
+   "body": "The crew and passengers of the Horizon Scout are caught in a naga attack. You stand beside Captain Vanessa Beltis to hold off the attackers so she and those aboard survive.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Captain Vanessa Beltis?",
+   "aliases": [
+    "vanessa beltis",
+    "who is beltis",
+    "captain beltis"
+   ],
+   "answer": "Captain Vanessa Beltis commands the Horizon Scout. You are fighting to keep her, her crew and her passengers alive during the naga attack."
+  },
+  {
+   "q": "What is the Horizon Scout?",
+   "aliases": [
+    "horizon scout",
+    "what ship is this",
+    "horizon scout crew"
+   ],
+   "answer": "The Horizon Scout is the vessel under attack by naga, carrying Captain Vanessa Beltis, her crew and its passengers."
+  },
+  {
+   "q": "Who is attacking the Horizon Scout?",
+   "aliases": [
+    "who attacks",
+    "naga attack",
+    "what enemies attack"
+   ],
+   "answer": "Naga are attacking the Horizon Scout, threatening Captain Vanessa Beltis, her crew and the passengers."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a crew under fire",
+  "captain vanessa beltis",
+  "horizon scout",
+  "naga",
+  "naga attack",
+  "vanessa beltis"
+ ],
+ "related": [
+  "subzone:horizon-scout",
+  "topic:naga"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Crew Under Fire"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "key": "quest:96494",
+ "type": "quest",
+ "name": "Gathering Storm",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96494
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An agent of SI:7 has brought you into a quiet Alliance inquiry. A druidic cult called the Blackthorne Pact has taken root nearby in service to a figure they name the Wild King. You are asked to find the Wild King's domain at the entrance to Hyjal Summit and mark it for Stormwind.",
+ "sections": [
+  {
+   "title": "The Blackthorne Pact",
+   "body": "With the perimeter already scouted, SI:7 trusts you enough to share what Stormwind needs. A druidic cult, the Blackthorne Pact, has settled nearby and serves something called the Wild King. Your part is to locate the Blackthorne reinforcement point at the entrance to Hyjal Summit. Once you mark that domain, SI:7 can report back to Stormwind with certainty.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for this?",
+   "aliases": [
+    "who gives this quest",
+    "who is si:7 here",
+    "who wants this"
+   ],
+   "answer": "An agent representing SI:7 is leading this inquiry for the Alliance. After you scouted the perimeter, they judged you trustworthy enough to bring into the fold."
+  },
+  {
+   "q": "What is the Blackthorne Pact?",
+   "aliases": [
+    "blackthorne pact",
+    "who are the blackthorne",
+    "druidic cult"
+   ],
+   "answer": "The Blackthorne Pact is a druidic cult that has taken root nearby. They operate in service to something they call the Wild King."
+  },
+  {
+   "q": "Where is the Wild King's domain?",
+   "aliases": [
+    "where to go",
+    "hyjal summit entrance",
+    "blackthorne reinforcement point"
+   ],
+   "answer": "The Blackthorne reinforcement point lies at the entrance to Hyjal Summit. SI:7 wants you to find that ground and mark it so Stormwind can receive a certain report."
+  },
+  {
+   "q": "Why does SI:7 want this kept quiet?",
+   "aliases": [
+    "why discretion",
+    "why secret",
+    "why stormwind cares"
+   ],
+   "answer": "SI:7 is gathering information important to the Alliance, and not just anyone is meant to know of it. They ask for your discretion while you locate the Wild King's domain."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As a member of the Alliance, you are trusted with sensitive SI:7 intelligence meant for Stormwind's eyes."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "blackthorne pact",
+  "druidic cult",
+  "gathering storm",
+  "hyjal summit",
+  "si:7",
+  "stormwind",
+  "wild king"
+ ],
+ "related": [
+  "quest:2300",
+  "topic:alliance",
+  "dungeon:hyjal-summit"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Gathering Storm"
+ ]
+}

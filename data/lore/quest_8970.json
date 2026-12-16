@@ -1,0 +1,66 @@
+{
+ "key": "quest:8970",
+ "type": "quest",
+ "name": "I See Alcaz Island In Your Future...",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8970
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley inside Blackrock Mountain wants twenty Bloodkelp from the Strashaz naga. You are sent to gather the kelp from those naga and bring it back to him.",
+ "sections": [
+  {
+   "title": "Bloodkelp for Bodley",
+   "body": "Inside Blackrock Mountain, Bodley is looking for Bloodkelp. The Strashaz naga hold what he needs, and he asks you to gather twenty of it from them. Once you have the Bloodkelp, you are to return to him inside Blackrock Mountain.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Bloodkelp?",
+   "aliases": [
+    "who asks for bloodkelp",
+    "who is bodley"
+   ],
+   "answer": "Bodley, who waits inside Blackrock Mountain, asks you to gather the Bloodkelp."
+  },
+  {
+   "q": "Where does Bloodkelp come from?",
+   "aliases": [
+    "where to find bloodkelp",
+    "who has bloodkelp"
+   ],
+   "answer": "You gather Bloodkelp from the Strashaz naga."
+  },
+  {
+   "q": "How much Bloodkelp does Bodley need?",
+   "aliases": [
+    "how many bloodkelp",
+    "bloodkelp amount"
+   ],
+   "answer": "Bodley asks for twenty Bloodkelp before you return to him inside Blackrock Mountain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alcaz island",
+  "blackrock mountain",
+  "bloodkelp",
+  "bodley",
+  "naga",
+  "strashaz naga"
+ ],
+ "related": [
+  "subzone:blackrock-mountain",
+  "topic:naga",
+  "quest:8996"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: I See Alcaz Island In Your Future..."
+ ]
+}

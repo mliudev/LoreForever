@@ -1,0 +1,67 @@
+{
+ "key": "quest:94399",
+ "type": "quest",
+ "name": "Ravasaur Provisions",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94399
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mor'vek needs meat for the ravasaurs of Un'Goro Crater. The beasts eat nothing else, and when prey grows scarce the jungle can turn into a bloodbath. He is asking you to hunt diemetradons and pterrodaxes across the crater and bring back their meat.",
+ "sections": [
+  {
+   "title": "Feeding the Ravasaurs",
+   "body": "In Un'Goro Crater, Mor'vek watches over the hunger of the ravasaurs. Though the jungle holds plenty of resources, those beasts are strict carnivores. When prey becomes scarce, the crater turns violent. To keep them fed, Mor'vek wants five cuts of diemetradon meat and five cuts of pterrodax meat from the creatures roaming the basin.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the meat?",
+   "aliases": [
+    "who gives this quest",
+    "who is mor'vek",
+    "who wants ravasaur meat"
+   ],
+   "answer": "Mor'vek in Un'Goro Crater is asking for the meat."
+  },
+  {
+   "q": "Why do the ravasaurs need meat?",
+   "aliases": [
+    "why feed ravasaurs",
+    "what do ravasaurs eat"
+   ],
+   "answer": "Ravasaurs are entirely carnivorous and eat only meat. When prey becomes scarce, the jungle can turn into a bloodbath."
+  },
+  {
+   "q": "What meat does Mor'vek want?",
+   "aliases": [
+    "what do i need to collect",
+    "ravasaur provisions items",
+    "diemetradon pterrodax meat"
+   ],
+   "answer": "Mor'vek asks for five diemetradon meats and five pterrodax meats. You can find both creatures all across Un'Goro Crater."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "diemetradon",
+  "meat",
+  "mor'vek",
+  "pterrodax",
+  "ravasaur",
+  "ravasaur provisions",
+  "un'goro crater"
+ ],
+ "related": [
+  "zone:ungoro"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ravasaur Provisions"
+ ]
+}

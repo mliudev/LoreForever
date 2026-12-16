@@ -1,0 +1,71 @@
+{
+ "key": "quest:95599",
+ "type": "quest",
+ "name": "The Old Key",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95599
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An old key in Feralas, thick with rust, points to a lock hidden nearby. It has lain underwater for a long time, and a pool to the southwest of the camp may hold the chest it opens.",
+ "sections": [
+  {
+   "title": "A Rusted Key",
+   "body": "You hold a key coated in heavy rust, found in the wilds of Feralas. Its worn iron shows it spent a long stretch beneath the water. Somewhere close by waits the chest it was forged to open, and the pool southwest of the camp is the place to look.",
+   "spoiler": 0
+  },
+  {
+   "title": "Beneath the Surface",
+   "body": "The old chest rests in the water, soaked through yet still built of sturdy timber. When you force the rusted key into the lock, the iron turns with a heavy click. At once the water around you shudders, for something below is angered that you came.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I look for the chest?",
+   "aliases": [
+    "where is the chest",
+    "old key chest location",
+    "which pool"
+   ],
+   "answer": "The pool of water to the southwest of the camp in Feralas is the place to search."
+  },
+  {
+   "q": "Why is the key so rusted?",
+   "aliases": [
+    "why is the key rusted",
+    "old key rust"
+   ],
+   "answer": "The thick layer of rust shows that the key has been underwater for a long time."
+  },
+  {
+   "q": "What kind of chest does the key open?",
+   "aliases": [
+    "what is the chest like",
+    "waterlogged chest"
+   ],
+   "answer": "It is an old, waterlogged chest in Feralas, though its timber remains strong."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feralas",
+  "old chest",
+  "old key",
+  "pool",
+  "rusted key",
+  "the old key",
+  "waterlogged chest"
+ ],
+ "related": [
+  "zone:feralas"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Old Key"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:6135",
+ "type": "quest",
+ "name": "Duskwing, Oh How I Hate Thee...",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6135
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller wants Duskwing dead. You are asked to hunt down the creature north of Marris Stead and bring back a patch of its fur.",
+ "sections": [
+  {
+   "title": "The Hunt for Duskwing",
+   "body": "North of Marris Stead, Duskwing roams the countryside. Nathanos Blightcaller has sent you to track the beast down and slay it. Once it falls, you are to take a patch of its fur from the corpse and carry it back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Duskwing?",
+   "aliases": [
+    "duskwing location",
+    "where to find duskwing"
+   ],
+   "answer": "Duskwing is said to roam the countryside to the north of Marris Stead."
+  },
+  {
+   "q": "Who wants Duskwing slain?",
+   "aliases": [
+    "who gives this quest",
+    "who wants duskwing dead"
+   ],
+   "answer": "Nathanos Blightcaller asks you to slay Duskwing and bring back a patch of its fur."
+  },
+  {
+   "q": "What do I need to bring back from Duskwing?",
+   "aliases": [
+    "duskwing item",
+    "what to bring back"
+   ],
+   "answer": "You need to recover a patch of Duskwing's fur from the corpse and return it to Nathanos Blightcaller."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "duskwing",
+  "duskwing's fur",
+  "marris stead",
+  "nathanos blightcaller",
+  "patch of duskwing's fur"
+ ],
+ "related": [
+  "npc:nathanos-blightcaller",
+  "subzone:marris-stead"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Duskwing, Oh How I Hate Thee..."
+ ]
+}

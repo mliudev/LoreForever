@@ -177,6 +177,21 @@ function Strip.PinsFromWillo()
   return type(data) == "table" and data.skyPins == true
 end
 
+function Strip.PinsAckFromWillo()
+  local data = Strip.FromWilloLately()
+  return type(data) == "table" and data.skyPinAck == true
+end
+
+function Strip.TalentsFromWillo()
+  local data = Strip.FromWilloLately()
+  return type(data) == "table" and data.skyTalents == true
+end
+
+function Strip.QuestProgressFromWillo()
+  local data = Strip.FromWilloLately()
+  return type(data) == "table" and data.skyQuestProgress == true
+end
+
 function Strip.WilloChar(tbl)
   if not (ns.Journey and ns.Journey.WilloChar) then return nil end
   return ns.Journey.WilloChar(tbl)
@@ -807,10 +822,14 @@ end
 function questsGo(due, pruneOnly)
   if not Strip.On() then quests = {}; return end
   local t = now()
-  local allowQ, allowS = Strip.QuestsFromWillo(), Strip.SkillsFromWillo and Strip.SkillsFromWillo()
+  local allowQ = Strip.QuestsFromWillo()
+  local allowS = Strip.SkillsFromWillo and Strip.SkillsFromWillo()
+  local allowT = Strip.TalentsFromWillo()
+  local allowQP = Strip.QuestProgressFromWillo()
   for i = #quests, 1, -1 do
     local p = quests[i].page
-    local ok = (p[1] == 0xDE and allowS) or (p[1] ~= 0xDE and allowQ)
+    local ok = (p[1] == 0xDE and allowS) or (p[1] == 0xDF and allowT) or (p[1] == 0xE0 and allowQP)
+      or (p[1] ~= 0xDE and p[1] ~= 0xDF and p[1] ~= 0xE0 and allowQ)
     if not ok or t - quests[i].at > QUEST_WAIT then table.remove(quests, i) end
   end
   if pruneOnly or #quests == 0 then return end
@@ -841,9 +860,174 @@ function Strip.QueueRawPage(page, due, rideFlag)
   if type(page) ~= "table" then return end
   local key = table.concat(page, ":")
   for _, q in ipairs(quests) do if table.concat(q.page, ":") == key then return end end
+  if page[1] == 0xDF or page[1] == 0xE1 then
+    local code = page[1]
+    for i = #quests, 1, -1 do
+      if quests[i].page[1] == code then table.remove(quests, i) end
+    end
+  elseif page[1] == 0xE0 then
+    local qid = page[2] * 4096 + page[3] * 16 + math.floor(page[4] / 16)
+    for i = #quests, 1, -1 do
+      local qp = quests[i].page
+      if qp[1] == 0xE0 and (qp[2] * 4096 + qp[3] * 16 + math.floor(qp[4] / 16)) == qid then
+        table.remove(quests, i)
+      end
+    end
+  end
   quests[#quests + 1] = { page = page, at = now(), ride = rideFlag or nil }
   trimQuests()
   questsGo(due)
+end
+
+local function clampRange(v, lo, hi)
+  if not ns.Context.Usable(v) then return lo end
+  v = tonumber(v)
+  if not v or v ~= v then return lo end
+  return math.max(lo, math.min(hi, math.floor(v)))
+end
+
+-- Live talent point summary (0xDF, low 31): tab1, tab2, tab3, unspent [0..255] each.
+function Strip.TalentsPage(tab1, tab2, tab3, unspent)
+  if not (Strip.On() and Strip.TalentsFromWillo()) then return nil end
+  local page = { 0xDF, clampRange(tab1, 0, 255), clampRange(tab2, 0, 255),
+    clampRange(tab3, 0, 255), clampRange(unspent, 0, 255) }
+  Strip.QueueRawPage(page, true, false)
+  return page
+end
+
+-- Live quest progress/completion (0xE0, low 32): quest_id (20b), complete (1b), done_count (5b), total_count (6b).
+function Strip.QuestProgressPage(questId, complete, doneCount, totalCount)
+  if not (Strip.On() and Strip.QuestProgressFromWillo()) then return nil end
+  local id = int(questId, 0xFFFFF)
+  if not (id and id > 0) then return nil end
+  local done = clampRange(doneCount, 0, 31)
+  local total = clampRange(totalCount, 0, 63)
+  local doneBit = (complete == true or complete == 1) and 2048 or 0
+  local v = id * 4096 + doneBit + done * 64 + total
+  local page = { 0xE0, math.floor(v / 16777216) % 256, math.floor(v / 65536) % 256,
+    math.floor(v / 256) % 256, v % 256 }
+  Strip.QueueRawPage(page, true, false)
+  return page
+end
+
+local liveState = { talents = {}, quests = {}, pewAt = {} }
+
+local function liveCharKey()
+  if ns.Journey and ns.Journey.CharKey then
+    local key, name = ns.Journey.CharKey()
+    if type(key) == "string" and name and name ~= "" and name ~= "?" then return key end
+  end
+  local name = try(UnitName, "player")
+  return (ns.Context.Usable(name) and type(name) == "string" and name ~= "") and name or "_"
+end
+
+function Strip.ScanTalents(baseline)
+  if not (ns.Stock and ns.Stock.TalentCounts) then return end
+  local t1, t2, t3, unspent, ready = ns.Stock.TalentCounts()
+  if not ready then return end
+  local charKey = liveCharKey()
+  local sig = string.format("%d:%d:%d:%d", t1, t2, t3, unspent)
+  if baseline then
+    liveState.talents[charKey] = sig
+    return
+  end
+  local prev = liveState.talents[charKey]
+  liveState.talents[charKey] = sig
+  if not prev then return end
+  if prev ~= sig then Strip.TalentsPage(t1, t2, t3, unspent) end
+end
+
+local function readQuestProgress()
+  local out = {}
+  local QL = _G.C_QuestLog
+  if QL and QL.GetNumQuestLogEntries and QL.GetInfo then
+    local n = tonumber((try(QL.GetNumQuestLogEntries))) or 0
+    for i = 1, n do
+      local info = try(QL.GetInfo, i)
+      if type(info) == "table" and not info.isHeader and not info.isHidden then
+        local id = int(info.questID, 0xFFFFF)
+        if id and id > 0 then
+          local objs = try(QL.GetQuestObjectives, id)
+          local total, done = 0, 0
+          if type(objs) == "table" then
+            for _, o in ipairs(objs) do
+              if type(o) == "table" then
+                total = total + 1
+                if o.finished == true or o.finished == 1 then done = done + 1 end
+              end
+            end
+          end
+          out[id] = { complete = yes(try(QL.IsComplete, id)), done = math.min(31, done), total = math.min(63, total) }
+        end
+      end
+    end
+  elseif GetNumQuestLogEntries then
+    local n = tonumber((try(GetNumQuestLogEntries))) or 0
+    for i = 1, n do
+      local title, _, _, isHeader, _, isComplete, _, questID = try(GetQuestLogTitle, i)
+      local id = title and not isHeader and int(questID, 0xFFFFF)
+      if id and id > 0 then
+        local nObj = math.min(63, tonumber((try(GetNumQuestLeaderBoards, i))) or 0)
+        local done = 0
+        for j = 1, nObj do
+          local _, _, finished = try(GetQuestLogLeaderBoard, j, i)
+          if finished == true or finished == 1 then done = done + 1 end
+        end
+        out[id] = { complete = isComplete == 1 or isComplete == true, done = math.min(31, done), total = nObj }
+      end
+    end
+  end
+  return out
+end
+
+function Strip.ScanQuestProgress(baseline)
+  local charKey = liveCharKey()
+  if baseline then liveState.pewAt[charKey] = now() end
+  local cur = readQuestProgress()
+  local snap = {}
+  for id, q in pairs(cur) do
+    snap[id] = string.format("%d:%d:%d", q.complete and 1 or 0, q.done, q.total)
+  end
+  -- Ignore transient empty reads (cold login before quest log populates, zoning/portal transitions).
+  if next(snap) == nil then return end
+  if baseline then
+    liveState.quests[charKey] = snap
+    return
+  end
+  local prev = liveState.quests[charKey]
+  if not prev then
+    liveState.quests[charKey] = snap
+    if liveState.pewAt[charKey] and (now() - liveState.pewAt[charKey]) < 5 then return end
+    prev = {}
+  else
+    liveState.quests[charKey] = snap
+  end
+  local changed = {}
+  for id, sig in pairs(snap) do
+    local q = cur[id]
+    if prev[id] ~= nil then
+      if prev[id] ~= sig then changed[#changed + 1] = id end
+    elseif q.complete or q.done > 0 then
+      changed[#changed + 1] = id
+    end
+  end
+  table.sort(changed)
+  for _, id in ipairs(changed) do
+    local q = cur[id]
+    Strip.QuestProgressPage(id, q.complete, q.done, q.total)
+  end
+end
+
+if ns.World and ns.World.Listen then
+  ns.World.Listen("PLAYER_ENTERING_WORLD", function()
+    pcall(Strip.ScanTalents, true)
+    pcall(Strip.ScanQuestProgress, true)
+  end)
+  ns.World.Listen("QUEST_LOG_UPDATE", function() pcall(Strip.ScanQuestProgress, false) end)
+  for _, e in ipairs({ "PLAYER_TALENT_UPDATE", "CHARACTER_POINTS_CHANGED", "TRAIT_CONFIG_UPDATED",
+      "ACTIVE_TALENT_GROUP_CHANGED" }) do
+    ns.World.Listen(e, function() pcall(Strip.ScanTalents, false) end)
+  end
 end
 
 function Strip.QueuePage(event, id, due, rideFlag)
@@ -897,6 +1081,18 @@ function Strip.PinCleared(pin)
   if not J.PinsCleared().keys[key] then return end
   local tag = Strip.CRC32(J.CharKey() .. "\n" .. key) % 16777216
   Strip.QueuePage(6, tag == 0 and 1 or tag, true)
+end
+
+-- Live pin delivery confirmation (0xE1, KIND_SPOT low=33): 32-bit pinAck tag from LoreForeverWilloLive.pinAck.
+function Strip.PinsApplied(tag)
+  if not (Strip.On() and Strip.PinsFromWillo() and Strip.PinsAckFromWillo()) then return nil end
+  local v = tonumber(tag)
+  if not v or v <= 0 or v > 0xFFFFFFFF then return nil end
+  v = math.floor(v)
+  local page = { 0xE1, math.floor(v / 16777216) % 256, math.floor(v / 65536) % 256,
+    math.floor(v / 256) % 256, v % 256 }
+  Strip.QueueRawPage(page, true, false)
+  return page
 end
 
 local door = { wait = 1, at = nil }

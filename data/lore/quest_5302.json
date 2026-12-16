@@ -1,0 +1,70 @@
+{
+ "key": "quest:5302",
+ "type": "quest",
+ "name": "The Way of the Weaponsmith",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5302
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Borgosh sets a test of skill for any smith who seeks the path of the Weaponsmith. To prove your craft, you forge blades, axes, and maces of iron, steel, and mithril and bring them back to him.",
+ "sections": [
+  {
+   "title": "The Weaponsmith's Trial",
+   "body": "Borgosh awaits your finished work before he names you a Weaponsmith. He asks for four Moonsteel Broadswords and four Massive Iron Axes. You also forge two Heavy Mithril Axes and two Big Black Maces to complete the test.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I need to make for Borgosh?",
+   "aliases": [
+    "weaponsmith quest items",
+    "what does borgosh want",
+    "weaponsmith requirements"
+   ],
+   "answer": "You need to forge four Moonsteel Broadswords, four Massive Iron Axes, two Heavy Mithril Axes, and two Big Black Maces."
+  },
+  {
+   "q": "Who do I bring the weapons to?",
+   "aliases": [
+    "who is borgosh",
+    "where to turn in weaponsmith",
+    "borgosh weaponsmith"
+   ],
+   "answer": "You bring the finished weapons back to Borgosh."
+  },
+  {
+   "q": "Why does Borgosh ask for these weapons?",
+   "aliases": [
+    "how to become a weaponsmith",
+    "weaponsmith test"
+   ],
+   "answer": "Forging these weapons and returning them to Borgosh is how you become a Weaponsmith."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, forging these blades, axes, and maces for Borgosh is your path to becoming a Weaponsmith."
+  }
+ ],
+ "keywords": [
+  "big black mace",
+  "blacksmithing",
+  "borgosh",
+  "heavy mithril axe",
+  "massive iron axe",
+  "moonsteel broadsword",
+  "weaponsmith"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Way of the Weaponsmith"
+ ]
+}

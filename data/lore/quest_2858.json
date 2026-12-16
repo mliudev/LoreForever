@@ -1,0 +1,67 @@
+{
+ "key": "quest:2858",
+ "type": "quest",
+ "name": "Wild Leather Boots",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2858
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jangdor Swiftstrider in Camp Mojache seeks specific gear and wild vines. He asks you to bring him two Nightscape Pants, two Nightscape Boots, and two Wildvines.",
+ "sections": [
+  {
+   "title": "Supplies for Camp Mojache",
+   "body": "Camp Mojache is where Jangdor Swiftstrider waits for the supplies he has requested. You are gathering Nightscape Pants, Nightscape Boots, and Wildvines, two of each, to deliver to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for these supplies?",
+   "aliases": [
+    "who is quest giver",
+    "who wants wildvines",
+    "jangdor swiftstrider"
+   ],
+   "answer": "Jangdor Swiftstrider in Camp Mojache asks for the supplies."
+  },
+  {
+   "q": "What does Jangdor Swiftstrider need?",
+   "aliases": [
+    "what to bring jangdor",
+    "wild leather boots requirements",
+    "items needed"
+   ],
+   "answer": "He needs two Nightscape Pants, two Nightscape Boots, and two Wildvines."
+  },
+  {
+   "q": "Where is Jangdor Swiftstrider?",
+   "aliases": [
+    "where to turn in",
+    "jangdor location",
+    "camp mojache"
+   ],
+   "answer": "Jangdor Swiftstrider is in Camp Mojache."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "camp mojache",
+  "jangdor swiftstrider",
+  "nightscape boots",
+  "nightscape pants",
+  "wild leather boots",
+  "wildvine"
+ ],
+ "related": [
+  "subzone:camp-mojache"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Wild Leather Boots"
+ ]
+}

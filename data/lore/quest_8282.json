@@ -1,0 +1,68 @@
+{
+ "key": "quest:8282",
+ "type": "quest",
+ "name": "Noggle's Lost Satchel",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8282
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Noggle at Cenarion Hold has lost his satchel in the southern mountains of Silithus. He is asking you to head into those peaks, recover his belongings, and bring them back to him.",
+ "sections": [
+  {
+   "title": "Into the Southern Mountains",
+   "body": "Far to the south of Cenarion Hold, the mountains of Silithus hold Noggle's missing satchel. You are heading out into those slopes to find it and carry it back to him at the hold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Noggle's satchel?",
+   "aliases": [
+    "satchel location",
+    "where to find noggle's satchel",
+    "noggle satchel silithus"
+   ],
+   "answer": "Noggle's satchel lies in the mountains in the south of Silithus."
+  },
+  {
+   "q": "Who is asking for the satchel?",
+   "aliases": [
+    "who is noggle",
+    "who gives this quest",
+    "noggle cenarion hold"
+   ],
+   "answer": "Noggle at Cenarion Hold wants his lost satchel recovered and brought back to him."
+  },
+  {
+   "q": "Where do you return the satchel?",
+   "aliases": [
+    "where is noggle",
+    "where to bring satchel",
+    "return noggle's satchel"
+   ],
+   "answer": "You bring the satchel back to Noggle at Cenarion Hold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion hold",
+  "mountains",
+  "noggle",
+  "noggle's lost satchel",
+  "satchel",
+  "silithus"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Noggle's Lost Satchel"
+ ]
+}

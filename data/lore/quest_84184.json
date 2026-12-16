@@ -1,0 +1,78 @@
+{
+ "key": "quest:84184",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84184
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion sends you back to Deliana in Ironforge to warn her of a curse. He asks you to bring her a set of Shadowcraft armor and tell her that Bodley is her only hope for finding the rest of Valthalak's medallion.",
+ "sections": [
+  {
+   "title": "Word for Deliana",
+   "body": "Valthalak's soul was stored in an amulet, and Anthion admits they split it into three parts out of greed. They did not know the curse that would follow. Now, the only way to stop Valthalak's spell is to put the medallion back together.\n\nAnthion asks you to return to Deliana in Ironforge with Shadowcraft Boots, Shadowcraft Pants, and Shadowcraft Spaulders. Tell her that Bodley is her only hope for finding the remaining pieces, and settle what was promised to you. With that, Anthion can finally rest in peace.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Anthion?",
+   "aliases": [
+    "anthion",
+    "who is anthion",
+    "anthion parting words"
+   ],
+   "answer": "Anthion is one of those who split Valthalak's amulet into three parts out of greed. Now he is ready to rest in peace and sends you back to Deliana in Ironforge."
+  },
+  {
+   "q": "Why must the medallion be put back together?",
+   "aliases": [
+    "why medallion",
+    "valthalak curse",
+    "stop valthalak spell"
+   ],
+   "answer": "Valthalak's soul was stored in the amulet, and splitting it into three parts brought a curse upon those who took it. Reassembling the medallion is the only way to stop Valthalak's spell."
+  },
+  {
+   "q": "Who is Bodley?",
+   "aliases": [
+    "bodley",
+    "who is bodley",
+    "find remaining pieces"
+   ],
+   "answer": "Bodley is the one person Anthion names as Deliana's only hope for finding the remaining pieces of Valthalak's medallion."
+  },
+  {
+   "q": "What does Deliana need in Ironforge?",
+   "aliases": [
+    "deliana",
+    "shadowcraft",
+    "what to bring deliana"
+   ],
+   "answer": "Deliana is waiting in Ironforge for word of what you have found, along with a set of Shadowcraft Boots, Shadowcraft Pants, and Shadowcraft Spaulders."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "deliana",
+  "ironforge",
+  "medallion",
+  "shadowcraft",
+  "valthalak"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "key": "quest:6825",
+ "type": "quest",
+ "name": "Call of Air - Guse's Fleet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6825
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Guse is preparing a new fleet of War Riders for a strike on the central battlefield. Before the assault can begin, those riders need their appetites whetted. You're asked to gather hundreds of pounds of Stormpike Soldier Flesh to feed the fleet.",
+ "sections": [
+  {
+   "title": "Feeding the War Riders",
+   "body": "The central battlefield is where Guse's War Riders are set to strike next. To ready them for the assault, Guse needs hundreds of pounds of Stormpike Soldier Flesh. Until the fleet is fed, the strike cannot go forward.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Guse?",
+   "aliases": [
+    "who is guse",
+    "guse"
+   ],
+   "answer": "Guse commands a new fleet of War Riders preparing to strike the central battlefield."
+  },
+  {
+   "q": "Why does Guse need Stormpike Soldier Flesh?",
+   "aliases": [
+    "why stormpike flesh",
+    "why feed war riders"
+   ],
+   "answer": "Guse wants to whet the appetites of the War Riders and feed the fleet before they launch their assault on the central battlefield."
+  },
+  {
+   "q": "How much Stormpike Soldier Flesh is needed?",
+   "aliases": [
+    "how much flesh",
+    "stormpike soldier flesh amount"
+   ],
+   "answer": "Guse asks for hundreds of pounds of Stormpike Soldier Flesh to feed the entire fleet."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "central battlefield",
+  "fleet",
+  "guse",
+  "stormpike",
+  "stormpike soldier flesh",
+  "war riders"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Call of Air - Guse's Fleet"
+ ]
+}

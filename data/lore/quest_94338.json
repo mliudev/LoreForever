@@ -1,0 +1,63 @@
+{
+ "key": "quest:94338",
+ "type": "quest",
+ "name": "Craftsman's Writ: Goblin Jumper Cables XL",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94338
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ asks you to deliver a Goblin Jumper Cables XL to a waiting buyer. The note names the delivery spot and the payment, and it can be passed on to another hand. To settle the trade, you need to bring both the cables and the writ itself.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "You hold a transferable order for a Goblin Jumper Cables XL, written in faded ink. The buyer has marked the delivery spot on your map and set out the terms of payment. Keep the writ in your pack until you hand over the cables, or the trade cannot be completed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what item needed",
+    "goblin jumper cables xl writ"
+   ],
+   "answer": "The note asks for one Goblin Jumper Cables XL, to be delivered to the spot marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is writ transferable",
+    "trade writ"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable."
+  },
+  {
+   "q": "What do I need to finish the trade?",
+   "aliases": [
+    "how to complete writ",
+    "need writ in bag"
+   ],
+   "answer": "You must carry both the Goblin Jumper Cables XL and the writ itself when you reach the buyer."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "goblin jumper cables xl",
+  "transferable writ"
+ ],
+ "related": [
+  "topic:goblin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Goblin Jumper Cables XL"
+ ]
+}

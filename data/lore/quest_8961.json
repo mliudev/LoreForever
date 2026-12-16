@@ -1,0 +1,75 @@
+{
+ "key": "quest:8961",
+ "type": "quest",
+ "name": "Three Kings of Flame",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8961
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley inside Blackrock Mountain needs your help to summon Lord Valthalak. Before that can happen, you must gather the remaining two-thirds of an amulet. That means hunting three nobles of fire and securing a Hallowed Brazier from the Argent Dawn.",
+ "sections": [
+  {
+   "title": "Three Nobles of Fire",
+   "body": "Three fiery lords hold the coals Bodley needs inside Blackrock Mountain. You are sent after Lord Incedius in Blackrock Depths, Pyroguard Emberseer in Blackrock Spire, and Executor Asharell in the Steppes. Each leaves behind a piece of their remains: the Incendicite of Incendius, the Ember of Emberseer, and the Ash of Asharell.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Hallowed Brazier",
+   "body": "Coals alone will not summon Lord Valthalak. Bodley also asks for a Hallowed Brazier to burn them in. Only those honored by the Argent Dawn can purchase one from them. Once you have the brazier and all three remains, bring them back to Bodley.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the remains and brazier?",
+   "aliases": [
+    "who gives three kings of flame",
+    "who is bodley",
+    "where is bodley"
+   ],
+   "answer": "Bodley, who waits inside Blackrock Mountain, is asking for them. He needs the remains and a Hallowed Brazier to gather the rest of an amulet and summon Lord Valthalak."
+  },
+  {
+   "q": "Where do I find the three nobles of fire?",
+   "aliases": [
+    "three kings locations",
+    "where are the nobles of fire",
+    "incedius emberseer asharell"
+   ],
+   "answer": "Lord Incedius is in Blackrock Depths, Pyroguard Emberseer is in Blackrock Spire, and Executor Asharell is in the Steppes."
+  },
+  {
+   "q": "How do I get the Hallowed Brazier?",
+   "aliases": [
+    "where to get hallowed brazier",
+    "hallowed brazier argent dawn"
+   ],
+   "answer": "You can purchase a Hallowed Brazier from the Argent Dawn, provided you are honored by them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "blackrock mountain",
+  "bodley",
+  "executor asharell",
+  "hallowed brazier",
+  "lord incedius",
+  "lord valthalak",
+  "pyroguard emberseer",
+  "three kings of flame"
+ ],
+ "related": [
+  "subzone:blackrock-mountain",
+  "topic:argent-dawn"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Three Kings of Flame"
+ ]
+}

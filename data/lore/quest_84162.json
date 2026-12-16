@@ -1,0 +1,72 @@
+{
+ "key": "quest:84162",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84162
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers to trade a rare piece of armor for an ordinary set of bracers. He asks you to gather fifteen Silithus Venom Samples from the spiders and scorpions of Silithus, along with twenty gold and a set of Bracers of Valor. If you bring everything he asks for, the exchange is yours.",
+ "sections": [
+  {
+   "title": "Mokvar's Trade in Orgrimmar",
+   "body": "In Orgrimmar, Mokvar has his eye on the venom of Silithus. He needs fifteen Silithus Venom Samples drawn from the spiders and scorpions that live there. Bring him the venom, twenty gold, and a set of Bracers of Valor, and he will trade you a finer piece of armor in return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is offering this trade?",
+   "aliases": [
+    "who gives this quest",
+    "where is Mokvar",
+    "who wants the venom"
+   ],
+   "answer": "Mokvar in Orgrimmar is offering the trade. He wants to exchange a rare piece of armor for an ordinary set of bracers, provided you bring him what he needs."
+  },
+  {
+   "q": "What does Mokvar want for the armor?",
+   "aliases": [
+    "what do I need to bring",
+    "silithus venom samples",
+    "bracers of valor"
+   ],
+   "answer": "Mokvar asks for fifteen Silithus Venom Samples, twenty gold, and a set of Bracers of Valor."
+  },
+  {
+   "q": "Where do the venom samples come from?",
+   "aliases": [
+    "where to find venom",
+    "silithus spiders and scorpions",
+    "venom samples location"
+   ],
+   "answer": "The venom samples come from the spiders and scorpions that inhabit Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an earnest proposition",
+  "bracers of valor",
+  "mokvar",
+  "orgrimmar",
+  "scorpions",
+  "silithus",
+  "silithus venom samples",
+  "spiders",
+  "venom"
+ ],
+ "related": [
+  "zone:orgrimmar",
+  "zone:silithus",
+  "quest:94907"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

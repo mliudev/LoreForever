@@ -1,0 +1,62 @@
+{
+ "key": "quest:94326",
+ "type": "quest",
+ "name": "Craftsman's Writ: Radiant Belt",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94326
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for a single Radiant Belt, promising coin upon delivery. The customer's location is marked, and the note itself can be passed to another crafter. You only need to bring the belt and the writ together to settle the deal.",
+ "sections": [
+  {
+   "title": "A Faded Order",
+   "body": "Written in faded ink, the note sets out the terms for a Radiant Belt and where to bring it. Anyone holding both the belt and the writ can complete the exchange and collect the payment. The customer waits at the marked spot, with little patience for wasted words.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who is this writ from?",
+   "aliases": [
+    "who wants the radiant belt",
+    "who is the customer"
+   ],
+   "answer": "The writ itself is written in faded ink and only marks the delivery location, without naming the buyer."
+  },
+  {
+   "q": "can someone else deliver this?",
+   "aliases": [
+    "is the writ transferable",
+    "can I trade the writ"
+   ],
+   "answer": "Yes, the note states at the bottom that it is transferable, so another crafter can take it and make the delivery."
+  },
+  {
+   "q": "what do I need to bring?",
+   "aliases": [
+    "how do I complete the delivery",
+    "what is needed for the belt writ"
+   ],
+   "answer": "You need to bring both the Radiant Belt and the writ itself to the marked location to receive your coin."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "kum'isha",
+  "radiant belt",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Radiant Belt"
+ ]
+}

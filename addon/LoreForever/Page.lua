@@ -167,9 +167,24 @@ function Page.Create(f)
   local icon = T.Tile(lp, "place")
   icon:SetSize(48, 48)
   icon:SetPoint("TOPLEFT", PAD, -12)
-  icon:EnableMouse(false)
+  icon:EnableMouse(true)
   icon.rarityEdge = T.Outline(icon, "tileBrass", "OVERLAY", 2, 1)
   icon.rarityEdge:SetShown(false)
+  icon.hoverEdge = T.Outline(icon, "gold", "OVERLAY", 2, 2)
+  icon.hoverEdge:SetShown(false)
+  icon:SetScript("OnEnter", function(self)
+    if self.hoverEdge then self.hoverEdge:SetShown(true) end
+    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+    GameTooltip:AddLine(L["Click to enlarge portrait"])
+    GameTooltip:Show()
+  end)
+  icon:SetScript("OnLeave", function(self)
+    if self.hoverEdge then self.hoverEdge:SetShown(false) end
+    GameTooltip:Hide()
+  end)
+  icon:SetScript("OnClick", function()
+    if Page.OpenPortraitLightbox then Page.OpenPortraitLightbox() end
+  end)
   Page.icon = icon
 
   local title = ink(lp:CreateFontString(nil, "OVERLAY", T.font.place), ACCENT)
@@ -748,19 +763,164 @@ function Page.Layout()
   rcontent:SetHeight(math.max(20, -ry))
 end
 
+-- Portrait Click-to-Zoom Lightbox (LOR-1951 4A): centered 280x330 parchment modal inside LoreForeverFrame
+-- (FrameLevel + 40) rendering a 220x220 PlayerModel or high-res crest, closing on backdrop click, x, or Escape.
+local function panelEscapes(on)
+  local list = _G.UISpecialFrames
+  if type(list) ~= "table" then return end
+  for i = #list, 1, -1 do
+    if list[i] == "LoreForeverFrame" then table.remove(list, i) end
+  end
+  if on then table.insert(list, "LoreForeverFrame") end
+end
+
+local function modalOpen(backdrop)
+  local bigOpen = ns.Journey and ns.Journey.bigWin and ns.Journey.bigWin:IsShown()
+  local picOpen = ns.Journey and ns.Journey.PictureShown and ns.Journey.PictureShown()
+  local dmOpen = ns.DungeonMap and ns.DungeonMap.bigWin and ns.DungeonMap.bigWin:IsShown()
+  return (backdrop and backdrop:IsShown()) or bigOpen or picOpen or dmOpen
+end
+
+local function ensurePortraitLightbox()
+  if Page.lightbox then return Page.lightbox end
+  local host = (Page.frame and Page.frame.GetParent and Page.frame:GetParent()) or (ns.UI and ns.UI.frame) or UIParent
+  local baseLvl = tonumber(host and host.GetFrameLevel and host:GetFrameLevel()) or 1
+
+  local backdrop = CreateFrame("Button", "LoreForeverPortraitLightbox", host)
+  backdrop:SetAllPoints(host)
+  backdrop:SetFrameLevel(baseLvl + 39)
+  backdrop:EnableMouse(true)
+  local scrim = backdrop:CreateTexture(nil, "BACKGROUND")
+  scrim:SetAllPoints()
+  scrim:SetColorTexture(0, 0, 0, 0.55)
+  backdrop.scrim = scrim
+  backdrop:Hide()
+
+  local modal = CreateFrame("Frame", nil, backdrop)
+  modal:SetSize(280, 330)
+  modal:SetPoint("CENTER", backdrop, "CENTER", 0, 0)
+  modal:SetFrameLevel(baseLvl + 40)
+  modal:EnableMouse(true)
+  T.Parchment(modal, nil, { radius = 12 })
+
+  local closeBtn = T.InkClose(modal, 20)
+  closeBtn:SetPoint("TOPRIGHT", -8, -8)
+  closeBtn:SetFrameLevel(baseLvl + 42)
+  closeBtn:SetScript("OnClick", function() Page.ClosePortraitLightbox() end)
+  closeBtn:SetScript("OnEnter", function(self)
+    GameTooltip:SetOwner(self, "ANCHOR_RIGHT")
+    GameTooltip:AddLine(L["Close"])
+    GameTooltip:Show()
+  end)
+  closeBtn:SetScript("OnLeave", function() GameTooltip:Hide() end)
+
+  local portrait = T.Tile(modal, "place")
+  portrait:SetSize(220, 220)
+  portrait:SetPoint("TOP", modal, "TOP", 0, -28)
+  portrait:SetFrameLevel(baseLvl + 41)
+  portrait:EnableMouse(false)
+  portrait.rarityEdge = T.Outline(portrait, "tileBrass", "OVERLAY", 2, 1)
+  portrait.rarityEdge:SetShown(false)
+
+  local nameFs = ink(modal:CreateFontString(nil, "OVERLAY", T.font.place), ACCENT)
+  nameFs:SetPoint("TOP", portrait, "BOTTOM", 0, -10)
+  nameFs:SetWidth(248)
+  nameFs:SetJustifyH("CENTER")
+  if nameFs.SetJustifyV then nameFs:SetJustifyV("TOP") end
+  if nameFs.SetWordWrap then nameFs:SetWordWrap(true) end
+  if nameFs.SetMaxLines then nameFs:SetMaxLines(2) end
+
+  local subFs = ink(modal:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
+  subFs:SetPoint("TOP", nameFs, "BOTTOM", 0, -4)
+  subFs:SetWidth(248)
+  subFs:SetJustifyH("CENTER")
+  if subFs.SetJustifyV then subFs:SetJustifyV("TOP") end
+  if subFs.SetWordWrap then subFs:SetWordWrap(true) end
+  if subFs.SetMaxLines then subFs:SetMaxLines(2) end
+
+  backdrop:SetScript("OnClick", function() Page.ClosePortraitLightbox() end)
+  backdrop:SetScript("OnShow", function() panelEscapes(false) end)
+  backdrop:SetScript("OnHide", function()
+    if portrait and portrait.SetFigure then portrait:SetFigure(nil) end
+    GameTooltip:Hide()
+    local uiShown = ns.UI and ns.UI.frame and ns.UI.frame:IsShown()
+    if C_Timer and C_Timer.After and uiShown then
+      C_Timer.After(0, function()
+        if not modalOpen(backdrop) then panelEscapes(true) end
+      end)
+    elseif not modalOpen(backdrop) then
+      panelEscapes(true)
+    end
+  end)
+  if type(_G.UISpecialFrames) == "table" then table.insert(_G.UISpecialFrames, "LoreForeverPortraitLightbox") end
+
+  backdrop.modal = modal
+  backdrop.closeBtn = closeBtn
+  backdrop.portrait = portrait
+  backdrop.name = nameFs
+  backdrop.sub = subFs
+  Page.lightbox = backdrop
+  return backdrop
+end
+
+function Page.ClosePortraitLightbox()
+  local lb = Page.lightbox
+  if not lb then return end
+  if lb.portrait and lb.portrait.SetFigure then lb.portrait:SetFigure(nil) end
+  lb:Hide()
+  if not (ns.UI and ns.UI.frame and ns.UI.frame:IsShown()) and not modalOpen(lb) then
+    panelEscapes(true)
+  end
+end
+
+function Page.OpenPortraitLightbox()
+  local key = Page.key
+  local e = key and entries()[key]
+  if not (e and Page.IsShown()) then return end
+  local lb = ensurePortraitLightbox()
+  local B = ns.Book
+  local iconKind = (B and B.EntryIcon and B.EntryIcon(key, true))
+    or (e.t == "npc" and "person") or (e.t == "quest" and "quest")
+    or (e.t == "topic" and "storyline") or (e.t == "item" and "item") or "place"
+  lb.portrait:SetKind(iconKind)
+  lb.portrait:SetState("found")
+  if B and B.ApplyRarityBorder then
+    B.ApplyRarityBorder(lb.portrait, e.t == "item" and key or nil)
+  elseif lb.portrait.rarityEdge then
+    lb.portrait.rarityEdge:SetShown(false)
+  end
+  local look = (e.t == "npc" and B and B.Look) and B.Look(key) or nil
+  lb.portrait:SetFigure(look)
+  lb.name:SetText(esc(e.n))
+  if B and B.NameInk then
+    ink(lb.name, ACCENT)
+    B.NameInk(lb.name, key, ACCENT)
+  else
+    ink(lb.name, Page.RarityInk(key) or ACCENT)
+  end
+  lb.sub:SetText(Page.sub and Page.sub.GetText and (Page.sub:GetText() or "") or "")
+  lb:Show()
+end
+
 -- Single source of truth for Page.icon's 3D portrait bust: held only while both Page and UI.frame are shown.
 function Page.SyncFigure()
-  if not Page.icon then return end
   local ui = ns.UI and ns.UI.frame
+  local shown = Page.IsShown() and (not ui or ui:IsShown())
+  if not shown and Page.ClosePortraitLightbox then Page.ClosePortraitLightbox() end
+  if not Page.icon then return end
   local e = Page.key and entries()[Page.key]
-  local look = (Page.IsShown() and (not ui or ui:IsShown()) and e and e.t == "npc" and ns.Book and ns.Book.Look)
+  local look = (shown and e and e.t == "npc" and ns.Book and ns.Book.Look)
     and ns.Book.Look(Page.key) or nil
   Page.icon:SetFigure(look)
+  if not look and Page.lightbox and Page.lightbox:IsShown() and Page.lightbox.portrait then
+    Page.lightbox.portrait:SetFigure(nil)
+  end
 end
 
 function Page.Refresh()
   local key = Page.key
   local e = key and entries()[key]
+  if Page.ClosePortraitLightbox then Page.ClosePortraitLightbox() end
   if Page.icon then Page.icon:SetFigure(nil) end
   if not e then return end
   local B = ns.Book
@@ -810,6 +970,7 @@ end
 -- covers the conversation under the Here ribbon (Here A, 10/25).
 function Page.Show(key, via)
   if not (Page.frame and key and entries()[key]) then return end
+  if Page.ClosePortraitLightbox then Page.ClosePortraitLightbox() end
   local UI = ns.UI
   if UI.ShowQueue then UI.ShowQueue(false, true) end
   if UI.frame and not UI.frame:IsShown() then UI.frame:Show() end
@@ -949,6 +1110,7 @@ function Page.Restore(snap)
 end
 
 function Page.Hide()
+  if Page.ClosePortraitLightbox then Page.ClosePortraitLightbox() end
   if Page.icon then Page.icon:SetFigure(nil) end
   if Page.frame then Page.frame:Hide() end
 end

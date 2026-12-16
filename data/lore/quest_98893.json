@@ -1,0 +1,65 @@
+{
+ "key": "quest:98893",
+ "type": "quest",
+ "name": "Conflict at Darkspear Islands",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98893
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Theramore Expeditionary Force is sending fresh troops to hold the Darkspear Islands. A Horde Warbringer outside the battleground wants you to push them back and prove your victory. Bring back three Darkspear Islands Marks of Honor to show the Horde's strength.",
+ "sections": [
+  {
+   "title": "Holding the islands",
+   "body": "A Horde Warbringer waits outside the battleground for proof of your triumph on the Darkspear Islands. The Theramore Expeditionary Force keeps reinforcing its foothold there, and the Horde needs fighters to break their hold. You are asked to bring three Darkspear Islands Marks of Honor back to the Warbringer.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is fighting on the Darkspear Islands?",
+   "aliases": [
+    "who is on darkspear islands",
+    "theramore darkspear islands"
+   ],
+   "answer": "The Theramore Expeditionary Force is sending reinforcements to hold its position on the Darkspear Islands. The Horde is fighting to push them back."
+  },
+  {
+   "q": "Who wants the Marks of Honor?",
+   "aliases": [
+    "where to bring marks of honor",
+    "horde warbringer"
+   ],
+   "answer": "A Horde Warbringer waiting outside the battlegrounds is asking for them."
+  },
+  {
+   "q": "How many Marks of Honor does the Warbringer need?",
+   "aliases": [
+    "how many marks",
+    "darkspear islands marks of honor"
+   ],
+   "answer": "The Horde Warbringer asks for three Darkspear Islands Marks of Honor as proof of your victory."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battleground",
+  "darkspear islands",
+  "horde",
+  "horde warbringer",
+  "marks of honor",
+  "theramore expeditionary force"
+ ],
+ "related": [
+  "zone:darkspearislands",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conflict at Darkspear Islands"
+ ]
+}

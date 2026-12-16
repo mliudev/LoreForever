@@ -1,0 +1,66 @@
+{
+ "key": "quest:2860",
+ "type": "quest",
+ "name": "Master of the Wild Leather",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   2860
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jangdor's Letter must reach Una, the master leatherworker of Thunder Bluff. You carry the letter to her as a fellow leatherworker.",
+ "sections": [
+  {
+   "title": "A Letter for Una",
+   "body": "In Thunder Bluff, Una practices her craft as a master leatherworker. She recognizes fellow leatherworkers at a glance, and you bring Jangdor's Letter to place in her hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Una?",
+   "aliases": [
+    "who is una",
+    "master leatherworker thunder bluff",
+    "una leatherworker"
+   ],
+   "answer": "Una is the master leatherworker of Thunder Bluff. She can tell at a glance when another leatherworker stands before her."
+  },
+  {
+   "q": "What do I bring to Thunder Bluff?",
+   "aliases": [
+    "what is the letter",
+    "jangdor's letter",
+    "what to give una"
+   ],
+   "answer": "You bring Jangdor's Letter to Una in Thunder Bluff."
+  },
+  {
+   "q": "Why does Una recognize me?",
+   "aliases": [
+    "why does she know i'm a leatherworker",
+    "una greeting"
+   ],
+   "answer": "Una can tell from your countenance that you are a leatherworker, just as she is."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "jangdor's letter",
+  "leatherworker",
+  "leatherworking",
+  "master of the wild leather",
+  "thunder bluff",
+  "una"
+ ],
+ "related": [
+  "zone:thunderbluff"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Master of the Wild Leather"
+ ]
+}

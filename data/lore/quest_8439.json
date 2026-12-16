@@ -1,0 +1,71 @@
+{
+ "key": "quest:8439",
+ "type": "quest",
+ "name": "Conquering Arathi Basin",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8439
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Horde Warbringer outside the battlegrounds calls for proof of your deeds in Arathi Basin. You are asked to bring three Arathi Basin Marks of Honor to show the Horde's strength there.",
+ "sections": [
+  {
+   "title": "Proof in Arathi Basin",
+   "body": "Outside the battlegrounds, a Horde Warbringer waits for fighters returning from Arathi Basin. You must gather three Arathi Basin Marks of Honor and bring them back to the Warbringer.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for the marks?",
+   "aliases": [
+    "who is the quest giver",
+    "who wants the marks",
+    "horde warbringer"
+   ],
+   "answer": "A Horde Warbringer standing outside the battlegrounds asks for them."
+  },
+  {
+   "q": "How many marks are needed?",
+   "aliases": [
+    "how many marks of honor",
+    "arathi basin marks count"
+   ],
+   "answer": "You need to bring three Arathi Basin Marks of Honor."
+  },
+  {
+   "q": "Where do these marks come from?",
+   "aliases": [
+    "where to get marks",
+    "arathi basin mark of honor"
+   ],
+   "answer": "They are earned in Arathi Basin and brought back to a Horde Warbringer outside the battlegrounds."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a member of the Horde, you answer the call of a Horde Warbringer to bring back three Arathi Basin Marks of Honor."
+  }
+ ],
+ "keywords": [
+  "arathi basin",
+  "arathi basin mark of honor",
+  "battlegrounds",
+  "conquering arathi basin",
+  "horde",
+  "horde warbringer"
+ ],
+ "related": [
+  "zone:arathibasin",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Conquering Arathi Basin"
+ ]
+}

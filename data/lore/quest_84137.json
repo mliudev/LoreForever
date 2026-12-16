@@ -1,0 +1,67 @@
+{
+ "key": "quest:84137",
+ "type": "quest",
+ "name": "Mechanical Romance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84137
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A crashed mech lies before you, leaving a vial of Guided Buoyancy Accelerant behind. The liquid smells faintly of fruit, and nearby islands and an oil rig sit just out of reach. Finding a use for the vial may be the way across.",
+ "sections": [
+  {
+   "title": "Across the Water",
+   "body": "Nearby islands and an oil rig seem tied to a mysterious outfit, yet no bridge leads to them. At the site of the crashed mech, you hold a vial of Guided Buoyancy Accelerant with a mildly intoxicating, fruity scent. Putting that liquid to work could carry you out to the rig to see what waits there.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Man on the Rig",
+   "body": "Dr. Jurgens greets you on the rig, having watched your approach through his observation robots. He claims the Guided Buoyancy Accelerant as his own potion and says he has a proposition for you.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Guided Buoyancy Accelerant?",
+   "aliases": [
+    "buoyancy accelerant",
+    "what is the vial"
+   ],
+   "answer": "It is a liquid found at the crashed mech, carrying a mildly intoxicating fruity aroma. You can put it to use to reach the nearby islands and oil rig."
+  },
+  {
+   "q": "Why are there islands and an oil rig nearby?",
+   "aliases": [
+    "oil rig",
+    "nearby islands"
+   ],
+   "answer": "They appear to be connected to the same mysterious organization behind the crashed mech."
+  },
+  {
+   "q": "How do you get to the oil rig?",
+   "aliases": [
+    "reach the oil rig",
+    "get to the islands"
+   ],
+   "answer": "You need to find a use for the Guided Buoyancy Accelerant from the crashed mech to make your way across."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crashed mech",
+  "dr. jurgens",
+  "guided buoyancy accelerant",
+  "mechanical romance",
+  "observation robots",
+  "oil rig"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mechanical Romance"
+ ]
+}

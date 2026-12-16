@@ -171,6 +171,7 @@ CROSS_BOUNDARY_BUILD_INPUTS: tuple[str, ...] = (
     "site/lib/forever-zones.js",
     "site/lib/dungeon-spots.js",
     "site/lib/place-spots.js",
+    "site/lib/subzone-spots.js",
     "docs/lore-style-guide.md",
     "pipeline/tests/client_assets.py",
 )
@@ -270,6 +271,7 @@ WILLO_BUILD_LORE_FILES: tuple[str, ...] = (
     "pipeline/lore/foreverchanges.py",
     "pipeline/lore/foreverdb.py",
     "pipeline/lore/foreverdb_loot.py",
+    "pipeline/lore/game_ids.py",
     "pipeline/lore/generate.py",
     "pipeline/lore/givers.py",
     "pipeline/lore/gossip.py",

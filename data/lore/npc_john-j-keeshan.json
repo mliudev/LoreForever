@@ -3,10 +3,13 @@
  "type": "npc",
  "name": "John J. Keeshan",
  "era": "classic",
- "zone": "burningsteppes",
+ "zone": "redridge",
  "meta": {
   "wiki": "John J. Keeshan",
-  "refs": 2
+  "refs": 2,
+  "aliases": [
+   "Corporal Keeshan"
+  ]
  },
  "summary": "In the Redridge fighting, Corporal John J. Keeshan was taken prisoner by the Blackrock orcs. After the battle around Stonewatch, they dragged him deep into Render's Rock.",
  "sections": [

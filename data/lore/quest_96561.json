@@ -1,0 +1,72 @@
+{
+ "key": "quest:96561",
+ "type": "quest",
+ "name": "Last Wishes",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96561
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A simple parchment from a soldier named Tobin calls his friends to a fishing contest in the Cradle of Tranquility. The note speaks of gulpers biting in a pond near a destroyed Alliance lumbermill, waiting for the war to end. You set out to find that pond.",
+ "sections": [
+  {
+   "title": "Tobin's Fishing Contest",
+   "body": "Tobin wrote to his Rowdy Redridge Rebels about a pond where lumberjacks say the gulpers race each other to the bait. He planned to stand on the center island with his friends and fish until the sun slipped behind Hyjal's highest peak, with the loser gutting the catch for dinner. Now the Alliance lumbermill in the Cradle of Tranquility lies destroyed, and you are looking for the fishing pond he described.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Tobin?",
+   "aliases": [
+    "tobin",
+    "who wrote the note",
+    "rowdy redridge rebels"
+   ],
+   "answer": "Tobin is a war veteran who wrote a note to his friends, the Rowdy Redridge Rebels, proposing a fishing contest after the war."
+  },
+  {
+   "q": "Where is the fishing pond?",
+   "aliases": [
+    "pond location",
+    "cradle of tranquility pond",
+    "lumbermill pond"
+   ],
+   "answer": "The fishing pond lies near the destroyed Alliance lumbermill in the Cradle of Tranquility."
+  },
+  {
+   "q": "What did Tobin want to do at the pond?",
+   "aliases": [
+    "tobin's wish",
+    "fishing contest",
+    "last wishes"
+   ],
+   "answer": "Tobin wanted to stand on the center island with his friends and fish for gulpers until sunset behind Hyjal's highest peak, with whoever caught the fewest gutting them for dinner."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alliance lumbermill",
+  "cradle of tranquility",
+  "fishing pond",
+  "gulpers",
+  "hyjal",
+  "last wishes",
+  "rowdy redridge rebels",
+  "simple parchment",
+  "tobin"
+ ],
+ "related": [
+  "subzone:cradle-of-tranquility",
+  "topic:alliance",
+  "quest:2383"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Last Wishes"
+ ]
+}

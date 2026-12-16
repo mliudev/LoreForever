@@ -1,0 +1,65 @@
+{
+ "key": "quest:3962",
+ "type": "quest",
+ "name": "It's Dangerous to Go Alone",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3962
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "South of Marshal's Refuge rises Fire Plume Ridge, where Blazerunner guards a cave. You carry a totem to strip away his protective aura. Once he falls, the Golden Flame inside the cave is yours to claim.",
+ "sections": [
+  {
+   "title": "The Golden Flame",
+   "body": "You are sent to Fire Plume Ridge, south of Marshal's Refuge, to face Blazerunner. A protective aura shields him, so you have been given a totem to strip it away. Once Blazerunner is defeated, you can enter the cave and take the Golden Flame.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Fire Plume Ridge?",
+   "aliases": [
+    "fire plume ridge location",
+    "where to go"
+   ],
+   "answer": "Fire Plume Ridge lies south of Marshal's Refuge."
+  },
+  {
+   "q": "How do I get past Blazerunner's protective aura?",
+   "aliases": [
+    "blazerunner aura",
+    "use totem",
+    "remove aura"
+   ],
+   "answer": "You use the totem you were given to remove Blazerunner's protective aura."
+  },
+  {
+   "q": "Where is the Golden Flame?",
+   "aliases": [
+    "golden flame location",
+    "where to find golden flame"
+   ],
+   "answer": "The Golden Flame is inside the cave at Fire Plume Ridge, guarded by Blazerunner."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blazerunner",
+  "fire plume ridge",
+  "golden flame",
+  "marshal's refuge",
+  "totem"
+ ],
+ "related": [
+  "subzone:fire-plume-ridge",
+  "subzone:marshal-s-refuge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: It's Dangerous to Go Alone"
+ ]
+}

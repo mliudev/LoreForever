@@ -1,0 +1,65 @@
+{
+ "key": "quest:8990",
+ "type": "quest",
+ "name": "The Right Piece of Lord Valthalak's Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8990
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are asked to recover the Right Piece of Lord Valthalak's Amulet and see to the salvation of Isalien's spirit. Once you have the piece, you must recombine the amulet's parts before bringing it back. The work is not complete until the whole amulet is restored.",
+ "sections": [
+  {
+   "title": "Restoring the Amulet",
+   "body": "Isalien's spirit needs salvation, and the Right Piece of Lord Valthalak's Amulet must be recovered. You are sent to handle both matters. Before you return, you need to join the pieces of Lord Valthalak's amulet back together.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I need to do with the amulet pieces?",
+   "aliases": [
+    "recombine amulet",
+    "amulet pieces",
+    "combine pieces"
+   ],
+   "answer": "You must recombine the pieces of Lord Valthalak's amulet before handing it back."
+  },
+  {
+   "q": "Whose spirit is involved in this?",
+   "aliases": [
+    "isalien",
+    "isalien spirit",
+    "salvation of isalien"
+   ],
+   "answer": "Isalien's spirit is the one that needs salvation alongside recovering the Right Piece of Lord Valthalak's Amulet."
+  },
+  {
+   "q": "What am I supposed to recover?",
+   "aliases": [
+    "right piece",
+    "valthalak amulet",
+    "what to get"
+   ],
+   "answer": "You are asked to recover the Right Piece of Lord Valthalak's Amulet and deal with the salvation of Isalien's spirit."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "isalien",
+  "isalien's spirit",
+  "lord valthalak",
+  "recombine",
+  "right piece",
+  "valthalak's amulet"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Right Piece of Lord Valthalak's Amulet"
+ ]
+}

@@ -2199,7 +2199,7 @@ do
     return p
   end
 
-  -- The filter chips from x, y, each as wide as its label, with its colour's dot (All has none).
+  -- The filter chips from x, y, each as wide as its label (clean vellum plaques, LOR-1951 3A).
   local function chipRow(parent, x, y, filters, ink)
     local chips = {}
     for _, key in ipairs(filters) do
@@ -2209,18 +2209,6 @@ do
       b.text:SetJustifyH("CENTER")
       b.text:SetText(filterLabel(key))
       local w = math.max(40, math.floor((T.TextWidth(b.text) or 40) + 18))
-      local palette = ink and INK_COLOR or COLOR
-      if COLOR[key] then
-        local dot = b:CreateTexture(nil, "OVERLAY")
-        dot:SetTexture(T.HasTexture(T.DISC) and T.DISC or "Interface\\Buttons\\WHITE8X8")
-        dot:SetVertexColor(palette[key][1], palette[key][2], palette[key][3], 1)
-        dot:SetSize(7, 7)
-        dot:SetPoint("LEFT", 8, 0)
-        b.text:ClearAllPoints()
-        b.text:SetPoint("TOPLEFT", 16, -2)
-        b.text:SetPoint("BOTTOMRIGHT", -6, 2)
-        w = w + 10
-      end
       b:SetWidth(w)
       b.chipX = x
       b:SetPoint("TOPLEFT", x, y)
@@ -2726,13 +2714,14 @@ do
   -- t0, t1 = when you first and last had a moment there, spots = { [place key] = Map.Place(...) } }. A place's spot is
   -- where its first moment was recorded (a moment in it with a spot on the zone's map); places with none aren't in it.
   local CHAPTER_PLACES = { zone = true, city = true, dungeon = true, subzone = true }
-  local cmapCache, cmapChar, cmapEventsN, cmapRev, cmapDb, cmapMap, cmapLocale
+  local cmapCache, cmapChar, cmapEventsN, cmapRev, cmapCRev, cmapDb, cmapMap, cmapLocale
   function Journey.ChapterMap(ck)
     local eng, Map = ns.UI and ns.UI.engine, ns.JourneyMap
     if not (char and type(char.events) == "table" and eng and ck) then return { spots = {} } end
     local n, rev, db, loc = #char.events, Journey.eventRev or 0, ns.DB, ns.readingLocale or ""
-    if cmapChar ~= char or cmapEventsN ~= n or cmapRev ~= rev or cmapDb ~= db or cmapMap ~= Map or cmapLocale ~= loc then
-      cmapCache, cmapChar, cmapEventsN, cmapRev, cmapDb, cmapMap, cmapLocale = {}, char, n, rev, db, Map, loc
+    local cRev = ns.Collection and ns.Collection.Revision and ns.Collection.Revision() or 0
+    if cmapChar ~= char or cmapEventsN ~= n or cmapRev ~= rev or cmapCRev ~= cRev or cmapDb ~= db or cmapMap ~= Map or cmapLocale ~= loc then
+      cmapCache, cmapChar, cmapEventsN, cmapRev, cmapCRev, cmapDb, cmapMap, cmapLocale = {}, char, n, rev, cRev, db, Map, loc
     end
     if cmapCache[ck] then return cmapCache[ck] end
     local out = { spots = {} }
@@ -2752,6 +2741,18 @@ do
             local sp = m and Map.Place(m, x, y)
             if sp and sp.zone and sp.zx then out.spots[key] = sp end
           end
+        end
+      end
+    end
+    local subSpots = ns.SubzoneSpots
+    if type(subSpots) == "table" and Map then
+      local have = (ns.Collection and ns.Collection.Store and (ns.Collection.Store() or {}).found) or {}
+      for key, sp in pairs(subSpots) do
+        local entry = entriesTbl[key]
+        if entry and CHAPTER_PLACES[entry.t] and entry.z == ck and not out.spots[key]
+            and (sp.indoor or have[key]) and sp.m and sp.x and sp.y then
+          local placed = Map.Place(sp.m, sp.x / 100, sp.y / 100)
+          if placed and placed.zone and placed.zx then out.spots[key] = placed end
         end
       end
     end

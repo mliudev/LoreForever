@@ -1,0 +1,64 @@
+{
+ "key": "quest:84168",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84168
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana, waiting in Ironforge, wants to pay you back for bringing the device Mux built. She offers to trade your Shadowcraft Belt and Shadowcraft Gloves for far better pieces. It is her way of keeping you invested in helping her.",
+ "sections": [
+  {
+   "title": "A Bargain in Ironforge",
+   "body": "In Ironforge, Deliana is ready to honor your earlier work with Mux's device. She asks for your Shadowcraft Belt and Shadowcraft Gloves so she can give you stronger ones in exchange. If you want the best pieces she holds, you will need to see the rest of her work through.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "deliana ironforge",
+    "who asks for shadowcraft"
+   ],
+   "answer": "Deliana is a contact in Ironforge who is trading upgraded gear for your help. She is holding on to her finest pieces until your work for her is done."
+  },
+  {
+   "q": "What does Deliana want in this quest?",
+   "aliases": [
+    "what to bring deliana",
+    "shadowcraft trade"
+   ],
+   "answer": "She asks you to bring her a Shadowcraft Belt and a set of Shadowcraft Gloves in Ironforge. In return, she promises far better versions of both."
+  },
+  {
+   "q": "Why is Deliana offering this trade?",
+   "aliases": [
+    "why deliana giving gear",
+    "just compensation reason"
+   ],
+   "answer": "You kept your word and brought her the device built by Mux. She wants to keep you interested in helping her stay safe."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliana",
+  "ironforge",
+  "just compensation",
+  "mux",
+  "shadowcraft belt",
+  "shadowcraft gloves"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

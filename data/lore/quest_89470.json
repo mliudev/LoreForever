@@ -1,0 +1,76 @@
+{
+ "key": "quest:89470",
+ "type": "quest",
+ "name": "Ill Tidings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   89470
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Saria's true intentions are out, and you hold a bag of powerful artifacts. Commander Truesong at Talrendis Point needs to hear your report right away. Bring Saria's Knapsack back to her so the kaldorei can learn what happened.",
+ "sections": [
+  {
+   "title": "A Report for Talrendis Point",
+   "body": "You hold Saria's Knapsack, filled with powerful artifacts. Now that Saria's real aims are clear, Commander Truesong is waiting at Talrendis Point. She expects a full account of what you uncovered while assisting Saria.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Troubling Name",
+   "body": "Commander Truesong hears your account of Saria and finds the truth deeply troubling. She never expected to hear the name of Lady Vashj again, and she fears this incident carries greater implications. An envoy will leave for Darnassus at once to report what happened, though the artifacts you recovered are of tremendous value to the kaldorei.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for my report?",
+   "aliases": [
+    "who do i talk to",
+    "who is commander truesong",
+    "where to report"
+   ],
+   "answer": "Commander Truesong is waiting for your report at Talrendis Point."
+  },
+  {
+   "q": "What am I bringing to Commander Truesong?",
+   "aliases": [
+    "what is in the bag",
+    "saria's knapsack",
+    "what artifacts"
+   ],
+   "answer": "You are bringing Saria's Knapsack, which holds a collection of powerful artifacts."
+  },
+  {
+   "q": "Why does Commander Truesong need to know about Saria?",
+   "aliases": [
+    "why report saria",
+    "what did saria do",
+    "saria intentions"
+   ],
+   "answer": "Saria's true intentions have been revealed, so Commander Truesong needs a full account of what happened."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "artifacts",
+  "commander truesong",
+  "darnassus",
+  "ill tidings",
+  "kaldorei",
+  "lady vashj",
+  "saria",
+  "saria's knapsack",
+  "talrendis point"
+ ],
+ "related": [
+  "zone:darnassus",
+  "quest:98397"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ill Tidings"
+ ]
+}

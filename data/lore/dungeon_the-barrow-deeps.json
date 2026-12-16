@@ -16,12 +16,12 @@
   "bosses": [
    "Amethrax",
    "Chillhowl",
-   "Deepscar Matriarch",
    "Del'lynar Songwood",
    "Elder Tangleclaw",
    "Khalith the Dreadspinner",
    "Ravus and Darlissa",
-   "Sonya Darkhallow"
+   "Sonya Darkhallow",
+   "Well of Sorrow"
   ]
  },
  "summary": "Beneath Mount Hyjal, The Barrow Deeps wind through ancient prisons where madness now stirs. Ten champions gather to face eight formidable foes while the Watchers outside ask for help restoring order below.",
@@ -33,7 +33,7 @@
   },
   {
    "title": "Eight Trials in the Dark",
-   "body": "Only well-armed bands of ten heroes survive the warrens deep beneath the mountain. Amethrax and Chillhowl prowl the lower passages. Deepscar Matriarch and Khalith the Dreadspinner lurk alongside corrupted spirits and beasts.\n\nDeeper still wait Del'lynar Songwood and Elder Tangleclaw. Sonya Darkhallow guards the inner depths beside the twin threat of Ravus and Darlissa. Those who defeat all eight earn the title Conqueror of the Deeps.",
+   "body": "Only well-armed bands of ten heroes survive the warrens deep beneath the mountain. Amethrax and Chillhowl prowl the outer passages alongside Elder Tangleclaw. Khalith the Dreadspinner and the Well of Sorrow wait deeper in the hollowed caverns.\n\nBehind the sealed vault stand Del'lynar Songwood, Sonya Darkhallow and the twin threat of Ravus and Darlissa. Those who defeat all eight earn the title Conqueror of the Deeps.",
    "spoiler": 0
   }
  ],
@@ -52,7 +52,7 @@
     "barrow deeps bosses",
     "conqueror of the deeps"
    ],
-   "answer": "Eight foes rule the depths: Amethrax, Chillhowl, Deepscar Matriarch, Del'lynar Songwood, Elder Tangleclaw, Khalith the Dreadspinner, Ravus and Darlissa, and Sonya Darkhallow. Defeating all eight fulfills Conqueror of the Deeps."
+   "answer": "Eight foes rule the depths: Amethrax, Chillhowl, Del'lynar Songwood, Elder Tangleclaw, Khalith the Dreadspinner, Ravus and Darlissa, Sonya Darkhallow, and the Well of Sorrow. Defeating all eight fulfills Conqueror of the Deeps."
   },
   {
    "q": "How large a war band enters The Barrow Deeps?",
@@ -74,7 +74,6 @@
   "barrow deeps",
   "chillhowl",
   "conqueror of the deeps",
-  "deepscar matriarch",
   "del'lynar songwood",
   "elder tangleclaw",
   "khalith the dreadspinner",
@@ -82,7 +81,8 @@
   "nelanna keeneye",
   "ravus and darlissa",
   "sonya darkhallow",
-  "the barrow deeps"
+  "the barrow deeps",
+  "well of sorrow"
  ],
  "related": [
   "zone:hyjal",

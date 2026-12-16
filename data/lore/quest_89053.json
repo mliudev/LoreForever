@@ -1,0 +1,65 @@
+{
+ "key": "quest:89053",
+ "type": "quest",
+ "name": "Your Final Reward",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   89053
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Saria wants to show you the fruits of her archaeological studies before you return to your camp. You came on reconnaissance, yet your toil has done much for her work. She asks you to look at what she has found.",
+ "sections": [
+  {
+   "title": "Saria's Findings",
+   "body": "Before you head back to your camp, Saria asks for a moment of your time. Though you were sent out on reconnaissance, your work has helped her archaeological studies a great deal. Now she wants to share what those studies have brought to light.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Saria?",
+   "aliases": [
+    "saria",
+    "who is this",
+    "saria archaeologist"
+   ],
+   "answer": "Saria is an archaeologist whose studies you have been helping. She wants to show you what her work has produced before you return to your camp."
+  },
+  {
+   "q": "Why does Saria want to see me?",
+   "aliases": [
+    "what does saria want",
+    "why talk to saria",
+    "saria show me"
+   ],
+   "answer": "You have done a great deal for Saria's archaeological studies, even though you were sent on reconnaissance. She wants to show you the fruits of her work before you leave."
+  },
+  {
+   "q": "Why was I sent here?",
+   "aliases": [
+    "why am i here",
+    "reconnaissance",
+    "what was my job"
+   ],
+   "answer": "You were originally sent out on reconnaissance. Along the way, your efforts ended up aiding Saria's studies."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "archaeology",
+  "artifacts",
+  "knapsack",
+  "reconnaissance",
+  "saria",
+  "studies"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Your Final Reward"
+ ]
+}

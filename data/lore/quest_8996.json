@@ -1,0 +1,71 @@
+{
+ "key": "quest:8996",
+ "type": "quest",
+ "name": "Return to Bodley",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8996
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have returned a stolen spirit, and now Bodley awaits you inside Blackrock Mountain. The spirit spares your life for your courage and sends word that those who stole from it are safe for now. Bring the Brazier of Beckoning back to Bodley.",
+ "sections": [
+  {
+   "title": "Word for Bodley",
+   "body": "A spirit whose stolen essence you returned has spared your life, though it warns you to leave before its temper turns. It bids you carry word back to Blackrock Mountain that the thieves are safe for now. Bodley is waiting inside the mountain for you to bring him the Brazier of Beckoning.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I returning to?",
+   "aliases": [
+    "where is bodley",
+    "who is bodley"
+   ],
+   "answer": "You are returning to Bodley inside Blackrock Mountain."
+  },
+  {
+   "q": "What do I need to give Bodley?",
+   "aliases": [
+    "brazier of beckoning",
+    "what to bring bodley"
+   ],
+   "answer": "You need to give Bodley the Brazier of Beckoning."
+  },
+  {
+   "q": "Why did the spirit let me go?",
+   "aliases": [
+    "why didn't the spirit kill me",
+    "spirit spared me"
+   ],
+   "answer": "The spirit spares you because you showed courage by returning the rest of its stolen essence."
+  },
+  {
+   "q": "What message does the spirit send back?",
+   "aliases": [
+    "what do I tell bodley",
+    "are they safe"
+   ],
+   "answer": "The spirit tells you to let them know they are safe for now."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "bodley",
+  "brazier of beckoning",
+  "return to bodley",
+  "stolen spirit"
+ ],
+ "related": [
+  "subzone:blackrock-mountain"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Return to Bodley"
+ ]
+}

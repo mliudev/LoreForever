@@ -3,10 +3,13 @@
  "type": "npc",
  "name": "Varok Saurfang",
  "era": "classic",
- "zone": "undercity",
+ "zone": "orgrimmar",
  "meta": {
   "wiki": "Varok Saurfang",
-  "refs": 1
+  "refs": 1,
+  "aliases": [
+   "High Overlord Saurfang"
+  ]
  },
  "summary": "In Orgrimmar, Varok Saurfang commands the Horde's forces under Warchief Thrall. He brings the strength and hard-won experience of the Old Horde's wars to the young Horde.",
  "sections": [

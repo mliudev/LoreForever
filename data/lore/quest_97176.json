@@ -1,0 +1,70 @@
+{
+ "key": "quest:97176",
+ "type": "quest",
+ "name": "Exorcising Terrordale",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97176
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Danitha Morr at Bandarion Keep needs you to free the tormented spirits of Terrordale. She has prepared an Exorcism Censer with dirt from that tainted ground in the Eastern Plaguelands. You are to seek out the green necrotic auras where the souls gather and put them to rest.",
+ "sections": [
+  {
+   "title": "The Censer and the Spirits",
+   "body": "In Tirisfal Glades, Danitha Morr holds Bandarion Keep and watches the corruption in the Eastern Plaguelands. She has mixed dirt from Terrordale into an Exorcism Censer for you to carry there. Where green necrotic auras rise from the earth, tormented souls gather. Using the censer will reveal those spirits so you can drive them out and end their suffering.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends you to Terrordale?",
+   "aliases": [
+    "who gives exorcising terrordale",
+    "danitha morr location"
+   ],
+   "answer": "Danitha Morr sends you from Bandarion Keep in Tirisfal Glades. She prepares the Exorcism Censer and waits for your return."
+  },
+  {
+   "q": "Where is Terrordale?",
+   "aliases": [
+    "terrordale location",
+    "where to use censer"
+   ],
+   "answer": "Terrordale lies in the Eastern Plaguelands. You look for green necrotic auras rising from the tainted ground where tormented spirits gather."
+  },
+  {
+   "q": "What does the Exorcism Censer do?",
+   "aliases": [
+    "exorcism censer",
+    "how to find spirits"
+   ],
+   "answer": "Danitha Morr mixed dirt from Terrordale into the censer. When you use it near the green necrotic auras, it reveals the tormented spirits so you can put them to rest."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bandarion keep",
+  "danitha morr",
+  "eastern plaguelands",
+  "exorcising terrordale",
+  "exorcism censer",
+  "terrordale",
+  "terrordale spirits",
+  "tirisfal glades",
+  "tormented spirits"
+ ],
+ "related": [
+  "subzone:terrordale",
+  "subzone:bandarion-keep",
+  "zone:easternplaguelands",
+  "zone:tirisfal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Exorcising Terrordale"
+ ]
+}

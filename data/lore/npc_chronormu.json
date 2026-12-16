@@ -6,7 +6,10 @@
  "zone": "westernplaguelands",
  "meta": {
   "wiki": "Chronormu",
-  "refs": 2
+  "refs": 2,
+  "aliases": [
+   "Chromie"
+  ]
  },
  "summary": "In the Western Plaguelands, Chronormu works to mend time's damaged threads. Mortals know her as Chromie, a bronze dragon who often works beside them.",
  "sections": [

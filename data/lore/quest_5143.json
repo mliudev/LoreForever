@@ -1,0 +1,73 @@
+{
+ "key": "quest:5143",
+ "type": "quest",
+ "name": "Tribal Leatherworking",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5143
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Caryssia Moonhunter in Feralas teaches the Tribal Leatherworking arts to those who prove their skill. She asks you to bring her a Wild Leather Vest and a Wild Leather Helmet. Choosing this path closes off Dragonscale Leatherworking and Elemental Leatherworking for good.",
+ "sections": [
+  {
+   "title": "The Tribal Path",
+   "body": "A Wild Leather Vest and a Wild Leather Helmet are the proof Caryssia Moonhunter demands in Feralas. Once you deliver both pieces, she opens the Tribal Leatherworking arts to you. Before you commit, weigh your choice carefully, because Dragonscale Leatherworking and Elemental Leatherworking will no longer be available to you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches Tribal Leatherworking?",
+   "aliases": [
+    "tribal leatherworking trainer",
+    "where to learn tribal leatherworking",
+    "who is caryssia moonhunter"
+   ],
+   "answer": "Caryssia Moonhunter in Feralas teaches the Tribal Leatherworking arts."
+  },
+  {
+   "q": "What do I need to bring to Caryssia Moonhunter?",
+   "aliases": [
+    "tribal leatherworking items",
+    "what does caryssia want",
+    "wild leather gear"
+   ],
+   "answer": "You need to bring her a Wild Leather Vest and a Wild Leather Helmet."
+  },
+  {
+   "q": "Can I learn other leatherworking paths after this?",
+   "aliases": [
+    "dragonscale or elemental",
+    "other leatherworking specializations",
+    "locked out of dragonscale"
+   ],
+   "answer": "No. Completing this training prevents you from learning Dragonscale Leatherworking and Elemental Leatherworking."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "caryssia moonhunter",
+  "dragonscale leatherworking",
+  "elemental leatherworking",
+  "feralas",
+  "leatherworking",
+  "tribal leatherworking",
+  "wild leather helmet",
+  "wild leather vest"
+ ],
+ "related": [
+  "zone:feralas",
+  "quest:2856",
+  "quest:2857",
+  "quest:5141",
+  "quest:5144"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tribal Leatherworking"
+ ]
+}

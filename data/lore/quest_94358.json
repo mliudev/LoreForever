@@ -1,0 +1,63 @@
+{
+ "key": "quest:94358",
+ "type": "quest",
+ "name": "Craftsman's Writ: Shadoweave Mask",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94358
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A craftsman's writ written in faded ink asks for one Shadoweave Mask. The note lists the delivery point and the payment, and you must carry the writ with you when you bring the mask to the customer.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "You hold a transferable craftsman's writ that requests a single Shadoweave Mask. The note names both the payment and the place where the customer expects delivery, and you need the writ in hand to settle the trade.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need for this writ",
+    "shadoweave mask writ"
+   ],
+   "answer": "The writ asks for one Shadoweave Mask, which you must bring to the customer at the marked delivery point."
+  },
+  {
+   "q": "Can this writ be given to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ"
+   ],
+   "answer": "Yes, a line at the bottom of the note marks the writ as transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "do i need the writ to turn in",
+    "must i carry the writ"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the Shadoweave Mask to complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "payment",
+  "shadoweave mask",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Shadoweave Mask"
+ ]
+}

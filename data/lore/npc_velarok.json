@@ -6,7 +6,10 @@
  "zone": "searinggorge",
  "meta": {
   "wiki": "Velarok",
-  "refs": 4
+  "refs": 4,
+  "aliases": [
+   "Velarok Windblade"
+  ]
  },
  "summary": "Among the ash and slain dwarves in Searing Gorge, Velarok Windblade asks travelers to help him forge vengeance.",
  "sections": [

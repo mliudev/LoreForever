@@ -7,8 +7,8 @@ ns.Context = Context
 
 local function try(fn, ...)
   if type(fn) ~= "function" then return nil end
-  local ok, a, b, c, d, e, f, g = pcall(fn, ...)
-  if ok then return a, b, c, d, e, f, g end
+  local ok, a, b, c, d, e, f, g, h = pcall(fn, ...)
+  if ok then return a, b, c, d, e, f, g, h end
   return nil
 end
 
@@ -82,7 +82,9 @@ function Context.Quests()
           header = header }
         local objs = try(QL.GetQuestObjectives, info.questID)
         for _, o in ipairs(objs or {}) do
-          if o.text and o.text ~= "" then q.objectives[#q.objectives + 1] = o.text end
+          if Context.Usable(o.text) and type(o.text) == "string" and o.text ~= "" then
+            q.objectives[#q.objectives + 1] = o.text
+          end
         end
         q.complete = try(QL.IsComplete, info.questID)
         quests[#quests + 1] = q
@@ -94,8 +96,16 @@ function Context.Quests()
       local title, level, _, isHeader, _, isComplete, _, questID = try(GetQuestLogTitle, i)
       if title and isHeader then header = title end
       if title and not isHeader then
-        quests[#quests + 1] = { id = questID, title = title, level = level, complete = isComplete == 1, objectives = {},
-          header = header }
+        local objectives = {}
+        local nObj = math.min(20, tonumber((try(GetNumQuestLeaderBoards, i))) or 0)
+        for j = 1, nObj do
+          local text = try(GetQuestLogLeaderBoard, j, i)
+          if Context.Usable(text) and type(text) == "string" and text ~= "" then
+            objectives[#objectives + 1] = text
+          end
+        end
+        quests[#quests + 1] = { id = questID, title = title, level = level, complete = isComplete == 1,
+          objectives = objectives, header = header }
       end
     end
   end

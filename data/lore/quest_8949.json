@@ -1,0 +1,67 @@
+{
+ "key": "quest:8949",
+ "type": "quest",
+ "name": "Falrin's Vendetta",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8949
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Falrin Treeshaper asks you to gather twenty-five Ogre Warbeads from the ogres of Dire Maul or Blackrock Spire. He waits for your return inside the Athenaeum in Dire Maul.",
+ "sections": [
+  {
+   "title": "Warbeads for Falrin",
+   "body": "Inside the Athenaeum in Dire Maul, Falrin Treeshaper seeks twenty-five Ogre Warbeads. You can take them from the ogres within Dire Maul itself, or from those in Blackrock Spire. Once you have the warbeads, bring them back to Falrin Treeshaper in the Athenaeum.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Falrin Treeshaper?",
+   "aliases": [
+    "where is falrin",
+    "who gives falrin's vendetta",
+    "falrin treeshaper location"
+   ],
+   "answer": "Falrin Treeshaper is inside the Athenaeum in Dire Maul. He asks you to bring him twenty-five Ogre Warbeads."
+  },
+  {
+   "q": "Where can I find Ogre Warbeads?",
+   "aliases": [
+    "ogre warbeads location",
+    "where to get warbeads",
+    "falrin's vendetta warbeads"
+   ],
+   "answer": "You can take Ogre Warbeads from the ogres inside Dire Maul or Blackrock Spire."
+  },
+  {
+   "q": "How many Ogre Warbeads does Falrin want?",
+   "aliases": [
+    "how many warbeads",
+    "warbeads count"
+   ],
+   "answer": "Falrin Treeshaper asks for twenty-five Ogre Warbeads."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "athenaeum",
+  "blackrock spire",
+  "dire maul",
+  "falrin treeshaper",
+  "falrin's vendetta",
+  "ogre warbeads",
+  "ogres"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Falrin's Vendetta"
+ ]
+}

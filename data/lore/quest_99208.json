@@ -1,0 +1,74 @@
+{
+ "key": "quest:99208",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99208
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Velma Warnam is ready to teach you how to ride a skeletal warhorse. This final round of training earns you Journeyman Riding and a steed of your own from Zachariah. Bring enough coin, and you can master the mount of a true Forsaken.",
+ "sections": [
+  {
+   "title": "The Skeletal Warhorse",
+   "body": "A true Forsaken rides a skeletal warhorse, and Velma Warnam holds the final lessons. You have returned to her for Journeyman Riding, the last stage of your training. Once you bring enough coin and finish her instruction, Zachariah will give you a mount at no cost. After that, you may buy any other steeds you wish.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches skeletal warhorse riding?",
+   "aliases": [
+    "who is the riding trainer",
+    "who teaches journeyman riding",
+    "velma warnam"
+   ],
+   "answer": "Velma Warnam teaches Journeyman Riding and how to master the skeletal warhorse. You need to bring enough coin when you speak with her."
+  },
+  {
+   "q": "How do I get my skeletal warhorse?",
+   "aliases": [
+    "free mount",
+    "where do I get the mount",
+    "zachariah mount"
+   ],
+   "answer": "Once you finish the final round of riding training with Velma Warnam, Zachariah will provide you with a free mount. After that, you can also buy additional mounts."
+  },
+  {
+   "q": "What do I need before Velma Warnam will train me?",
+   "aliases": [
+    "riding cost",
+    "how much coin",
+    "requirements for riding"
+   ],
+   "answer": "You need enough coin to pay for the lessons. Once you have it, speak to Velma Warnam to learn Journeyman Riding."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Undead",
+   "text": "As one of the Forsaken, the skeletal warhorse is your proper steed. Mastering it marks the final step of your riding training."
+  }
+ ],
+ "keywords": [
+  "forsaken",
+  "journeyman riding",
+  "mount",
+  "riding",
+  "skeletal warhorse",
+  "swift as the wind",
+  "velma warnam",
+  "zachariah"
+ ],
+ "related": [
+  "topic:forsaken"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

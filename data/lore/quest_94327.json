@@ -1,0 +1,64 @@
+{
+ "key": "quest:94327",
+ "type": "quest",
+ "name": "Craftsman's Writ: Orcish War Leggings",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94327
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note calls for one pair of Orcish War Leggings, promising payment upon delivery. The writ is transferable, so anyone holding the paper can fulfill the order. A customer waits at the marked spot, eager to settle the deal.",
+ "sections": [
+  {
+   "title": "An Order in Faded Ink",
+   "body": "Someone has written out a request for one pair of Orcish War Leggings in faded ink. The paper lists where to bring the armor and what payment awaits, and it notes that the writ can pass from hand to hand. You only need to gather the leggings and carry the writ with you to the marked place.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what is the order",
+    "craftsman writ leggings"
+   ],
+   "answer": "The writ asks for one pair of Orcish War Leggings. You must bring the armor and the paper itself to the marked delivery spot."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Anyone who holds it can complete the delivery."
+  },
+  {
+   "q": "Why is the customer so touchy?",
+   "aliases": [
+    "why does he tell me to go away",
+    "customer reaction"
+   ],
+   "answer": "The customer assumes anyone approaching without the leggings has come to stare or ridicule him. Once he sees the armor, he asks to hand it over quickly so he can regain his dignity."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "customer",
+  "delivery",
+  "leggings",
+  "orcish war leggings",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Orcish War Leggings"
+ ]
+}

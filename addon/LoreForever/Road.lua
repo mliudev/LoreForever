@@ -419,8 +419,8 @@ function Road.RefreshSide()
   local function add(ck, label, seals, isHere)
     n = n + 1
     local r = row(l, n, function(r)
-      r.places = seal(r, r, -22, "wax", "places")   -- (both seals wax: gold is for what's live; their order tells them apart)
-      r.stories = seal(r, r, -4, "wax", "stories")
+      r.places = seal(r, r, -22, "gilt", "places")
+      r.stories = seal(r, r, -4, "heard", "stories")
       r:SetScript("OnClick", function(self)
         Road.Open(self.ck)   -- (turns to the right page itself)
       end)
@@ -768,9 +768,10 @@ local function build()
   end
   c.sealHead = ink(p, T.font.small, "inkNote")
   c.sealHead:SetText(L["Seals"])
-  for i = 1, 2 do   -- (every place found, then every story heard: both wax, told apart by their place in the row)
-    c.seals[i] = { seal = T.Seal(p, "wax", 16), text = ink(p, T.font.body, "ink") }
-  end
+  c.seals = {
+    { seal = T.Seal(p, "gilt", 16), text = ink(p, T.font.body, "ink") },
+    { seal = T.Seal(p, "heard", 16), text = ink(p, T.font.body, "ink") },
+  }
   -- Its newest moments, then "Every moment here ›": the journey page with only this zone's.
   c.momentHead = ink(p, T.font.small, "inkNote")
   c.momentHead:SetText(L["Its moments, newest first"])

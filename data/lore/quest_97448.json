@@ -1,0 +1,64 @@
+{
+ "key": "quest:97448",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97448
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge is ready to repay you for bringing Mux's device. She asks for a Cord of the Elements and Gauntlets of the Elements in exchange for finer gear. Keeping you interested in saving her skin is worth the trade to her.",
+ "sections": [
+  {
+   "title": "A Bargain in Ironforge",
+   "body": "You've kept your word to Deliana by delivering the device built by Mux. Now, waiting in Ironforge, she offers to trade superior pieces for a Cord of the Elements and a set of Gauntlets of the Elements. She means to keep you invested in saving her skin, though she still holds back her finest pieces until your work for her is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the belt and gauntlets?",
+   "aliases": [
+    "who is deliana",
+    "who gives this quest"
+   ],
+   "answer": "Deliana is waiting in Ironforge. She offers to trade finer gear if you bring her a Cord of the Elements and Gauntlets of the Elements."
+  },
+  {
+   "q": "Why does Deliana want to make this trade?",
+   "aliases": [
+    "why is deliana doing this",
+    "why upgrade my gear"
+   ],
+   "answer": "You've already kept your word by bringing her a device built by Mux. She wants to keep you interested in saving her skin, so she offers superior gear in return."
+  },
+  {
+   "q": "What does Deliana ask for in Ironforge?",
+   "aliases": [
+    "what do i bring deliana",
+    "what items are needed"
+   ],
+   "answer": "She asks you to bring a Cord of the Elements and a set of Gauntlets of the Elements. In return, she promises far superior pieces."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cord of the elements",
+  "deliana",
+  "gauntlets of the elements",
+  "ironforge",
+  "just compensation",
+  "mux"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

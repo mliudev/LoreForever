@@ -1,0 +1,72 @@
+{
+ "key": "quest:84135",
+ "type": "quest",
+ "name": "Beach Bot",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84135
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A strange metal contraption lies on the shore, half-lost in the sea spray. It looks like a mech, though unlike any you have seen before, and bears a label for D.E.L.T.A., the Deepsea Exploration and Liquefaction Technologies Alliance. A small compartment on its side might open if you can dislodge its parts with a rock.",
+ "sections": [
+  {
+   "title": "The mech on the shore",
+   "body": "On the beach, a battered metal device rests in the surf. You have never seen a mech quite like it, and its side carries a label marking it as property of D.E.L.T.A., the Deepsea Exploration and Liquefaction Technologies Alliance. A small compartment sits on the frame, waiting to be forced open by knocking loose parts of the machine with a rock.",
+   "spoiler": 0
+  },
+  {
+   "title": "Inside the compartment",
+   "body": "With your weapon and field skills, you manage to pry the beach bot's compartment free. Inside rests a vial of glowing liquid.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is this metal contraption?",
+   "aliases": [
+    "what is beach bot",
+    "strange mech on shore",
+    "what is this machine"
+   ],
+   "answer": "It is a strange metal mech lying on the shore, unlike any you have seen before. A label on its side marks it as property of D.E.L.T.A."
+  },
+  {
+   "q": "What does D.E.L.T.A. stand for?",
+   "aliases": [
+    "who is delta",
+    "delta label",
+    "deepsea exploration"
+   ],
+   "answer": "The label on the mech's side reads Deepsea Exploration and Liquefaction Technologies Alliance."
+  },
+  {
+   "q": "How do you open the compartment?",
+   "aliases": [
+    "how to open mech",
+    "what to do with rock",
+    "dislodge parts"
+   ],
+   "answer": "You can use a rock or something similar to knock loose parts of the mech and get at the small compartment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beach bot",
+  "compartment",
+  "contraption",
+  "delta",
+  "glowing liquid",
+  "mech",
+  "shore",
+  "vial"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Beach Bot"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:97177",
+ "type": "quest",
+ "name": "Acts of Mercy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97177
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A speaker invokes the blessings of the loa and places the Exorcism Censer in your hands. The censer has driven off bad voodoo spirits before, and it will aid you in the trials ahead. You are to carry it back to Danitha Morr at Bandarion Keep in Tirisfal Glades.",
+ "sections": [
+  {
+   "title": "The Exorcism Censer",
+   "body": "Danitha Morr is waiting at Bandarion Keep in Tirisfal Glades for the Exorcism Censer. A speaker who has used it more than once to drive away bad voodoo spirits gives it to you with the blessings of the loa. The censer is meant to serve you in the trials still to come, and your work continues with Danitha.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Exorcism Censer?",
+   "aliases": [
+    "where is danitha morr",
+    "where to return censer",
+    "bandarion keep"
+   ],
+   "answer": "You carry the Exorcism Censer to Danitha Morr at Bandarion Keep in Tirisfal Glades."
+  },
+  {
+   "q": "What is the Exorcism Censer used for?",
+   "aliases": [
+    "what does the censer do",
+    "exorcism censer purpose"
+   ],
+   "answer": "The censer has been used to exorcise bad voodoo spirits, and it will serve you in the trials ahead."
+  },
+  {
+   "q": "Who gives you the Exorcism Censer?",
+   "aliases": [
+    "who gave me the censer",
+    "loa blessings censer"
+   ],
+   "answer": "A speaker who invokes the blessings of the loa hands you the censer and sends you back to Danitha Morr."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "acts of mercy",
+  "bandarion keep",
+  "danitha morr",
+  "exorcism censer",
+  "loa",
+  "tirisfal glades",
+  "voodoo spirits"
+ ],
+ "related": [
+  "subzone:bandarion-keep",
+  "zone:tirisfal",
+  "quest:1955"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Acts of Mercy"
+ ]
+}

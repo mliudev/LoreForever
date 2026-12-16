@@ -1,0 +1,74 @@
+{
+ "key": "quest:3637",
+ "type": "quest",
+ "name": "Gnome Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3637
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Oglethorpe Obnoticus in Booty Bay can teach you more if you bring him the Manual of Engineering Disciplines. Carrying the manual to him opens the way to deeper study in gnome engineering.",
+ "sections": [
+  {
+   "title": "A Teacher in Booty Bay",
+   "body": "Your next lesson in gnome engineering waits in Booty Bay. You have the Manual of Engineering Disciplines in hand, and Oglethorpe Obnoticus is the one to see. Bring the manual to him there if you want to learn more.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Manual of Engineering Disciplines?",
+   "aliases": [
+    "where take manual",
+    "oglethorpe obnoticus location",
+    "where is oglethorpe"
+   ],
+   "answer": "You take the Manual of Engineering Disciplines to Oglethorpe Obnoticus in Booty Bay."
+  },
+  {
+   "q": "Who is Oglethorpe Obnoticus?",
+   "aliases": [
+    "who is oglethorpe",
+    "oglethorpe obnoticus",
+    "who teaches gnome engineering"
+   ],
+   "answer": "Oglethorpe Obnoticus is in Booty Bay, and he is the one you see to learn more about gnome engineering."
+  },
+  {
+   "q": "What do I need to bring to Booty Bay?",
+   "aliases": [
+    "what to bring",
+    "manual of engineering disciplines",
+    "what item needed"
+   ],
+   "answer": "You need to bring the Manual of Engineering Disciplines to Oglethorpe Obnoticus."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Engineering",
+   "text": "As an engineer, bringing the Manual of Engineering Disciplines to Oglethorpe Obnoticus in Booty Bay is how you learn more about gnome engineering."
+  }
+ ],
+ "keywords": [
+  "booty bay",
+  "engineering",
+  "gnome engineering",
+  "manual of engineering disciplines",
+  "oglethorpe obnoticus"
+ ],
+ "related": [
+  "subzone:booty-bay",
+  "topic:gnome",
+  "quest:3635",
+  "quest:99134"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Gnome Engineering"
+ ]
+}

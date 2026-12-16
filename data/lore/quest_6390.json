@@ -1,0 +1,68 @@
+{
+ "key": "quest:6390",
+ "type": "quest",
+ "name": "A Plague Upon Thee",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6390
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mickey Levine at the Bulwark sends you to the Northridge Lumber Mill with Plagueland Termites. You are to loose the insects at the mill in Tirisfal Glades and bring the barrel back to him.",
+ "sections": [
+  {
+   "title": "Termites at the Mill",
+   "body": "At the Bulwark in Tirisfal Glades, Mickey Levine has a barrel of Plagueland Termites waiting. He wants you to carry them to the Northridge Lumber Mill and release them there. Once the insects are loose, you are to return with the barrel to Mickey Levine at the Bulwark.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends me to the Northridge Lumber Mill?",
+   "aliases": [
+    "who gives this quest",
+    "who is mickey levine",
+    "where is mickey levine"
+   ],
+   "answer": "Mickey Levine at the Bulwark in Tirisfal Glades asks you to go to the Northridge Lumber Mill. He sends you there with the Barrel of Plagueland Termites."
+  },
+  {
+   "q": "What do I do with the Plagueland Termites?",
+   "aliases": [
+    "termites",
+    "northridge lumber mill",
+    "what to do at the mill"
+   ],
+   "answer": "You release the Plagueland Termites inside the Northridge Lumber Mill. Afterward, you bring the Barrel of Plagueland Termites back to Mickey Levine."
+  },
+  {
+   "q": "Where do I return the barrel?",
+   "aliases": [
+    "where is the bulwark",
+    "where to go after",
+    "return barrel"
+   ],
+   "answer": "You return the Barrel of Plagueland Termites to Mickey Levine at the Bulwark in Tirisfal Glades."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrel of plagueland termites",
+  "bulwark",
+  "mickey levine",
+  "northridge lumber mill",
+  "plagueland termites",
+  "tirisfal glades"
+ ],
+ "related": [
+  "subzone:bulwark",
+  "zone:tirisfal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Plague Upon Thee"
+ ]
+}

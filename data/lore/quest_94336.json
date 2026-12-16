@@ -1,0 +1,72 @@
+{
+ "key": "quest:94336",
+ "type": "quest",
+ "name": "Craftsman's Writ: Lifelike Mechanical Toad",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94336
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded craftsman's writ calls for one Lifelike Mechanical Toad. It lists where to bring the work and what coin it pays, and the note itself is transferable. You carry the writ with you so you can settle the order when you arrive.",
+ "sections": [
+  {
+   "title": "The Order in Hand",
+   "body": "You need to find a Lifelike Mechanical Toad and bring it to the customer waiting at the marked spot. The faded ink spells out the delivery point and the payment, and the writ must stay in your pack to close the deal. Whoever holds the note can claim the coin once the work changes hands.",
+   "spoiler": 0
+  },
+  {
+   "title": "Not What He Ordered",
+   "body": "When you hand over the Lifelike Mechanical Toad, the orc customer stares at it in disbelief. He ordered pants, and he blames whoever penned the writ for botching the job. Every click and whirr from the mechanical critter makes him flinch at first, yet he soon grows more comfortable holding it. He pays you to get out of his sight, though he keeps the machine all the same.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this craftsman's writ ask for?",
+   "aliases": [
+    "what is the writ for",
+    "craftsman writ toad",
+    "what do i need to bring"
+   ],
+   "answer": "The faded note asks for one Lifelike Mechanical Toad, along with details on where to deliver it and how much it pays."
+  },
+  {
+   "q": "Can someone else use this writ?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade the writ",
+    "transferable writ"
+   ],
+   "answer": "Yes, the bottom of the note states that the writ is transferable. Whoever holds it can make the delivery and collect the payment."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "do i need the note",
+    "keep writ in bag",
+    "complete transaction"
+   ],
+   "answer": "You must have the writ in your possession when you reach the customer to finish the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "lifelike mechanical toad",
+  "mechanical toad",
+  "orc customer",
+  "pants",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Lifelike Mechanical Toad"
+ ]
+}

@@ -1,0 +1,85 @@
+{
+ "key": "quest:93125",
+ "type": "quest",
+ "name": "Going Home",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93125
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rokren is trapped inside the Outcast Hideaway by his own Gelkis kin. They lured him there with a promise of safety, then threatened to kill him if he leaves his tent. He spoke out against their turn to necromancy and their plot to join the Magram clan. Now he needs you to escort him out and carry word to Nerlokh near the Valley of Bones.",
+ "sections": [
+  {
+   "title": "Trapped by His Kin",
+   "body": "In Desolace, the war between the centaur clans has pushed some Gelkis into dark measures. Rokren, a Gelkis centaur, came to the Outcast Hideaway after his brethren promised him safety. Once there, he found them turning to necromancy in a bid to defect to the Magram clan. When he spoke against it, they threatened his life if he stepped outside his tent.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Way Out",
+   "body": "You have already fought the outcasts outside, and Rokren sees his chance to escape. He asks you to stay on good terms with the Gelkis while guiding him clear of the hideaway. Afterward, you are to find Nerlokh near the Valley of Bones and tell him what happened here.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Rokren?",
+   "aliases": [
+    "who is rokren",
+    "rokren",
+    "who asks for help"
+   ],
+   "answer": "Rokren is a Gelkis centaur held inside a tent at the Outcast Hideaway. His own brethren threatened to kill him if he steps outside."
+  },
+  {
+   "q": "Why did the Gelkis trap Rokren?",
+   "aliases": [
+    "why is rokren trapped",
+    "gelkis necromancy",
+    "why gelkis mad at rokren"
+   ],
+   "answer": "Rokren spoke out against his brethren for turning to necromancy in a bid to defect to the Magram clan. They lured him to the Outcast Hideaway with a promise of safety and then threatened his life."
+  },
+  {
+   "q": "Who is Nerlokh?",
+   "aliases": [
+    "who is nerlokh",
+    "nerlokh",
+    "where is nerlokh"
+   ],
+   "answer": "Nerlokh is near the Valley of Bones in Desolace. Rokren wants you to inform him about what happened at the Outcast Hideaway."
+  },
+  {
+   "q": "Why are the Gelkis working with necromancy?",
+   "aliases": [
+    "gelkis magram",
+    "why gelkis defecting",
+    "outcast hideaway necromancy"
+   ],
+   "answer": "The Gelkis at the Outcast Hideaway are turning to necromancy in a convoluted bid to defect to the Magram clan as the war in Desolace escalates."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "desolace",
+  "gelkis",
+  "going home",
+  "magram",
+  "necromancy",
+  "nerlokh",
+  "outcast hideaway",
+  "rokren",
+  "valley of bones"
+ ],
+ "related": [
+  "subzone:valley-of-bones",
+  "zone:desolace"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Going Home"
+ ]
+}

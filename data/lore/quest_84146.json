@@ -1,0 +1,75 @@
+{
+ "key": "quest:84146",
+ "type": "quest",
+ "name": "Red Bag Blues",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84146
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nami in Everlook lost a red bag of electro-optics tools in a zeppelin mishap over the Burning Steppes. Orcs, ogres, and poachers roam the area, so Nami has put that work on hold. If you recover the bag, Nami will part with Jurgens' old book.",
+ "sections": [
+  {
+   "title": "The Lost Electro-Optics",
+   "body": "A zeppelin accident over the Burning Steppes cost Nami a red bag full of valuable tooling. Those tools are meant for electro-optics, and losing them has brought Nami's work to a halt. You are asked to head into a region held by orcs, ogres, and poachers to bring the bag back to Everlook. In return, Nami promises to hand over Jurgens' old book, which is already safely hidden away.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the red bag?",
+   "aliases": [
+    "who gives this quest",
+    "who is nami"
+   ],
+   "answer": "Nami, who is in Everlook, is looking for the lost red bag."
+  },
+  {
+   "q": "How did Nami lose the bag?",
+   "aliases": [
+    "what happened to the red bag",
+    "why is the bag in burning steppes"
+   ],
+   "answer": "Nami lost the red bag in a zeppelin accident over the Burning Steppes."
+  },
+  {
+   "q": "What is inside the red bag?",
+   "aliases": [
+    "why does nami want the bag",
+    "what are the tools for"
+   ],
+   "answer": "The bag holds valuable tooling that Nami uses for electro-optics."
+  },
+  {
+   "q": "What does Nami offer in return for the bag?",
+   "aliases": [
+    "what do i get",
+    "jurgens old book"
+   ],
+   "answer": "Nami offers to let you have Jurgens' old book if you bring the red bag back."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "burning steppes",
+  "electro-optics",
+  "everlook",
+  "jurgens",
+  "nami",
+  "red bag",
+  "red bag blues",
+  "zeppelin"
+ ],
+ "related": [
+  "zone:burningsteppes",
+  "subzone:everlook"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Red Bag Blues"
+ ]
+}

@@ -6,7 +6,10 @@
  "zone": "redridge",
  "meta": {
   "wiki": "Watch Captain Parker",
-  "refs": 3
+  "refs": 3,
+  "aliases": [
+   "Guard Parker"
+  ]
  },
  "summary": "At Three Corners, Watch Captain Parker keeps watch over the road to Lakeshire. He patrols the junction and tracks the gnoll packs gathering nearby, guarding travelers bound for town.",
  "sections": [
