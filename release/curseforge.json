@@ -13,8 +13,7 @@
       "requires": [],
       "id": 1762514,
       "slug": "lore-forever-male-narrator",
-      "live": true,
-      "min_days": 1
+      "live": true
     },
     {
       "key": "male-horde",
@@ -27,8 +26,7 @@
       "requires": ["male-narrator"],
       "id": 1762515,
       "slug": "lore-forever-male-narrator-horde-lands",
-      "live": true,
-      "min_days": 1
+      "live": true
     },
     {
       "key": "starter-quest-dialogue",
@@ -41,8 +39,7 @@
       "requires": [],
       "id": 1875347,
       "slug": "lore-forever-starter-quest-dialogue",
-      "live": true,
-      "min_days": 1
+      "live": true
     },
     {
       "key": "romanian",
