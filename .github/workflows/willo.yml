@@ -121,9 +121,12 @@ jobs:
         id: native-audio
         shell: pwsh
         run: |
+          $exe = "$env:RUNNER_TEMP\companion\LoreForeverCompanion\LoreForeverCompanion.exe"
           $dll = "$env:RUNNER_TEMP\companion\LoreForeverCompanion\_internal\lore_companion\native\willo_audio.dll"
           $exists = Test-Path -LiteralPath $dll
+          $signFiles = if ($exists) { "$exe,$dll" } else { $exe }
           "present=$($exists.ToString().ToLowerInvariant())" >> $env:GITHUB_OUTPUT
+          "sign_files=$signFiles" >> $env:GITHUB_OUTPUT
           "native audio DLL present: $exists ($dll)"
       - name: Sign Willo
         if: vars.SIGNING_PROFILE != ''
@@ -132,18 +135,7 @@ jobs:
           endpoint: ${{ vars.SIGNING_ENDPOINT }}
           signing-account-name: ${{ vars.SIGNING_ACCOUNT }}
           certificate-profile-name: ${{ vars.SIGNING_PROFILE }}
-          files: ${{ runner.temp }}\companion\LoreForeverCompanion\LoreForeverCompanion.exe
-          file-digest: SHA256
-          timestamp-rfc3161: http://timestamp.acs.microsoft.com
-          timestamp-digest: SHA256
-      - name: Sign willo_audio.dll
-        if: vars.SIGNING_PROFILE != '' && steps.native-audio.outputs.present == 'true'
-        uses: azure/artifact-signing-action@v2
-        with:
-          endpoint: ${{ vars.SIGNING_ENDPOINT }}
-          signing-account-name: ${{ vars.SIGNING_ACCOUNT }}
-          certificate-profile-name: ${{ vars.SIGNING_PROFILE }}
-          files: ${{ runner.temp }}\companion\LoreForeverCompanion\_internal\lore_companion\native\willo_audio.dll
+          files: ${{ steps.native-audio.outputs.sign_files }}
           file-digest: SHA256
           timestamp-rfc3161: http://timestamp.acs.microsoft.com
           timestamp-digest: SHA256
