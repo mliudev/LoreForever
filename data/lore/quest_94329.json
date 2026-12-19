@@ -1,0 +1,70 @@
+{
+ "key": "quest:94329",
+ "type": "quest",
+ "name": "Craftsman's Writ: Imperial Plate Chest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94329
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A transferable writ requests an Imperial Plate Chest and gives information about delivery and payment. You need the writ to complete the transaction.",
+ "sections": [
+  {
+   "title": "The Writ",
+   "body": "A faded note seeks an Imperial Plate Chest, and you are asked to bring the requested item to the marked location. The writ must remain in your possession for the transaction.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ request?",
+   "aliases": [
+    "what item does it ask for",
+    "imperial plate chest writ"
+   ],
+   "answer": "The writ requests one Imperial Plate Chest, along with information about delivery and payment."
+  },
+  {
+   "q": "Where do I deliver the chest?",
+   "aliases": [
+    "where is the delivery location",
+    "marked location"
+   ],
+   "answer": "The delivery location is marked on your map."
+  },
+  {
+   "q": "Do I need to keep the writ?",
+   "aliases": [
+    "need the writ",
+    "can I deliver without it"
+   ],
+   "answer": "Yes. You must have the writ with you to complete the transaction."
+  },
+  {
+   "q": "Can the writ be transferred?",
+   "aliases": [
+    "is the writ transferable",
+    "give writ to someone"
+   ],
+   "answer": "Yes. The note says the writ is transferable."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "imperial plate chest",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Imperial Plate Chest"
+ ]
+}

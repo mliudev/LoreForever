@@ -1,0 +1,79 @@
+{
+ "key": "quest:94359",
+ "type": "quest",
+ "name": "Craftsman's Writ: Ghostweave Vest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94359
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded, transferable writ requests a Ghostweave Vest and gives delivery and payment details. You need the writ to complete the transaction.",
+ "sections": [
+  {
+   "title": "A Customer's Request",
+   "body": "A customer\u2019s faded note asks you for one Ghostweave Vest. It includes where to deliver it and how payment will be made. You need to keep the transferable writ with you for the transaction.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ request?",
+   "aliases": [
+    "ghostweave vest writ",
+    "what item is wanted"
+   ],
+   "answer": "The customer requests one Ghostweave Vest."
+  },
+  {
+   "q": "Where do I deliver the vest?",
+   "aliases": [
+    "delivery location",
+    "where to take it"
+   ],
+   "answer": "The writ provides delivery information, and the location is marked on your map."
+  },
+  {
+   "q": "How is payment handled?",
+   "aliases": [
+    "payment details",
+    "how much do they pay"
+   ],
+   "answer": "The writ includes information about payment."
+  },
+  {
+   "q": "Can I transfer this writ?",
+   "aliases": [
+    "transferable writ",
+    "can someone else use it"
+   ],
+   "answer": "Yes. The note says the writ is transferable."
+  },
+  {
+   "q": "Do I need the writ with me?",
+   "aliases": [
+    "need writ",
+    "bring the note"
+   ],
+   "answer": "Yes. You need to have the writ in your possession to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "ghostweave vest",
+  "payment",
+  "transferable",
+  "vest",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Ghostweave Vest"
+ ]
+}

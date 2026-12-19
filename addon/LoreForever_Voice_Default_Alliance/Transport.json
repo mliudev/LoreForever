@@ -4839,9 +4839,9 @@
     "subzone:goldshire": {
       "1": [
         {
-          "duration": 65.77632653061225,
-          "file": "Audio/Transport/full_subzone_goldshire-282a21b36d3bffc7ab2a/1-0000.mp3",
-          "sha256": "8e953d50bf63a409749b2552f57adc0bdf3de3da03e0c102eb3671d79a585380",
+          "duration": 84.45387755102041,
+          "file": "Audio/Transport/full_subzone_goldshire-afd69c6feedfb87f0c85/1-0000.mp3",
+          "sha256": "4f411b288248d5ebc6cecea2daa58e81ca7d4729daf00fde8b1a463af0fb3e1a",
           "start": 0
         }
       ],
@@ -4853,12 +4853,12 @@
         ]
       },
       "fullHash": "8549d4",
-      "generation": "6dcc0a035573653b06ed",
+      "generation": "8b3af978c32831107692",
       "hash": "d86afe",
       "source": {
-        "duration": 65.802449,
+        "duration": 84.48,
         "file": null,
-        "sha256": "282a21b36d3bffc7ab2ab936cf0ac30009075d0f87784b2ef24ed635676d5cae"
+        "sha256": "afd69c6feedfb87f0c8563e860fb7684ab5f26926aaa8d6a926f5c9275c07833"
       },
       "text": "Goldshire. Goldshire stands where Elwynn’s roads meet, between Stormwind City, Westfall, Redridge, and the southern frontier. Rebuilt after the First War, it offers travelers the Lion’s Pride Inn, while a hard-pressed Stormwind Guard defends the town. Goldshire holds the crossroads in rural Elwynn, where the king’s highways meet. Threats press closer as Stormwind’s forces thin and King Varian Wrynn remains mysteriously absent. Marshal Dughan must rely on passing adventurers instead of regular troops to guard the borders. Riverpaw gnolls push in from the west, while hostile murlocs claim the shores of Stone Cairn Lake and Crystal Lake. Their attacks have killed royal guards and brought danger close to town. Goldshire and Moonbrook were the last strongholds to fall in the First War. Warchief Blackhand cut King Llane Wrynn I off from his realm before sacking Stormwind Keep, and the Orcish Horde overwhelmed both towns. Goldshire was reduced to ash and lay barren until it was rebuilt after the Second War."
     },
@@ -11076,6 +11076,20 @@
       1597,
       1814
     ],
+    "4f411b288248d5ebc6cecea2daa58e81ca7d4729daf00fde8b1a463af0fb3e1a": [
+      235,
+      488,
+      701,
+      882,
+      1033,
+      1440,
+      1701,
+      2042,
+      2261,
+      2494,
+      2816,
+      2960
+    ],
     "4feb4e3969c3a5b904c6d3d0a8bd6e64aedb8757989a9fe0a8fd46ff75a2358e": [
       218,
       387
@@ -11941,17 +11955,6 @@
       1097,
       1265,
       1423
-    ],
-    "8e953d50bf63a409749b2552f57adc0bdf3de3da03e0c102eb3671d79a585380": [
-      362,
-      677,
-      867,
-      1123,
-      1337,
-      1602,
-      1782,
-      1964,
-      2192
     ],
     "8f7fcbd8152855f62b190eecad422313291d07b6e42fc941908d0ad51096cbeb": [
       322,
@@ -13911,6 +13914,10 @@
       "1326": 2,
       "622": 1
     },
+    "4f411b288248d5ebc6cecea2daa58e81ca7d4729daf00fde8b1a463af0fb3e1a": {
+      "2261": 2,
+      "882": 1
+    },
     "4feb4e3969c3a5b904c6d3d0a8bd6e64aedb8757989a9fe0a8fd46ff75a2358e": {
       "218": 1
     },
@@ -14240,10 +14247,6 @@
     "8bf44925b60783467a482ebf5caa4476d4d7111ad8b9a61cf2123065ffd6fc87": {
       "1097": 2,
       "350": 1
-    },
-    "8e953d50bf63a409749b2552f57adc0bdf3de3da03e0c102eb3671d79a585380": {
-      "1782": 2,
-      "677": 1
     },
     "8f7fcbd8152855f62b190eecad422313291d07b6e42fc941908d0ad51096cbeb": {
       "322": 1
@@ -14851,6 +14854,10 @@
     {
       "file": "Audio/Transport/full_subzone_warsong-lumber-camp-214b0028fc418622ac6f/1-0000.mp3",
       "sha256": "893c8572468897144da6f3952a6393817e51d5d5a995c9364dc1cdb3599a9890"
+    },
+    {
+      "file": "Audio/Transport/full_subzone_goldshire-282a21b36d3bffc7ab2a/1-0000.mp3",
+      "sha256": "8e953d50bf63a409749b2552f57adc0bdf3de3da03e0c102eb3671d79a585380"
     }
   ],
   "version": 1

@@ -226,6 +226,7 @@ ADDON_NOT_INPUT_PREFIXES: tuple[str, ...] = (
     "tools/",
     ".github/",
     ".claude/",
+    ".agents/",
     "eval/willo/",
     "pipeline/tests/",
     "site/",
@@ -249,80 +250,9 @@ ADDON_IN_THE_BUILD: tuple[str, ...] = tuple(
     dict.fromkeys((*_PUBLIC_AND_CATALOG_BUILD_INPUTS, *CROSS_BOUNDARY_BUILD_INPUTS))
 )
 
-WILLO_BUILD_LORE_FILES: tuple[str, ...] = (
-    "pipeline/lore/__init__.py",
-    "pipeline/lore/answers.py",
-    "pipeline/lore/audio_qc.py",
-    "pipeline/lore/beats.py",
-    "pipeline/lore/beats_draft.py",
-    "pipeline/lore/books.py",
-    "pipeline/lore/client_names.py",
-    "pipeline/lore/client_tables.py",
-    "pipeline/lore/clips.py",
-    "pipeline/lore/codex_jail.py",
-    "pipeline/lore/compile_lua.py",
-    "pipeline/lore/compile_slot.py",
-    "pipeline/lore/db2.py",
-    "pipeline/lore/dungeon_cards.py",
-    "pipeline/lore/dungeon_guide.py",
-    "pipeline/lore/eglink.py",
-    "pipeline/lore/facts_ir.py",
-    "pipeline/lore/forever_catalog.py",
-    "pipeline/lore/foreverchanges.py",
-    "pipeline/lore/foreverdb.py",
-    "pipeline/lore/foreverdb_loot.py",
-    "pipeline/lore/game_ids.py",
-    "pipeline/lore/generate.py",
-    "pipeline/lore/givers.py",
-    "pipeline/lore/gossip.py",
-    "pipeline/lore/harvest.py",
-    "pipeline/lore/item_facts.py",
-    "pipeline/lore/llm.py",
-    "pipeline/lore/pack_builder.py",
-    "pipeline/lore/pack_prune.py",
-    "pipeline/lore/passages.py",
-    "pipeline/lore/polestar.py",
-    "pipeline/lore/quest_dialogue.py",
-    "pipeline/lore/quest_givers.py",
-    "pipeline/lore/quest_groups.py",
-    "pipeline/lore/quest_locales.py",
-    "pipeline/lore/quest_places.py",
-    "pipeline/lore/quest_speakers.py",
-    "pipeline/lore/quest_who.py",
-    "pipeline/lore/questions.py",
-    "pipeline/lore/recaps.py",
-    "pipeline/lore/sources.py",
-    "pipeline/lore/spots.py",
-    "pipeline/lore/studio_publish.py",
-    "pipeline/lore/storylines.py",
-    "pipeline/lore/style.py",
-    "pipeline/lore/text_source.py",
-    "pipeline/lore/titles.py",
-    "pipeline/lore/transports.py",
-    "pipeline/lore/voicepack.py",
-    "pipeline/lore/wdb.py",
-    "pipeline/lore/wiki.py",
-    "pipeline/lore/world.py",
-    "pipeline/lore/wowpedia.py",
-)
-
-
 def is_not_addon_input(name: str, dev_scripts: frozenset[str] = frozenset()) -> bool:
     """Return True when a repo-relative path does not affect add-on release builds."""
     return (name.startswith(ADDON_NOT_INPUT_PREFIXES) and not name.startswith(ADDON_IN_THE_BUILD)) or name in dev_scripts
-
-
-def willo_build_paths() -> list[str]:
-    """Return Willo's watched core-build code paths derived from CORE_BUILD_INPUTS."""
-    out: list[str] = []
-    for path in CORE_BUILD_INPUTS:
-        if not path.startswith(("pipeline/", "scripts/")):
-            continue
-        if path == "pipeline/lore":
-            out.extend(WILLO_BUILD_LORE_FILES)
-        else:
-            out.append(path)
-    return list(dict.fromkeys(out))
 
 
 def all_shipped_packs() -> tuple[str, ...]:

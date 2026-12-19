@@ -1,0 +1,78 @@
+{
+ "key": "quest:84153",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84153
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers better bracers in exchange for a favor. She needs blood from Winterspring's frostsabers and bears, along with your Dreadmist Bracers and gold.",
+ "sections": [
+  {
+   "title": "Deliana's Offer",
+   "body": "In Ironforge, Deliana has armor suited to your profession, made to a higher standard than your own. She offers to trade its bracers for your Dreadmist Bracers if you bring her blood from Winterspring's frostsabers and bears, along with gold. The bargain rests on what you bring back.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the blood?",
+   "aliases": [
+    "who wants blood",
+    "Deliana favor",
+    "who is Deliana"
+   ],
+   "answer": "Deliana in Ironforge asks you to bring her blood from the frostsabers and bears of Winterspring."
+  },
+  {
+   "q": "What does Deliana offer?",
+   "aliases": [
+    "what bracers",
+    "better bracers",
+    "armor trade"
+   ],
+   "answer": "Deliana offers bracers made to a higher standard than the armor worn by those of your profession."
+  },
+  {
+   "q": "What does Deliana need from Winterspring?",
+   "aliases": [
+    "Winterspring blood",
+    "frostsaber blood",
+    "bear blood"
+   ],
+   "answer": "Deliana needs blood from the frostsabers and bears that inhabit Winterspring."
+  },
+  {
+   "q": "What does she ask you to bring with the blood?",
+   "aliases": [
+    "what else bring",
+    "Dreadmist Bracers gold",
+    "bracers and money"
+   ],
+   "answer": "She asks for your Dreadmist Bracers and gold along with the blood."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an earnest proposition",
+  "bear blood",
+  "deliana",
+  "dreadmist bracers",
+  "frostsaber blood",
+  "ironforge",
+  "winterspring"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

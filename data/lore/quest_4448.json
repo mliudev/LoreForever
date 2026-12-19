@@ -1,0 +1,62 @@
+{
+ "key": "quest:4448",
+ "type": "quest",
+ "name": "Corrupted Night Dragon",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4448
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A corrupted night dragon plant bears rotten, poisonous fruit. It needs attention before it can be restored.",
+ "sections": [
+  {
+   "title": "A Sickly Plant",
+   "body": "The night dragon plant you found is sickly and corrupted. Its hanging fruit is rotten and poisonous, and it needs attention if it is to return to normal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the night dragon?",
+   "aliases": [
+    "night dragon plant",
+    "what plant is this"
+   ],
+   "answer": "It appears to be a plant called a night dragon, but it is sickly and corrupted."
+  },
+  {
+   "q": "Why is the fruit rotten?",
+   "aliases": [
+    "poison fruit",
+    "why rotten"
+   ],
+   "answer": "The night dragon plant is sickly and corrupted, which is why its hanging fruit appears rotten and poisonous."
+  },
+  {
+   "q": "Can the plant be restored?",
+   "aliases": [
+    "fix night dragon",
+    "restore plant"
+   ],
+   "answer": "The plant needs some sort of attention if it is to return to normal."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corrupted night dragon",
+  "corruption",
+  "night dragon",
+  "plant",
+  "poisonous fruit",
+  "rotten fruit"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corrupted Night Dragon"
+ ]
+}

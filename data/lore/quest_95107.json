@@ -1,0 +1,87 @@
+{
+ "key": "quest:95107",
+ "type": "quest",
+ "name": "Deeproar Down",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95107
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elder Mistpaw asks you to stop Chieftain Deeproar, a Deadwood leader strengthened by sour sap. You are to bring his staff to Elder Pinespeaker in Barkskin Burrow.",
+ "sections": [
+  {
+   "title": "A Chief in the Den",
+   "body": "Deep within the Deadwood den, Chieftain Deeproar roars with twice the curse, fed by sour sap. Once he belonged to no burrow, until a night of bloodshed and spells brought him under the Deadwood. Elder Mistpaw in Barkskin Burrow sends you to end his foul ways and return his staff to Elder Pinespeaker.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Staff Returned",
+   "body": "The chief is not alone, so Elder Pinespeaker warns that you will need guards and kin beside you. When you bring back Deeproar’s staff, Elder Pinespeaker remarks that it once upheld harsh rule over the land, and the Deadwood now face laying one of their own to rest.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Chieftain Deeproar?",
+   "aliases": [
+    "deeproar who",
+    "deadwood chief"
+   ],
+   "answer": "Chieftain Deeproar leads the Deadwood and roars from deep within their den. He once belonged to no burrow before a night of bloodshed and spells brought him under the Deadwood."
+  },
+  {
+   "q": "Why is Deeproar so strong?",
+   "aliases": [
+    "deeproar power",
+    "sour sap"
+   ],
+   "answer": "Deeproar feeds on sour sap, which gives him twice the cursed roar."
+  },
+  {
+   "q": "Who asks me to deal with Deeproar?",
+   "aliases": [
+    "pinespeaker asks",
+    "who sent me"
+   ],
+   "answer": "Elder Mistpaw in Barkskin Burrow sends you after Chieftain Deeproar, with orders to return his staff to Elder Pinespeaker."
+  },
+  {
+   "q": "Why does Elder Pinespeaker want Deeproar’s staff?",
+   "aliases": [
+    "staff why",
+    "deeproar staff"
+   ],
+   "answer": "Elder Mistpaw asks for Deeproar’s staff to be brought to Elder Pinespeaker so they know Deeproar no longer holds it, and Elder Pinespeaker notes it once gave harsh rule to the land."
+  },
+  {
+   "q": "Will Deeproar be alone?",
+   "aliases": [
+    "deeproar backup",
+    "chief alone"
+   ],
+   "answer": "No. Elder Pinespeaker warns that Deeproar will not stand alone and says to bring guards and kin."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin burrow",
+  "chieftain deeproar",
+  "deadwood",
+  "deeproar",
+  "elder mistpaw",
+  "elder pinespeaker",
+  "sour sap",
+  "staff"
+ ],
+ "related": [
+  "subzone:barkskin-burrow"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Deeproar Down"
+ ]
+}

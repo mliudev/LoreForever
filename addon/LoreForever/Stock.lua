@@ -10,8 +10,9 @@
 --   { rank, max, "Bergbau" }, so Willo, who answers in English, finds them in a German or Spanish save)
 --   rep = { [faction] = { standing 1-8, value, min, max } },   reputations moved from a plain Neutral, by the game's
 --   own bar (value from min to max of the standing)
---   gear = { [slot 1-19] = { itemID, name, rune } },   what they wear (rune: the rune engraved on it, where the game has
---   runes), for "what should I upgrade?" and "am I ready for this dungeon?" (LOR-834)
+--   gear = { [slot 1-19] = { itemID, name, rune, enchantID? } },   what they wear (rune: engraved rune or "" when
+--   enchantID is saved; enchantID: 0 when confirmed unenchanted, >0 for SpellItemEnchantment ID, omitted when link
+--   was uncached), for "what should I upgrade?", missing-enchant checks, and dungeon readiness (LOR-834, ask:62675)
 --   talents = { { name = tree, points, ranks = { [talent] = rank } } },   each tree's points and the talents taken
 --   bags = { [itemID] = { count, name } },   what's in their bags (BAGS_MAX kinds at most), for "do I have enough?"
 --   bank = { [itemID] = { count, name } },   what's in their bank when last opened (BANK_CONTAINER + bank bags),
@@ -123,14 +124,38 @@ local function itemName(id, link)
   return ns.Context.Usable(name) and type(name) == "string" and name or nil
 end
 
+-- Permanent enchantID from a WoW item link ("|Hitem:itemID:enchantID:...|h" or short-form "|Hitem:itemID:enchantID|h"):
+-- >0 when enchanted, 0 when the enchant field is explicitly empty or "0" (confirmed unenchanted), or nil when the link
+-- is absent, unusable (secret value), malformed, negative, fractional, hex, or out of range.
+local function itemEnchantId(link)
+  if type(link) ~= "string" or not ns.Context.Usable(link) then return nil end
+  local raw = link:match("|Hitem:%d+:([^:|]*)[:|]")
+  if raw == nil then return nil end
+  if raw == "" then return 0 end
+  if not raw:match("^%d+$") then return nil end
+  local eid = tonumber(raw)
+  if not eid or eid < 0 or eid > 10000000 or eid ~= math.floor(eid) then return nil end
+  return eid
+end
+
 local function gear()
   local out, engraving = {}, _G.C_Engraving
   for slot = 1, 19 do
     local id = number(try(GetInventoryItemID, "player", slot))
     if id then
+      local link = try(GetInventoryItemLink, "player", slot)
+      local name = itemName(id, link) or ""
       local rune = engraving and try(engraving.GetRuneForEquipmentSlot, slot)
       rune = type(rune) == "table" and ns.Context.Usable(rune.name) and type(rune.name) == "string" and rune.name or nil
-      out[slot] = { id, itemName(id, try(GetInventoryItemLink, "player", slot)) or "", rune }
+      local enchant = itemEnchantId(link)
+      if enchant ~= nil then
+        -- Always keep index 3 non-nil ("" when no rune) so SavedVariables serializes a dense 1-based array.
+        out[slot] = { id, name, rune or "", enchant }
+      elseif rune then
+        out[slot] = { id, name, rune }
+      else
+        out[slot] = { id, name }
+      end
     end
   end
   return out
@@ -537,7 +562,7 @@ end
 
 local watch = CreateFrame and CreateFrame("Frame")
 if watch then
-  for _, e in ipairs({ "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "PLAYER_MONEY", "PLAYER_XP_UPDATE",
+  for _, e in ipairs({ "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "UNIT_INVENTORY_CHANGED", "PLAYER_MONEY", "PLAYER_XP_UPDATE",
     "PLAYER_LEVEL_UP", "SKILL_LINES_CHANGED", "BAG_UPDATE_COOLDOWN", "ACTIONBAR_SLOT_CHANGED", "QUEST_LOG_UPDATE",
     "PLAYER_TALENT_UPDATE", "CHARACTER_POINTS_CHANGED", "TRAIT_CONFIG_UPDATED", "ACTIVE_TALENT_GROUP_CHANGED",
     "BANKFRAME_OPENED", "BANKFRAME_CLOSED", "PLAYERBANKSLOTS_CHANGED", "BAG_UPDATE",
@@ -573,6 +598,8 @@ if watch then
         or event == "TRAIT_CONFIG_UPDATED" or event == "ACTIVE_TALENT_GROUP_CHANGED" then
       if currentChar then pcall(Stock.Talents, currentChar) end
       if inWorld then readLater() end
+    elseif event == "UNIT_INVENTORY_CHANGED" then
+      if arg1 == "player" and inWorld then readLater() end
     elseif inWorld then
       readLater()
     end

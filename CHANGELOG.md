@@ -7,6 +7,14 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.40.0 (2026-12-19)
+
+- **Complete English quest-giver, gossip & greeting voices:** added 5,675 new English quest-giver, gossip, NPC greeting, and narrator clips plus refreshed story retakes across Azeroth.
+
+- **Crisper writ & note narrations:** tightened voice pacing across 575 Craftsman's Writ and short routine note entries.
+
+- **Community lore & accuracy updates:** added 961 community lore lines (68 new entries across six languages), corrected lore across 51 entries, and refreshed narration links.
+
 ## 1.39.0 (2026-12-16)
 
 - **Cyrillic & multi-alphabet font fix:** fixed Ukrainian, Russian, and Bulgarian text showing as boxes on English and multi-alphabet clients while keeping Blizzard font fallbacks intact.

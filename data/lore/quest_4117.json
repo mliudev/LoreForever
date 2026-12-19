@@ -1,0 +1,65 @@
+{
+ "key": "quest:4117",
+ "type": "quest",
+ "name": "Corrupted Whipper Root",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4117
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Corrupted Whipper Root is restored with three Cenarion plant salves. It blossoms into a healthy plant.",
+ "sections": [
+  {
+   "title": "A Plant Restored",
+   "body": "You apply three Cenarion plant salves to the Corrupted Whipper Root. Its corrupted form falls away, and the plant blossoms healthy and vibrant.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What happens to the Corrupted Whipper Root?",
+   "aliases": [
+    "whipper root",
+    "corrupted plant",
+    "root salves"
+   ],
+   "answer": "Three Cenarion plant salves restore the Corrupted Whipper Root, which blossoms into a healthy plant."
+  },
+  {
+   "q": "How many salves does the plant need?",
+   "aliases": [
+    "how many salves",
+    "three salves",
+    "plant treatment"
+   ],
+   "answer": "The Corrupted Whipper Root is treated with three Cenarion plant salves."
+  },
+  {
+   "q": "What does the plant look like after?",
+   "aliases": [
+    "healthy root",
+    "plant after salves",
+    "what happens to root"
+   ],
+   "answer": "After the salves are applied, the Corrupted Whipper Root blossoms into a vibrant, healthy plant."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion plant salves",
+  "corrupted whipper root",
+  "corruption",
+  "plant",
+  "restoration",
+  "whipper root"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Corrupted Whipper Root"
+ ]
+}

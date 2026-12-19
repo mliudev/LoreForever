@@ -1,0 +1,86 @@
+{
+ "key": "quest:97171",
+ "type": "quest",
+ "name": "Your First Horse",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97171
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A horse keeper invites you to choose your first mount from horses descended from Lordaeron stock and local breeds. Your choice will be your companion on the road.",
+ "sections": [
+  {
+   "title": "Among the Horses",
+   "body": "The horses are trained to stay steady in danger, and each is praised as a fine choice. You can examine them before deciding which one will accompany you on your journeys.",
+   "spoiler": 0
+  },
+  {
+   "title": "A New Companion",
+   "body": "Once you have chosen, the keeper is glad to provide the horse. The keeper hopes you will care for each other, and offers new horseshoes at no cost if you return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do these horses come from?",
+   "aliases": [
+    "horse origin",
+    "where horses from"
+   ],
+   "answer": "They descend from both historical Lordaeron stock and local horses."
+  },
+  {
+   "q": "What are the horses trained for?",
+   "aliases": [
+    "horse training",
+    "steady horses"
+   ],
+   "answer": "They are trained to remain steady even when in danger."
+  },
+  {
+   "q": "How do I choose a horse?",
+   "aliases": [
+    "pick my horse",
+    "choose mount"
+   ],
+   "answer": "You examine the riding horses and choose the one you want as your companion."
+  },
+  {
+   "q": "What does the keeper offer after I choose?",
+   "aliases": [
+    "horse keeper offer",
+    "what after choosing"
+   ],
+   "answer": "The keeper provides the horse you chose and offers new horseshoes at no cost if you return."
+  },
+  {
+   "q": "Will the horse be my companion?",
+   "aliases": [
+    "horse companion",
+    "my first horse"
+   ],
+   "answer": "The keeper describes your chosen horse as a companion for your journeys and hopes you will care for one another."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "companion",
+  "first horse",
+  "horse",
+  "horseshoes",
+  "lordaeron",
+  "mount",
+  "riding horse"
+ ],
+ "related": [
+  "topic:lordaeron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Your First Horse"
+ ]
+}

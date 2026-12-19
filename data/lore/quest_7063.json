@@ -1,0 +1,66 @@
+{
+ "key": "quest:7063",
+ "type": "quest",
+ "name": "The Feast of Winter Veil",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7063
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A book about the Feast of Winter Veil offers a way to learn about the holiday. You are asked to read it and bring it to King Magni Bronzebeard in Ironforge.",
+ "sections": [
+  {
+   "title": "A Book for Magni",
+   "body": "In Ironforge, King Magni Bronzebeard is to receive the book about the Feast of Winter Veil. You may read it to learn about the holiday, then carry it to the king.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is this book about?",
+   "aliases": [
+    "winter veil book",
+    "feast of winter veil book"
+   ],
+   "answer": "The book is about the Feast of Winter Veil, a holiday."
+  },
+  {
+   "q": "Who should receive the book?",
+   "aliases": [
+    "who gets the book",
+    "bring book to who"
+   ],
+   "answer": "King Magni Bronzebeard in Ironforge is to receive the book."
+  },
+  {
+   "q": "Do I need to read the book?",
+   "aliases": [
+    "read winter veil book",
+    "do i have to read it"
+   ],
+   "answer": "Reading the book is optional; it offers a way to learn about the Feast of Winter Veil."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "book",
+  "feast of winter veil",
+  "holiday",
+  "ironforge",
+  "magni bronzebeard",
+  "winter veil"
+ ],
+ "related": [
+  "npc:magni-bronzebeard",
+  "zone:ironforge",
+  "quest:7061"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Feast of Winter Veil"
+ ]
+}

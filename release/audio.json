@@ -2,16 +2,16 @@
   "_readme": "Which zip on the public repo's \"audio\" release holds each voice pack's recordings, which aren't in its git history (LOR-133). scripts/release.sh writes it with each release (scripts/audio_assets.py manifest); the release workflow puts the recordings back from it (fetch). Don't edit it by hand.",
   "packs": {
     "LoreForever_Voice_Default": {
-      "asset": "LoreForever_Voice_Default-e5f0db48ce4eecd0.zip",
-      "fingerprint": "e5f0db48ce4eecd0dcf8ad48f2afabbc4e3216ea2f9c737ef874bcb87b55df6d",
-      "files": 309,
-      "bytes": 145607490
+      "asset": "LoreForever_Voice_Default-ded72790e35dcf4d.zip",
+      "fingerprint": "ded72790e35dcf4dcb54d753a9109119691d2b435625430d20e7d383543f81b5",
+      "files": 312,
+      "bytes": 148086563
     },
     "LoreForever_Voice_Default_Alliance": {
-      "asset": "LoreForever_Voice_Default_Alliance-1530ae301092af77.zip",
-      "fingerprint": "1530ae301092af77f01ede87a1972bb7771da343691a625d095eeb00e4a8945b",
-      "files": 599,
-      "bytes": 183023121
+      "asset": "LoreForever_Voice_Default_Alliance-645c2d0908b827d3.zip",
+      "fingerprint": "645c2d0908b827d3861f2829423650c8e87e1c15c3110fc5a30cf24b48b71ed1",
+      "files": 600,
+      "bytes": 183529844
     },
     "LoreForever_Voice_Default_Horde": {
       "asset": "LoreForever_Voice_Default_Horde-800d984f101335c3.zip",
@@ -20,10 +20,10 @@
       "bytes": 147399306
     },
     "LoreForever_Voice_QuestGivers_Start": {
-      "asset": "LoreForever_Voice_QuestGivers_Start-b6a25c7839fc929d.zip",
-      "fingerprint": "b6a25c7839fc929d2dd5c67633b60e4d032a1bcc0306134078795156d741cd35",
+      "asset": "LoreForever_Voice_QuestGivers_Start-5f3562ad79c3765b.zip",
+      "fingerprint": "5f3562ad79c3765b50543365ccfcc14f7d1ca6b387982197245a41d98c45e752",
       "files": 732,
-      "bytes": 81052364
+      "bytes": 80930111
     }
   }
 }

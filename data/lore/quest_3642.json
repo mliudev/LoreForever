@@ -11,30 +11,30 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Oglethrope Obnoticus in Booty Bay offers you a place as a Gnome Engineer. Before he accepts you, he asks you to sign the Pledge of Secrecy. You only need to seal the pledge and return to him in the port.",
+ "summary": "Oglethorpe Obnoticus in Booty Bay offers you a place as a Gnome Engineer. Before he accepts you, he asks you to sign the Pledge of Secrecy. You only need to seal the pledge and return to him in the port.",
  "sections": [
   {
    "title": "A Promise in Booty Bay",
-   "body": "A sealed promise stands between you and the craft of a Gnome Engineer. In Booty Bay, Oglethrope Obnoticus waits for your word on the Pledge of Secrecy. Sign the document and speak with him again to take your place among the Gnome Engineers.",
+   "body": "A sealed promise stands between you and the craft of a Gnome Engineer. In Booty Bay, Oglethorpe Obnoticus waits for your word on the Pledge of Secrecy. Sign the document and speak with him again to take your place among the Gnome Engineers.",
    "spoiler": 0
   }
  ],
  "faq": [
   {
-   "q": "Who is Oglethrope Obnoticus?",
+   "q": "Who is Oglethorpe Obnoticus?",
    "aliases": [
     "who is oglethrope",
     "oglethrope obnoticus"
    ],
-   "answer": "Oglethrope Obnoticus is the Gnome Engineer in Booty Bay who offers you the Pledge of Secrecy. Speak with him again once you have signed it."
+   "answer": "Oglethorpe Obnoticus is the Gnome Engineer in Booty Bay who offers you the Pledge of Secrecy. Speak with him again once you have signed it."
   },
   {
-   "q": "Where do I find Oglethrope Obnoticus?",
+   "q": "Where do I find Oglethorpe Obnoticus?",
    "aliases": [
     "oglethrope location",
     "where is oglethrope"
    ],
-   "answer": "You can find Oglethrope Obnoticus in Booty Bay."
+   "answer": "You can find Oglethorpe Obnoticus in Booty Bay."
   },
   {
    "q": "What do I need to do with the Pledge of Secrecy?",
@@ -42,13 +42,13 @@
     "how to sign pledge of secrecy",
     "pledge of secrecy quest"
    ],
-   "answer": "If you agree to become a Gnome Engineer, sign the Pledge of Secrecy and speak with Oglethrope Obnoticus in Booty Bay."
+   "answer": "If you agree to become a Gnome Engineer, sign the Pledge of Secrecy and speak with Oglethorpe Obnoticus in Booty Bay."
   }
  ],
  "angles": [
   {
    "target": "profession:Engineering",
-   "text": "As an engineer, signing the Pledge of Secrecy with Oglethrope Obnoticus in Booty Bay is how you agree to become a Gnome Engineer."
+   "text": "As an engineer, signing the Pledge of Secrecy with Oglethorpe Obnoticus in Booty Bay is how you agree to become a Gnome Engineer."
   }
  ],
  "keywords": [
@@ -56,7 +56,7 @@
   "engineering",
   "gnome",
   "gnome engineer",
-  "oglethrope obnoticus",
+  "oglethorpe obnoticus",
   "pledge of secrecy"
  ],
  "related": [

@@ -3,12 +3,11 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.39.0",
-  released = "2026-12-16",
+  version = "1.40.0",
+  released = "2026-12-19",
   items = {
-    { "Cyrillic & multi-alphabet font fix", "fixed Ukrainian, Russian, and Bulgarian text showing as boxes on English and multi-alphabet clients while keeping Blizzard font fallbacks intact.", "Cyrillic & multi-alphabet font fix:" },
-    { "Appearance & Chronicle polish", "refreshed Appearance style swatches, Here-tab controls, Chronicle seals, portrait zoom, Tinkertown map pinning, and smooth scale-exact Tome resizing.", "Appearance & Chronicle polish:" },
-    { "Ruler & faction lore", "expanded King Magni and titled leader coverage and corrected lore across 4 entries.", "Ruler & faction lore:" },
-    { "Community lore, voices & translations", "added 187 community lore lines (90 new entries across six languages), refreshed Italian and Chinese translations, and added new narrated story clips.", "Community lore, voices & translations:" },
+    { "Complete English quest-giver, gossip & greeting voices", "added 5,675 new English quest-giver, gossip, NPC greeting, and narrator clips plus refreshed story retakes across Azeroth.", "Complete English quest-giver, gossip & greeting voices:" },
+    { "Crisper writ & note narrations", "tightened voice pacing across 575 Craftsman's Writ and short routine note entries.", "Crisper writ & note narrations:" },
+    { "Community lore & accuracy updates", "added 961 community lore lines (68 new entries across six languages), corrected lore across 51 entries, and refreshed narration links.", "Community lore & accuracy updates:" },
   },
 }

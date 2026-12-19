@@ -1,0 +1,87 @@
+{
+ "key": "quest:8309",
+ "type": "quest",
+ "name": "Glyph Chasing",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8309
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rutgar Glyphshaper asks you to copy ancient glyphs from crystals in Silithus's three hives. The rubbings will give him facsimiles of the inscriptions.",
+ "sections": [
+  {
+   "title": "Ancient Glyphs",
+   "body": "At Bronzebeard's Encampment in Silithus, Rutgar Glyphshaper needs copies of ancient glyphs. You are to make rubbings from the crystals in Hive'Ashi, Hive'Zora, and Hive'Regal with a Geologist's Transcription Kit, then return them to Rutgar.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the glyph rubbings?",
+   "aliases": [
+    "Rutgar glyphshaper",
+    "who wants rubbings"
+   ],
+   "answer": "Rutgar Glyphshaper at Bronzebeard's Encampment asks you to recover Glyphed Rubbings from the three hives in Silithus."
+  },
+  {
+   "q": "What are the rubbings for?",
+   "aliases": [
+    "why glyph rubbings",
+    "what does Rutgar need"
+   ],
+   "answer": "Rutgar wants reasonable facsimiles of the ancient glyphs copied from the Glyphed Crystals."
+  },
+  {
+   "q": "Where are the crystals?",
+   "aliases": [
+    "glyph crystal locations",
+    "which hives"
+   ],
+   "answer": "The Glyphed Crystals are in Hive'Ashi, Hive'Zora, and Hive'Regal."
+  },
+  {
+   "q": "What do I use to copy the glyphs?",
+   "aliases": [
+    "copy glyphs",
+    "transcription kit"
+   ],
+   "answer": "Use a Geologist's Transcription Kit to make facsimiles of the ancient glyphs."
+  },
+  {
+   "q": "Where do I take the rubbings?",
+   "aliases": [
+    "return rubbings",
+    "where is Rutgar"
+   ],
+   "answer": "Return the Glyphed Rubbings to Rutgar Glyphshaper at Bronzebeard's Encampment in Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "geologist's transcription kit",
+  "glyph chasing",
+  "glyphed crystals",
+  "glyphed rubbings",
+  "hive'ashi",
+  "hive'regal",
+  "hive'zora",
+  "rutgar glyphshaper",
+  "silithus"
+ ],
+ "related": [
+  "zone:silithus",
+  "subzone:hive-ashi",
+  "subzone:hive-zora",
+  "subzone:hive-regal",
+  "npc:rutgar-glyphshaper"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Glyph Chasing"
+ ]
+}

@@ -1,0 +1,80 @@
+{
+ "key": "quest:99194",
+ "type": "quest",
+ "name": "A Donation of Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99194
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The High Order seeks help with a shortage of runecloth. You have contributed before, and they ask for another donation.",
+ "sections": [
+  {
+   "title": "Cloth for the Order",
+   "body": "The High Order is short on cloth, and runecloth is especially scarce. You have helped with earlier contributions, so they ask you to bring what runecloth you can spare. They begin by accepting a donation of sixty pieces.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does the High Order need runecloth?",
+   "aliases": [
+    "why runecloth",
+    "cloth shortage"
+   ],
+   "answer": "The High Order says runecloth is in particularly short supply as they try to meet their people's demand for cloth."
+  },
+  {
+   "q": "How much runecloth do they accept at first?",
+   "aliases": [
+    "how many runecloth",
+    "donation amount"
+   ],
+   "answer": "The High Order initially accepts a donation of sixty runecloth."
+  },
+  {
+   "q": "Have I donated to the High Order before?",
+   "aliases": [
+    "previous donation",
+    "helped the order"
+   ],
+   "answer": "Yes. The High Order thanks you for your previous contributions."
+  },
+  {
+   "q": "Can I donate more runecloth?",
+   "aliases": [
+    "more runecloth",
+    "additional donation"
+   ],
+   "answer": "The High Order will accept additional runecloth donations if you check in with them."
+  },
+  {
+   "q": "Who receives the runecloth?",
+   "aliases": [
+    "who gets the cloth",
+    "runecloth for"
+   ],
+   "answer": "The High Order receives the runecloth to help meet their people's demand for cloth."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "a donation of runecloth",
+  "cloth",
+  "donation",
+  "high order",
+  "runecloth",
+  "shortage"
+ ],
+ "related": [
+  "quest:92596"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Donation of Runecloth"
+ ]
+}

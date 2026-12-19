@@ -1,0 +1,84 @@
+{
+ "key": "quest:94334",
+ "type": "quest",
+ "name": "Craftsman's Writ: Masterwork Target Dummy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94334
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A transferable writ requests one Masterwork Target Dummy and gives delivery and payment details. You need the writ to complete the transaction.",
+ "sections": [
+  {
+   "title": "A Written Request",
+   "body": "A customer\u2019s faded-ink writ asks you to provide a Masterwork Target Dummy. It also gives the place for delivery and the payment details. The writ can pass from hand to hand, but you need it with you when the transaction is completed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ request?",
+   "aliases": [
+    "what do they want",
+    "dummy writ",
+    "masterwork dummy"
+   ],
+   "answer": "The customer requests one Masterwork Target Dummy."
+  },
+  {
+   "q": "Where do I deliver it?",
+   "aliases": [
+    "delivery location",
+    "where to take it",
+    "where do I go"
+   ],
+   "answer": "The delivery location is marked on your map."
+  },
+  {
+   "q": "Do I need to keep the writ?",
+   "aliases": [
+    "need the note",
+    "writ required",
+    "can I deliver without it"
+   ],
+   "answer": "Yes. You must have the writ with you to complete the transaction."
+  },
+  {
+   "q": "Can I give the writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "pass the note",
+    "transferable writ"
+   ],
+   "answer": "Yes. The writ says it can be transferred."
+  },
+  {
+   "q": "Does the writ say how payment works?",
+   "aliases": [
+    "how much payment",
+    "payment details",
+    "what do I get"
+   ],
+   "answer": "The writ includes information about payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "masterwork target dummy",
+  "payment",
+  "target dummy",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Masterwork Target Dummy"
+ ]
+}

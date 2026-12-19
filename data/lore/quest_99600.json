@@ -1,0 +1,78 @@
+{
+ "key": "quest:99600",
+ "type": "quest",
+ "name": "The Darkness Below",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99600
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A fellow asks you to descend below Hyjal and continue searching for the Wild King. Something ancient and troubled lies in the depths, and the druids' work must be stopped.",
+ "sections": [
+  {
+   "title": "Below Hyjal",
+   "body": "Something is wrong in the darkness beneath Hyjal, and your fellow senses pain and loss there. You are asked to go deeper and continue the search for the Wild King. Whatever the druids are doing, they must be stopped.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I looking for below Hyjal?",
+   "aliases": [
+    "wild king search",
+    "find the Wild King",
+    "where is the Wild King"
+   ],
+   "answer": "You are continuing the search for the Wild King in the depths below Hyjal."
+  },
+  {
+   "q": "What feels wrong down there?",
+   "aliases": [
+    "darkness below",
+    "what's wrong below",
+    "pain underground"
+   ],
+   "answer": "Your fellow senses something ancient, along with pain and loss, in the darkness below."
+  },
+  {
+   "q": "Why do the druids need to be stopped?",
+   "aliases": [
+    "stop druids",
+    "what are druids doing",
+    "druids below Hyjal"
+   ],
+   "answer": "Your fellow says the druids' work must be stopped, but gives no details about what they are doing."
+  },
+  {
+   "q": "Who asks me to go below?",
+   "aliases": [
+    "who sent me",
+    "who is asking",
+    "underwing"
+   ],
+   "answer": "One of your fellow's group asks you to descend, addressing you as underwing."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ancient",
+  "druids",
+  "hyjal",
+  "loss",
+  "pain",
+  "the darkness below",
+  "wild king"
+ ],
+ "related": [
+  "quest:567",
+  "topic:druid"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Darkness Below"
+ ]
+}

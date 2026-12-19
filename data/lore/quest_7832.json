@@ -1,0 +1,82 @@
+{
+ "key": "quest:7832",
+ "type": "quest",
+ "name": "Additional Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7832
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Orgrimmar, you can provide more runecloth to support the city\u2019s continuing need for resources. Your efforts earn recognition.",
+ "sections": [
+  {
+   "title": "Orgrimmar\u2019s Need",
+   "body": "Orgrimmar\u2019s need for runecloth continues, and you are asked to provide another stack of twenty. Your continuing efforts on the city\u2019s behalf will be recognized, and its people give thanks for your support.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is more runecloth needed?",
+   "aliases": [
+    "need runecloth",
+    "why more cloth",
+    "orgrimmar runecloth"
+   ],
+   "answer": "Orgrimmar\u2019s need for runecloth is constant, so additional resources are welcome."
+  },
+  {
+   "q": "How much runecloth is requested?",
+   "aliases": [
+    "how many runecloth",
+    "cloth amount",
+    "twenty runecloth"
+   ],
+   "answer": "The request is for another stack of twenty runecloth."
+  },
+  {
+   "q": "What do I get for providing it?",
+   "aliases": [
+    "runecloth recognition",
+    "what for cloth",
+    "additional runecloth"
+   ],
+   "answer": "Your continuing efforts on behalf of Orgrimmar will be recognized."
+  },
+  {
+   "q": "Who benefits from the runecloth?",
+   "aliases": [
+    "who needs cloth",
+    "runecloth for who",
+    "help orgrimmar"
+   ],
+   "answer": "Orgrimmar benefits from the additional resources, and its people thank you for your continued efforts."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Horde",
+   "text": "As a member of the Horde, your contribution supports Orgrimmar and earns recognition for your continued efforts on its behalf."
+  }
+ ],
+ "keywords": [
+  "additional runecloth",
+  "cloth",
+  "orgrimmar",
+  "recognition",
+  "resources",
+  "runecloth"
+ ],
+ "related": [
+  "quest:6031",
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Additional Runecloth"
+ ]
+}

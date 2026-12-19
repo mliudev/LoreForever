@@ -1,0 +1,70 @@
+{
+ "key": "quest:99202",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99202
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kar Stormsinger offers training in Journeyman Riding, opening the way to an armored kodo. Harb will provide a mount after you complete the training.",
+ "sections": [
+  {
+   "title": "Riding Lessons",
+   "body": "Once your training is complete, Harb will provide you with a mount. Kar Stormsinger can finish your lessons when you have enough coin, and then you may purchase additional mounts as you did before.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches me to ride?",
+   "aliases": [
+    "who is Kar Stormsinger",
+    "riding trainer"
+   ],
+   "answer": "Kar Stormsinger teaches Journeyman Riding."
+  },
+  {
+   "q": "What mount is this training for?",
+   "aliases": [
+    "armored kodo training",
+    "which mount"
+   ],
+   "answer": "The training is for riding an armored kodo."
+  },
+  {
+   "q": "Who provides the mount?",
+   "aliases": [
+    "free mount",
+    "where do I get a mount"
+   ],
+   "answer": "Harb provides a mount after you complete your training with Kar Stormsinger."
+  },
+  {
+   "q": "Can I buy more mounts?",
+   "aliases": [
+    "additional mounts",
+    "buy mounts"
+   ],
+   "answer": "After completing your training, you can purchase additional mounts when you have enough coin."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armored kodo",
+  "harb",
+  "journeyman riding",
+  "kar stormsinger",
+  "mount training",
+  "swift as the wind"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "The Spirit of Lord Valthalak calls on you to summon Lord Valthalak himself. You carry the Brazier of Beckoning to bring him forth and Lord Valthalak's Amulet to use on his fallen body. Once that is done, the amulet goes back to the Spirit of Lord Valthalak.",
+ "summary": "Bodley calls on you to summon Lord Valthalak himself. You carry the Brazier of Beckoning to bring him forth and Lord Valthalak's Amulet to use on his fallen body. Once that is done, the amulet goes back to the Spirit of Lord Valthalak.",
  "sections": [
   {
    "title": "Summoning Lord Valthalak",
@@ -26,7 +26,7 @@
     "who gives this quest",
     "who is valthalak"
    ],
-   "answer": "The Spirit of Lord Valthalak asks you to summon Lord Valthalak and bring back his amulet."
+   "answer": "Bodley asks you to summon Lord Valthalak and defeat him, then return Lord Valthalak's Amulet to the Spirit of Lord Valthalak."
   },
   {
    "q": "How do I summon Lord Valthalak?",

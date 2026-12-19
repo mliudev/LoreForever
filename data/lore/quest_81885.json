@@ -1,0 +1,66 @@
+{
+ "key": "quest:81885",
+ "type": "quest",
+ "name": "The Ritual",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   81885
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aeonas asks you to join Gregory and help complete a ritual. He hopes his friend may still return to the Light.",
+ "sections": [
+  {
+   "title": "A Dangerous Hope",
+   "body": "You helped keep Aeonas alive and took a dangerous artifact from the Legion's servants. Now he turns to Gregory for the ritual, hoping the man he cared for may still be brought back to the Light. Speak with Gregory as they begin.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who needs my help with the ritual?",
+   "aliases": [
+    "who needs help",
+    "ritual help"
+   ],
+   "answer": "Gregory needs your help to begin the ritual."
+  },
+  {
+   "q": "Why does Aeonas hope his friend can return to the Light?",
+   "aliases": [
+    "his friend and the Light",
+    "friend back to light"
+   ],
+   "answer": "Aeonas believes the man he cared for is still within his friend and may need only a nudge."
+  },
+  {
+   "q": "What happened before this?",
+   "aliases": [
+    "what came before",
+    "previous step"
+   ],
+   "answer": "You helped Aeonas, and he says your efforts kept him alive and took a dangerous artifact from the Legion's servants."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "artifact",
+  "friend",
+  "gregory",
+  "legion",
+  "light",
+  "the ritual"
+ ],
+ "related": [
+  "topic:light",
+  "topic:lich-king"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Ritual"
+ ]
+}

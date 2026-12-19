@@ -1,0 +1,66 @@
+{
+ "key": "quest:3630",
+ "type": "quest",
+ "name": "Gnome Engineering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3630
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Tinkmaster Overspark in Ironforge can teach you more about Gnome Engineering. Bring him the Manual of Engineering Disciplines to pursue that knowledge.",
+ "sections": [
+  {
+   "title": "The Manual",
+   "body": "The Manual of Engineering Disciplines is the next step toward learning more about Gnome Engineering. You are asked to take it to Tinkmaster Overspark in Ironforge.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I take the manual to?",
+   "aliases": [
+    "manual to who",
+    "overspark manual"
+   ],
+   "answer": "Take the Manual of Engineering Disciplines to Tinkmaster Overspark in Ironforge."
+  },
+  {
+   "q": "What is the manual called?",
+   "aliases": [
+    "engineering book",
+    "manual name"
+   ],
+   "answer": "It is called the Manual of Engineering Disciplines."
+  },
+  {
+   "q": "What can Tinkmaster Overspark teach me?",
+   "aliases": [
+    "learn gnome engineering",
+    "overspark teaches"
+   ],
+   "answer": "Tinkmaster Overspark can teach you more about Gnome Engineering."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "engineering",
+  "gnome engineering",
+  "ironforge",
+  "manual of engineering disciplines",
+  "tinkmaster overspark"
+ ],
+ "related": [
+  "quest:3635",
+  "quest:2923",
+  "zone:ironforge",
+  "topic:gnome"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Gnome Engineering"
+ ]
+}

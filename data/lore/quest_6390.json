@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Mickey Levine at the Bulwark sends you to the Northridge Lumber Mill with Plagueland Termites. You are to loose the insects at the mill in Tirisfal Glades and bring the barrel back to him.",
+ "summary": "The Termite Barrel at the Northridge Lumber Mill holds Plagueland Termites ready to be turned loose. Once you release the insects inside the mill, you are to carry the barrel back to Mickey Levine at the Bulwark in Tirisfal Glades.",
  "sections": [
   {
    "title": "Termites at the Mill",
-   "body": "At the Bulwark in Tirisfal Glades, Mickey Levine has a barrel of Plagueland Termites waiting. He wants you to carry them to the Northridge Lumber Mill and release them there. Once the insects are loose, you are to return with the barrel to Mickey Levine at the Bulwark.",
+   "body": "At the Bulwark, Mickey Levine waits for word that the Northridge Lumber Mill has been overrun. The Barrel of Plagueland Termites sits ready at the mill, and once you loose the swarming pests inside, you are to carry the vessel back to her.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "who is mickey levine",
     "where is mickey levine"
    ],
-   "answer": "Mickey Levine at the Bulwark in Tirisfal Glades asks you to go to the Northridge Lumber Mill. He sends you there with the Barrel of Plagueland Termites."
+   "answer": "The undertaking begins with the Termite Barrel itself rather than someone at the Bulwark. Once you release the Plagueland Termites inside the Northridge Lumber Mill, you bring the barrel to Mickey Levine in Tirisfal Glades."
   },
   {
    "q": "What do I do with the Plagueland Termites?",

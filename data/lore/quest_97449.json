@@ -1,0 +1,78 @@
+{
+ "key": "quest:97449",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97449
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion\u2019s Parting Words sends you to Deliana in Ironforge with three pieces of Elements armor. She is told that Bodley is the only hope for finding the medallion\u2019s remaining parts.",
+ "sections": [
+  {
+   "title": "Deliana in Ironforge",
+   "body": "Valthalak\u2019s soul rests in an amulet, and its pieces must be brought together to stop his spell. You carry the Boots, Kilt, and Pauldrons of Elements to Deliana in Ironforge, with word that Bodley is her only hope of finding the other pieces.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I speak to?",
+   "aliases": [
+    "who to talk to",
+    "deliana where",
+    "anthion words"
+   ],
+   "answer": "Return to Deliana in Ironforge."
+  },
+  {
+   "q": "What do I bring Deliana?",
+   "aliases": [
+    "what items",
+    "elements armor",
+    "what to bring"
+   ],
+   "answer": "Bring the Boots of Elements, Kilt of Elements, and Pauldrons of Elements."
+  },
+  {
+   "q": "Why does the medallion need to be reunited?",
+   "aliases": [
+    "why fix medallion",
+    "stop valthalak spell",
+    "amulet pieces"
+   ],
+   "answer": "Putting the medallion back together is the only way to stop Valthalak\u2019s spell."
+  },
+  {
+   "q": "Who can help Deliana find the other pieces?",
+   "aliases": [
+    "bodley help",
+    "find medallion pieces",
+    "remaining parts"
+   ],
+   "answer": "Bodley is Deliana\u2019s only hope for finding the remaining pieces."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "deliana",
+  "elements armor",
+  "medallion",
+  "parting words",
+  "valthalak"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

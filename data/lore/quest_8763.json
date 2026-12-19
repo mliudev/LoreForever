@@ -1,0 +1,61 @@
+{
+ "key": "quest:8763",
+ "type": "quest",
+ "name": "The Hero of the Day",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8763
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Wulmort Jinglepocket offers you use of a Holly Preserver machine for Deeprock Salt and gold. Bring the requested supplies to any machine for Preserved Holly.",
+ "sections": [
+  {
+   "title": "At the Machine",
+   "body": "You bring Deeprock Salt and five gold coins to any Holly Preserver machine. In return, it gives you five Preserved Holly.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the Holly Preserver need?",
+   "aliases": [
+    "holly preserver needs",
+    "what do I bring"
+   ],
+   "answer": "A Holly Preserver machine needs one Deeprock Salt and five gold coins."
+  },
+  {
+   "q": "What do I get from the machine?",
+   "aliases": [
+    "what's the holly reward",
+    "preserved holly how much"
+   ],
+   "answer": "The Holly Preserver gives you five Preserved Holly."
+  },
+  {
+   "q": "Can I use any Holly Preserver machine?",
+   "aliases": [
+    "any holly machine",
+    "where to take salt"
+   ],
+   "answer": "Yes. You can bring the supplies to any Holly Preserver machine."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deeprock salt",
+  "gold",
+  "holly preserver",
+  "machine",
+  "preserved holly"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Hero of the Day"
+ ]
+}

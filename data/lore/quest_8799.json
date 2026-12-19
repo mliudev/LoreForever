@@ -1,0 +1,64 @@
+{
+ "key": "quest:8799",
+ "type": "quest",
+ "name": "The Hero of the Day",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8799
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kaymard Copperpinch offers you use of the Holly Preserver machine for Deeprock Salt and gold. In return, it provides Preserved Holly.",
+ "sections": [
+  {
+   "title": "At the Machine",
+   "body": "You bring Deeprock Salt and five gold coins to the Holly Preserver machine. It provides five Preserved Holly in return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the Holly Preserver need?",
+   "aliases": [
+    "holly preserver requirements",
+    "what do I bring",
+    "salt and gold"
+   ],
+   "answer": "The Holly Preserver machine needs one Deeprock Salt and five gold coins."
+  },
+  {
+   "q": "What does the machine give you?",
+   "aliases": [
+    "what do I get",
+    "preserved holly",
+    "holly machine reward"
+   ],
+   "answer": "The Holly Preserver machine provides five Preserved Holly."
+  },
+  {
+   "q": "Where do I bring the salt and gold?",
+   "aliases": [
+    "where is the machine",
+    "holly preserver",
+    "where to take salt"
+   ],
+   "answer": "Bring one Deeprock Salt and five gold coins to the Holly Preserver machine."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deeprock salt",
+  "gold",
+  "holly preserver",
+  "machine",
+  "preserved holly"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Hero of the Day"
+ ]
+}

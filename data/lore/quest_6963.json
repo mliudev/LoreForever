@@ -1,0 +1,64 @@
+{
+ "key": "quest:6963",
+ "type": "quest",
+ "name": "Stolen Winter Veil Treats",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6963
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Smokywood Pastures investigator has gone missing in the snowy Alterac Mountains. You are asked to locate them.",
+ "sections": [
+  {
+   "title": "A Missing Investigator",
+   "body": "The trail you are asked to follow leads into the snowy regions of Alterac Mountains. A Smokywood Pastures investigator has gone missing there, and you are sent to locate them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who has gone missing?",
+   "aliases": [
+    "missing investigator",
+    "smokywood investigator"
+   ],
+   "answer": "A Smokywood Pastures investigator has gone missing in the snowy regions of Alterac Mountains."
+  },
+  {
+   "q": "Where did the investigator go missing?",
+   "aliases": [
+    "where investigator",
+    "alterac missing person"
+   ],
+   "answer": "The investigator went missing in the snowy regions of Alterac Mountains."
+  },
+  {
+   "q": "What am I asked to do?",
+   "aliases": [
+    "what to do",
+    "find investigator"
+   ],
+   "answer": "You are asked to locate the missing Smokywood Pastures investigator."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac mountains",
+  "investigator",
+  "missing investigator",
+  "smokywood pastures",
+  "stolen winter veil treats",
+  "winter veil"
+ ],
+ "related": [
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Stolen Winter Veil Treats"
+ ]
+}

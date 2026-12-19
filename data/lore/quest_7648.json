@@ -1,0 +1,92 @@
+{
+ "key": "quest:7648",
+ "type": "quest",
+ "name": "Grimand's Finest Work",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7648
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Grimand Elmore sends you to bring the Arcanite Barding to Lord Grayson Shadowbreaker in Stormwind's Cathedral District for inspection.",
+ "sections": [
+  {
+   "title": "For Grayson's Inspection",
+   "body": "In Stormwind's Cathedral District, Lord Grayson Shadowbreaker awaits the Arcanite Barding you bring from Grimand Elmore. Grimand forged Grayson's own charger barding years ago and now trusts you to present this latest work.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who inspects the Arcanite Barding?",
+   "aliases": [
+    "who checks the barding",
+    "Grayson inspection",
+    "barding guy"
+   ],
+   "answer": "Lord Grayson Shadowbreaker inspects it in Stormwind's Cathedral District."
+  },
+  {
+   "q": "What does Grayson think of Grimand's work?",
+   "aliases": [
+    "Grimand craftsmanship",
+    "is the barding good",
+    "Grimand's finest work"
+   ],
+   "answer": "Grayson considers Grimand's craftsmanship among the finest and says it has continued to improve with age."
+  },
+  {
+   "q": "Who made Grayson's barding?",
+   "aliases": [
+    "Grayson's armor",
+    "who made his barding",
+    "Grimand barding"
+   ],
+   "answer": "Grimand made Lord Grayson Shadowbreaker's barding."
+  },
+  {
+   "q": "Why does the Arcanite Barding need a blessing?",
+   "aliases": [
+    "why bless it",
+    "charger barding",
+    "Paladin mount armor"
+   ],
+   "answer": "Grayson says a Paladin's charger needs barding blessed by an appropriate source."
+  },
+  {
+   "q": "Where is Lord Grayson Shadowbreaker?",
+   "aliases": [
+    "Grayson location",
+    "where to find Grayson",
+    "Cathedral District"
+   ],
+   "answer": "Lord Grayson Shadowbreaker is in Stormwind's Cathedral District."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a Paladin, Grimand Elmore sends you to bring your newly crafted Arcanite Barding to Lord Grayson Shadowbreaker in Stormwind for his inspection."
+  }
+ ],
+ "keywords": [
+  "arcanite barding",
+  "cathedral district",
+  "charger",
+  "grimand",
+  "lord grayson shadowbreaker",
+  "paladin",
+  "stormwind"
+ ],
+ "related": [
+  "npc:lord-grayson-shadowbreaker",
+  "topic:paladin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Grimand's Finest Work"
+ ]
+}

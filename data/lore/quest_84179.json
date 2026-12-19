@@ -1,0 +1,87 @@
+{
+ "key": "quest:84179",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84179
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion sends you back to Deliana in Ironforge with his warning about Valthalak\u2019s divided medallion. She is told that Bodley may be her only hope of finding its remaining pieces.",
+ "sections": [
+  {
+   "title": "Back to Deliana",
+   "body": "Deliana in Ironforge is waiting to hear what you have learned. Anthion says Valthalak\u2019s soul was kept in an amulet that was split into three pieces, and that the curse came with that choice. He believes the medallion must be made whole to stop Valthalak\u2019s spell. You bring Deliana his message about Bodley, along with Wildheart Boots, a Wildheart Kilt and Wildheart Spaulders.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What happened to Valthalak\u2019s amulet?",
+   "aliases": [
+    "valthalak amulet",
+    "medallion pieces",
+    "what happened to the amulet"
+   ],
+   "answer": "Valthalak\u2019s soul was stored in the amulet, which was split into three pieces. Anthion says the split brought a curse."
+  },
+  {
+   "q": "How can Valthalak\u2019s spell be stopped?",
+   "aliases": [
+    "stop valthalak spell",
+    "how to stop the spell",
+    "medallion fix"
+   ],
+   "answer": "Anthion says the medallion must be put back together to stop Valthalak\u2019s spell."
+  },
+  {
+   "q": "Who is Bodley?",
+   "aliases": [
+    "bodley",
+    "bodley help",
+    "find pieces"
+   ],
+   "answer": "Anthion tells you that Bodley is Deliana\u2019s only hope for finding the medallion\u2019s remaining pieces."
+  },
+  {
+   "q": "Where do I take Anthion\u2019s message?",
+   "aliases": [
+    "deliana location",
+    "where is deliana",
+    "anthion message"
+   ],
+   "answer": "You return to Deliana in Ironforge with Anthion\u2019s message."
+  },
+  {
+   "q": "What does Deliana need from me?",
+   "aliases": [
+    "wildheart gear",
+    "boots kilt spaulders",
+    "what to bring deliana"
+   ],
+   "answer": "Deliana asks you to bring Wildheart Boots, a Wildheart Kilt and Wildheart Spaulders."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "curse",
+  "deliana",
+  "ironforge",
+  "medallion",
+  "parting words",
+  "valthalak",
+  "wildheart"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

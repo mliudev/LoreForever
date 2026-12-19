@@ -1,0 +1,75 @@
+{
+ "key": "quest:92094",
+ "type": "quest",
+ "name": "Rocket Gnomes",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   92094
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Wennzut Togglespring asks you to find his brother Fenwick after a rocket test sent him floating toward Hyjal. Fenwick may have landed there, and Wennzut wants him safely back.",
+ "sections": [
+  {
+   "title": "A Brother Lost",
+   "body": "Wennzut Togglespring lost sight of Fenwick as his brother drifted south beneath a parachute. Their rocket test succeeded, but Fenwick has not returned. You are asked to search Hyjal for where he may have landed and help him find his way out.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is missing?",
+   "aliases": [
+    "where is fenwick",
+    "wennzut brother",
+    "lost gnome"
+   ],
+   "answer": "Fenwick, Wennzut Togglespring's brother, disappeared after floating south beneath his parachute."
+  },
+  {
+   "q": "What happened to Fenwick?",
+   "aliases": [
+    "fenwick rocket",
+    "rocket test",
+    "where'd he go"
+   ],
+   "answer": "After a successful rocket test, Fenwick drifted south beneath his parachute and Wennzut lost sight of him."
+  },
+  {
+   "q": "Where might Fenwick have landed?",
+   "aliases": [
+    "fenwick location",
+    "hyjal gnome",
+    "where did he land"
+   ],
+   "answer": "Wennzut thinks Fenwick may have landed in Hyjal."
+  },
+  {
+   "q": "Who asks for help finding Fenwick?",
+   "aliases": [
+    "who is wennzut",
+    "find fenwick quest",
+    "brother search"
+   ],
+   "answer": "Wennzut Togglespring asks you to find Fenwick and help him get out of where he landed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "fenwick",
+  "hyjal",
+  "missing brother",
+  "parachute",
+  "rocket gnomes",
+  "rocket test",
+  "wennzut togglespring"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Rocket Gnomes"
+ ]
+}

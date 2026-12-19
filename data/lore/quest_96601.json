@@ -1,0 +1,77 @@
+{
+ "key": "quest:96601",
+ "type": "quest",
+ "name": "CLUCK! CLUCK!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96601
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A befriended chicken wants something special from you. Its feather may be a clue, and it waits for you to return.",
+ "sections": [
+  {
+   "title": "The Chicken's Wish",
+   "body": "A chicken looks up at you and plucks out a feather. It seems to want something, and the feather may point you toward it. When you find what it wants, the chicken waits hungrily for your return.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Pleased Fowl",
+   "body": "The chicken eagerly eats what you bring and seems pleased. It leaves something beneath itself as thanks.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the chicken want?",
+   "aliases": [
+    "chicken want",
+    "what chicken needs"
+   ],
+   "answer": "The chicken wants something special, and its feather may be a clue."
+  },
+  {
+   "q": "Why did the chicken pluck a feather?",
+   "aliases": [
+    "chicken feather",
+    "feather clue"
+   ],
+   "answer": "The chicken plucks a feather and lets it fall; it may be a clue to what it wants."
+  },
+  {
+   "q": "What does the chicken do when I return?",
+   "aliases": [
+    "return to chicken",
+    "chicken reaction"
+   ],
+   "answer": "The chicken waits hungrily, then eagerly eats what you bring and seems pleased."
+  },
+  {
+   "q": "What does the chicken leave?",
+   "aliases": [
+    "under chicken",
+    "chicken thanks"
+   ],
+   "answer": "The chicken leaves something beneath itself as thanks."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "befriended chicken",
+  "chicken",
+  "chicken wants",
+  "cluck",
+  "feather",
+  "something special"
+ ],
+ "related": [
+  "quest:3861"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: CLUCK! CLUCK!"
+ ]
+}

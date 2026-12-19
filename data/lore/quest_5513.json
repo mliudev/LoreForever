@@ -1,0 +1,66 @@
+{
+ "key": "quest:5513",
+ "type": "quest",
+ "name": "Mantles of the Dawn",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5513
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Quartermaster Breechlock at Light's Hope Chapel asks you to bring Argent Dawn Valor Tokens. Your delivery concerns the Argent Dawn's work in the Eastern Plaguelands.",
+ "sections": [
+  {
+   "title": "At Light's Hope",
+   "body": "At Light's Hope Chapel in the Eastern Plaguelands, Quartermaster Breechlock asks you for ten Argent Dawn Valor Tokens. You bring them to him as part of the Argent Dawn's work here.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Breechlock ask for?",
+   "aliases": [
+    "what tokens",
+    "breechlock request"
+   ],
+   "answer": "Quartermaster Breechlock asks you to bring ten Argent Dawn Valor Tokens."
+  },
+  {
+   "q": "Where do I bring the tokens?",
+   "aliases": [
+    "where breechlock",
+    "token location"
+   ],
+   "answer": "Bring the Argent Dawn Valor Tokens to Quartermaster Breechlock at Light's Hope Chapel in the Eastern Plaguelands."
+  },
+  {
+   "q": "Who is Quartermaster Breechlock?",
+   "aliases": [
+    "who is breechlock",
+    "breechlock"
+   ],
+   "answer": "Quartermaster Breechlock is the Argent Dawn quartermaster at Light's Hope Chapel who asks you for the tokens."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "eastern plaguelands",
+  "light's hope chapel",
+  "mantles of the dawn",
+  "quartermaster breechlock",
+  "valor tokens"
+ ],
+ "related": [
+  "subzone:light-s-hope-chapel",
+  "zone:easternplaguelands",
+  "topic:argent-dawn"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mantles of the Dawn"
+ ]
+}

@@ -3825,9 +3825,9 @@
     "zone:darkshore": {
       "1": [
         {
-          "duration": 106.00489795918368,
-          "file": "Audio/Transport/full_zone_darkshore-4aa9ba3d4ea23047ef01/1-0000.mp3",
-          "sha256": "acdee97f06019e5b705f49dc0fcb48210029ac12cf0b7e0caa8cafffd3a9b23e",
+          "duration": 127.16408163265307,
+          "file": "Audio/Transport/full_zone_darkshore-8ed1e128260c14c5a85f/1-0000.mp3",
+          "sha256": "ae572403d9cf5070c80f7956cce89558ef86e3bd750d63548e861f8025288630",
           "start": 0
         }
       ],
@@ -3839,12 +3839,12 @@
         ]
       },
       "fullHash": "7a1e6a",
-      "generation": "f34a51eef14163a2b6ef",
+      "generation": "89d95d6ff68ba15e9d4c",
       "hash": "3b8af3",
       "source": {
-        "duration": 106.03102,
+        "duration": 127.190204,
         "file": null,
-        "sha256": "4aa9ba3d4ea23047ef0119d3c616500e89d42cb81af4103046d953c622926ec1"
+        "sha256": "8ed1e128260c14c5a85f1c506495c59fae3f5aa444bf36c352538847ffcbd48c"
       },
       "text": "Darkshore. Auberdine links Darkshore to night elf lands and the wider Alliance. Travelers reach this cold, misty coast in northwestern Kalimdor from Teldrassil or the Eastern Kingdoms. Ancient ruins and troubled wildlife mark the land, while cultists, naga, and a creeping rot threaten it. Darkshore lies beneath the western shadows of Mount Hyjal and Felwood. Pine groves give way to fog and cold, rocky shores. Millennia ago, the Kaldorei cities of Ameth'Aran and Bashal'Aran flourished here. The Great Sundering shattered them, leaving pillars and arches half-drowned or tangled in roots. Highborne spirits haunt the ruins, while scavenging murlocs and invading naga roam among them. After the Third War and the planting of Teldrassil, the night elves made Auberdine a busy haven on this wild coast. Ships arrive from Rut'theran Village, Stormwind Harbor, and Menethil Harbor in the distant Wetlands by way of Southshore. Auberdine links night elf lands to the rest of the Alliance. Sentinels patrol the trade road south to Ashenvale, but their small garrison cannot watch the deep wilds beyond it. A slow, malignant rot has reached Darkshore beneath the eastern mountains. Corrupted runoff from Felwood flows to sources such as Cliffspring Falls, poisoning the water and driving bears, stags, and the furbolgs of Blackwood Den into violent madness.\n\nThe Dark Strand cultists perform foul rites at the Tower of Althalaxx. Twilight's Hammer gathers around the ancient and terrifying monument called the Master's Glaive."
     },
@@ -7253,25 +7253,6 @@
       3793,
       3966
     ],
-    "acdee97f06019e5b705f49dc0fcb48210029ac12cf0b7e0caa8cafffd3a9b23e": [
-      197,
-      482,
-      794,
-      979,
-      1130,
-      1340,
-      1571,
-      1822,
-      2121,
-      2435,
-      2586,
-      2722,
-      2899,
-      3105,
-      3313,
-      3605,
-      3802
-    ],
     "ae19bcee9806b7216c938bccf5345e24b823d5a98da85fce06729aa85b238d82": [
       212,
       596,
@@ -7288,6 +7269,26 @@
       2872,
       3128,
       3359
+    ],
+    "ae572403d9cf5070c80f7956cce89558ef86e3bd750d63548e861f8025288630": [
+      296,
+      639,
+      987,
+      1225,
+      1662,
+      1937,
+      2229,
+      2391,
+      2593,
+      2760,
+      2945,
+      3114,
+      3273,
+      3461,
+      3724,
+      3947,
+      4313,
+      4553
     ],
     "b05238e05e892cbcc69a5753ee0771a755799e4055c6350e403057d59a4afefa": [
       203,
@@ -8816,15 +8817,15 @@
       "3257": 3,
       "866": 1
     },
-    "acdee97f06019e5b705f49dc0fcb48210029ac12cf0b7e0caa8cafffd3a9b23e": {
-      "1822": 2,
-      "2899": 3,
-      "794": 1
-    },
     "ae19bcee9806b7216c938bccf5345e24b823d5a98da85fce06729aa85b238d82": {
       "1540": 2,
       "2498": 3,
       "596": 1
+    },
+    "ae572403d9cf5070c80f7956cce89558ef86e3bd750d63548e861f8025288630": {
+      "2229": 2,
+      "3461": 3,
+      "987": 1
     },
     "b05238e05e892cbcc69a5753ee0771a755799e4055c6350e403057d59a4afefa": {
       "1504": 2,
@@ -9133,6 +9134,10 @@
     {
       "file": "Audio/Transport/full_zone_shadowfang-9b67f97d19baebbe4742/1-0000.mp3",
       "sha256": "03687f786f48fabf1daee1ef9f1d1c1e68784cfde713d1ba62a35c2e3bb38641"
+    },
+    {
+      "file": "Audio/Transport/full_zone_darkshore-4aa9ba3d4ea23047ef01/1-0000.mp3",
+      "sha256": "acdee97f06019e5b705f49dc0fcb48210029ac12cf0b7e0caa8cafffd3a9b23e"
     }
   ],
   "version": 1

@@ -43,6 +43,26 @@ def lua_string(text):
     return json.dumps(text, ensure_ascii=False).replace('\\/', '/')
 
 
+_LUA_ESCAPES = {
+    'a': '\a', 'b': '\b', 'f': '\f', 'n': '\n', 'r': '\r', 't': '\t', 'v': '\v',
+    '\\': '\\', '"': '"', "'": "'", '\n': '\n',
+}
+_LUA_UNESCAPE_RE = re.compile(r'\\(\d{1,3}|.)', re.S)
+
+
+def lua_unescape(s: str) -> str:
+    """Decode Lua 5.1 short-string escapes in one pass without double-unescaping."""
+    def _repl(m: re.Match[str]) -> str:
+        tok = m.group(1)
+        if tok.isdigit():
+            code = int(tok)
+            if code <= 255:
+                return chr(code)
+            return m.group(0)
+        return _LUA_ESCAPES.get(tok, tok)
+    return _LUA_UNESCAPE_RE.sub(_repl, s)
+
+
 def render(pack_name, manifest):
     source_pack = manifest.get('sourcePack', pack_name)
     lines = [f'local P = LoreForeverPacks.Begin({lua_string(source_pack)})',
@@ -243,14 +263,13 @@ _LUA_TABLE_KEY_RE = re.compile(
     re.M,
 )
 _CLIP_NAMESPACE_RE = re.compile(r'^[a-z]+:.+')
-_LUA_UNESCAPE_RE = re.compile(r'\\(.)')
 
 
 def clip_ids(lua_text):
     """Unique clip IDs assigned as Lua table keys in a voice pack's Lua source, in file order."""
     out = []
     for dq, sq in _LUA_TABLE_KEY_RE.findall(lua_text):
-        key = _LUA_UNESCAPE_RE.sub(r'\1', dq if dq else sq)
+        key = lua_unescape(dq if dq else sq)
         if _CLIP_NAMESPACE_RE.match(key):
             out.append(key)
     return list(dict.fromkeys(out))
@@ -347,8 +366,9 @@ def pause_split(pack, stage):
         return pack, [], set()
     split, replaced, written = [], set(), {}
     listed = (pack / 'Clips.lua').read_text(encoding='utf-8')
-    for key, h in ([] if re.search(r'^P\.ext\s*=', listed, re.M) else
-                   re.findall(r'^c\["([^"\\]+)"\]\s*=\s*"([0-9a-f]{6})"', listed, re.M)):
+    for raw_key, h in ([] if re.search(r'^P\.ext\s*=', listed, re.M) else
+                       re.findall(r'^c\["((?:[^"\\]|\\.)*)"\]\s*=\s*"([0-9a-f]{6})"', listed, re.M)):
+        key = lua_unescape(raw_key)
         name = f'Audio/{stem(key)}.mp3'
         path = pack / name
         # (smaller than MIN_SPLIT_SECONDS at 32 kbps: never cut, so not worth hashing)
@@ -662,8 +682,9 @@ def prepare_validate(pack, *, probe=False, limit=LIMIT, replacing=frozenset(), s
         if not cuts_only and (loaded.count('Transport.lua') != 1 or (source_pack == pack and (
                 'Clips.lua' not in loaded or loaded.index('Clips.lua') > loaded.index('Transport.lua')))):
             raise TransportError('TOC must load Transport.lua after Clips.lua')
-        legacy = dict(re.findall(r'^c\["([^"\\]+)"\]\s*=\s*"([0-9a-f]{6})"',
-                                 (source_pack / 'Clips.lua').read_text(encoding='utf-8'), flags=re.M))
+        legacy = {lua_unescape(k): h for k, h in
+                  re.findall(r'^c\["((?:[^"\\]|\\.)*)"\]\s*=\s*"([0-9a-f]{6})"',
+                             (source_pack / 'Clips.lua').read_text(encoding='utf-8'), flags=re.M)}
         used, seen_segments = set(), set()
         declared = manifest.get('rates')
         actual_rates = [r for r in RATES if any(r in e for e in manifest['clips'].values() if isinstance(e, dict))]

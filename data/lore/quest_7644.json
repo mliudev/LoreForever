@@ -1,0 +1,67 @@
+{
+ "key": "quest:7644",
+ "type": "quest",
+ "name": "Blessed Arcanite Barding",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7644
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lord Grayson Shadowbreaker awaits the Blessed Arcanite Barding in Stormwind\u2019s Cathedral District. You are to bring it to him.",
+ "sections": [
+  {
+   "title": "A Return to Stormwind",
+   "body": "The Cathedral District is where you bring the Blessed Arcanite Barding. Lord Grayson Shadowbreaker is waiting to receive it there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Blessed Arcanite Barding?",
+   "aliases": [
+    "where to bring barding",
+    "barding location",
+    "where does it go"
+   ],
+   "answer": "Bring the Blessed Arcanite Barding to Lord Grayson Shadowbreaker in Stormwind\u2019s Cathedral District."
+  },
+  {
+   "q": "Who receives the Blessed Arcanite Barding?",
+   "aliases": [
+    "who wants the barding",
+    "lord grayson barding",
+    "grayson shadowbreaker"
+   ],
+   "answer": "Lord Grayson Shadowbreaker receives the Blessed Arcanite Barding in Stormwind\u2019s Cathedral District."
+  },
+  {
+   "q": "What is the Blessed Arcanite Barding?",
+   "aliases": [
+    "blessed arcanite",
+    "arcanite barding",
+    "what barding"
+   ],
+   "answer": "The Blessed Arcanite Barding is the item you are to bring to Lord Grayson Shadowbreaker."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanite",
+  "blessed arcanite barding",
+  "cathedral district",
+  "lord grayson shadowbreaker",
+  "stormwind"
+ ],
+ "related": [
+  "npc:lord-grayson-shadowbreaker",
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blessed Arcanite Barding"
+ ]
+}
