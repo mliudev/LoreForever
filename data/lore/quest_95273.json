@@ -1,0 +1,73 @@
+{
+ "key": "quest:95273",
+ "type": "quest",
+ "name": "Water of Hyjal",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95273
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Fennar Mossmane asks you to carry Barkskin Purification Tonic to a pool deep in Deadwood Den. With an earlier water sample ready for casting wards, Fennar wants to uncover what secrets those dark depths hold.",
+ "sections": [
+  {
+   "title": "At the Pool",
+   "body": "Fennar Mossmane's group has a water sample and believes the Deadwood do not foul it simply by being nearby. You are asked to take the tonic to a pool deep in their den and pour it into the water. Then return after learning what secrets the dark depths hold.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I do with the tonic?",
+   "aliases": [
+    "tonic task",
+    "where pour tonic"
+   ],
+   "answer": "Pour the Barkskin Purification Tonic into the pool at the bottom of Deadwood Den."
+  },
+  {
+   "q": "Who gave me the tonic?",
+   "aliases": [
+    "tonic giver",
+    "Fennar tonic"
+   ],
+   "answer": "Fennar Mossmane provided the Barkskin Purification Tonic."
+  },
+  {
+   "q": "Where is the pool?",
+   "aliases": [
+    "pool location",
+    "Deadwood pool"
+   ],
+   "answer": "The pool is deep in Deadwood Den."
+  },
+  {
+   "q": "Why take a water sample there?",
+   "aliases": [
+    "water sample why",
+    "Hyjal water"
+   ],
+   "answer": "Fennar's group already holds an earlier water sample to cast wards with sound will; at the pool deep in Deadwood Den, you pour in Barkskin Purification Tonic to learn what secrets the dark depths hold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barkskin purification tonic",
+  "deadwood den",
+  "fennar mossmane",
+  "pool",
+  "wards",
+  "water of hyjal",
+  "water sample"
+ ],
+ "related": [
+  "subzone:deadwood-den"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Water of Hyjal"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "key": "quest:94331",
+ "type": "quest",
+ "name": "Craftsman's Writ: Huge Thorium Battleaxe",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94331
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A transferable writ requests a Huge Thorium Battleaxe from its customer. It gives delivery and payment details for the exchange.",
+ "sections": [
+  {
+   "title": "The Writ",
+   "body": "The note is written in faded ink, and the writ can pass from hand to hand. You need it with you to complete the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ request?",
+   "aliases": [
+    "huge thorium axe",
+    "what item is wanted"
+   ],
+   "answer": "The customer requests one Huge Thorium Battleaxe."
+  },
+  {
+   "q": "Where do I deliver it?",
+   "aliases": [
+    "delivery place",
+    "where to take axe"
+   ],
+   "answer": "The writ directs you to the location marked on your map."
+  },
+  {
+   "q": "What do I need to complete the exchange?",
+   "aliases": [
+    "what do i need",
+    "writ requirement"
+   ],
+   "answer": "You need the writ in your possession to complete the transaction."
+  },
+  {
+   "q": "Can the writ be transferred?",
+   "aliases": [
+    "pass the writ",
+    "transferable note"
+   ],
+   "answer": "Yes. The note says the writ is transferable."
+  },
+  {
+   "q": "Does it mention payment?",
+   "aliases": [
+    "how much payment",
+    "axe payment"
+   ],
+   "answer": "The writ includes information about payment, but the amount is not stated in its description."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battleaxe",
+  "craftsman's writ",
+  "delivery",
+  "huge thorium battleaxe",
+  "payment",
+  "thorium",
+  "transferable"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Huge Thorium Battleaxe"
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "key": "quest:93832",
+ "type": "quest",
+ "name": "Shatter the Stonewatchers",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   93832
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Elder Mistpaw asks you to destroy the stone gargoyles on the high slopes. Their stillness puts the young at risk.",
+ "sections": [
+  {
+   "title": "Stone Wings",
+   "body": "On the high slopes of upper Hyjal, Elder Mistpaw warns that the stone forms can wake with claw and fang. Foul hands have carved these rock-beasts, and the young do not know the danger. You are asked to break the cursed forms before they threaten another paw.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks me to break the stone forms?",
+   "aliases": [
+    "who sent me",
+    "elder mistpaw request"
+   ],
+   "answer": "Elder Mistpaw asks you to destroy the stone gargoyles."
+  },
+  {
+   "q": "What are the stone forms?",
+   "aliases": [
+    "what are these rocks",
+    "stone gargoyles"
+   ],
+   "answer": "They are rock-beasts, described as half-live and half-dead, with stone wings."
+  },
+  {
+   "q": "Why are they dangerous?",
+   "aliases": [
+    "why break them",
+    "what's the danger"
+   ],
+   "answer": "They can wake with claw and fang, and the young do not know the risk."
+  },
+  {
+   "q": "Where are the stone forms?",
+   "aliases": [
+    "where are gargoyles",
+    "upper hyjal rocks"
+   ],
+   "answer": "They are on the high slopes in the destroyed Alliance base in upper Hyjal."
+  },
+  {
+   "q": "What does Elder Mistpaw want done?",
+   "aliases": [
+    "what do i do",
+    "break stone quest"
+   ],
+   "answer": "Elder Mistpaw asks you to smash the cursed forms and break their wings and shards."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "destroyed alliance base",
+  "elder mistpaw",
+  "eternal sentry",
+  "rock-beasts",
+  "stone gargoyles",
+  "stone wings",
+  "upper hyjal"
+ ],
+ "related": [
+  "npc:elder-mistpaw",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Shatter the Stonewatchers"
+ ]
+}

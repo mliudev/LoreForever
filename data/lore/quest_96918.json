@@ -1,0 +1,64 @@
+{
+ "key": "quest:96918",
+ "type": "quest",
+ "name": "Field of Honor: Week 7",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96918
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A request at Darkspear Islands asks you to prove your tenacity against the enemy faction. The challenge is to defeat twenty-five of them.",
+ "sections": [
+  {
+   "title": "At Darkspear Islands",
+   "body": "At Darkspear Islands, your challenger praises your past skill and asks you to show greater tenacity this week. The test is a clash with the enemy faction, with twenty-five foes to defeat.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I being asked to do?",
+   "aliases": [
+    "what do i do",
+    "week 7 task"
+   ],
+   "answer": "You are asked to defeat twenty-five players of the enemy faction in Darkspear Islands."
+  },
+  {
+   "q": "Where is the challenge?",
+   "aliases": [
+    "where do i go",
+    "darkspear islands challenge"
+   ],
+   "answer": "The challenge takes place in Darkspear Islands."
+  },
+  {
+   "q": "Who do I fight?",
+   "aliases": [
+    "who are the enemies",
+    "enemy faction kills"
+   ],
+   "answer": "You are asked to defeat players of the enemy faction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "challenge",
+  "darkspear islands",
+  "enemy faction",
+  "field of honor",
+  "tenacity",
+  "week 7"
+ ],
+ "related": [
+  "zone:darkspearislands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Field of Honor: Week 7"
+ ]
+}

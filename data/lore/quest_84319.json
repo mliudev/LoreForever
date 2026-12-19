@@ -1,0 +1,81 @@
+{
+ "key": "quest:84319",
+ "type": "quest",
+ "name": "Oh No Ye Don't!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84319
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Orthas, a former thane, asks you to recover his clan\u2019s ancestral armor from an Abomination in Plaguewood. He needs it before he can move on to the great beyond.",
+ "sections": [
+  {
+   "title": "The Armor",
+   "body": "The hammer is recovered, and Orthas now asks for his armor in Plaguewood. It lies inside an Abomination, where the creature\u2019s innards are dissolving it. Orthas says the armor belonged to his clan, and he cannot move on while it is lost.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Orthas?",
+   "aliases": [
+    "orthas",
+    "who's orthas"
+   ],
+   "answer": "Orthas says he was once a mighty thane under the mountain."
+  },
+  {
+   "q": "What does Orthas need?",
+   "aliases": [
+    "orthas armor",
+    "what armor"
+   ],
+   "answer": "Orthas asks you to recover his clan\u2019s ancestral armor from inside an Abomination in Plaguewood."
+  },
+  {
+   "q": "Where is the armor?",
+   "aliases": [
+    "armor location",
+    "where armor"
+   ],
+   "answer": "The armor is inside an Abomination somewhere in Plaguewood."
+  },
+  {
+   "q": "Why does Orthas want his armor back?",
+   "aliases": [
+    "why armor",
+    "orthas wants armor"
+   ],
+   "answer": "Orthas says he cannot move on to the great beyond while his clan\u2019s ancestral armor is being dissolved inside an Abomination."
+  },
+  {
+   "q": "What happened before this?",
+   "aliases": [
+    "previous step",
+    "hammer first"
+   ],
+   "answer": "You recovered Orthas\u2019s hammer."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abomination",
+  "ancestral armor",
+  "armor",
+  "hammer",
+  "orthas",
+  "plaguewood",
+  "thane"
+ ],
+ "related": [
+  "subzone:plaguewood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Oh No Ye Don't!"
+ ]
+}

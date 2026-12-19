@@ -1,0 +1,81 @@
+{
+ "key": "quest:94317",
+ "type": "quest",
+ "name": "Craftsman's Writ: Dreamless Sleep Potion",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94317
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded Craftsman's Writ asks you to deliver a Dreamless Sleep Potion to a marked customer. Keep the transferable note with you until the exchange is settled.",
+ "sections": [
+  {
+   "title": "A Faded Writ",
+   "body": "A customer’s request reaches you through a faded note called Craftsman's Writ: Dreamless Sleep Potion. It asks for one potion and gives a delivery place and payment details. The writ can pass from hand to hand, but you need to possess it when you make the delivery.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Question of Kindness",
+   "body": "When you deliver the potion, Kum'isha the Collector calls your kindness self-serving and wonders whether you seek redemption for unspoken deeds. The stranger from another world tells you that you act for your own ego rather than his betterment, adding that you and he are much more alike than you wish to believe.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what potion",
+    "writ request",
+    "dreamless potion"
+   ],
+   "answer": "The customer requests one Dreamless Sleep Potion, along with delivery and payment information."
+  },
+  {
+   "q": "Where do I deliver it?",
+   "aliases": [
+    "delivery place",
+    "where deliver",
+    "marked location"
+   ],
+   "answer": "The note gives delivery information, and the delivery location is marked on your map."
+  },
+  {
+   "q": "Can I transfer the writ?",
+   "aliases": [
+    "transfer writ",
+    "give writ away",
+    "is it transferable"
+   ],
+   "answer": "Yes. The note says the writ is transferable, but you need to possess it to complete the transaction."
+  },
+  {
+   "q": "What does the note say about my kindness?",
+   "aliases": [
+    "why greed",
+    "self serving",
+    "what does note say"
+   ],
+   "answer": "The note says nothing about your kindness; upon delivery, Kum'isha the Collector questions whether your actions serve your own ego or a search for redemption."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "dreamless sleep potion",
+  "kindness",
+  "payment",
+  "potion",
+  "redemption",
+  "transferable writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Dreamless Sleep Potion"
+ ]
+}

@@ -1,0 +1,79 @@
+{
+ "key": "quest:94344",
+ "type": "quest",
+ "name": "Craftsman's Writ: Gordok Ogre Suit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94344
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ requests one Gordok Ogre Suit and gives a place for delivery and payment. It can be transferred, but you need it to complete the exchange.",
+ "sections": [
+  {
+   "title": "A Customer's Request",
+   "body": "A customer asks you for one Gordok Ogre Suit through a note written in faded ink. The writ names a delivery place and payment, and its wording allows it to pass from hand to hand. Keep it with you for the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "gordok suit writ",
+    "what item is requested"
+   ],
+   "answer": "The customer requests one Gordok Ogre Suit."
+  },
+  {
+   "q": "Where do I deliver the suit?",
+   "aliases": [
+    "delivery location",
+    "where to take it"
+   ],
+   "answer": "The writ points to the delivery location on your map."
+  },
+  {
+   "q": "Does the writ say what the payment is?",
+   "aliases": [
+    "how much payment",
+    "what do I get"
+   ],
+   "answer": "The note includes information about payment."
+  },
+  {
+   "q": "Can I give the writ to someone else?",
+   "aliases": [
+    "transfer writ",
+    "is it transferable"
+   ],
+   "answer": "Yes. The writ says it is transferable."
+  },
+  {
+   "q": "Do I need the writ for the exchange?",
+   "aliases": [
+    "need writ to deliver",
+    "must have note"
+   ],
+   "answer": "Yes. You need the writ in your possession to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "gordok",
+  "gordok ogre suit",
+  "ogre suit",
+  "payment",
+  "transferable writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Gordok Ogre Suit"
+ ]
+}

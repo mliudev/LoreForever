@@ -1,0 +1,82 @@
+{
+ "key": "quest:97412",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97412
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers you an exchange for Lightforge armor. Your belt and gauntlets are the first pieces, with more promised if you see the arrangement through.",
+ "sections": [
+  {
+   "title": "The Exchange",
+   "body": "Mokvar in Orgrimmar has arranged a measured exchange with you. Bring him a Lightforge Belt and Lightforge Gauntlets, and he will trade for your belt and gloves. He promises access to the remaining pieces if you both see the arrangement through.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "mokvar wants what",
+    "what do i bring"
+   ],
+   "answer": "Mokvar asks you to bring him a Lightforge Belt and Lightforge Gauntlets in Orgrimmar."
+  },
+  {
+   "q": "What is Mokvar offering?",
+   "aliases": [
+    "mokvar trade",
+    "what do i get"
+   ],
+   "answer": "Mokvar offers to exchange your belt and gloves, and says he can make the remaining pieces available if you both see the arrangement through."
+  },
+  {
+   "q": "Where do I find Mokvar?",
+   "aliases": [
+    "mokvar location",
+    "where is mokvar"
+   ],
+   "answer": "Mokvar is in Orgrimmar."
+  },
+  {
+   "q": "Why is Mokvar making this exchange?",
+   "aliases": [
+    "mokvar reason",
+    "why trade"
+   ],
+   "answer": "Mokvar says you have proved reliable and that he trusts you to help him through his predicament."
+  },
+  {
+   "q": "What does Mokvar promise if I help him?",
+   "aliases": [
+    "mokvar promise",
+    "more pieces"
+   ],
+   "answer": "Mokvar says he will make the remaining pieces available if you both see the arrangement through."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "belt",
+  "exchange",
+  "gloves",
+  "just compensation",
+  "lightforge belt",
+  "lightforge gauntlets",
+  "mokvar",
+  "orgrimmar"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

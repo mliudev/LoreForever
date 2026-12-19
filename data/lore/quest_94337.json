@@ -1,0 +1,83 @@
+{
+ "key": "quest:94337",
+ "type": "quest",
+ "name": "Craftsman's Writ: Gnomish Alarm-O-Bot",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94337
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Hastings requests a Gnomish Alarm-O-Bot through a transferable writ. The note specifies the delivery place and payment details.",
+ "sections": [
+  {
+   "title": "A Curious Request",
+   "body": "A faded writ asks you to obtain one Gnomish Alarm-O-Bot and bring it to the marked delivery place. The paper says the writ can pass from hand to hand, and it must be with you to complete the exchange. Hastings examines your gear and asks whether you are beeping.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Trial Run",
+   "body": "Hastings accepts the device as the one requested and calls its name amusing, though not very inventive. He plans to test it and wonders whether it might explode.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "alarm-o-bot writ",
+    "what item does Hastings want"
+   ],
+   "answer": "The writ requests one Gnomish Alarm-O-Bot, delivered to the marked location."
+  },
+  {
+   "q": "Who is Hastings?",
+   "aliases": [
+    "who's Hastings",
+    "Hastings guy"
+   ],
+   "answer": "Hastings is the customer who requests a Gnomish Alarm-O-Bot."
+  },
+  {
+   "q": "Why does Hastings ask if I'm beeping?",
+   "aliases": [
+    "am I beeping",
+    "beeping question"
+   ],
+   "answer": "While examining your gear, Hastings suspects your equipment is making a beeping sound."
+  },
+  {
+   "q": "What is Hastings going to do with the Alarm-O-Bot?",
+   "aliases": [
+    "alarm-o-bot test",
+    "what's the trial run"
+   ],
+   "answer": "Hastings says he plans to give the Alarm-O-Bot a trial run."
+  },
+  {
+   "q": "Can someone else carry the writ?",
+   "aliases": [
+    "transferable writ",
+    "can I pass the writ"
+   ],
+   "answer": "Yes. The writ says it can be transferred, but you need to have it with you to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alarm-o-bot",
+  "beeping",
+  "craftsman's writ",
+  "delivery",
+  "gnomish alarm-o-bot",
+  "hastings"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Gnomish Alarm-O-Bot"
+ ]
+}

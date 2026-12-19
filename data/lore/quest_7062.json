@@ -1,0 +1,68 @@
+{
+ "key": "quest:7062",
+ "type": "quest",
+ "name": "The Reason for the Season",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7062
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Feast of Winter Veil leads you to Historian Karnik at Ironforge\u2019s Explorer\u2019s League. Speak with him about the feast.",
+ "sections": [
+  {
+   "title": "A Historian in Ironforge",
+   "body": "At the Explorer\u2019s League in Ironforge, Historian Karnik is the one to speak with about the Feast of Winter Veil. You have come to hear what he can tell you about the feast.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I speak with about the Feast of Winter Veil?",
+   "aliases": [
+    "winter veil historian",
+    "who is karnik",
+    "feast info"
+   ],
+   "answer": "Historian Karnik is at the Explorer\u2019s League in Ironforge, where you can speak with him about the Feast of Winter Veil."
+  },
+  {
+   "q": "Where is Historian Karnik?",
+   "aliases": [
+    "karnik location",
+    "explorer league",
+    "where karnik"
+   ],
+   "answer": "Historian Karnik is at the Explorer\u2019s League in Ironforge."
+  },
+  {
+   "q": "What is the Reason for the Season about?",
+   "aliases": [
+    "reason for season",
+    "winter veil quest",
+    "why winter veil"
+   ],
+   "answer": "It sends you to speak with Historian Karnik at Ironforge\u2019s Explorer\u2019s League about the Feast of Winter Veil."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "explorer's league",
+  "feast of winter veil",
+  "historian karnik",
+  "ironforge",
+  "reason for the season",
+  "winter veil"
+ ],
+ "related": [
+  "quest:7061",
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Reason for the Season"
+ ]
+}

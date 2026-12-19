@@ -1,0 +1,73 @@
+{
+ "key": "quest:8746",
+ "type": "quest",
+ "name": "Metzen the Reindeer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8746
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kaymard Copperpinch in Orgrimmar asks you to find Metzen the Reindeer and free him with reindeer dust. The pouch must return to Kaymard once Metzen is free.",
+ "sections": [
+  {
+   "title": "The Pouch",
+   "body": "The notes Kaymard provides offer clues to Metzen's whereabouts. Keep the Pouch of Reindeer Dust with you when you find the reindeer, for the dust can free him from his bonds. Kaymard is waiting in Orgrimmar for the pouch's return after Metzen is freed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking me to find Metzen?",
+   "aliases": [
+    "who wants metzen found",
+    "kaymard metzen"
+   ],
+   "answer": "Kaymard Copperpinch in Orgrimmar asks you to find Metzen the Reindeer and return the Pouch of Reindeer Dust after freeing him."
+  },
+  {
+   "q": "Where is Metzen being held?",
+   "aliases": [
+    "where is metzen",
+    "metzen location"
+   ],
+   "answer": "The notes Kaymard provides contain clues to where Metzen is being held."
+  },
+  {
+   "q": "How do I free Metzen?",
+   "aliases": [
+    "free metzen",
+    "metzen bonds"
+   ],
+   "answer": "When you find Metzen, sprinkle reindeer dust from the Pouch of Reindeer Dust on him to free him from his bonds."
+  },
+  {
+   "q": "What do I do with the pouch afterward?",
+   "aliases": [
+    "return pouch",
+    "reindeer dust pouch"
+   ],
+   "answer": "After Metzen is freed, return the Pouch of Reindeer Dust to Kaymard Copperpinch in Orgrimmar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "captivity",
+  "kaymard copperpinch",
+  "metzen",
+  "metzen the reindeer",
+  "pouch of reindeer dust",
+  "reindeer dust"
+ ],
+ "related": [
+  "npc:kaymard-copperpinch",
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Metzen the Reindeer"
+ ]
+}

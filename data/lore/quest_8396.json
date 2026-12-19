@@ -1,0 +1,66 @@
+{
+ "key": "quest:8396",
+ "type": "quest",
+ "name": "Claiming Arathi Basin",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8396
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An Alliance Brigadier General asks you to bring three Arathi Basin Marks of Honor. The marks are the stated requirement for claiming Arathi Basin.",
+ "sections": [],
+ "faq": [
+  {
+   "q": "What does the general ask me to bring?",
+   "aliases": [
+    "what do i need",
+    "marks of honor",
+    "arathi basin marks"
+   ],
+   "answer": "The Alliance Brigadier General asks you to bring three Arathi Basin Marks of Honor."
+  },
+  {
+   "q": "Where do I bring the marks?",
+   "aliases": [
+    "where's the general",
+    "turn in marks",
+    "where to bring them"
+   ],
+   "answer": "Bring the marks to an Alliance Brigadier General outside the battlegrounds."
+  },
+  {
+   "q": "How many marks are needed?",
+   "aliases": [
+    "how many marks",
+    "three marks",
+    "number of honors"
+   ],
+   "answer": "You need three Arathi Basin Marks of Honor."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "As an Alliance adventurer, you bring the marks to an Alliance Brigadier General."
+  }
+ ],
+ "keywords": [
+  "alliance",
+  "arathi basin",
+  "brigadier general",
+  "claiming arathi basin",
+  "marks of honor"
+ ],
+ "related": [
+  "zone:arathibasin",
+  "topic:alliance"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Claiming Arathi Basin"
+ ]
+}

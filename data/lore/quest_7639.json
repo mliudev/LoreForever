@@ -1,0 +1,66 @@
+{
+ "key": "quest:7639",
+ "type": "quest",
+ "name": "To Show Due Judgment",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7639
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lord Grayson Shadowbreaker in Stormwind awaits the Exorcism Censer. You are to bring it to him in the Cathedral District.",
+ "sections": [
+  {
+   "title": "At the Cathedral",
+   "body": "The Exorcism Censer is to be returned to Lord Grayson Shadowbreaker in Stormwind's Cathedral District. You carry it back to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for the censer?",
+   "aliases": [
+    "who wants the censer",
+    "grayson censer",
+    "where return censer"
+   ],
+   "answer": "Lord Grayson Shadowbreaker is waiting for the Exorcism Censer in Stormwind's Cathedral District."
+  },
+  {
+   "q": "Where do I take the Exorcism Censer?",
+   "aliases": [
+    "where take censer",
+    "censer location",
+    "return censer"
+   ],
+   "answer": "Take the Exorcism Censer to Lord Grayson Shadowbreaker in Stormwind's Cathedral District."
+  },
+  {
+   "q": "What is the item called?",
+   "aliases": [
+    "what item",
+    "exorcism thing",
+    "censer name"
+   ],
+   "answer": "It is called the Exorcism Censer."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cathedral district",
+  "exorcism censer",
+  "lord grayson shadowbreaker",
+  "stormwind",
+  "to show due judgment"
+ ],
+ "related": [
+  "npc:lord-grayson-shadowbreaker"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: To Show Due Judgment"
+ ]
+}

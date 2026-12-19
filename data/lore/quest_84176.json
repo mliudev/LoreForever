@@ -1,0 +1,74 @@
+{
+ "key": "quest:84176",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84176
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers an exchange of Elements armor pieces as compensation for your help. More of the set depends on seeing his predicament through.",
+ "sections": [
+  {
+   "title": "Mokvar's Offer",
+   "body": "Mokvar in Orgrimmar asks you to bring him a Cord of the Elements and Gauntlets of the Elements. He offers to exchange your belt and gauntlets now, with the rest of the pieces promised if you both see his predicament through.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "mokvar wants what",
+    "cord and gauntlets"
+   ],
+   "answer": "Mokvar asks you to bring him a Cord of the Elements and Gauntlets of the Elements."
+  },
+  {
+   "q": "What is Mokvar offering?",
+   "aliases": [
+    "what do i get",
+    "mokvar exchange"
+   ],
+   "answer": "Mokvar offers to exchange your belt and gauntlets, and says the rest of the pieces may follow if you both see his predicament through."
+  },
+  {
+   "q": "Where do I find Mokvar?",
+   "aliases": [
+    "mokvar location",
+    "where is mokvar"
+   ],
+   "answer": "Mokvar is in Orgrimmar."
+  },
+  {
+   "q": "Why is Mokvar offering compensation?",
+   "aliases": [
+    "why compensation",
+    "mokvar predicament"
+   ],
+   "answer": "Mokvar says you have proven reliable and offers compensation according to your performance."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor exchange",
+  "belt",
+  "cord of the elements",
+  "elements",
+  "gauntlets of the elements",
+  "just compensation",
+  "mokvar",
+  "orgrimmar"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

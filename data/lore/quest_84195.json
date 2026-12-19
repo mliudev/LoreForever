@@ -1,0 +1,66 @@
+{
+ "key": "quest:84195",
+ "type": "quest",
+ "name": "Saving the Best for Last",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84195
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana thanks you for the story and offers new Feralheart pieces in exchange for your Wildheart Cowl and Vest.",
+ "sections": [
+  {
+   "title": "Deliana's Offer",
+   "body": "Deliana thanks you for the tale and says those involved are grateful. She offers a Feralheart Cowl and Vest for your Wildheart pieces. The exchange awaits your choice.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Deliana want?",
+   "aliases": [
+    "what do I give Deliana",
+    "Deliana trade",
+    "wildheart pieces"
+   ],
+   "answer": "Deliana asks for your Wildheart Cowl and Wildheart Vest in exchange for a Feralheart Cowl and Vest."
+  },
+  {
+   "q": "What does Deliana offer?",
+   "aliases": [
+    "what do I get",
+    "Feralheart reward",
+    "cowl and vest trade"
+   ],
+   "answer": "Deliana offers a Feralheart Cowl and Vest for your Wildheart pieces."
+  },
+  {
+   "q": "Why is Deliana grateful?",
+   "aliases": [
+    "what story did I tell",
+    "Deliana thanks",
+    "why thank you"
+   ],
+   "answer": "Deliana thanks you for telling her an amazing story and says those involved are grateful."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliana",
+  "feralheart cowl",
+  "feralheart vest",
+  "saving the best for last",
+  "story",
+  "wildheart cowl",
+  "wildheart vest"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving the Best for Last"
+ ]
+}

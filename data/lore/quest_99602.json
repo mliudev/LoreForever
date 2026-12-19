@@ -1,0 +1,77 @@
+{
+ "key": "quest:99602",
+ "type": "quest",
+ "name": "The Wild King Must Die",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99602
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Wild King is a powerful and cunning foe. You are asked to kill it, though the one who sends you wishes matters had gone another way.",
+ "sections": [
+  {
+   "title": "A Bitter Charge",
+   "body": "The Wild King is the foe you are sent to kill. Its strength and cunning have exceeded what the one who asks you expected. You are warned to take care, and the charge carries regret.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is the Wild King?",
+   "aliases": [
+    "wild king",
+    "who's the wild king"
+   ],
+   "answer": "The Wild King is a powerful and cunning foe you are asked to kill."
+  },
+  {
+   "q": "Why does the Wild King have to die?",
+   "aliases": [
+    "why kill wild king",
+    "wild king must die"
+   ],
+   "answer": "The one who asks you wants the Wild King killed, but wishes matters had not come to this."
+  },
+  {
+   "q": "What am I asked to do?",
+   "aliases": [
+    "wild king quest",
+    "kill wild king"
+   ],
+   "answer": "You are asked to kill the Wild King."
+  },
+  {
+   "q": "Is the Wild King dangerous?",
+   "aliases": [
+    "wild king strong",
+    "wild king dangerous"
+   ],
+   "answer": "The Wild King is described as powerful and cunning."
+  },
+  {
+   "q": "Does the one who sent me regret this?",
+   "aliases": [
+    "why regret killing it",
+    "sad about wild king"
+   ],
+   "answer": "Yes. The one who sends you wishes it had not come to this."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cunning",
+  "kill wild king",
+  "powerful",
+  "the wild king must die",
+  "wild king"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Wild King Must Die"
+ ]
+}

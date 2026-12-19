@@ -1,0 +1,82 @@
+{
+ "key": "quest:99217",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99217
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A kodo keeper offers you an armored kodo among the fastest and strongest mounts. Choose the one that speaks to you, and you and your kodo can travel the world together.",
+ "sections": [
+  {
+   "title": "A New Kodo",
+   "body": "The kodo keeper presents you with an armored riding kodo, stronger and faster than the one you met before. You can choose the mount that speaks to you, and the keeper hopes you will care for each other as you travel the world together.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Keeper's Blessing",
+   "body": "Once you have chosen, the keeper is pleased to provide one of the fastest and fiercest kodos. The keeper hopes you will take good care of your mount, and offers the Earth Mother's guidance for you both.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I choosing?",
+   "aliases": [
+    "which kodo",
+    "kodo choice",
+    "epic mount"
+   ],
+   "answer": "You are choosing an armored riding kodo from those the keeper presents."
+  },
+  {
+   "q": "What does the keeper say about the kodos?",
+   "aliases": [
+    "fast kodos",
+    "strong kodo",
+    "kodo keeper"
+   ],
+   "answer": "The keeper presents them as stronger and faster than the kodo you met before, and among the fastest and fiercest."
+  },
+  {
+   "q": "Can I travel with my kodo?",
+   "aliases": [
+    "ride kodo",
+    "kodo travel",
+    "my mount"
+   ],
+   "answer": "The keeper says you and your kodo will travel the world together."
+  },
+  {
+   "q": "What blessing does the keeper offer?",
+   "aliases": [
+    "earth mother blessing",
+    "kodo blessing",
+    "earth mother kodo"
+   ],
+   "answer": "The keeper asks the Earth Mother to guide you and your kodo."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an epic ride",
+  "armored kodo",
+  "earth mother",
+  "epic mount",
+  "kodo",
+  "kodo keeper",
+  "riding kodo"
+ ],
+ "related": [
+  "topic:earth-mother"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

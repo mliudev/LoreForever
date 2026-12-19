@@ -1,0 +1,92 @@
+{
+ "key": "quest:95108",
+ "type": "quest",
+ "name": "Mystic Mix",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   95108
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "At Deadwood Den, you are asked to halt the Deadwood’s dark rites and foul brew. Their mix is fed to their young, and the mystics teach them to fight with vile ways.",
+ "sections": [
+  {
+   "title": "At Deadwood Den",
+   "body": "The Deadwood Death Mystics brew a dark mix in their pots and feed it to their young. You are asked to stop the spread by killing the mystics and breaking their cauldrons. The den’s foul rites are the threat.",
+   "spoiler": 0
+  },
+  {
+   "title": "Signs of the Den",
+   "body": "When you return to Elder Mistpaw, the smell of their deepest, foulest den is proof alone that you have put the mystics to death. Stopping the dark brew and the lessons in vile fighting was why Elder Pinespeaker sent you to Deadwood Den.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What are the Deadwood brewing?",
+   "aliases": [
+    "deadwood brew",
+    "what's in the cauldron",
+    "mystic mix"
+   ],
+   "answer": "The Deadwood brew a dark mix in their pots and feed it to their young."
+  },
+  {
+   "q": "Why are the Deadwood feeding it to their young?",
+   "aliases": [
+    "why feed the young",
+    "deadwood young",
+    "bad roots"
+   ],
+   "answer": "The mix is meant to make bad roots take, and the young then learn to fight with vile ways."
+  },
+  {
+   "q": "Who are the dark ones?",
+   "aliases": [
+    "dark ones",
+    "death mystics",
+    "deadwood mystics"
+   ],
+   "answer": "The dark ones are Deadwood Death Mystics at Deadwood Den."
+  },
+  {
+   "q": "Where are the Deadwood rites taking place?",
+   "aliases": [
+    "where is the den",
+    "deadwood den",
+    "mystic mix location"
+   ],
+   "answer": "The rites and brewing take place in Deadwood Den."
+  },
+  {
+   "q": "What am I asked to do?",
+   "aliases": [
+    "what do i do",
+    "mystic mix task",
+    "break the stew"
+   ],
+   "answer": "You are asked to stop the spread by slaying the dark ones and smashing their stew."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "brew",
+  "cauldrons",
+  "dark rites",
+  "deadwood",
+  "deadwood den",
+  "death mystics",
+  "mystic mix",
+  "young"
+ ],
+ "related": [
+  "subzone:deadwood-den"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mystic Mix"
+ ]
+}

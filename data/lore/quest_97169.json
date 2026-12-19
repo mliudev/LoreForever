@@ -77,10 +77,7 @@
  "related": [
   "subzone:scholomance-classic",
   "zone:ironforge",
-  "subzone:forlorn-cavern",
-  "quest:7646",
-  "quest:2992",
-  "quest:94768"
+  "subzone:forlorn-cavern"
  ],
  "style": 2,
  "attribution": [

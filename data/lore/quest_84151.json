@@ -1,0 +1,83 @@
+{
+ "key": "quest:84151",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84151
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers a trade for your Devout Bracers. She asks for blood from Winterspring beasts and a little gold in return for finer bracers.",
+ "sections": [
+  {
+   "title": "Deliana's Offer",
+   "body": "In Ironforge, Deliana has armor like the kind worn by your class, but of much higher quality. She offers to trade its bracers for your Devout Bracers if you bring her blood from the frostsabers and bears of Winterspring, along with a little gold. The trade rests on those samples and your bracers.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the bracers?",
+   "aliases": [
+    "who wants bracers",
+    "Deliana bracers"
+   ],
+   "answer": "Deliana in Ironforge asks you to bring her Devout Bracers, blood from Winterspring frostsabers and bears, and a little gold."
+  },
+  {
+   "q": "What does Deliana offer?",
+   "aliases": [
+    "what do I get",
+    "bracer trade"
+   ],
+   "answer": "Deliana offers bracers of much higher quality than the armor like that worn by your class."
+  },
+  {
+   "q": "Why does she want Winterspring blood?",
+   "aliases": [
+    "why blood",
+    "frostsaber bear blood"
+   ],
+   "answer": "Deliana says she needs blood from the frostsabers and bears that inhabit Winterspring."
+  },
+  {
+   "q": "How much gold does she ask for?",
+   "aliases": [
+    "gold amount",
+    "how much gold"
+   ],
+   "answer": "Deliana asks for a small amount of gold."
+  },
+  {
+   "q": "Which bracers should I bring?",
+   "aliases": [
+    "bracers needed",
+    "Devout bracers"
+   ],
+   "answer": "Deliana asks for a set of Devout Bracers."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an earnest proposition",
+  "bear blood",
+  "bracers",
+  "deliana",
+  "devout bracers",
+  "frostsaber blood",
+  "ironforge",
+  "winterspring"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

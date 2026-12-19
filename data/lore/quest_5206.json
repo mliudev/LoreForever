@@ -1,0 +1,60 @@
+{
+ "key": "quest:5206",
+ "type": "quest",
+ "name": "Marauders of Darrowshire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5206
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Carlin Redpath in the Eastern Plaguelands asks you to bring him Resonating Skulls and a Mystic Crystal.",
+ "sections": [],
+ "faq": [
+  {
+   "q": "What does Carlin Redpath need?",
+   "aliases": [
+    "carlin redpath request",
+    "what to bring",
+    "skulls and crystal"
+   ],
+   "answer": "Carlin Redpath asks you to bring him five Resonating Skulls and the Mystic Crystal."
+  },
+  {
+   "q": "Where do I bring the items?",
+   "aliases": [
+    "where to take skulls",
+    "where is carlin",
+    "deliver to carlin"
+   ],
+   "answer": "Bring the Resonating Skulls and Mystic Crystal to Carlin Redpath in the Eastern Plaguelands."
+  },
+  {
+   "q": "How many Resonating Skulls does Carlin need?",
+   "aliases": [
+    "number of skulls",
+    "how many skulls",
+    "skull count"
+   ],
+   "answer": "Carlin Redpath asks for five Resonating Skulls."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "carlin redpath",
+  "eastern plaguelands",
+  "marauders of darrowshire",
+  "mystic crystal",
+  "resonating skulls"
+ ],
+ "related": [
+  "zone:easternplaguelands"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Marauders of Darrowshire"
+ ]
+}

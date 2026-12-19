@@ -1,0 +1,94 @@
+{
+ "key": "quest:7647",
+ "type": "quest",
+ "name": "Judgment and Redemption",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7647
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Scholomance, you use the Divination Scryer to call forth spirits for judgment. Their defeat brings Death Knight Darkreaver and a chance to reclaim a fallen charger's lost soul.",
+ "sections": [
+  {
+   "title": "Within the Ossuary",
+   "body": "The Divination Scryer waits in the Great Ossuary's basement in Scholomance. When you use it, spirits come forth for you to judge. Defeating them summons Death Knight Darkreaver, who holds the lost soul of the fallen charger.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Charger's Return",
+   "body": "Once you have reclaimed the charger's soul, you bring it together with the Blessed Enchanted Barding. Give both to Darkreaver's Fallen Charger, and the fallen mount may be redeemed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I use the Divination Scryer?",
+   "aliases": [
+    "where is the scryer",
+    "scryer location",
+    "ossuary scryer"
+   ],
+   "answer": "Use the Divination Scryer in the basement of the Great Ossuary in Scholomance."
+  },
+  {
+   "q": "What happens when I use the scryer?",
+   "aliases": [
+    "what does scryer do",
+    "spirits from scryer",
+    "scryer summons"
+   ],
+   "answer": "Using the Divination Scryer brings forth spirits for you to judge."
+  },
+  {
+   "q": "Who appears after the spirits?",
+   "aliases": [
+    "darkreaver when",
+    "death knight guy",
+    "who comes next"
+   ],
+   "answer": "Defeating the spirits summons Death Knight Darkreaver."
+  },
+  {
+   "q": "What soul am I trying to reclaim?",
+   "aliases": [
+    "charger soul",
+    "fallen charger soul",
+    "lost soul"
+   ],
+   "answer": "You seek the lost soul of the fallen charger, held by Death Knight Darkreaver."
+  },
+  {
+   "q": "What do I give the fallen charger?",
+   "aliases": [
+    "charger items",
+    "barding and soul",
+    "redeem the charger"
+   ],
+   "answer": "Give Darkreaver's Fallen Charger the Charger's Redeemed Soul and the Blessed Enchanted Barding."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "death knight darkreaver",
+  "divination scryer",
+  "enchanted barding",
+  "fallen charger",
+  "great ossuary",
+  "judgment and redemption",
+  "redeemed soul",
+  "scholomance"
+ ],
+ "related": [
+  "subzone:scholomance-classic",
+  "quest:7646",
+  "quest:2992"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Judgment and Redemption"
+ ]
+}

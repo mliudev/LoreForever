@@ -1,0 +1,66 @@
+{
+ "key": "quest:99211",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99211
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Forsaken offers you a dead steed, bound to you by a real bond. You leave together under the Dark Lady\u2019s blessing.",
+ "sections": [
+  {
+   "title": "A Steed Bound",
+   "body": "Your choice brings you one of the Forsaken\u2019s finest steeds. Though death has claimed it, the bond between you is real, and the two of you set out together into the world.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I leave with?",
+   "aliases": [
+    "what horse do i get",
+    "dead horse",
+    "my new steed"
+   ],
+   "answer": "You leave with one of the Forsaken\u2019s finest steeds, and the bond you share is real."
+  },
+  {
+   "q": "Is the steed dead?",
+   "aliases": [
+    "dead horse?",
+    "is my mount undead",
+    "steed alive"
+   ],
+   "answer": "Yes. The steed is dead, but the bond between you is real."
+  },
+  {
+   "q": "Who blesses my journey?",
+   "aliases": [
+    "dark lady blessing",
+    "who wishes me well",
+    "blessing for ride"
+   ],
+   "answer": "The Dark Lady\u2019s blessings go with you and your steed."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blessing",
+  "bond",
+  "dark lady",
+  "dead steed",
+  "epic ride",
+  "forsaken",
+  "steed"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

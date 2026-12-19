@@ -1,0 +1,73 @@
+{
+ "key": "quest:8306",
+ "type": "quest",
+ "name": "Into The Maw of Madness",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8306
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Commander Mar'alith at Cenarion Hold asks you to find Natalia in Hive'Regal. Your gathered information points to the southern hive.",
+ "sections": [
+  {
+   "title": "The Commander's Request",
+   "body": "At Cenarion Hold in Silithus, Commander Mar'alith seeks his beloved Natalia. The information you gathered points to Hive'Regal in the south as the place to find her.",
+   "spoiler": 0
+  },
+  {
+   "title": "Before the Hive",
+   "body": "Before you venture into Hive'Regal, visit the dwarves at Bronzebeard's camp. They may have more work and advice for you. The Commander leaves you with a stark reminder as you set out.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where can I find Natalia?",
+   "aliases": [
+    "natalia location",
+    "where is mistress natalia"
+   ],
+   "answer": "The information gathered points to Hive'Regal in southern Silithus as the place to find Mistress Natalia Mar'alith."
+  },
+  {
+   "q": "Who is looking for Natalia?",
+   "aliases": [
+    "who wants natalia",
+    "maralith wife"
+   ],
+   "answer": "Commander Mar'alith at Cenarion Hold seeks his beloved Natalia."
+  },
+  {
+   "q": "Where should I go before entering the hive?",
+   "aliases": [
+    "dwarves first",
+    "bronzebeard camp advice"
+   ],
+   "answer": "Visit the dwarves at Bronzebeard's camp before venturing into Hive'Regal; they may have additional work and advice."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bronzebeard's camp",
+  "commander mar'alith",
+  "hive'regal",
+  "into the maw of madness",
+  "natalia mar'alith",
+  "silithus"
+ ],
+ "related": [
+  "zone:silithus",
+  "subzone:cenarion-hold",
+  "subzone:hive-regal",
+  "npc:commander-mar-alith",
+  "npc:natalia-mar-alith"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Into The Maw of Madness"
+ ]
+}

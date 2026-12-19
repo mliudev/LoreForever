@@ -1,0 +1,102 @@
+{
+ "key": "quest:98969",
+ "type": "quest",
+ "name": "The Eyes of the Spire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98969
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Loren Ravenlock asks you to recover two eyes from Blackrock Spire. He says they will help cleanse the twisted artifact you carry.",
+ "sections": [
+  {
+   "title": "A Costly Remedy",
+   "body": "Loren Ravenlock can restore the twisted helm you carry, though he demands a price. He sends you to Blackrock Spire for the Eye of Blackhand and the Eye of Drakkisath. The first belonged to Rend Blackhand, whom Loren calls a false warchief. The second belonged to General Drakkisath, chief agent of the Lord of Blackrock.",
+   "spoiler": 0
+  },
+  {
+   "title": "The Cleansing",
+   "body": "When you return with both eyes, Loren says their corruption can counter the corruption in the artifact. You have done your part, and he will cleanse it.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Loren Ravenlock?",
+   "aliases": [
+    "loren ravenlock",
+    "who is loren",
+    "loren"
+   ],
+   "answer": "Loren Ravenlock is the one who offers to cleanse the twisted artifact you carry."
+  },
+  {
+   "q": "What does Loren want from Blackrock Spire?",
+   "aliases": [
+    "eyes of the spire quest",
+    "blackrock eyes",
+    "get the eyes"
+   ],
+   "answer": "Loren asks you to bring him the Eye of Blackhand and the Eye of Drakkisath."
+  },
+  {
+   "q": "Who is the false warchief?",
+   "aliases": [
+    "rend blackhand",
+    "false warchief",
+    "rend"
+   ],
+   "answer": "Loren identifies Rend Blackhand as the false warchief and names his eye as one of the two he seeks."
+  },
+  {
+   "q": "Who is General Drakkisath?",
+   "aliases": [
+    "drakkisath",
+    "eye of drakkisath",
+    "general"
+   ],
+   "answer": "General Drakkisath is chief agent of the Lord of Blackrock, and Loren asks for his eye."
+  },
+  {
+   "q": "What is the artifact?",
+   "aliases": [
+    "twisted helm",
+    "corrupt artifact",
+    "what am i carrying"
+   ],
+   "answer": "Loren describes the artifact you carry as a helm of sorts, twisted beyond easy recognition."
+  },
+  {
+   "q": "What will Loren do with the eyes?",
+   "aliases": [
+    "cleanse artifact",
+    "why the eyes",
+    "what are the eyes for"
+   ],
+   "answer": "Loren says the corruption in the eyes can counter the corruption in the artifact, which he will cleanse."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "eye of blackhand",
+  "eye of drakkisath",
+  "eyes of the spire",
+  "general drakkisath",
+  "lord of blackrock",
+  "loren ravenlock",
+  "rend blackhand",
+  "twisted helm"
+ ],
+ "related": [
+  "quest:7781"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Eyes of the Spire"
+ ]
+}

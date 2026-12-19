@@ -1,0 +1,78 @@
+{
+ "key": "quest:94325",
+ "type": "quest",
+ "name": "Craftsman's Writ: Radiant Circlet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94325
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A transferable writ requests one Radiant Circlet from a customer. It gives delivery and payment details for the exchange.",
+ "sections": [
+  {
+   "title": "The Written Terms",
+   "body": "The note is penned in faded ink, and its lower lines say the writ may pass from hand to hand. You need to keep it with you to complete the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ request?",
+   "aliases": [
+    "radiant circlet writ",
+    "what does it ask for"
+   ],
+   "answer": "The writ requests one Radiant Circlet from its customer."
+  },
+  {
+   "q": "Where do I deliver the circlet?",
+   "aliases": [
+    "delivery location",
+    "where to take it"
+   ],
+   "answer": "The delivery location is marked on your map."
+  },
+  {
+   "q": "Do I need the writ with me?",
+   "aliases": [
+    "need writ",
+    "keep the note"
+   ],
+   "answer": "Yes. You need the writ in your possession to complete the exchange."
+  },
+  {
+   "q": "Can the writ be transferred?",
+   "aliases": [
+    "is it transferable",
+    "pass writ on"
+   ],
+   "answer": "Yes. The note says the writ is transferable."
+  },
+  {
+   "q": "Does the writ mention payment?",
+   "aliases": [
+    "how much payment",
+    "circlet payment"
+   ],
+   "answer": "The writ includes information about payment, but gives no amount in its text."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "circlet",
+  "craftsman's writ",
+  "delivery",
+  "payment",
+  "radiant circlet",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Radiant Circlet"
+ ]
+}

@@ -1,0 +1,81 @@
+{
+ "key": "quest:7643",
+ "type": "quest",
+ "name": "Ancient Equine Spirit",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7643
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Ancient Equine Spirit needs special horse feed and Arcanite Barding. You are asked to soothe it and let it bless the barding.",
+ "sections": [
+  {
+   "title": "A Spirit Horse",
+   "body": "Merideth Carlson in Southshore is said to have the special feed for the Ancient Equine Spirit. You are asked to seek the spirit in Dire Maul, in Feralas, and bring the food and Arcanite Barding.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who has the special horse feed?",
+   "aliases": [
+    "where get spirit horse food",
+    "Merideth feed",
+    "horse feed source"
+   ],
+   "answer": "Merideth Carlson in Southshore is said to be the source of the special horse feed."
+  },
+  {
+   "q": "Where is the Ancient Equine Spirit?",
+   "aliases": [
+    "where is spirit horse",
+    "ancient equine location",
+    "spirit horse Dire Maul"
+   ],
+   "answer": "The Ancient Equine Spirit is in Dire Maul, in Feralas."
+  },
+  {
+   "q": "What is the feed for?",
+   "aliases": [
+    "why horse food",
+    "special feed purpose",
+    "feed spirit horse"
+   ],
+   "answer": "The special horse feed soothes the Ancient Equine Spirit."
+  },
+  {
+   "q": "What does the Arcanite Barding do?",
+   "aliases": [
+    "barding purpose",
+    "Arcanite armor horse",
+    "bless barding"
+   ],
+   "answer": "The Ancient Equine Spirit is to bless the Arcanite Barding."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ancient equine spirit",
+  "arcanite barding",
+  "dire maul",
+  "merideth carlson",
+  "southshore",
+  "special horse feed",
+  "spirit horse",
+  "tendris warpwood"
+ ],
+ "related": [
+  "subzone:southshore",
+  "subzone:dire-maul",
+  "zone:feralas",
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Ancient Equine Spirit"
+ ]
+}

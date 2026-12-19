@@ -8,8 +8,9 @@
 --   minimap    while the player is on the pin's continent, where it lies around them (on the rim, dimmed, when it's
 --              further than the minimap shows), turning with the minimap when it turns.
 --
--- Our own frames on the map's canvas and on the minimap, placed by the client's map API (C_Map: the zone's place on its
--- continent, the continent's size in yards, the player's spot on it), so no embedded library (the Architect, 11/7) and
+-- Our own frames on the map's canvas and on the minimap, placed by the client's map API (C_Map.GetWorldPosFromMapPos
+-- when available, falling back to the zone's rect on its continent and continent yard size; C_Minimap.GetViewRadius /
+-- zoom CVars / IsIndoors for minimap scale), so no embedded library (the Architect, 11/7) and
 -- no map pin template that a client may not have. A right-click takes a pin off (PinArrive.PinMouseUp), and nothing is
 -- above the game's frame-level cap.
 
@@ -30,6 +31,7 @@ local function try(fn, ...)
   if type(fn) ~= "function" then return nil end
   local ok, a, b, c, d = pcall(fn, ...)
   if ok then return a, b, c, d end
+  return nil
 end
 
 local function bead(parent, size, hoverSize, hitSize)
@@ -148,6 +150,26 @@ end
 local mini = { beads = {}, wait = 0 }
 local yardsOf = {}
 
+local function readXY(pos)
+  if type(pos) ~= "table" then return nil end
+  local x, y
+  if type(pos.GetXY) == "function" then x, y = try(pos.GetXY, pos) else x, y = pos.x, pos.y end
+  x, y = tonumber(x), tonumber(y)
+  if x and y and x == x and y == y then return x, y end
+end
+
+local function plainVec(a, b) return { x = a, y = b } end
+
+-- A map coordinate (0..1) in world yards: instance, wx (north), wy (west), or nil when unavailable.
+local function worldPosOf(m, x, y)
+  local M = _G.C_Map
+  if not (M and type(M.GetWorldPosFromMapPos) == "function" and m and x and y) then return nil end
+  local vec = _G.CreateVector2D or plainVec
+  local inst, pos = try(M.GetWorldPosFromMapPos, m, vec(x, y))
+  local wx, wy = readXY(pos)
+  if inst ~= nil and wx and wy then return inst, wx, wy end
+end
+
 -- A continent's size in yards (its map's width and height), or nil when the client doesn't say.
 local function yards(m)
   local v = yardsOf[m]
@@ -157,11 +179,8 @@ local function yards(m)
     local w, h
     if M then w, h = try(M.GetMapWorldSize, m) end   -- (an `and` would keep only the width)
     if not (type(w) == "number" and type(h) == "number" and w > 0 and h > 0) and M and M.GetWorldPosFromMapPos then
-      local vec = _G.CreateVector2D or function(x, y) return { x = x, y = y } end
-      local _, a = try(M.GetWorldPosFromMapPos, m, vec(0, 0))
-      local _, b = try(M.GetWorldPosFromMapPos, m, vec(1, 1))
-      local ax, ay = type(a) == "table" and tonumber(a.x), type(a) == "table" and tonumber(a.y)
-      local bx, by = type(b) == "table" and tonumber(b.x), type(b) == "table" and tonumber(b.y)
+      local _, ax, ay = worldPosOf(m, 0, 0)
+      local _, bx, by = worldPosOf(m, 1, 1)
       if ax and ay and bx and by then w, h = math.abs(ay - by), math.abs(ax - bx) end
     end
     if type(w) == "number" and type(h) == "number" and w > 0 and h > 0 then v = { w, h } end
@@ -170,28 +189,81 @@ local function yards(m)
   if v then return v[1], v[2] end
 end
 
--- The player's spot on continent m, 0..1 each way, or nil (another continent, an instance, no position).
+-- The player's spot on map m, 0..1 each way, or nil (another continent, an instance, no position).
 local function playerOn(m)
   local M = _G.C_Map
-  local pos = M and try(M.GetPlayerMapPosition, m, "player")
-  if type(pos) ~= "table" then return nil end
-  local x, y
-  if pos.GetXY then x, y = try(pos.GetXY, pos) else x, y = pos.x, pos.y end
-  x, y = tonumber(x), tonumber(y)
+  local x, y = readXY(M and try(M.GetPlayerMapPosition, m, "player"))
   if x and y and (x ~= 0 or y ~= 0) then return x, y end
 end
 
--- Where a pin lies on the minimap, in pixels from its centre (x east, y north), and whether it's past the rim:
--- nil when the player isn't on its continent.
-local function onMinimap(spot, size)
-  if type(spot) ~= "table" or not (spot.cont and spot.cx) then return nil end
+-- Offset from the player to a spot in yards (east, north), or nil when unavailable or in another instance/continent.
+-- Prefers C_Map.GetWorldPosFromMapPos on the pin's zone map (else cont) against the player's own map so enlarged city
+-- artwork rects on continent maps (e.g. Ironforge 1455 on Eastern Kingdoms 1415) don't skew projection or distance.
+local function deltaYards(spot)
+  if type(spot) ~= "table" then return nil end
+  local M = _G.C_Map
+  if M and type(M.GetWorldPosFromMapPos) == "function" then
+    local pinMap, pinX, pinY
+    if spot.zone and type(spot.zx) == "number" and type(spot.zy) == "number" then
+      pinMap, pinX, pinY = spot.zone, spot.zx, spot.zy
+    elseif spot.cont and type(spot.cx) == "number" and type(spot.cy) == "number" then
+      pinMap, pinX, pinY = spot.cont, spot.cx, spot.cy
+    end
+    if pinMap then
+      local meMap = M.GetBestMapForUnit and try(M.GetBestMapForUnit, "player")
+      local meX, meY
+      if meMap then meX, meY = playerOn(meMap) end
+      local pinInst, pinWX, pinWY = worldPosOf(pinMap, pinX, pinY)
+      local meInst, meWX, meWY
+      if meX and meY then meInst, meWX, meWY = worldPosOf(meMap, meX, meY) end
+      if pinInst ~= nil and meInst ~= nil then
+        if pinInst ~= meInst then return nil end
+        -- WoW world coords: x increases north, y increases west.
+        return meWY - pinWY, pinWX - meWX
+      end
+    end
+  end
+  if not (spot.cont and type(spot.cx) == "number" and type(spot.cy) == "number") then return nil end
   local px, py = playerOn(spot.cont)
   local w, h = yards(spot.cont)
   if not (px and w) then return nil end
   local east, north = (spot.cx - px) * w, (py - spot.cy) * h   -- yards: the map's y runs south
+  if not (east == east and north == north) then return nil end
+  return east, north
+end
+
+-- The minimap's width in yards at its current scale. Prefers C_Minimap.GetViewRadius() * 2 when available,
+-- then infers indoor/outdoor zoom table from minimapZoom vs minimapInsideZoom CVars (handles mountable city
+-- interiors like Ironforge's Great Forge / Commons where IsIndoors() is false while WMO minimap scale is indoor),
+-- and falls back to IsIndoors() when CVars are absent or equal.
+local function minimapAcross()
+  local CM = _G.C_Minimap
+  if type(CM) == "table" and type(CM.GetViewRadius) == "function" then
+    local r = tonumber((try(CM.GetViewRadius)))
+    if r and r == r and r > 0 and r < math.huge then return r * 2 end
+  end
   local zoom = tonumber(Minimap.GetZoom and try(Minimap.GetZoom, Minimap)) or 0
-  local steps = (_G.IsIndoors and try(_G.IsIndoors)) and INDOOR or OUTDOOR
-  local across = steps[zoom] or steps[0]
+  local indoors
+  if _G.GetCVar then
+    local outZ = tonumber((try(_G.GetCVar, "minimapZoom")))
+    local inZ = tonumber((try(_G.GetCVar, "minimapInsideZoom")))
+    if outZ and inZ and outZ == outZ and inZ == inZ and outZ ~= inZ and (zoom == inZ or zoom == outZ) then
+      indoors = (zoom == inZ)
+    end
+  end
+  if indoors == nil then
+    indoors = (_G.IsIndoors and try(_G.IsIndoors)) and true or false
+  end
+  local steps = indoors and INDOOR or OUTDOOR
+  return steps[zoom] or steps[0]
+end
+
+-- Where a pin lies on the minimap, in pixels from its centre (x east, y north), and whether it's past the rim:
+-- nil when the player isn't on its instance/continent or has no position.
+local function onMinimap(spot, size)
+  local east, north = deltaYards(spot)
+  if not east then return nil end
+  local across = minimapAcross()
   if _G.GetCVar and try(_G.GetCVar, "rotateMinimap") == "1" then
     local f = tonumber(_G.GetPlayerFacing and try(_G.GetPlayerFacing)) or 0
     local c, s = math.cos(f), math.sin(f)
@@ -203,13 +275,10 @@ local function onMinimap(spot, size)
   return x, y, false
 end
 
--- How far the player is from a pin, in yards, or nil (not on its continent, no position).
+-- How far the player is from a pin, in yards, or nil (not on its instance/continent, no position).
 local function yardsTo(spot)
-  if type(spot) ~= "table" or not (spot.cont and spot.cx) then return nil end
-  local px, py = playerOn(spot.cont)
-  local w, h = yards(spot.cont)
-  if not (px and w) then return nil end
-  local east, north = (spot.cx - px) * w, (py - spot.cy) * h
+  local east, north = deltaYards(spot)
+  if not east then return nil end
   return math.sqrt(east * east + north * north)
 end
 

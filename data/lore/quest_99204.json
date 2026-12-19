@@ -1,0 +1,74 @@
+{
+ "key": "quest:99204",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99204
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Kildar asks you to complete your riding training by learning Journeyman Riding. Ogunaro will provide a mount when your training is finished.",
+ "sections": [
+  {
+   "title": "Training with Kildar",
+   "body": "Your earlier training with Kildar has brought you back to him. He will finish teaching you once you have enough gold and learn Journeyman Riding. Ogunaro will provide a mount when your training is complete; you can purchase any additional mounts afterward.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Kildar want me to learn?",
+   "aliases": [
+    "what skill do I need",
+    "journeyman riding",
+    "riding training"
+   ],
+   "answer": "Kildar asks you to learn Journeyman Riding from him."
+  },
+  {
+   "q": "Who gives me a mount?",
+   "aliases": [
+    "free mount",
+    "ogunaro mount",
+    "who provides mount"
+   ],
+   "answer": "Ogunaro will provide you with a mount once you finish your training with Kildar."
+  },
+  {
+   "q": "When can I buy more mounts?",
+   "aliases": [
+    "additional mounts",
+    "buy mounts",
+    "mounts after training"
+   ],
+   "answer": "After completing your training, you can purchase any additional mounts you would like."
+  },
+  {
+   "q": "What does Kildar need before finishing my training?",
+   "aliases": [
+    "enough gold",
+    "finish training",
+    "what does kildar need"
+   ],
+   "answer": "Kildar will finish your training once you have enough gold and learn Journeyman Riding."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "journeyman riding",
+  "kildar",
+  "mount",
+  "ogunaro",
+  "riding training",
+  "swift as the wind"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

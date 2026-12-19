@@ -1,0 +1,66 @@
+{
+ "key": "quest:5942",
+ "type": "quest",
+ "name": "Hidden Treasures",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5942
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Pamela Redpath gives you Joseph's Key for a chest behind the house. She passes along Joseph's thanks and asks whether you did him a favor and told him you found her doll.",
+ "sections": [
+  {
+   "title": "Joseph's Key",
+   "body": "Pamela Redpath gives you the key and asks whether you did Joseph a favor and told him you found her doll. The chest waits behind the house, and Joseph's thanks come with it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives me the key?",
+   "aliases": [
+    "who has the key",
+    "key from joseph",
+    "joseph key"
+   ],
+   "answer": "Pamela Redpath gives you Joseph's Key."
+  },
+  {
+   "q": "What does the key open?",
+   "aliases": [
+    "where does this key go",
+    "chest key",
+    "what chest"
+   ],
+   "answer": "Joseph's Key opens Joseph's Chest behind the house."
+  },
+  {
+   "q": "Why does Pamela thank me?",
+   "aliases": [
+    "why thank me",
+    "doll favor",
+    "found the doll"
+   ],
+   "answer": "Pamela passes along Joseph's thanks and thanks you herself while asking whether you did him a favor and told him you found her doll."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "doll",
+  "hidden treasures",
+  "house",
+  "joseph",
+  "joseph's chest",
+  "joseph's key",
+  "pamela redpath"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Hidden Treasures"
+ ]
+}

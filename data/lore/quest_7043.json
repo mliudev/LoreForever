@@ -1,0 +1,77 @@
+{
+ "key": "quest:7043",
+ "type": "quest",
+ "name": "You're a Mean One...",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7043
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Wulmort Jinglepocket in Ironforge seeks the stolen treats, last believed held by the Abominable Greench in the Alterac Mountains.",
+ "sections": [
+  {
+   "title": "A Missing Treat",
+   "body": "Wulmort Jinglepocket in Ironforge asks you to recover the stolen treats. They were last thought to be with the Abominable Greench, somewhere in the snowy Alterac Mountains. Their return is what Wulmort seeks.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the treats back?",
+   "aliases": [
+    "who wants treats",
+    "Wulmort treats",
+    "who is Wulmort"
+   ],
+   "answer": "Wulmort Jinglepocket in Ironforge wants the stolen treats returned."
+  },
+  {
+   "q": "Who has the stolen treats?",
+   "aliases": [
+    "greench treats",
+    "who took treats",
+    "stolen treats"
+   ],
+   "answer": "The treats were last thought to be in the possession of the Abominable Greench."
+  },
+  {
+   "q": "Where was the Greench last seen?",
+   "aliases": [
+    "where greench",
+    "greench location",
+    "where are treats"
+   ],
+   "answer": "The Abominable Greench was believed to be somewhere in the snowy regions of the Alterac Mountains."
+  },
+  {
+   "q": "What does Wulmort want you to do?",
+   "aliases": [
+    "what do i do",
+    "treats request",
+    "return treats"
+   ],
+   "answer": "Wulmort asks you to locate the stolen treats and bring them back to him in Ironforge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "abominable greench",
+  "alterac mountains",
+  "ironforge",
+  "stolen treats",
+  "treats",
+  "wulmort jinglepocket"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: You're a Mean One..."
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:7646",
+ "type": "quest",
+ "name": "The Divination Scryer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7646
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lord Grayson Shadowbreaker asks you to bring two diamonds to him in Stormwind's Cathedral District. The request names an Azerothian Diamond and a Pristine Black Diamond.",
+ "sections": [
+  {
+   "title": "A Request in Stormwind",
+   "body": "In Stormwind's Cathedral District, Lord Grayson Shadowbreaker is waiting for you with a request. He asks for an Azerothian Diamond and a Pristine Black Diamond, both to be brought to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Lord Grayson need?",
+   "aliases": [
+    "what diamonds",
+    "grayson needs",
+    "diamond request"
+   ],
+   "answer": "Lord Grayson Shadowbreaker asks you to bring him an Azerothian Diamond and a Pristine Black Diamond."
+  },
+  {
+   "q": "Where do I bring the diamonds?",
+   "aliases": [
+    "where is Grayson",
+    "Cathedral District",
+    "where deliver diamonds"
+   ],
+   "answer": "Bring both diamonds to Lord Grayson Shadowbreaker in Stormwind's Cathedral District."
+  },
+  {
+   "q": "Who is asking for the diamonds?",
+   "aliases": [
+    "who wants them",
+    "who is Grayson",
+    "grayson diamond"
+   ],
+   "answer": "Lord Grayson Shadowbreaker asks you to bring him an Azerothian Diamond and a Pristine Black Diamond."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "azerothian diamond",
+  "cathedral district",
+  "diamonds",
+  "lord grayson shadowbreaker",
+  "pristine black diamond",
+  "stormwind"
+ ],
+ "related": [
+  "npc:lord-grayson-shadowbreaker"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Divination Scryer"
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "key": "quest:82135",
+ "type": "quest",
+ "name": "The Price of Hope",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   82135
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aeonas gives you the Mannoroc Echoing Orb to bring to Katherine the Pure in Stormwind. Her reaction shows that the orb matters.",
+ "sections": [
+  {
+   "title": "An Orb for Katherine",
+   "body": "Aeonas places the Mannoroc Echoing Orb in your hands and turns away without speaking. You are to bring it to Katherine the Pure in Stormwind. When you return, she looks at the orb with surprise.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives me the orb?",
+   "aliases": [
+    "aeonas orb",
+    "who gave orb"
+   ],
+   "answer": "Aeonas hands you the Mannoroc Echoing Orb."
+  },
+  {
+   "q": "Who is the orb for?",
+   "aliases": [
+    "orb for who",
+    "katherine orb"
+   ],
+   "answer": "You are to bring the Mannoroc Echoing Orb to Katherine the Pure in Stormwind."
+  },
+  {
+   "q": "What happens when I return?",
+   "aliases": [
+    "orb return",
+    "katherine reaction"
+   ],
+   "answer": "Katherine the Pure reacts with surprise when you return with the orb."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "aeonas",
+  "katherine the pure",
+  "mannoroc echoing orb",
+  "orb",
+  "price of hope",
+  "stormwind"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Price of Hope"
+ ]
+}

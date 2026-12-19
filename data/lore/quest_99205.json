@@ -1,0 +1,65 @@
+{
+ "key": "quest:99205",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99205
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Jartsam asks you to learn to ride armored sabercats. Training lets Lelanai provide you with a mount, while other mounts require their own riding skills.",
+ "sections": [
+  {
+   "title": "Sabercat Training",
+   "body": "Jartsam teaches riding sabers, and you have returned to learn the skill. Once trained, Lelanai will give you an armored sabercat. Other creatures need their own riding skill, taught by trainers you find across the world.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches sabercat riding?",
+   "aliases": [
+    "sabercat trainer",
+    "who is Jartsam"
+   ],
+   "answer": "Jartsam teaches the skill for riding sabers."
+  },
+  {
+   "q": "Who gives me the mount?",
+   "aliases": [
+    "free mount",
+    "where get sabercat"
+   ],
+   "answer": "Lelanai provides an armored sabercat once you have trained with Jartsam."
+  },
+  {
+   "q": "Do other mounts need different riding skills?",
+   "aliases": [
+    "other mount skills",
+    "riding training"
+   ],
+   "answer": "Yes. Each kind of creature requires its own riding skill, and you need to find a trainer for each."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armored sabercat",
+  "jartsam",
+  "lelanai",
+  "mount training",
+  "riding skill",
+  "sabercat",
+  "swift as the wind"
+ ],
+ "related": [
+  "npc:lelanai"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

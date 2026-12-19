@@ -1,0 +1,67 @@
+{
+ "key": "quest:8967",
+ "type": "quest",
+ "name": "The Left Piece of Lord Valthalak's Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8967
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley sends you to summon and slay Isalien's spirit for the Left Piece of Lord Valthalak's Amulet. Bring the piece and the Brazier of Beckoning back to him in Blackrock Mountain.",
+ "sections": [
+  {
+   "title": "The Work Ahead",
+   "body": "Isalien, a night elf priestess of Bodley's company, went to Dire Maul both for personal reasons and to unlock the secrets of the amulet piece she carried. Alzzin the Wildshaper and his forces ambushed her at the Shrine of Eldretharr before she could succeed. Using the Brazier of Beckoning, you are to call forth her spirit, defeat it, and bring the amulet piece and brazier to Blackrock Mountain.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I being asked about?",
+   "aliases": [
+    "what is this about",
+    "isalien and amulet",
+    "left piece task"
+   ],
+   "answer": "Bodley asks you to use the Brazier of Beckoning to summon and slay Isalien's spirit, then return both the Left Piece of Lord Valthalak's Amulet and the brazier to him inside Blackrock Mountain."
+  },
+  {
+   "q": "Who is Isalien?",
+   "aliases": [
+    "who's isalien",
+    "isalien spirit",
+    "isalien"
+   ],
+   "answer": "Isalien was a night elf priestess of Bodley's company who traveled to Dire Maul with a piece of Lord Valthalak's amulet and was ambushed by Alzzin the Wildshaper and his forces at the Shrine of Eldretharr."
+  },
+  {
+   "q": "What is the Left Piece?",
+   "aliases": [
+    "left amulet piece",
+    "valthalak amulet",
+    "left piece"
+   ],
+   "answer": "It is the Left Piece of Lord Valthalak's Amulet."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "brazier of beckoning",
+  "isalien",
+  "left piece",
+  "lord valthalak",
+  "spirit"
+ ],
+ "related": [
+  "quest:8968"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Left Piece of Lord Valthalak's Amulet"
+ ]
+}

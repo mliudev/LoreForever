@@ -1,0 +1,65 @@
+{
+ "key": "quest:7042",
+ "type": "quest",
+ "name": "Stolen Winter Veil Treats",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7042
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Smokywood Pastures needs you to find its missing investigator in the snowy Alterac Mountains. The search concerns the stolen Winter Veil treats.",
+ "sections": [
+  {
+   "title": "A Missing Investigator",
+   "body": "The stolen Winter Veil treats leave Smokywood Pastures searching for its investigator. You are asked to look for the missing worker in the snowy regions of the Alterac Mountains.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is missing?",
+   "aliases": [
+    "missing investigator",
+    "smokywood investigator"
+   ],
+   "answer": "A Smokywood Pastures investigator has gone missing in the snowy regions of the Alterac Mountains."
+  },
+  {
+   "q": "Where did the investigator go missing?",
+   "aliases": [
+    "where is investigator",
+    "alterac missing person"
+   ],
+   "answer": "The investigator went missing in the snowy regions of the Alterac Mountains."
+  },
+  {
+   "q": "What happened to the Winter Veil treats?",
+   "aliases": [
+    "stolen treats",
+    "winter veil treats"
+   ],
+   "answer": "The treats have been stolen, and Smokywood Pastures' investigator is missing."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alterac mountains",
+  "investigator",
+  "missing",
+  "smokywood pastures",
+  "stolen winter veil treats",
+  "treats",
+  "winter veil"
+ ],
+ "related": [
+  "zone:alterac"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Stolen Winter Veil Treats"
+ ]
+}

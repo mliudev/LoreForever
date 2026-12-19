@@ -1,0 +1,69 @@
+{
+ "key": "quest:6844",
+ "type": "quest",
+ "name": "Umber, Archivist",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6844
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Cenarion Circle asks you to bring an Encrusted Silithid Object to Umber, its archivist in Nighthaven. The object is to be placed in the care of the Circle\u2019s keeper of records.",
+ "sections": [
+  {
+   "title": "A Keeper of Records",
+   "body": "In Nighthaven, Moonglade, Umber keeps the Cenarion Circle\u2019s records. You are asked to bring him an Encrusted Silithid Object, placing the artifact before the Circle\u2019s archivist.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Umber?",
+   "aliases": [
+    "umber who",
+    "umber archivist",
+    "cenarion archivist"
+   ],
+   "answer": "Umber is the Cenarion Circle\u2019s archivist in Nighthaven, Moonglade."
+  },
+  {
+   "q": "What do I bring to Umber?",
+   "aliases": [
+    "umber item",
+    "what does umber need",
+    "silithid object"
+   ],
+   "answer": "You are asked to bring Umber an Encrusted Silithid Object."
+  },
+  {
+   "q": "Where can I find Umber?",
+   "aliases": [
+    "umber location",
+    "where is umber",
+    "nighthaven umber"
+   ],
+   "answer": "Umber is in the village of Nighthaven, Moonglade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "archivist",
+  "cenarion circle",
+  "encrusted silithid object",
+  "moonglade",
+  "nighthaven",
+  "umber"
+ ],
+ "related": [
+  "subzone:nighthaven",
+  "zone:moonglade",
+  "topic:cenarion-circle"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Umber, Archivist"
+ ]
+}

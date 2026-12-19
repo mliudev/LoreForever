@@ -1,0 +1,91 @@
+{
+ "key": "quest:7645",
+ "type": "quest",
+ "name": "Manna-Enriched Horse Feed",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7645
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Merideth Carlson at Southshore wants special ingredients and payment for her horse feed. She says the blend can nourish spiritual horses.",
+ "sections": [
+  {
+   "title": "Merideth's Demand",
+   "body": "At Southshore in the Hillsbrad Foothills, Merideth Carlson offers to make feed for spiritual horses. She says the Silver Hand doubted her ability to do so, and now she demands compensation. The blend calls for Enriched Manna Biscuits, which the Argent Dawn alone sells, along with gold for Merideth.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the biscuits?",
+   "aliases": [
+    "who wants manna biscuits",
+    "merideth carlson"
+   ],
+   "answer": "Merideth Carlson at Southshore asks you to bring her Enriched Manna Biscuits for her horse feed."
+  },
+  {
+   "q": "What are the biscuits for?",
+   "aliases": [
+    "why manna biscuits",
+    "horse feed ingredient"
+   ],
+   "answer": "Enriched Manna Biscuits are the key ingredient in Merideth Carlson's feed blend for spiritual horses."
+  },
+  {
+   "q": "Where can I get Enriched Manna Biscuits?",
+   "aliases": [
+    "where to find manna biscuits",
+    "argent dawn biscuits"
+   ],
+   "answer": "The Argent Dawn is the sole seller of Enriched Manna Biscuits."
+  },
+  {
+   "q": "Why does Merideth want gold?",
+   "aliases": [
+    "why pay merideth",
+    "merideth gold"
+   ],
+   "answer": "Merideth demands gold as compensation for the misery she says she endured when the Silver Hand doubted her."
+  },
+  {
+   "q": "Where is Merideth Carlson?",
+   "aliases": [
+    "merideth location",
+    "southshore horse feed"
+   ],
+   "answer": "Merideth Carlson is at Southshore in the Hillsbrad Foothills."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Paladin",
+   "text": "As a paladin, Merideth calls on you for the biscuits and gold needed to make feed for spiritual horses."
+  }
+ ],
+ "keywords": [
+  "argent dawn",
+  "enriched manna biscuits",
+  "hillsbrad foothills",
+  "manna-enriched horse feed",
+  "merideth carlson",
+  "paladin",
+  "silver hand",
+  "southshore",
+  "spiritual horses"
+ ],
+ "related": [
+  "zone:hillsbrad",
+  "subzone:southshore",
+  "topic:argent-dawn",
+  "topic:paladin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Manna-Enriched Horse Feed"
+ ]
+}

@@ -1,0 +1,68 @@
+{
+ "key": "quest:6964",
+ "type": "quest",
+ "name": "The Reason for the Season",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6964
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Furmund sends you to Orgrimmar to ask Sagorne Creststrider about the Feast of Winter Veil. He waits in the Valley of Wisdom.",
+ "sections": [
+  {
+   "title": "Sagorne's Counsel",
+   "body": "The Feast of Winter Veil brings you to Sagorne Creststrider in Orgrimmar’s Valley of Wisdom. He is the one to speak with about the feast, and you are here to hear what he has to say.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I speak with about Winter Veil?",
+   "aliases": [
+    "winter veil npc",
+    "sagorne winter veil",
+    "who is sagorne"
+   ],
+   "answer": "Speak with Sagorne Creststrider in Orgrimmar’s Valley of Wisdom about the Feast of Winter Veil."
+  },
+  {
+   "q": "Where is Sagorne Creststrider?",
+   "aliases": [
+    "sagorne location",
+    "where sagorne",
+    "valley of wisdom guy"
+   ],
+   "answer": "Sagorne Creststrider is in the Valley of Wisdom in Orgrimmar."
+  },
+  {
+   "q": "What is Sagorne asking me about?",
+   "aliases": [
+    "reason for season",
+    "winter veil talk",
+    "what does sagorne want"
+   ],
+   "answer": "Furmund sends you to speak with Sagorne Creststrider about the Feast of Winter Veil."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "feast of winter veil",
+  "orgrimmar",
+  "reason for the season",
+  "sagorne creststrider",
+  "valley of wisdom",
+  "winter veil"
+ ],
+ "related": [
+  "quest:7061",
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Reason for the Season"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:6609",
+ "type": "quest",
+ "name": "I Got Nothin' Left!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6609
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A dwarf who has taught you all he knows sends you to Nat Pagle for more fishing knowledge. Nat waits on an island south of Theramore.",
+ "sections": [
+  {
+   "title": "A Friend in Kalimdor",
+   "body": "Your dwarf teacher has reached the end of what he can teach you about fishing. He says his old friend Nat Pagle can help, and points you toward an island south of Theramore in Kalimdor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is the dwarf sending me to Nat Pagle?",
+   "aliases": [
+    "why Nat Pagle",
+    "dwarf fishing teacher",
+    "who can teach me fishing"
+   ],
+   "answer": "The dwarf says he has taught you all he knows, and that his old friend Nat Pagle can help you."
+  },
+  {
+   "q": "Who is Nat Pagle?",
+   "aliases": [
+    "Nat Pagle who",
+    "who's Nat",
+    "Nat fishing"
+   ],
+   "answer": "Nat Pagle is the dwarf's old friend and the one he says can help you with fishing."
+  },
+  {
+   "q": "Where can I find Nat Pagle?",
+   "aliases": [
+    "where Nat",
+    "Nat island",
+    "find Nat Pagle"
+   ],
+   "answer": "Nat Pagle waits on an island south of Theramore, in Kalimdor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dwarf teacher",
+  "fishing",
+  "island",
+  "kalimdor",
+  "nat pagle",
+  "theramore"
+ ],
+ "related": [
+  "npc:nat-pagle"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: I Got Nothin' Left!"
+ ]
+}

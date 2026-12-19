@@ -1,0 +1,78 @@
+{
+ "key": "quest:94348",
+ "type": "quest",
+ "name": "Craftsman's Writ: Chimeric Vest",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94348
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A transferable Craftsman's Writ requests a Chimeric Vest and gives delivery and payment details. You need the writ to complete the transaction.",
+ "sections": [
+  {
+   "title": "The Written Request",
+   "body": "The note is penned in faded ink and can pass from hand to hand. You are asked to obtain a Chimeric Vest and bring it to the marked location; the writ must be with you for the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the Craftsman's Writ request?",
+   "aliases": [
+    "chimeric vest writ",
+    "what item is requested"
+   ],
+   "answer": "The writ requests one Chimeric Vest."
+  },
+  {
+   "q": "Where do I deliver the vest?",
+   "aliases": [
+    "delivery location",
+    "where to take it"
+   ],
+   "answer": "Deliver it to the location marked on your map."
+  },
+  {
+   "q": "What must I have for the transaction?",
+   "aliases": [
+    "need writ?",
+    "what do I need"
+   ],
+   "answer": "You must have the writ in your possession to complete the transaction."
+  },
+  {
+   "q": "Can the writ be transferred?",
+   "aliases": [
+    "transferable writ",
+    "can someone pass it on"
+   ],
+   "answer": "Yes. The note says the writ is transferable."
+  },
+  {
+   "q": "Does the writ give payment details?",
+   "aliases": [
+    "how much payment",
+    "payment info"
+   ],
+   "answer": "The note includes information about payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "chimeric vest",
+  "craftsman's writ",
+  "delivery",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Chimeric Vest"
+ ]
+}

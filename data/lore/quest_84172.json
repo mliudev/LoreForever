@@ -1,0 +1,81 @@
+{
+ "key": "quest:84172",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84172
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers to exchange your Beaststalker's Belt and Gloves. The offer is an early part of a larger bargain tied to his predicament.",
+ "sections": [
+  {
+   "title": "A First Exchange",
+   "body": "Mokvar in Orgrimmar has set the terms of your agreement. He offers to exchange your Beaststalker's Belt and Gloves now, with the remaining pieces promised if you both see the bargain through. Bring him the belt and gloves, and the first exchange can proceed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "mokvar wants what",
+    "belt gloves exchange"
+   ],
+   "answer": "Mokvar asks you to bring him a Beaststalker's Belt and a set of Beaststalker's Gloves for an exchange."
+  },
+  {
+   "q": "What is Mokvar offering?",
+   "aliases": [
+    "what do I get",
+    "mokvar trade"
+   ],
+   "answer": "Mokvar offers to exchange your Beaststalker's Belt and Gloves first, with the remaining pieces to be made available if you both see the agreement through."
+  },
+  {
+   "q": "Where do I find Mokvar?",
+   "aliases": [
+    "mokvar location",
+    "where mokvar"
+   ],
+   "answer": "Mokvar is in Orgrimmar."
+  },
+  {
+   "q": "Why is Mokvar making this offer?",
+   "aliases": [
+    "mokvar reason",
+    "why exchange"
+   ],
+   "answer": "Mokvar says you have proved reliable and that he trusts you to help him through his predicament."
+  },
+  {
+   "q": "What does Mokvar mean by his cursed fate?",
+   "aliases": [
+    "mokvar curse",
+    "cursed fate"
+   ],
+   "answer": "Mokvar says he needs to be freed from a cursed fate and promises items of great power in return."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "agreement",
+  "beaststalker's belt",
+  "beaststalker's gloves",
+  "exchange",
+  "just compensation",
+  "mokvar",
+  "orgrimmar"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}
