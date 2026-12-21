@@ -1,0 +1,87 @@
+{
+ "key": "quest:7640",
+ "type": "quest",
+ "name": "Exorcising Terrordale",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7640
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lord Grayson Shadowbreaker asks you to clear the spirits tormenting Terrordale. You are to use an Exorcism Censer, then return to him in Stormwind.",
+ "sections": [
+  {
+   "title": "Spirits in Terrordale",
+   "body": "Lord Grayson Shadowbreaker waits in Stormwind's Cathedral District for word from Terrordale. You are to use the Exorcism Censer there and drive out the spirits that torment the place. Twenty-five Terrordale Spirits must be slain before you return to Lord Grayson.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is happening in Terrordale?",
+   "aliases": [
+    "terrordale spirits",
+    "why terrordale haunted",
+    "spirits there"
+   ],
+   "answer": "Spirits torment Terrordale, and Lord Grayson Shadowbreaker asks you to drive them out with an Exorcism Censer."
+  },
+  {
+   "q": "Who asks me to help?",
+   "aliases": [
+    "who gave this",
+    "grayson task",
+    "lord grayson"
+   ],
+   "answer": "Lord Grayson Shadowbreaker asks you to clear the spirits from Terrordale."
+  },
+  {
+   "q": "What is the Exorcism Censer for?",
+   "aliases": [
+    "censer use",
+    "exorcism item",
+    "what censer"
+   ],
+   "answer": "The Exorcism Censer is used to drive the spirits tormenting Terrordale out."
+  },
+  {
+   "q": "How many Terrordale Spirits must be slain?",
+   "aliases": [
+    "spirit count",
+    "how many spirits",
+    "25 spirits"
+   ],
+   "answer": "You are asked to slay twenty-five Terrordale Spirits."
+  },
+  {
+   "q": "Where do I return to Lord Grayson?",
+   "aliases": [
+    "where grayson",
+    "return location",
+    "cathedral district"
+   ],
+   "answer": "Lord Grayson Shadowbreaker is in the Cathedral District of Stormwind."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cathedral district",
+  "exorcising terrordale",
+  "exorcism censer",
+  "lord grayson shadowbreaker",
+  "stormwind",
+  "terrordale",
+  "terrordale spirits"
+ ],
+ "related": [
+  "subzone:terrordale",
+  "npc:lord-grayson-shadowbreaker"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Exorcising Terrordale"
+ ]
+}

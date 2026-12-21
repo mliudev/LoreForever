@@ -1,0 +1,66 @@
+{
+ "key": "quest:5248",
+ "type": "quest",
+ "name": "Tormented By the Past",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5248
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You are asked to carry the Crystal of Zin-Malor to Lake Kel'Theril in Winterspring and seek a highborne spirit willing to speak. The search turns toward the voices of the past.",
+ "sections": [
+  {
+   "title": "At Lake Kel'Theril",
+   "body": "At Lake Kel'Theril in Winterspring, you bring the Crystal of Zin-Malor and search for a highborne spirit who will speak with you. The spirit is the reason you have come, and whether one will answer remains unknown.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I take the Crystal of Zin-Malor?",
+   "aliases": [
+    "crystal location",
+    "where crystal goes"
+   ],
+   "answer": "Take the Crystal of Zin-Malor to Lake Kel'Theril in Winterspring."
+  },
+  {
+   "q": "Who am I looking for at Lake Kel'Theril?",
+   "aliases": [
+    "lake spirit",
+    "highborne ghost"
+   ],
+   "answer": "You are looking for a highborne spirit who will speak with you."
+  },
+  {
+   "q": "What is the Crystal of Zin-Malor for?",
+   "aliases": [
+    "zin malor crystal",
+    "crystal purpose"
+   ],
+   "answer": "You are asked to take the Crystal of Zin-Malor to Lake Kel'Theril and find a highborne spirit who will speak with you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crystal of zin-malor",
+  "highborne",
+  "lake kel'theril",
+  "spirit",
+  "tormented by the past",
+  "winterspring"
+ ],
+ "related": [
+  "subzone:lake-kel-theril",
+  "zone:winterspring",
+  "topic:highborne"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Tormented By the Past"
+ ]
+}

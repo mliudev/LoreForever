@@ -1,0 +1,86 @@
+{
+ "key": "quest:94332",
+ "type": "quest",
+ "name": "Craftsman's Writ: Arcanite Skeleton Key",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94332
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A customer's transferable writ requests an Arcanite Skeleton Key and names where to deliver it. You need the writ in hand to complete the exchange.",
+ "sections": [
+  {
+   "title": "The Customer's Request",
+   "body": "The faded note asks for an Arcanite Skeleton Key. It also gives the delivery place and payment details. You need to carry the writ with you when you make the exchange.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the writ ask for?",
+   "aliases": [
+    "what key do they want",
+    "arcanite writ",
+    "key request"
+   ],
+   "answer": "The customer requests one Arcanite Skeleton Key."
+  },
+  {
+   "q": "Where do I take the key?",
+   "aliases": [
+    "where deliver",
+    "delivery spot",
+    "where's the location"
+   ],
+   "answer": "The writ gives a delivery location, which is marked on your map."
+  },
+  {
+   "q": "What does the customer offer?",
+   "aliases": [
+    "what's the payment",
+    "how much pay",
+    "payment details"
+   ],
+   "answer": "The writ includes information about payment."
+  },
+  {
+   "q": "Can the writ be transferred?",
+   "aliases": [
+    "is it transferable",
+    "pass the writ",
+    "transfer writ"
+   ],
+   "answer": "Yes. The note says the writ is transferable."
+  },
+  {
+   "q": "Do I need the writ with me?",
+   "aliases": [
+    "need writ to finish",
+    "must carry writ",
+    "writ required"
+   ],
+   "answer": "Yes. The writ must be in your possession to complete the exchange."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcanite skeleton key",
+  "craftsman's writ",
+  "delivery",
+  "key",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [
+  "quest:7630"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Arcanite Skeleton Key"
+ ]
+}

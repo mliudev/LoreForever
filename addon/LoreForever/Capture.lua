@@ -277,7 +277,7 @@ end
 
 -- Whether the add-on's data has this text: a quest part's recorded words match it (ns.DB.questVoice: a page's
 -- fingerprints, more than one when its words have a choice in them, "lad" or "lass": Voice.QuestFingerprints). A book's
--- page is checked as it shows (Capture.BookLine). Gossip and what NPCs say have no recordings to match.
+-- page is checked as it shows (Capture.BookLine), and gossip is checked against ns.DB.gossipClip (Capture.GossipLine).
 function Capture.Ships(kind, id, part, text)
   if kind ~= "quest" or not PART_FP[part] then return false end
   local q = ns.DB and ns.DB.questVoice and ns.DB.questVoice[tonumber(id)]
@@ -766,6 +766,9 @@ function Capture.GossipLine()
   local G = _G.C_GossipInfo
   local raw = (G and call(G.GetText)) or call(_G.GetGossipText)
   if not usable(raw) then return nil end
+  if ns.GossipVoice and ns.GossipVoice.RecordedClip and ns.GossipVoice.RecordedClip(name, raw) then
+    return nil
+  end
   local text = Capture.Placeholders(raw)
   local kind, id = ns.Giver.ParseGUID(call(_G.UnitGUID, "npc"))
   return shareable({ kind = "gossip", id = kind == "npc" and id or ("n:" .. name), part = hash(text), text = text,

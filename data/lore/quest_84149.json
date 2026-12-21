@@ -1,0 +1,90 @@
+{
+ "key": "quest:84149",
+ "type": "quest",
+ "name": "An Earnest Proposition",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84149
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers you Magister's Bindings in exchange for Winterspring blood, gold, and a set of bracers. She says the trade is worth the effort.",
+ "sections": [
+  {
+   "title": "Deliana's Offer",
+   "body": "In Ironforge, Deliana has armor like the kind worn by those of your profession, though she says hers is finer. She offers to trade its bracers for ordinary ones and asks you to bring blood from the frostsabers and bears of Winterspring, along with gold. The trade depends on what you bring her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the blood?",
+   "aliases": [
+    "who wants the blood",
+    "deliana who",
+    "ironforge bracers"
+   ],
+   "answer": "Deliana in Ironforge asks you to bring blood from Winterspring frostsabers and bears."
+  },
+  {
+   "q": "What does Deliana want?",
+   "aliases": [
+    "what do i bring",
+    "deliana wants what",
+    "bracers blood gold"
+   ],
+   "answer": "She asks for fifteen Winterspring Blood Samples, twenty gold, and Magister's Bindings."
+  },
+  {
+   "q": "What will Deliana trade?",
+   "aliases": [
+    "what do i get",
+    "bracer trade",
+    "magister bindings trade"
+   ],
+   "answer": "Deliana offers to trade the bracers of a fine armor set for ordinary ones."
+  },
+  {
+   "q": "Why does she need the blood?",
+   "aliases": [
+    "why blood",
+    "winterspring blood for what",
+    "blood reason"
+   ],
+   "answer": "Deliana says she needs the blood of Winterspring frostsabers and bears, but gives no further reason."
+  },
+  {
+   "q": "Where do I bring the items?",
+   "aliases": [
+    "where is deliana",
+    "bring items where",
+    "ironforge turn in"
+   ],
+   "answer": "Bring the blood samples, gold, and Magister's Bindings to Deliana in Ironforge."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bear blood",
+  "bracers",
+  "deliana",
+  "earnest proposition",
+  "frostsaber blood",
+  "gold",
+  "ironforge",
+  "magister's bindings",
+  "winterspring"
+ ],
+ "related": [
+  "zone:ironforge",
+  "zone:winterspring",
+  "quest:90750"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Earnest Proposition"
+ ]
+}

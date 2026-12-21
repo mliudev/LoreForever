@@ -1,0 +1,79 @@
+{
+ "key": "quest:6146",
+ "type": "quest",
+ "name": "Nathanos' Ruse",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6146
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You travel from Marris Stead to Tyr's Hand with a command for Crusader Lord Valdelmar. A Rotten Apple helps you pass under the guise of the Scarlet Crusade.",
+ "sections": [
+  {
+   "title": "A Command to Deliver",
+   "body": "At Tyr's Hand, southeast of Marris Stead, you are to take a bite of the Rotten Apple. Then, under the guise of the Scarlet Crusade, you can deliver the Grand Crusader's Command to Crusader Lord Valdelmar. The command must reach him while you wear that guise.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Tyr's Hand?",
+   "aliases": [
+    "tyrs hand location",
+    "where do I go",
+    "tyr hand"
+   ],
+   "answer": "Tyr's Hand lies southeast of Marris Stead."
+  },
+  {
+   "q": "Who is the command for?",
+   "aliases": [
+    "who gets the command",
+    "Valdelmar command",
+    "who do I deliver it to"
+   ],
+   "answer": "The Grand Crusader's Command is for Crusader Lord Valdelmar."
+  },
+  {
+   "q": "What does the Rotten Apple do?",
+   "aliases": [
+    "rotten apple purpose",
+    "why apple",
+    "apple disguise"
+   ],
+   "answer": "Taking a bite of the Rotten Apple lets you take on the guise of the Scarlet Crusade."
+  },
+  {
+   "q": "What am I asked to deliver?",
+   "aliases": [
+    "what to deliver",
+    "command item",
+    "Nathanos ruse"
+   ],
+   "answer": "You are asked to deliver the Grand Crusader's Command to Crusader Lord Valdelmar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crusader lord valdelmar",
+  "grand crusader's command",
+  "marris stead",
+  "nathanos' ruse",
+  "rotten apple",
+  "scarlet crusade",
+  "tyr's hand"
+ ],
+ "related": [
+  "subzone:tyr-s-hand",
+  "subzone:marris-stead",
+  "topic:scarlet-crusade"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Nathanos' Ruse"
+ ]
+}

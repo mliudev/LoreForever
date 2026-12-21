@@ -1,0 +1,96 @@
+{
+ "key": "quest:84318",
+ "type": "quest",
+ "name": "Oi!",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84318
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Orthas asks you to find his missing hammer in Corrin's Crossing. He hopes reclaiming it will help him settle unfinished business and move on.",
+ "sections": [
+  {
+   "title": "A Missing Hammer",
+   "body": "Orthas has little pull to move on after you smashed the meatsuit he had ridden for years. In Corrin's Crossing, he needs you to find his missing hammer, which he says should be hard to miss. He gives you his favorite gold tooth and asks you to rub it once you have the weapon. For Orthas, the hammer is a first step toward setting his unfinished business in order.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Orthas?",
+   "aliases": [
+    "orthas",
+    "who's orthas",
+    "orthas story"
+   ],
+   "answer": "Orthas is a spirit who had ridden in a meatsuit for years. He says he has little pull to move on and needs help with unfinished business."
+  },
+  {
+   "q": "What does Orthas want me to find?",
+   "aliases": [
+    "orthas hammer",
+    "find hammer",
+    "missing weapon"
+   ],
+   "answer": "Orthas wants you to find his missing hammer in Corrin's Crossing."
+  },
+  {
+   "q": "Where is Orthas' hammer?",
+   "aliases": [
+    "hammer location",
+    "where hammer",
+    "corrin crossing hammer"
+   ],
+   "answer": "Orthas says his hammer should be somewhere in Corrin's Crossing and hard to miss."
+  },
+  {
+   "q": "What is the gold tooth for?",
+   "aliases": [
+    "gold tooth",
+    "orthas tooth",
+    "rub tooth"
+   ],
+   "answer": "Orthas gives you his favorite gold tooth and asks you to rub it after you find his hammer."
+  },
+  {
+   "q": "Why does Orthas need help?",
+   "aliases": [
+    "orthas unfinished business",
+    "why help orthas",
+    "move on"
+   ],
+   "answer": "Orthas believes he has unfinished business to settle before he can move on."
+  },
+  {
+   "q": "What comes before this?",
+   "aliases": [
+    "previous step",
+    "before orthas hammer",
+    "meatsuit"
+   ],
+   "answer": "You smashed the meatsuit Orthas had been riding in for years."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corrin's crossing",
+  "gold tooth",
+  "hammer",
+  "meatsuit",
+  "orthas",
+  "spirit",
+  "unfinished business"
+ ],
+ "related": [
+  "quest:6004",
+  "quest:84414"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Oi!"
+ ]
+}

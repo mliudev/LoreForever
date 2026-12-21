@@ -1,0 +1,70 @@
+{
+ "key": "quest:99209",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99209
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ultham Ironhorn asks you to finish your riding training before choosing an armored ram. Veron will provide your first ram when that training is complete.",
+ "sections": [
+  {
+   "title": "Riding Training",
+   "body": "Ultham Ironhorn is ready to teach you the ways of riding armored rams. Finish your training with him, and Veron will set you up with an armored ram. Afterward, you can purchase any other mounts you would like.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Ultham want me to learn?",
+   "aliases": [
+    "what do i learn",
+    "ultham training"
+   ],
+   "answer": "Ultham Ironhorn wants you to learn Journeyman Riding."
+  },
+  {
+   "q": "Who gives me an armored ram?",
+   "aliases": [
+    "free ram",
+    "who gives ram"
+   ],
+   "answer": "Veron will provide you with an armored ram once you finish your riding training with Ultham Ironhorn."
+  },
+  {
+   "q": "Can I get more mounts?",
+   "aliases": [
+    "buy more mounts",
+    "additional mounts"
+   ],
+   "answer": "After your training, you can purchase any additional mounts you would like."
+  },
+  {
+   "q": "What happens after the training is done?",
+   "aliases": [
+    "then what",
+    "after training"
+   ],
+   "answer": "Ultham will help you choose your armored ram."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armored ram",
+  "journeyman riding",
+  "mount",
+  "riding training",
+  "ultham ironhorn",
+  "veron"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

@@ -1,0 +1,71 @@
+{
+ "key": "quest:84203",
+ "type": "quest",
+ "name": "Saving the Best for Last",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84203
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar asks you to exchange your Wildheart Cowl and Vest for Feralheart pieces. Your efforts have helped set right mistakes of the past.",
+ "sections": [
+  {
+   "title": "Mokvar's Thanks",
+   "body": "Mokvar offers new head and chest armor in return for your Wildheart Cowl and Vest. He says your efforts have helped those involved move beyond past mistakes, and he is grateful. He hopes the Feralheart pieces protect you and help you earn greater honor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Mokvar want?",
+   "aliases": [
+    "mokvar wants what",
+    "what do I give Mokvar"
+   ],
+   "answer": "Mokvar asks you to give him your Wildheart Cowl and Wildheart Vest."
+  },
+  {
+   "q": "What does Mokvar offer in return?",
+   "aliases": [
+    "mokvar reward",
+    "what do I get"
+   ],
+   "answer": "Mokvar offers a Feralheart Cowl and Vest in exchange for the Wildheart pieces."
+  },
+  {
+   "q": "Why is Mokvar grateful?",
+   "aliases": [
+    "why thanks",
+    "what did I do"
+   ],
+   "answer": "Mokvar says your efforts have helped those involved move beyond mistakes of the past."
+  },
+  {
+   "q": "What does Mokvar hope the Feralheart pieces will do?",
+   "aliases": [
+    "feralheart armor purpose",
+    "will the armor protect me"
+   ],
+   "answer": "Mokvar hopes the new head and chest armor protects you and helps you achieve greater honor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor",
+  "feralheart cowl",
+  "feralheart vest",
+  "mokvar",
+  "saving the best for last",
+  "wildheart cowl",
+  "wildheart vest"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving the Best for Last"
+ ]
+}

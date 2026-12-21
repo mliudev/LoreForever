@@ -13,6 +13,18 @@ local TRANSITION_DEBOUNCE = 0.2
 local BYE_COOLDOWN_SECONDS = 15
 local ANTI_REPEAT_CAP = 3
 local GENDER = { [2] = "male", [3] = "female" }
+local STANDARD_MODEL_RACES = {
+  human = true,
+  dwarf = true,
+  nightelf = true,
+  gnome = true,
+  orc = true,
+  troll = true,
+  tauren = true,
+  forsaken = true,
+  highelf = true,
+  goblin = true,
+}
 local CHILD_MODELS = {
   [124456] = "child-female-human",
   [124495] = "child-male-human",
@@ -222,6 +234,66 @@ local function allMuted(list)
   return true
 end
 
+local function voiceRaceGender(voiceId)
+  if type(voiceId) ~= "string" then return nil, nil end
+  return voiceId:match("^([a-z]+)%-([a-z]+)")
+end
+
+local function modelRaceGender(fileID)
+  local G, V = ns.Giver, ns.Voice
+  if type(fileID) ~= "number" or fileID <= 0 or not (G and G.RaceOf and V and V.NormalizeRace) then
+    return nil, nil
+  end
+  local rawRace, modelGender = G.RaceOf(fileID)
+  return V.NormalizeRace(rawRace), modelGender
+end
+
+local function effectiveModelGender(sex, modelRace, modelGender)
+  if modelRace and STANDARD_MODEL_RACES[modelRace] and modelGender then
+    return modelGender
+  end
+  return GENDER[sex] or modelGender
+end
+
+local function isIconicRaceGender(race, gender)
+  if not (race and gender) then return false end
+  for _, s in pairs(ns.NPC_MUTE_SETS or {}) do
+    if type(s) == "table" and s.iconic and s.voice then
+      local r, g = voiceRaceGender(s.voice)
+      if r == race and g == gender then return true end
+    end
+  end
+  return false
+end
+
+local function setMatchesUnit(set, sex, fileID)
+  local setRace, setGender = voiceRaceGender(type(set) == "table" and set.voice or nil)
+  local modelRace, modelGender = modelRaceGender(fileID)
+  local effectiveGender = effectiveModelGender(sex, modelRace, modelGender)
+  if effectiveGender and setGender and effectiveGender ~= setGender then
+    return false
+  end
+  if setRace and modelRace and STANDARD_MODEL_RACES[setRace] and STANDARD_MODEL_RACES[modelRace]
+      and modelRace ~= setRace then
+    return false
+  end
+  return true
+end
+
+local function syncModelOf(G, unit)
+  if not (G and G.ModelOf) then return nil, false end
+  local syncFileID
+  local gotSync, finished = false, false
+  G.ModelOf(unit, function(fileID)
+    if not finished then
+      gotSync = true
+      syncFileID = fileID
+    end
+  end, "npc_greet_sync")
+  finished = true
+  return syncFileID, gotSync
+end
+
 -- True when replacement is active, the pack is loaded, and `unit`'s greeting FileDataIDs are actually muted.
 function NG.IsNpcMuted(unit)
   local m = mode()
@@ -229,11 +301,26 @@ function NG.IsNpcMuted(unit)
   unit = unit or "npc"
   local G = ns.Giver
   if not (G and G.ParseGUID) then return false end
-  local kind, npcId = G.ParseGUID(call(_G.UnitGUID, unit))
+  local guid = call(_G.UnitGUID, unit)
+  local kind, npcId = G.ParseGUID(guid)
   if kind ~= "npc" or not npcId then return false end
   local vs = ns.NPC_VOICE_SET and ns.NPC_VOICE_SET[npcId]
   local set = vs and ns.NPC_MUTE_SETS and ns.NPC_MUTE_SETS[vs]
-  if not (set and setAllowedInMode(set, m)) then return false end
+  if not set then return false end
+  local sex = G.Sex and G.Sex(unit) or nil
+  local setRace = voiceRaceGender(set.voice)
+  local fileID
+  if setRace and STANDARD_MODEL_RACES[setRace] then
+    local who = G.last
+    if who and who.kind == kind and who.id == npcId and who.guid == guid and who.model then
+      fileID = who.model
+    else
+      local syncFileID, gotSync = syncModelOf(G, unit)
+      if gotSync then fileID = syncFileID end
+    end
+  end
+  if not setMatchesUnit(set, sex, fileID) then return false end
+  if not setAllowedInMode(set, m) then return false end
   return allMuted(set.greet)
 end
 
@@ -241,14 +328,11 @@ local function resolveFromModel(npcId, sex, fileID)
   if type(fileID) ~= "number" or fileID <= 0 then return nil end
   local child = CHILD_MODELS[fileID]
   if child and hasClipsForVoice(child) then return child end
-  local G, V = ns.Giver, ns.Voice
-  if not (G and G.RaceOf and V and V.NormalizeRace) then return nil end
-  local rawRace, modelGender = G.RaceOf(fileID)
-  local race = V.NormalizeRace(rawRace)
-  local gender = GENDER[sex] or modelGender
-  local list = race and gender and voicesByRG[race .. "-" .. gender]
+  local modelRace, modelGender = modelRaceGender(fileID)
+  local gender = effectiveModelGender(sex, modelRace, modelGender)
+  local list = modelRace and gender and voicesByRG[modelRace .. "-" .. gender]
   if list and #list > 0 then
-    return list[(npcId % #list) + 1]
+    return list[(npcId % #list) + 1], modelRace, gender
   end
   return nil
 end
@@ -264,18 +348,59 @@ local function resolveVoiceWithSet(unit, onAsync)
   if not (G and G.ParseGUID) then return nil end
   local kind, npcId = G.ParseGUID(call(_G.UnitGUID, unit))
   if kind ~= "npc" or not npcId then return nil end
-  if mode() == "off" or not ensurePack() then return nil end
+  local m = mode()
+  if m == "off" or not ensurePack() then return nil end
 
+  local sex = G.Sex and G.Sex(unit) or nil
   local vs = ns.NPC_VOICE_SET and ns.NPC_VOICE_SET[npcId]
   if vs then
     local set = ns.NPC_MUTE_SETS and ns.NPC_MUTE_SETS[vs]
-    if set and setAllowedInMode(set, mode()) then
-      return set.voice, set
+    if set then
+      local function resolveAgainstSet(fileID)
+        if not setMatchesUnit(set, sex, fileID) then
+          local vid, rgRace, rgGender = resolveFromModel(npcId, sex, fileID)
+          if m == "keep_iconic" and isIconicRaceGender(rgRace, rgGender) then
+            return nil
+          end
+          return vid, nil
+        end
+        if setAllowedInMode(set, m) then
+          return set.voice, set
+        end
+        return nil
+      end
+      local setRace = voiceRaceGender(set.voice)
+      if not (G.ModelOf and setRace and STANDARD_MODEL_RACES[setRace]) then
+        if setMatchesUnit(set, sex, nil) then
+          if setAllowedInMode(set, m) then return set.voice, set end
+          return nil
+        end
+      else
+        local syncVoice, syncSet
+        local gotSync, finished = false, false
+        local function handleResolved(fileID)
+          local vid, matchedSet = resolveAgainstSet(fileID)
+          if finished then
+            if onAsync then onAsync(vid, matchedSet) end
+          else
+            gotSync = true
+            syncVoice, syncSet = vid, matchedSet
+          end
+        end
+        G.ModelOf(unit, handleResolved, "npc_greet", function()
+          handleResolved(nil)
+        end)
+        finished = true
+        if gotSync then return syncVoice, syncSet end
+        if onAsync then return nil end
+        if setMatchesUnit(set, sex, nil) and setAllowedInMode(set, m) then
+          return set.voice, set
+        end
+        return nil
+      end
     end
-    return nil
   end
 
-  local sex = G.Sex and G.Sex(unit) or nil
   local syncVoice
   local finished = false
   if G.ModelOf then
@@ -294,9 +419,9 @@ end
 
 -- Resolve canonical cast voice ID for `unit` (or nil for iconic-kept / uncovered creatures).
 function NG.ResolveVoice(unit, onAsync)
-  local vid = resolveVoiceWithSet(unit, function(v)
-    if onAsync then onAsync(v) end
-  end)
+  local vid = resolveVoiceWithSet(unit, onAsync and function(v)
+    onAsync(v)
+  end or nil)
   return vid
 end
 
@@ -431,6 +556,7 @@ function NG.OnShow(kind)
 end
 
 function NG.OnClosing(kind)
+  showSeq = showSeq + 1
   if not activeNpc then return end
   local token = {}
   pendingCloseToken = token

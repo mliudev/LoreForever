@@ -2,7 +2,7 @@
 -- Resolves NPC gossip pages against ns.DB.gossipClip and installed voice packs (QuestGivers* + active narrators),
 -- attaches a 20px stone Play/Stop pill to GossipFrame at login (zero GamepadUI taint), shifts
 -- LoreForeverContributeGossip left of the pill, yields to Spoken Quests / other voice add-ons when active,
--- respects the 2.5s NPC greeting, and stops only gossip: clips on page switches, quest transitions, and close.
+-- respects the 2.5s NPC greeting, lets playing gossip finish across close/unvoiced quests, and yields on recorded quest takeover or NPC switches.
 
 local _, ns = ...
 local GV = {}
@@ -213,6 +213,31 @@ function GV.PathsFor(clipId, hash, atWindow)
   return paths, served
 end
 
+-- Lookup matching ns.DB.gossipClip entries via shared Voice.QuestFingerprints.
+local function findRecorded(npcName, rawText, accept)
+  local V = ns.Voice
+  if not V or (ns.lang and ns.lang.edition) then return nil end
+  if not (usable(npcName) and type(npcName) == "string" and npcName:find("%S")) then return nil end
+  if not (usable(rawText) and type(rawText) == "string" and rawText:find("%S")) then return nil end
+  local npcLower = ns.Engine and ns.Engine.lower and ns.Engine.lower(npcName)
+  local fps = V.QuestFingerprints and V.QuestFingerprints(rawText)
+  local gossipDB = ns.DB and ns.DB.gossipClip
+  if not (npcLower and fps and type(gossipDB) == "table") then return nil end
+  for _, fp in ipairs(fps) do
+    local clipId = PREFIX .. npcLower .. "#" .. fp
+    local hash = gossipDB[clipId]
+    if hash and (not accept or accept(clipId, hash)) then
+      return clipId, hash
+    end
+  end
+  return nil
+end
+
+-- Returns `(clipId, hash)` when Lore Forever has a recorded/shipped clip for this gossip page (even without a voice pack).
+function GV.RecordedClip(npcName, rawText)
+  return findRecorded(npcName, rawText)
+end
+
 function GV.ResolveClip()
   local V = ns.Voice
   if not V or (ns.lang and ns.lang.edition) then return nil end
@@ -227,31 +252,75 @@ function GV.ResolveClip()
   local npcName = call(_G.UnitName, "npc")
   if not usable(npcName) or type(npcName) ~= "string" or not npcName:find("%S") then return nil end
 
-  local npcLower = ns.Engine and ns.Engine.lower and ns.Engine.lower(npcName)
-  local fps = V.QuestFingerprints and V.QuestFingerprints(rawText)
-  if not (npcLower and fps) then return nil end
-  local gossipDB = ns.DB and ns.DB.gossipClip
-  if type(gossipDB) ~= "table" then return nil end
-
-  for _, fp in ipairs(fps) do
-    local clipId = PREFIX .. npcLower .. "#" .. fp
-    local hash = gossipDB[clipId]
-    if hash and GV.PathsFor(clipId, hash, true) then
-      local npcId, resolvedName
-      if V.GossipNpc then npcId, resolvedName = V.GossipNpc() end
-      return { id = clipId, key = clipId, label = npcName, text = rawText,
-        npcId = npcId, npcName = resolvedName or npcName }
-    end
-  end
-  return nil
+  local clipId = findRecorded(npcName, rawText, function(id, hash)
+    return GV.PathsFor(id, hash, true) ~= nil
+  end)
+  if not clipId then return nil end
+  local npcId, resolvedName
+  if V.GossipNpc then npcId, resolvedName = V.GossipNpc() end
+  return { id = clipId, key = clipId, label = npcName, text = rawText,
+    npcId = npcId, npcName = resolvedName or npcName }
 end
 
 function GV.IsPlayingCurrent(target)
   local UI = ns.UI
   if not (UI and UI.speaking and isGossipClip(UI.playingKey)) then return false end
-  if target then return UI.playingKey == target.key end
-  local cur = GV.currentTarget
-  return not cur or UI.playingKey == cur.key
+  local cur = target or GV.currentTarget
+  return cur ~= nil and UI.playingKey == cur.key
+end
+
+local function liveNpcIdentity(unit)
+  unit = unit or "npc"
+  local rawGuid = call(_G.UnitGUID, unit)
+  local guid = (usable(rawGuid) and type(rawGuid) == "string" and rawGuid ~= "") and rawGuid or nil
+  local rawName = call(_G.UnitName, unit)
+  local name = (usable(rawName) and type(rawName) == "string" and rawName:find("%S")) and rawName or nil
+  local npcId
+  if guid and ns.Giver and ns.Giver.ParseGUID then
+    local kind, id = ns.Giver.ParseGUID(guid)
+    if kind == "npc" then npcId = id end
+  end
+  return { guid = guid, npcId = npcId, npcName = name }
+end
+
+local function isSameNpc(playing, live)
+  if not (playing and live) then return false end
+  if playing.guid and live.guid then return playing.guid == live.guid end
+  if playing.npcId and live.npcId then return playing.npcId == live.npcId end
+  if playing.npcName and live.npcName then return playing.npcName == live.npcName end
+  return false
+end
+
+local function recordPlayingNpc(target)
+  local live = liveNpcIdentity("npc")
+  GV.playingNpc = {
+    key = target and target.key or nil,
+    guid = live.guid,
+    npcId = (target and target.npcId) or live.npcId,
+    npcName = (target and target.npcName) or live.npcName,
+  }
+end
+
+-- Stop active gossip immediately when a different NPC opens a quest/greeting window.
+-- Preserves same-NPC unvoiced quest transitions (e.g. Barrus -> Fishing Flier).
+function GV.StopIfOtherNpc(unit)
+  local UI = ns.UI
+  if not (UI and UI.speaking and isGossipClip(UI.playingKey)) then
+    GV.playingNpc = nil
+    return
+  end
+  local playing = (GV.playingNpc and (not GV.playingNpc.key or GV.playingNpc.key == UI.playingKey))
+    and GV.playingNpc or UI.playingNpc
+  if not playing then return end
+  unit = unit or "npc"
+  local rawGuid = call(_G.UnitGUID, unit)
+  local rawName = call(_G.UnitName, unit)
+  if (rawGuid ~= nil and not usable(rawGuid)) or (rawName ~= nil and not usable(rawName)) then return end
+  local live = liveNpcIdentity(unit)
+  if not (live.guid or live.npcId or live.npcName) then return end
+  if not isSameNpc(playing, live) then
+    GV.Stop()
+  end
 end
 
 function GV.UpdateButton(target)
@@ -269,6 +338,7 @@ end
 
 local function stopGossipAudio(keepOpenPages)
   GV.greetToken = nil
+  GV.playingNpc = nil
   if not keepOpenPages then closeOpenPages() end
   local UI, V = ns.UI, ns.Voice
   if UI and UI.pl and UI.pl.items then
@@ -308,6 +378,17 @@ function GV.OnClosing()
   GV.greetToken = nil
 end
 
+-- GossipFrame finished closing: clear target/openPages and hide the pill without cutting off playing audio.
+function GV.OnClosed()
+  GV.closing = nil
+  GV.greetToken = nil
+  local UI = ns.UI
+  if not (UI and UI.speaking and isGossipClip(UI.playingKey)) then GV.playingNpc = nil end
+  closeOpenPages()
+  GV.currentTarget = nil
+  GV.UpdateButton()
+end
+
 function GV.StartAuto(target)
   local V, UI = ns.Voice, ns.UI
   if not (target and V and UI and UI.frame) then return end
@@ -318,7 +399,8 @@ function GV.StartAuto(target)
   end
   if V.AutoPlayingNow and V.AutoPlayingNow() and UI.StopSolo then UI.StopSolo() end
   V.openPages[target.id] = true
-  UI.Admit({ id = target.id, key = target.key, label = target.label, target = target, how = "gossip" })
+  local admitted = UI.Admit({ id = target.id, key = target.key, label = target.label, target = target, how = "gossip" })
+  if admitted and UI.playingKey == target.key then recordPlayingNpc(target) end
   GV.UpdateButton(target)
 end
 
@@ -342,6 +424,7 @@ function GV.PlayClick()
   end
   V.openPages[target.id] = true
   UI.ListenTo(target)
+  if UI.speaking and UI.playingKey == target.key then recordPlayingNpc(target) end
   GV.UpdateButton(target)
 end
 

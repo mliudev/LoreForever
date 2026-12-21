@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "A fellow asks you to descend below Hyjal and continue searching for the Wild King. Something ancient and troubled lies in the depths, and the druids' work must be stopped.",
+ "summary": "A feathered spirit asks you to descend below Hyjal and continue searching for the Wild King. Something ancient and troubled lies in the depths, and the druids' work must be stopped.",
  "sections": [
   {
    "title": "Below Hyjal",
-   "body": "Something is wrong in the darkness beneath Hyjal, and your fellow senses pain and loss there. You are asked to go deeper and continue the search for the Wild King. Whatever the druids are doing, they must be stopped.",
+   "body": "Something is wrong in the darkness beneath Hyjal, and the feathered spirit senses pain and loss there. You are asked to go deeper and continue the search for the Wild King. Whatever the druids are doing, they must be stopped.",
    "spoiler": 0
   }
  ],
@@ -36,7 +36,7 @@
     "what's wrong below",
     "pain underground"
    ],
-   "answer": "Your fellow senses something ancient, along with pain and loss, in the darkness below."
+   "answer": "The spirit senses something ancient, along with pain and loss, in the darkness below."
   },
   {
    "q": "Why do the druids need to be stopped?",
@@ -45,7 +45,7 @@
     "what are druids doing",
     "druids below Hyjal"
    ],
-   "answer": "Your fellow says the druids' work must be stopped, but gives no details about what they are doing."
+   "answer": "The spirit says the druids' work must be stopped, but gives no details about what they are doing."
   },
   {
    "q": "Who asks me to go below?",
@@ -54,7 +54,7 @@
     "who is asking",
     "underwing"
    ],
-   "answer": "One of your fellow's group asks you to descend, addressing you as underwing."
+   "answer": "A feathered spirit below Hyjal asks you to descend, addressing you as underwing."
   }
  ],
  "angles": [],
@@ -68,7 +68,6 @@
   "wild king"
  ],
  "related": [
-  "quest:567",
   "topic:druid"
  ],
  "style": 2,

@@ -1,0 +1,87 @@
+{
+ "key": "quest:7463",
+ "type": "quest",
+ "name": "Arcane Refreshment",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7463
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lorekeeper Lydros asks a mage to investigate an elemental anomaly in Eldre'Thalas. He wants a portion of Hydrospawn's essence from the Warpwood Quarter.",
+ "sections": [
+  {
+   "title": "An Elemental in Eldre'Thalas",
+   "body": "Lorekeeper Lydros has found an anomaly in Eldre'Thalas: a water elemental called Hydrospawn has taken up residence in the east wing. He asks you to visit the Warpwood Quarter and bring back a portion of its essence. Lydros says he will teach you a cantrip in return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for Hydrospawn's essence?",
+   "aliases": [
+    "who is Lydros",
+    "lydros request",
+    "who wants the essence"
+   ],
+   "answer": "Lorekeeper Lydros, who is in the Athenaeum, asks you to bring him Hydrospawn's essence."
+  },
+  {
+   "q": "Where is Hydrospawn?",
+   "aliases": [
+    "hydrospawn location",
+    "where's the elemental",
+    "warpwood hydrospawn"
+   ],
+   "answer": "Hydrospawn is in the east wing of Eldre'Thalas, in the Warpwood Quarter of Dire Maul."
+  },
+  {
+   "q": "Why does Lydros want the essence?",
+   "aliases": [
+    "why essence",
+    "what's it for",
+    "lydros wants essence"
+   ],
+   "answer": "Lydros wants a portion of Hydrospawn's essence so the elemental's presence can be catalogued."
+  },
+  {
+   "q": "What does Lydros offer in return?",
+   "aliases": [
+    "lydros reward",
+    "what do I get",
+    "cantrip for essence"
+   ],
+   "answer": "Lydros says he will teach you a useful cantrip for bringing back Hydrospawn's essence."
+  }
+ ],
+ "angles": [
+  {
+   "target": "class:Mage",
+   "text": "Lydros addresses you as a mage and offers to teach you a cantrip in return for Hydrospawn's essence."
+  }
+ ],
+ "keywords": [
+  "arcane refreshment",
+  "cantrip",
+  "dire maul",
+  "eldre'thalas",
+  "hydrospawn",
+  "hydrospawn essence",
+  "lorekeeper lydros",
+  "mage",
+  "warpwood quarter",
+  "water elemental"
+ ],
+ "related": [
+  "subzone:warpwood-quarter",
+  "subzone:dire-maul",
+  "topic:mage"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Arcane Refreshment"
+ ]
+}

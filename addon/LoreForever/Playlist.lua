@@ -1308,9 +1308,16 @@ function UI.Admit(it)
     UI.UpdateListen()
     return true
   end
+  local soloGossip = quest and it.how ~= "gossip" and UI.speaking
+    and ns.GossipVoice and ns.GossipVoice.IsGossipClip and ns.GossipVoice.IsGossipClip(UI.playingKey)
   if #pl.items == 0 then
     pl.items[1], pl.pos = it, 1
-    if held() then pl.state, pl.heldFrom = "held", "playing"
+    if soloGossip then
+      ns.Voice.Stop(true)
+      UI.speaking, UI.playingId, UI.playToken = false, nil, nil
+      if held() then pl.state, pl.heldFrom = "held", "playing" else playCurrent() end
+      if ns.GossipVoice.OnClosed then ns.GossipVoice.OnClosed() end
+    elseif held() then pl.state, pl.heldFrom = "held", "playing"
     elseif UI.speaking then pl.state = "waiting"   -- behind what plays outside the list
     else playCurrent() end
     UI.FlashPlayer()
@@ -1331,6 +1338,19 @@ function UI.Admit(it)
     table.insert(pl.items, pl.pos, it)
     goTo(pl.pos)
     if held() then pl.state, pl.heldFrom = "held", "playing" else playCurrent() end
+  elseif quest and it.how ~= "gossip" and ((speakingHere and cur and cur.how == "gossip") or soloGossip) then
+    -- A recorded quest voice takes over immediately from active gossip (auto or manual solo; no overlap, no arrival flash).
+    ns.Voice.Stop(true)
+    UI.speaking, UI.playingId, UI.playToken = false, nil, nil
+    if speakingHere and cur and cur.how == "gossip" then
+      retire(table.remove(pl.items, pl.pos), "skipped", L["window closed"])
+    elseif pl.state == "paused" and cur then
+      pl.holdAt = pl.holdAt or cur
+    end
+    table.insert(pl.items, pl.pos, it)
+    goTo(pl.pos)
+    if held() then pl.state, pl.heldFrom = "held", "playing" else playCurrent() end
+    if ns.GossipVoice and ns.GossipVoice.OnClosed then ns.GossipVoice.OnClosed() end
   else
     placeAdmitted(it, quest, book)
   end

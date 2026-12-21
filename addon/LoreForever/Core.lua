@@ -864,7 +864,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
     C_Timer.After(1, ns.Voice.OnLanded)   -- off a flight: landing is arriving
   elseif event == "QUEST_DETAIL" or event == "QUEST_PROGRESS" or event == "QUEST_COMPLETE" then
     local kind = event == "QUEST_DETAIL" and "detail" or event == "QUEST_PROGRESS" and "progress" or "complete"
-    if ns.GossipVoice then ns.GossipVoice.Stop() end
+    if ns.GossipVoice and ns.GossipVoice.StopIfOtherNpc then ns.GossipVoice.StopIfOtherNpc("npc") end
     ns.Log.QuestText(kind)
     ns.Voice.OnNpcWindow()
     ns.Hooks.UpdateQuestDialogButton()
@@ -895,6 +895,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
     end
     if ns.NpcGreetings then ns.NpcGreetings.OnShow("gossip") end
   elseif event == "QUEST_GREETING" then
+    if ns.GossipVoice and ns.GossipVoice.StopIfOtherNpc then ns.GossipVoice.StopIfOtherNpc("npc") end
     ns.Voice.OnNpcWindow()   -- the NPC greets you aloud: a quest page waits for it (LOR-1238)
     ns.Voice.OnOtherVoice("gossip")   -- another add-on reading what they say: what started by itself makes way
     if ns.NpcGreetings then ns.NpcGreetings.OnShow("quest_greeting") end
@@ -904,7 +905,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
     C_Timer.After(0.2, function()
       ns.Voice.OnNpcWindowClosed()
       if ns.GossipVoice and not (_G.GossipFrame and GossipFrame:IsShown()) then
-        ns.GossipVoice.Stop()
+        ns.GossipVoice.OnClosed()
       end
       ns.Voice.OnTalkOver()
     end)

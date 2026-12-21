@@ -1,0 +1,99 @@
+{
+ "key": "quest:84186",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84186
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion asks you to carry a warning to Deliana in Ironforge. Valthalak\u2019s medallion must be made whole to stop his spell.",
+ "sections": [
+  {
+   "title": "A Message for Deliana",
+   "body": "Anthion\u2019s warning concerns the medallion that once held Valthalak\u2019s soul. In Ironforge, Deliana needs to hear that Bodley is her only hope of finding its remaining pieces. The medallion was divided into three parts, and the curse that followed was unknown to those who split it. Anthion hopes to rest in peace while you bring word to Deliana.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What happened to Valthalak\u2019s medallion?",
+   "aliases": [
+    "medallion pieces",
+    "Valthalak amulet",
+    "what happened to the amulet"
+   ],
+   "answer": "The amulet that held Valthalak\u2019s soul was split into three parts, bringing a curse its dividers did not know to expect."
+  },
+  {
+   "q": "How can Valthalak\u2019s spell be stopped?",
+   "aliases": [
+    "stop Valthalak spell",
+    "medallion fix",
+    "what stops the spell"
+   ],
+   "answer": "Anthion says the medallion must be put back together to stop Valthalak\u2019s spell."
+  },
+  {
+   "q": "Who should Deliana turn to?",
+   "aliases": [
+    "Bodley help",
+    "Deliana Bodley",
+    "who can find pieces"
+   ],
+   "answer": "Anthion says Bodley is Deliana\u2019s only hope for finding the medallion\u2019s remaining pieces."
+  },
+  {
+   "q": "Where is Deliana?",
+   "aliases": [
+    "Deliana location",
+    "find Deliana",
+    "Ironforge Deliana"
+   ],
+   "answer": "Deliana is in Ironforge."
+  },
+  {
+   "q": "What does Anthion ask you to bring?",
+   "aliases": [
+    "Anthion items",
+    "Valor gear",
+    "what to bring Deliana"
+   ],
+   "answer": "Anthion asks you to bring Deliana Boots of Valor, Legplates of Valor, and Spaulders of Valor."
+  },
+  {
+   "q": "What does Anthion hope for?",
+   "aliases": [
+    "Anthion farewell",
+    "Anthion peace",
+    "what does Anthion want"
+   ],
+   "answer": "Anthion hopes to rest in peace and wishes you luck as you carry his warning to Deliana."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "boots of valor",
+  "curse",
+  "deliana",
+  "ironforge",
+  "legplates of valor",
+  "medallion",
+  "spa ul ders of valor",
+  "valthalak"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

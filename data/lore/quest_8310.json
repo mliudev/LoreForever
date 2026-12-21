@@ -1,0 +1,72 @@
+{
+ "key": "quest:8310",
+ "type": "quest",
+ "name": "Breaking the Code",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8310
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Frankal Stonebridge at Bronzebeard's Encampment in Silithus asks you to recover three Silithid brains. He needs one from each of the hives: Zora, Ashi, and Regal.",
+ "sections": [
+  {
+   "title": "Three Hive Brains",
+   "body": "At Bronzebeard's Encampment, Frankal Stonebridge is waiting for three specimens. Bring him a Silithid brain from Hive'Zora, another from Hive'Ashi, and one from Hive'Regal. Each hive must be represented before you return to Frankal.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the brains?",
+   "aliases": [
+    "who wants brains",
+    "Frankal task",
+    "who is Frankal"
+   ],
+   "answer": "Frankal Stonebridge at Bronzebeard's Encampment in Silithus asks you to recover the three Silithid brains."
+  },
+  {
+   "q": "Which brains does Frankal need?",
+   "aliases": [
+    "what brains",
+    "silithid brains needed",
+    "brain list"
+   ],
+   "answer": "Frankal needs a Hive'Zora Silithid Brain, a Hive'Ashi Silithid Brain, and a Hive'Regal Silithid Brain."
+  },
+  {
+   "q": "Where do I bring the brains?",
+   "aliases": [
+    "where to return",
+    "bring brains where",
+    "Frankal location"
+   ],
+   "answer": "Return the brains to Frankal Stonebridge at Bronzebeard's Encampment in Silithus."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "breaking the code",
+  "bronzebeard's encampment",
+  "frankal stonebridge",
+  "hive'ashi",
+  "hive'regal",
+  "hive'zora",
+  "silithid brain",
+  "silithus"
+ ],
+ "related": [
+  "zone:silithus",
+  "subzone:hive-zora",
+  "subzone:hive-ashi",
+  "subzone:hive-regal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Breaking the Code"
+ ]
+}
