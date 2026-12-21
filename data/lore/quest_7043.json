@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Wulmort Jinglepocket in Ironforge seeks the stolen treats, last believed held by the Abominable Greench in the Alterac Mountains.",
+ "summary": "A strange snowman asks you to recover the stolen treats for Wulmort Jinglepocket in Ironforge. They were last believed held by the Abominable Greench in the Alterac Mountains.",
  "sections": [
   {
    "title": "A Missing Treat",
-   "body": "Wulmort Jinglepocket in Ironforge asks you to recover the stolen treats. They were last thought to be with the Abominable Greench, somewhere in the snowy Alterac Mountains. Their return is what Wulmort seeks.",
+   "body": "In the snowy Alterac Mountains, the Strange Snowman asks you to track down the stolen treats from the Abominable Greench. Wulmort Jinglepocket in Ironforge awaits their return.",
    "spoiler": 0
   }
  ],
@@ -54,7 +54,7 @@
     "treats request",
     "return treats"
    ],
-   "answer": "Wulmort asks you to locate the stolen treats and bring them back to him in Ironforge."
+   "answer": "You are asked to locate the stolen treats and bring them back to Wulmort Jinglepocket in Ironforge."
   }
  ],
  "angles": [],

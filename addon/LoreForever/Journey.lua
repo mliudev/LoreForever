@@ -2490,20 +2490,21 @@ do
   -- (south, 41, 65)), so its map is found by the zone's name. Since LOR-1292 Willo also hands them over during play
   -- (PinsLive), and a pin cleared here (PinArrive's Clear pin) stays off the maps until Willo has taken it out too.
   -- Each also carries key (the pin's own: Journey.PinKey), place (its subzone, when the line names one) and note.
+  local clearedChanges = 0
   local pinsOf, pinsList, pinsCleared
   function Journey.Pins()
     local data = Journey.Data()
     local root = _G.LoreForeverJourneyData
     local pins = type(data) == "table" and type(data.pins) == "table" and data.pins or nil
     local acct = type(root) == "table" and type(root.accountPins) == "table" and root.accountPins or nil
-    local cleared = Journey.PinsCleared()
     local Map = ns.JourneyMap
     local curRev = Map and Map.IndexVersion and Map.IndexVersion() or 0
     local hasRaw = (type(pins) == "table" and #pins > 0) or (type(acct) == "table" and #acct > 0)
     if pinsOf and pinsOf.pins == pins and pinsOf.acct == acct and pinsOf.rev == curRev
-        and not (curRev == 0 and hasRaw) and pinsList and cleared.n == pinsCleared then
+        and not (curRev == 0 and hasRaw) and pinsList and clearedChanges == pinsCleared then
       return pinsList
     end
+    local cleared = Journey.PinsCleared()
     pinsOf, pinsList, pinsCleared = { pins = pins, acct = acct, rev = curRev }, {}, cleared.n
     local seen = {}
     for _, list in ipairs({ pins or false, acct or false }) do
@@ -2539,7 +2540,6 @@ do
   -- The pins this character cleared in the game (Clear pin, PinArrive) that Willo may not have taken out yet:
   -- LoreForeverDB.willoPinsCleared[char] = { [key] = {n, z, s, x, y, d, t} }, which Willo reads after each save and
   -- takes out of their notebook. {keys = {[key] = true}, n = how many changes so far}.
-  local clearedChanges = 0
   function Journey.PinsCleared()
     local all = type(LoreForeverDB) == "table" and type(LoreForeverDB.willoPinsCleared) == "table"
       and LoreForeverDB.willoPinsCleared or nil

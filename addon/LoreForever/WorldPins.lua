@@ -339,10 +339,12 @@ local function watchMinimap()
   if not Minimap or mini.driver then return end
   mini.driver = CreateFrame("Frame", nil, Minimap)
   mini.driver:SetScript("OnUpdate", function(_, elapsed)
+    local active = (mini.shown or 0) > 0
+    if active then WorldPins.RefreshMinimap() end
     mini.wait = mini.wait - (tonumber(elapsed) or 0)
     if mini.wait > 0 then return end
     mini.wait = EVERY
-    WorldPins.RefreshMinimap()
+    if not active then WorldPins.RefreshMinimap() end
     WorldPins.CheckArrival()
   end)
 end

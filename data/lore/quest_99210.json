@@ -1,0 +1,79 @@
+{
+ "key": "quest:99210",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99210
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A stablekeeper asks you to choose an armored ram to ride across the world. Your choice will become your companion for the road ahead.",
+ "sections": [
+  {
+   "title": "At the Stable",
+   "body": "Your stablekeeper welcomes you back and says you are ready to ride the swiftest, fiercest rams. You are asked to inspect the armored rams and choose one to travel with you. The stablekeeper says any choice will be a good one, and waits for you to return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What am I choosing?",
+   "aliases": [
+    "what ram do i pick",
+    "epic ram choice"
+   ],
+   "answer": "You are choosing an armored riding ram to travel with you."
+  },
+  {
+   "q": "Why can I ride these rams now?",
+   "aliases": [
+    "why can i ride rams",
+    "ram riding"
+   ],
+   "answer": "The stablekeeper says you have grown and gained the experience to ride the stable's fiercest and fastest rams."
+  },
+  {
+   "q": "Will my ram be my companion?",
+   "aliases": [
+    "ram companion",
+    "ride together"
+   ],
+   "answer": "Yes. The stablekeeper says you and your chosen ram will travel the world together."
+  },
+  {
+   "q": "What happens after I choose?",
+   "aliases": [
+    "what next after ram",
+    "return to stable"
+   ],
+   "answer": "Return to the stablekeeper after choosing an armored ram."
+  },
+  {
+   "q": "What does the stablekeeper hope for?",
+   "aliases": [
+    "take care of ram",
+    "stablekeeper advice"
+   ],
+   "answer": "The stablekeeper hopes you and your ram will take good care of each other."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armored ram",
+  "choice",
+  "companion",
+  "mount",
+  "ride",
+  "riding ram",
+  "stable"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

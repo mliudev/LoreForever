@@ -1,0 +1,67 @@
+{
+ "key": "quest:5252",
+ "type": "quest",
+ "name": "Remorseful Highborne",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5252
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Wynd Nightchaser in Starfall Village can tell you where the Crystal of Zin-Malor belongs. You seek that counsel for a remorseful Highborne.",
+ "sections": [
+  {
+   "title": "A Place for the Crystal",
+   "body": "The Crystal of Zin-Malor needs a proper place, and you can ask Wynd Nightchaser about it in Starfall Village. Your question concerns where the crystal belongs.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who can tell me where the Crystal of Zin-Malor belongs?",
+   "aliases": [
+    "where does the crystal go",
+    "crystal place",
+    "ask Wynd"
+   ],
+   "answer": "Wynd Nightchaser in Starfall Village can tell you about the proper place for the Crystal of Zin-Malor."
+  },
+  {
+   "q": "Where do I ask about the Crystal of Zin-Malor?",
+   "aliases": [
+    "where is Wynd",
+    "Starfall Village crystal",
+    "where to ask"
+   ],
+   "answer": "Ask Wynd Nightchaser in Starfall Village about the proper place for the Crystal of Zin-Malor."
+  },
+  {
+   "q": "What is the Crystal of Zin-Malor?",
+   "aliases": [
+    "zin malor crystal",
+    "what crystal",
+    "crystal of zin malor"
+   ],
+   "answer": "It is the crystal whose proper place you are to ask Wynd Nightchaser about."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crystal of zin-malor",
+  "highborne",
+  "remorseful highborne",
+  "starfall village",
+  "wynd nightchaser"
+ ],
+ "related": [
+  "subzone:starfall-village",
+  "quest:5250"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Remorseful Highborne"
+ ]
+}

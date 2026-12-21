@@ -14,7 +14,8 @@
 --      that changed since the save), or a passive gear-sweep header ("own_gear_head": 5 bits 0, 8-bit count <= 19,
 --      12-bit gen > 0, 7 bits 1).
 --   24 "bag": 32 bits, the item id (20 bits) and how many they carry now (12 bits; 4095 that or more, 0 none left): every
---      kind whose count changed since the save, those not carried since their last change first, then the newest.
+--      kind whose count changed since the save, those not carried since their last change first, then the newest; a
+--      kind back at the save's count leaves once that count has been carried (carry).
 -- "The save" is what Stock.Take read at login or the /reload (Own.Baseline), which is what Willo's copy of the save
 -- holds. Ids that don't fit 20 bits (none today: Forever's highest is 289560) aren't sent. Only numbers leave the game.
 
@@ -359,12 +360,24 @@ if ns.World and ns.World.Listen then
   end)
 end
 
+-- A bag page has been up its time: carried. A kind whose page said the save's count again (sold, used up, turned in, or
+-- back to the stack the save had) and hasn't changed since leaves changedAt: Willo holds the save's count for it now,
+-- so it isn't sent again at every ask until the next /reload (ask:63527: a long evening's every looted kind, one page
+-- each, made each ask longer than Willo's wait). A later change brings it back (Own.BagsChanged).
+local function carry(kind)
+  local id, at = kind[1], kind[2]
+  carried[id] = at
+  if changedAt[id] == at and base and (bagsSeen[id] or 0) == (base.bags[id] or 0) then
+    changedAt[id], carried[id] = nil, nil
+  end
+end
+
 -- The next page of this ask (or passive delta), or nil when none left. The one before has been up its time: a bag page
--- counts as carried then, so the next ask starts with what hasn't been.
+-- counts as carried then (carry), so the next ask starts with what hasn't been.
 function Own.Next()
   if queue then
     local done = queue[pos]
-    if done and done.kind then carried[done.kind[1]] = done.kind[2] end
+    if done and done.kind then carry(done.kind) end
     pos = pos + 1
     local item = queue[pos]
     if item then
@@ -375,7 +388,7 @@ function Own.Next()
   end
   if #passive > 0 then
     local done = passive[ppos]
-    if done and done.kind then carried[done.kind[1]] = done.kind[2] end
+    if done and done.kind then carry(done.kind) end
     ppos = ppos + 1
     local item = passive[ppos]
     if item then

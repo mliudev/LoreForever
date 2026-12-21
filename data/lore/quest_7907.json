@@ -1,0 +1,64 @@
+{
+ "key": "quest:7907",
+ "type": "quest",
+ "name": "Darkmoon Beast Deck",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7907
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A completed Beast Deck is meant to be returned to the Darkmoon Faire when it comes to town. The Faire recognizes the deck as complete.",
+ "sections": [
+  {
+   "title": "A Finished Deck",
+   "body": "The Darkmoon Faire asks you to bring back a Beast Deck when it comes to town. Its people recognize the deck as complete, and await its return.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I do with the Beast Deck?",
+   "aliases": [
+    "beast deck return",
+    "darkmoon beasts",
+    "where take deck"
+   ],
+   "answer": "Return the completed Beast Deck to the Darkmoon Faire when it comes to town."
+  },
+  {
+   "q": "What does the Faire say about the deck?",
+   "aliases": [
+    "beast deck complete",
+    "deck done?",
+    "faire response"
+   ],
+   "answer": "The Faire recognizes that you have completed a deck of beasts."
+  },
+  {
+   "q": "Who is asking for the Beast Deck?",
+   "aliases": [
+    "who wants deck",
+    "darkmoon deck"
+   ],
+   "answer": "The Darkmoon Faire asks you to return the Beast Deck when it comes to town."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "beast deck",
+  "darkmoon beast deck",
+  "darkmoon faire",
+  "deck of beasts"
+ ],
+ "related": [
+  "quest:7905"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Darkmoon Beast Deck"
+ ]
+}

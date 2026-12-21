@@ -1,0 +1,90 @@
+{
+ "key": "quest:7796",
+ "type": "quest",
+ "name": "Additional Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7796
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A Stormwind contact asks you for more runecloth to support the city. Your continued help is valued by Stormwind.",
+ "sections": [
+  {
+   "title": "Stormwind's Need",
+   "body": "Stormwind still needs runecloth, and its contact welcomes another contribution from you. The request is for a stack of twenty pieces. In return, the contact says your continued efforts on Stormwind's behalf will be recognized.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Stormwind need?",
+   "aliases": [
+    "need runecloth",
+    "stormwind cloth",
+    "what do they want"
+   ],
+   "answer": "Stormwind needs runecloth, and the contact asks you for a stack of twenty."
+  },
+  {
+   "q": "Why is Stormwind asking for runecloth?",
+   "aliases": [
+    "why runecloth",
+    "cloth for stormwind",
+    "what's it for"
+   ],
+   "answer": "The contact says Stormwind has a constant need for runecloth and additional resources."
+  },
+  {
+   "q": "How much runecloth is requested?",
+   "aliases": [
+    "how many cloth",
+    "twenty runecloth",
+    "stack size"
+   ],
+   "answer": "The contact asks for a stack of twenty runecloth."
+  },
+  {
+   "q": "Who is this request for?",
+   "aliases": [
+    "who wants cloth",
+    "stormwind contact",
+    "who asks"
+   ],
+   "answer": "The request is made on behalf of Stormwind."
+  },
+  {
+   "q": "What does Stormwind promise in return?",
+   "aliases": [
+    "recognition for cloth",
+    "what do i get",
+    "thanks for runecloth"
+   ],
+   "answer": "The contact says your continued efforts on Stormwind's behalf will be recognized."
+  }
+ ],
+ "angles": [
+  {
+   "target": "faction:Alliance",
+   "text": "Stormwind's contact asks for runecloth to support the city and says your help is valued."
+  }
+ ],
+ "keywords": [
+  "additional runecloth",
+  "cloth",
+  "recognition",
+  "resources",
+  "runecloth",
+  "stormwind"
+ ],
+ "related": [
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Additional Runecloth"
+ ]
+}

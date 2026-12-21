@@ -1,0 +1,68 @@
+{
+ "key": "quest:4105",
+ "type": "quest",
+ "name": "Salve via Gathering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4105
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Cenarion plant salve is prepared to help reclaim Felwood from corruption. The land\u2019s recovery depends on putting it to use in the forest.",
+ "sections": [
+  {
+   "title": "Plant Salve",
+   "body": "The Cenarion Circle has prepared plant salve for the work of reclaiming Felwood. You are given doses to carry into the forest, where they can help purify what has been gathered. Felwood remains corrupted, and reclaiming the land is still at stake.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the salve for?",
+   "aliases": [
+    "salve use",
+    "what does plant salve do",
+    "why salve"
+   ],
+   "answer": "Cenarion plant salve is meant to purify gathered materials and help reclaim Felwood from corruption."
+  },
+  {
+   "q": "Who made the salve?",
+   "aliases": [
+    "who gives salve",
+    "cenarion salve",
+    "salve source"
+   ],
+   "answer": "The salve is identified as Cenarion plant salve."
+  },
+  {
+   "q": "Where should I take the doses?",
+   "aliases": [
+    "where salve",
+    "salve destination",
+    "take salve"
+   ],
+   "answer": "You are told to take the doses into Felwood\u2019s forest."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion",
+  "corruption",
+  "felwood",
+  "plant salve",
+  "purify",
+  "reclaim felwood",
+  "salve via gathering"
+ ],
+ "related": [
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Salve via Gathering"
+ ]
+}

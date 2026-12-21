@@ -1,0 +1,68 @@
+{
+ "key": "quest:7801",
+ "type": "quest",
+ "name": "Additional Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7801
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Darnassus has an ongoing need for runecloth. You can provide another stack and receive recognition for your efforts.",
+ "sections": [
+  {
+   "title": "Darnassus Needs Cloth",
+   "body": "Darnassus still needs runecloth, and you are asked to provide another stack of twenty. Your continuing efforts on behalf of the city will be recognized.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Darnassus need?",
+   "aliases": [
+    "need runecloth",
+    "what cloth",
+    "darnassus supplies"
+   ],
+   "answer": "Darnassus has a constant need for runecloth."
+  },
+  {
+   "q": "How much runecloth is requested?",
+   "aliases": [
+    "how many cloth",
+    "stack size",
+    "runecloth amount"
+   ],
+   "answer": "You are asked for a stack of twenty runecloth."
+  },
+  {
+   "q": "What do I receive for the cloth?",
+   "aliases": [
+    "what for runecloth",
+    "recognition",
+    "cloth reward"
+   ],
+   "answer": "Your continuing efforts on behalf of Darnassus will be recognized."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "additional runecloth",
+  "cloth",
+  "darnassus",
+  "recognition",
+  "runecloth",
+  "stack of twenty"
+ ],
+ "related": [
+  "quest:6031",
+  "zone:darnassus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Additional Runecloth"
+ ]
+}

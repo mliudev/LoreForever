@@ -69,21 +69,28 @@ local function finish(s)
   if not (p and s.model) then return end
   local id = readModel(s)
   if id then
-    s.pending = nil
+    s.pending, s.onMiss = nil, nil
     call(s.model.Hide, s.model)
     call(p, id)
   end
 end
 
 -- Calls fn(model file id) for the unit: at once when the client knows it, else when the model has loaded (or at a
--- last look half a second later). A newer call in the same slot (default "giver") replaces a waiting one.
-function Giver.ModelOf(unit, fn, slot)
+-- last look half a second later). If the client cannot provide a model (no PlayerModel support, or still empty/0 after
+-- half a second), calls optional onMiss() once instead. A newer call in the same slot (default "giver") replaces a
+-- waiting one.
+function Giver.ModelOf(unit, fn, slot, onMiss)
   local s = slotFor(slot or "giver")
   local f = s.model
-  if not f then return end
+  if not f then
+    call(onMiss)
+    return
+  end
+  s.pending, s.onMiss = nil, nil
+  call(f.ClearModel, f)
   call(f.Show, f)
   call(f.SetUnit, f, unit)
-  s.pending = fn
+  s.pending, s.onMiss = fn, onMiss
   local id = readModel(s)
   if id then return finish(s) end
   if not f.__giverHooked then
@@ -93,7 +100,12 @@ function Giver.ModelOf(unit, fn, slot)
   if C_Timer and C_Timer.After then
     call(C_Timer.After, 0.5, function()
       finish(s)
-      if s.pending == fn then s.pending = nil; call(f.Hide, f) end   -- never came: give up on this one
+      if s.pending == fn then
+        local miss = s.onMiss
+        s.pending, s.onMiss = nil, nil
+        call(f.Hide, f)
+        call(miss)
+      end   -- never came: give up on this one
     end)
   end
 end
@@ -120,11 +132,12 @@ end
 -- gender may fill in a moment later.
 function Giver.Identify(unit)
   unit = unit or "npc"
-  local kind, id = Giver.ParseGUID(call(_G.UnitGUID, unit))
+  local guid = call(_G.UnitGUID, unit)
+  local kind, id = Giver.ParseGUID(guid)
   if not kind then return nil end
   -- A secret name (in combat, an instance) errors wherever it is compared or joined, so it isn't kept (LOR-1257).
   local name = call(_G.UnitName, unit)
-  local who = { kind = kind, id = id, name = ns.Context.Usable(name) and type(name) == "string" and name or nil }
+  local who = { kind = kind, id = id, guid = guid, name = ns.Context.Usable(name) and type(name) == "string" and name or nil }
   if kind == "npc" then
     who.sex = Giver.Sex(unit)
     who.ctype = Giver.CreatureType(unit)

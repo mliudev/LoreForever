@@ -1,0 +1,81 @@
+{
+ "key": "quest:6148",
+ "type": "quest",
+ "name": "The Scarlet Oracle, Demetria",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   6148
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Nathanos Blightcaller seeks the Scarlet Oracle, Demetria, as the Scarlet Crusade moves between Tyr's Hand and Stratholme. You are to find and slay her, then report back if you succeed.",
+ "sections": [
+  {
+   "title": "Along the Road",
+   "body": "Nathanos Blightcaller waits for word of Demetria, the Scarlet Oracle, and her entourage. The Scarlet Crusade is on the move somewhere along the road between Tyr's Hand and Stratholme. You are to hunt Demetria down and slay her. If you succeed, return to Nathanos with the news.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Demetria?",
+   "aliases": [
+    "demetria",
+    "scarlet oracle",
+    "oracle demetria"
+   ],
+   "answer": "Demetria is the Scarlet Oracle, and she travels with an entourage along the road between Tyr's Hand and Stratholme."
+  },
+  {
+   "q": "Where can I find Demetria?",
+   "aliases": [
+    "where demetria",
+    "demetria location",
+    "find the oracle"
+   ],
+   "answer": "Demetria and her entourage are somewhere along the road from Tyr's Hand to Stratholme."
+  },
+  {
+   "q": "What does Nathanos want done?",
+   "aliases": [
+    "nathanos demetria",
+    "what to do",
+    "demetria task"
+   ],
+   "answer": "Nathanos Blightcaller wants you to find and slay Demetria, then return to him if you succeed."
+  },
+  {
+   "q": "Why is Nathanos looking for Demetria?",
+   "aliases": [
+    "why demetria",
+    "scarlet crusade moving",
+    "why hunt her"
+   ],
+   "answer": "The Scarlet Crusade is on the move, and Nathanos seeks Demetria along the road between Tyr's Hand and Stratholme."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "demetria",
+  "entourage",
+  "nathanos blightcaller",
+  "scarlet crusade",
+  "scarlet oracle",
+  "stratholme",
+  "tyr's hand"
+ ],
+ "related": [
+  "quest:381",
+  "subzone:tyr-s-hand",
+  "subzone:stratholme-classic",
+  "npc:nathanos-blightcaller",
+  "topic:scarlet-crusade"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Scarlet Oracle, Demetria"
+ ]
+}

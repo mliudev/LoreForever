@@ -7,6 +7,19 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.41.0 (2026-12-21)
+
+- **Upgraded Dwarf Male voices:** replaced all four Dwarf Male voices with new performances across 2,160 quest-giver, greeting, gossip, and book lines.
+
+- **New Dryad voice:** added a dedicated female Dryad voice (81 lines) and matched Dryad NPCs so forest guardians speak in their own voice.
+
+- Corrected lore in 9 entries.
+
+- **Matched NPC greeting voices:** NPCs whose model differs in gender or race from their mapped voice set (such as female Mountaineers and Winter Revelers) now play a voice that matches who you see instead of the wrong one.
+- **Smoother minimap pins:** your active pin now moves smoothly every frame on the minimap instead of stepping at 5 updates a second.
+- **Uninterrupted gossip narration:** gossip now finishes naturally when you close the window or open an unvoiced quest, and yields cleanly when a recorded quest voice or another NPC starts speaking.
+- **Hidden Share button on voiced gossip:** gossip lines Lore Forever already has recorded no longer show the Share this text icon.
+
 ## 1.40.0 (2026-12-19)
 
 - **Complete English quest-giver, gossip & greeting voices:** added 5,675 new English quest-giver, gossip, NPC greeting, and narrator clips plus refreshed story retakes across Azeroth.
