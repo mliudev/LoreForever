@@ -1,0 +1,69 @@
+{
+ "key": "quest:84332",
+ "type": "quest",
+ "name": "A Thane's Gratitude",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84332
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A disembodied voice speaks in your mind when you touch a small chest. The unseen speaker thanks you for how things turned out and offers something they no longer need. Before fading, they leave you with a warning to flee if you ever spot a giant floating necropolis in the distance.",
+ "sections": [
+  {
+   "title": "A Voice from the Chest",
+   "body": "When you lay a hand on the small chest, a disembodied voice echoes inside your head. The speaker thanks you, noting that things did not turn out as you might have expected. To soften any disappointment, they offer you a parting gift they have no further use for. They wish you luck and add one final warning to turn and run if you ever see a giant floating necropolis in the distance.",
+   "spoiler": 0
+  },
+  {
+   "title": "A Lingering Stench",
+   "body": "As the encounter ends, you notice that even the small chest itself reeks of necromantic energy.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is speaking to me from the chest?",
+   "aliases": [
+    "who is the voice",
+    "who talks in my head",
+    "disembodied voice"
+   ],
+   "answer": "You hear only a disembodied voice in your mind when you touch the small chest, and the speaker never gives a name."
+  },
+  {
+   "q": "Why is the voice thanking me?",
+   "aliases": [
+    "why does the voice thank me",
+    "what did I do"
+   ],
+   "answer": "The unseen speaker thanks you for how things turned out, even though it was not what you might have expected, and offers something they no longer need."
+  },
+  {
+   "q": "What does the voice warn me about?",
+   "aliases": [
+    "giant floating necropolis",
+    "what is the warning",
+    "why run away"
+   ],
+   "answer": "The speaker warns you to turn tail and run if you ever see a giant floating necropolis in the distance."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "disembodied voice",
+  "floating necropolis",
+  "necromantic energy",
+  "small chest",
+  "thane's gratitude",
+  "warning"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Thane's Gratitude"
+ ]
+}

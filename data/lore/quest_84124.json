@@ -1,0 +1,67 @@
+{
+ "key": "quest:84124",
+ "type": "quest",
+ "name": "Legacy of Valor",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84124
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The spectral champion has yielded to you and now motions toward the altar. You are to return to the Altar of Reverence, where you once paid honor. Whatever awaits there is ready for you.",
+ "sections": [
+  {
+   "title": "The Champion's Gesture",
+   "body": "The way to the Altar of Reverence lies open before you. Having faced the spectral champion, you must go back to the altar you honored. The spirit's silent motion points you toward what awaits there.",
+   "spoiler": 0
+  },
+  {
+   "title": "Upon the Altar",
+   "body": "On the Altar of Reverence, a majestic two-handed axe of gold and black rests beside a tome of battlefield legends.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do I go after the spectral champion yields?",
+   "aliases": [
+    "where to go",
+    "return to altar",
+    "altar of reverence"
+   ],
+   "answer": "You return to the Altar of Reverence, the altar you honored earlier."
+  },
+  {
+   "q": "Who motions toward the altar?",
+   "aliases": [
+    "who is the champion",
+    "spectral champion"
+   ],
+   "answer": "A spectral champion yields to you and motions toward the Altar of Reverence."
+  },
+  {
+   "q": "What is the Altar of Reverence?",
+   "aliases": [
+    "altar of reverence",
+    "what altar"
+   ],
+   "answer": "It is the altar you honored, to which the spectral champion now directs you to return."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "altar of reverence",
+  "battlefield legends",
+  "legacy of valor",
+  "spectral champion",
+  "two-handed axe"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Legacy of Valor"
+ ]
+}

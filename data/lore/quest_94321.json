@@ -1,0 +1,66 @@
+{
+ "key": "quest:94321",
+ "type": "quest",
+ "name": "Craftsman's Writ: Flask of Chromatic Resistance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94321
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks you for one Flask of Chromatic Resistance. It names the place to bring it and the payment waiting there. You must keep the writ with you to finish the trade.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Someone has written a request for a Flask of Chromatic Resistance in faded ink. The note marks where to bring the flask and promises payment on arrival. It also states that the writ can be passed to another hand, yet you need to carry it yourself when you make the delivery.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "flask of chromatic resistance writ",
+    "what is requested"
+   ],
+   "answer": "The note asks for one Flask of Chromatic Resistance, delivered to the place marked on your map."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the writing at the bottom of the note says the writ is transferable."
+  },
+  {
+   "q": "Do I need to keep the writ with me?",
+   "aliases": [
+    "need writ in bag",
+    "must carry writ",
+    "complete the transaction"
+   ],
+   "answer": "You must have the writ in your possession when you deliver the flask to complete the trade."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "faded ink",
+  "flask of chromatic resistance",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Flask of Chromatic Resistance"
+ ]
+}

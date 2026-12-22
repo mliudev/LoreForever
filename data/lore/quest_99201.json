@@ -1,0 +1,67 @@
+{
+ "key": "quest:99201",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99201
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Xar'ti offers to teach you journeyman raptor riding when you bring enough gold. Once you train with Xar'ti, Zjolnir will give you an armored mount at no cost. After that, you can also buy more armored mounts from Zjolnir.",
+ "sections": [
+  {
+   "title": "Mastering Raptor Riding",
+   "body": "You have returned to Xar'ti, who is ready to teach you journeyman riding. Gather enough gold and speak with Xar'ti to master raptor riding. Once your training is complete, Zjolnir will grant you a free armored mount and let you buy others.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches journeyman riding?",
+   "aliases": [
+    "who is the riding trainer",
+    "where to learn raptor riding",
+    "who is xarti"
+   ],
+   "answer": "Xar'ti teaches journeyman raptor riding. Speak with Xar'ti once you have enough gold for the training."
+  },
+  {
+   "q": "What do I get after training with Xar'ti?",
+   "aliases": [
+    "what does zjolnir give",
+    "free armored mount",
+    "what do you get from zjolnir"
+   ],
+   "answer": "Zjolnir gives you a free armored mount once you have learned journeyman riding from Xar'ti. You can also buy additional armored mounts after that."
+  },
+  {
+   "q": "What do I need to learn journeyman riding?",
+   "aliases": [
+    "requirements for raptor riding",
+    "how to train journeyman riding",
+    "what does xarti need"
+   ],
+   "answer": "You need enough gold to pay for the training. When you have it, speak to Xar'ti to master raptor riding."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armored mount",
+  "journeyman riding",
+  "raptor riding",
+  "swift as the wind",
+  "xar'ti",
+  "zjolnir"
+ ],
+ "related": [
+  "npc:zjolnir"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

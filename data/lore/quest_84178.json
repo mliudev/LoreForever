@@ -1,0 +1,64 @@
+{
+ "key": "quest:84178",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84178
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar in Orgrimmar offers to trade your armor for better pieces. You have already proven yourself reliable to him, and he needs your help with a predicament. For now, he asks you to bring him a Belt of Valor and Gauntlets of Valor.",
+ "sections": [
+  {
+   "title": "An Exchange in Orgrimmar",
+   "body": "Mokvar waits in Orgrimmar with an offer for an adventurer he can trust. He is caught in a predicament, yet he prefers to pay you step by step as you prove your worth. Bring him a Belt of Valor and a set of Gauntlets of Valor to make the first trade. If you both see this through, he promises to make the rest of the pieces available.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the armor?",
+   "aliases": [
+    "who is mokvar",
+    "who wants belt of valor"
+   ],
+   "answer": "Mokvar in Orgrimmar is asking for the armor. He says you have proven reliable, and he trusts you to help him through his predicament."
+  },
+  {
+   "q": "What does Mokvar want me to bring?",
+   "aliases": [
+    "what items does mokvar need",
+    "just compensation items"
+   ],
+   "answer": "Mokvar wants a Belt of Valor and a set of Gauntlets of Valor. He will exchange those two pieces for now."
+  },
+  {
+   "q": "What do I get for helping Mokvar?",
+   "aliases": [
+    "what does mokvar give",
+    "mokvar trade"
+   ],
+   "answer": "Mokvar exchanges your belt and gauntlets first. If you both see this through, he promises to make the rest of the pieces available."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "belt of valor",
+  "gauntlets of valor",
+  "just compensation",
+  "mokvar",
+  "orgrimmar",
+  "valor"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

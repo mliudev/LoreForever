@@ -1,0 +1,75 @@
+{
+ "key": "quest:99039",
+ "type": "quest",
+ "name": "The Path of Frost",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99039
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A lich named Ras Frostwhisper holds a rare sample of Everfrost in Scholomance. You are asked to travel to the isle of Caer Darrow and retrieve that alchemical prize. While inside the Cult of the Damned training grounds, you are also asked to slay Headmaster Gandling and bring back his signet ring.",
+ "sections": [
+  {
+   "title": "Into the Scholomance",
+   "body": "On the isle of Caer Darrow, the Cult of the Damned trains its followers inside the Scholomance. Ras Frostwhisper, a lich, keeps valuable alchemical components there, including Everfrost taken from the Frozen Throne itself. You are sent to enter the school and claim a sample of that Everfrost. Before you leave, you are also asked to strike down the headmaster, Gandling, and take his signet ring as proof of his death.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where is Ras Frostwhisper?",
+   "aliases": [
+    "ras frostwhisper location",
+    "where is everfrost",
+    "where to find ras"
+   ],
+   "answer": "Ras Frostwhisper resides inside Scholomance, on the isle of Caer Darrow."
+  },
+  {
+   "q": "What is the Everfrost Sample?",
+   "aliases": [
+    "what is everfrost",
+    "everfrost sample",
+    "why get everfrost"
+   ],
+   "answer": "It is a valuable alchemical component taken from the Frozen Throne itself, held by the lich Ras Frostwhisper."
+  },
+  {
+   "q": "Who is Gandling?",
+   "aliases": [
+    "headmaster gandling",
+    "gandling signet ring",
+    "who is the headmaster"
+   ],
+   "answer": "Gandling is the headmaster of the Cult of the Damned training grounds in Scholomance. You are asked to slay him and bring back his signet ring as proof."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "caer darrow",
+  "cult of the damned",
+  "everfrost",
+  "everfrost sample",
+  "frozen throne",
+  "gandling",
+  "gandling's signet ring",
+  "path of frost",
+  "ras frostwhisper",
+  "scholomance"
+ ],
+ "related": [
+  "subzone:scholomance-classic",
+  "subzone:caer-darrow",
+  "topic:cult-of-the-damned",
+  "quest:96897",
+  "quest:376"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Path of Frost"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:99216",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99216
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have mastered galestrider riding, and Zephras's finest armored striders are now yours to choose from. Many of these birds have grown since you last saw them, yet they still remember you. Pick the companion that will carry you across the world.",
+ "sections": [
+  {
+   "title": "Choosing Your Strider",
+   "body": "The keeper of Zephras's galestriders has watched your skill grow. Now the fastest and boldest armored striders stand ready for you to inspect. You have an important choice ahead, for this companion will travel beside you far from home. Take your time among the striders and return once you know which one belongs with you.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I offered a new strider?",
+   "aliases": [
+    "why new strider",
+    "galestrider riding",
+    "armored striders"
+   ],
+   "answer": "You have mastered galestrider riding, so the keeper now offers you the finest, fastest, and boldest armored striders."
+  },
+  {
+   "q": "Do these striders know me?",
+   "aliases": [
+    "striders recognize me",
+    "seen these striders before"
+   ],
+   "answer": "Many of the armored striders have grown during your time apart, yet they may still recognize you."
+  },
+  {
+   "q": "What am I supposed to do?",
+   "aliases": [
+    "what to do",
+    "an epic ride quest",
+    "choose strider"
+   ],
+   "answer": "Examine the armored riding striders, pick the one you want to travel the world with, and return to the keeper."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an epic ride",
+  "armored strider",
+  "galestrider",
+  "riding",
+  "strider",
+  "zephras"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

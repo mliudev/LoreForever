@@ -7,6 +7,13 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.42.0 (2026-12-22)
+
+- Corrected lore in 9 entries.
+- Corrected lore in 9 entries.
+
+- **Smaller, calmer live-info indicator:** the star disc now sits in a compact 88×88 px pocket beside your minimap instead of over it, with no animated nebula or twinkling halos and a fixed compact size at 1080p, 1440p and 4K.
+
 ## 1.41.0 (2026-12-21)
 
 - **Upgraded Dwarf Male voices:** replaced all four Dwarf Male voices with new performances across 2,160 quest-giver, greeting, gossip, and book lines.

@@ -1,98 +1,90 @@
--- Willo's sky (LOR-416): how Live game info shows. Rings of stars round Willo in a see-through mist over the minimap
--- (or wherever the player moved it: Sky.Move), which the companion app on this PC reads the 45 bytes of Strip.Payload
--- from, by which stars shine (companion/lore_companion/sky.py has the format). Strip.lua decides when it shows
--- (Strip.Showing) and drives the repaints; it replaced the block of coloured squares in the corner in 0.18.0.
+-- Willo's sky (LOR-416, LOR-1878): how Live game info shows. A compact 44 x 44u Pocket Star-Chart Micro-Disc beside
+-- the minimap (or wherever the player moved it: Sky.Move), which the companion app on this PC reads the 45 bytes of
+-- Strip.Payload from, by which stars shine (companion/lore_companion/sky.py COMPACT_44 has the format). Strip.lua
+-- decides when it shows (Strip.Showing) and drives the repaints; it replaced the corner block in 0.18.0 and moved to
+-- the compact S1B/S2A/S3A Micro-Disc in LOR-1878.
 --
--- The sky is a disc U sky units across; a unit is a whole number of screen pixels (Sky.Place: as big as the minimap
--- allows, at least 2), and the sky sits on whole pixels, so every core is exact:
---   GUIDES  3 sparkles of 3 x 3 units on the rim, a white cross on a dark lens that covers its corners: the companion
---           finds the sky by them (white cross cells, black corner cells)
---   SLOTS   488 star spots on 10 rings round the wisp, each a 1 x 1 unit core at (X, Y) hundredths of a unit: a white
---           star for 1, a dim one for 0. The 45 bytes, then PARITY Reed-Solomon bytes (GF(256), polynomial 0x11D),
---           XORed with WHITEN, high bit first
--- On or off, not colours, so the game's colour-blind filter, gamma and HDR can't change what's read. Every core is
--- solid, lit or dim, so the map under the see-through mist can't change it either. The mist, the wisp and the stars'
--- halos are drawn under the cores and animate; the cores only change when the bytes do. The art is ours, at full
--- resolution (Media/Sky, made by scripts/sky_textures.py).
+-- The sky is a disc U sky units across; a unit is a fixed integer physical pixel pitch (UNIT = 2 -> 88 x 88 physical
+-- px across 1080p, 1440p and 4K, snapped via px = UIParent:GetHeight() / physicalHeight), so every core is exact:
+--   GUIDES  3 sparkles of 3 x 3 units on the rim, a bright cross on solid opaque dark corners over a dark lens: the
+--           companion finds the sky by them (white cross cells, black corner cells)
+--   SLOTS   488 star spots on 11 rings round the center Moonwell wisp, each a 1 x 1 unit core at (X, Y) hundredths of
+--           a unit: calm moonlit silver (#d2dcf0) for 1, deep midnight slate (#131b2e) for 0. The 45 bytes, then
+--           PARITY Reed-Solomon bytes (GF(256), polynomial 0x11D), XORed with WHITEN, high bit first
+-- On or off, not colours, so the game's colour-blind filter, gamma and HDR can't change what's read. Every core and
+-- finder cell is alpha = 1.0 opaque over the opaque #070b18 disc backing, so snow or dark terrain underneath can't
+-- bleed through. Quiet Arcane finish (S2A): no 20 FPS animated nebula, orbiting motes, or twinkling star halos. The
+-- art is ours, at full resolution (Media/Sky, made by scripts/sky_textures.py).
 
 local _, ns = ...
 local Sky = {}
 ns.Sky = Sky
 local L = ns.L
 
-Sky.U = 60
-Sky.GUIDES = { { 28, 1 }, { 52, 42 }, { 5, 42 } }
+Sky.U = 44
+Sky.GUIDES = { { 20, 1 }, { 38, 30 }, { 3, 30 } }
 Sky.SLOTS = {
-  { 3690, 2950 }, { 3660, 3158 }, { 3573, 3350 }, { 3435, 3509 }, { 3257, 3623 }, { 3055, 3682 }, { 2845, 3682 },
-  { 2643, 3623 }, { 2465, 3509 }, { 2327, 3350 }, { 2240, 3158 }, { 2210, 2950 }, { 2240, 2742 }, { 2327, 2550 },
-  { 2465, 2391 }, { 2643, 2277 }, { 2845, 2218 }, { 3055, 2218 }, { 3257, 2277 }, { 3435, 2391 }, { 3573, 2550 },
-  { 3660, 2742 }, { 3677, 3562 }, { 3522, 3708 }, { 3339, 3817 }, { 3136, 3882 }, { 2925, 3900 }, { 2714, 3870 },
-  { 2515, 3795 }, { 2338, 3677 }, { 2192, 3522 }, { 2083, 3339 }, { 2018, 3136 }, { 2000, 2925 }, { 2030, 2714 },
-  { 2105, 2515 }, { 2223, 2338 }, { 2378, 2192 }, { 2561, 2083 }, { 2764, 2018 }, { 2975, 2000 }, { 3186, 2030 },
-  { 3385, 2105 }, { 3562, 2223 }, { 3708, 2378 }, { 3817, 2561 }, { 3882, 2764 }, { 3900, 2975 }, { 3870, 3186 },
-  { 3795, 3385 }, { 3147, 4093 }, { 2934, 4110 }, { 2721, 4087 }, { 2516, 4026 }, { 2326, 3928 }, { 2157, 3796 },
-  { 2015, 3636 }, { 1904, 3452 }, { 1830, 3252 }, { 1794, 3041 }, { 1797, 2827 }, { 1839, 2617 }, { 1919, 2418 },
-  { 2034, 2238 }, { 2181, 2082 }, { 2353, 1955 }, { 2546, 1863 }, { 2753, 1807 }, { 2966, 1790 }, { 3179, 1813 },
-  { 3384, 1874 }, { 3574, 1972 }, { 3743, 2104 }, { 3885, 2264 }, { 3996, 2448 }, { 4070, 2648 }, { 4106, 2859 },
-  { 4103, 3073 }, { 4061, 3283 }, { 3981, 3482 }, { 3866, 3662 }, { 3719, 3818 }, { 3547, 3945 }, { 3354, 4037 },
-  { 2258, 4133 }, { 2082, 4010 }, { 1927, 3861 }, { 1797, 3690 }, { 1695, 3500 }, { 1625, 3297 }, { 1587, 3086 },
-  { 1582, 2871 }, { 1612, 2658 }, { 1674, 2452 }, { 1767, 2258 }, { 1890, 2082 }, { 2039, 1927 }, { 2210, 1797 },
-  { 2400, 1695 }, { 2603, 1625 }, { 2814, 1587 }, { 3029, 1582 }, { 3242, 1612 }, { 3448, 1674 }, { 3642, 1767 },
-  { 3818, 1890 }, { 3973, 2039 }, { 4103, 2210 }, { 4205, 2400 }, { 4275, 2603 }, { 4313, 2814 }, { 4318, 3029 },
-  { 4288, 3242 }, { 4226, 3448 }, { 4133, 3642 }, { 4010, 3818 }, { 3861, 3973 }, { 3690, 4103 }, { 3500, 4205 },
-  { 3297, 4275 }, { 3086, 4313 }, { 2871, 4318 }, { 2658, 4288 }, { 2452, 4226 }, { 1461, 3479 }, { 1404, 3276 },
-  { 1374, 3067 }, { 1373, 2856 }, { 1399, 2647 }, { 1454, 2443 }, { 1535, 2248 }, { 1641, 2065 }, { 1770, 1899 },
-  { 1921, 1751 }, { 2090, 1625 }, { 2274, 1522 }, { 2471, 1444 }, { 2676, 1394 }, { 2886, 1371 }, { 3097, 1377 },
-  { 3305, 1410 }, { 3507, 1471 }, { 3699, 1559 }, { 3878, 1671 }, { 4040, 1806 }, { 4183, 1962 }, { 4303, 2135 },
-  { 4400, 2322 }, { 4471, 2521 }, { 4514, 2728 }, { 4530, 2938 }, { 4517, 3149 }, { 4477, 3356 }, { 4409, 3556 },
-  { 4315, 3745 }, { 4197, 3920 }, { 4057, 4078 }, { 3897, 4215 }, { 3720, 4330 }, { 3529, 4420 }, { 3328, 4484 },
-  { 3120, 4521 }, { 2909, 4529 }, { 2699, 4510 }, { 2493, 4462 }, { 2296, 4388 }, { 2110, 4288 }, { 1939, 4164 },
-  { 1786, 4018 }, { 1654, 3854 }, { 1545, 3673 }, { 1274, 2322 }, { 1360, 2128 }, { 1468, 1946 }, { 1597, 1778 },
-  { 1745, 1626 }, { 1910, 1493 }, { 2090, 1380 }, { 2282, 1289 }, { 2483, 1222 }, { 2691, 1179 }, { 2902, 1161 },
-  { 3114, 1168 }, { 3324, 1199 }, { 3528, 1256 }, { 3724, 1336 }, { 3910, 1439 }, { 4082, 1563 }, { 4238, 1707 },
-  { 4376, 1868 }, { 4494, 2044 }, { 4590, 2233 }, { 4663, 2432 }, { 4713, 2638 }, { 4737, 2849 }, { 4737, 3061 },
-  { 4711, 3271 }, { 4661, 3477 }, { 4586, 3676 }, { 4489, 3865 }, { 4370, 4040 }, { 4231, 4200 }, { 4074, 4343 },
-  { 3901, 4466 }, { 3715, 4568 }, { 3519, 4647 }, { 3314, 4703 }, { 3104, 4733 }, { 2892, 4739 }, { 2681, 4720 },
-  { 2473, 4675 }, { 2273, 4607 }, { 2081, 4515 }, { 1902, 4401 }, { 1738, 4267 }, { 1591, 4115 }, { 1463, 3946 },
-  { 1355, 3763 }, { 1270, 3569 }, { 1209, 3366 }, { 1172, 3157 }, { 1160, 2945 }, { 1173, 2733 }, { 1211, 2525 },
-  { 1969, 1207 }, { 2160, 1113 }, { 2360, 1039 }, { 2567, 987 }, { 2777, 957 }, { 2990, 950 }, { 3202, 966 },
-  { 3412, 1004 }, { 3616, 1064 }, { 3813, 1146 }, { 4000, 1248 }, { 4175, 1369 }, { 4336, 1508 }, { 4481, 1663 },
-  { 4609, 1834 }, { 4719, 2016 }, { 4808, 2210 }, { 4876, 2411 }, { 4922, 2619 }, { 4946, 2830 }, { 4948, 3043 },
-  { 4927, 3255 }, { 4883, 3464 }, { 4817, 3666 }, { 4731, 3861 }, { 4624, 4045 }, { 4498, 4216 }, { 4355, 4374 },
-  { 4195, 4515 }, { 4022, 4638 }, { 3836, 4743 }, { 3641, 4827 }, { 3437, 4890 }, { 3228, 4931 }, { 3016, 4949 },
-  { 2803, 4945 }, { 2592, 4918 }, { 2385, 4869 }, { 2184, 4798 }, { 1992, 4706 }, { 1811, 4594 }, { 1643, 4464 },
-  { 1489, 4316 }, { 1352, 4153 }, { 1234, 3977 }, { 1134, 3788 }, { 1055, 3591 }, { 998, 3386 }, { 963, 3176 },
-  { 950, 2963 }, { 960, 2750 }, { 992, 2540 }, { 1047, 2334 }, { 1123, 2136 }, { 1220, 1946 }, { 1337, 1768 },
-  { 1472, 1603 }, { 1623, 1454 }, { 1790, 1321 }, { 3362, 779 }, { 3567, 828 }, { 3766, 896 }, { 3957, 983 },
-  { 4140, 1088 }, { 4311, 1209 }, { 4471, 1346 }, { 4616, 1498 }, { 4747, 1663 }, { 4861, 1840 }, { 4958, 2026 },
-  { 5036, 2221 }, { 5096, 2423 }, { 5137, 2629 }, { 5157, 2839 }, { 5158, 3049 }, { 5138, 3258 }, { 5099, 3465 },
-  { 5040, 3667 }, { 4963, 3862 }, { 4867, 4050 }, { 4754, 4227 }, { 4624, 4393 }, { 4480, 4545 }, { 4321, 4683 },
-  { 4150, 4806 }, { 3968, 4911 }, { 3777, 4999 }, { 3579, 5069 }, { 3374, 5119 }, { 3166, 5149 }, { 2956, 5160 },
-  { 2746, 5151 }, { 2538, 5121 }, { 2333, 5072 }, { 2134, 5004 }, { 1943, 4917 }, { 1760, 4812 }, { 1589, 4691 },
-  { 1429, 4554 }, { 1284, 4402 }, { 1153, 4237 }, { 1039, 4060 }, { 942, 3874 }, { 864, 3679 }, { 804, 3477 },
-  { 763, 3271 }, { 743, 3061 }, { 742, 2851 }, { 762, 2642 }, { 801, 2435 }, { 860, 2233 }, { 937, 2038 },
-  { 1033, 1850 }, { 1146, 1673 }, { 1276, 1507 }, { 1420, 1355 }, { 1579, 1217 }, { 1750, 1094 }, { 1932, 989 },
-  { 2123, 901 }, { 2321, 831 }, { 2526, 781 }, { 2734, 751 }, { 2944, 740 }, { 3154, 749 }, { 4827, 1422 },
-  { 4953, 1592 }, { 5064, 1771 }, { 5158, 1960 }, { 5236, 2156 }, { 5297, 2359 }, { 5339, 2565 }, { 5364, 2775 },
-  { 5370, 2986 }, { 5357, 3197 }, { 5327, 3406 }, { 5278, 3611 }, { 5211, 3812 }, { 5128, 4005 }, { 4911, 4368 },
-  { 4780, 4533 }, { 4635, 4687 }, { 4478, 4827 }, { 4308, 4953 }, { 4129, 5064 }, { 3940, 5158 }, { 3744, 5236 },
-  { 3541, 5297 }, { 3335, 5339 }, { 3125, 5364 }, { 2914, 5370 }, { 2703, 5357 }, { 2494, 5327 }, { 2289, 5278 },
-  { 2088, 5211 }, { 1895, 5128 }, { 1709, 5027 }, { 1532, 4911 }, { 1367, 4780 }, { 1213, 4635 }, { 1073, 4478 },
-  { 947, 4308 }, { 742, 3940 }, { 664, 3744 }, { 603, 3541 }, { 561, 3335 }, { 536, 3125 }, { 530, 2914 },
-  { 543, 2703 }, { 573, 2494 }, { 622, 2289 }, { 689, 2088 }, { 772, 1895 }, { 873, 1709 }, { 989, 1532 },
-  { 1120, 1367 }, { 1265, 1213 }, { 1422, 1073 }, { 1592, 947 }, { 1771, 836 }, { 1960, 742 }, { 2156, 664 },
-  { 2359, 603 }, { 2565, 561 }, { 2775, 536 }, { 2986, 530 }, { 3197, 543 }, { 3406, 573 }, { 3611, 622 },
-  { 3812, 689 }, { 4005, 772 }, { 4191, 873 }, { 4368, 989 }, { 4533, 1120 }, { 4687, 1265 }, { 5580, 2994 },
-  { 5568, 3206 }, { 5538, 3415 }, { 5493, 3622 }, { 5430, 3825 }, { 5026, 4565 }, { 4889, 4727 }, { 4740, 4877 },
-  { 4579, 5015 }, { 4407, 5139 }, { 4227, 5249 }, { 4037, 5345 }, { 3841, 5424 }, { 3639, 5488 }, { 3433, 5535 },
-  { 3223, 5566 }, { 3012, 5579 }, { 2800, 5576 }, { 2589, 5555 }, { 2381, 5518 }, { 2176, 5464 }, { 1976, 5393 },
-  { 1783, 5307 }, { 1597, 5205 }, { 1420, 5089 }, { 1253, 4959 }, { 1097, 4816 }, { 952, 4661 }, { 513, 3940 },
-  { 442, 3741 }, { 386, 3536 }, { 347, 3328 }, { 325, 3118 }, { 320, 2906 }, { 332, 2694 }, { 362, 2485 },
-  { 407, 2278 }, { 470, 2075 }, { 548, 1879 }, { 642, 1689 }, { 751, 1507 }, { 874, 1335 }, { 1011, 1173 },
-  { 1160, 1023 }, { 1321, 885 }, { 1493, 761 }, { 1673, 651 }, { 1863, 555 }, { 2059, 476 }, { 2261, 412 },
-  { 2467, 365 }, { 3311, 345 }, { 3519, 382 }, { 3724, 436 }, { 3924, 507 }, { 4117, 593 }, { 4303, 695 },
-  { 4480, 811 }, { 4647, 941 }, { 4803, 1084 }, { 4948, 1239 }, { 5079, 1406 }, { 5196, 1582 }, { 5299, 1767 },
-  { 5387, 1960 }, { 5458, 2159 }, { 5514, 2364 }, { 5553, 2572 }, { 5575, 2782 }
+  { 2505, 2150 }, { 2474, 2294 }, { 2388, 2414 }, { 2260, 2488 }, { 2113, 2503 }, { 1973, 2457 }, { 1863, 2359 }, { 1803, 2224 },
+  { 1803, 2076 }, { 1863, 1941 }, { 1972, 1843 }, { 2113, 1797 }, { 2260, 1812 }, { 2388, 1886 }, { 2474, 2006 }, { 2643, 2265 },
+  { 2587, 2406 }, { 2492, 2523 }, { 2367, 2607 }, { 2223, 2651 }, { 2072, 2650 }, { 1928, 2605 }, { 1804, 2519 }, { 1710, 2401 },
+  { 1656, 2260 }, { 1645, 2109 }, { 1680, 1962 }, { 1756, 1832 }, { 1867, 1730 }, { 2003, 1665 }, { 2153, 1644 }, { 2302, 1667 },
+  { 2438, 1733 }, { 2548, 1837 }, { 2622, 1968 }, { 2655, 2115 }, { 2739, 2442 }, { 2656, 2570 }, { 2546, 2675 }, { 2414, 2752 },
+  { 2268, 2797 }, { 2115, 2807 }, { 1965, 2781 }, { 1824, 2721 }, { 1701, 2631 }, { 1603, 2514 }, { 1533, 2378 }, { 1497, 2230 },
+  { 1496, 2077 }, { 1531, 1928 }, { 1599, 1792 }, { 1696, 1674 }, { 1818, 1582 }, { 1958, 1521 }, { 2108, 1494 }, { 2261, 1502 },
+  { 2407, 1545 }, { 2540, 1620 }, { 2651, 1725 }, { 2736, 1852 }, { 2789, 1995 }, { 2808, 2146 }, { 2791, 2298 }, { 2774, 2665 },
+  { 2665, 2774 }, { 2538, 2860 }, { 2396, 2920 }, { 2246, 2953 }, { 2092, 2957 }, { 1941, 2931 }, { 1797, 2878 }, { 1665, 2798 },
+  { 1552, 2694 }, { 1459, 2571 }, { 1392, 2433 }, { 1352, 2284 }, { 1341, 2131 }, { 1360, 1978 }, { 1406, 1832 }, { 1480, 1697 },
+  { 1578, 1578 }, { 1696, 1480 }, { 1831, 1406 }, { 1978, 1360 }, { 2131, 1341 }, { 2284, 1352 }, { 2433, 1392 }, { 2571, 1459 },
+  { 2694, 1551 }, { 2797, 1665 }, { 2878, 1796 }, { 2931, 1940 }, { 2957, 2092 }, { 2953, 2246 }, { 2921, 2396 }, { 2860, 2538 },
+  { 2732, 2914 }, { 2605, 2996 }, { 2467, 3056 }, { 2321, 3095 }, { 2172, 3110 }, { 2021, 3102 }, { 1874, 3070 }, { 1733, 3015 },
+  { 1603, 2939 }, { 1486, 2844 }, { 1386, 2732 }, { 1304, 2605 }, { 1244, 2467 }, { 1205, 2321 }, { 1190, 2172 }, { 1198, 2021 },
+  { 1230, 1874 }, { 1285, 1733 }, { 1361, 1603 }, { 1456, 1486 }, { 1568, 1386 }, { 1695, 1304 }, { 1833, 1244 }, { 1979, 1205 },
+  { 2128, 1190 }, { 2279, 1198 }, { 2426, 1230 }, { 2567, 1285 }, { 2697, 1361 }, { 2814, 1456 }, { 2914, 1568 }, { 2996, 1695 },
+  { 3056, 1833 }, { 3095, 1979 }, { 3110, 2128 }, { 3102, 2279 }, { 3070, 2426 }, { 3015, 2567 }, { 2939, 2697 }, { 2844, 2814 },
+  { 2604, 3165 }, { 2462, 3217 }, { 2313, 3249 }, { 2162, 3261 }, { 2011, 3253 }, { 1862, 3224 }, { 1718, 3174 }, { 1583, 3106 },
+  { 1458, 3020 }, { 1346, 2918 }, { 1249, 2801 }, { 1169, 2672 }, { 1107, 2534 }, { 1064, 2388 }, { 1042, 2238 }, { 1040, 2086 },
+  { 1059, 1936 }, { 1099, 1789 }, { 1158, 1650 }, { 1235, 1519 }, { 1329, 1400 }, { 1439, 1296 }, { 1562, 1207 }, { 1696, 1135 },
+  { 1838, 1083 }, { 1987, 1051 }, { 2138, 1039 }, { 2289, 1047 }, { 2438, 1076 }, { 2582, 1126 }, { 2717, 1194 }, { 2842, 1280 },
+  { 2954, 1382 }, { 3051, 1499 }, { 3131, 1628 }, { 3193, 1766 }, { 3236, 1912 }, { 3258, 2062 }, { 3260, 2214 }, { 3241, 2364 },
+  { 3201, 2511 }, { 3142, 2650 }, { 3065, 2781 }, { 2971, 2900 }, { 2861, 3004 }, { 2738, 3093 }, { 2389, 3390 }, { 2238, 3410 },
+  { 2086, 3411 }, { 1934, 3394 }, { 1786, 3359 }, { 1643, 3306 }, { 1507, 3237 }, { 1381, 3151 }, { 1266, 3051 }, { 1163, 2938 },
+  { 1076, 2814 }, { 1003, 2679 }, { 948, 2537 }, { 910, 2389 }, { 890, 2238 }, { 889, 2086 }, { 906, 1934 }, { 941, 1786 },
+  { 994, 1643 }, { 1063, 1507 }, { 1149, 1381 }, { 1249, 1266 }, { 1362, 1163 }, { 1486, 1076 }, { 1621, 1003 }, { 1763, 948 },
+  { 1911, 910 }, { 2062, 890 }, { 2214, 889 }, { 2366, 906 }, { 2514, 941 }, { 2657, 994 }, { 2793, 1063 }, { 2919, 1149 },
+  { 3034, 1249 }, { 3137, 1362 }, { 3224, 1486 }, { 3297, 1621 }, { 3352, 1763 }, { 3390, 1911 }, { 3410, 2062 }, { 3411, 2214 },
+  { 3394, 2366 }, { 3359, 2514 }, { 3306, 2657 }, { 3237, 2793 }, { 3151, 2919 }, { 3051, 3034 }, { 2938, 3137 }, { 2814, 3224 },
+  { 2679, 3297 }, { 2537, 3352 }, { 2095, 3563 }, { 1942, 3549 }, { 1792, 3518 }, { 1646, 3471 }, { 1506, 3409 }, { 1374, 3332 },
+  { 1251, 3241 }, { 1138, 3138 }, { 1037, 3023 }, { 949, 2897 }, { 876, 2763 }, { 817, 2622 }, { 774, 2475 }, { 747, 2324 },
+  { 736, 2171 }, { 742, 2018 }, { 765, 1867 }, { 803, 1719 }, { 858, 1576 }, { 928, 1439 }, { 1012, 1311 }, { 1109, 1193 },
+  { 1219, 1086 }, { 1339, 992 }, { 1469, 911 }, { 1607, 844 }, { 1751, 793 }, { 1900, 758 }, { 2052, 739 }, { 2205, 737 },
+  { 2358, 751 }, { 2508, 782 }, { 2654, 829 }, { 2794, 891 }, { 2926, 968 }, { 3049, 1059 }, { 3162, 1162 }, { 3263, 1277 },
+  { 3351, 1403 }, { 3424, 1537 }, { 3483, 1678 }, { 3526, 1825 }, { 3553, 1976 }, { 3564, 2129 }, { 3558, 2282 }, { 3535, 2433 },
+  { 3497, 2581 }, { 3442, 2724 }, { 3372, 2861 }, { 3288, 2989 }, { 3191, 3107 }, { 3081, 3214 }, { 2961, 3308 }, { 2831, 3389 },
+  { 2693, 3456 }, { 2549, 3507 }, { 2400, 3542 }, { 2248, 3561 }, { 1734, 3659 }, { 1590, 3612 }, { 1451, 3551 }, { 1320, 3477 },
+  { 1195, 3391 }, { 1080, 3293 }, { 975, 3184 }, { 880, 3066 }, { 798, 2939 }, { 728, 2805 }, { 672, 2665 }, { 629, 2519 },
+  { 600, 2371 }, { 586, 2220 }, { 587, 2069 }, { 602, 1919 }, { 631, 1770 }, { 675, 1625 }, { 733, 1486 }, { 803, 1352 },
+  { 887, 1226 }, { 982, 1108 }, { 1088, 1000 }, { 1204, 903 }, { 1329, 817 }, { 1461, 744 }, { 1600, 684 }, { 1744, 638 },
+  { 1892, 606 }, { 2042, 588 }, { 2193, 585 }, { 2344, 597 }, { 2493, 623 }, { 2639, 663 }, { 2780, 717 }, { 2915, 784 },
+  { 3044, 865 }, { 3163, 957 }, { 3274, 1060 }, { 3374, 1174 }, { 3462, 1297 }, { 3539, 1427 }, { 3602, 1565 }, { 3652, 1707 },
+  { 3687, 1854 }, { 3709, 2004 }, { 3715, 2155 }, { 3708, 2306 }, { 3685, 2456 }, { 3649, 2603 }, { 3598, 2745 }, { 3534, 2882 },
+  { 3457, 3012 }, { 3367, 3134 }, { 3267, 3247 }, { 3155, 3350 }, { 3035, 3441 }, { 2906, 3521 }, { 2770, 3587 }, { 2629, 3640 },
+  { 2483, 3680 }, { 2333, 3705 }, { 2183, 3715 }, { 2031, 3711 }, { 1881, 3692 }, { 1328, 3657 }, { 1198, 3579 }, { 1076, 3489 },
+  { 962, 3389 }, { 857, 3279 }, { 762, 3160 }, { 546, 2761 }, { 498, 2616 }, { 463, 2469 }, { 442, 2318 }, { 433, 2167 },
+  { 439, 2015 }, { 457, 1864 }, { 489, 1716 }, { 534, 1570 }, { 592, 1430 }, { 661, 1295 }, { 743, 1167 }, { 835, 1046 },
+  { 938, 934 }, { 1050, 832 }, { 1171, 740 }, { 1299, 659 }, { 1434, 590 }, { 1575, 532 }, { 1720, 488 }, { 1869, 456 },
+  { 2323, 442 }, { 2473, 464 }, { 2621, 499 }, { 2765, 547 }, { 2904, 608 }, { 3038, 681 }, { 3164, 765 }, { 3283, 860 },
+  { 3392, 965 }, { 3492, 1079 }, { 3581, 1202 }, { 3660, 1332 }, { 3726, 1469 }, { 3780, 1611 }, { 3821, 1757 }, { 3849, 1906 },
+  { 3864, 2058 }, { 3866, 2209 }, { 3854, 2361 }, { 3828, 2511 }, { 3790, 2657 }, { 3739, 2800 }, { 3512, 3194 }, { 3415, 3311 },
+  { 3307, 3418 }, { 3191, 3515 }, { 3066, 3602 }, { 2934, 3677 }, { 2796, 3741 }, { 2653, 3791 }, { 2506, 3829 }, { 2356, 3854 },
+  { 2205, 3866 }, { 2053, 3864 }, { 1902, 3849 }, { 1752, 3820 }, { 1606, 3778 }, { 1465, 3724 }, { 905, 3543 }, { 797, 3438 },
+  { 698, 3325 }, { 354, 2662 }, { 318, 2516 }, { 295, 2367 }, { 283, 2217 }, { 284, 2067 }, { 297, 1917 }, { 321, 1769 },
+  { 358, 1623 }, { 406, 1480 }, { 466, 1342 }, { 536, 1209 }, { 617, 1082 }, { 708, 962 }, { 808, 850 }, { 917, 747 },
+  { 1034, 652 }, { 1158, 567 }, { 1289, 492 }, { 1425, 428 }, { 1566, 376 }, { 1711, 334 }, { 2457, 307 }, { 2605, 338 },
+  { 2749, 381 }, { 2889, 435 }, { 3025, 500 }, { 3155, 575 }, { 3278, 661 }, { 3395, 757 }, { 3503, 862 }, { 3602, 975 },
+  { 3692, 1095 }, { 3772, 1223 }, { 3841, 1356 }, { 3899, 1495 }, { 3946, 1638 }, { 3982, 1784 }, { 4005, 1933 }, { 4017, 2083 },
+  { 4016, 2233 }, { 4003, 2383 }, { 3979, 2531 }, { 3942, 2677 }, { 3592, 3338 }, { 3492, 3450 }, { 3383, 3553 }, { 3266, 3648 },
+  { 3142, 3733 }, { 3011, 3808 }, { 2875, 3872 }, { 2734, 3924 }, { 2589, 3966 }, { 2442, 3995 }, { 2292, 4013 }, { 2142, 4018 },
+  { 1992, 4011 }, { 1843, 3993 }, { 1695, 3962 }, { 1551, 3919 }, { 1411, 3865 }, { 1275, 3800 }, { 1145, 3725 }, { 1022, 3639 }
 }
 Sky.PAYLOAD, Sky.PARITY = 45, 16   -- Strip.Payload's bytes, then the repair bytes: 488 bits, one a star
 Sky.WHITEN = {
@@ -100,41 +92,44 @@ Sky.WHITEN = {
   165, 138, 12, 41, 213, 231, 58, 9, 147, 243, 215, 231, 53, 140, 93, 206, 253, 73, 168, 83, 205, 242, 179, 161,
   252, 191, 183, 57, 137, 44, 209, 80, 149, 50, 229, 134, 104
 }
--- The outer ring (LOR-557, since 0.19): 72 more star spots on an 11th ring outside the 10, clear of the guides, with
+-- The outer ring (LOR-557, since 0.19): 72 more star spots on a 12th ring outside the 11, clear of the guides, with
 -- a Reed-Solomon block of their own: RING_DATA bytes (Strip.SetRing) then RING_PARITY repair bytes, XORed with
 -- RING_WHITEN, high bit first. Older companions never look at them, so the 45 bytes and format 2 stay as they are.
 Sky.RING = {
-  { 3237, 125 }, { 3466, 157 }, { 3692, 209 }, { 3913, 278 }, { 4127, 365 }, { 4334, 470 }, { 4531, 591 },
-  { 4718, 728 }, { 4893, 879 }, { 5056, 1044 }, { 5204, 1222 }, { 5337, 1411 }, { 5455, 1611 }, { 5555, 1819 },
-  { 5639, 2035 }, { 5704, 2258 }, { 5752, 2484 }, { 5780, 2714 }, { 5790, 2945 }, { 5781, 3177 }, { 5753, 3407 },
-  { 5707, 3633 }, { 5642, 3856 }, { 5559, 4072 }, { 5233, 4639 }, { 5089, 4818 }, { 4930, 4986 }, { 4759, 5140 },
-  { 4575, 5279 }, { 4381, 5403 }, { 4177, 5511 }, { 3965, 5602 }, { 3746, 5676 }, { 3523, 5732 }, { 3295, 5769 },
-  { 3065, 5788 }, { 2835, 5788 }, { 2605, 5769 }, { 2377, 5732 }, { 2154, 5676 }, { 1935, 5602 }, { 1723, 5511 },
-  { 1519, 5403 }, { 1325, 5279 }, { 1141, 5140 }, { 970, 4986 }, { 811, 4818 }, { 667, 4639 }, { 341, 4072 },
-  { 260, 3860 }, { 196, 3642 }, { 149, 3420 }, { 121, 3195 }, { 110, 2968 }, { 118, 2741 }, { 143, 2515 },
-  { 187, 2292 }, { 249, 2074 }, { 327, 1861 }, { 423, 1655 }, { 534, 1457 }, { 661, 1269 }, { 803, 1091 },
-  { 958, 926 }, { 1126, 773 }, { 1306, 634 }, { 1496, 510 }, { 1696, 402 }, { 1903, 310 }, { 2118, 235 },
-  { 2337, 177 }, { 2561, 137 }
+  { 2451, 153 }, { 2599, 181 }, { 2745, 220 }, { 2888, 270 }, { 3026, 330 }, { 3160, 401 }, { 3288, 481 }, { 3409, 571 },
+  { 3524, 669 }, { 3631, 776 }, { 3729, 891 }, { 3819, 1012 }, { 3899, 1140 }, { 3970, 1274 }, { 4030, 1412 }, { 4080, 1555 },
+  { 4119, 1701 }, { 4147, 1849 }, { 4164, 1999 }, { 4170, 2150 }, { 4164, 2301 }, { 4147, 2451 }, { 4119, 2599 }, { 4080, 2745 },
+  { 3729, 3409 }, { 3631, 3524 }, { 3524, 3631 }, { 3409, 3729 }, { 3288, 3819 }, { 3160, 3899 }, { 3026, 3970 }, { 2888, 4030 },
+  { 2745, 4080 }, { 2599, 4119 }, { 2451, 4147 }, { 2301, 4164 }, { 2150, 4170 }, { 1999, 4164 }, { 1849, 4147 }, { 1701, 4119 },
+  { 1555, 4080 }, { 1412, 4030 }, { 1274, 3970 }, { 1140, 3899 }, { 1012, 3819 }, { 891, 3729 }, { 776, 3631 }, { 669, 3524 },
+  { 571, 3409 }, { 220, 2745 }, { 181, 2599 }, { 153, 2451 }, { 136, 2301 }, { 130, 2150 }, { 136, 1999 }, { 153, 1849 },
+  { 181, 1701 }, { 220, 1555 }, { 270, 1412 }, { 330, 1274 }, { 401, 1140 }, { 481, 1012 }, { 571, 891 }, { 669, 776 },
+  { 776, 669 }, { 891, 571 }, { 1012, 481 }, { 1140, 401 }, { 1274, 330 }, { 1412, 270 }, { 1555, 220 }, { 1701, 181 }
 }
 Sky.RING_WHITEN = { 12, 52, 131, 207, 97, 90, 201, 9, 62 }
 Sky.RING_DATA, Sky.RING_PARITY = 5, 4
 Sky.WHITE_CELLS = { { 1, 0 }, { 0, 1 }, { 1, 1 }, { 2, 1 }, { 1, 2 } }
 Sky.BLACK_CELLS = { { 0, 0 }, { 2, 0 }, { 0, 2 }, { 2, 2 } }
 local U = Sky.U
--- FILL: the share of the minimap's round map (191 of its 198 units across) the sky covers, so at 1080p with the
--- default interface size a unit is 3 pixels (it was 2 until 0.19, with 0.9 of the whole minimap).
-local MIN_UNIT, MAX_UNIT, ROUND, FILL = 2, 8, 191 / 198, 0.95
+-- Locked S1B/S3A physical unit cap: 2 physical pixels per sky unit (88 x 88 physical px at 1080p, 1440p and 4K),
+-- decoupled from Minimap:GetWidth() so 4K never balloons to 300 x 300 px.
+local UNIT = 2
 local MEDIA = "Interface\\AddOns\\LoreForever\\Media\\Sky\\"   -- our own art (scripts/sky_textures.py)
-local FPS = 20
 
--- The look (LOR-531, Mike's pick: a star chart): a thin see-through wash the minimap shows through, the ten orbits
--- the stars sit on, a rim with tick marks and faint constellation lines, our own high-resolution art. Every star spot
--- is a solid point the decoder reads, white when lit and dim when not (on a soft dark socket), so nothing under the
--- sky can make an unlit star look lit; the guides are bright sparkles on a dark lens that covers their whole 3 x 3.
-local STAR = { dim = { 0.20, 0.26, 0.40 }, halo = 1.6, haloRGB = { 0.72, 0.84, 1.0 }, haloA = 0.7, socket = 1.5,
-  socketA = 0.45, wisp = 0.8 }
-local SPARKLE = 18   -- units across a guide's flares
-local LENS = 6.2   -- units across a guide's lens: solid to 2.23 units out, past its corners' 2.12
+-- Locked S2A Quiet Arcane finish palette (lor-1878-willo-sky-compact-ux-spec.md):
+--   lit 1-bit core:  #d2dcf0 (moonlit silver, L ~ 223, alpha = 1.0)
+--   dim 0-bit core:  #131b2e (midnight slate, L ~ 31, alpha = 1.0)
+--   finder + cross:  #e5edf9 (L ~ 238 >= 150, alpha = 1.0)
+--   finder lens/box: #040710 (L ~ 9 <= 100, alpha = 1.0)
+--   center wisp:     static Moonwell blue strictly inside r < 2.8u (max diameter 4.8u -> r <= 2.4u)
+local PALETTE = {
+  lit = { 210 / 255, 220 / 255, 240 / 255 },
+  dim = { 19 / 255, 27 / 255, 46 / 255 },
+  cross = { 229 / 255, 237 / 255, 249 / 255 },
+  lens = { 4 / 255, 7 / 255, 16 / 255 },
+  chart = { 0.42, 0.56, 0.80, 0.22 },
+}
+local WISP_SIZES = { 4.8, 2.8, 1.3 }   -- diameters in sky units, strictly inside r < 2.8u (max r = 2.4u)
 
 local xor = ns.Strip.xor
 
@@ -230,7 +225,7 @@ for _, xy in ipairs(Sky.SLOTS) do SPOTS[#SPOTS + 1] = xy end
 for _, xy in ipairs(Sky.RING) do SPOTS[#SPOTS + 1] = xy end
 
 -- Where the player put the sky (LOR-530: /lore sky, Options › Willo › Move things on screen...), its centre as a share of the
--- screen's width and height from the bottom left; nil while it's on the minimap. Willo looks for it anywhere.
+-- screen's width and height from the bottom left; nil while it's at its quiet shoulder spot beside the minimap.
 local function movedTo()
   local at = S().skyAt
   if type(at) == "table" and type(at.x) == "number" and type(at.y) == "number" then return at.x, at.y end
@@ -239,55 +234,69 @@ end
 -- Kept up all session (Strip.Always), not just up for a moment.
 function Sky.KeptUp() return ns.Strip.On() and ns.Strip.Always() and true or false end
 
--- A sky kept up with no spot of its own sits under the buffs, beside the map and clear of the quest list (LOR-688, Mike
--- 11/9): the map stays readable all session. In minimap widths from the map's centre, so it follows the map and the
--- interface scale. Up for a moment, it stays on the map, where Willo looks first. Only where it goes changes: same stars.
-local HOME_LEFT, HOME_DOWN = 1.24, 0.68
+-- Locked S3A quiet lower-left minimap shoulder pocket for BOTH flash-on-demand (skyAlways = false) and kept-up
+-- (skyAlways = true): clears the minimap, rim buttons, buff rows, and Questie tracker, and never jumps when toggling
+-- skyAlways. Enforces a minimum radial gap outside the minimap rim even on small minimaps.
+local SHOULDER_LEFT, SHOULDER_DOWN, SHOULDER_GAP = 0.72, 0.32, 10
 local underBuffs = false
 
 -- Where the sky goes, in whole screen pixels: (left, top measured from the bottom, unit, UIParent units a pixel).
--- Centred on the minimap's round map and as big as fits in it, under the buffs when it's kept up (HOME_LEFT), or where
--- the player moved it (as big as on the minimap); where there's no minimap on screen (another add-on hid it), the
--- top-right corner.
+-- Tucked into the lower-left minimap shoulder pocket at fixed unit = 2 (88 x 88 physical px), or where the player
+-- moved it; where there's no minimap on screen (another add-on hid it), the top-right corner.
 function Sky.Place()
   local _, h = try(GetPhysicalScreenSize)
   if type(h) ~= "number" or h <= 0 then h = 1080 end
   local uh, uw = try(UIParent.GetHeight, UIParent), try(UIParent.GetWidth, UIParent)
-  if type(uh) ~= "number" or uh <= 0 or type(uw) ~= "number" then return nil end
+  if type(uh) ~= "number" or uh <= 0 or type(uw) ~= "number" or uw <= 0 then
+    underBuffs = false
+    return nil
+  end
   local px = uh / h
   local wpx = math.floor(uw / px + 0.5)
+  local unit = UNIT
+  local half = U * unit / 2
   local m = _G.Minimap
   local cx, cy, mw
   if m then
     cx, cy = try(m.GetCenter, m)
     mw = try(m.GetWidth, m)
   end
-  local unit, mapPx
+  local mapPx
   if m and try(m.IsVisible, m) and type(cx) == "number" and type(cy) == "number" and type(mw) == "number" and mw > 0 then
-    local k = (try(m.GetEffectiveScale, m) or 1) / (try(UIParent.GetEffectiveScale, UIParent) or 1)
+    local mScale = try(m.GetEffectiveScale, m)
+    if type(mScale) ~= "number" or mScale <= 0 then mScale = 1 end
+    local uiScale = try(UIParent.GetEffectiveScale, UIParent)
+    if type(uiScale) ~= "number" or uiScale <= 0 then uiScale = 1 end
+    local k = mScale / uiScale
     cx, cy = cx * k / px, cy * k / px
     mapPx = mw * k / px
-    unit = math.max(MIN_UNIT, math.min(MAX_UNIT, math.floor(mapPx * ROUND * FILL / U)))
+    local dx, dy = SHOULDER_LEFT * mapPx, SHOULDER_DOWN * mapPx
+    local dist = math.sqrt(dx * dx + dy * dy)
+    local minDist = mapPx * 0.52 + half + SHOULDER_GAP
+    if dist > 0 and dist < minDist then
+      local scale = minDist / dist
+      dx, dy = dx * scale, dy * scale
+    end
+    cx, cy = cx - dx, cy - dy
   else
-    unit = math.max(MIN_UNIT, math.min(MAX_UNIT, math.floor(h / 540)))
-    cx, cy = wpx - U * unit / 2 - 16, h - U * unit / 2 - 16
+    cx, cy = wpx - half - 16, h - half - 16
   end
   local fx, fy = movedTo()
   underBuffs = not fx and mapPx ~= nil and Sky.KeptUp()
-  if underBuffs then fx, fy = (cx - HOME_LEFT * mapPx) / wpx, (cy - HOME_DOWN * mapPx) / h end
-  if fx then   -- kept whole on screen
-    local half = U * unit / 2
-    cx = math.max(half, math.min(wpx - half, fx * wpx))
-    cy = math.max(half, math.min(h - half, fy * h))
+  if fx then
+    cx, cy = fx * wpx, fy * h
   end
-  return math.floor(cx - U * unit / 2 + 0.5), math.floor(cy + U * unit / 2 + 0.5), unit, px
+  -- Keep the entire Micro-Disc on whole pixels inside the screen.
+  cx = math.max(half, math.min(wpx - half, cx))
+  cy = math.max(half, math.min(h - half, cy))
+  return math.floor(cx - half + 0.5), math.floor(cy + half + 0.5), unit, px
 end
 
-local frame, cores, dims, sockets, halos, guides, mists, wisp, motes = nil, {}, {}, {}, {}, {}, {}, {}, {}
-local placed, shown, lit, clock = nil, {}, {}, 0
+local frame, spots, guides, mists, wisp = nil, {}, {}, {}, {}
+local placed, placedUnit, shown = nil, UNIT, {}
 local moving, outline = false, nil   -- being moved (Sky.Move), and its outline
-local dragging = false                            -- held by the mouse right now (OnDragStart until it's let go)
-local hiddenNow, fade = false, 1                  -- Sky.SetHidden, Sky.SetFade
+local dragging = false               -- held by the mouse right now (OnDragStart until it's let go)
+local hiddenNow, fade = false, 1     -- Sky.SetHidden, Sky.SetFade
 local function alpha() if frame then frame:SetAlpha(hiddenNow and 0 or fade) end end
 
 -- One of our textures on the sky: tinted, at a draw layer, blended over (BLEND) or as added light (ADD). Off the pixel
@@ -309,51 +318,39 @@ local function create()
   pcall(frame.SetFrameLevel, frame, 10000)
   frame:EnableMouse(false)
   if frame.SetIgnoreParentAlpha then frame:SetIgnoreParentAlpha(true) end
-  local rng = 7
-  local function rand()   -- a fixed sequence: the same sky every time
-    rng = (rng * 1103515245 + 12345) % 2147483648
-    return rng / 2147483648
-  end
-  -- The chart: a thin wash, a faint nebula drifting in it (Sky.Animate), and the ink over them.
+  -- S2A Quiet Arcane backing: opaque #070b18 disc interior + subtle antique-gold outer Classic rim + faint orbits.
   mists[1] = art("Wash", "BACKGROUND", -8, 1, 1, 1, 1)
   mists[1]:SetAllPoints(frame)
-  mists[2] = art("Nebula", "BACKGROUND", -7, 1, 1, 1, 0.22, "ADD")
-  mists[3] = art("Chart", "BACKGROUND", -6, 0.6, 0.76, 1.0, 0.6)
-  mists[3]:SetAllPoints(frame)
-  wisp[1] = art("Glow", "BORDER", 0, 0.35, 0.63, 1.0, 0.5 * STAR.wisp, "ADD")   -- bloom
-  wisp[2] = art("Glow", "BORDER", 1, 0.67, 0.86, 1.0, 0.8 * STAR.wisp, "ADD")   -- glow
-  wisp[3] = art("Glow", "BORDER", 2, 1.0, 1.0, 1.0, 1.0 * STAR.wisp, "ADD")     -- heart
-  for i = 1, 4 do motes[i] = art("Glow", "BORDER", 3, 0.85, 0.94, 1.0, 0.8 * STAR.wisp, "ADD") end
-  -- Every star spot: its core (OVERLAY, white, shown when lit: what strip_sim and the companion read) and a halo when
-  -- lit; a soft socket and a dim core when not.
+  local ch = PALETTE.chart
+  mists[2] = art("Chart", "BACKGROUND", -6, ch[1], ch[2], ch[3], ch[4])
+  mists[2]:SetAllPoints(frame)
+  -- Static Moonwell blue center wisp strictly inside r < 2.8u (zero 20 FPS nebula/mote/halo animation loop).
+  wisp[1] = art("Glow", "BORDER", 0, 0.30, 0.55, 1.0, 0.45, "ADD")   -- bloom
+  wisp[2] = art("Glow", "BORDER", 1, 0.55, 0.78, 1.0, 0.75, "ADD")   -- glow
+  wisp[3] = art("Glow", "BORDER", 2, 0.91, 0.96, 1.0, 0.90, "ADD")   -- heart
+  -- Single opaque texture per star spot (560 total, ~74% texture reduction vs legacy 2,240+):
+  -- moonlit silver (#d2dcf0) for 1, midnight slate (#131b2e) for 0, alpha = 1.0 always.
   for s = 1, #SPOTS do
     local c = frame:CreateTexture(nil, "OVERLAY", nil, 6)
     c:Hide()
-    cores[s] = c
+    spots[s] = c
   end
-  for s = 1, #SPOTS do
-    local h = art("StarGlow", "ARTWORK", 0, STAR.haloRGB[1], STAR.haloRGB[2], STAR.haloRGB[3], STAR.haloA, "ADD")
-    h.speed, h.phase, h.size = 1.2 + rand() * 2, rand() * 6.283, rand()
-    h:Hide()
-    halos[s] = h
-    local o = art("Socket", "ARTWORK", 3, 0.01, 0.02, 0.06, STAR.socketA)
-    o:Hide()
-    sockets[s] = o
-    local d = frame:CreateTexture(nil, "ARTWORK", nil, 4)
-    d:Hide()
-    dims[s] = d
-  end
-  -- The guides: a dark lens solid over the 3 x 3 and thin flares, under the stars (a flare never lights a star's core);
-  -- the white cross over everything.
+  -- The 3 rim finder sparkles: explicit opaque #040710 black corners + #e5edf9 bright + cross covering all 9 cells
+  -- of each 3 x 3 finder at alpha = 1.0 (zero snow bleed and zero dark halo poking past the antique-gold rim).
+  local lc, cc = PALETTE.lens, PALETTE.cross
   for g = 1, #Sky.GUIDES do
-    local parts = { cells = {} }
-    parts.lens = art("Lens", "BORDER", 5, 0.004, 0.008, 0.025, 1)
-    parts.sparkle = art("Sparkle", "BORDER", 6, 0.85, 0.93, 1.0, 0.95, "ADD")
+    local parts = { whiteCells = {}, blackCells = {} }
+    for _, cell in ipairs(Sky.BLACK_CELLS) do
+      local t = frame:CreateTexture(nil, "OVERLAY", nil, 7)
+      t:SetColorTexture(lc[1], lc[2], lc[3], 1)
+      t.cell = cell
+      table.insert(parts.blackCells, t)
+    end
     for _, cell in ipairs(Sky.WHITE_CELLS) do
       local t = frame:CreateTexture(nil, "OVERLAY", nil, 7)
-      t:SetColorTexture(1, 1, 1, 1)
+      t:SetColorTexture(cc[1], cc[2], cc[3], 1)
       t.cell = cell
-      table.insert(parts.cells, t)
+      table.insert(parts.whiteCells, t)
     end
     guides[g] = parts
   end
@@ -380,118 +377,83 @@ local function create()
   frame:SetScript("OnDragStop", letGo)
   frame:SetScript("OnMouseUp", letGo)
   frame:SetScript("OnHide", function(self) if dragging then dragging = false; self:StopMovingOrSizing() end end)
-  local acc = 0
-  frame:SetScript("OnUpdate", function(_, elapsed)
-    acc, clock = acc + (elapsed or 0), clock + (elapsed or 0)
-    if acc < 1 / FPS then return end
-    acc = 0
-    Sky.Animate(clock)
-  end)
   frame:Hide()
   alpha()
 end
 
 -- A star core's drawn size in pixels: the decoder reads all of it at 2 pixels a unit (a square), the middle pixel at 3,
--- the inner (unit - 2) x (unit - 2) above. A round core this big covers what's read and looks like a point; at 3 it
--- fills the 3 x 3 (a 2-pixel one would be a 1-pixel cross with dark corners: a guide to Willo 0.18's finder).
+-- the inner (unit - 2) x (unit - 2) above.
 local function corePixels(unit)
   if unit <= 2 then return unit end
   return unit == 3 and 3.6 or unit - 1
 end
 
--- A core (or a dim one) at slot xy: a square on the slot's whole pixels at 2 pixels a unit, else a round core.
-local function placeCore(t, xy, unit, px, r, g, b)
+local function paintSpotColor(t, unit, on)
+  local col = on and PALETTE.lit or PALETTE.dim
+  if unit <= 2 then
+    t:SetColorTexture(col[1], col[2], col[3], 1)
+  else
+    t:SetVertexColor(col[1], col[2], col[3], 1)
+    t:SetAlpha(1)
+  end
+end
+
+-- Place a star spot at slot xy: a solid square on whole pixels at 2 pixels a unit, else a round Disc core.
+local function placeSpot(t, xy, unit, px, on)
   t:ClearAllPoints()
   local x, y = corner(xy[1], unit), corner(xy[2], unit)
   if unit <= 2 then
-    t:SetColorTexture(r, g, b, 1)
+    paintSpotColor(t, unit, on)
     t:SetSize(unit * px, unit * px)
     t:SetPoint("TOPLEFT", frame, "TOPLEFT", x * px, -y * px)
   else
     t:SetTexture(MEDIA .. "Disc")
-    t:SetVertexColor(r, g, b, 1)
+    paintSpotColor(t, unit, on)
     pcall(t.SetSnapToPixelGrid, t, false)
     pcall(t.SetTexelSnappingBias, t, 0)
     local d = corePixels(unit) * px
     t:SetSize(d, d)
     t:SetPoint("CENTER", frame, "TOPLEFT", (x + unit / 2) * px, -(y + unit / 2) * px)
   end
+  t:Show()
 end
 
--- Size and twinkle a star's halo for unit size `u` at animation clock `t`.
-local function sizeHalo(h, u, t)
-  local tw = 0.5 + 0.5 * math.sin(t * h.speed + h.phase)
-  -- At most 2.8 units across: the halo (which fades out to nothing at its edge) is gone before the next core.
-  local size = (STAR.halo + 0.7 * h.size + 0.5 * tw) * u
-  h:SetSize(size, size)
-  h:SetAlpha(STAR.haloA * (0.55 + 0.45 * tw))
+-- Position the static center Moonwell wisp inside r < 2.8u (no 20 FPS animation loop).
+function Sky.Animate()
+  local u = frame and frame.u
+  if not u then return end
+  for i, size in ipairs(WISP_SIZES) do
+    wisp[i]:SetSize(size * u, size * u)
+    wisp[i]:ClearAllPoints()
+    wisp[i]:SetPoint("CENTER", frame, "CENTER", 0, 0)
+  end
 end
 
--- Lay the sky out at (left, top) pixels with `unit` pixels a unit; px is UIParent units a pixel. Cores and guides on
--- whole pixels; the rest is animated round them (Sky.Animate).
+-- Lay the sky out at (left, top) pixels with `unit` pixels a unit; px is UIParent units a pixel. Cores and guides sit
+-- on whole pixels so every decoded cell is exact.
 local function layout(left, top, unit, px)
   local key = left .. ":" .. top .. ":" .. unit .. ":" .. px
   if placed == key then return end
-  placed = key
+  placed, placedUnit = key, unit
   local u = unit * px
   frame:ClearAllPoints()
   frame:SetPoint("TOPLEFT", UIParent, "BOTTOMLEFT", left * px, top * px)
   frame:SetSize(U * u, U * u)
   frame.u = u
-  local dim = STAR.dim
   for s, xy in ipairs(SPOTS) do
-    placeCore(cores[s], xy, unit, px, 1, 1, 1)
-    placeCore(dims[s], xy, unit, px, dim[1], dim[2], dim[3])
-    local cx, cy = (corner(xy[1], unit) + unit / 2) * px, -(corner(xy[2], unit) + unit / 2) * px
-    for _, t in ipairs({ sockets[s], halos[s] }) do
-      t:ClearAllPoints()
-      t:SetPoint("CENTER", frame, "TOPLEFT", cx, cy)
-    end
-    sockets[s]:SetSize(STAR.socket * u, STAR.socket * u)
-    sizeHalo(halos[s], u, clock)
+    placeSpot(spots[s], xy, unit, px, shown[s] == 1)
   end
   for g, xy in ipairs(Sky.GUIDES) do
     local parts = guides[g]
-    for _, t in ipairs(parts.cells) do
-      t:SetSize(u, u)
-      t:ClearAllPoints()
-      t:SetPoint("TOPLEFT", frame, "TOPLEFT", (xy[1] + t.cell[1]) * u, -(xy[2] + t.cell[2]) * u)
-    end
-    parts.lens:SetSize(LENS * u, LENS * u)
-    parts.sparkle:SetSize(SPARKLE * u, SPARKLE * u)
-    for _, t in ipairs({ parts.lens, parts.sparkle }) do
-      t:ClearAllPoints()
-      t:SetPoint("CENTER", frame, "TOPLEFT", (xy[1] + 1.5) * u, -(xy[2] + 1.5) * u)
+    for _, list in ipairs({ parts.blackCells, parts.whiteCells }) do
+      for _, t in ipairs(list) do
+        t:SetSize(u, u)
+        t:ClearAllPoints()
+        t:SetPoint("TOPLEFT", frame, "TOPLEFT", (xy[1] + t.cell[1]) * u, -(xy[2] + t.cell[2]) * u)
+      end
     end
   end
-  Sky.Animate(clock)
-end
-
--- The moving parts at time t (seconds): the mist drifts round, the wisp breathes and bobs with its motes circling,
--- the lit stars' halos twinkle. Every halo stays smaller than the gap to the next star, and the cores are on top.
-function Sky.Animate(t)
-  local u = frame and frame.u
-  if not u then return end
-  local function at(tex, x, y)   -- centre at (x, y) units from the sky's centre, y down
-    tex:ClearAllPoints()
-    tex:SetPoint("CENTER", frame, "CENTER", x * u, -y * u)
-  end
-  mists[2]:SetSize(U * u * 0.96, U * u * 0.96)   -- the faint nebula in the wash turns slowly
-  at(mists[2], 0, 0)
-  pcall(mists[2].SetRotation, mists[2], 1.3 - t * 0.035)
-  local bob, breathe = math.sin(t * 1.6) * 0.4, 1 + 0.08 * math.sin(t * 2.3)
-  for i, size in ipairs({ 12, 6.5, 2.8 }) do
-    wisp[i]:SetSize(size * STAR.wisp * u * breathe, size * STAR.wisp * u * breathe)
-    at(wisp[i], 0, bob)
-  end
-  for i, m in ipairs(motes) do
-    local a, orbit = t * (0.8 + 0.15 * i) + i * 1.57, (3.2 + 0.6 * i) * STAR.wisp
-    m:SetSize(1.4 * u, 1.4 * u)
-    at(m, orbit * math.cos(a), bob + orbit * 0.7 * math.sin(a))
-  end
-  for s in pairs(lit) do
-    sizeHalo(halos[s], u, t)
-  end
+  Sky.Animate()
 end
 
 -- Paint these 45 bytes (Strip.Payload) into the stars, and the outer ring's 5 (Strip.SetRing; nil: nothing), and put
@@ -508,10 +470,7 @@ function Sky.Paint(bytes, ring)
   for s, bit in ipairs(bits) do
     if shown[s] ~= bit then
       shown[s] = bit
-      local on = bit == 1
-      if on then sizeHalo(halos[s], frame.u, clock) end
-      cores[s]:SetShown(on); halos[s]:SetShown(on); dims[s]:SetShown(not on); sockets[s]:SetShown(not on)
-      lit[s] = on or nil
+      paintSpotColor(spots[s], placedUnit, bit == 1)
     end
   end
   frame:Show()
@@ -527,8 +486,7 @@ end
 function Sky.SetHidden(hidden) hiddenNow = hidden and true or false; alpha() end
 function Sky.SetFade(a) fade = math.max(0, math.min(1, a or 1)); alpha() end
 
--- Make the sky's art now, hidden (it's thousands of textures): out of combat, so a twinkle for Willo doesn't stutter
--- the game the first time.
+-- Make the sky's art now, hidden: out of combat, so a twinkle for Willo doesn't stutter the game the first time.
 function Sky.Prepare()
   if frame or (InCombatLockdown and InCombatLockdown()) then return end
   create()
@@ -558,7 +516,7 @@ function Sky.Move(on)
   if ns.Strip then ns.Strip.Update() end
 end
 
--- Back on the minimap, where it starts.
+-- Back beside the minimap, where it starts.
 function Sky.PutBack()
   S().skyAt = nil
   Sky.Relayout()
@@ -567,8 +525,7 @@ end
 
 function Sky.IsMoved() return movedTo() ~= nil end
 
--- Whether it's under the buffs now (Sky.Place's kept-up spot), not on the map, somewhere the player put it, or in the
--- corner of a screen with no minimap.
+-- Whether it's at its default quiet shoulder home beside the minimap while kept up (not custom-moved, and minimap visible).
 function Sky.UnderBuffs()
   Sky.Place()
   return underBuffs

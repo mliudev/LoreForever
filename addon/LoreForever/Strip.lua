@@ -1,4 +1,4 @@
--- Live game info for the companion app (LOR-416): Willo's sky, rings of stars in a blue mist over the minimap
+-- Live game info for the companion app (LOR-416, LOR-1878): Willo's compact sky beside the minimap
 -- (Sky.lua), that the Lore Forever companion on this PC reads several times a second, so Willo knows where you are and
 -- what you're fighting right away instead of after a /reload. Off until the player turns on Live game info in Willo, and
 -- then hidden until it's needed: while they hold Willo's talk key to ask (Strip.Ask), for a big moment, or while
@@ -1760,7 +1760,7 @@ function Strip.TellHome()
   if s.skyHomeTold or not ns.Sky.UnderBuffs() then return end
   if inFight() or yes(try(IsInInstance)) then return end
   s.skyHomeTold = true
-  tell(ns.L["%s's sky is now under your buffs, so your map is clear. To put it somewhere else: Options, Move things on screen..."]
+  tell(ns.L["%s's sky sits beside your minimap, clear of your map and buffs. To put it somewhere else: Options, Move things on screen..."]
     :format(ns.COMPANION_NAME))
 end
 

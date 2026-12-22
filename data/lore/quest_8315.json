@@ -1,0 +1,71 @@
+{
+ "key": "quest:8315",
+ "type": "quest",
+ "name": "The Calling",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8315
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Geologist Larksbane at Cenarion Hold needs the Crystal Unlocking Mechanism from the Qiraji Emissary. You carry the Glyphs of Calling to draw the creature out at the Bones of Grakkarond in Silithus. Larksbane warns that you will need an army at your back.",
+ "sections": [
+  {
+   "title": "Drawing Out the Emissary",
+   "body": "South of Cenarion Hold in Silithus lie the Bones of Grakkarond. Geologist Larksbane has given you the Glyphs of Calling to draw in the sand there. If the Qiraji Emissary answers the call, you must slay it and bring the Crystal Unlocking Mechanism back to Larksbane. Gather an army before you begin, for this is no fight to face alone.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Crystal Unlocking Mechanism?",
+   "aliases": [
+    "who gives this quest",
+    "who is geologist larksbane",
+    "where is larksbane"
+   ],
+   "answer": "Geologist Larksbane, who is stationed at Cenarion Hold in Silithus, asks you to recover the Crystal Unlocking Mechanism."
+  },
+  {
+   "q": "Where do I use the Glyphs of Calling?",
+   "aliases": [
+    "where are bones of grakkarond",
+    "where to draw glyphs",
+    "glyphs of calling location"
+   ],
+   "answer": "You take the Glyphs of Calling to the Bones of Grakkarond, south of Cenarion Hold in Silithus, and draw them in the sand."
+  },
+  {
+   "q": "Can I face the Qiraji Emissary alone?",
+   "aliases": [
+    "do i need a group",
+    "how hard is qiraji emissary",
+    "need an army"
+   ],
+   "answer": "Geologist Larksbane warns that you should assemble an army before calling out the Qiraji Emissary."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bones of grakkarond",
+  "cenarion hold",
+  "crystal unlocking mechanism",
+  "geologist larksbane",
+  "glyphs of calling",
+  "qiraji emissary",
+  "silithus",
+  "the calling"
+ ],
+ "related": [
+  "subzone:cenarion-hold",
+  "subzone:bones-of-grakkarond",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Calling"
+ ]
+}

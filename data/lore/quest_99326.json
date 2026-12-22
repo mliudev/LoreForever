@@ -1,0 +1,66 @@
+{
+ "key": "quest:99326",
+ "type": "quest",
+ "name": "Your First Horse",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99326
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A stable keeper offers you a chance to choose your first riding horse. Though you belong to an order known for its chargers, the stables hold steeds bred from both local horses and old Lordaeron stock. You are invited to look over the mounts and pick a steadfast companion for the road ahead.",
+ "sections": [
+  {
+   "title": "Steeds of the Stables",
+   "body": "The stable keeper greets you with surprise, noting that members of your order rarely visit for a common mount. Even so, the horses here are among the finest in the land, carrying the blood of both local stock and the storied steeds of Lordaeron. You are free to inspect the riding horses and return once you have made your choice.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do these horses come from?",
+   "aliases": [
+    "horse bloodline",
+    "where are the steeds from"
+   ],
+   "answer": "The steeds in these stables descend from both local horses and the historical stock of Lordaeron."
+  },
+  {
+   "q": "Why is the stable keeper surprised to see me?",
+   "aliases": [
+    "why surprised",
+    "chargers of my order"
+   ],
+   "answer": "Your order is known for its chargers, so the stable keeper did not expect you to seek an ordinary riding horse."
+  },
+  {
+   "q": "What am I supposed to do here?",
+   "aliases": [
+    "what do i do for this quest",
+    "how to pick a horse"
+   ],
+   "answer": "Examine the riding horses in the stables to find one you like, then return to the stable keeper once you have chosen your mount."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "charger",
+  "first mount",
+  "horse",
+  "lordaeron",
+  "mount",
+  "riding horse",
+  "stables",
+  "steed"
+ ],
+ "related": [
+  "topic:lordaeron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Your First Horse"
+ ]
+}

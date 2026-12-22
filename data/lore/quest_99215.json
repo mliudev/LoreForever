@@ -1,0 +1,62 @@
+{
+ "key": "quest:99215",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99215
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Ogunaro offers you the chance to choose an armored riding wolf of your own. You are to inspect the beasts and find the companion that will carry you into battle with honor.",
+ "sections": [
+  {
+   "title": "Choosing Your Wolf",
+   "body": "Armored riding wolves stand ready for your inspection. Ogunaro watches for you to pick the one that suits you best. Treat your new companion well, and it will bear you into battle with honor.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is offering the riding wolves?",
+   "aliases": [
+    "who gives this quest",
+    "who is ogunaro"
+   ],
+   "answer": "Ogunaro oversees the armored riding wolves and lets you choose one for yourself."
+  },
+  {
+   "q": "What am I supposed to do here?",
+   "aliases": [
+    "what do i do",
+    "how do i choose a mount"
+   ],
+   "answer": "You need to inspect the armored riding wolves and pick the one that will serve as your companion."
+  },
+  {
+   "q": "What does Ogunaro expect once I choose a wolf?",
+   "aliases": [
+    "how to treat the wolf",
+    "what happens after i pick"
+   ],
+   "answer": "Ogunaro expects you to treat your companion well so it can bear you into battle with honor."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an epic ride",
+  "armored riding wolves",
+  "blood and thunder",
+  "mount",
+  "ogunaro",
+  "riding wolf"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:5507",
+ "type": "quest",
+ "name": "Mantles of the Dawn",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5507
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Quartermaster Lightspark at Chillwind Camp is calling for Argent Dawn Valor Tokens. You are asked to gather ten of them and bring them to the camp in the Western Plaguelands.",
+ "sections": [
+  {
+   "title": "Tokens for Chillwind Camp",
+   "body": "In the Western Plaguelands, Quartermaster Lightspark waits at Chillwind Camp. You are to bring ten Argent Dawn Valor Tokens to the quartermaster there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Argent Dawn Valor Tokens?",
+   "aliases": [
+    "who to turn in tokens",
+    "who is lightspark",
+    "valor tokens npc"
+   ],
+   "answer": "Quartermaster Lightspark at Chillwind Camp is asking for the Argent Dawn Valor Tokens."
+  },
+  {
+   "q": "Where do I bring the Argent Dawn Valor Tokens?",
+   "aliases": [
+    "where is chillwind camp",
+    "where to bring valor tokens"
+   ],
+   "answer": "You bring them to Chillwind Camp in the Western Plaguelands."
+  },
+  {
+   "q": "How many Argent Dawn Valor Tokens are needed?",
+   "aliases": [
+    "how many valor tokens",
+    "token count"
+   ],
+   "answer": "Quartermaster Lightspark asks for ten Argent Dawn Valor Tokens."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "argent dawn",
+  "argent dawn valor tokens",
+  "chillwind camp",
+  "mantles of the dawn",
+  "quartermaster lightspark",
+  "western plaguelands"
+ ],
+ "related": [
+  "subzone:chillwind-camp",
+  "zone:westernplaguelands",
+  "topic:argent-dawn"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Mantles of the Dawn"
+ ]
+}

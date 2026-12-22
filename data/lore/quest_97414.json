@@ -1,0 +1,67 @@
+{
+ "key": "quest:97414",
+ "type": "quest",
+ "name": "Saving the Best for Last",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97414
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Mokvar stands ready to honor your deeds with a final exchange. Through your efforts, he and his companions are freed from the mistakes of their past. In return, he offers to trade your Lightforge Helm and Lightforge Breastplate for new Soulforge armor.",
+ "sections": [
+  {
+   "title": "Mokvar's Final Exchange",
+   "body": "Mokvar has heard the full tale of your deeds, and he owes you a debt he doubts he can ever repay. He and all who stood with him have been delivered from past mistakes by your hand. Now he asks you to part with your Lightforge Helm and Lightforge Breastplate. In their place, he will give you a Soulforge Helm and Soulforge Breastplate to guard you in the battles ahead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "mokvar",
+    "who asks for lightforge",
+    "who gives soulforge"
+   ],
+   "answer": "Mokvar is the one thanking you for your deeds and offering the final exchange. He credits your efforts with freeing him and his companions from the mistakes of their past."
+  },
+  {
+   "q": "What does Mokvar want in return?",
+   "aliases": [
+    "what to give mokvar",
+    "lightforge pieces",
+    "mokvar trade"
+   ],
+   "answer": "Mokvar asks for your Lightforge Helm and Lightforge Breastplate. In exchange, he gives you the Soulforge Helm and Soulforge Breastplate."
+  },
+  {
+   "q": "Why is Mokvar grateful?",
+   "aliases": [
+    "why does mokvar thank me",
+    "mistakes of our past",
+    "mokvar debt"
+   ],
+   "answer": "He is grateful because your efforts delivered him and everyone involved from the mistakes of their past. He feels he owes you a debt he may never be able to repay."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "lightforge",
+  "lightforge breastplate",
+  "lightforge helm",
+  "mokvar",
+  "saving the best for last",
+  "soulforge",
+  "soulforge breastplate",
+  "soulforge helm"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving the Best for Last"
+ ]
+}

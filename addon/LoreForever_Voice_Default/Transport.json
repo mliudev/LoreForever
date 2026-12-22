@@ -1615,9 +1615,9 @@
     "topic:argent-dawn": {
       "1": [
         {
-          "duration": 151.45795918367347,
-          "file": "Audio/Transport/full_topic_argent-dawn-b1f2511a64f34411f58d/1-0000.mp3",
-          "sha256": "192e4c7e261bc504a8bea095a5a40f7ff4de4f463d9fb2b3bd6e99f29216d240",
+          "duration": 122.20081632653061,
+          "file": "Audio/Transport/full_topic_argent-dawn-51c80d5d0d6b4561b5cf/1-0000.mp3",
+          "sha256": "539a263a3b16ada2d96dcbaafa9f7d9a8a60362a56b2436a2cc492fbcf3d09d2",
           "start": 0
         }
       ],
@@ -1629,12 +1629,12 @@
         ]
       },
       "fullHash": "5853e4",
-      "generation": "f1829cdfcc0174343a1d",
+      "generation": "6ddbc6633b9f24d1ef27",
       "hash": "5853e4",
       "source": {
-        "duration": 151.484082,
+        "duration": 122.226939,
         "file": null,
-        "sha256": "b1f2511a64f34411f58d62dcf9fd44663c33d63231e53384c6c2d2d36cfdb0bb"
+        "sha256": "51c80d5d0d6b4561b5cf3d2f0518caa35a3893ce1ea7df039e1018bcae921ccf"
       },
       "text": "Argent Dawn. Across Azeroth, the Argent Dawn holds its ground against the Scourge and the Burning Legion. Survivors of the Silver Hand formed the order after rejecting the Scarlet Crusade's zealotry. They welcome champions of any race or faction who honor the Light, from Light's Hope Chapel to outposts across Kalimdor. After Highlord Alexandros Mograine fell and Lordaeron collapsed, the Knights of the Silver Hand split over what to do. Grief and paranoia drove many survivors into the xenophobic Scarlet Crusade.\n\nLord Maxwell Tyrosus and other veterans saw that their former comrades had forsaken the true tenets of the Holy Light. They would neither yield to madness nor abandon the dead kingdom. So they formed the Argent Dawn, ready to defend Azeroth beside any fighter from the Alliance or the Horde. Light's Hope Chapel, in the blighted Eastern Plaguelands, is the Argent Dawn's chief stronghold. From there, the order directs its war against Kel'Thuzad's necromancers and skeletal legions. Its forward camps include Chillwind Camp and a camp outside the Bulwark in Tirisfal Glades.\n\nArgent officers give adventurers enchanted commissions and pay bounties for Scourgestones taken from fallen undead. The Dawn has fewer fighters than the Scarlet Crusade, yet perseverance, unity, and discipline keep it holding the line. Lordaeron remains the Argent Dawn's main battleground, but its watch reaches across Kalimdor and the world's capitals. The order keeps diplomatic presences in Stormwind City, Darnassus, and the goblin trade town of Everlook. In Darkshore and Ashenvale, operatives such as Delgren the Purifier contest demonic cults. Scouts in Desolace and the flooded ruins of Blackfathom Deeps investigate threats involving the Shadow Council and the Twilight's Hammer cult."
     },
@@ -4189,9 +4189,9 @@
     "zone:hallofthanes": {
       "1": [
         {
-          "duration": 60.55183673469388,
-          "file": "Audio/Transport/full_zone_hallofthanes-bb59b18f2344fd7c17bc/1-0000.mp3",
-          "sha256": "72d125ee73ca7992cb2aace7b911516210aa5933481d0735e493dd98352f59c1",
+          "duration": 46.7069387755102,
+          "file": "Audio/Transport/full_zone_hallofthanes-d3d36b90dda56bc527c8/1-0000.mp3",
+          "sha256": "c36dbe3e88011bf1d68eeb2b4757aa17683da29d863d68eb30d791a26e61a59d",
           "start": 0
         }
       ],
@@ -4203,12 +4203,12 @@
         ]
       },
       "fullHash": "270aff",
-      "generation": "241ef6dfc4e53c6be9ee",
+      "generation": "b46410031a07df59bf36",
       "hash": "d9aa4b",
       "source": {
-        "duration": 60.551837,
+        "duration": 46.706939,
         "file": null,
-        "sha256": "bb59b18f2344fd7c17bc6f27bd2f88404ae866d1ec7229be48a54c1f9539ef57"
+        "sha256": "d3d36b90dda56bc527c8c7aaf74681dda72e9aa98c7c46b5270dc867eeff284d"
       },
       "text": "Hall of Thanes. Alliance defenders now seek a way into the Hall of Thanes, deep beneath Ironforge. Its old vaults hold dwarven relics, and danger has reached those depths. Hammers ring in Ironforge's Great Forge, but forgotten halls run deeper beneath the stone. The Hall of Thanes lies in those ancient reaches, tied to dwarven bloodlines and relics of stonecraft. Now Alliance champions must enter its shadowed vaults and guard the depths. The route into the Hall of Thanes is hidden from Ironforge's everyday travelers. Its corridors have been sealed or concealed. To find a way through, recover an Underground Map and use forgotten charts to navigate the deeper tunnels to the entrance."
     },
@@ -4267,9 +4267,9 @@
     "zone:ironforge": {
       "1": [
         {
-          "duration": 201.16897959183675,
-          "file": "Audio/Transport/full_zone_ironforge-fd24f3d4395503231fe3/1-0000.mp3",
-          "sha256": "f5d9c548c306056a8c1a12da7fc668b6fd08d4062b585fd682f797ff2fe29ce0",
+          "duration": 151.84979591836736,
+          "file": "Audio/Transport/full_zone_ironforge-3d162626ede319e3b7bf/1-0000.mp3",
+          "sha256": "a32245f0f070b6316403ca0f3768e4ccad10aaef1434e1b608b02926ecf6d0d2",
           "start": 0
         }
       ],
@@ -4281,12 +4281,12 @@
         ]
       },
       "fullHash": "e70a4a",
-      "generation": "967cf5a29e43aa33154c",
+      "generation": "e949841b04cc95ac42f0",
       "hash": "48033d",
       "source": {
-        "duration": 201.16898,
+        "duration": 151.875918,
         "file": null,
-        "sha256": "fd24f3d4395503231fe34bbe4d4a44c706d8ee49675ee6fe74ed453ebe515d2a"
+        "sha256": "3d162626ede319e3b7bfab8e95c6d33d15b82f9d96a319f7df7600ac128d1084"
       },
       "text": "Ironforge. Ironforge is carved into the heart of a mountain, in the snows of Dun Morogh. It is the ancient capital of the Bronzebeard dwarves, and one of the Alliance's strongest bulwarks. At its center burns the Great Forge. Here King Magni Bronzebeard rules, and now his halls also shelter the gnomes who lost Gnomeregan. Twenty-five centuries ago, the first dwarves awoke in Uldaman. Westward they journeyed, into the jagged peaks of Dun Morogh, and delved into the tallest mountain. There they raised a shrine to their maker, the titan Khaz'goroth, and beside it the Great Forge. And ever since, the city has grown outward in rings around that fiery hearth.\n\nNo city above the ground is like it. Ironforge lies wholly beneath stone, warmed by roaring hearths and by rivers of molten rock. Its fortified gates and deep halls have held through centuries of war. For generations, three dwarven clans shared the mountain. The Bronzebeards lived beside the Wildhammers and the Dark Irons. When High King Modimus Anvilmar died, a bitter civil war broke out for rule of Ironforge. The Bronzebeards won it, and drove their rivals out.\n\nThen Sorcerer-Thane Thaurissan led the Dark Irons back for vengeance. His siege reached the very heart of Ironforge, before the Bronzebeards threw it back. In the south, by mischance, Thaurissan then summoned Ragnaros the Firelord. The Firelord's coming shattered the Redridge Mountains, and doomed Thaurissan's own host. Ever since, the Bronzebeards have held Ironforge unchallenged. In the Second War, the Bleeding Hollow clan overran much of Khaz Modan. But Ironforge held firm behind its sealed gates, until the Alliance of Lordaeron broke the siege. For that debt of honor, King Magni Bronzebeard pledged Ironforge to the Alliance forever. He stood by it even when Gilneas and Quel'Thalas walked away. In the Third War, Magni mourned his brother Muradin, lost in Northrend. When Gnomeregan fell, the king opened his gates to thousands of gnome refugees. Under High Tinker Gelbin Mekkatorque, they carved out Tinker Town within the stone city. And the Deeprun Tram now runs beneath the earth, straight to Stormwind. So Ironforge has become a crossroads of dwarven steel and gnomish invention."
     },
@@ -5412,35 +5412,6 @@
       1213,
       1440
     ],
-    "192e4c7e261bc504a8bea095a5a40f7ff4de4f463d9fb2b3bd6e99f29216d240": [
-      161,
-      407,
-      546,
-      687,
-      886,
-      1073,
-      1322,
-      1501,
-      1782,
-      1943,
-      2155,
-      2350,
-      2541,
-      2691,
-      2875,
-      3284,
-      3430,
-      3615,
-      3819,
-      4022,
-      4192,
-      4435,
-      4602,
-      4805,
-      4963,
-      5121,
-      5415
-    ],
     "1a151407cdb76e8579a3007626bfcb88aa7a515174b2698774349b64716e66d7": [
       294,
       578,
@@ -6195,6 +6166,26 @@
       2475,
       2806
     ],
+    "539a263a3b16ada2d96dcbaafa9f7d9a8a60362a56b2436a2cc492fbcf3d09d2": [
+      245,
+      495,
+      673,
+      837,
+      1030,
+      1173,
+      1403,
+      1700,
+      1863,
+      2143,
+      2389,
+      2642,
+      2896,
+      3184,
+      3489,
+      3781,
+      3922,
+      4301
+    ],
     "5577bd8d9b876ea1eb534e184fbbbb3c815c374efa663b835b1846f51fcc3ac7": [
       167,
       411,
@@ -6568,19 +6559,6 @@
       3363,
       3580,
       3800
-    ],
-    "72d125ee73ca7992cb2aace7b911516210aa5933481d0735e493dd98352f59c1": [
-      178,
-      395,
-      653,
-      800,
-      945,
-      1098,
-      1273,
-      1544,
-      1803,
-      1953,
-      2106
     ],
     "74d73ae5fe2082dee316cb2406b6c3ffd7b66b8c70c7d010b5a789ec0f3137b3": [
       230,
@@ -7058,6 +7036,34 @@
       1272,
       1455
     ],
+    "a32245f0f070b6316403ca0f3768e4ccad10aaef1434e1b608b02926ecf6d0d2": [
+      194,
+      420,
+      771,
+      933,
+      1391,
+      1584,
+      1787,
+      1950,
+      2125,
+      2280,
+      2461,
+      2702,
+      2865,
+      3067,
+      3294,
+      3528,
+      3762,
+      3926,
+      4116,
+      4382,
+      4612,
+      4773,
+      4977,
+      5193,
+      5411,
+      5601
+    ],
     "a36dd131142be31f2d1aea66c7bfc8bb482daaec2048941d6ed6981352fb7251": [
       260,
       618,
@@ -7383,6 +7389,15 @@
       3321,
       3547,
       3740
+    ],
+    "c36dbe3e88011bf1d68eeb2b4757aa17683da29d863d68eb30d791a26e61a59d": [
+      164,
+      439,
+      802,
+      957,
+      1162,
+      1352,
+      1532
     ],
     "c4be6f2e4767b4485b007dd5b61776385b580d60d0c790b560a5a72e3bd9b9e0": [
       203,
@@ -8040,43 +8055,6 @@
       1355,
       1515
     ],
-    "f5d9c548c306056a8c1a12da7fc668b6fd08d4062b585fd682f797ff2fe29ce0": [
-      221,
-      587,
-      830,
-      1045,
-      1265,
-      1442,
-      1667,
-      1862,
-      2117,
-      2253,
-      2388,
-      2598,
-      2843,
-      3133,
-      3336,
-      3494,
-      3811,
-      3978,
-      4226,
-      4426,
-      4608,
-      4868,
-      5152,
-      5296,
-      5464,
-      5711,
-      5856,
-      6004,
-      6264,
-      6458,
-      6637,
-      6792,
-      6970,
-      7241,
-      7383
-    ],
     "fb21bed31c63b22696855ecd269473e0c5556bd27084576023d5db1993fa0599": [
       263,
       479,
@@ -8225,11 +8203,6 @@
     "187f3c84fa4c5509a939ca776c762af5ddc0f5caa6ad2b399f4b8c582c84e127": {
       "1213": 2,
       "451": 1
-    },
-    "192e4c7e261bc504a8bea095a5a40f7ff4de4f463d9fb2b3bd6e99f29216d240": {
-      "1073": 1,
-      "2691": 2,
-      "4435": 3
     },
     "1a151407cdb76e8579a3007626bfcb88aa7a515174b2698774349b64716e66d7": {
       "1626": 2,
@@ -8439,6 +8412,11 @@
       "1978": 2,
       "797": 1
     },
+    "539a263a3b16ada2d96dcbaafa9f7d9a8a60362a56b2436a2cc492fbcf3d09d2": {
+      "2143": 2,
+      "3489": 3,
+      "837": 1
+    },
     "5577bd8d9b876ea1eb534e184fbbbb3c815c374efa663b835b1846f51fcc3ac7": {
       "2396": 2,
       "3618": 3,
@@ -8548,10 +8526,6 @@
     "71c4b51e1da2ff605cfa7e79e5a9b2fcbfb2b0729f44a5088e05210704beeda5": {
       "2275": 2,
       "860": 1
-    },
-    "72d125ee73ca7992cb2aace7b911516210aa5933481d0735e493dd98352f59c1": {
-      "1544": 2,
-      "653": 1
     },
     "74d73ae5fe2082dee316cb2406b6c3ffd7b66b8c70c7d010b5a789ec0f3137b3": {
       "1253": 2,
@@ -8694,6 +8668,12 @@
       "1078": 2,
       "485": 1
     },
+    "a32245f0f070b6316403ca0f3768e4ccad10aaef1434e1b608b02926ecf6d0d2": {
+      "2125": 2,
+      "3926": 3,
+      "4773": 4,
+      "771": 1
+    },
     "a36dd131142be31f2d1aea66c7bfc8bb482daaec2048941d6ed6981352fb7251": {
       "1048": 1,
       "2752": 2,
@@ -8786,6 +8766,10 @@
       "1964": 2,
       "3036": 3,
       "878": 1
+    },
+    "c36dbe3e88011bf1d68eeb2b4757aa17683da29d863d68eb30d791a26e61a59d": {
+      "1162": 2,
+      "439": 1
     },
     "c4be6f2e4767b4485b007dd5b61776385b580d60d0c790b560a5a72e3bd9b9e0": {
       "1246": 2,
@@ -8978,12 +8962,6 @@
       "1069": 2,
       "380": 1
     },
-    "f5d9c548c306056a8c1a12da7fc668b6fd08d4062b585fd682f797ff2fe29ce0": {
-      "1045": 1,
-      "2843": 2,
-      "5464": 3,
-      "6458": 4
-    },
     "fb21bed31c63b22696855ecd269473e0c5556bd27084576023d5db1993fa0599": {
       "2251": 2,
       "822": 1
@@ -9011,10 +8989,6 @@
     "1"
   ],
   "retired": [
-    {
-      "file": "Audio/Transport/full_topic_argent-dawn-a095a6611ec31191afa4/1-0000.mp3",
-      "sha256": "c7db407a090e326984bee30b6a5d4d508e35013c3aa723619d738c33ebb4499b"
-    },
     {
       "file": "Audio/Transport/full_topic_cult-of-the-damned-3affc37ecaf2bbd7c2c7/1-0000.mp3",
       "sha256": "e5b663e50ca2daff1443d4a3dd921ae4164a33acd15bba767435730462964cf7"
@@ -9050,18 +9024,6 @@
     {
       "file": "Audio/Transport/full_zone_blastedlands-9771f2ed48199da7dd71/1-0000.mp3",
       "sha256": "5429f635f87f5b6d08b4fabfa0e69eebadfe960ff93abcc988db13c884bec50e"
-    },
-    {
-      "file": "Audio/Transport/full_topic_argent-dawn-377b8f806c078530d597/1-0000.mp3",
-      "sha256": "23111ba90f5aa0e98b02dbbd8a6f56d672588ed23193a714507fcdecbf61c0f1"
-    },
-    {
-      "file": "Audio/Transport/full_zone_hallofthanes-3316157de15face774b5/1-0000.mp3",
-      "sha256": "c4f20e6d199e22dfde221b3708f03c1e9b0f7b95775f091dec56a43002bc77c3"
-    },
-    {
-      "file": "Audio/Transport/full_zone_ironforge-d3daa02a730af7062b42/1-0000.mp3",
-      "sha256": "ea53640e82eedf5afb63e3d5558033bc21f49557b7e8bfd2ad5b68a0196be6a5"
     }
   ],
   "version": 1

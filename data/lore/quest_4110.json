@@ -1,0 +1,68 @@
+{
+ "key": "quest:4110",
+ "type": "quest",
+ "name": "Salve via Gathering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4110
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Corruption weighs on Felwood, and every gathered sample helps push it back. Once purified, what you bring in goes toward reclaiming the forest. Doses of Cenarion plant salve await those who head into the woods to aid the work.",
+ "sections": [
+  {
+   "title": "Taking Back Felwood",
+   "body": "The forest of Felwood is gripped by corruption, and the work of reclaiming it cannot wait. You are asked to gather what can be purified and turned to the land's recovery. Every bit brought back helps the effort to take the woods back. With Cenarion plant salve in hand, you can head into the forest and press that work forward.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is Cenarion plant salve used for?",
+   "aliases": [
+    "cenarion plant salve",
+    "what does the salve do",
+    "why do i get salve"
+   ],
+   "answer": "You take the Cenarion plant salve into Felwood to help reclaim the forest from corruption."
+  },
+  {
+   "q": "Why is Felwood being reclaimed?",
+   "aliases": [
+    "what is wrong with felwood",
+    "felwood corruption",
+    "why take back felwood"
+   ],
+   "answer": "Felwood is afflicted by corruption, and the land must be reclaimed from it."
+  },
+  {
+   "q": "What happens to the things gathered here?",
+   "aliases": [
+    "why gather this",
+    "what is purified",
+    "salve via gathering"
+   ],
+   "answer": "Every bit you gather is purified so it can help take Felwood back from the corruption."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion plant salve",
+  "corruption",
+  "felwood",
+  "purify",
+  "reclaiming",
+  "salve via gathering"
+ ],
+ "related": [
+  "zone:felwood",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Salve via Gathering"
+ ]
+}

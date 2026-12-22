@@ -1,0 +1,68 @@
+{
+ "key": "quest:5889",
+ "type": "quest",
+ "name": "Salve via Gathering",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5889
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Corruption has taken hold of Felwood, and reclaiming the forest requires Cenarion plant salve. You are gathering what is needed so it can be purified into salve. Every bit brought back helps push the corruption from the land.",
+ "sections": [
+  {
+   "title": "Taking Back Felwood",
+   "body": "The forest of Felwood is under the grip of corruption, and the work to reclaim it waits for no one. You are asked to gather materials that can be purified into Cenarion plant salve. Once purified, the salve is meant to be carried back into the forest to help take back the land.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why do they need Cenarion plant salve?",
+   "aliases": [
+    "what is cenarion plant salve for",
+    "salve via gathering why",
+    "why gather for salve"
+   ],
+   "answer": "Once purified, Cenarion plant salve is used in the forest to help reclaim Felwood from corruption."
+  },
+  {
+   "q": "What happens after I gather the materials?",
+   "aliases": [
+    "what do i do with the salve",
+    "salve via gathering quest",
+    "what happens next"
+   ],
+   "answer": "The gathered materials are purified into doses of Cenarion plant salve, which you then carry into Felwood to help take back the land."
+  },
+  {
+   "q": "Where is this salve used?",
+   "aliases": [
+    "where to use cenarion plant salve",
+    "which forest",
+    "where does salve go"
+   ],
+   "answer": "The Cenarion plant salve is used in the forest of Felwood to help reclaim the land from corruption."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "cenarion plant salve",
+  "corruption",
+  "felwood",
+  "gathering",
+  "purify",
+  "salve",
+  "salve via gathering"
+ ],
+ "related": [
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Salve via Gathering"
+ ]
+}

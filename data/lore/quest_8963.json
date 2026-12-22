@@ -1,0 +1,65 @@
+{
+ "key": "quest:8963",
+ "type": "quest",
+ "name": "Components of Importance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8963
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley, inside Blackrock Mountain, is looking for a Starbreeze Village Relic. You are asked to track one down and bring it back to him.",
+ "sections": [
+  {
+   "title": "A Relic for Bodley",
+   "body": "Inside Blackrock Mountain, Bodley waits for word from you. He needs a Starbreeze Village Relic, and he has sent you to recover one and bring it back to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the relic?",
+   "aliases": [
+    "who is bodley",
+    "who wants the relic"
+   ],
+   "answer": "Bodley, who is inside Blackrock Mountain, is asking for the Starbreeze Village Relic."
+  },
+  {
+   "q": "Where do I bring the relic?",
+   "aliases": [
+    "where is bodley",
+    "where to return relic"
+   ],
+   "answer": "You bring the Starbreeze Village Relic back to Bodley inside Blackrock Mountain."
+  },
+  {
+   "q": "What does Bodley want?",
+   "aliases": [
+    "what to find",
+    "starbreeze village relic"
+   ],
+   "answer": "Bodley wants you to acquire a Starbreeze Village Relic and return it to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "bodley",
+  "components of importance",
+  "relic",
+  "starbreeze village",
+  "starbreeze village relic"
+ ],
+ "related": [
+  "subzone:blackrock-mountain",
+  "subzone:starbreeze-village"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Components of Importance"
+ ]
+}

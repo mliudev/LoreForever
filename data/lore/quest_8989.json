@@ -1,0 +1,63 @@
+{
+ "key": "quest:8989",
+ "type": "quest",
+ "name": "The Right Piece of Lord Valthalak's Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8989
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley waits inside Blackrock Mountain for the recombined Lord Valthalak's Amulet. You must use the Brazier of Beckoning to call forth the spirit of Mor Grayhoof and defeat him. Once he falls, you bring both the amulet and the brazier back to Bodley.",
+ "sections": [
+  {
+   "title": "The Spirit of Mor Grayhoof",
+   "body": "The Brazier of Beckoning draws the spirit of Mor Grayhoof out into the open. You face his spirit and strike him down to claim what is needed. Afterward, Bodley expects you back inside Blackrock Mountain with the recombined Lord Valthalak's Amulet and the brazier in hand.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who do I return to?",
+   "aliases": [
+    "who wants the amulet",
+    "where is bodley"
+   ],
+   "answer": "You return to Bodley inside Blackrock Mountain. He is waiting for both the recombined Lord Valthalak's Amulet and the Brazier of Beckoning."
+  },
+  {
+   "q": "How do I summon Mor Grayhoof?",
+   "aliases": [
+    "summon mor grayhoof",
+    "brazier of beckoning"
+   ],
+   "answer": "You use the Brazier of Beckoning to call forth Mor Grayhoof's spirit. Once he appears, you must slay him."
+  },
+  {
+   "q": "What do I need to bring back to Bodley?",
+   "aliases": [
+    "what to bring bodley",
+    "amulet and brazier"
+   ],
+   "answer": "Bodley requires the recombined Lord Valthalak's Amulet. You must also return the Brazier of Beckoning to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "bodley",
+  "brazier of beckoning",
+  "lord valthalak's amulet",
+  "mor grayhoof"
+ ],
+ "related": [
+  "subzone:blackrock-mountain"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Right Piece of Lord Valthalak's Amulet"
+ ]
+}

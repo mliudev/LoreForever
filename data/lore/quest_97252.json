@@ -1,0 +1,66 @@
+{
+ "key": "quest:97252",
+ "type": "quest",
+ "name": "Secret of the Barrow Deeps",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97252
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Secret of the Barrow Deeps opens the way into the Vord'anaar prisons. Fallen sisters wait within, lost to a corruption that has taken hold of their hearts. You are asked to show them no pity and put an end to them.",
+ "sections": [
+  {
+   "title": "The Vord'anaar Prisons",
+   "body": "A way into the Vord'anaar prisons lies at the heart of the Secret of the Barrow Deeps. Those who wait inside are fallen sisters, and corruption has taken hold of their hearts. You are told to show them no pity, for they were already dead the moment that corruption took them.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting inside the Vord'anaar prisons?",
+   "aliases": [
+    "who is in the prisons",
+    "vordanaar prisons",
+    "fallen sisters"
+   ],
+   "answer": "Fallen sisters wait inside the Vord'anaar prisons, their hearts taken by corruption."
+  },
+  {
+   "q": "Why should you show the fallen sisters no pity?",
+   "aliases": [
+    "why no pity",
+    "spare fallen sisters",
+    "fallen sisters corruption"
+   ],
+   "answer": "They were already dead the moment the corruption took hold of their hearts."
+  },
+  {
+   "q": "What does this quest open the way to?",
+   "aliases": [
+    "what does this unlock",
+    "vordanaar prisons",
+    "secret of the barrow deeps"
+   ],
+   "answer": "It opens the way to enter the Vord'anaar prisons and put an end to the fallen sisters."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ashal thera'das",
+  "corruption",
+  "fallen sisters",
+  "secret of the barrow deeps",
+  "vord'anaar prisons"
+ ],
+ "related": [
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Secret of the Barrow Deeps"
+ ]
+}

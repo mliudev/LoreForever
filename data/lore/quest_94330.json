@@ -1,0 +1,66 @@
+{
+ "key": "quest:94330",
+ "type": "quest",
+ "name": "Craftsman's Writ: Darkrune Gauntlets",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94330
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for a pair of Darkrune Gauntlets, promising payment upon delivery. The note names the drop-off point and marks the order as transferable. You must bring both the gauntlets and the writ itself to settle the deal.",
+ "sections": [
+  {
+   "title": "The Faded Writ",
+   "body": "Written in faded ink, this craftsman's writ sets out a straightforward trade for Darkrune Gauntlets. It names where the goods are to go and what the buyer will pay. Anyone holding the note may take up the work, since the writ can pass from hand to hand. To finish the exchange, you need to gather the gauntlets and carry the writ with you to the marked place.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need",
+    "darkrune gauntlets writ",
+    "what is requested"
+   ],
+   "answer": "The writ asks for a single pair of Darkrune Gauntlets. You must bring both the gauntlets and the writ itself to the delivery point."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is it transferable",
+    "trade writ",
+    "give writ to another"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Anyone who holds it can make the delivery."
+  },
+  {
+   "q": "Where do I deliver the gauntlets?",
+   "aliases": [
+    "delivery location",
+    "where to go",
+    "who wants the gauntlets"
+   ],
+   "answer": "The writ includes the delivery details, and the destination is marked on your map. Bring the gauntlets and the note there to complete the transaction."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "darkrune gauntlets",
+  "delivery",
+  "gauntlets",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Darkrune Gauntlets"
+ ]
+}

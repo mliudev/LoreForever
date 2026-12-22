@@ -1,0 +1,66 @@
+{
+ "key": "quest:84202",
+ "type": "quest",
+ "name": "Saving the Best for Last",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84202
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana is grateful for your help and ready to keep her end of the bargain. She asks for your Helm of Valor and Breastplate of Valor. In return, she offers you the Helm and Breastplate of Heroism.",
+ "sections": [
+  {
+   "title": "Deliana's Bargain",
+   "body": "You have brought Deliana a story that finally lets her rest easy, and she owes you a debt of gratitude. To settle her side of the deal, she is waiting for you to hand over your Helm of Valor and Breastplate of Valor. Once you make the exchange, she will give you a new Helm and Breastplate of Heroism to protect you for a long time.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Deliana want?",
+   "aliases": [
+    "what does she ask for",
+    "deliana items",
+    "valor armor"
+   ],
+   "answer": "Deliana asks for your Helm of Valor and Breastplate of Valor."
+  },
+  {
+   "q": "What do I get in return?",
+   "aliases": [
+    "what does deliana give",
+    "heroism armor",
+    "armor exchange"
+   ],
+   "answer": "In exchange for your Valor pieces, Deliana gives you a Helm and Breastplate of Heroism."
+  },
+  {
+   "q": "Why is Deliana so grateful?",
+   "aliases": [
+    "why does deliana thank me",
+    "deliana story"
+   ],
+   "answer": "She is relieved by the story you brought her and feels she owes you and everyone involved a debt of gratitude."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "breastplate of heroism",
+  "breastplate of valor",
+  "deliana",
+  "helm of heroism",
+  "helm of valor",
+  "heroism",
+  "saving the best for last",
+  "valor"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving the Best for Last"
+ ]
+}

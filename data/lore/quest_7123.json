@@ -1,0 +1,64 @@
+{
+ "key": "quest:7123",
+ "type": "quest",
+ "name": "Speak with our Quartermaster",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7123
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Frostwolf Quartermaster is waiting to speak with you. The Horde needs capable hands, and the quartermaster has vital work ahead for anyone ready to do their part.",
+ "sections": [
+  {
+   "title": "Meeting the Quartermaster",
+   "body": "You are called to seek out the Frostwolf Quartermaster. The Horde welcomes those eager to serve, and the quartermaster is ready to put willing adventurers to work.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who am I supposed to speak with?",
+   "aliases": [
+    "who to talk to",
+    "quartermaster",
+    "who is this"
+   ],
+   "answer": "You need to speak with the Frostwolf Quartermaster."
+  },
+  {
+   "q": "Why does the Frostwolf Quartermaster want to see me?",
+   "aliases": [
+    "why speak with quartermaster",
+    "what does quartermaster want"
+   ],
+   "answer": "The Frostwolf Quartermaster is looking for members of the Horde who are eager to do their part and has vital work to hand out."
+  },
+  {
+   "q": "What happens after I speak with the Frostwolf Quartermaster?",
+   "aliases": [
+    "what next",
+    "after speaking with quartermaster"
+   ],
+   "answer": "Once you check in, the Frostwolf Quartermaster asks you to speak again so you can take on further work for the Horde."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "for the horde",
+  "frostwolf",
+  "frostwolf quartermaster",
+  "horde",
+  "quartermaster"
+ ],
+ "related": [
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Speak with our Quartermaster"
+ ]
+}

@@ -33,6 +33,7 @@ Options.DEFAULTS = {
   narrateFlights = false,  -- play each zone's recorded story on taxi flights (Voice.OnTaxiCheck)
   onDemand = false,        -- "Narration: only when I press Play" (LOR-138): nothing plays by itself (Voice.OnDemand)
   autoZone = true,         -- play a zone's or place's recorded narration on arriving there (Voice.OnArrive)
+  autoItems = false,       -- auto-play looted/hovered item stories when autoZone is on (Voice.OnPageFound)
   -- Quest voices as a quest window opens (Voice.QuestDialogue), on since LOR-1408 (Mike, 11/10: "I want to default to
   -- quest giver voices"); older installs are switched on once (Voice.SwitchQuestVoicesOnce).
   questDialogue = true,
@@ -2354,7 +2355,13 @@ function Options.Create()
     L["Nothing plays by itself. Play buttons, the Narrate key and your playlist still work."])
 
   local autoZoneRow, autoZoneCb = addCheck(aL, "autoZone", L["Play stories as you find them"],
-    L["Stories for the places and pages you find join your playlist and play in turn. Never in combat or on a flight."])
+    L["Stories for the places and pages you find join your playlist and play in turn. Never in combat or on a flight."],
+    nil, function()
+      p.Waiting()
+      relayout("audio")
+    end)
+  local autoItemsRow, autoItemsCb = addCheck(aL, "autoItems", L["Auto-play looted item stories"],
+    L["Play an item's story automatically when you loot or inspect it. When off, you can still play it from Found, the new-page note, or with the Narrate key."])
   local flightsRow, flightsCb = addCheck(aL, "narrateFlights", L["Narrate flights"],
     L["Read the story of each zone aloud while on a flight path."])
   local skipHeardRow = addCheck(aL, "skipHeard", L["Skip what you've heard"],
@@ -2547,6 +2554,7 @@ function Options.Create()
       end,
     },
     rowEntry(autoZoneRow),
+    rowEntry(autoItemsRow),
     rowEntry(flightsRow),
     rowEntry(skipHeardRow),
     resetEntry,
@@ -3325,6 +3333,10 @@ function Options.Create()
     local manual = LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.onDemand == true
     local autoReason = manual and L["Available with Automatic playback."] or nil
     autoZoneRow.SetBlocked(autoReason)
+    local itemReason = autoReason
+      or ((LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.autoZone == false)
+        and string.format(L["Available with %s."], L["Play stories as you find them"]) or nil)
+    autoItemsRow.SetBlocked(itemReason)
     flightsRow.SetBlocked(autoReason)
 
     local qStatus = ns.Voice and ns.Voice.QuestDialogueStatus and ns.Voice.QuestDialogueStatus()

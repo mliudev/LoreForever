@@ -1,0 +1,76 @@
+{
+ "key": "quest:96266",
+ "type": "quest",
+ "name": "Secret of the Barrow Deeps",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96266
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Thera Duskwhisper in Winterspring is locked out of the Barrow Deeps by twisted wards. She plans to forge a key from a gem attuned to her fallen sisters. You are needed to bring her two Arcanite Bars, a Greater Eternal Essence, and an Intricate Filigree.",
+ "sections": [
+  {
+   "title": "A Key for the Depths",
+   "body": "In Winterspring, corruption has twisted the ancient wards that seal the prisons of the Barrow Deeps. Thera Duskwhisper cannot enter on her own, so she means to turn a tainted gem into a key for the depths below. Nelanna guards their secrets and may spare an Intricate Filigree for an ally who proves their worth. Once you gather two Arcanite Bars and a Greater Eternal Essence as well, Thera Duskwhisper can work to regain control of the prisons.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Thera Duskwhisper?",
+   "aliases": [
+    "thera duskwhisper",
+    "who is thera"
+   ],
+   "answer": "Thera Duskwhisper is in Winterspring, seeking a way into the prisons of the Barrow Deeps. She holds a gem attuned to her fallen sisters and plans to forge a key from it."
+  },
+  {
+   "q": "Why are the Barrow Deeps sealed?",
+   "aliases": [
+    "why barrow deeps closed",
+    "ancient wards barrow deeps"
+   ],
+   "answer": "Corruption has twisted the ancient wards, barring the way into the prisons below."
+  },
+  {
+   "q": "Who is Nelanna?",
+   "aliases": [
+    "nelanna",
+    "who has the filigree"
+   ],
+   "answer": "Nelanna is charged with protecting the secrets of Thera Duskwhisper's people. She may spare an Intricate Filigree for an ally who has proven themselves."
+  },
+  {
+   "q": "What does Thera Duskwhisper need to forge the key?",
+   "aliases": [
+    "reagents for key",
+    "what does thera need"
+   ],
+   "answer": "She needs two Arcanite Bars, a Greater Eternal Essence, and an Intricate Filigree to use with her gem."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ancient wards",
+  "arcanite bar",
+  "barrow deeps",
+  "greater eternal essence",
+  "intricate filigree",
+  "nelanna",
+  "secret of the barrow deeps",
+  "thera duskwhisper",
+  "winterspring"
+ ],
+ "related": [
+  "dungeon:the-barrow-deeps",
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Secret of the Barrow Deeps"
+ ]
+}

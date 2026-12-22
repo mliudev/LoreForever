@@ -1,0 +1,69 @@
+{
+ "key": "quest:8969",
+ "type": "quest",
+ "name": "The Left Piece of Lord Valthalak's Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8969
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley waits inside Blackrock Mountain for the Left Piece of Lord Valthalak's Amulet. To claim it, you need to summon the spirit of Kormok with the Brazier of Beckoning and strike him down. Once Kormok falls, you bring both the amulet piece and the brazier back to Bodley.",
+ "sections": [
+  {
+   "title": "Summoning Kormok's Spirit",
+   "body": "The Brazier of Beckoning draws the spirit of Kormok into the open so you can face him. You are after the Left Piece of Lord Valthalak's Amulet, and only defeating Kormok's spirit will put it in your hands. When the fight is over, Bodley expects you back inside Blackrock Mountain with both the amulet piece and the brazier.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for the amulet piece?",
+   "aliases": [
+    "who wants the amulet",
+    "who is bodley",
+    "where is bodley"
+   ],
+   "answer": "Bodley is inside Blackrock Mountain, waiting for you to bring him the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning."
+  },
+  {
+   "q": "How do you summon Kormok?",
+   "aliases": [
+    "summon kormok",
+    "how to use brazier of beckoning",
+    "kormok spirit"
+   ],
+   "answer": "You use the Brazier of Beckoning to call forth the spirit of Kormok."
+  },
+  {
+   "q": "What do you need to bring back to Bodley?",
+   "aliases": [
+    "what to return to bodley",
+    "bodley items",
+    "amulet and brazier"
+   ],
+   "answer": "Bodley needs both the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning once Kormok is defeated."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock mountain",
+  "bodley",
+  "brazier of beckoning",
+  "kormok",
+  "left piece",
+  "lord valthalak",
+  "valthalak amulet"
+ ],
+ "related": [
+  "subzone:blackrock-mountain",
+  "quest:8968"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Left Piece of Lord Valthalak's Amulet"
+ ]
+}

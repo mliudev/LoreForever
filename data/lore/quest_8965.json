@@ -1,0 +1,63 @@
+{
+ "key": "quest:8965",
+ "type": "quest",
+ "name": "Components of Importance",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8965
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley waits inside Blackrock Mountain for Soul Ashes of the Banished. You are asked to gather these ashes and bring them back to him.",
+ "sections": [
+  {
+   "title": "Ashes for Bodley",
+   "body": "Soul Ashes of the Banished are what Bodley needs inside Blackrock Mountain. You are sent out to claim them and carry them back to him there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants the Soul Ashes of the Banished?",
+   "aliases": [
+    "who asks for the ashes",
+    "who is bodley"
+   ],
+   "answer": "Bodley, who waits inside Blackrock Mountain, asks for the Soul Ashes of the Banished."
+  },
+  {
+   "q": "Where do you bring the Soul Ashes of the Banished?",
+   "aliases": [
+    "where is bodley",
+    "where to return ashes"
+   ],
+   "answer": "You bring the Soul Ashes of the Banished back to Bodley inside Blackrock Mountain."
+  },
+  {
+   "q": "What does Bodley ask you to get?",
+   "aliases": [
+    "what are the components",
+    "what does bodley want"
+   ],
+   "answer": "Bodley asks you to obtain Soul Ashes of the Banished and return them to him."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "ashes",
+  "blackrock mountain",
+  "bodley",
+  "components of importance",
+  "soul ashes of the banished"
+ ],
+ "related": [
+  "subzone:blackrock-mountain"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Components of Importance"
+ ]
+}

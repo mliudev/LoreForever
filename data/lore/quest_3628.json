@@ -1,0 +1,69 @@
+{
+ "key": "quest:3628",
+ "type": "quest",
+ "name": "You Are Rakh'likh, Demon",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   3628
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "who gives this quest",
+    "who is asking for razelikh",
+    "fallen hero of the horde"
+   ],
+   "answer": "The Fallen Hero of the Horde sends you to destroy Razelikh the Defiler and bring back his horn and ward.",
+   "q": "Who sends you after Razelikh the Defiler?"
+  },
+  {
+   "aliases": [
+    "what items to return",
+    "razelikh items",
+    "horn and ward"
+   ],
+   "answer": "You need to return both the Severed Horn of the Defiler and the Ward of the Defiler to the Fallen Hero of the Horde.",
+   "q": "What do you need to bring back from Razelikh?"
+  },
+  {
+   "aliases": [
+    "what happens to the ward",
+    "why return the ward",
+    "ward of the defiler"
+   ],
+   "answer": "The Fallen Hero of the Horde plans to destroy the Ward of the Defiler so that it can never fall into the wrong hands.",
+   "q": "Why does the Fallen Hero want the Ward of the Defiler?"
+  }
+ ],
+ "keywords": [
+  "demon",
+  "fallen hero of the horde",
+  "horde",
+  "rakh'likh",
+  "razelikh the defiler",
+  "severed horn of the defiler",
+  "ward of the defiler"
+ ],
+ "related": [
+  "npc:fallen-hero-of-the-horde",
+  "topic:horde"
+ ],
+ "sections": [
+  {
+   "body": "Razelikh the Defiler must fall, and the Fallen Hero of the Horde has chosen you to strike him down. When the demon is destroyed, you are to claim the Severed Horn of the Defiler and bring it back. The Ward of the Defiler must return with you as well. The Fallen Hero intends to destroy the ward personally, ensuring it never falls into the wrong hands.",
+   "spoiler": 0,
+   "title": "The Defiler's Horn and Ward"
+  }
+ ],
+ "summary": "The Fallen Hero of the Horde needs a dangerous demon destroyed. Your quarry is Razelikh the Defiler. Bring back the Severed Horn of the Defiler as proof of his defeat. You must also return the Ward of the Defiler so the Fallen Hero can destroy it and keep it out of the wrong hands.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: You Are Rakh'likh, Demon"
+ ]
+}

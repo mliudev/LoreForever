@@ -1,0 +1,67 @@
+{
+ "key": "quest:8314",
+ "type": "quest",
+ "name": "Unraveling the Mystery",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8314
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Rutgar Glyphshaper has a crystal prism that needs to reach Cenarion Hold in Silithus. He waits at Bronzebeard's Encampment and asks you to carry the Glyphed Crystal Prism to Geologist Larksbane.",
+ "sections": [
+  {
+   "title": "From Encampment to Hold",
+   "body": "Out at Bronzebeard's Encampment, Rutgar Glyphshaper needs a courier for Silithus. He entrusts you with the Glyphed Crystal Prism and sends you toward Cenarion Hold. Geologist Larksbane is waiting there to receive it.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who sends me on this?",
+   "aliases": [
+    "who gives this quest",
+    "who is rutgar glyphshaper"
+   ],
+   "answer": "Rutgar Glyphshaper asks for your help. You find him at Bronzebeard's Encampment."
+  },
+  {
+   "q": "Where do I take the Glyphed Crystal Prism?",
+   "aliases": [
+    "where to deliver prism",
+    "who gets the prism"
+   ],
+   "answer": "You carry the Glyphed Crystal Prism to Geologist Larksbane. Geologist Larksbane awaits it at Cenarion Hold in Silithus."
+  },
+  {
+   "q": "What am I carrying?",
+   "aliases": [
+    "what is the item",
+    "what do i deliver"
+   ],
+   "answer": "You are carrying the Glyphed Crystal Prism from Bronzebeard's Encampment to Cenarion Hold."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "bronzebeard's encampment",
+  "cenarion hold",
+  "geologist larksbane",
+  "glyphed crystal prism",
+  "rutgar glyphshaper",
+  "silithus",
+  "unraveling the mystery"
+ ],
+ "related": [
+  "npc:rutgar-glyphshaper",
+  "subzone:cenarion-hold",
+  "zone:silithus"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Unraveling the Mystery"
+ ]
+}

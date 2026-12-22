@@ -1,0 +1,64 @@
+{
+ "key": "quest:4484",
+ "type": "quest",
+ "name": "Libram of Voracity",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   4484
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Libram of Voracity brings you to Mathredis, who is overwhelmed by cosmic energies. His head throbs as he endures the strain of the universe's vast expanses.",
+ "sections": [
+  {
+   "title": "Mathredis in Pain",
+   "body": "You find Mathredis struggling against the strain of the Libram of Voracity. He looks pained as the energies of the universe's vast expanses press upon him, and he tells you to take what you desire and leave.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is involved with the Libram of Voracity?",
+   "aliases": [
+    "who is mathredis",
+    "libram of voracity giver",
+    "who has libram"
+   ],
+   "answer": "Mathredis is the one who deals with the Libram of Voracity. He suffers from a throbbing head as he endures the energies of the universe."
+  },
+  {
+   "q": "What happens to Mathredis?",
+   "aliases": [
+    "why is mathredis in pain",
+    "mathredis headache",
+    "what is wrong with mathredis"
+   ],
+   "answer": "Mathredis looks pained because the energies of the vast expanses that make up the universe make his head throb."
+  },
+  {
+   "q": "What does Mathredis tell you to do?",
+   "aliases": [
+    "what does mathredis say",
+    "take what you desire",
+    "libram of voracity ending"
+   ],
+   "answer": "Overwhelmed by the pain, Mathredis tells you to take what you desire and leave."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "energies",
+  "libram of voracity",
+  "mathredis",
+  "universe",
+  "vast expanses"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Libram of Voracity"
+ ]
+}

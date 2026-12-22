@@ -2542,7 +2542,7 @@ P.transport["subzone:stendel-s-pond"] = {
   fullHash = "da892f",
   text = "Stendel's Pond. At Stendel's Pond, anglers still come for fresh fish despite the gnolls along its banks. Southwest of Sentinel Hill, Stendel's Pond still draws anglers. Gnolls roam the muddy banks, where scattered skeletons and two lone graves mark a perilous shore. No one knows whether foul water or the beasts caused the deaths. Yet schools of sagefish still bring anglers to the pond.",
   ["1"] = {
-    {file = "Audio/Transport/full_subzone_stendel-s-pond-5d467907868a889ae5e9/1-0000.mp3", duration = 35.2130612, start = 0},
+    {file = "Audio/Transport/full_subzone_stendel-s-pond-4b0167258df8ccf93a81/1-0000.mp3", duration = 26.4881633, start = 0},
   },
 }
 P.transport["subzone:stone-cairn-lake"] = {
