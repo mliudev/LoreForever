@@ -1,0 +1,67 @@
+{
+ "key": "quest:84167",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84167
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers you a trade after you brought her the device built by Mux. She wants to keep you interested in saving her skin, so she asks for a Devout Belt and Devout Gloves. In exchange, she promises far superior pieces.",
+ "sections": [
+  {
+   "title": "A Bargain in Ironforge",
+   "body": "Deliana waits in Ironforge, ready to honor her side of a deal. You have already kept your word by bringing her the device that Mux built. Now she asks you to bring a Devout Belt and a set of Devout Gloves. She promises far better gear in return, though she is holding back her finest pieces until your work for her is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does Deliana want in Ironforge?",
+   "aliases": [
+    "what to bring deliana",
+    "deliana trade items",
+    "just compensation items"
+   ],
+   "answer": "Deliana asks you to bring her a Devout Belt and a set of Devout Gloves. She offers this trade in Ironforge after you bring her the device built by Mux."
+  },
+  {
+   "q": "Why is Deliana offering this trade?",
+   "aliases": [
+    "why does deliana want to trade",
+    "deliana bargain",
+    "why save deliana"
+   ],
+   "answer": "Deliana wants to keep you interested in saving her skin. Because you kept your word and brought Mux's device, she is willing to trade superior gear for your belt and gloves."
+  },
+  {
+   "q": "What does Deliana give in return?",
+   "aliases": [
+    "what do i get from deliana",
+    "deliana upgrade",
+    "best pieces deliana"
+   ],
+   "answer": "She promises far superior pieces in place of the Devout Belt and Devout Gloves you bring her. However, she is holding on to her best pieces until your work for her is finished."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliana",
+  "devout belt",
+  "devout gloves",
+  "ironforge",
+  "just compensation",
+  "mux"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

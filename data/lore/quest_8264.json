@@ -1,0 +1,67 @@
+{
+ "key": "quest:8264",
+ "type": "quest",
+ "name": "Defiler's Standard Care Package",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8264
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Defiler's Standard Care Package is a supply bundle for fighters proving themselves in Arathi Basin. Inside are rations and bandages that only work within the Basin. As your standing with the Defilers grows, you can buy those same supplies directly.",
+ "sections": [
+  {
+   "title": "Supplies for the Basin",
+   "body": "Once you begin to earn the Defilers' trust, they offer you the Defiler's Standard Care Package for your efforts in Arathi Basin. The bundle holds rations and bandages that only function inside the Basin itself. Continuing to prove yourself there opens the way to purchase more of these provisions. Rations become available once you are Honored with them, and bandages follow when you reach Revered.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is inside the Defiler's Standard Care Package?",
+   "aliases": [
+    "care package contents",
+    "what do i get from this quest",
+    "defiler care package items"
+   ],
+   "answer": "The package contains rations and bandages. Both items are meant for use only inside Arathi Basin."
+  },
+  {
+   "q": "Where can I use the rations and bandages?",
+   "aliases": [
+    "where do the rations work",
+    "can i use these outside arathi basin"
+   ],
+   "answer": "You can only use the rations and bandages inside Arathi Basin."
+  },
+  {
+   "q": "How do I buy more of these supplies later?",
+   "aliases": [
+    "when can i buy rations",
+    "when can i buy bandages",
+    "defilers reputation supplies"
+   ],
+   "answer": "As your standing with the Defilers rises in Arathi Basin, their provisions open up for purchase. Rations unlock at Honored, and bandages unlock at Revered."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi basin",
+  "bandages",
+  "defiler's standard care package",
+  "defilers",
+  "honored",
+  "rations",
+  "revered"
+ ],
+ "related": [
+  "zone:arathibasin"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Defiler's Standard Care Package"
+ ]
+}

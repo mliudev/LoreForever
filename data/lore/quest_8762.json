@@ -1,0 +1,68 @@
+{
+ "key": "quest:8762",
+ "type": "quest",
+ "name": "Metzen the Reindeer",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8762
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Wulmort Jinglepocket in Ironforge needs your help to find a captive reindeer named Metzen. You carry notes with clues to where he is held, along with a Pouch of Reindeer Dust to free him from his bonds. Once Metzen is free, you are to bring the pouch back to Ironforge.",
+ "sections": [
+  {
+   "title": "Clues and Reindeer Dust",
+   "body": "Metzen the Reindeer is held captive somewhere in the world, and Wulmort Jinglepocket has sent you out from Ironforge to track him down. The notes you carry hold clues to where he can be found. When you reach him, you have a Pouch of Reindeer Dust to sprinkle over him and break his bonds. After he goes free, Wulmort expects the pouch returned to him in Ironforge.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for help with Metzen?",
+   "aliases": [
+    "who gives this quest",
+    "who is wulmort jinglepocket",
+    "where do i return the pouch"
+   ],
+   "answer": "Wulmort Jinglepocket in Ironforge is asking you to find Metzen the Reindeer and return the Pouch of Reindeer Dust to him."
+  },
+  {
+   "q": "How do I find where Metzen is held?",
+   "aliases": [
+    "where is metzen",
+    "how to find metzen",
+    "metzen location clues"
+   ],
+   "answer": "You carry notes that contain clues pointing to where Metzen the Reindeer is being held."
+  },
+  {
+   "q": "How do I free Metzen?",
+   "aliases": [
+    "what is the reindeer dust for",
+    "how to use pouch of reindeer dust",
+    "freeing metzen"
+   ],
+   "answer": "When you find Metzen, sprinkle some of the Pouch of Reindeer Dust on him to free him from his bonds."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "captive",
+  "ironforge",
+  "metzen",
+  "reindeer",
+  "reindeer dust",
+  "wulmort jinglepocket"
+ ],
+ "related": [
+  "zone:ironforge",
+  "quest:8746"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Metzen the Reindeer"
+ ]
+}

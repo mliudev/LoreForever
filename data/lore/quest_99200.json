@@ -1,0 +1,68 @@
+{
+ "key": "quest:99200",
+ "type": "quest",
+ "name": "Additional Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99200
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Windshapers always need more runecloth to keep their work going. If you bring twenty pieces of it, they will recognize your continued support.",
+ "sections": [
+  {
+   "title": "Cloth for the Windshapers",
+   "body": "The Windshapers' need for runecloth never stops, and they are glad for any extra supplies you can spare. Bring twenty pieces of the cloth, and your standing with them will grow. Whenever you have the bundle ready, they will gladly take it off your hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do the Windshapers want?",
+   "aliases": [
+    "what do they need",
+    "windshapers runecloth",
+    "what is this quest for"
+   ],
+   "answer": "They are asking for twenty pieces of runecloth to keep up with their constant need for supplies."
+  },
+  {
+   "q": "What do you get for bringing the cloth?",
+   "aliases": [
+    "what do i get",
+    "why give runecloth",
+    "windshapers recognition"
+   ],
+   "answer": "Your standing with the Windshapers grows, and they recognize your continued help."
+  },
+  {
+   "q": "Can you bring runecloth more than once?",
+   "aliases": [
+    "is this repeatable",
+    "give more runecloth",
+    "additional runecloth"
+   ],
+   "answer": "Yes, they always need more runecloth and will accept another bundle of twenty whenever you are ready."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "additional runecloth",
+  "cloth",
+  "runecloth",
+  "the windshapers",
+  "twenty",
+  "windshapers"
+ ],
+ "related": [
+  "quest:92595",
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Additional Runecloth"
+ ]
+}

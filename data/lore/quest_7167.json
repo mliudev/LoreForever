@@ -1,0 +1,65 @@
+{
+ "key": "quest:7167",
+ "type": "quest",
+ "name": "The Eye of Command",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7167
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Warmaster Laggrond salutes you and calls for your insignia to grant the Eye of Command. Word of your heroics has spread across Kalimdor, and both Drek'Thar and the Warchief are pleased with your defense of the clan.",
+ "sections": [
+  {
+   "title": "Honors for a Commander",
+   "body": "Tales of your deeds now echo throughout Kalimdor. Drek'Thar speaks well of you, and the Warchief himself takes pride in how you have defended the clan. Warmaster Laggrond addresses you as Commander and asks to see your insignia so you may claim the Eye of Command.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who gives the Eye of Command?",
+   "aliases": [
+    "who grants eye of command",
+    "warmaster laggrond eye of command"
+   ],
+   "answer": "Warmaster Laggrond calls you forward to present your insignia and receive the Eye of Command."
+  },
+  {
+   "q": "Why am I being honored with the Eye of Command?",
+   "aliases": [
+    "why get eye of command",
+    "eye of command quest reason"
+   ],
+   "answer": "Your defense of the clan has pleased the Warchief, and Drek'Thar has been praising your heroics across Kalimdor."
+  },
+  {
+   "q": "What do I need to show Warmaster Laggrond?",
+   "aliases": [
+    "what to present to laggrond",
+    "eye of command insignia"
+   ],
+   "answer": "Warmaster Laggrond asks you to present your insignia."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "commander",
+  "drek'thar",
+  "eye of command",
+  "insignia",
+  "kalimdor",
+  "warchief",
+  "warmaster laggrond"
+ ],
+ "related": [
+  "npc:warmaster-laggrond"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Eye of Command"
+ ]
+}

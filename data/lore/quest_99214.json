@@ -1,0 +1,65 @@
+{
+ "key": "quest:99214",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99214
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have proven yourself ready to bond with the fastest and fiercest of the armored sabers. These intelligent beasts stay fiercely loyal to the rider they accept, so choosing a companion is no small matter. You are asked to look over the mounts and return once you have decided which one will carry you across Azeroth.",
+ "sections": [
+  {
+   "title": "Choosing a Bonded Saber",
+   "body": "A rider's bond with an armored saber is built to last through every journey ahead. Your host trusts your judgment enough to let you inspect the finest mounts in their care and pick your own partner. Because these sabers are sharp-witted and steadfast, the choice shapes how you travel the world from this day on. Take your time among them, then return to claim the one that answers your call.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I allowed to pick an armored saber now?",
+   "aliases": [
+    "why can i get a saber",
+    "saber bonding requirements"
+   ],
+   "answer": "You have shown enough skill and experience to handle the fastest and fiercest sabers. Your host now trusts you to bond with one as a lifelong companion."
+  },
+  {
+   "q": "What makes these armored sabers special?",
+   "aliases": [
+    "are armored sabers loyal",
+    "about the sabers"
+   ],
+   "answer": "They are intelligent, noble, and fiercely loyal to the rider they bond with. Once chosen, a saber becomes a steadfast partner for traveling the world."
+  },
+  {
+   "q": "What do I need to do to get my saber?",
+   "aliases": [
+    "how to choose a saber",
+    "where to inspect sabers"
+   ],
+   "answer": "Look over the armored riding sabers and decide which one suits you best. Once you have made your choice, return to your host."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an epic ride",
+  "armored saber",
+  "companion",
+  "elune",
+  "mount",
+  "riding saber",
+  "saber"
+ ],
+ "related": [
+  "topic:elune"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

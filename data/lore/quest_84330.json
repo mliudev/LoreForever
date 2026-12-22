@@ -1,0 +1,73 @@
+{
+ "key": "quest:84330",
+ "type": "quest",
+ "name": "A Wee Bit O' Necromancy",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84330
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Orthas needs a necromantic ritual to ground his spirit and move on. He asks you to take a Necrotic Runestone from Maleki the Pallid in Stratholme. With the stone in hand, you are to seek out a rotting Dwarf corpse near the Undercroft in southwestern Eastern Plaguelands.",
+ "sections": [
+  {
+   "title": "A Spirit in Need",
+   "body": "A Dwarf's corpse and a dark stone are all that stand between Orthas and his rest. To perform the ritual that will ground his spirit, you must first enter Stratholme. There, the necromancer Maleki the Pallid holds the Necrotic Runestone you need, and he will not give it up willingly. Once you have it, Orthas points you toward the Undercroft in southwestern Eastern Plaguelands, where a suitable Dwarf body lies.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why does Orthas want a Dwarf corpse?",
+   "aliases": [
+    "why dwarf corpse",
+    "orthas ritual",
+    "why a wee bit o necromancy"
+   ],
+   "answer": "Orthas needs a suitable Dwarf corpse for a ritual to ground his spirit so he can be sent on his way."
+  },
+  {
+   "q": "Where do you get the Necrotic Runestone?",
+   "aliases": [
+    "necrotic runestone location",
+    "where is maleki the pallid",
+    "runestone stratholme"
+   ],
+   "answer": "You take the Necrotic Runestone from Maleki the Pallid, a necromancer inside Stratholme who will not part with it willingly."
+  },
+  {
+   "q": "Where is the rotting Dwarf corpse?",
+   "aliases": [
+    "rotting dwarf corpse location",
+    "where is the undercroft",
+    "undercroft dwarf body"
+   ],
+   "answer": "The rotting Dwarf corpse lies near the Undercroft in southwestern Eastern Plaguelands."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dwarf",
+  "eastern plaguelands",
+  "maleki the pallid",
+  "necromancy",
+  "necrotic runestone",
+  "orthas",
+  "rotting dwarf corpse",
+  "stratholme",
+  "undercroft"
+ ],
+ "related": [
+  "zone:easternplaguelands",
+  "subzone:stratholme-classic",
+  "subzone:undercroft",
+  "topic:dwarf"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Wee Bit O' Necromancy"
+ ]
+}

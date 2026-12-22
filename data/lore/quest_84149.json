@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Deliana in Ironforge offers you Magister's Bindings in exchange for Winterspring blood, gold, and a set of bracers. She says the trade is worth the effort.",
+ "summary": "Deliana in Ironforge offers finer bracers in exchange for Winterspring blood, gold, and Magister's Bindings. She says the trade is worth the effort.",
  "sections": [
   {
    "title": "Deliana's Offer",
@@ -80,8 +80,7 @@
  ],
  "related": [
   "zone:ironforge",
-  "zone:winterspring",
-  "quest:90750"
+  "zone:winterspring"
  ],
  "style": 2,
  "attribution": [

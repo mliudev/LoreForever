@@ -1,0 +1,64 @@
+{
+ "key": "quest:8121",
+ "type": "quest",
+ "name": "Take Four Bases",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8121
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deathmaster Dwire in Hammerfall wants four bases held at once in Arathi Basin. You are called to secure those four strongholds together and report back to him when the deed is done.",
+ "sections": [
+  {
+   "title": "Four Bases in Arathi",
+   "body": "In Arathi Basin, Deathmaster Dwire looks for someone who can hold four bases at the same time. Once you have secured all four positions together, you are to return to him in Hammerfall.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks for this?",
+   "aliases": [
+    "who gives take four bases",
+    "who is deathmaster dwire"
+   ],
+   "answer": "Deathmaster Dwire in Hammerfall asks you to hold four bases at the same time in Arathi Basin."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is this quest",
+    "where do I hold the bases"
+   ],
+   "answer": "You need to hold four bases at the same time in Arathi Basin, then return to Hammerfall."
+  },
+  {
+   "q": "What do I need to do?",
+   "aliases": [
+    "take four bases objectives",
+    "how do I finish this"
+   ],
+   "answer": "Hold four bases at the same time in Arathi Basin, and then return to Deathmaster Dwire in Hammerfall."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi basin",
+  "deathmaster dwire",
+  "four bases",
+  "hammerfall",
+  "take four bases"
+ ],
+ "related": [
+  "zone:arathibasin",
+  "subzone:hammerfall"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Take Four Bases"
+ ]
+}

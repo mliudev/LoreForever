@@ -3,15 +3,11 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.41.0",
-  released = "2026-12-21",
+  version = "1.42.0",
+  released = "2026-12-22",
   items = {
-    { "Upgraded Dwarf Male voices", "replaced all four Dwarf Male voices with new performances across 2,160 quest-giver, greeting, gossip, and book lines.", "Upgraded Dwarf Male voices:" },
-    { "New Dryad voice", "added a dedicated female Dryad voice (81 lines) and matched Dryad NPCs so forest guardians speak in their own voice.", "New Dryad voice:" },
     { "", "Corrected lore in 9 entries.", "" },
-    { "Matched NPC greeting voices", "NPCs whose model differs in gender or race from their mapped voice set (such as female Mountaineers and Winter Revelers) now play a voice that matches who you see instead of the wrong one.", "Matched NPC greeting voices:" },
-    { "Smoother minimap pins", "your active pin now moves smoothly every frame on the minimap instead of stepping at 5 updates a second.", "Smoother minimap pins:" },
-    { "Uninterrupted gossip narration", "gossip now finishes naturally when you close the window or open an unvoiced quest, and yields cleanly when a recorded quest voice or another NPC starts speaking.", "Uninterrupted gossip narration:" },
-    { "Hidden Share button on voiced gossip", "gossip lines Lore Forever already has recorded no longer show the Share this text icon.", "Hidden Share button on voiced gossip:" },
+    { "", "Corrected lore in 9 entries.", "" },
+    { "Smaller, calmer live-info indicator", "the star disc now sits in a compact 88×88 px pocket beside your minimap instead of over it, with no animated nebula or twinkling halos and a fixed compact size at 1080p, 1440p and 4K.", "Smaller, calmer live-info indicator:" },
   },
 }

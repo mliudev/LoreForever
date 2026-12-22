@@ -1,0 +1,68 @@
+{
+ "key": "quest:7061",
+ "type": "quest",
+ "name": "The Feast of Winter Veil",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7061
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have a book called The Feast of Winter Veil, and Cairne Bloodhoof in Thunder Bluff is waiting for it. Read through its pages to learn about the holiday before you bring it to him.",
+ "sections": [
+  {
+   "title": "A Holiday Book for Thunder Bluff",
+   "body": "The Feast of Winter Veil is a book about the holiday itself. You can read through it at your own pace to learn more. Once you have finished, carry the volume to Cairne Bloodhoof in Thunder Bluff.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is waiting for the book?",
+   "aliases": [
+    "who gets the book",
+    "who do I deliver to",
+    "who wants this quest"
+   ],
+   "answer": "Cairne Bloodhoof in Thunder Bluff is waiting to receive The Feast of Winter Veil."
+  },
+  {
+   "q": "Where do I bring The Feast of Winter Veil?",
+   "aliases": [
+    "where to go",
+    "where is cairne",
+    "thunder bluff delivery"
+   ],
+   "answer": "You bring the book to Cairne Bloodhoof in Thunder Bluff."
+  },
+  {
+   "q": "What can I learn from the book?",
+   "aliases": [
+    "what is the book about",
+    "why read the book",
+    "feast of winter veil book"
+   ],
+   "answer": "Reading The Feast of Winter Veil teaches you more about the holiday."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "book",
+  "cairne bloodhoof",
+  "feast of winter veil",
+  "holiday",
+  "thunder bluff",
+  "winter veil"
+ ],
+ "related": [
+  "npc:cairne-bloodhoof",
+  "zone:thunderbluff"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Feast of Winter Veil"
+ ]
+}

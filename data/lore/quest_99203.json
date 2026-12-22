@@ -1,0 +1,78 @@
+{
+ "key": "quest:99203",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99203
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Genn Fairweather is ready to teach you how to ride an armored galestrider in Skywall. This next step in your riding training is not cheap, so you will need enough coin before speaking with him. Once he trains you, he will give you a free mount and let you buy others.",
+ "sections": [
+  {
+   "title": "Training with Genn Fairweather",
+   "body": "You have returned to Genn Fairweather in Skywall for the next step in your riding training. He offers to teach you the journeyman riding skill so you can handle an armored galestrider. The lesson costs a good deal of coin, so you must bring enough before he will train you. In return, he promises a free armored galestrider and the chance to buy more mounts afterward.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "who teaches armored galestrider riding?",
+   "aliases": [
+    "who is genn fairweather",
+    "galestrider trainer",
+    "riding trainer skywall"
+   ],
+   "answer": "Genn Fairweather teaches you how to ride an armored galestrider in Skywall. He handles this next step of your journeyman riding training."
+  },
+  {
+   "q": "what do i need for this?",
+   "aliases": [
+    "cost of training",
+    "how much coin",
+    "requirements"
+   ],
+   "answer": "You need enough coin to pay for the training, as Genn Fairweather warns it will not be cheap."
+  },
+  {
+   "q": "what do i get for finishing this?",
+   "aliases": [
+    "free mount",
+    "galestrider mount",
+    "do i get a mount"
+   ],
+   "answer": "Genn Fairweather gives you a free armored galestrider once you complete the training. Afterward, you can also buy additional mounts from him."
+  },
+  {
+   "q": "where does this take place?",
+   "aliases": [
+    "location",
+    "where is genn fairweather"
+   ],
+   "answer": "This takes place in Skywall, where Genn Fairweather trains riders."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armored galestrider",
+  "galestrider",
+  "genn fairweather",
+  "journeyman riding",
+  "mount",
+  "riding",
+  "skywall",
+  "swift as the wind"
+ ],
+ "related": [
+  "topic:skywall",
+  "quest:92472"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

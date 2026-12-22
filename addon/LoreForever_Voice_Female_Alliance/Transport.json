@@ -8245,9 +8245,9 @@
     "subzone:stendel-s-pond": {
       "1": [
         {
-          "duration": 35.2130612244898,
-          "file": "Audio/Transport/full_subzone_stendel-s-pond-5d467907868a889ae5e9/1-0000.mp3",
-          "sha256": "9db188ef2cf1b43c0f8304246cc0e0ae7db569158c94237a9157e36dd1989260",
+          "duration": 26.488163265306124,
+          "file": "Audio/Transport/full_subzone_stendel-s-pond-4b0167258df8ccf93a81/1-0000.mp3",
+          "sha256": "c2f2e95049d3eb604b7132894763ebb4f8044274ba06c5a48e7cbbc44c602c3f",
           "start": 0
         }
       ],
@@ -8259,12 +8259,12 @@
         ]
       },
       "fullHash": "da892f",
-      "generation": "efad62a90759ece66dfd",
+      "generation": "7fcf01d1e3fbf9d8c8d0",
       "hash": "da892f",
       "source": {
-        "duration": 35.239184,
+        "duration": 26.488163,
         "file": null,
-        "sha256": "5d467907868a889ae5e9ef10afbab6dbb15924942798cb0945c90d69e939fa38"
+        "sha256": "4b0167258df8ccf93a818dc6cf7658d7cd6c9f40af39e66780d313b6d280cd0c"
       },
       "text": "Stendel's Pond. At Stendel's Pond, anglers still come for fresh fish despite the gnolls along its banks. Southwest of Sentinel Hill, Stendel's Pond still draws anglers. Gnolls roam the muddy banks, where scattered skeletons and two lone graves mark a perilous shore. No one knows whether foul water or the beasts caused the deaths. Yet schools of sagefish still bring anglers to the pond."
     },
@@ -12023,13 +12023,6 @@
       1875,
       2159
     ],
-    "9db188ef2cf1b43c0f8304246cc0e0ae7db569158c94237a9157e36dd1989260": [
-      171,
-      404,
-      637,
-      974,
-      1172
-    ],
     "9e2a31bb15731568c9b16376d0eab955bc7cb90dfe6941620d28669dea5fa335": [
       258,
       617,
@@ -12745,6 +12738,11 @@
       1260,
       1484,
       1618
+    ],
+    "c2f2e95049d3eb604b7132894763ebb4f8044274ba06c5a48e7cbbc44c602c3f": [
+      253,
+      444,
+      703
     ],
     "c3167b9fa39b2bb4b7bdb2eef0a3cd873d311c07fe70751c34971564cf399829": [
       231,
@@ -14361,9 +14359,6 @@
       "1875": 2,
       "481": 1
     },
-    "9db188ef2cf1b43c0f8304246cc0e0ae7db569158c94237a9157e36dd1989260": {
-      "404": 1
-    },
     "9e2a31bb15731568c9b16376d0eab955bc7cb90dfe6941620d28669dea5fa335": {
       "1826": 2,
       "794": 1
@@ -14622,6 +14617,9 @@
     },
     "c2c6f6519e13a60a4e247b8fc2c8eb9e83032c9bccc33b17caec7b1eea7d5a36": {
       "467": 1
+    },
+    "c2f2e95049d3eb604b7132894763ebb4f8044274ba06c5a48e7cbbc44c602c3f": {
+      "253": 1
     },
     "c3167b9fa39b2bb4b7bdb2eef0a3cd873d311c07fe70751c34971564cf399829": {
       "465": 1
@@ -14972,10 +14970,6 @@
     {
       "file": "Audio/Transport/full_subzone_stormwind-keep-dde00d844176a07c1d8a/1-0000.mp3",
       "sha256": "4a4bdebfb3448de18183fa94f432076bc65220823ed574efa9fab08cdecbc11d"
-    },
-    {
-      "file": "Audio/Transport/full_subzone_stendel-s-pond-1dde8c2050a4c4d1ed03/1-0000.mp3",
-      "sha256": "68d55bf83d6a3d3ca1bd9a03bee61e41cba450ad9f57c181a26e43f014aa272b"
     }
   ],
   "version": 1

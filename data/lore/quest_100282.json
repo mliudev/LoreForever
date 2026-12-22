@@ -1,0 +1,66 @@
+{
+ "key": "quest:100282",
+ "type": "quest",
+ "name": "Again Into the Great Ossuary",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   100282
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You're offered another Divination Scryer before heading back into Scholomance. Having already paid a great price to use one, you've earned the chance to carry another into the Great Ossuary.",
+ "sections": [
+  {
+   "title": "Back to the Ossuary",
+   "body": "The perils of the Great Ossuary wait inside Scholomance, and you're preparing to face them once more. Because you've already paid a great price for the Divination Scryer, another one is yours to take along. You've earned it, and with it in hand you can return to the ossuary.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I offered another Divination Scryer?",
+   "aliases": [
+    "why another scryer",
+    "divination scryer again",
+    "why do i get a scryer"
+   ],
+   "answer": "You've already paid a great price to use the Divination Scryer, so you've earned another one to take with you."
+  },
+  {
+   "q": "Where do I take the Divination Scryer?",
+   "aliases": [
+    "where to use scryer",
+    "great ossuary location",
+    "scholomance scryer"
+   ],
+   "answer": "You take it back into Scholomance to face the perils of the Great Ossuary."
+  },
+  {
+   "q": "What is the Divination Scryer for here?",
+   "aliases": [
+    "what does the scryer do",
+    "why need divination scryer"
+   ],
+   "answer": "With the Divination Scryer, you're able to face the perils of the Great Ossuary once more."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "again into the great ossuary",
+  "divination scryer",
+  "great ossuary",
+  "scholomance",
+  "scryer"
+ ],
+ "related": [
+  "subzone:scholomance-classic",
+  "quest:7646"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Again Into the Great Ossuary"
+ ]
+}

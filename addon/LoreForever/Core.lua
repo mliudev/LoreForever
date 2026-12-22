@@ -1202,8 +1202,7 @@ SlashCmdList.LOREFOREVER = function(msg)
     ns.Move.Toggle()   -- one move mode for the subtitles, the notes and the sky; again (or Done) to finish (LOR-1367)
   elseif cmd == "sky reset" or cmd == "sky back" then
     ns.Sky.PutBack()
-    say(string.format(ns.Sky.KeptUp() and L["%s's sky is back under your buffs."] or L["%s's sky is back on your minimap."],
-      ns.COMPANION_NAME))
+    say(string.format(L["%s's sky is back beside your minimap."], ns.COMPANION_NAME))
   elseif cmd == "subtitles reset" or cmd == "subtitles back" then
     ns.Subtitles.PutBack()
   elseif cmd == "nudge" then

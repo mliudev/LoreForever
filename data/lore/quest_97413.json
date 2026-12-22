@@ -1,0 +1,78 @@
+{
+ "key": "quest:97413",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97413
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion reveals that Valthalak's soul was bound in an amulet split into three parts, bringing down a curse. To break the spell, the pieces must be joined again. You are to return to Mokvar in Orgrimmar and tell him that Bodley is his only hope for finding the rest.",
+ "sections": [
+  {
+   "title": "The Broken Amulet",
+   "body": "In Orgrimmar, Mokvar awaits word of the curse laid upon them by Lord Valthalak. Anthion has shared the truth of the medallion, which once held Valthalak's soul before greed drove them to divide it into three pieces. Now, only by uniting the amulet can the spell be stopped. You carry this warning back to Mokvar, along with the Lightforge Boots, Lightforge Legplates, and Lightforge Spaulders, to urge him to seek out Bodley for the remaining parts.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mokvar?",
+   "aliases": [
+    "where is mokvar",
+    "mokvar orgrimmar",
+    "who do i return to"
+   ],
+   "answer": "Mokvar is waiting in Orgrimmar for news of Lord Valthalak's curse. He is the one who must seek out Bodley to recover the remaining pieces of the amulet."
+  },
+  {
+   "q": "What is Valthalak's curse?",
+   "aliases": [
+    "why are they cursed",
+    "valthalak spell",
+    "what did valthalak do"
+   ],
+   "answer": "Lord Valthalak's soul was stored in an amulet, and when it was greedily split into three parts, a curse fell upon those responsible. The spell can only be broken by putting the amulet back together."
+  },
+  {
+   "q": "Who is Bodley?",
+   "aliases": [
+    "why bodley",
+    "bodley amulet"
+   ],
+   "answer": "Anthion says Bodley is Mokvar's only hope for tracking down the missing pieces of Valthalak's amulet."
+  },
+  {
+   "q": "What items do I need to bring to Mokvar?",
+   "aliases": [
+    "what armor for mokvar",
+    "lightforge pieces",
+    "what to bring"
+   ],
+   "answer": "You need to bring a set of Lightforge Boots, Lightforge Legplates, and Lightforge Spaulders to Mokvar in Orgrimmar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "curse",
+  "lightforge",
+  "lord valthalak",
+  "mokvar",
+  "orgrimmar",
+  "valthalak"
+ ],
+ "related": [
+  "zone:orgrimmar"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

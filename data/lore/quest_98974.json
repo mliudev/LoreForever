@@ -1,0 +1,74 @@
+{
+ "key": "quest:98974",
+ "type": "quest",
+ "name": "The Eyes of the Spire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98974
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Loren Ravenlock holds a twisted helm that can still be restored, though the price is steep. To cleanse the artifact, you are asked to travel to Blackrock Spire and claim two eyes. One belongs to the false warchief, Rend Blackhand, and the other to General Drakkisath at the pinnacle. Taking both removes two great evils from the world and pays the cost to restore the helm.",
+ "sections": [
+  {
+   "title": "The Price of Cleansing",
+   "body": "The artifact you carry was once a helm, though its twisted shape barely shows it now. Loren Ravenlock believes it can be cleansed, yet the work carries a steep cost. You are sent into Blackrock Spire to claim the left eye of Rend Blackhand, the false warchief. From there, the path leads to the stronghold's pinnacle for the right eye of General Drakkisath, chief agent of the Lord of Blackrock.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the eyes?",
+   "aliases": [
+    "who gives this quest",
+    "who is loren ravenlock"
+   ],
+   "answer": "Loren Ravenlock asks you to gather the eyes so the twisted helm you hold can be cleansed and restored."
+  },
+  {
+   "q": "Where do I need to go?",
+   "aliases": [
+    "where is blackrock spire",
+    "where to find the eyes"
+   ],
+   "answer": "You need to travel to the bastion of Blackrock Spire. General Drakkisath is at the pinnacle of the stronghold."
+  },
+  {
+   "q": "Whose eyes does Loren Ravenlock want?",
+   "aliases": [
+    "which eyes",
+    "whose eyes to collect"
+   ],
+   "answer": "Loren Ravenlock wants the left eye of Rend Blackhand, the false warchief, and the right eye of General Drakkisath."
+  },
+  {
+   "q": "Why does Loren Ravenlock want the eyes?",
+   "aliases": [
+    "why collect eyes",
+    "what are the eyes for"
+   ],
+   "answer": "There is power in a being's eyes, and claiming them pays the cost to cleanse your twisted helm while removing two great evils from the world."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "general drakkisath",
+  "lord of blackrock",
+  "loren ravenlock",
+  "rend blackhand",
+  "the eyes of the spire",
+  "twisted helm"
+ ],
+ "related": [
+  "quest:7781",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Eyes of the Spire"
+ ]
+}

@@ -1,0 +1,76 @@
+{
+ "key": "quest:84182",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84182
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "angles": [],
+ "faq": [
+  {
+   "aliases": [
+    "what is valthalak",
+    "valthalak curse"
+   ],
+   "answer": "Valthalak's soul was stored inside an amulet. When Anthion and his companions split the medallion into three parts out of greed, they brought Valthalak's curse upon themselves.",
+   "q": "Who is Valthalak?"
+  },
+  {
+   "aliases": [
+    "why find bodley",
+    "bodley medallion"
+   ],
+   "answer": "According to Anthion, Bodley is Deliana's only hope for finding the remaining pieces of the broken amulet.",
+   "q": "Who is Bodley?"
+  },
+  {
+   "aliases": [
+    "deliana location",
+    "where to find deliana"
+   ],
+   "answer": "Deliana is in Ironforge, waiting to hear what you learned from Anthion.",
+   "q": "Where is Deliana?"
+  },
+  {
+   "aliases": [
+    "anthion fate",
+    "did anthion die"
+   ],
+   "answer": "Anthion says he can finally rest in peace after passing his warning along to you for Deliana.",
+   "q": "What happened to Anthion?"
+  }
+ ],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "curse",
+  "deliana",
+  "ironforge",
+  "lightforge",
+  "medallion",
+  "parting words",
+  "valthalak"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "sections": [
+  {
+   "body": "Anthion can finally rest in peace, yet his warning is urgent. He and his fellows once divided an amulet that held Valthalak's soul, unaware of the curse it would bring. Now the only way to break Valthalak's spell is to make the medallion whole again. You carry word to Deliana in Ironforge that Bodley is her only hope for tracking down the remaining pieces, along with the Lightforge Boots, Lightforge Legplates, and Lightforge Spaulders you agreed to bring her.",
+   "spoiler": 0,
+   "title": "The Broken Medallion"
+  }
+ ],
+ "summary": "Anthion sends you back to Deliana in Ironforge with word of a curse. In greed, his companions split an amulet holding Valthalak's soul into three parts. Now Valthalak's spell threatens their lives, and only Bodley can help find the missing pieces.",
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

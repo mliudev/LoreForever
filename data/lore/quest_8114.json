@@ -1,0 +1,75 @@
+{
+ "key": "quest:8114",
+ "type": "quest",
+ "name": "Control Four Bases",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8114
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Field Marshal Oslight at Refuge Pointe asks you to capture and hold four bases in Arathi Basin at once. You have already proven your worth on that battlefield. Holding four bases together will secure vital resources and show the Horde your strength.",
+ "sections": [
+  {
+   "title": "Holding the Basin",
+   "body": "Your past honors in Arathi Basin have proven your worth to the defenders at Refuge Pointe. Now Field Marshal Oslight wants you to take and hold four bases there at the same time. Securing those positions will claim critical resources and prove your dominance over the Horde. Once you have held all four together, return to Field Marshal Oslight.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who asks you to capture the bases?",
+   "aliases": [
+    "who gives this quest",
+    "who is field marshal oslight"
+   ],
+   "answer": "Field Marshal Oslight at Refuge Pointe asks you to take and hold four bases in Arathi Basin."
+  },
+  {
+   "q": "How many bases do you need to hold?",
+   "aliases": [
+    "how many bases",
+    "control four bases"
+   ],
+   "answer": "You need to capture and hold at least four bases in Arathi Basin at the same time."
+  },
+  {
+   "q": "Why does Refuge Pointe want four bases held?",
+   "aliases": [
+    "why capture four bases",
+    "why arathi basin"
+   ],
+   "answer": "Holding four bases at once secures critical resources and shows the Horde your dominance on the battlefield."
+  },
+  {
+   "q": "Where do you return when the bases are held?",
+   "aliases": [
+    "where to turn in",
+    "where is oslight"
+   ],
+   "answer": "Return to Field Marshal Oslight at Refuge Pointe once you have controlled four bases at the same time."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arathi basin",
+  "control four bases",
+  "field marshal oslight",
+  "four bases",
+  "horde",
+  "refuge pointe",
+  "resources"
+ ],
+ "related": [
+  "zone:arathibasin",
+  "subzone:refuge-pointe",
+  "topic:horde"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Control Four Bases"
+ ]
+}

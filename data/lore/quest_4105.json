@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "Plant Salve",
-   "body": "The Cenarion Circle has prepared plant salve for the work of reclaiming Felwood. You are given doses to carry into the forest, where they can help purify what has been gathered. Felwood remains corrupted, and reclaiming the land is still at stake.",
+   "body": "The Cenarion Circle has prepared plant salve from purified gatherings to reclaim Felwood. You are given doses to carry into the forest to aid the land\u2019s recovery. Felwood remains corrupted, and taking back the woods cannot wait.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "what does plant salve do",
     "why salve"
    ],
-   "answer": "Cenarion plant salve is meant to purify gathered materials and help reclaim Felwood from corruption."
+   "answer": "Cenarion plant salve is used in the forest to help reclaim Felwood from corruption."
   },
   {
    "q": "Who made the salve?",

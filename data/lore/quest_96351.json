@@ -1,0 +1,84 @@
+{
+ "key": "quest:96351",
+ "type": "quest",
+ "name": "Skill Issue",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96351
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Aisarra Nightmeadow stands watch atop Mount Hyjal, looking for an apprentice with true mastery of a craft. Your name was mentioned to her as someone worth mentoring, though your skills are not yet up to her standards. Hone your trade to three hundred in blacksmithing, leatherworking, or tailoring, then seek her out on the mountain.",
+ "sections": [
+  {
+   "title": "A Watcher on Hyjal",
+   "body": "Aisarra Nightmeadow is trained in keeping secrets and prefers to stand watch rather than make small talk. Even so, she hopes to mentor a crafter who has proven themselves in their trade. Once you reach three hundred skill in blacksmithing, leatherworking, or tailoring, you can climb Mount Hyjal and speak with her.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Aisarra Nightmeadow?",
+   "aliases": [
+    "who is aisarra",
+    "aisarra nightmeadow"
+   ],
+   "answer": "Aisarra Nightmeadow is a watcher atop Mount Hyjal who is trained in keeping secrets. She rarely engages in pleasantries, yet she is looking for a skilled crafter to mentor."
+  },
+  {
+   "q": "Where do I find Aisarra Nightmeadow?",
+   "aliases": [
+    "where is aisarra",
+    "aisarra location"
+   ],
+   "answer": "You can find Aisarra Nightmeadow keeping watch atop Mount Hyjal."
+  },
+  {
+   "q": "What skills does Aisarra want me to have?",
+   "aliases": [
+    "what craft do i need",
+    "skill issue requirements"
+   ],
+   "answer": "You need to reach three hundred skill in blacksmithing, leatherworking, or tailoring before speaking with her."
+  },
+  {
+   "q": "Why won't Aisarra mentor me yet?",
+   "aliases": [
+    "why practice more",
+    "aisarra standards"
+   ],
+   "answer": "Your current craft is not yet up to her standards. Practicing until you master one of the three trades will show her you are ready."
+  }
+ ],
+ "angles": [
+  {
+   "target": "profession:Blacksmithing",
+   "text": "As a blacksmith, reaching three hundred skill in your craft proves you meet Aisarra Nightmeadow's standards for mentorship."
+  },
+  {
+   "target": "profession:Tailoring",
+   "text": "As a tailor, reaching three hundred skill in your craft proves you meet Aisarra Nightmeadow's standards for mentorship."
+  }
+ ],
+ "keywords": [
+  "aisarra",
+  "aisarra nightmeadow",
+  "blacksmithing",
+  "hyjal",
+  "leatherworking",
+  "mentor",
+  "mount hyjal",
+  "skill issue",
+  "tailoring"
+ ],
+ "related": [
+  "zone:hyjal"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Skill Issue"
+ ]
+}

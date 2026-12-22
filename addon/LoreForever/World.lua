@@ -58,12 +58,23 @@
 --                                           uncommon+, blue+, and recipes (classID == 9) only, deduped per corpse GUID
 --                                           in session. At most MAX_OLOOT / OLOOT_BYTES (independent of dungeon corpses)
 --   oorder = { key, ... }                   outdoor loot keys, oldest first
+--   ocorpses = { ["k:src"] = "n;qn" },      bounded outdoor looted-corpse denominators (LOOT_OPENED outside
+--                                           party/raid instances, skipping fishing, gathering, living targets, and
+--                                           Player/Pet/Item GUIDs): n is total distinct looted corpses/objects
+--                                           (including coin-only, grey/white, and empty loot so drop rates stay
+--                                           unbiased); qn is distinct corpses/objects yielding at least one quest-item
+--                                           slot (isQuestItem, matching oloot's q flag without reading the character's
+--                                           quest log — zero quest-log PII). Deduped per corpse GUID hash in session.
+--                                           At most MAX_OCORPSES / OCORPSES_BYTES (independent of dungeon corpses,
+--                                           merchants, trainers, and oloot)
+--   ocorder = { key, ... }                  outdoor corpse denominator keys, oldest first
 -- }
--- Size: at most about 290 KB for dungeon data, 75 KB for merchants, 55 KB for trainers, and 20 KB for outdoor loot
--- (~440 KB total, under the 450 KB ceiling): what each row takes as WoW writes it is counted, and each sub-table uses
--- its own independent eviction order and byte budget so busy vendor, trainer, or outdoor activity never evicts dungeon
--- corpses. Kills, rolls and instances have their counts too, a name at most MAX_NAME bytes, a corpse at most MAX_ITEMS
--- items, a merchant at most MAX_MERCHANT_ITEMS items, a trainer at most MAX_TRAINER_SERVICES services.
+-- Size: at most about 290 KB for dungeon data, 75 KB for merchants, 55 KB for trainers, 20 KB for outdoor loot, and
+-- 10 KB for outdoor corpse denominators (~450 KB total ceiling): what each row takes as WoW writes it is counted, and
+-- each sub-table uses its own independent eviction order and byte budget so busy vendor, trainer, or outdoor activity
+-- never evicts dungeon corpses or another sub-table. Kills, rolls and instances have their counts too, a name at most
+-- MAX_NAME bytes, a corpse at most MAX_ITEMS items, a merchant at most MAX_MERCHANT_ITEMS items, a trainer at most
+-- MAX_TRAINER_SERVICES services.
 -- inst is GetInstanceInfo's 8th value, the instance's map id (36: the Deadmines).
 --
 -- Nothing about another player, ever: a GUID counts only when it is a Creature, Vehicle or GameObject (players, pets and
@@ -95,6 +106,7 @@ local MERCHANT_BYTES = 75 * 1024   -- independent cap so busy vendor visits neve
 local MAX_TRAINERS, MAX_TRAINER_SERVICES = 150, 150
 local TRAINER_BYTES = 55 * 1024    -- independent cap so trainer visits never evict dungeon corpses
 local MAX_OLOOT, OLOOT_BYTES = 500, 20 * 1024   -- independent cap for bounded outdoor loot
+local MAX_OCORPSES, OCORPSES_BYTES = 600, 10 * 1024   -- independent cap for outdoor looted-corpse denominators
 local MAX_ITEMS, MAX_NAME = 40, 64
 local RECENT = 120           -- seconds after an encounter's end that a corpse (by its name) or a roll is still its boss's
 local GATHERED = 3           -- seconds after your own gathering cast that a loot window is its yield
@@ -146,8 +158,8 @@ end
 
 -- What a row takes in the saved file as WoW writes it (three tabs: the rows sit in LoreForeverDB.world's lists; the key
 -- in brackets and quotes, " = ", the value, ","), with its line in its order list for the ordered ones ("key", -- [n]).
-local LINES = { corpse = 32, kill = 30, roll = 30, inst = 12, merchant = 28, trainer = 28, oloot = 30 }
-local TWICE = { corpse = true, kill = true, roll = true, merchant = true, trainer = true, oloot = true }   -- the key is written again in the order list
+local LINES = { corpse = 32, kill = 30, roll = 30, inst = 12, merchant = 28, trainer = 28, oloot = 30, ocorpse = 30 }
+local TWICE = { corpse = true, kill = true, roll = true, merchant = true, trainer = true, oloot = true, ocorpse = true }   -- the key is written again in the order list
 local function size(kind, k, v)
   k, v = tostring(k), tostring(v)
   return LINES[kind] + #k * (TWICE[kind] and 2 or 1) + #v
@@ -176,7 +188,7 @@ local seenMerchant = {}   -- npcId -> serialized string last kept this session
 local seenTrainer = {}    -- npcId -> serialized string last kept this session
 local function shape(d)
   for _, k in ipairs({ "corpses", "ring", "kills", "rolls", "insts", "merchants", "morder",
-                       "trainers", "torder", "oloot", "oorder" }) do
+                       "trainers", "torder", "oloot", "oorder", "ocorpses", "ocorder" }) do
     d[k] = type(d[k]) == "table" and d[k] or {}
   end
   -- An older add-on's full ring ran from head: it starts at 1 now.
@@ -192,14 +204,16 @@ local function shape(d)
   d.morder = ordered(d.morder, d.merchants)
   d.torder = ordered(d.torder, d.trainers)
   d.oorder = ordered(d.oorder, d.oloot)
-  local bytes, mbytes, tbytes, obytes = 0, 0, 0, 0
+  d.ocorder = ordered(d.ocorder, d.ocorpses)
+  local bytes, mbytes, tbytes, obytes, ocbytes = 0, 0, 0, 0, 0
   for _, part in ipairs({ { d.corpses, "corpse" }, { d.kills, "kill" }, { d.rolls, "roll" }, { d.insts, "inst" } }) do
     for k, v in pairs(part[1]) do bytes = bytes + size(part[2], k, v) end
   end
   for k, v in pairs(d.merchants) do mbytes = mbytes + size("merchant", k, v) end
   for k, v in pairs(d.trainers) do tbytes = tbytes + size("trainer", k, v) end
   for k, v in pairs(d.oloot) do obytes = obytes + size("oloot", k, v) end
-  counts = { bytes = bytes, insts = count(d.insts), mbytes = mbytes, tbytes = tbytes, obytes = obytes }
+  for k, v in pairs(d.ocorpses) do ocbytes = ocbytes + size("ocorpse", k, v) end
+  counts = { bytes = bytes, insts = count(d.insts), mbytes = mbytes, tbytes = tbytes, obytes = obytes, ocbytes = ocbytes }
   while #d.ring > MAX_CORPSES do
     local h = table.remove(d.ring, 1)
     counts.bytes = counts.bytes - size("corpse", h, d.corpses[h])
@@ -228,6 +242,11 @@ local function shape(d)
     local key = table.remove(d.oorder, 1)
     counts.obytes = counts.obytes - size("oloot", key, d.oloot[key])
     d.oloot[key] = nil
+  end
+  while #d.ocorder > MAX_OCORPSES do
+    local key = table.remove(d.ocorder, 1)
+    counts.ocbytes = counts.ocbytes - size("ocorpse", key, d.ocorpses[key])
+    d.ocorpses[key] = nil
   end
 end
 
@@ -269,6 +288,15 @@ local function fitOloot(d)
   end
 end
 
+-- The oldest outdoor corpse denominators go while ocorpses is past OCORPSES_BYTES (independent of dungeon corpses and oloot).
+local function fitOcorpses(d)
+  while counts.ocbytes > OCORPSES_BYTES and #d.ocorder > 1 do
+    local key = table.remove(d.ocorder, 1)
+    counts.ocbytes = counts.ocbytes - size("ocorpse", key, d.ocorpses[key])
+    d.ocorpses[key] = nil
+  end
+end
+
 -- A row set in one of the table's lists, with the bytes it takes (kind: corpse, kill, roll, inst).
 local function set(d, t, kind, k, v)
   local old = t[k]
@@ -296,6 +324,7 @@ local function make()
   fitMerchants(d)
   fitTrainers(d)
   fitOloot(d)
+  fitOcorpses(d)
   return d
 end
 
@@ -310,6 +339,7 @@ function World.Init()
   fitMerchants(d)
   fitTrainers(d)
   fitOloot(d)
+  fitOcorpses(d)
 end
 
 -- Whether this client is Forever's: it can't change in a session, so it's asked once.
@@ -621,6 +651,34 @@ local function recordOloot(d, kind, srcId, c)
   fitOloot(d)
 end
 
+-- Bounded outdoor looted-corpse denominators: "k:src" = "n;qn", independent MAX_OCORPSES / OCORPSES_BYTES ring.
+local function recordOcorpse(d, kind, srcId, hasQuest)
+  local key = kind .. ":" .. srcId
+  local oldVal = d.ocorpses[key]
+  local prevN, prevQn = 0, 0
+  if type(oldVal) == "string" then
+    local nStr, qnStr = oldVal:match("^(%d+);(%d+)$")
+    prevN, prevQn = tonumber(nStr) or 0, tonumber(qnStr) or 0
+  end
+  local nextN = prevN + 1
+  local nextQn = prevQn + (hasQuest and 1 or 0)
+  local newVal = nextN .. ";" .. nextQn
+  if oldVal == nil then
+    while #d.ocorder >= MAX_OCORPSES do
+      local oldKey = table.remove(d.ocorder, 1)
+      local removed = d.ocorpses[oldKey]
+      if removed ~= nil then counts.ocbytes = counts.ocbytes - size("ocorpse", oldKey, removed) end
+      d.ocorpses[oldKey] = nil
+    end
+    d.ocorder[#d.ocorder + 1] = key
+  else
+    counts.ocbytes = counts.ocbytes - size("ocorpse", key, oldVal)
+  end
+  d.ocorpses[key] = newVal
+  counts.ocbytes = counts.ocbytes + size("ocorpse", key, newVal)
+  fitOcorpses(d)
+end
+
 -- The NPC being looted when the client names no source: dead, and under the mouse or soft-interact (not the target
 -- alone: a lockbox opened beside a dead boss isn't its loot).
 local function lootedUnit()
@@ -698,9 +756,10 @@ function World.OnLoot()
             noteInst(d, inst, itype, iname)
             keep(d, h, inst .. ";" .. kind .. ";" .. id .. ";" .. enc .. ";" .. table.concat(parts, ","))
           end
-        elseif c.order[1] then
+        else
           d = d or make()
-          recordOloot(d, kind, id, c)
+          recordOcorpse(d, kind, id, next(c.quest) ~= nil)
+          if c.order[1] then recordOloot(d, kind, id, c) end
         end
       end
     end
@@ -1128,6 +1187,7 @@ function World.Stats()
     merchants = count(type(d.merchants) == "table" and d.merchants or {}),
     trainers = count(type(d.trainers) == "table" and d.trainers or {}),
     oloot = count(type(d.oloot) == "table" and d.oloot or {}),
+    ocorpses = count(type(d.ocorpses) == "table" and d.ocorpses or {}),
     windows = spent.n, avg = spent.n > 0 and spent.ms / spent.n or 0, max = spent.max }
 end
 

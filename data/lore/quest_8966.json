@@ -1,0 +1,65 @@
+{
+ "key": "quest:8966",
+ "type": "quest",
+ "name": "The Left Piece of Lord Valthalak's Amulet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8966
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Bodley waits inside Blackrock Mountain for the Left Piece of Lord Valthalak's Amulet. He asks you to use the Brazier of Beckoning to call forth the spirit of his old companion, Mor Grayhoof, and slay him. Once Mor Grayhoof's spirit is put to rest, you are to bring both the amulet piece and the brazier back to Bodley.",
+ "sections": [
+  {
+   "title": "Summoning Mor Grayhoof",
+   "body": "Inside Blackrock Mountain, Bodley seeks to lay the spirit of his old companion, Mor Grayhoof, to rest. You carry the Brazier of Beckoning to summon the spirit forth and slay him. When the deed is done, you must return to Bodley with the Brazier of Beckoning and the Left Piece of Lord Valthalak's Amulet.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Mor Grayhoof?",
+   "aliases": [
+    "who is mor grayhoof",
+    "bodley old companion"
+   ],
+   "answer": "Mor Grayhoof is an old companion of Bodley whose spirit has not yet been put to rest. Bodley asks you to summon Mor Grayhoof with the Brazier of Beckoning and slay him."
+  },
+  {
+   "q": "Where is Bodley?",
+   "aliases": [
+    "bodley location",
+    "where to find bodley"
+   ],
+   "answer": "Bodley is inside Blackrock Mountain. You are to return to him there with the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning."
+  },
+  {
+   "q": "What is the Brazier of Beckoning used for?",
+   "aliases": [
+    "brazier of beckoning",
+    "how to summon mor grayhoof"
+   ],
+   "answer": "You use the Brazier of Beckoning to summon forth the spirit of Mor Grayhoof. Afterward, you bring the brazier back to Bodley inside Blackrock Mountain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "blackrock mountain",
+  "bodley",
+  "brazier of beckoning",
+  "lord valthalak",
+  "mor grayhoof"
+ ],
+ "related": [
+  "subzone:blackrock-mountain",
+  "quest:8968"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Left Piece of Lord Valthalak's Amulet"
+ ]
+}

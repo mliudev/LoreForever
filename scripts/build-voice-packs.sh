@@ -357,6 +357,19 @@ DOWNLOADS = {
     # Korean MVP (LOR-1859): standalone core packs (male + female narrators).
     "LoreForever_Voice_Default_koKR": (["LoreForever_Voice_Default_koKR"], "Male narrator: 한국어 {v}"),
     "LoreForever_Voice_Female_koKR": (["LoreForever_Voice_Female_koKR"], "Female narrator: 한국어 {v}"),
+    # Latin American Spanish (esMX): every story, split in six parts (LOCALE_MORE). Skipped until recorded.
+    "LoreForever_Voice_Default_esMX": (["LoreForever_Voice_Default_esMX"], "Male narrator: Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Female_esMX": (["LoreForever_Voice_Female_esMX"], "Female narrator: Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Default_MorePeople_esMX": (["LoreForever_Voice_Default_MorePeople_esMX"], "Male narrator: more people, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Female_MorePeople_esMX": (["LoreForever_Voice_Female_MorePeople_esMX"], "Female narrator: more people, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Default_MoreItems_esMX": (["LoreForever_Voice_Default_MoreItems_esMX"], "Male narrator: item stories, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Female_MoreItems_esMX": (["LoreForever_Voice_Female_MoreItems_esMX"], "Female narrator: item stories, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Default_MoreQuests1_esMX": (["LoreForever_Voice_Default_MoreQuests1_esMX"], "Male narrator: quest stories 1-19, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Female_MoreQuests1_esMX": (["LoreForever_Voice_Female_MoreQuests1_esMX"], "Female narrator: quest stories 1-19, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Default_MoreQuests2_esMX": (["LoreForever_Voice_Default_MoreQuests2_esMX"], "Male narrator: quest stories 20-39, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Female_MoreQuests2_esMX": (["LoreForever_Voice_Female_MoreQuests2_esMX"], "Female narrator: quest stories 20-39, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Default_MoreQuests3_esMX": (["LoreForever_Voice_Default_MoreQuests3_esMX"], "Male narrator: quest stories 40+, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Female_MoreQuests3_esMX": (["LoreForever_Voice_Female_MoreQuests3_esMX"], "Female narrator: quest stories 40+, Español (Latinoamérica) {v}"),
     # Their quest dialogue in those languages, the game's own quest text (LOR-226): one zip per narrator and language
     # (~320-390 MB at 48 kbps; lore.voicepack quests --locale refuses one over the limit). Skipped until recorded.
     "LoreForever_Voice_Default_Quests_deDE": (["LoreForever_Voice_Default_Quests_deDE"],

@@ -3162,9 +3162,17 @@ local LINE_WAIT = 600
 -- One that joined while you'd paused the list (it.kept, UI.Admit) waits for your Play: it's yours then, so it never
 -- leaves for where you've gone, a flight or the time it waited, and doesn't wait out a fight or a talk (LOR-1475: "I had
 -- a bunch of narrations that I wanted to listen to"). Heard another way meanwhile, it still goes.
+-- Item stories found by looting or hovering auto-play only when the player opts in (Options > Audio > autoItems).
+local function itemAutoBlocked(key)
+  return type(key) == "string" and key:sub(1, 5) == "item:" and S().autoItems ~= true
+end
+
 function Voice.LineCheck(it)
   if it.how == "book" then return nil end   -- (book pages keep their turn once queued; Stop/Remove/Clear take them out)
   if arrivalsOff() then return L["turned off"], true end
+  if it.how == "found" and not it.started and not it.kept and itemAutoBlocked(it.key) then
+    return L["turned off"], true
+  end
   if not it.started then
     local tid, tname
     if it.target then tid, tname = it.target.npcId, it.target.npcName end
@@ -3210,6 +3218,7 @@ end
 -- Re-check whether an auto-started solo target held during a hold is still eligible to resume.
 function Voice.AutoTargetAllowed(target)
   if not target or arrivalsOff() then return false end
+  if target.how == "found" and itemAutoBlocked(target.key) then return false end
   if target.how == "arrival" or (type(target.key) == "string" and (target.key:match("^zone:") or target.key:match("^subzone:"))) then
     if onTaxi() then return false end
     if not stillThere(target.key) and not stillInZone(target.key) then return false end
@@ -3384,7 +3393,7 @@ local function giverRecorded(key)
 end
 
 local function admitFound(key)
-  if arrivalsOff() or not fresh(key) then return end
+  if arrivalsOff() or itemAutoBlocked(key) or not fresh(key) then return end
   local UI = ns.UI
   if UI.QueuedIndex(key) then return end   -- (in the list already, or the same thing is: a letter being read)
   if key:match("^quest:") and (not Voice.QuestDialogue() or Voice.otherVoice or Voice.autoSession[key] or Voice.Heard(key)
@@ -3397,7 +3406,7 @@ local function admitFound(key)
 end
 
 function Voice.OnPageFound(key)
-  if type(key) ~= "string" or arrivalsOff() then return end
+  if type(key) ~= "string" or arrivalsOff() or itemAutoBlocked(key) then return end
   local kind = key:match("^(%a+):")
   if kind == "zone" or kind == "subzone" then return end
   if not Voice.HasAudio(key) or not Voice.CanPlay(key) or not fresh(key) then return end
@@ -4785,6 +4794,16 @@ function Voice.ToggleAutoplay()
   s.autoZone = on
   if on and Voice.OnDemand() then Voice.SetOnDemand(false) end
   if not on then Voice.autoToken = nil end   -- (what waits in the queue leaves at its turn: Voice.LineCheck)
+  local p = ns.Options and ns.Options.panel
+  for _, cb in ipairs(p and p.checks or {}) do
+    if cb.key == "autoZone" then cb:SetChecked(on) end
+  end
+  if Voice.RefreshWaitingUI then Voice.RefreshWaitingUI() end
+  local tab = p and p.tabFrames and p.tabFrames.audio
+  if tab and tab.sf and tab.sf.IsShown and tab.sf:IsShown() and tab.layout then
+    local w = tab.sf.GetWidth and tonumber(tab.sf:GetWidth())
+    tab.layout(w and w > 0 and w or 580)
+  end
   return on
 end
 

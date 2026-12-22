@@ -1,0 +1,67 @@
+{
+ "key": "quest:84169",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84169
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana in Ironforge offers you a trade for bringing her the device built by Mux. She wants to keep you invested in protecting her, so she promises superior gear in exchange for your Dreadmist Belt and Dreadmist Wraps.",
+ "sections": [
+  {
+   "title": "Deliana's Bargain",
+   "body": "You have already delivered the device that Mux built. Now Deliana is ready to uphold her side of the arrangement in Ironforge. She asks you to bring your Dreadmist Belt and Dreadmist Wraps so she can trade them for finer pieces. Yet she warns that she is keeping the very best gear until your work for her is done.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "who is deliana",
+    "deliana ironforge",
+    "deliana quest giver"
+   ],
+   "answer": "Deliana is a contact in Ironforge who trades superior gear for your Dreadmist pieces. She is relying on you to keep her safe and holds back her best items until your work for her is finished."
+  },
+  {
+   "q": "What does Deliana want in return for the upgrade?",
+   "aliases": [
+    "what to bring deliana",
+    "dreadmist trade",
+    "just compensation items"
+   ],
+   "answer": "She asks you to bring a Dreadmist Belt and a set of Dreadmist Wraps to Ironforge. In exchange, she gives you far better versions of those pieces."
+  },
+  {
+   "q": "Why is Deliana offering this trade?",
+   "aliases": [
+    "why deliana trade",
+    "why is she giving gear",
+    "deliana bargain"
+   ],
+   "answer": "You previously brought her a device built by Mux. She wants to keep you interested in protecting her, so she offers this trade as compensation."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliana",
+  "dreadmist belt",
+  "dreadmist wraps",
+  "ironforge",
+  "just compensation",
+  "mux"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

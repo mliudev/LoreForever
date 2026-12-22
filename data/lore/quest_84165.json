@@ -1,0 +1,64 @@
+{
+ "key": "quest:84165",
+ "type": "quest",
+ "name": "Just Compensation",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84165
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana awaits you in Ironforge with a trade. You brought her the device built by Mux, and now she wants to keep you invested in saving her skin. She asks for an ordinary Magister's Belt and Magister's Gloves to upgrade.",
+ "sections": [
+  {
+   "title": "Deliana's Bargain",
+   "body": "In Ironforge, Deliana is ready to pay you back for bringing Mux's device. She needs you to stay interested in keeping her safe. If you bring her a Magister's Belt and a set of Magister's Gloves, she will trade them for better pieces.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Deliana?",
+   "aliases": [
+    "deliana ironforge",
+    "who asks for the belt"
+   ],
+   "answer": "Deliana is in Ironforge, looking to trade with you after you brought her the device built by Mux. She wants to keep you interested in saving her skin."
+  },
+  {
+   "q": "What does Deliana want?",
+   "aliases": [
+    "what items does deliana need",
+    "magister belt and gloves"
+   ],
+   "answer": "She asks you to bring her an ordinary Magister's Belt and a set of Magister's Gloves. She offers to upgrade them for you in return."
+  },
+  {
+   "q": "Why is Deliana offering an upgrade?",
+   "aliases": [
+    "why does she want to trade",
+    "why upgrade gear"
+   ],
+   "answer": "You kept your word and brought her Mux's device. She believes you deserve something in return so you will keep helping to save her skin."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deliana",
+  "ironforge",
+  "just compensation",
+  "magister's belt",
+  "magister's gloves",
+  "mux"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Just Compensation"
+ ]
+}

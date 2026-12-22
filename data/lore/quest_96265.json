@@ -1,0 +1,73 @@
+{
+ "key": "quest:96265",
+ "type": "quest",
+ "name": "Secret of the Barrow Deeps",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96265
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Corrupted shards have joined into a Corrupted Gemstone, and the Watchers need to see it. You are carrying this tainted gem to Thera Duskwhisper in Winterspring.",
+ "sections": [
+  {
+   "title": "A Tainted Gem",
+   "body": "In Winterspring, Thera Duskwhisper waits for word from you. The shards you gathered have fused into a Corrupted Gemstone heavy with foul power. The Watchers will want to examine it for themselves.",
+   "spoiler": 0
+  },
+  {
+   "title": "Thera's Reaction",
+   "body": "Thera Duskwhisper recoils when she sees the Corrupted Gemstone. To her, the gem proves how far her sisters have fallen. Yet she believes it may also be the key to driving them out.",
+   "spoiler": 1
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is the Corrupted Gemstone?",
+   "aliases": [
+    "corrupted gemstone",
+    "what is this gem",
+    "tainted gem"
+   ],
+   "answer": "The Corrupted Gemstone is a gem formed from corrupted shards. It holds tainted power that the Watchers need to examine."
+  },
+  {
+   "q": "Who is Thera Duskwhisper?",
+   "aliases": [
+    "who is thera",
+    "thera duskwhisper",
+    "watchers winterspring"
+   ],
+   "answer": "Thera Duskwhisper is one of the Watchers in Winterspring. You are bringing the Corrupted Gemstone to her."
+  },
+  {
+   "q": "Where do I take the Corrupted Gemstone?",
+   "aliases": [
+    "where to go",
+    "where is thera duskwhisper",
+    "winterspring"
+   ],
+   "answer": "You are taking the Corrupted Gemstone to Thera Duskwhisper in Winterspring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "corrupted gemstone",
+  "corrupted shards",
+  "secret of the barrow deeps",
+  "tainted power",
+  "thera duskwhisper",
+  "watchers",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Secret of the Barrow Deeps"
+ ]
+}

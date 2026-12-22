@@ -1,0 +1,65 @@
+{
+ "key": "quest:96344",
+ "type": "quest",
+ "name": "Friendly Advice",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96344
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your victories against the Wild King's forces have earned you notice as an armor crafter. A trainer is ready to share carefully guarded patterns for specialized leggings. You can learn the first pattern without a fee, and further training depends on your continued victories.",
+ "sections": [
+  {
+   "title": "Guarded Armor Patterns",
+   "body": "Word of your skill at crafting armor has reached someone who holds closely guarded patterns. Because you have fought well against the Wild King's forces, you are judged worthy to learn them. You may choose your first specialized legging pattern at no cost, though more training will only come as you keep winning.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I offered these armor patterns?",
+   "aliases": [
+    "why can I learn these patterns",
+    "how did I qualify",
+    "why does the trainer trust me"
+   ],
+   "answer": "You have proven yourself against the Wild King's forces and built a reputation as a skilled armor crafter. That combination makes you worthy of learning carefully guarded work."
+  },
+  {
+   "q": "What can I learn right away?",
+   "aliases": [
+    "what pattern do I get",
+    "what does the trainer teach",
+    "what armor can I craft"
+   ],
+   "answer": "You are offered a choice of specialized legging patterns to learn first. There is no fee for this initial lesson."
+  },
+  {
+   "q": "How do I unlock more patterns?",
+   "aliases": [
+    "how to get more training",
+    "how to learn the rest",
+    "will they teach me more"
+   ],
+   "answer": "Further training is tied to your continued victories against the Wild King's forces. As long as you keep winning, the trainer will keep teaching you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armor crafter",
+  "friendly advice",
+  "leggings",
+  "patterns",
+  "training",
+  "wild king"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Friendly Advice"
+ ]
+}

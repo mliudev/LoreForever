@@ -1,0 +1,66 @@
+{
+ "key": "quest:94349",
+ "type": "quest",
+ "name": "Craftsman's Writ: Heavy Scorpid Helm",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94349
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded writ calls for one Heavy Scorpid Helm. The note sets out where to bring the helm and what the customer will pay. It also states that the writ can be passed to another hand, though you must carry it when you make the delivery.",
+ "sections": [
+  {
+   "title": "The Customer's Order",
+   "body": "You hold a transferable writ written in faded ink, asking for a single Heavy Scorpid Helm. The customer has noted both the delivery place and the payment on the parchment. To settle the trade, you need to gather the helm and bring it to the marked spot with the writ still in hand.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what item needed",
+    "heavy scorpid helm writ",
+    "what do i need to get"
+   ],
+   "answer": "The writ asks for one Heavy Scorpid Helm. You need to bring it to the delivery spot marked on your map."
+  },
+  {
+   "q": "Can I give this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ",
+    "give writ to friend"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable. Whoever completes the delivery must have the writ with them."
+  },
+  {
+   "q": "Where do I deliver the helm?",
+   "aliases": [
+    "where to turn in",
+    "delivery location",
+    "where is the customer"
+   ],
+   "answer": "The delivery location is marked on your map, and the note itself lists the details along with the payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "craftsman's writ",
+  "delivery",
+  "heavy scorpid helm",
+  "helm",
+  "payment",
+  "transferable",
+  "writ"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Heavy Scorpid Helm"
+ ]
+}

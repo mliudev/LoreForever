@@ -1,0 +1,64 @@
+{
+ "key": "quest:97450",
+ "type": "quest",
+ "name": "Saving the Best for Last",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97450
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Deliana is ready to settle her debt after hearing your tale. She asks for your Coif of Elements and Vest of Elements in exchange for her own gifts.",
+ "sections": [
+  {
+   "title": "Deliana's Final Exchange",
+   "body": "Your story has finally put Deliana's mind at ease, and she can rest easy at last. Now she offers a few things she believes you will enjoy. To claim them, you must hand over your Coif of Elements and Vest of Elements.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the Coif and Vest of Elements?",
+   "aliases": [
+    "who is deliana",
+    "deliana quest",
+    "who wants elements"
+   ],
+   "answer": "Deliana is the one asking for your Coif of Elements and Vest of Elements. She is grateful for your story and offers a few things in return."
+  },
+  {
+   "q": "What does Deliana want?",
+   "aliases": [
+    "what to give deliana",
+    "deliana items",
+    "coif and vest of elements"
+   ],
+   "answer": "Deliana asks you to give her your Coif of Elements and Vest of Elements. In exchange, she has a few things she believes you will enjoy."
+  },
+  {
+   "q": "Why is Deliana grateful to you?",
+   "aliases": [
+    "why deliana thanks you",
+    "deliana sleep",
+    "deliana story"
+   ],
+   "answer": "Your story has brought Deliana and everyone involved great relief. Because of it, she says she can finally sleep with both eyes shut."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "coif of elements",
+  "deliana",
+  "elements",
+  "saving the best for last",
+  "vest of elements"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Saving the Best for Last"
+ ]
+}

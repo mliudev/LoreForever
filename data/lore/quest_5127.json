@@ -1,0 +1,66 @@
+{
+ "key": "quest:5127",
+ "type": "quest",
+ "name": "The Demon Forge",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5127
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Lorax waits in Winterspring for word from Blackrock Spire. He wants you to find Goraluk Anvilcrack, slay him, and draw his soul into the Blood Stained Pike. You are also to recover the Unforged Rune Covered Breastplate and bring both back to him.",
+ "sections": [
+  {
+   "title": "The Pike and Breastplate",
+   "body": "Deep in Blackrock Spire, Goraluk Anvilcrack holds what Lorax seeks in Winterspring. Once Anvilcrack falls, the Blood Stained Pike can draw his soul and become Soul Stained. The Unforged Rune Covered Breastplate lies there as well, waiting to be claimed. Both the altered pike and the breastplate belong in Lorax's hands.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Lorax?",
+   "aliases": [
+    "where is lorax",
+    "lorax winterspring"
+   ],
+   "answer": "Lorax is in Winterspring. He is the one asking you to travel to Blackrock Spire for the Soul Stained Pike and the Unforged Rune Covered Breastplate."
+  },
+  {
+   "q": "Who is Goraluk Anvilcrack?",
+   "aliases": [
+    "where is goraluk anvilcrack",
+    "goraluk anvilcrack location"
+   ],
+   "answer": "Goraluk Anvilcrack is in Blackrock Spire. You must slay him and use the Blood Stained Pike on his corpse to siphon his soul."
+  },
+  {
+   "q": "What do I need to bring back to Lorax?",
+   "aliases": [
+    "what does lorax want",
+    "demon forge items"
+   ],
+   "answer": "You need to return both the Soul Stained Pike and the Unforged Rune Covered Breastplate to Lorax in Winterspring."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "blood stained pike",
+  "demon forge",
+  "goraluk anvilcrack",
+  "lorax",
+  "soul stained pike",
+  "unforged rune covered breastplate",
+  "winterspring"
+ ],
+ "related": [
+  "zone:winterspring"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Demon Forge"
+ ]
+}

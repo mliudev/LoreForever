@@ -1,0 +1,67 @@
+{
+ "key": "quest:99367",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99367
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A stablemaster invites you to look over the armored riding horses at the stables. Though you may be used to grander chargers, these steeds descend from old Lordaeron stock and local horses. You are asked to inspect the mounts and pick a steadfast companion for your journeys.",
+ "sections": [
+  {
+   "title": "Choosing a Steadfast Mount",
+   "body": "The stablemaster is surprised to see someone of your order at the stables. Even so, you are welcome to examine the armored riding horses kept there. These swift steeds carry the blood of both local horses and old Lordaeron stock. Once you look them over and choose one, the stablemaster will let you take it as your own.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do these horses come from?",
+   "aliases": [
+    "horse bloodline",
+    "where are the steeds from",
+    "lordaeron horses"
+   ],
+   "answer": "The steeds at these stables descend from both local horses and historical Lordaeron stock."
+  },
+  {
+   "q": "Why is the stablemaster surprised to see me?",
+   "aliases": [
+    "why surprised",
+    "my order",
+    "chargers"
+   ],
+   "answer": "The stablemaster notes that someone of your order is likely used to grander chargers than the horses kept here."
+  },
+  {
+   "q": "What do I need to do here?",
+   "aliases": [
+    "what is this quest",
+    "what do i do",
+    "how to get the mount"
+   ],
+   "answer": "You need to inspect the armored riding horses at the stables and return to the stablemaster once you have chosen one."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "armored riding horses",
+  "chargers",
+  "epic ride",
+  "lordaeron",
+  "mount",
+  "stables"
+ ],
+ "related": [
+  "topic:lordaeron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

@@ -1,0 +1,64 @@
+{
+ "key": "quest:97266",
+ "type": "quest",
+ "name": "First One's Free",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   97266
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A crafter who works with Thera has watched your deeds in the Barrow Deeps. While you were away, they found a way to strengthen the rings they made. They want you to be the first to test the new spell with a gem.",
+ "sections": [
+  {
+   "title": "A Stronger Ring",
+   "body": "You hold a gem meant to awaken new strength in the ring crafted for your service in the Barrow Deeps. The maker and Thera have been speaking of your deeds there. Now they offer you the first trial of a spell they devised while you were away. Clutching the gem in your palm may leave you stronger as the ring shines brighter.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Thera?",
+   "aliases": [
+    "who thera",
+    "thera lore"
+   ],
+   "answer": "Thera works alongside the crafter who made your ring. Both of them have been watching your deeds in the Barrow Deeps."
+  },
+  {
+   "q": "Why do they want me to take the gem?",
+   "aliases": [
+    "what is the gem for",
+    "why empower the ring"
+   ],
+   "answer": "The crafter devised a spell to empower the rings they made and wants you to be the first to try it. Clutching the gem in your palm is meant to make the ring shine brighter and leave you stronger."
+  },
+  {
+   "q": "Where did the ring come from?",
+   "aliases": [
+    "who made the ring",
+    "ring origin"
+   ],
+   "answer": "The crafter made the ring for you earlier, after taking notice of your deeds in the Barrow Deeps."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "barrow deeps",
+  "first one's free",
+  "gem",
+  "ring",
+  "spell",
+  "thera"
+ ],
+ "related": [
+  "dungeon:the-barrow-deeps"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: First One's Free"
+ ]
+}

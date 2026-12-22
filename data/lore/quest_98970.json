@@ -1,0 +1,83 @@
+{
+ "key": "quest:98970",
+ "type": "quest",
+ "name": "The Eyes of the Spire",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98970
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Loren Ravenlock offers to restore a twisted helm you carry. To cleanse the artifact, you must travel to Blackrock Spire and claim the eyes of two great foes. Removing Rend Blackhand and General Drakkisath will rid the world of their evil and pay the price for the restoration.",
+ "sections": [
+  {
+   "title": "A Twisted Helm",
+   "body": "The artifact in your hands was once a helm, though corruption has warped its shape. Loren Ravenlock believes it can be restored, yet such work demands a heavy price. Eyes hold power, and only two specific ones will serve.",
+   "spoiler": 0
+  },
+  {
+   "title": "Into Blackrock Spire",
+   "body": "You are bound for Blackrock Spire to face two of its masters. First you must claim the left eye of the false warchief, Rend Blackhand. Then, at the pinnacle of the stronghold, you must take the right eye of General Drakkisath, chief agent of the Lord of Blackrock.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Loren Ravenlock asking me to kill?",
+   "aliases": [
+    "who do I fight",
+    "targets in blackrock spire",
+    "eyes of the spire targets"
+   ],
+   "answer": "Loren Ravenlock asks you to claim the left eye of Rend Blackhand and the right eye of General Drakkisath. Both are inside Blackrock Spire."
+  },
+  {
+   "q": "Why does Loren Ravenlock want their eyes?",
+   "aliases": [
+    "why collect eyes",
+    "what are the eyes for",
+    "cleanse the helm"
+   ],
+   "answer": "Loren Ravenlock needs their eyes to cleanse and restore the twisted helm you carry. Removing both foes also rids the world of two great evils."
+  },
+  {
+   "q": "Who is General Drakkisath?",
+   "aliases": [
+    "general drakkisath",
+    "who is drakkisath"
+   ],
+   "answer": "General Drakkisath is the chief agent of the Lord of Blackrock. He holds the pinnacle of Blackrock Spire."
+  },
+  {
+   "q": "Where do I go for this quest?",
+   "aliases": [
+    "where is blackrock spire",
+    "quest location",
+    "where to go"
+   ],
+   "answer": "You must travel to the bastion of Blackrock Spire and fight your way to its pinnacle."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "blackrock spire",
+  "corruption",
+  "general drakkisath",
+  "lord of blackrock",
+  "loren ravenlock",
+  "rend blackhand",
+  "the eyes of the spire",
+  "twisted helm"
+ ],
+ "related": [
+  "quest:7781",
+  "quest:5307"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Eyes of the Spire"
+ ]
+}

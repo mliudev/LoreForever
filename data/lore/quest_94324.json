@@ -1,0 +1,72 @@
+{
+ "key": "quest:94324",
+ "type": "quest",
+ "name": "Craftsman's Writ: Distilled Firewater",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   94324
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A faded note asks you to deliver one Distilled Firewater. The customer has marked the delivery spot and promised payment, and the writ itself can be passed to another.",
+ "sections": [
+  {
+   "title": "A Faded Writ",
+   "body": "Written in faded ink, this transferable writ calls for a single Distilled Firewater. The customer has set down where to bring it and what they will pay. You need to keep the writ in hand until the delivery is complete.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does this writ ask for?",
+   "aliases": [
+    "what do i need to bring",
+    "distilled firewater writ"
+   ],
+   "answer": "The faded note asks for one Distilled Firewater. You also need to keep the writ with you until you hand over the drink."
+  },
+  {
+   "q": "Can I pass this writ to someone else?",
+   "aliases": [
+    "is the writ transferable",
+    "can i trade this writ"
+   ],
+   "answer": "Yes, the note states at the bottom that the writ is transferable."
+  },
+  {
+   "q": "Why is Distilled Firewater hard to get?",
+   "aliases": [
+    "why does the customer want firewater",
+    "furbolg firewater"
+   ],
+   "answer": "The customer has been struggling with furbolgs to get their hands on any firewater."
+  },
+  {
+   "q": "Where do I deliver the Distilled Firewater?",
+   "aliases": [
+    "where do i turn this in",
+    "delivery location"
+   ],
+   "answer": "The customer marked the delivery location on your map, alongside the details of your payment."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alchemist",
+  "craftsman's writ",
+  "distilled firewater",
+  "furbolg",
+  "transferable",
+  "writ"
+ ],
+ "related": [
+  "topic:furbolg"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Craftsman's Writ: Distilled Firewater"
+ ]
+}
