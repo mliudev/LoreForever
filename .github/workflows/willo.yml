@@ -40,6 +40,14 @@ on:
         description: "Optional Apple notarization submission UUID override when retrying polling in this run"
         required: false
         default: ''
+      platforms:
+        description: "Platforms to build and publish: both (default), win, or mac"
+        type: choice
+        options:
+          - both
+          - win
+          - mac
+        default: both
 
 permissions:
   contents: write
@@ -56,6 +64,7 @@ env:
 
 jobs:
   willo:
+    if: ${{ inputs.platforms != 'mac' }}
     runs-on: windows-latest
     # The release environment's signing login (Azure OIDC) and COMPANION_SOURCE_TOKEN, as the Release workflow's.
     environment: release
@@ -209,6 +218,7 @@ jobs:
   # release environment, or when Apple is still notarizing after 10 minutes, the job fails (red, so "Re-run failed jobs"
   # picks it up): Windows has gone out on its own already, and the site keeps the last Mac until this one lands.
   willo-mac:
+    if: ${{ inputs.platforms != 'win' }}
     runs-on: macos-15
     environment: release
     timeout-minutes: 35
@@ -367,7 +377,7 @@ jobs:
   # this platform's file to it, one at a time per version (the lock), so the two never rewrite the manifest at once.
   publish:
     needs: willo
-    if: ${{ !cancelled() && needs.willo.result == 'success' && inputs.publish }}
+    if: ${{ !cancelled() && inputs.platforms != 'mac' && needs.willo.result == 'success' && inputs.publish }}
     runs-on: ubuntu-24.04
     environment: release
     concurrency:
@@ -405,7 +415,7 @@ jobs:
 
   publish-mac:
     needs: willo-mac
-    if: ${{ !cancelled() && needs.willo-mac.outputs.ready == 'true' && inputs.publish }}
+    if: ${{ !cancelled() && inputs.platforms != 'win' && needs.willo-mac.outputs.ready == 'true' && inputs.publish }}
     runs-on: ubuntu-24.04
     environment: release
     concurrency:
