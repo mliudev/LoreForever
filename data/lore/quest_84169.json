@@ -15,7 +15,7 @@
  "sections": [
   {
    "title": "Deliana's Bargain",
-   "body": "You have already delivered the device that Mux built. Now Deliana is ready to uphold her side of the arrangement in Ironforge. She asks you to bring your Dreadmist Belt and Dreadmist Wraps so she can trade them for finer pieces. Yet she warns that she is keeping the very best gear until your work for her is done.",
+   "body": "You have already delivered the device that Mux built. Now Deliana is ready to uphold her side of the arrangement in Ironforge. She asks you to bring your Dreadmist Belt and Dreadmist Wraps so she can trade them for finer pieces.",
    "spoiler": 0
   }
  ],
@@ -27,7 +27,7 @@
     "deliana ironforge",
     "deliana quest giver"
    ],
-   "answer": "Deliana is a contact in Ironforge who trades superior gear for your Dreadmist pieces. She is relying on you to keep her safe and holds back her best items until your work for her is finished."
+   "answer": "Deliana is a contact in Ironforge who trades superior gear for your Dreadmist pieces. She is relying on you to help keep her safe."
   },
   {
    "q": "What does Deliana want in return for the upgrade?",

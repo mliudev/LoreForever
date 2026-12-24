@@ -799,6 +799,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
     ns.engine = ok and engine or nil
     Guard(ns.Journey.Init)
     Guard(ns.Collection.Init)   -- the pages this character has found (Collection.lua)
+    if ns.CloudSync then Guard(ns.CloudSync.Apply) end   -- multi-device cloud progress fold (CloudSync.lua)
     Guard(ns.Slip.Init)   -- the note when you find a new page (Slip.lua)
     Guard(ns.Voice.Init)
     if ns.NpcGreetings then Guard(ns.NpcGreetings.Init) end
@@ -824,6 +825,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
     if event == "PLAYER_ENTERING_WORLD" then
       C_Timer.After(5, bindingsReady)
       ns.Guard(ns.Strip.ScanSkills, true)
+      if ns.NpcGreetings and ns.NpcGreetings.ResetState then ns.NpcGreetings.ResetState() end
     end
     C_Timer.After(2, arrive)
     pcall(ns.Voice.ArrivalSoon, 2)   -- (Willo hears an arrival story coming from now, not from arrive's settle: LOR-811)
@@ -855,6 +857,7 @@ events:SetScript("OnEvent", function(_, event, arg1, ...)
   elseif event == "PLAYER_LOGOUT" then
     ns.UI.SavePlayback()
     ns.UI.restored = nil   -- (that save is the one written: the stop below mustn't overwrite it, UI.UpdateListen)
+    if ns.NpcGreetings and ns.NpcGreetings.ResetState then ns.NpcGreetings.ResetState() end
     ns.Voice.Shutdown()   -- /reload also fires PLAYER_LOGOUT; save the position before stopping its sound
     if ns.UI.msgs then ns.UI.Archive() end   -- keep the last chat of the session in History
     ns.Log.SessionEnd()   -- usage counts: minutes in game since this load

@@ -3,11 +3,12 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.42.0",
-  released = "2026-12-22",
+  version = "1.43.0",
+  released = "2026-12-24",
   items = {
-    { "", "Corrected lore in 9 entries.", "" },
-    { "", "Corrected lore in 9 entries.", "" },
-    { "Smaller, calmer live-info indicator", "the star disc now sits in a compact 88×88 px pocket beside your minimap instead of over it, with no animated nebula or twinkling halos and a fixed compact size at 1080p, 1440p and 4K.", "Smaller, calmer live-info indicator:" },
+    { "", "Corrected lore in 8 entries.", "" },
+    { "Calmer NPC greetings", "NPCs wait 9 seconds before greeting you again, stay quiet on flight paths, and speak with crisper timing across 46 voices.", "Calmer NPC greetings:" },
+    { "Expanded international quest and story voices", "added full voiced quest dialogue for German, French, Spanish, and Portuguese, plus Italian and Chinese stories.", "Expanded international quest and story voices:" },
+    { "More complete non-English narration", "filled missing story openings across German, French, Spanish, Italian, Portuguese, and Chinese voice packs.", "More complete non-English narration:" },
   },
 }

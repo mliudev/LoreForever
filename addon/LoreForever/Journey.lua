@@ -221,6 +221,7 @@ local function foldRecord(into, old, entry)
   end
   if P2.foldGear then P2.foldGear(set, into, old) end
   if P2.foldRecap then P2.foldRecap(set, into, old) end
+  if ns.CloudSync and ns.CloudSync.FoldRename then ns.CloudSync.FoldRename(set, into, old) end
   -- The day of the rename was counted under both names.
   local newFirst, oldFirst = tonumber(into.first), tonumber(old.first)
   local t = set.tally
@@ -1426,6 +1427,7 @@ function Journey.Init()
   end
   if Journey.On() then
     open()
+    if ns.CloudSync and ns.CloudSync.BootstrapOrigin then pcall(ns.CloudSync.BootstrapOrigin, char) end
     rememberTitles()
     local z, s = here()
     local login = add("login", { z = z, s = s })
@@ -1442,12 +1444,46 @@ function Journey.Init()
     if ns.Stock then pcall(ns.Stock.Take, char) end   -- what Willo's goals count (Stock.lua)
   else
     char = db.journey.chars[(Journey.CharKey())]
+    if ns.CloudSync and ns.CloudSync.EnsureOrigin then pcall(ns.CloudSync.EnsureOrigin) end
     firstLogin = false   -- nothing is recorded with it off, so every load would look like a first: the sky stays dark
     switchedLogin = false
   end
   startTrail()
   if _G.TakeTaxiNode and hooksecurefunc then pcall(hooksecurefunc, "TakeTaxiNode", Journey.OnTakeTaxi) end
   Journey.OfferPictureKeyHint()
+end
+
+-- Refresh session baselines and derived maps after CloudSync.Apply() folds remote Journey or Collection progress.
+-- Preserves cold-login `placeless` reference across c.events replacement and rebases P2 gear/level timers cleanly.
+function Journey.OnCloudSyncApplied(c, key, eventsReplaced, charChanged, colChanged)
+  if charChanged ~= false then
+    Journey.eventRev = (Journey.eventRev or 0) + 1
+  end
+  if c and c == char then
+    if eventsReplaced and placeless and type(c.events) == "table" then
+      for i = #c.events, 1, -1 do
+        local ev = c.events[i]
+        if type(ev) == "table" and ev.k == "login" and ev.t == (placeless.t or loginAt) and not usable(ev.z) then
+          placeless = ev
+          break
+        end
+      end
+    end
+    if charChanged ~= false then
+      if type(c.tally) == "table" then pcall(tally) end
+      local nowOn = Journey.Online()
+      if type(c.gearTenure) == "table" and type(c.gearTenure.active) == "table" then
+        for _, act in pairs(c.gearTenure.active) do
+          if type(act) == "table" then act.atOnline = nowOn end
+        end
+      end
+      pcall(P2.initLevelTime)
+      pcall(P2.initGear)
+    end
+    if charChanged ~= false or colChanged then
+      Journey.BackfillZones(c, key or (Journey.CharKey()))
+    end
+  end
 end
 
 -- Identify the usable key when it changes, including a player's own binding; unchanged reloads stay quiet. Runs once
@@ -1488,6 +1524,7 @@ function Journey.OnToggle()
     pcall(P2.flushLevelTime, char and char.level, true)
     pcall(P2.flushGear, true, true)
     pcall(countOnline)   -- switched off: the time so far counts, the rest doesn't
+    if ns.CloudSync and ns.CloudSync.SyncLocalOrigin then pcall(ns.CloudSync.SyncLocalOrigin, char) end
   end
   Journey.Refresh()
 end
@@ -4724,6 +4761,7 @@ local handlers = {
     pcall(P2.flushGear, true)
     countOnline()
     pcall(countStory)
+    if ns.CloudSync and ns.CloudSync.SyncLocalOrigin then pcall(ns.CloudSync.SyncLocalOrigin, char) end
     if ns.HistoryArchive then ns.HistoryArchive.Save() end
   end,
   -- Reputation and skills change in bursts: look once, a second later.

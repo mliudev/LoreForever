@@ -11,7 +11,7 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Loren Ravenlock holds a twisted helm that can still be restored, though the price is steep. To cleanse the artifact, you are asked to travel to Blackrock Spire and claim two eyes. One belongs to the false warchief, Rend Blackhand, and the other to General Drakkisath at the pinnacle. Taking both removes two great evils from the world and pays the cost to restore the helm.",
+ "summary": "You carry a twisted helm that Loren Ravenlock can still restore, though the price is steep. To cleanse the artifact, you are asked to travel to Blackrock Spire and claim two eyes. One belongs to the false warchief, Rend Blackhand, and the other to General Drakkisath at the pinnacle. Taking both removes two great evils from the world and pays the cost to restore the helm.",
  "sections": [
   {
    "title": "The Price of Cleansing",
@@ -64,8 +64,7 @@
   "twisted helm"
  ],
  "related": [
-  "quest:7781",
-  "quest:5307"
+  "quest:7781"
  ],
  "style": 2,
  "attribution": [

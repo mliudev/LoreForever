@@ -65,6 +65,7 @@ function Collection.OnFound(fn) listeners[#listeners + 1] = fn end
 local store, storeChar   -- this character's record, once logged in
 local rev = 0
 function Collection.Revision() return rev end
+function Collection.BumpRevision() rev = rev + 1 end
 function Collection.Store()
   if type(LoreForeverDB) ~= "table" or not (ns.Journey and ns.Journey.CharKey) then return nil end
   local who = ns.Journey.CharKey()

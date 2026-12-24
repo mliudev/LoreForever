@@ -1,0 +1,85 @@
+{
+ "key": "quest:96087",
+ "type": "quest",
+ "name": "In Demand - Plague Records",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96087
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "In Booty Bay, Pix Xizzix seeks old records of the great plague for a group of historians. They want to prove who bears the guilt for the disaster. He needs you to recover three sets of papers from Scholomance and Stratholme.",
+ "sections": [
+  {
+   "title": "Papers for the Historians",
+   "body": "A group of historians has hired Pix Xizzix in Booty Bay to gather records of the great plague. They hope these papers will settle who is guilty and who is not. Pix Xizzix promises to pay you well if you bring them back.",
+   "spoiler": 0
+  },
+  {
+   "title": "Into Scholomance and Stratholme",
+   "body": "You are to take the Headmaster's Records from Darkmaster Gandling inside Scholomance. In the ever-burning city of Stratholme, you must claim the Grain Shipment Orders from Baron Rivendare. Grand Crusader Saidan Dathrohan also holds Dathrohan's Correspondence in the Scarlet Bastion of Stratholme.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the plague records?",
+   "aliases": [
+    "who gives this quest",
+    "pix xizzix",
+    "who wants the records"
+   ],
+   "answer": "Pix Xizzix in Booty Bay is asking for the records. A group of historians contracted him to recover them."
+  },
+  {
+   "q": "Why do the historians want these records?",
+   "aliases": [
+    "why plague records",
+    "what are the records for"
+   ],
+   "answer": "The historians want to prove who is guilty and who is not regarding the great plague."
+  },
+  {
+   "q": "Where are the records held?",
+   "aliases": [
+    "where to find plague records",
+    "who has the records"
+   ],
+   "answer": "Darkmaster Gandling holds the Headmaster's Records in Scholomance. Baron Rivendare holds the Grain Shipment Orders in Stratholme, and Grand Crusader Saidan Dathrohan holds Dathrohan's Correspondence in the Scarlet Bastion of Stratholme."
+  },
+  {
+   "q": "Where do I bring the records?",
+   "aliases": [
+    "where to return records",
+    "where is pix xizzix"
+   ],
+   "answer": "Bring all three sets of records to Pix Xizzix in Booty Bay."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "baron rivendare",
+  "booty bay",
+  "darkmaster gandling",
+  "historians",
+  "pix xizzix",
+  "plague records",
+  "saidan dathrohan",
+  "scarlet bastion",
+  "scholomance",
+  "stratholme"
+ ],
+ "related": [
+  "subzone:booty-bay",
+  "subzone:scholomance-classic",
+  "subzone:stratholme-classic",
+  "npc:darkmaster-gandling"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: In Demand - Plague Records"
+ ]
+}

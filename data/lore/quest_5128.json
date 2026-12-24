@@ -1,0 +1,64 @@
+{
+ "key": "quest:5128",
+ "type": "quest",
+ "name": "Words of the High Chief",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   5128
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry the Crudely-written Log south into Felwood. Kelek Skykeeper of the Emerald Circle waits there to receive it.",
+ "sections": [
+  {
+   "title": "A Log for Felwood",
+   "body": "The Emerald Circle welcomes travelers of every race in southern Felwood. You bring the Crudely-written Log to Kelek Skykeeper, who awaits you there.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Kelek Skykeeper?",
+   "aliases": [
+    "where is kelek skykeeper",
+    "kelek skykeeper felwood"
+   ],
+   "answer": "Kelek Skykeeper is in southern Felwood and belongs to the Emerald Circle. He is the one you bring the Crudely-written Log to."
+  },
+  {
+   "q": "What is the Emerald Circle?",
+   "aliases": [
+    "emerald circle felwood",
+    "who are the emerald circle"
+   ],
+   "answer": "The Emerald Circle is a group in southern Felwood. They are friendly to travelers of all races."
+  },
+  {
+   "q": "What do you bring to southern Felwood?",
+   "aliases": [
+    "crudely-written log",
+    "what is the log for"
+   ],
+   "answer": "You carry the Crudely-written Log to Kelek Skykeeper in southern Felwood."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "crudely-written log",
+  "emerald circle",
+  "felwood",
+  "kelek skykeeper",
+  "southern felwood",
+  "words of the high chief"
+ ],
+ "related": [
+  "zone:felwood"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Words of the High Chief"
+ ]
+}

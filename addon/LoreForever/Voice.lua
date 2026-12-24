@@ -1894,6 +1894,7 @@ end
 local heardRev = 0
 local heardCacheAll, heardCacheWho, heardCacheTbl
 function Voice.HeardRevision() return heardRev end
+function Voice.BumpHeardRevision() heardRev = heardRev + 1 end
 local function heardStore()
   if type(LoreForeverDB) ~= "table" then return nil end
   if type(LoreForeverDB.heard) ~= "table" then LoreForeverDB.heard = {} end
