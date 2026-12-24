@@ -1,0 +1,76 @@
+{
+ "key": "quest:96919",
+ "type": "quest",
+ "name": "Field of Honor: Week 8",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96919
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Your next trial sends you to the Battle Ring at Gurubashi Arena. This time, every fighter stands alone, and you are asked to defeat twenty-five rivals there to make Kha'damu proud.",
+ "sections": [
+  {
+   "title": "The Battle Ring",
+   "body": "At Gurubashi Arena, no one fights beside you. You are sent into the Battle Ring to face other challengers on your own and defeat twenty-five of them. Word of your victories there is meant to make Kha'damu proud, as these trials draw closer to their end.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do I need to do at Gurubashi Arena?",
+   "aliases": [
+    "what is the challenge",
+    "how many kills",
+    "battle ring"
+   ],
+   "answer": "You need to enter the Battle Ring at Gurubashi Arena and defeat twenty-five rivals on your own."
+  },
+  {
+   "q": "Who is Kha'damu?",
+   "aliases": [
+    "khadamu",
+    "who am i fighting for"
+   ],
+   "answer": "Kha'damu is the figure you are meant to make proud by winning your fights in the Battle Ring."
+  },
+  {
+   "q": "Are there any allies in this fight?",
+   "aliases": [
+    "is it solo",
+    "every gob for himself",
+    "free for all"
+   ],
+   "answer": "No, this trial is every fighter for themselves, with no allies beside you in the Battle Ring."
+  },
+  {
+   "q": "Are there more challenges after this one?",
+   "aliases": [
+    "is this the last one",
+    "next challenge",
+    "how many left"
+   ],
+   "answer": "Yes, these trials are nearing their end, though a few more still remain."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "battle ring",
+  "challenge",
+  "field of honor",
+  "gurubashi arena",
+  "kha'damu",
+  "week 8"
+ ],
+ "related": [
+  "subzone:gurubashi-arena",
+  "quest:9015"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Field of Honor: Week 8"
+ ]
+}

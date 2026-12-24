@@ -7,6 +7,14 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.43.0 (2026-12-24)
+
+- Corrected lore in 8 entries.
+
+- **Calmer NPC greetings:** NPCs wait 9 seconds before greeting you again, stay quiet on flight paths, and speak with crisper timing across 46 voices.
+- **Expanded international quest and story voices:** added full voiced quest dialogue for German, French, Spanish, and Portuguese, plus Italian and Chinese stories.
+- **More complete non-English narration:** filled missing story openings across German, French, Spanish, Italian, Portuguese, and Chinese voice packs.
+
 ## 1.42.0 (2026-12-22)
 
 - Corrected lore in 9 entries.

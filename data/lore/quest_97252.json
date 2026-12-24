@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "The Secret of the Barrow Deeps opens the way into the Vord'anaar prisons. Fallen sisters wait within, lost to a corruption that has taken hold of their hearts. You are asked to show them no pity and put an end to them.",
+ "summary": "The work is finished, and the way into the Vord'anaar prisons stands open. Fallen sisters wait within, lost to a corruption that has taken hold of their hearts. You are asked to show them no pity and put an end to them.",
  "sections": [
   {
    "title": "The Vord'anaar Prisons",
-   "body": "A way into the Vord'anaar prisons lies at the heart of the Secret of the Barrow Deeps. Those who wait inside are fallen sisters, and corruption has taken hold of their hearts. You are told to show them no pity, for they were already dead the moment that corruption took them.",
+   "body": "Corruption has already claimed the fallen sisters inside the Vord'anaar prisons. Now that the way in stands open, you are called upon to put an end to them. You are told to show them no pity, for they were dead the moment that corruption took them.",
    "spoiler": 0
   }
  ],
@@ -56,9 +56,7 @@
   "secret of the barrow deeps",
   "vord'anaar prisons"
  ],
- "related": [
-  "quest:5307"
- ],
+ "related": [],
  "style": 2,
  "attribution": [
   "In-game quest text: Secret of the Barrow Deeps"

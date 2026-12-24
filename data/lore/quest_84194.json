@@ -1,0 +1,79 @@
+{
+ "key": "quest:84194",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84194
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion reveals that Valthalak's soul was split into three parts inside a cursed amulet. To break the spell, you must return to Mokvar in Orgrimmar and tell him that Bodley is his only hope for finding the remaining pieces. Bring the Boots of Valor, Legplates of Valor, and Spaulders of Valor with you when you go.",
+ "sections": [
+  {
+   "title": "The Broken Amulet",
+   "body": "Greed led Anthion and his companions to divide Valthalak's amulet into three pieces, bringing a curse down upon them. Now Anthion can finally rest in peace, leaving the burden of stopping Valthalak's spell to the living. Only by gathering the scattered pieces and making the amulet whole again can the curse be ended.",
+   "spoiler": 0
+  },
+  {
+   "title": "Word for Mokvar",
+   "body": "You are sent back to Orgrimmar to bring Mokvar the Boots of Valor, Legplates of Valor, and Spaulders of Valor. Mokvar must learn that Bodley is his only hope of tracking down the rest of the amulet. With Lord Valthalak's grudge hanging over them, Mokvar hopes to find the missing pieces before meeting an untimely end.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is Valthalak's amulet cursed?",
+   "aliases": [
+    "why is the amulet cursed",
+    "what happened to valthalak's amulet"
+   ],
+   "answer": "Valthalak's soul was stored inside the amulet, and Anthion and his companions greedily split it into three parts. That act brought Valthalak's curse down upon them."
+  },
+  {
+   "q": "How can Valthalak's spell be stopped?",
+   "aliases": [
+    "how to stop valthalak",
+    "how to break the curse"
+   ],
+   "answer": "The only way to stop Valthalak's spell is to find all three parts and put the amulet back together."
+  },
+  {
+   "q": "Who is Bodley?",
+   "aliases": [
+    "why go to bodley",
+    "who can find the amulet pieces"
+   ],
+   "answer": "Bodley is the only person who can help Mokvar find the remaining pieces of Valthalak's amulet."
+  },
+  {
+   "q": "What do I need to bring to Mokvar?",
+   "aliases": [
+    "what items for mokvar",
+    "mokvar armor pieces"
+   ],
+   "answer": "You need to bring the Boots of Valor, Legplates of Valor, and Spaulders of Valor to Mokvar in Orgrimmar."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "boots of valor",
+  "curse",
+  "legplates of valor",
+  "mokvar",
+  "orgrimmar",
+  "spaulders of valor",
+  "valthalak"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

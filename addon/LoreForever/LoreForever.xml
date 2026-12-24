@@ -23,6 +23,7 @@
   <Script file="Log.lua"/>
   <Script file="Journey.lua"/>
   <Script file="Collection.lua"/>
+  <Script file="CloudSync.lua"/>
   <Script file="Stock.lua"/>
   <Script file="Screen.lua"/>
   <Script file="Battle.lua"/>

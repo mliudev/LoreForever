@@ -10,7 +10,9 @@ ns.NpcGreetings = NG
 
 local CHUNK_SIZE = 200
 local TRANSITION_DEBOUNCE = 0.2
+local GREET_COOLDOWN_SECONDS = 9
 local BYE_COOLDOWN_SECONDS = 15
+local TAXI_RAPID_CLOSE_SECONDS = 2.5
 local ANTI_REPEAT_CAP = 3
 local GENDER = { [2] = "male", [3] = "female" }
 local STANDARD_MODEL_RACES = {
@@ -49,6 +51,7 @@ local muteGen = 0
 local showSeq = 0
 local activeNpc
 local pendingCloseToken
+local lastGreet = {}
 local lastBye = {}
 local recentClips = {}
 
@@ -498,9 +501,10 @@ local function pickClip(voiceId, cat)
   return chosen
 end
 
-local function playClip(voiceId, cat, guid, cooldowns)
+local function playClip(voiceId, cat, guid, cooldowns, cooldownSecs)
   local t = now()
-  if cooldowns and cooldowns[guid] and (t - cooldowns[guid]) < BYE_COOLDOWN_SECONDS then return false end
+  local cd = cooldownSecs or BYE_COOLDOWN_SECONDS
+  if cooldowns and cooldowns[guid] and (t - cooldowns[guid]) < cd then return false end
   local clip = pickClip(voiceId, cat)
   if not clip then return false end
   local V = ns.Voice
@@ -518,6 +522,7 @@ function NG.OnShow(kind)
   pendingCloseToken = nil
   showSeq = showSeq + 1
   local mySeq = showSeq
+  local shownAt = now()
   if mode() == "off" or not ensurePack() or next(currentlyMuted) == nil then
     activeNpc = nil
     return false
@@ -540,11 +545,11 @@ function NG.OnShow(kind)
   local played = false
   local function handleVoice(voiceId, set)
     if showSeq ~= mySeq or not voiceId or next(currentlyMuted) == nil then return end
-    activeNpc = { guid = guid, npcId = npcId, npcName = npcName, voiceKey = voiceId, set = set, openedAt = now() }
+    activeNpc = { guid = guid, npcId = npcId, npcName = npcName, voiceKey = voiceId, set = set, openedAt = shownAt }
     if sameWindowNpc or not canPlay(kind) then return end
     if set and not allMuted(set.greet) then return end
     local clipCat = (kind == "merchant" or kind == "svc") and "svc" or "greet"
-    played = playClip(voiceId, clipCat, guid, nil)
+    played = playClip(voiceId, clipCat, guid, lastGreet, GREET_COOLDOWN_SECONDS)
   end
   local syncVoice, syncSet = resolveVoiceWithSet("npc", handleVoice)
   if syncVoice then
@@ -555,9 +560,24 @@ function NG.OnShow(kind)
   return played
 end
 
+local function onTaxi()
+  local v = call(_G.UnitOnTaxi, "player")
+  if v == nil or (ns.Context and ns.Context.Usable and not ns.Context.Usable(v)) then return false end
+  return v ~= false and v ~= 0
+end
+
+function NG.ResetState()
+  lastGreet = {}
+  lastBye = {}
+  activeNpc = nil
+  pendingCloseToken = nil
+  showSeq = showSeq + 1
+end
+
 function NG.OnClosing(kind)
   showSeq = showSeq + 1
   if not activeNpc then return end
+  local closedAt = now()
   local token = {}
   pendingCloseToken = token
   local closingNpc = activeNpc
@@ -569,11 +589,19 @@ function NG.OnClosing(kind)
     activeNpc = nil
     if next(currentlyMuted) == nil then return end
     if not (closingNpc and closingNpc.voiceKey and closingNpc.guid) then return end
+    -- LOR-1885: rapid Flight Master close (measured at OnClosing before 0.2s debounce) or airborne
+    -- via UnitOnTaxi("player") must not chop an active greet mid-sentence or immediately fire bye.
+    if kind == "taxi" then
+      local elapsed = closedAt - (closingNpc.openedAt or 0)
+      if elapsed < TAXI_RAPID_CLOSE_SECONDS or onTaxi() then
+        return
+      end
+    end
     local V = ns.Voice
     if V and V.IsNpcMuted and V.IsNpcMuted(closingNpc.npcId, closingNpc.npcName) then return end
     if closingNpc.set and not allMuted(closingNpc.set.bye) then return end
     if not canPlay("bye") then return end
-    playClip(closingNpc.voiceKey, "bye", closingNpc.guid, lastBye)
+    playClip(closingNpc.voiceKey, "bye", closingNpc.guid, lastBye, BYE_COOLDOWN_SECONDS)
   end
   if _G.C_Timer and _G.C_Timer.After then
     _G.C_Timer.After(TRANSITION_DEBOUNCE, finishClose)

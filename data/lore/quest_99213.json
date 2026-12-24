@@ -1,0 +1,68 @@
+{
+ "key": "quest:99213",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99213
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A stablemaster invites you to look over the armored riding horses at the stables and choose a mount. The keeper is surprised to see someone of your order looking for a horse, yet offers the finest steeds in the land. These horses descend from both Lordaeron stock and local breeds, making them steadfast companions for your journeys.",
+ "sections": [
+  {
+   "title": "Steeds of Lordaeron Stock",
+   "body": "The keeper of the stables greets you with surprise, knowing your order is used to its own chargers. Even so, the stables hold armored riding horses bred from both old Lordaeron lines and local stock. You are welcome to inspect the steeds and pick the one that suits you best for the road ahead.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Where do these horses come from?",
+   "aliases": [
+    "horse breed",
+    "lordaeron horses",
+    "steeds origin"
+   ],
+   "answer": "The horses at these stables descend from both historical Lordaeron stock and local breeds."
+  },
+  {
+   "q": "Why is the stablemaster surprised to see me?",
+   "aliases": [
+    "why surprised",
+    "my order chargers"
+   ],
+   "answer": "The stablemaster knows your order is accustomed to its own chargers, so seeing you look for a riding horse at these stables is unexpected."
+  },
+  {
+   "q": "What do I need to do at the stables?",
+   "aliases": [
+    "how to choose mount",
+    "an epic ride quest",
+    "inspect horses"
+   ],
+   "answer": "You can examine the armored riding horses at the stables, choose the one you like best, and return to the stablemaster."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an epic ride",
+  "armored riding horses",
+  "chargers",
+  "epic mount",
+  "horseshoes",
+  "lordaeron",
+  "stables",
+  "steeds"
+ ],
+ "related": [
+  "topic:lordaeron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

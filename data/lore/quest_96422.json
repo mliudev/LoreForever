@@ -1,0 +1,65 @@
+{
+ "key": "quest:96422",
+ "type": "quest",
+ "name": "Dust to Dust",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96422
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An ally has learned of your skill in enchanting and wishes to support your craft. They apologize for not offering help before your first journey into the Wild King's domain. Though no master of the arcane themselves, they value enchanting and offer you a choice from their collection of formulae.",
+ "sections": [
+  {
+   "title": "An Enchanter's Recognition",
+   "body": "Your talent for enchanting has finally been noticed among your allies. One of them admits they would have aided you sooner, had they known of your craft before you first entered the Wild King's domain. They claim no mastery of the arcane arts, yet they have often relied on enchanted goods. Now they offer you a single formula from their own collection to practice.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is this ally offering enchanting formulae?",
+   "aliases": [
+    "why enchanting formulae",
+    "why help enchanter",
+    "who is offering formulae"
+   ],
+   "answer": "They have often benefited from enchanted goods and want to support your craft now that they know you are an enchanter. They also regret not helping before your first trip into the Wild King's domain."
+  },
+  {
+   "q": "How many enchanting formulae can I take?",
+   "aliases": [
+    "how many formulae",
+    "can i take more than one",
+    "formulae limit"
+   ],
+   "answer": "You may choose only one formula from their selection for now."
+  },
+  {
+   "q": "Is the person offering the formulae an arcanist?",
+   "aliases": [
+    "are they an enchanter",
+    "do they know arcane arts",
+    "who is this"
+   ],
+   "answer": "No, they admit they are no expert in the arcane arts themselves, though they value the work of enchanters."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "arcane",
+  "dust to dust",
+  "enchanter",
+  "enchanting",
+  "formulae",
+  "wild king"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Dust to Dust"
+ ]
+}
