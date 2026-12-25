@@ -68,6 +68,7 @@ end })
 local function readingLocale() return ns.readingLocale or "enUS" end
 -- Same language, whatever the region: enGB recordings suit English text (the clip hashes still decide per clip).
 local function sameLanguage(a, b) return (a or "enUS"):sub(1, 2) == (b or "enUS"):sub(1, 2) end
+Voice.ReadingLocale, Voice.SameLanguage = readingLocale, sameLanguage
 local function say(msg) DEFAULT_CHAT_FRAME:AddMessage("|cffffd100Lore Forever:|r " .. msg) end
 Voice._say = say
 
@@ -230,10 +231,10 @@ function Voice.SetMuted(on)
 end
 
 Voice.active, Voice.chain, Voice.stats, Voice.total, Voice.provided, Voice.servedBy = {}, {}, {}, 0, {}, {}
-Voice.questPaths, Voice.questServed = {}, {}   -- quest dialogue picked for an open quest window (Voice.QuestClip)
-Voice.gossipPaths, Voice.gossipServed = {}, {}   -- gossip dialogue picked for an open gossip window (GossipVoice)
-Voice.questWords = {}   -- what it reads, when that isn't the window's text (a recording in another language, Voice.QuestClip)
-Voice.questTitles = {}  -- and the quest's title in that language, for the subtitles and the player
+Voice.questPaths, Voice.questServed = {}, {}
+Voice.gossipPaths, Voice.gossipServed, Voice.gossipWords = {}, {}, {}
+Voice.bookPaths, Voice.bookServed, Voice.bookWords, Voice.bookTitles = {}, {}, {}, {}
+Voice.questWords, Voice.questTitles = {}, {}
 
 -- Put a voice first in the list and tick it, along with the default voice (what choosing a voice always meant: that
 -- voice, then the default for the rest). "none" unticks every voice.
@@ -697,6 +698,9 @@ end
 function Voice.InstalledPacks()
   local out, s, stamp = {}, prefs(), clipsStamp()
   for _, rec in ipairs(ns.Packs.registry) do
+    if rec.kind == "community-voice" and ns.CommunityVoice and ns.CommunityVoice.InstalledRow then
+      out[#out + 1] = ns.CommunityVoice.InstalledRow(rec)
+    else
     local transport = rec.transportFor or rec.name:find("_Transport_", 1, true)
     local it = { name = rec.name, title = rec.title, kind = rec.kind, locale = rec.locale,
       language = rec.languageName or LANGUAGES[rec.locale] or rec.locale or L["Language unknown"],
@@ -821,6 +825,7 @@ function Voice.InstalledPacks()
       for _ in each(data.strings) do it.strings = it.strings + 1 end
     end
     if not rec.name:find("_Answers_", 1, true) then out[#out + 1] = it end
+    end
   end
   return out
 end
@@ -887,14 +892,70 @@ end
 -- each pack's own clips. Where a voice sits in the list can't change any of this, so a list change reuses it: rebuilding
 -- it for every clip against every pack froze the game for over a second at each move up (LOR-1090). Rows are shared
 -- from one Refresh to the next; nothing changes them.
+function Voice.PackMatchesLocale(pack, strictLocale)
+  local rec = ns.Packs and ns.Packs.Get and ns.Packs.Get(pack)
+  if not rec then return false end
+  if not rec.locale then return not strictLocale end
+  return sameLanguage(rec.locale, readingLocale())
+end
+
+-- Ordered candidate voice packs for localized gossip/book resolution: QuestGivers* (when matchGender) then active
+-- narrators (and their extensions) from voiceOrder. With strictLocale, requires rec.locale to match readingLocale().
+function Voice.CandidatePacks(matchGender, strictLocale)
+  local givers, narrators, seenG, seenN = {}, {}, {}, {}
+  local function add(list, seen, pack)
+    if pack and not seen[pack] and Voice.PackMatchesLocale(pack, strictLocale) and not Voice.Unusable(pack) then
+      seen[pack] = true
+      list[#list + 1] = pack
+    end
+  end
+  if matchGender then
+    for _, base in ipairs(QUEST_GIVER_PACKS) do
+      local pack = Voice.InLanguage(base)
+      if pack and ensure(pack) then add(givers, seenG, pack) end
+    end
+  end
+  local s = prefs()
+  for _, key in ipairs(s.voiceOrder or {}) do
+    if not (s.voiceOff and s.voiceOff[key]) then
+      local name = packOf(key)
+      local packs = name and withExtensions(name)
+      if not packs then
+        local base = key == AUTO and DEFAULT_PACK or key
+        packs = Voice.Extensions(base)
+      end
+      for _, pack in ipairs(packs or {}) do
+        if ensure(pack) then add(narrators, seenN, pack) end
+      end
+    end
+  end
+  return givers, narrators
+end
+
+local function pathsFor(id)
+  return id ~= nil and (Voice.active[id] or Voice.questPaths[id] or Voice.gossipPaths[id] or Voice.bookPaths[id]
+    or (ns.CommunityVoice and ns.CommunityVoice.PathsFor(id))) or nil
+end
+local function clearLocalizedCaches()
+  Voice.gossipPaths, Voice.gossipServed, Voice.gossipWords = {}, {}, {}
+  Voice.bookPaths, Voice.bookServed, Voice.bookWords, Voice.bookTitles = {}, {}, {}, {}
+  if ns.CommunityVoice and ns.CommunityVoice.SyncWithRefresh then ns.CommunityVoice.SyncWithRefresh() end
+end
+
 local function voiceClips(name, packs, hashes, scoped, stamp)
   local key = table.concat(packs, ",") .. "|" .. stamp
   local held = voiceMemo[name]
   if held and held.key == key then return held end
+  local isEn = sameLanguage(readingLocale(), "enUS")
   local has, provided, stale = {}, {}, 0
   for _, pack in ipairs(packs) do
     local data = ns.Packs.data[pack]
     local function look(id, h)
+      -- On non-EN locales (or non-EN clients without a lang pack), booktext: clips resolve strictly through BookVoice.
+      if (not isEn or (Voice.GameInEnglish and not Voice.GameInEnglish()))
+          and type(id) == "string" and id:sub(1, 9) == "booktext:" then
+        return
+      end
       local hash = hashes[id]
       if hash == nil and not scoped[id] then return end
       if h then provided[id] = true end
@@ -969,7 +1030,7 @@ function Voice.Refresh(sameClips)
     end
     Voice.active, Voice.servedBy, Voice.provided, Voice.total = active, served, provided, total
     Voice.questRanked, Voice.questPaths, Voice.questServed = {}, {}, {}
-    Voice.gossipPaths, Voice.gossipServed = {}, {}
+    clearLocalizedCaches()
     Voice.chain, Voice.stats, Voice.ready, Voice.deferred = valid and { edition.voiceName } or {}, {}, true, nil
     return
   end
@@ -1073,7 +1134,7 @@ function Voice.Refresh(sameClips)
   -- read it"): a book page the quest givers' packs recorded in the voice of the NPC who wrote it (its book page id,
   -- P.speaker, current by ns.DB.clipHash) plays that take, the narrators' after it as before. With "Match the quest
   -- giver's voice" off the narrators read it. The pack is the one in the language shown, as for quest pages.
-  if s.voiceMatchGender ~= false then
+  if s.voiceMatchGender ~= false and sameLanguage(readingLocale(), "enUS") then
     local writer = {}   -- (the first of the quest givers' packs with a current take of a page plays it)
     for _, base in ipairs(QUEST_GIVER_PACKS) do
       local pack = Voice.InLanguage(base)
@@ -1089,16 +1150,10 @@ function Voice.Refresh(sameClips)
       end
     end
   end
-  -- Quest dialogue (quest:<id>#detail|progress|complete, from the voices' quest packs): each voice with a current
-  -- recording, in list order, with the fingerprints of the words it reads ({ voice, path, fingerprint rows, and for a
-  -- pack in another language its name, for Voice.QuestClip's English-client path and its words }).
-  -- Voice.QuestClip picks one when a quest window opens. An English recording is current when its hash matches
-  -- ns.DB.questClip (or optional legacy ns.DB.questClipAlt), and reads ns.DB.questVoice's words; a quest pack in another language (LOR-226,
-  -- LoreForever_Voice_Female_Quests_deDE) brings the fingerprints of the game's own text in its language
-  -- (P.questVoice: only the parts it recorded from the current text), since the add-on's data has only the English.
+  -- Quest dialogue (quest:<id>#detail|progress|complete): ranked in list order with word fingerprints;
+  -- English uses ns.DB.questClip/questVoice, localized quest packs ship P.questVoice (LOR-226).
   local questRanked = {}
   for _, name in ipairs(questChain) do
-    -- (Every ticked narrator's quest pages, when the speaker's gender picks among them: Voice.QuestClip.)
     if s.voiceMatchGender ~= false or questFits(name) then
       for id, row in pairs(voiceQuestClips(name, packsOf[name], stamp)) do
         local list = questRanked[id]
@@ -1106,23 +1161,22 @@ function Voice.Refresh(sameClips)
       end
     end
   end
-  local questOrder = {}   -- (each quest voice's place in the list: questReaders' tie-break)
+  local questOrder = {}
   for i, name in ipairs(questChain) do questOrder[name] = i end
   Voice.questRanked, Voice.questFits, Voice.questOrder = questRanked, questFits, questOrder
-  -- The answers packs (LOR-227: LoreForever_Voice_<voice>_Answers_<Part>) are retired (Mike's voices and plans picks,
-  -- 10/21): an installed one plays nothing, so a short answer with no other recording shows as text. Community narrators' answers come through their own packs
-  -- (Voice.ScopedClip, Voice.active) and still play.
+  -- Answers packs (LOR-227) are retired; community narrators' answers still play via Voice.ScopedClip.
   Voice.active, Voice.chain, Voice.stats, Voice.total, Voice.ready = active, chain, stats, total, true
   Voice.provided, Voice.servedBy = provided, servedBy
-  Voice.gossipPaths, Voice.gossipServed = {}, {}
+  clearLocalizedCaches()
 end
 
 -- The voice (its pack name) that plays a clip and the file it plays first, or nil if no voice has the clip.
 function Voice.Resolve(id)
   if not ns.Lang.ValidateEdition() then return nil end
   if not Voice.ready then Voice.Refresh() end
-  local paths = Voice.active[id] or Voice.questPaths[id] or Voice.gossipPaths[id]
-  return Voice.servedBy[id] or Voice.questServed[id] or Voice.gossipServed[id], paths and paths[1]
+  local paths = pathsFor(id)
+  local served = id ~= nil and (Voice.servedBy[id] or Voice.questServed[id] or Voice.gossipServed[id] or Voice.bookServed[id]) or nil
+  return served, paths and paths[1]
 end
 
 -- A narrator filling in (Mike, 11/1): when a story is told by a voice of the other gender than the player's top
@@ -1163,6 +1217,8 @@ local EXT_SUFFIX = {
   "^LoreForever_Voice_.+_Alliance$",
   "^LoreForever_Voice_.+_Horde$",
   "^LoreForever_Voice_.+_Answers",
+  "^LoreForever_Voice_.+_Gossip%d*$",
+  "^LoreForever_Voice_.+_Books%d*$",
 }
 
 local function extendsVoice(rec, voices)
@@ -1178,10 +1234,14 @@ local function extendsVoice(rec, voices)
   end
 end
 
-local function isQuestExtension(ext)
+local function isStandaloneExtension(ext, questOnly)
   local data = ensure(ext)
   if not data then return false end
   if type(data.questVoice) == "table" and next(data.questVoice) ~= nil then return true end
+  if not questOnly and ((type(data.gossipVoice) == "table" and next(data.gossipVoice) ~= nil)
+      or (type(data.bookVoice) == "table" and next(data.bookVoice) ~= nil)) then
+    return true
+  end
   for id in pairs(data.clips or {}) do
     if isQuestClip(id) then return true end
   end
@@ -1191,7 +1251,7 @@ end
 local function questExtensions(base)
   local out = {}
   for _, ext in ipairs(Voice.Extensions(base)) do
-    if isQuestExtension(ext) then out[#out + 1] = ext end
+    if isStandaloneExtension(ext) then out[#out + 1] = ext end
   end
   return out
 end
@@ -1207,7 +1267,7 @@ local function adoptNew(quiet)
     if baseKey == "" or isDefault(baseKey) or isQuestGiver(baseKey) or isNpcGreetingPack(baseKey) or known[baseKey] then return end
     local baseName = packOf(baseKey)
     if not ns.Packs.Get(baseName) or Voice.Unusable(baseName) then
-      if isQuestExtension(rec.name) then
+      if isStandaloneExtension(rec.name) then
         known[baseKey] = true
         extOnly[#extOnly + 1] = baseKey
       end
@@ -1541,9 +1601,11 @@ function Voice.HasAudio(key)
   if not ns.Lang.ValidateEdition() then return false end
   if isQuestClip(key) and not Voice.QuestDialogue() and not Voice.askedClips[key] and not Voice.askedClips[questClipBase(key)] then return false end
   if not Voice.ready then Voice.Refresh() end
-  return key ~= nil and ((Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key]) ~= nil
+  return key ~= nil and (pathsFor(key) ~= nil
     or (ns.GossipVoice ~= nil and type(key) == "string" and key:sub(1, 7) == "gossip:"
-      and ns.GossipVoice.PathsFor(key) ~= nil))
+      and ns.GossipVoice.PathsFor(key) ~= nil)
+    or (ns.BookVoice ~= nil and type(key) == "string" and key:sub(1, 9) == "booktext:"
+      and ns.BookVoice.PathsFor(key) ~= nil))
 end
 
 -- Recheck permission at every real audio start, including queues and restored playback targets.
@@ -2088,7 +2150,7 @@ end
 
 function Voice.TransportFor(key, pack)
   if not Voice.HasAudio(key) then return nil end
-  for _, path in ipairs(Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key] or {}) do
+  for _, path in ipairs(pathsFor(key) or {}) do
     local source = Voice.PackOf(path)
     local row = (not pack or source == pack) and Voice.Transport(key, source)
     if row then return row end
@@ -2101,7 +2163,7 @@ function Voice.ClipLength(key)
   if not (key and Voice.HasAudio(key)) then return nil end
   local row = Voice.TransportFor(key)
   if row and finite(row.duration) then return row.duration end
-  for _, path in ipairs(Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key] or {}) do
+  for _, path in ipairs(pathsFor(key) or {}) do
     local pack = Voice.PackOf(path)
     local n = pack and Voice.PackLength(ns.Packs.data[pack], key)
     if n then return n end
@@ -2466,7 +2528,7 @@ function Voice.HasNarratorQuestPack()
   if not Voice.ready then Voice.Refresh() end
   if next(Voice.questRanked or {}) ~= nil then return true end
   for _, rec in ipairs(ns.Packs.List("voice") or {}) do
-    if not isQuestGiver(rec.name) and not Voice.Unusable(rec.name) and isQuestExtension(rec.name) then
+    if not isQuestGiver(rec.name) and not Voice.Unusable(rec.name) and isStandaloneExtension(rec.name, true) then
       return true
     end
   end
@@ -2711,7 +2773,7 @@ function Voice.Play(key, options)
   local npcId, npcName = options and options.npcId, options and options.npcName
   if not (npcId or npcName) then npcId, npcName = inferClipNpc(key) end
   if not (options and options.manual) and Voice.IsNpcMuted(npcId, npcName) then return false end
-  local paths = Voice.HasAudio(key) and (Voice.active[key] or Voice.questPaths[key] or Voice.gossipPaths[key])
+  local paths = Voice.HasAudio(key) and pathsFor(key)
   if not paths or not _G.PlaySoundFile then return false end
   Voice.Stop()
   Voice.StopGreeting()
@@ -3048,12 +3110,14 @@ local function pageFresh(id)
   if Voice.openPages[id] then return false end
   return S().skipHeard == false or not Voice.Heard(id)
 end
+Voice.PageFresh = pageFresh
 
 local function closePages(prefix)
   for id in pairs(Voice.openPages) do
     if id:sub(1, #prefix) == prefix then Voice.openPages[id] = nil end
   end
 end
+Voice.ClosePages = closePages
 
 -- Where you are: the zone's key ("duskwood"), the places you're in (a set of subzone entry keys) and the subzone's.
 -- Inside some buildings Forever names the building as the zone and gives no subzone ("Darkshire Town Hall"): that's
@@ -3606,7 +3670,22 @@ local function djb2(s)
   for i = 1, #s do h = (h * 33 + s:byte(i)) % 4294967296 end
   return string.format("%08x", h)
 end
-function Voice.QuestFingerprints(text)
+Voice.Djb2 = djb2
+
+-- UTF-8-preserving djb2 for localized gossip/book packs (keeps bytes >= 0x80 so CJK/Hangul/Cyrillic never collapse
+-- to 00001505). Legacy English ASCII djb2 above stays untouched for enUS ns.DB.gossipClip / ns.DB.bookWords.
+function Voice.Djb2Utf8(text)
+  local s = tostring(text or "")
+  s = s:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+  s = s:gsub("<[^>]+>", " "):gsub("&nbsp;", " "):gsub("&amp;", "&")
+  s = s:gsub("[A-Z]", function(c) return string.char(c:byte() + 32) end)
+  s = s:gsub("[^0-9a-z\128-\255]", "")
+  local h = 5381
+  for i = 1, #s do h = (h * 33 + s:byte(i)) % 4294967296 end
+  return string.format("%08x", h)
+end
+
+local function questFingerprints(text)
   local function without(s, words, loose)
     if type(words) ~= "table" then words = { words } end
     for _, word in ipairs(words) do
@@ -3616,17 +3695,22 @@ function Voice.QuestFingerprints(text)
     end
     return s
   end
-  local lower, name = unpunctuate(string.lower(text or "")), playerWord("UnitName")
+  local baseText = unpunctuate(string.lower(text or ""))
+  local name = playerWord("UnitName")
   local class, race = classWords(), playerWord("UnitRace")
   local out, seen = {}, {}
-  for _, base in ipairs({ without(lower, name), without(lower, name, true) }) do
+  local function push(s)
+    local fp = djb2(s)
+    if not seen[fp] then seen[fp], out[#out + 1] = true, fp end
+  end
+  for _, base in ipairs({ without(baseText, name), without(baseText, name, true) }) do
     for _, s in ipairs({ without(without(base, class), race), without(base, race), without(base, class), base }) do
-      local fp = djb2(s)
-      if not seen[fp] then seen[fp], out[#out + 1] = true, fp end
+      push(s)
     end
   end
   return out
 end
+function Voice.QuestFingerprints(text) return questFingerprints(text) end
 function Voice.QuestFingerprint(text) return Voice.QuestFingerprints(text)[1] end
 
 local QUEST_PART = { detail = 2, progress = 3, complete = 4 }
@@ -3735,6 +3819,7 @@ local function gameInEnglish()
   if GetLocale then ok, loc = pcall(GetLocale) end
   return sameLanguage(ok and loc or "enUS", "enUS")
 end
+Voice.GameInEnglish = gameInEnglish
 
 -- Who speaks a quest page: "giver" when the quest givers' voices have a current recording of it (known speaker of
 -- the data's gender, or either gender when the data doesn't say), else "narrator". A quest mixes pages cleanly when
@@ -3986,9 +4071,12 @@ end
 
 function Voice.QuestClip(qid, kind, text, unchecked, peek)
   if ns.lang and ns.lang.edition then return nil end
+  local cv, wantVoice = ns.CommunityVoice, (kind == "objectives" and type(unchecked) == "string") and unchecked or nil
+  if wantVoice then unchecked = false end
+  local comm = cv and (not wantVoice or wantVoice == cv.Selected()) and cv.QuestClip(qid, kind, peek, playerPronounSuffix())
+  if comm then return comm end
   if kind == "objectives" then
-    local wantVoice
-    if type(unchecked) == "string" then wantVoice, unchecked = unchecked, false end
+    if wantVoice and cv and cv.IsPack(wantVoice) then return nil end
     return questObjectivesClip(qid, text, wantVoice, unchecked, peek)
   end
   local part = QUEST_PART[kind]
@@ -4676,114 +4764,7 @@ function Voice.QuestState(qid)
 end
 
 
--- Books, letters and plaques (LOR-49, LOR-1542): each recorded page opened or turned to joins the narration queue in
--- visited order (quests -> book pages -> zone lore), never cutting off what plays; closing the book leaves the reading
--- and all queued pages in the player. Like quest dialogue, a page plays once each time the book opens (pageFresh), one
--- this character has heard doesn't play again by itself while "Skip what you've heard" is on, and nothing cuts off
--- something you started. The book's pill (Hooks.BookFrame) plays the page on demand (Voice.ReadBookPage(true)) and
--- puts the book in the playlist (UI.DoQueueBook).
-local BOOK_PREFIX = "booktext:"
-local BOOK_MOST_PAGES = 40   -- the longest book recorded has 19
-
-local function isBookText(id) return type(id) == "string" and id:sub(1, #BOOK_PREFIX) == BOOK_PREFIX end
-Voice.IsBookText = isBookText
-
--- A page's words without its markup (some books are HTML).
-local function bookWords(text)
-  return (text:gsub("<[^>]+>", " "):gsub("&nbsp;", " "):gsub("&amp;", "&"):gsub("%s+", " "):match("^%s*(.-)%s*$"))
-end
-
-local function bookPage()
-  local function get(fn)
-    local f = _G[fn]
-    if not f then return nil end
-    local ok, v = pcall(f)
-    return ok and v or nil
-  end
-  local title, text, page = get("ItemTextGetItem"), get("ItemTextGetText"), get("ItemTextGetPage")
-  if type(text) ~= "string" then return nil end
-  text = bookWords(text)
-  if not text:find("%S") then return nil end
-  title = type(title) == "string" and title ~= "" and title or L["Book"]
-  local id = BOOK_PREFIX .. ns.Engine.lower(title) .. "#" .. tostring(tonumber(page) or 1)
-  return id, title, text
-end
-
--- The recording of the page on screen (its page id), or nil when no voice recorded it: the book's button shows only for
--- a page that can play.
-function Voice.BookPageClip()
-  local id = bookPage()
-  return id and Voice.HasAudio(id) and id or nil
-end
-
--- Whether a recording of the page on screen reads the words on it (ns.DB.bookWords, lore.books.fingerprints): whether or
--- not its voice pack is installed here. Then the page's Contribute button has nothing to ask for (Capture.BookLine).
-function Voice.BookPageRecorded()
-  local id, _, text = bookPage()
-  local words = id and ns.DB and ns.DB.bookWords and ns.DB.bookWords[id]
-  return words ~= nil and djb2((text:lower():gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""))) == words
-end
-
--- The book on screen as the playlist takes it, or nil when no voice recorded any of it: { id, title, page ids' stem,
--- pages = its recorded page numbers, in order }.
-function Voice.OpenBook()
-  local id, title = bookPage()
-  local stem = id and id:match("^(.*)#%d+$")
-  if not stem then return nil end
-  local pages = {}
-  for n = 1, BOOK_MOST_PAGES do
-    if Voice.HasAudio(stem .. "#" .. n) then pages[#pages + 1] = n end
-  end
-  if #pages == 0 then return nil end
-  return { id = "book:" .. stem:sub(#BOOK_PREFIX + 1), title = title, stem = stem, pages = pages }
-end
-
--- What page `page` of a book says, as far as you've seen it (the game only gives the page on screen): "" before that.
-function Voice.BookPageText(title, page)
-  local books = LoreForeverDB and LoreForeverDB.texts and LoreForeverDB.texts.books
-  local kept = type(books) == "table" and type(books[ns.Log.ScrubName(title)]) == "table"
-    and books[ns.Log.ScrubName(title)][page]
-  if type(kept) ~= "string" then return "" end
-  return bookWords(ns.Capture.Personal(kept))
-end
-
--- A page is showing. byHand: the book's button (plays even if heard, stops it if it's this page).
-function Voice.ReadBookPage(byHand)
-  local UI = ns.UI
-  if not (UI and UI.frame) then return end
-  Voice.bookOpen = true
-  if Voice.IsMuted() or (not byHand and (S().readBooks == false or Voice.OnDemand())) then return end
-  local id, title, text = bookPage()
-  if not id then return end
-  if byHand and UI.speaking and (UI.playingId == id or UI.playingKey == id) then return UI.StopAll(true) end   -- (or from the playlist)
-  local stem = id:match("^booktext:(.-)#%d+$")
-  if not byHand and (UI.playingId == id or UI.playingKey == id or UI.QueuedLine(id)
-      or (stem and UI.QueuedLine("book:" .. stem))) then
-    return
-  end
-  if not Voice.HasAudio(id) or (not byHand and not pageFresh(id)) then
-    return
-  end
-  Voice.openPages[id] = true
-  local target = { id = id, key = id, label = title, text = text }
-  if byHand then
-    UI.ListenTo(target)
-    if UI.speaking and UI.playingId == id then Voice.MarkHeard(id) end
-    return
-  end
-  -- By itself it joins the queue (LOR-1388, LOR-1542): after quests and earlier book pages, ahead of zone lore; never
-  -- cuts off what plays. Revisiting a queued or playing page adds no duplicate.
-  local line = { id = id, key = id, label = title, how = "book", target = target }
-  if UI.TakePlace(line) then return end   -- (a letter whose item story waits or plays: the reading takes its row)
-  if UI.PlaylistIndex(id) then return end
-  UI.Admit(line)   -- (over a page you played by hand it waits: a turn never cuts a voice)
-end
-
--- The book closed: keep its current reading and all queued pages in the player, and never restart if stopped.
-function Voice.OnBookClosed()
-  Voice.bookOpen = nil
-  closePages(BOOK_PREFIX)
-end
+-- Books, letters and plaques live in BookVoice.lua (loaded immediately after GossipVoice.lua).
 
 -- Third-party Spoken and quest-voice compatibility lives in SpokenCompat.lua (loaded immediately after Voice.lua).
 

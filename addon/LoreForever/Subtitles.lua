@@ -162,9 +162,16 @@ function Sub.TextFor(target, clip)
     title = clip.title or title
   end
   if type(key) == "string" and key:sub(1, 7) == "gossip:" then
-    local gtext = Sub.Spoken(text or target.text or "")
+    local own = ns.Voice.gossipWords and ns.Voice.gossipWords[key]
+    local gtext = Sub.Spoken(text or own or target.text or "")
     if not gtext:find("%S") then return nil end
     return ns.Voice.Plain(target.label or ""), gtext
+  end
+  if not text and type(key) == "string" and key:sub(1, 9) == "booktext:" then
+    local own = ns.Voice.bookWords and ns.Voice.bookWords[key]
+    local ownTitle = ns.Voice.bookTitles and ns.Voice.bookTitles[key]
+    if own then text = own end
+    if ownTitle then title = ownTitle end
   end
   local qkind = key:match("^quest:%d+#(%a+):[mf]$") or key:match("^quest:%d+#(%a+)$")
   if not text and qkind then

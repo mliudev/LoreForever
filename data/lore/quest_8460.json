@@ -1,0 +1,67 @@
+{
+ "key": "quest:8460",
+ "type": "quest",
+ "name": "Timbermaw Ally",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   8460
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Grazle asks you to prove yourself in southern Felwood near the Emerald Sanctuary. He wants you to slay six Deadwood Warriors, six Deadwood Pathers, and six Deadwood Gardeners, then return to him.",
+ "sections": [
+  {
+   "title": "Proving Yourself to Grazle",
+   "body": "Near the Emerald Sanctuary in southern Felwood, Grazle looks for someone who can handle the Deadwood. To prove yourself, you need to strike down six Deadwood Warriors, six Deadwood Pathfinders, and six Deadwood Gardeners. Once that is done, Grazle waits for you to come back to him.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Grazle?",
+   "aliases": [
+    "who asks for this",
+    "where is grazle"
+   ],
+   "answer": "Grazle is in southern Felwood near the Emerald Sanctuary. He asks you to prove yourself by fighting the Deadwood."
+  },
+  {
+   "q": "What does Grazle want me to do?",
+   "aliases": [
+    "grazle quest",
+    "what to kill"
+   ],
+   "answer": "Grazle wants you to kill six Deadwood Warriors, six Deadwood Pathfinders, and six Deadwood Gardeners, then return to him."
+  },
+  {
+   "q": "Where do I return when I am done?",
+   "aliases": [
+    "where to turn in",
+    "where is grazle located"
+   ],
+   "answer": "You return to Grazle in southern Felwood near the Emerald Sanctuary."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "deadwood",
+  "deadwood gardeners",
+  "deadwood pathfinders",
+  "deadwood warriors",
+  "emerald sanctuary",
+  "felwood",
+  "grazle",
+  "timbermaw ally"
+ ],
+ "related": [
+  "zone:felwood",
+  "subzone:emerald-sanctuary"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Timbermaw Ally"
+ ]
+}

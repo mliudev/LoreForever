@@ -1,0 +1,73 @@
+{
+ "key": "quest:99015",
+ "type": "quest",
+ "name": "Blood Pact",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99015
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You carry an artifact that needs cleansing, and the way leads to Dire Maul. Countless kaldorei souls have died there to pay for a dark bargain. Slaying the beast Immol'thar in the western wing will break that cycle and win the blood needed to purify what you hold.",
+ "sections": [
+  {
+   "title": "The Bargain in Dire Maul",
+   "body": "The ruined city of Dire Maul is a place of death for the kaldorei. A privileged few struck a grim bargain with an uncaring evil to keep their splendor and immortality. At the center of the western wing lies the beast Immol'thar. You are asked to slay it, bring back a phial of its cursed blood, and break the cycle of death so your artifact can be cleansed.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why are kaldorei souls dying in Dire Maul?",
+   "aliases": [
+    "why kaldorei die",
+    "dire maul bargain",
+    "kaldorei souls"
+   ],
+   "answer": "A privileged few struck a bargain with an uncaring evil to maintain their splendor and immortality. Countless kaldorei souls have died to pay the balance of that pact."
+  },
+  {
+   "q": "Where is Immol'thar?",
+   "aliases": [
+    "where to find immolthar",
+    "immol'thar location",
+    "western wing"
+   ],
+   "answer": "Immol'thar lies at the center of the western wing of Dire Maul."
+  },
+  {
+   "q": "Why do you need the Blood of Immol'thar?",
+   "aliases": [
+    "why blood of immol'thar",
+    "immolthar blood",
+    "cleanse artifact"
+   ],
+   "answer": "Bringing a phial of Immol'thar's cursed blood breaks the cycle of death in Dire Maul and allows your artifact to be cleansed."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:NightElf",
+   "text": "As a night elf, the dead of Dire Maul are your own kin, whose souls were spent to buy immortality for a privileged few."
+  }
+ ],
+ "keywords": [
+  "artifact",
+  "blood of immol'thar",
+  "blood pact",
+  "dire maul",
+  "immol'thar",
+  "kaldorei",
+  "western wing"
+ ],
+ "related": [
+  "subzone:dire-maul"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Blood Pact"
+ ]
+}

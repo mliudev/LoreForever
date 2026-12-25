@@ -1,0 +1,64 @@
+{
+ "key": "quest:99212",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99212
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "You have proven yourself with striders, and now the fastest upgraded mechanostriders are ready for you. Before you ride one, its rider detection protocol must be linked to your biometrics so it knows you from any other rider. Examine the mounts on offer and choose the one that suits you best.",
+ "sections": [
+  {
+   "title": "The Rider Detection Protocol",
+   "body": "Only an experienced rider can handle one of these upgraded mechanostriders. The handler wants to link your biometrics to the mount's detection system, so the machine will always recognize you and no one else. Look over the striders standing ready and pick the one you want to take into the world.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What does the rider detection protocol do?",
+   "aliases": [
+    "rider detection protocol",
+    "why biometrics",
+    "biometrics mechanostrider"
+   ],
+   "answer": "The protocol links your biometrics to the mechanostrider. This lets the mount tell you apart from any other rider."
+  },
+  {
+   "q": "Who can ride these upgraded mechanostriders?",
+   "aliases": [
+    "who can get epic mechanostrider",
+    "strider experience"
+   ],
+   "answer": "Only riders who already have enough strider experience are trusted with these fastest and fiercest models."
+  },
+  {
+   "q": "What happens if my mechanostrider needs maintenance later?",
+   "aliases": [
+    "mechanostrider tune up",
+    "repair mechanostrider"
+   ],
+   "answer": "You can always bring your upgraded mechanostrider back to the handler for a tune-up."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an epic ride",
+  "biometrics",
+  "epic mount",
+  "mechanostrider",
+  "rider detection protocol",
+  "tune-up",
+  "upgraded mechanostrider"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

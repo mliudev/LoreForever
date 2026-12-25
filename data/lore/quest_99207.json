@@ -1,0 +1,63 @@
+{
+ "key": "quest:99207",
+ "type": "quest",
+ "name": "Swift as the Wind",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99207
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Binjy Featherwhistle is ready to teach you how to handle a swift mechanostrider. You have proven yourself ready for the supercharged machines, though the final round of training costs a fair sum of gold. Once you finish, Milli will give you your first swift mount.",
+ "sections": [
+  {
+   "title": "Supercharged Training",
+   "body": "The final round of riding lessons with Binjy Featherwhistle is not cheap, so you will need to bring enough gold. He will teach you the Journeyman Riding skill so you can handle their fastest mechanostriders. Once the training is done, Milli will give you a swift mount of your own, and you can buy more whenever you wish.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who teaches swift mechanostrider riding?",
+   "aliases": [
+    "who trains journeyman riding",
+    "binjy featherwhistle"
+   ],
+   "answer": "Binjy Featherwhistle teaches the Journeyman Riding skill for supercharged mechanostriders."
+  },
+  {
+   "q": "How do I get a swift mechanostrider?",
+   "aliases": [
+    "where to get swift mount",
+    "milli mount"
+   ],
+   "answer": "Once you complete your final round of training with Binjy Featherwhistle, Milli will give you a free swift mechanostrider. After that, you can buy any additional mounts you want."
+  },
+  {
+   "q": "Does the training cost gold?",
+   "aliases": [
+    "how much gold",
+    "is riding training free"
+   ],
+   "answer": "Yes, Binjy Featherwhistle warns that the training is not cheap, so you need enough gold before he will teach you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "binjy featherwhistle",
+  "journeyman riding",
+  "mechanostrider",
+  "milli",
+  "riding training",
+  "swift as the wind",
+  "swift mechanostrider"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Swift as the Wind"
+ ]
+}

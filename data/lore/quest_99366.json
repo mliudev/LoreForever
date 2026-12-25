@@ -1,0 +1,75 @@
+{
+ "key": "quest:99366",
+ "type": "quest",
+ "name": "An Epic Ride",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99366
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A stablemaster invites you to choose an armored riding horse from the stables. Though surprised to see someone of your order, the keeper offers steeds bred from local horses and old Lordaeron stock. You only need to look over the mounts and pick the one that suits you best.",
+ "sections": [
+  {
+   "title": "Steeds of Lordaeron Stock",
+   "body": "The stables hold some of the finest riding horses in the land. Each armored steed descends from local horses crossed with historical Lordaeron stock, making them steadfast companions for long journeys. The stablemaster is surprised to see a member of your order, yet welcomes you to examine the horses and choose one for yourself.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "where do these horses come from?",
+   "aliases": [
+    "horse breed",
+    "lordaeron horses",
+    "steed origin"
+   ],
+   "answer": "The steeds are bred from local horses and historical Lordaeron stock. That lineage makes them some of the finest and swiftest mounts in the land."
+  },
+  {
+   "q": "why is the stablemaster surprised to see me?",
+   "aliases": [
+    "why surprised",
+    "my order chargers"
+   ],
+   "answer": "The stablemaster expects someone of your order to be used to grander chargers. Even so, the keeper encourages you to look over the armored horses."
+  },
+  {
+   "q": "what do I need to do for this quest?",
+   "aliases": [
+    "how to choose mount",
+    "epic ride quest"
+   ],
+   "answer": "You examine the armored riding horses at the stables to pick the one you want. Once you have made your choice, you return to the stablemaster."
+  },
+  {
+   "q": "does the stablemaster offer anything else?",
+   "aliases": [
+    "free horseshoes",
+    "after choosing horse"
+   ],
+   "answer": "The stablemaster promises to provide new horseshoes on the house if you ever come back needing them."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "an epic ride",
+  "armored riding horses",
+  "chargers",
+  "horseshoes",
+  "lordaeron",
+  "mount",
+  "stablemaster",
+  "steeds"
+ ],
+ "related": [
+  "topic:lordaeron"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: An Epic Ride"
+ ]
+}

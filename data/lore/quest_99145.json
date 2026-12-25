@@ -1,0 +1,55 @@
+{
+ "key": "quest:99145",
+ "type": "quest",
+ "name": "A Winter Veil Gift",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   99145
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An extravagant present stands out from all the rest during Winter Veil. It carries a special gift tag made just for you.",
+ "sections": [
+  {
+   "title": "A Special Tag",
+   "body": "Among the Winter Veil presents, one extravagant parcel catches the eye. A special gift tag is attached to it, bearing your name.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What is this Winter Veil gift?",
+   "aliases": [
+    "winter veil gift",
+    "what is the present",
+    "extravagant present"
+   ],
+   "answer": "It is an extravagant present that stands out from the rest, carrying a special gift tag."
+  },
+  {
+   "q": "Who is the present for?",
+   "aliases": [
+    "who is it for",
+    "my gift tag",
+    "whose present"
+   ],
+   "answer": "The special gift tag on the present is made just for you."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "extravagant present",
+  "gift tag",
+  "present",
+  "winter veil",
+  "winter veil gift"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Winter Veil Gift"
+ ]
+}

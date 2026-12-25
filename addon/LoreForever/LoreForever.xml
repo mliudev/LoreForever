@@ -51,6 +51,8 @@
   <Script file="Moments.lua"/>
   <Script file="Hooks.lua"/>
   <Script file="GossipVoice.lua"/>
+  <Script file="BookVoice.lua"/>
+  <Script file="CommunityVoice.lua"/>
   <Script file="NpcGreetings.lua"/>
   <Script file="TalkMark.lua"/>
   <Script file="Storyline.lua"/>

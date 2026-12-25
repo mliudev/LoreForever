@@ -1,0 +1,77 @@
+{
+ "key": "quest:98979",
+ "type": "quest",
+ "name": "The Weight of the World",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98979
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Loren Ravenlock wants you to unburden two rival evils inside Stratholme. He asks for the mantle of the false crusader Dathrohan and the pauldron of Rivendare. Both foes hold strongholds within the city, and Ravenlock offers armor in return.",
+ "sections": [
+  {
+   "title": "Burdens of Stratholme",
+   "body": "Stratholme holds two opposing powers, and Loren Ravenlock means to see both stripped of their weight. Dathrohan commands his own great bastion there, while Rivendare rules from a slaughterhouse sanctuary. Ravenlock sends you into the city to claim the Mantle of The Grand Crusader and the Shattered Pauldron of Rivendare.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is Loren Ravenlock asking for?",
+   "aliases": [
+    "who is loren ravenlock",
+    "who gives this quest",
+    "who wants the mantle"
+   ],
+   "answer": "Loren Ravenlock is the one sending you into Stratholme. He seeks the Mantle of The Grand Crusader and the Shattered Pauldron of Rivendare."
+  },
+  {
+   "q": "Where are Dathrohan and Rivendare?",
+   "aliases": [
+    "where is dathrohan",
+    "where is rivendare",
+    "where to go"
+   ],
+   "answer": "Both Dathrohan and Rivendare reside within the city of Stratholme. Dathrohan holds a great bastion, while Rivendare is found in his slaughterhouse sanctuary."
+  },
+  {
+   "q": "What does Loren Ravenlock want from Stratholme?",
+   "aliases": [
+    "what items to get",
+    "what does he want",
+    "weight of the world items"
+   ],
+   "answer": "Loren Ravenlock wants the Mantle of The Grand Crusader from Dathrohan and the Shattered Pauldron of Rivendare. He frames this as unburdening two opposing evils of what weighs on their shoulders."
+  },
+  {
+   "q": "What does Loren Ravenlock give in return?",
+   "aliases": [
+    "what is the reward",
+    "why do this quest",
+    "what do i get"
+   ],
+   "answer": "When you bring him both pieces, Loren Ravenlock gives you armor in return."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dathrohan",
+  "false crusader",
+  "loren ravenlock",
+  "mantle of the grand crusader",
+  "rivendare",
+  "shattered pauldron of rivendare",
+  "stratholme"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Weight of the World"
+ ]
+}
