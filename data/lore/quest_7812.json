@@ -1,0 +1,75 @@
+{
+ "key": "quest:7812",
+ "type": "quest",
+ "name": "Additional Runecloth",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   7812
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "The Gnomeregan Exiles have a constant need for runecloth and are asking you for more. If you bring twenty runecloth, they will recognize your continued help. Without heroes willing to share these supplies, the exiles would surely suffer.",
+ "sections": [
+  {
+   "title": "Supplies for the Exiles",
+   "body": "You have already helped the Gnomeregan Exiles once, and their need for runecloth has not slowed. They are ready to accept another bundle of twenty runecloth whenever you can spare it. Each contribution earns you further recognition among their people and helps keep the gnomes from suffering.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "What do the Gnomeregan Exiles want?",
+   "aliases": [
+    "what do they need",
+    "how much runecloth",
+    "what is this for"
+   ],
+   "answer": "The Gnomeregan Exiles have a constant need for runecloth and are asking for another bundle of twenty."
+  },
+  {
+   "q": "Why do the gnomes need more runecloth?",
+   "aliases": [
+    "why runecloth",
+    "why gnomes need cloth",
+    "why help gnomes"
+   ],
+   "answer": "Their need for runecloth is constant, and without heroes willing to supply it, the gnomes would surely suffer."
+  },
+  {
+   "q": "What do you get for bringing more runecloth?",
+   "aliases": [
+    "what is the reward",
+    "why turn in runecloth",
+    "gnomeregan exiles recognition"
+   ],
+   "answer": "Bringing another bundle of twenty runecloth earns you recognition for your continuing efforts on behalf of the Gnomeregan Exiles."
+  }
+ ],
+ "angles": [
+  {
+   "target": "race:Gnome",
+   "text": "As a gnome, your people's exiles from Gnomeregan rely on steady supplies of runecloth, and without heroes helping them they would surely suffer."
+  }
+ ],
+ "keywords": [
+  "additional runecloth",
+  "gnomeregan",
+  "gnomeregan exiles",
+  "gnomes",
+  "runecloth",
+  "supplies",
+  "twenty runecloth"
+ ],
+ "related": [
+  "topic:gnome",
+  "zone:gnomeregan",
+  "quest:6031"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Additional Runecloth"
+ ]
+}

@@ -1,0 +1,67 @@
+{
+ "key": "quest:96404",
+ "type": "quest",
+ "name": "A Useful Concoction",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   96404
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "An ally on the front lines has taken notice of your skill with herbs. Because you know how to mix them into useful concoctions, they are willing to share a closely guarded flask recipe. Proving yourself further to their cause will open the way to more.",
+ "sections": [
+  {
+   "title": "A Guarded Formula",
+   "body": "Word of your work on the front lines has reached someone who guards their craft closely. They know you can turn herbs into useful concoctions, and they offer to teach you a new flask formula. Keep proving yourself a worthy ally to their cause, and other recipes will follow.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why am I being offered this recipe?",
+   "aliases": [
+    "why offer flask recipe",
+    "how do I get this formula",
+    "why this quest"
+   ],
+   "answer": "You have shown your willingness to help on the front lines, and word has spread that you know how to mix herbs into useful concoctions."
+  },
+  {
+   "q": "What do I get from this?",
+   "aliases": [
+    "what is the reward",
+    "what does this give",
+    "flask recipe"
+   ],
+   "answer": "You are offered a closely guarded flask recipe, with the promise of more formulas if you continue to prove yourself."
+  },
+  {
+   "q": "Are there more recipes after this one?",
+   "aliases": [
+    "more flask recipes",
+    "other formulas",
+    "what comes next"
+   ],
+   "answer": "Yes, continuing to prove yourself a worthy ally to their cause will reveal other recipes as well."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "alchemy",
+  "ally",
+  "concoction",
+  "flask",
+  "formula",
+  "front lines",
+  "herbs",
+  "recipe"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Useful Concoction"
+ ]
+}

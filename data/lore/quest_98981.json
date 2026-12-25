@@ -1,0 +1,77 @@
+{
+ "key": "quest:98981",
+ "type": "quest",
+ "name": "The Weight of the World",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   98981
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Loren Ravenlock asks you to travel to Stratholme and unburden two enemies of their heavy armor. Two great and opposing evils reside in the city. Dathrohan, the false crusader, holds a great bastion there. Rivendare keeps a slaughterhouse sanctuary, and Ravenlock wants both their shoulder pieces brought back.",
+ "sections": [
+  {
+   "title": "Two Evils in Stratholme",
+   "body": "The life of an adventurer brings toil and torment in the search for riches and glory. Loren Ravenlock believes that weight falls heavily on anyone who chooses such a path. So Ravenlock sends you to Stratholme to take that burden from your enemies' shoulders. Dathrohan holds the Mantle of The Grand Crusader in his bastion, while Rivendare keeps the Shattered Pauldron of Rivendare in his slaughterhouse sanctuary.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who is asking for the armor from Stratholme?",
+   "aliases": [
+    "who gives this quest",
+    "loren ravenlock",
+    "who is loren ravenlock"
+   ],
+   "answer": "Loren Ravenlock asks you to travel to Stratholme and collect the armor of two enemies there."
+  },
+  {
+   "q": "What does Loren Ravenlock want from Stratholme?",
+   "aliases": [
+    "what to collect in stratholme",
+    "weight of the world items",
+    "what armor to get"
+   ],
+   "answer": "Ravenlock wants the Mantle of The Grand Crusader from Dathrohan and the Shattered Pauldron of Rivendare."
+  },
+  {
+   "q": "Where are Dathrohan and Rivendare?",
+   "aliases": [
+    "where is dathrohan",
+    "where is rivendare",
+    "stratholme enemies"
+   ],
+   "answer": "Both reside in Stratholme. Dathrohan is in his great bastion, and Rivendare is in his slaughterhouse sanctuary."
+  },
+  {
+   "q": "Why does Loren Ravenlock want their shoulder armor?",
+   "aliases": [
+    "why collect pauldrons",
+    "why unburden enemies",
+    "loren ravenlock motive"
+   ],
+   "answer": "Ravenlock says the search for riches and glory weighs heavily on adventurers, and suggests unburdening these enemies of what weighs on their shoulders."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "dathrohan",
+  "loren ravenlock",
+  "mantle of the grand crusader",
+  "rivendare",
+  "shattered pauldron of rivendare",
+  "stratholme",
+  "the weight of the world"
+ ],
+ "related": [
+  "subzone:stratholme-classic"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: The Weight of the World"
+ ]
+}

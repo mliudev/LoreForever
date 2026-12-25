@@ -925,9 +925,7 @@ local function itemTarget(it, byHand)
     if clip and not byHand and not it.asked and it.quest and rowHeard(it, clip) then clip = nil end   -- (heard: change 2)
     if clip then
       it.page = p
-      if it.book then
-        return { id = it.id, key = clip, label = it.label, text = ns.Voice.BookPageText(it.label, it.pages[p]) }
-      end
+      if it.book then return ns.Voice.BookTarget(it, clip, p) end
       local kind = it.pages[p]
       local passages = kind == "detail" and ns.Voice.QuestObjectivesPassage(it.quest, clip, questObjectiveText(it.quest), it.asked) or nil
       local npcId, npcName

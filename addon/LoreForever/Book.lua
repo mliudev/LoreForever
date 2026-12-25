@@ -69,13 +69,34 @@ local function chipLabel(group, v)
 end
 local GAP, PAD, ROW_H = 6, 16, 32
 local HEAD_H, SECTION_GAP, EDGE = 22, 10, 3   -- a kind's heading, the space after its cards, room for a ring
-local function tileSize()
-  return (ns.Appearance and ns.Appearance.ClassicParchment and ns.Appearance.ClassicParchment()) and 36 or 40
-end
-local function tileBuffer()
-  return tileSize() + GAP                      -- one row above and below the viewport
-end
+local function tileSize() return (ns.Appearance and ns.Appearance.ClassicParchment and ns.Appearance.ClassicParchment()) and 36 or 40 end
+local function tileBuffer() return tileSize() + GAP end   -- one row above and below the viewport
 local FALLBACK_VIEW_H = 350                    -- viewport fallback before ScrollFrame height resolves
+local function resolvedPaneWidth()
+  local w = Book.frame and tonumber(Book.frame:GetWidth())
+  if w and w > 0 then return w end
+  local uw = ns.UI and ns.UI.frame and tonumber(ns.UI.frame:GetWidth())
+  return (uw and uw > 0) and math.max(240, uw - (ns.UI.CHAT_X - 4) - ns.UI.BOOK_R) or nil
+end
+local function paneWidth() return resolvedPaneWidth() or 480 end
+local function scrollWidth()
+  local pw = Book.frame and tonumber(Book.frame:GetWidth())
+  if pw then return math.max(200, (pw > 0 and pw or paneWidth()) - PAD - 30) end
+  local w = Book.scroll and tonumber(Book.scroll:GetWidth())
+  return (w and w > 0) and w or math.max(200, paneWidth() - PAD - 30)
+end
+local function chipsWidth()
+  local pw = Book.frame and tonumber(Book.frame:GetWidth())
+  if pw then return math.max(240, (pw > 0 and pw or paneWidth()) - 2 * PAD) end
+  local w = Book.chips and tonumber(Book.chips:GetWidth())
+  return (w and w > 0) and math.max(240, w) or math.max(240, paneWidth() - 2 * PAD)
+end
+local function widthDrifted()
+  local nextCw = math.max(Book.storyMode and 200 or (tileSize() + 2 * EDGE), scrollWidth() - 4)
+  local prevCw = Book.storyMode and Book.storyWidth or (Book.layout and Book.layout.width)
+  if not prevCw or math.abs(nextCw - prevCw) >= 1 then return true end
+  return not Book.storyMode and (not Book._chipsWidth or math.abs(chipsWidth() - Book._chipsWidth) >= 1)
+end
 local SEARCH_CAP = 200   -- tiles a search shows at most
 -- The card's picture for each kind of page (Theme.lua's T.KIND_ICON): a topic is a book.
 local TILE_KIND = { places = "place", people = "person", items = "item", quests = "quest", topics = "storyline" }
@@ -1081,10 +1102,13 @@ function Book.Create(f)
     elseif renderVisible then renderVisible() end
   end)
   sf:HookScript("OnSizeChanged", function()
-    if Book.frame and Book.frame:IsShown() and Book.layout then
-      if Book.layout.mode == "cards" and ns.BookCards then ns.BookCards.Render()
-      elseif renderVisible then renderVisible() end
-    end
+    if not (Book.frame and Book.frame:IsShown()) then return end
+    if Book._sizing then Book._resizePending = true; return end
+    if not Book.storyMode and not Book.layout then return end
+    if widthDrifted() then return Book.RefreshPage() end
+    if Book.storyMode then return end
+    if Book.layout.mode == "cards" and ns.BookCards then ns.BookCards.Render()
+    elseif renderVisible then renderVisible() end
   end)
   -- The line at the foot of the page: how to read the cards, and the name of the card under the mouse.
   local foot = ink(p:CreateFontString(nil, "OVERLAY", T.font.label), NOTE)
@@ -1618,8 +1642,8 @@ end
 --   Row 2: Consolidated chip strip (Kind chips + inline Not heard / Undiscovered (N) / New / Rarity toggles)
 --   Top-right: single compact Sort cycle chip (left of Back when present)
 local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
-  local rawW = tonumber(Book.chips:GetWidth()) or 0
-  local width = rawW > 0 and math.max(240, rawW) or 460
+  local width = chipsWidth()
+  Book._chipsWidth = width
   local present
   if cachedCounts and cachedCounts.kinds then
     local blanks = ck ~= ALL and ck ~= NEW and ck ~= SEARCH and not Book.extra[ck]
@@ -1676,24 +1700,14 @@ local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
   local pagesActive = pagesPicked ~= "all"
   local showNew = (newCount or 0) > 0 or pagesActive
   Book.newChip:SetShown(showNew)
-  if showNew then
-    local pagesLabel = pagesActive and chipLabel("pages", pagesPicked) or chipLabel("pages", "new")
-    setChip(Book.newChip, pagesLabel, pagesActive)
-  end
-
+  if showNew then setChip(Book.newChip, pagesActive and chipLabel("pages", pagesPicked) or chipLabel("pages", "new"), pagesActive) end
   local showRarity = Book.kind == "items"
   Book.rarityChip:SetShown(showRarity)
-  if showRarity then
-    setChip(Book.rarityChip, chipLabel("rarity", Book.rarity), Book.rarity ~= "any")
-  end
-
+  if showRarity then setChip(Book.rarityChip, chipLabel("rarity", Book.rarity), Book.rarity ~= "any") end
   local showUndiscBtn = Book.View() == "cards" and (undiscCount or 0) > 0
   if Book.undiscButton then
     Book.undiscButton:SetShown(showUndiscBtn)
-    if showUndiscBtn then
-      local undiscActive = Book.showUndiscovered or pagesPicked == "blank"
-      setChip(Book.undiscButton, string.format(L["Undiscovered (%d)"], undiscCount), undiscActive)
-    end
+    if showUndiscBtn then setChip(Book.undiscButton, string.format(L["Undiscovered (%d)"], undiscCount), Book.showUndiscovered or pagesPicked == "blank") end
   end
 
   local statusChips = {}
@@ -1748,7 +1762,7 @@ local function layoutFilters(ck, cachedCounts, newCount, undiscCount)
   sb:Show()
   local shortLabel = chipLabel("sort", Book.sort)
   local fullLabel = L["Sort"] .. ": " .. shortLabel
-  local paneW = tonumber(Book.frame:GetWidth()) or 480
+  local paneW = paneWidth()
   setChip(sb, Book.backButton:IsShown() and shortLabel or fullLabel, false)
   local availForTitle = paneW - PAD + right - (sb:GetWidth() or 0) - 8
   if not Book.backButton:IsShown() and ((sb:GetWidth() or 0) > 165 or availForTitle < 135) then
@@ -1947,7 +1961,8 @@ local function refreshStoryline(ck)
     if not playable and ns.UI.CanQueue(k) then playable = true end
   end
   Book.sub:SetText(#keys > 0 and L["Quests you take from this story are written here, in order."] or "")
-  local cw = math.max(200, (Book.scroll:GetWidth() or 300) - 4)
+  local cw = math.max(200, scrollWidth() - 4)
+  Book.storyWidth = cw
   Book.content:SetWidth(cw)
   local done = try(ns.Context.Done)
   local inLog = {}
@@ -2058,7 +2073,7 @@ local function defaultChapter()
   return here or AZEROTH
 end
 
-function Book.RefreshPage(cachedCount)
+local function refreshPage(cachedCount)
   if not Book.Visible() then
     Book.UpdateFigures()
     return
@@ -2077,7 +2092,7 @@ function Book.RefreshPage(cachedCount)
   local storyline = Book.extra[ck] or ck == Book.NONE
   Book.playStory:SetShown(false)
   if storyline then return refreshStoryline(ck) end
-  Book.storyMode = false
+  Book.storyMode, Book.storyWidth = false, nil
   if Book.storyRecapCard then Book.storyRecapCard:Hide() end
   for _, r in ipairs(Book.storyRows) do r:Hide() end
   footHint(nil)
@@ -2117,43 +2132,30 @@ function Book.RefreshPage(cachedCount)
   for _, it in ipairs(tiles) do
     if not it.found then blankN = blankN + 1 end
   end
+  local isCards = Book.View() == "cards" and ns.BookCards
   layoutFilters(ck, counts, newCount, Book.View() == "cards" and blankN or 0)
   -- Cards view (default, LOR-1762 1A) vs compact Grid view.
   local tSize = tileSize()
-  local cw = math.max(tSize + 2 * EDGE, (Book.scroll:GetWidth() or 300) - 4)
+  local cw = math.max(tSize + 2 * EDGE, scrollWidth() - 4)
   Book.content:SetWidth(cw)
+  local emptyText
+  if #tiles == 0 then
+    if ck == SEARCH then emptyText = ns.UI.NoMatchText(Book.search) .. " " .. L["Search reads only the pages you've found."]
+    elseif ck == Book.NONE then emptyText = L["No storylines yet. Take quests, and the storylines you're on are listed here."]
+    elseif ns.Collection.Counts() == 0 then emptyText = L["Your chronicle is still blank. Pages fill in as you travel, meet people, take quests and find things."]
+    else emptyText = L["No pages like that here yet."] end
+  elseif isCards and #tiles == blankN and effectivePages(ck) ~= "blank" then
+    emptyText = (Book.kind ~= nil or (counts and counts.found > 0)) and L["No pages like that here yet."] or L["No pages found in this chapter yet."]
+  end
+  Book.empty:SetWidth(cw)
+  Book.empty:SetText(emptyText or "")
+  Book.empty:SetShown(emptyText ~= nil)
   local done = try(ns.Context.Done)
   layoutVersion = layoutVersion + 1
-  if Book.View() == "cards" and ns.BookCards then
-    for _, b in ipairs(Book.tiles) do
-      if b.figure then b:SetFigure(nil) end
-      b.key, b.x, b.y = nil, nil, nil
-      b:Hide()
-    end
+  if isCards then
+    for _, b in ipairs(Book.tiles) do if b.figure then b:SetFigure(nil) end; b.key, b.x, b.y = nil, nil, nil; b:Hide() end
     for _, h in ipairs(Book.heads) do h:Hide() end
     renderedVersion, renderedFirstRow, renderedLastRow, renderedFirstHead, renderedLastHead = nil, nil, nil, nil, nil
-    local foundN, blankN = 0, 0
-    for _, it in ipairs(tiles) do
-      if it.found then foundN = foundN + 1 else blankN = blankN + 1 end
-    end
-    local emptyText
-    if #tiles == 0 then
-      if ck == SEARCH then emptyText = ns.UI.NoMatchText(Book.search) .. " " .. L["Search reads only the pages you've found."]
-      elseif ck == Book.NONE then
-        emptyText = L["No storylines yet. Take quests, and the storylines you're on are listed here."]
-      elseif ns.Collection.Counts() == 0 then
-        emptyText = L["Your chronicle is still blank. Pages fill in as you travel, meet people, take quests and find things."]
-      else emptyText = L["No pages like that here yet."] end
-    elseif foundN == 0 and blankN > 0 and effectivePages(ck) ~= "blank" then
-      if Book.kind ~= nil or (counts and counts.found > 0) then
-        emptyText = L["No pages like that here yet."]
-      else
-        emptyText = L["No pages found in this chapter yet."]
-      end
-    end
-    Book.empty:SetWidth(cw)
-    Book.empty:SetText(emptyText or "")
-    Book.empty:SetShown(emptyText ~= nil)
     local emptyH = emptyText and (tonumber(Book.empty.GetStringHeight and Book.empty:GetStringHeight()) or 0) or 0
     local emptyBottom = emptyText and (4 + (emptyH > 0 and emptyH or 32)) or 0
     local layout = ns.BookCards.BuildLayout(ck, tiles, cw, layoutVersion, done, emptyBottom)
@@ -2172,7 +2174,7 @@ function Book.RefreshPage(cachedCount)
     if not g then g = {}; groups[it.kind] = g end
     g[#g + 1] = it
   end
-  local layout = { mode = "grid", version = layoutVersion, headers = {}, rows = {}, width = cw, done = done }
+  local layout = { mode = "grid", version = layoutVersion, headers = {}, rows = {}, width = cw, cols = cols, done = done }
   local top = 0
   for _, kind in ipairs(KIND_LIST) do
     local g = groups[kind]
@@ -2192,14 +2194,7 @@ function Book.RefreshPage(cachedCount)
         local items = {}
         for j = first, last do
           local it = g[j]
-          items[#items + 1] = {
-            key = it.key,
-            kind = it.kind,
-            found = it.found,
-            col = j - first,
-            x = EDGE + (j - first) * (tSize + GAP),
-            y = rowY,
-          }
+          items[#items + 1] = { key = it.key, kind = it.kind, found = it.found, col = j - first, x = EDGE + (j - first) * (tSize + GAP), y = rowY }
         end
         layout.rows[#layout.rows + 1] = { y = rowY, items = items }
       end
@@ -2210,18 +2205,19 @@ function Book.RefreshPage(cachedCount)
   Book.content:SetHeight(math.max(20, top))
   clampScroll()
   renderVisible(true)
-  local emptyText
-  if #tiles == 0 then
-    if ck == SEARCH then emptyText = ns.UI.NoMatchText(Book.search) .. " " .. L["Search reads only the pages you've found."]
-    elseif ck == Book.NONE then
-      emptyText = L["No storylines yet. Take quests, and the storylines you're on are listed here."]
-    elseif ns.Collection.Counts() == 0 then
-      emptyText = L["Your chronicle is still blank. Pages fill in as you travel, meet people, take quests and find things."]
-    else emptyText = L["No pages like that here yet."] end
+end
+
+function Book.RefreshPage(cachedCount)
+  if Book._sizing then Book._resizePending = true; return end
+  Book._sizing = true
+  local ok, err
+  for _ = 1, 2 do
+    Book._resizePending = nil
+    ok, err = pcall(refreshPage, cachedCount)
+    if not ok or not (Book._resizePending and Book.Visible() and widthDrifted()) then break end
   end
-  Book.empty:SetWidth(cw)
-  Book.empty:SetText(emptyText or "")
-  Book.empty:SetShown(emptyText ~= nil)
+  Book._sizing, Book._resizePending = nil, nil
+  if not ok then error(err, 0) end
 end
 
 function Book.Refresh()

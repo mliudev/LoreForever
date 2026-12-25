@@ -2,7 +2,7 @@
 ## Title: Lore Forever: Horde lands (male narrator)
 ## Notes: Recorded narration for Lore Forever.
 ## Author: Mike
-## Version: 1.43.0
+## Version: 1.44.0
 ## Dependencies: LoreForever
 ## OptionalDeps: LoreForever_Voice_Default_Alliance
 ## LoadOnDemand: 1

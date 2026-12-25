@@ -1,0 +1,79 @@
+{
+ "key": "quest:84185",
+ "type": "quest",
+ "name": "Anthion's Parting Words",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   84185
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "Anthion's final message reveals that Valthalak's soul was stored in an amulet. In greed, he and his companions split the medallion into three parts and brought a curse upon themselves. Now you are asked to return to Deliana in Ironforge with Dreadmist Sandals, Dreadmist Leggings, and a Dreadmist Mantle. Only Bodley can help her find the remaining pieces and stop Valthalak's spell.",
+ "sections": [
+  {
+   "title": "The Broken Amulet",
+   "body": "Deliana is waiting in Ironforge for word of the cursed medallion. Anthion says that he and his companions divided Valthalak's amulet into three pieces out of greed, unaware of the curse that would follow. To break Valthalak's spell, the amulet must be made whole again. Deliana needs Dreadmist Sandals, Dreadmist Leggings, and a Dreadmist Mantle. She also needs to hear that Bodley is her only hope of finding the rest of the pieces.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Why is Valthalak's amulet broken?",
+   "aliases": [
+    "why amulet split",
+    "valthalak soul amulet",
+    "why is there a curse"
+   ],
+   "answer": "Anthion and his companions split the amulet holding Valthalak's soul into three parts out of greed. They did not know a curse would follow."
+  },
+  {
+   "q": "How can Valthalak's spell be stopped?",
+   "aliases": [
+    "stop valthalak spell",
+    "break the curse",
+    "how to fix medallion"
+   ],
+   "answer": "The only way to stop Valthalak's spell is to put the three pieces of the medallion back together."
+  },
+  {
+   "q": "Who can help Deliana find the remaining pieces?",
+   "aliases": [
+    "who is bodley",
+    "where are the other pieces",
+    "who helps deliana"
+   ],
+   "answer": "Anthion says Bodley is Deliana's only hope for finding the remaining pieces of the amulet."
+  },
+  {
+   "q": "What does Deliana need in Ironforge?",
+   "aliases": [
+    "what to bring deliana",
+    "dreadmist gear",
+    "deliana ironforge"
+   ],
+   "answer": "Deliana needs Dreadmist Sandals, Dreadmist Leggings, and a Dreadmist Mantle, along with Anthion's message about Bodley."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "amulet",
+  "anthion",
+  "bodley",
+  "curse",
+  "deliana",
+  "dreadmist",
+  "ironforge",
+  "medallion",
+  "valthalak"
+ ],
+ "related": [
+  "zone:ironforge"
+ ],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: Anthion's Parting Words"
+ ]
+}

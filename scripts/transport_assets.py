@@ -255,20 +255,49 @@ def stem(key):
     return re.sub(rb'[^A-Za-z0-9_\-]', b'_', key.replace('#', '__').encode('utf-8')).decode('ascii')
 
 
-# Line-anchored Lua table assignment keyed by a clip ID (e.g. P.clips["..."] = ..., c["..."] = ...,
-# l["..."] = ..., s["..."] = ...). Shared by scripts/build-release.sh and pipeline/tests/qa_artifact.py
-# so release builds and static QA parse voice packs identically without a brittle suffix allowlist.
+# Tables on the pack object whose keys are clip IDs (each corresponding to Audio/<stem>.mp3),
+# as opposed to domain lookup/metadata tables like P.questVoice, P.questTitle, P.gossipVoice,
+# P.bookVoice (keyed by "<localized_title>#<page>", which may contain ":") or P.bookTitle
+# (keyed by book stem without "#<page>"). Shared by scripts/build-release.sh and
+# pipeline/tests/qa_artifact.py so release builds and static QA parse voice packs identically.
+_CLIP_ID_FIELDS = frozenset({
+    "clips", "len", "speaker", "model",
+    "questText", "gossipText", "bookText",
+    "scopedClips", "transport",
+})
+_DEFAULT_CLIP_ALIASES = frozenset({"c", "l", "s"})
 _LUA_TABLE_KEY_RE = re.compile(
-    r"""^[ \t]*[A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*\[\s*(?:"((?:[^"\\\n]|\\.)+)"|'((?:[^'\\\n]|\\.)+)')\s*\]\s*=""",
+    r"""^[ \t]*([A-Za-z_]\w*(?:\.[A-Za-z_]\w*)*)\[\s*(?:"((?:[^"\\\n]|\\.)+)"|'((?:[^'\\\n]|\\.)+)')\s*\]\s*=""",
     re.M,
 )
 _CLIP_NAMESPACE_RE = re.compile(r'^[a-z]+:.+')
 
 
 def clip_ids(lua_text):
-    """Unique clip IDs assigned as Lua table keys in a voice pack's Lua source, in file order."""
+    """Unique clip IDs assigned to clip-keyed tables in a voice pack's Lua source, in file order."""
+    m = re.search(r"^[ \t]*local[ \t]+([A-Za-z_]\w*)[ \t]*=[ \t]*LoreForeverPacks\b", lua_text, re.M)
+    pack_var = m.group(1) if m else "P"
+    esc = re.escape(pack_var)
+    alias_to_field = {}
+    for var, field in re.findall(rf"^[ \t]*local[ \t]+([A-Za-z_]\w*)[ \t]*=[ \t]*{esc}\.([A-Za-z_]\w*)[ \t]*(?:--.*)?$", lua_text, re.M):
+        if var != pack_var:
+            alias_to_field[var] = field
+    for field, var in re.findall(rf"^[ \t]*{esc}\.([A-Za-z_]\w*)[ \t]*=[ \t]*([A-Za-z_]\w*)[ \t]*(?:--.*)?$", lua_text, re.M):
+        if var != pack_var:
+            alias_to_field[var] = field
+
+    prefix = pack_var + "."
     out = []
-    for dq, sq in _LUA_TABLE_KEY_RE.findall(lua_text):
+    for lhs, dq, sq in _LUA_TABLE_KEY_RE.findall(lua_text):
+        if lhs.startswith(prefix):
+            field = lhs[len(prefix):]
+            if "." in field or field not in _CLIP_ID_FIELDS:
+                continue
+        elif lhs in alias_to_field:
+            if alias_to_field[lhs] not in _CLIP_ID_FIELDS:
+                continue
+        elif lhs not in _DEFAULT_CLIP_ALIASES:
+            continue
         key = lua_unescape(dq if dq else sq)
         if _CLIP_NAMESPACE_RE.match(key):
             out.append(key)

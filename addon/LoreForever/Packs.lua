@@ -1,6 +1,9 @@
 -- Packs: separate add-ons that extend Lore Forever (voice packs now, language packs later), shared by both kinds.
 -- A pack is a load-on-demand add-on that depends on LoreForever and says what it is in its .toc:
---   ## X-LoreForever-Pack: voice | lang | lang-overlay   ## X-LoreForever-Locale: enUS   ## X-LoreForever-Format: 1
+--   ## X-LoreForever-Pack: voice | community-voice | lang | lang-overlay   ## X-LoreForever-Locale: enUS   ## X-LoreForever-Format: 1
+--   (community-voice: data-only community quest-voice pack, keyed by numeric questID + part in P.clips, optional
+--    P.questText / P.questTitle / P.len, X-LoreForever-CommunityLocale, no LoreForever_Voice_ folder prefix required;
+--    explicit player opt-in only, see CommunityVoice.lua and docs/community-quest-voice-packs.md)
 --   (lang-overlay: a translator's test pack from /translate/dashboard, LoreForever_LangTest_<locale>; see Lang.lua)
 --   ## X-LoreForever-DataVersion: ...        (optional, ns.DB.version it was built against; a mismatch only warns)
 --   ## X-LoreForever-Credit: ...  ## X-LoreForever-Sample: <clip id>   (voice packs, optional)
@@ -15,6 +18,33 @@
 --   own quest text in that language, which the add-on's data doesn't have (see Voice.QuestClip), and P.questText: the
 --   words each recording reads (["quest:176#detail"] = "..."), shown as subtitles when it plays over the game's
 --   English page, and P.questTitle: each quest's title in that language (["176"] = "..."), the subtitles' and player's.
+--   A localized gossip/book voice pack (non-EN, strictly matched to the active reading locale) ships its own lookup
+--   maps (zero core ns.DB bloat, never falling back to English):
+--     P.gossipVoice = { ["<utf8_fp8>"] = "gossip:<id>" }
+--       utf8_fp8: 8-hex unsigned 32-bit djb2 over UTF-8 bytes from Voice.Djb2Utf8 / Voice.QuestFingerprintsUtf8.
+--       gossip:<id>: clip key in P.clips[clipId] = hash (non-empty string).
+--     P.gossipText  = { ["gossip:<id>"] = "..." }            (optional localized subtitle text)
+--     P.bookVoice   = { ["<title_lower>#<page>"] = { "booktext:<id>#<page>", "<utf8_fp8>" } }
+--       title_lower: ns.Engine.lower(ItemTextGetItem()); page: 1-indexed page number.
+--       Python equivalent: lore.books.lower(title) (NOT Python str.lower(), which diverges on French 'Œ').
+--       clipId: key in P.clips[clipId] = hash (non-empty string); utf8_fp8: Voice.Djb2Utf8 of the localized page.
+--     P.bookText    = { ["booktext:<id>#<page>"] = "..." }   (optional localized subtitle text)
+--     P.bookTitle   = { ["booktext:<id>"] = "..." }          (optional localized book title for queue/subtitles)
+--   Canonical UTF-8-preserving fingerprint (for P.gossipVoice and P.bookVoice; enUS ns.DB.gossipClip / ns.DB.bookWords
+--   keep legacy ASCII-only djb2 untouched):
+--     1. Strip WoW color codes:  |c[0-9a-fA-F]{8} and |r
+--     2. Strip book HTML markup: <[^>]+> -> " ", &nbsp; -> " ", &amp; -> "&"
+--     3. ASCII-lowercase A-Z -> a-z only (leave bytes >= 0x80 untouched)
+--     4. Keep only bytes in [0-9a-z] and 0x80..0xFF (drop ASCII punctuation/whitespace)
+--     5. Unsigned 32-bit djb2: h = 5381; for each byte b: h = (h * 33 + b) % 4294967296; format "%08x"
+--     Python equivalent:
+--       s = re.sub(r"\|c[0-9a-fA-F]{8}|\|r", "", text)
+--       s = re.sub(r"<[^>]+>", " ", s).replace("&nbsp;", " ").replace("&amp;", "&")
+--       b = re.sub(rb"[A-Z]", lambda m: m.group(0).lower(), s.encode("utf-8"))
+--       b = re.sub(rb"[^0-9a-z\x80-\xff]", b"", b)
+--       h = 5381
+--       for byte in b: h = (h * 33 + byte) % 4294967296
+--       return f"{h:08x}"
 -- Add-ons can't discover files at runtime, so packs are found through the game's add-on list and load when chosen.
 -- A pack's only code is `local P = LoreForeverPacks.Begin(...)` followed by writes into P (e.g. P.clips[id] = hash).
 --   A voice pack of ours also writes P.len[id] = tenths of a second, how long that clip's recording plays (read from
@@ -33,6 +63,7 @@ local WRITERS = {
   ["edition-text"] = function() return { entries = {}, clipHash = {}, answerHash = {} } end,
   ["edition-voice"] = function() return { clips = {} } end,
   voice = function() return { clips = {}, len = {} } end,   -- len: clip id -> how long its recording plays, in tenths of a second
+  ["community-voice"] = function() return { clips = {}, len = {}, questText = {}, questTitle = {} } end,
   lang = function() return { ui = {}, entries = {}, names = {}, quests = {}, shown = {}, items = {}, clipHash = {}, answerHash = {} } end,   -- see Lang.lua
   ["lang-overlay"] = function() return { ui = {}, strings = {}, fp = {} } end,
 }
@@ -95,6 +126,8 @@ local function kindOf(name)
   -- Playback shards register their receipts on the source narrator, never their own voice writer.
   if meta(name, "X-LoreForever-Transport-For") or (name:sub(1, 18) == "LoreForever_Voice_" and name:find("_Transport_", 1, true)) then return "transport" end
   local k = meta(name, "X-LoreForever-Pack")
+  if k == "community-voice" then return "community-voice" end
+  if k == "voice" and meta(name, "X-LoreForever-CommunityLocale") then return "community-voice" end
   if k then return k end
   for kind, prefix in pairs(PREFIX) do
     if name:sub(1, #prefix) == prefix then return kind end
@@ -148,7 +181,8 @@ local function describe(rec)
   -- Before its .toc can be read: a language pack's locale follows its prefix (LoreForever_Lang_ruRU, and a second
   -- pack of that language, LoreForever_Lang_ruRU_LF), and a voice pack's in another language ends its name
   -- (LoreForever_Voice_Female_deDE, see Voice.KeyOf).
-  rec.locale = meta(n, "X-LoreForever-Locale") or rec.locale
+  rec.communityLocale = meta(n, "X-LoreForever-CommunityLocale") or rec.communityLocale
+  rec.locale = meta(n, "X-LoreForever-Locale") or rec.communityLocale or rec.locale
     or (prefix and n:sub(1, #prefix) == prefix and n:sub(#prefix + 1):match("^%l%l%u%u"))
     or (rec.kind == "voice" and n:match("_(%l%l%u%u)$")) or nil
   rec.format = tonumber(meta(n, "X-LoreForever-Format") or "") or rec.format
@@ -170,7 +204,7 @@ local function describe(rec)
   if not Packs.Drawable(rec.title) then
     local english = Packs.ENGLISH_NAMES[rec.locale] or rec.locale
     if not english then rec.title = n
-    elseif rec.kind == "voice" then rec.title = "Lore Forever: " .. english .. " narrator"
+    elseif rec.kind == "voice" or rec.kind == "community-voice" then rec.title = "Lore Forever: " .. english .. " narrator"
     else rec.title = "Lore Forever - " .. english end
   end
   if rec.format and rec.format > Packs.FORMAT then rec.loadable, rec.reason = false, "NEWER_FORMAT" end

@@ -1050,6 +1050,7 @@ SlashCmdList.LOREFOREVER = function(msg)
     say(L["/lore listen - play the last narrated answer (or where you are); /lore narrate - narrate flights on/off"])
     say(L["/lore stop - stop narration (Play carries on); /lore next - skip to the next one; /lore clear - clear what's waiting (keeps what you added)"])
     say(L["/lore autoplay - stories as you find them on/off"])
+    say(L["/lore communityvoice [pack|off] - choose or turn off an optional community quest-voice pack"])
     say(L["/lore ondemand - narration only when you press Play on/off"])
     say(L["/lore mute - mute or unmute all narration; /lore mutequest [id] - exclude a quest; /lore unmute [npc] - unmute NPCs"])
     say(L["/lore voice - list narration voices; /lore voice <number or name> - switch (auto: default, none: off)"])
@@ -1131,6 +1132,10 @@ SlashCmdList.LOREFOREVER = function(msg)
     local muted = ns.Voice.SetMuted(not ns.Voice.IsMuted())
     say(muted and L["Narration muted. Middle-click or Alt-click the minimap button to unmute."]
       or L["Narration unmuted."])
+  elseif cmd == "communityvoice" or cmd:match("^communityvoice%s") or cmd == "cvoice" or cmd:match("^cvoice%s") then
+    if ns.CommunityVoice and ns.CommunityVoice.SlashCommand then
+      ns.CommunityVoice.SlashCommand(msg:match("^%S+%s*(.-)$"), say)
+    end
   elseif cmd == "mutequest" or cmd:match("^mutequest%s") then
     local arg = msg:match("^%S+%s*(.-)$")
     local low = arg:lower()

@@ -1,0 +1,67 @@
+{
+ "key": "quest:79953",
+ "type": "quest",
+ "name": "A Luddite's Guide to Caring for Your Demonic Pet",
+ "era": "forever",
+ "zone": "general",
+ "meta": {
+  "ids": [
+   79953
+  ],
+  "wiki": null,
+  "harvested": true
+ },
+ "summary": "A library keeper seeks magical works for the collection. You can bring A Luddite's Guide to Caring for Your Demonic Pet to its shelves. Every volume you add helps its knowledge grow.",
+ "sections": [
+  {
+   "title": "Adding to the Shelves",
+   "body": "Each new volume you find can earn a place on the shelves. Bringing A Luddite's Guide to Caring for Your Demonic Pet expands what the library holds. Its keeper also welcomes any other magical works you uncover along the way.",
+   "spoiler": 0
+  }
+ ],
+ "faq": [
+  {
+   "q": "Who wants A Luddite's Guide to Caring for Your Demonic Pet?",
+   "aliases": [
+    "who takes this book",
+    "where do I bring demonic pet guide",
+    "luddite guide quest"
+   ],
+   "answer": "A library keeper is looking to add the book to the collection: Garion Wendell in Stormwind for the Alliance, or Owen Thadd in the Undercity for the Horde."
+  },
+  {
+   "q": "Why does the Library want this book?",
+   "aliases": [
+    "why collect demonic pet guide",
+    "why library wants magical works"
+   ],
+   "answer": "The Library gathers magical works to expand its collection and grow its knowledge. Every volume you bring them helps that effort."
+  },
+  {
+   "q": "Do they want other books too?",
+   "aliases": [
+    "more magical works",
+    "other books for library"
+   ],
+   "answer": "Yes, they ask you to bring back any other magical works you discover. The shelves always have room for more."
+  }
+ ],
+ "angles": [],
+ "keywords": [
+  "books",
+  "collection",
+  "demonic pet",
+  "garion wendell",
+  "library",
+  "luddite",
+  "magical works",
+  "owen thadd",
+  "stormwind",
+  "undercity"
+ ],
+ "related": [],
+ "style": 2,
+ "attribution": [
+  "In-game quest text: A Luddite's Guide to Caring for Your Demonic Pet"
+ ]
+}

@@ -1136,6 +1136,8 @@ function Options.PackList(parent)
     local key, title
     if n:find("QuestGivers", 1, true) then
       key, title = "givers", L["Quest givers' voices"]
+    elseif kind == "community-voice" then
+      key, title = "community_voice", L["Community quest voices"]
     elseif ns.Voice and ns.Voice.IsNpcGreetingPack and ns.Voice.IsNpcGreetingPack(n) then
       key, title = "npc_greetings", L["NPC greetings and farewells"]
     elseif n:find("_Female", 1, true) then
@@ -1191,7 +1193,7 @@ function Options.PackList(parent)
 
   local function short(it)
     local loaded = it.status == L["Loaded"] or it.status == L["In use"] or it.status == L["Playback support loaded"]
-    local calm = loaded or it.status == L["Pick it in General > Language"]
+    local calm = loaded or it.status == L["Pick it in General > Language"] or it.status == L["Off (opt in under Audio > Quest dialogue)"]
     local state = calm and it.status or (T.code.warn .. it.status .. "|r")
     local n
     if it.counts then n = string.format(L["%d recordings"], it.counts.lore + it.counts.quest + it.counts.answer + (it.counts.greeting or 0))
@@ -2403,6 +2405,8 @@ function Options.Create()
       if ns.Voice and ns.Voice.SetQuestObjectives then ns.Voice.SetQuestObjectives(self:GetChecked()) end
     end)
   local qol = buildSpokenQolControls(p, aL, aR, relayout, addCheck)
+  p.communityVoice = ns.CommunityVoice and ns.CommunityVoice.AttachOptions(aR, dropDown, setTip, makeNote, wrapRegion, dropRowLayout, T, relayout)
+  p.updateCommunityVoice = function() if p.communityVoice then p.communityVoice.Update() end end
 
   local npcVoiceHead = makeHeading(aR, L["NPC greetings and farewells"])
   local npcVoiceRow = CreateFrame("Frame", nil, aR)
@@ -2414,37 +2418,28 @@ function Options.Create()
     L["Replace Blizzard's default NPC greetings and farewells on quest, gossip, and service windows with Lore Forever's cast voices."])
   local npcVoiceNote = makeNote(aR, L["Install the NPC Greetings voice pack to enable replacement"], T.font.small, T.color.muted)
   local NPC_VOICE_CHOICES = {
-    { value = "off", label = L["Off (Blizzard default)"] },
-    { value = "keep_iconic", label = L["Keep iconic lines"] },
-    { value = "all", label = L["Replace all"] },
+    { value = "off", label = L["Off (Blizzard default)"] }, { value = "keep_iconic", label = L["Keep iconic lines"] }, { value = "all", label = L["Replace all"] },
   }
   local function npcVoiceLabelFor(val)
-    for _, ch in ipairs(NPC_VOICE_CHOICES) do
-      if ch.value == val then return ch.label end
-    end
+    for _, ch in ipairs(NPC_VOICE_CHOICES) do if ch.value == val then return ch.label end end
     return NPC_VOICE_CHOICES[1].label
   end
   local function updateNpcVoice()
     local cur = (LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.npcVoiceReplacement) or "off"
     npcVoiceBtn:SetText(npcVoiceLabelFor(cur))
-    local hasPack = ns.NpcGreetings and ns.NpcGreetings.HasPack and ns.NpcGreetings.HasPack() or false
-    npcVoiceNote:SetShown(not hasPack)
+    npcVoiceNote:SetShown(not (ns.NpcGreetings and ns.NpcGreetings.HasPack and ns.NpcGreetings.HasPack()))
   end
   npcVoiceBtn:SetScript("OnClick", function()
     local cur = (LoreForeverDB and LoreForeverDB.settings and LoreForeverDB.settings.npcVoiceReplacement) or "off"
     npcVoiceList.Toggle(NPC_VOICE_CHOICES, cur, function(ch)
-      if LoreForeverDB and LoreForeverDB.settings then
-        LoreForeverDB.settings.npcVoiceReplacement = ch.value
-      end
+      if LoreForeverDB and LoreForeverDB.settings then LoreForeverDB.settings.npcVoiceReplacement = ch.value end
       if ns.NpcGreetings and ns.NpcGreetings.ApplyMutes then ns.NpcGreetings.ApplyMutes() end
-      updateNpcVoice()
-      relayout("audio")
+      updateNpcVoice(); relayout("audio")
     end)
   end)
   updateNpcVoice()
   p.updateNpcVoice = updateNpcVoice
-  p.npcVoice = { row = npcVoiceRow, label = npcVoiceLabel, btn = npcVoiceBtn, list = npcVoiceList,
-    note = npcVoiceNote, Update = updateNpcVoice, Choices = NPC_VOICE_CHOICES }
+  p.npcVoice = { row = npcVoiceRow, label = npcVoiceLabel, btn = npcVoiceBtn, list = npcVoiceList, note = npcVoiceNote, Update = updateNpcVoice, Choices = NPC_VOICE_CHOICES }
 
   -- Collapsible fold: Narrator and voices (full width under both columns on Audio)
   local voiceToggle = CreateFrame("Button", nil, audioTab.child)
@@ -2589,6 +2584,8 @@ function Options.Create()
     },
     rowEntry(questVoicesRow, nil, 0, 4),
     rowEntry(questObjectivesRow, nil, 0, 4),
+    p.communityVoice and p.communityVoice.rowEntry or { shown = function() return false end },
+    p.communityVoice and noteEntry(p.communityVoice.note, 0, 4, p.communityVoice.noteShown) or { shown = function() return false end },
     rowEntry(qol.skipRepeatableRow, nil, 0, 4),
     rowEntry(qol.narratorOnlyRow, nil, 0, 6),
     rowEntry(qol.excludedQuestsRow, nil, 2, 6),
@@ -3399,7 +3396,7 @@ function Options.Create()
       if active then
         if spec.key == "audio" then
           vol.Sync()
-          p.updateNpcVoice()
+          p.updateNpcVoice(); p.updateCommunityVoice()
           p.Waiting()
           if voiceSection.expanded then voiceSection.Update() end
         elseif spec.key == "packs" then
@@ -3479,7 +3476,7 @@ function Options.Create()
     self.updateLanguage()
     self.updateAppearance()
     self.updateSize()
-    self.updateNpcVoice()
+    self.updateNpcVoice(); self.updateCommunityVoice()
     self.voice.Update()
     placeHeaderButtons()
     layoutTabs(tonumber(self.GetWidth and self:GetWidth()) or 600)

@@ -29,6 +29,7 @@ ns.Towns = {
   ["Cold Hearth Manor"] = true,
   ["Coldridge Valley"] = true,
   ["Cragpool Lake"] = true,
+  ["Dalaran"] = true,
   ["Darkshire"] = true,
   ["Darkspear Strand"] = true,
   ["Darkwhisper Gorge"] = true,

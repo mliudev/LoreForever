@@ -137,25 +137,54 @@ local function npcGenderAndRace(atWindow)
   return want, seen
 end
 
+local function isEnglishLocale()
+  local V = ns.Voice
+  local loc = V and V.ReadingLocale and V.ReadingLocale() or "enUS"
+  return (V and V.SameLanguage and V.SameLanguage(loc, "enUS")) or loc:sub(1, 2) == "en"
+end
+
+-- Check whether an active-locale pack declares `clipId` in its P.gossipVoice table.
+-- When `fp` is non-nil, requires that exact fingerprint to map to `clipId` in this pack.
+local function packHasLocalizedGossip(data, clipId, fp)
+  if not (data and type(data.gossipVoice) == "table") then return false end
+  if fp ~= nil then return data.gossipVoice[fp] == clipId end
+  for _, cid in pairs(data.gossipVoice) do
+    if cid == clipId then return true end
+  end
+  return false
+end
+
 -- Resolve ordered candidate audio paths for `clipId` across QuestGivers* packs then active narrators.
-function GV.PathsFor(clipId, hash, atWindow)
+-- On non-EN locales, validates each pack independently via its own P.gossipVoice + P.clips (zero English fallback).
+function GV.PathsFor(clipId, hash, atWindow, fp)
   local V = ns.Voice
   if not (V and isGossipClip(clipId)) then return nil end
   if ns.lang and ns.lang.edition then return nil end
   if V.Current and V.Current() == "none" then return nil end
   if not V.ready and V.Refresh then V.Refresh() end
-  hash = hash or (ns.DB and ns.DB.gossipClip and ns.DB.gossipClip[clipId])
-  if not hash then return nil end
+  local isEn = isEnglishLocale()
+  if isEn then
+    hash = hash or (ns.DB and ns.DB.gossipClip and ns.DB.gossipClip[clipId])
+    if not hash then return nil end
+  end
 
-  local paths, served = {}, nil
+  local paths, served, ownText = {}, nil, nil
   local matchGender = settings().voiceMatchGender ~= false
   local want, seen = npcGenderAndRace(atWindow)
+  local givers, narrators = V.CandidatePacks(matchGender, not isEn)
+
+  local function clipMatches(data)
+    if not (data and type(data.clips) == "table") then return false end
+    local h = data.clips[clipId]
+    if type(h) ~= "string" or h == "" then return false end
+    if isEn then return not hash or h == hash end
+    return packHasLocalizedGossip(data, clipId, fp)
+  end
 
   if matchGender then
-    for _, base in ipairs(V.GiverPacks or {}) do
-      local pack = V.InLanguage and V.InLanguage(base)
-      local data = pack and V.Ensure and V.Ensure(pack)
-      if data and type(data.clips) == "table" and data.clips[clipId] == hash then
+    for _, pack in ipairs(givers) do
+      local data = V.Ensure and V.Ensure(pack)
+      if clipMatches(data) then
         local spk = type(data.speaker) == "table" and data.speaker[clipId]
         local race, gender = tostring(spk or ""):match("^(%a+)%-(%a+)$")
         local fits = true
@@ -170,34 +199,31 @@ function GV.PathsFor(clipId, hash, atWindow)
         if fits then
           paths[#paths + 1] = V.ClipPath(pack, clipId, data.ext)
           served = served or pack
+          if ownText == nil and type(data.gossipText) == "table" and type(data.gossipText[clipId]) == "string"
+              and data.gossipText[clipId] ~= "" then
+            ownText = data.gossipText[clipId]
+          end
         end
       end
     end
   end
 
-  local s = V.Prefs and V.Prefs() or settings()
   local matched, other, servedMatch, servedOther = {}, {}, nil, nil
-  for _, key in ipairs(s.voiceOrder or {}) do
-    if not (s.voiceOff and s.voiceOff[key]) then
-      local name = V.PackOfKey and V.PackOfKey(key)
-      local packs = name and V.WithExtensions and V.WithExtensions(name)
-      if not packs then
-        local base = key == "auto" and "LoreForever_Voice_Default" or key
-        packs = V.Extensions and V.Extensions(base)
+  for _, pack in ipairs(narrators) do
+    local data = V.Ensure and V.Ensure(pack)
+    if clipMatches(data) then
+      local path = V.ClipPath(pack, clipId, data.ext)
+      local g = V.Gender and V.Gender(pack)
+      if want and matchGender and g == want then
+        matched[#matched + 1] = path
+        servedMatch = servedMatch or pack
+      else
+        other[#other + 1] = path
+        servedOther = servedOther or pack
       end
-      for _, pack in ipairs(packs or {}) do
-        local data = V.Ensure and V.Ensure(pack)
-        if data and type(data.clips) == "table" and data.clips[clipId] == hash then
-          local path = V.ClipPath(pack, clipId, data.ext)
-          local g = V.Gender and V.Gender(pack)
-          if want and matchGender and g == want then
-            matched[#matched + 1] = path
-            servedMatch = servedMatch or pack
-          else
-            other[#other + 1] = path
-            servedOther = servedOther or pack
-          end
-        end
+      if ownText == nil and type(data.gossipText) == "table" and type(data.gossipText[clipId]) == "string"
+          and data.gossipText[clipId] ~= "" then
+        ownText = data.gossipText[clipId]
       end
     end
   end
@@ -208,34 +234,183 @@ function GV.PathsFor(clipId, hash, atWindow)
   if #paths == 0 then return nil end
   V.gossipPaths = V.gossipPaths or {}
   V.gossipServed = V.gossipServed or {}
+  V.gossipWords = V.gossipWords or {}
   V.gossipPaths[clipId] = paths
   V.gossipServed[clipId] = served
+  V.gossipWords[clipId] = ownText or nil
   return paths, served
 end
 
--- Lookup matching ns.DB.gossipClip entries via shared Voice.QuestFingerprints.
-local function findRecorded(npcName, rawText, accept)
+-- UTF-8-preserving gossip fingerprint variants (strips WoW color codes first, keeps UTF-8 punctuation bytes in the
+-- hashed result, matches both exact-case and ns.Engine.lower forms of player name/class/race, and handles UTF-8
+-- punctuation boundaries such as CJK "，！", Spanish "¡¿", guillemets "«»", and dashes).
+local function utf8CaseVariants(w, out, seen)
+  if type(w) ~= "string" or w == "" then return end
+  local asciiLower = (w:gsub("[A-Z]", function(c) return string.char(c:byte() + 32) end))
+  local fullLower = (ns.Engine and ns.Engine.lower and ns.Engine.lower(w)) or w:lower()
+  for _, v in ipairs({ asciiLower, fullLower }) do
+    if v ~= "" and not seen[v] then seen[v] = true; out[#out + 1] = v end
+  end
+end
+
+local function isBoundaryChar(ch)
+  if ch == "" then return true end
+  local b1 = ch:byte(1)
+  if b1 < 0x80 then
+    return not ((b1 >= 48 and b1 <= 57) or (b1 >= 65 and b1 <= 90) or (b1 >= 97 and b1 <= 122))
+  end
+  return ch:match("^\194[\128-\191]$") ~= nil
+    or ch:match("^\226\128[\128-\191]$") ~= nil
+    or ch:match("^\226\129[\128-\175]$") ~= nil
+    or ch:match("^\227\128[\128-\191]$") ~= nil
+    or ch:match("^\239\188[\128-\191]$") ~= nil
+    or ch:match("^\239\189[\128-\165]$") ~= nil
+end
+
+local function prevUtf8Char(s, before)
+  if before <= 1 then return "" end
+  local ps = before - 1
+  while ps > 1 and ps > before - 4 do
+    local b = s:byte(ps)
+    if b < 0x80 or b >= 0xC0 then break end
+    ps = ps - 1
+  end
+  return s:sub(ps, before - 1)
+end
+
+local function nextUtf8Char(s, after)
+  local len = #s
+  if after >= len then return "" end
+  local nf = after + 1
+  while nf < len and nf < after + 4 do
+    local b = s:byte(nf + 1)
+    if b < 0x80 or b >= 0xC0 then break end
+    nf = nf + 1
+  end
+  return s:sub(after + 1, nf)
+end
+
+local function stripUtf8Words(s, words, loose)
+  if not words then return s end
+  for _, word in ipairs(words) do
+    if word ~= "" then
+      local out, pos = {}, 1
+      while true do
+        local i, j = s:find(word, pos, true)
+        if not i then
+          out[#out + 1] = s:sub(pos)
+          break
+        end
+        local nxt = nextUtf8Char(s, j)
+        local ok = loose or (isBoundaryChar(prevUtf8Char(s, i))
+          and (isBoundaryChar(nxt) or (nxt == "s" and isBoundaryChar(nextUtf8Char(s, j + 1)))))
+        out[#out + 1] = ok and s:sub(pos, i - 1) or s:sub(pos, j)
+        pos = j + 1
+      end
+      s = table.concat(out)
+    end
+  end
+  return s
+end
+
+local function questFingerprintsUtf8(text)
+  local V = ns.Voice
+  local raw = tostring(text or ""):gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", "")
+  local baseText = (raw:gsub("[A-Z]", function(c) return string.char(c:byte() + 32) end))
+  local function unitVariants(fn)
+    local f = _G[fn]
+    local w = f and call(f, "player")
+    if type(w) ~= "string" or w == "" then return nil end
+    local list, seen = {}, {}
+    utf8CaseVariants(w, list, seen)
+    return list
+  end
+  local classList, classSeen = {}, {}
+  if _G.UnitClass then
+    local ok, cname, cfile = pcall(_G.UnitClass, "player")
+    if ok then
+      utf8CaseVariants(cname, classList, classSeen)
+      for _, t in ipairs({ _G.LOCALIZED_CLASS_NAMES_MALE, _G.LOCALIZED_CLASS_NAMES_FEMALE }) do
+        if type(t) == "table" and cfile then utf8CaseVariants(t[cfile], classList, classSeen) end
+      end
+    end
+  end
+  local name, race = unitVariants("UnitName"), unitVariants("UnitRace")
+  local out, seen = {}, {}
+  local function push(s)
+    local fp = V.Djb2Utf8(s)
+    if not seen[fp] then seen[fp], out[#out + 1] = true, fp end
+  end
+  for _, base in ipairs({ stripUtf8Words(baseText, name), stripUtf8Words(baseText, name, true) }) do
+    for _, s in ipairs({
+      stripUtf8Words(stripUtf8Words(base, classList), race),
+      stripUtf8Words(base, race),
+      stripUtf8Words(base, classList),
+      base,
+    }) do
+      push(s)
+    end
+  end
+  push(baseText)
+  return out
+end
+if ns.Voice then ns.Voice.QuestFingerprintsUtf8 = questFingerprintsUtf8 end
+
+-- Lookup matching gossip entries: ns.DB.gossipClip on EN; active-locale packs' P.gossipVoice on non-EN.
+local function findRecorded(npcName, rawText, accept, forceMatchGender)
   local V = ns.Voice
   if not V or (ns.lang and ns.lang.edition) then return nil end
   if not (usable(npcName) and type(npcName) == "string" and npcName:find("%S")) then return nil end
   if not (usable(rawText) and type(rawText) == "string" and rawText:find("%S")) then return nil end
-  local npcLower = ns.Engine and ns.Engine.lower and ns.Engine.lower(npcName)
-  local fps = V.QuestFingerprints and V.QuestFingerprints(rawText)
-  local gossipDB = ns.DB and ns.DB.gossipClip
-  if not (npcLower and fps and type(gossipDB) == "table") then return nil end
-  for _, fp in ipairs(fps) do
-    local clipId = PREFIX .. npcLower .. "#" .. fp
-    local hash = gossipDB[clipId]
-    if hash and (not accept or accept(clipId, hash)) then
-      return clipId, hash
+  local isEn = isEnglishLocale()
+  local fps = isEn
+    and (V.QuestFingerprints and V.QuestFingerprints(rawText))
+    or (V.QuestFingerprintsUtf8 and V.QuestFingerprintsUtf8(rawText))
+  if not fps then return nil end
+
+  if isEn then
+    local npcLower = ns.Engine and ns.Engine.lower and ns.Engine.lower(npcName)
+    local gossipDB = ns.DB and ns.DB.gossipClip
+    if not (npcLower and type(gossipDB) == "table") then return nil end
+    for _, fp in ipairs(fps) do
+      local clipId = PREFIX .. npcLower .. "#" .. fp
+      local hash = gossipDB[clipId]
+      if hash and (not accept or accept(clipId, hash, fp)) then
+        return clipId, hash
+      end
+    end
+    return nil
+  end
+
+  local givers, narrators = V.CandidatePacks(forceMatchGender or settings().voiceMatchGender ~= false, true)
+  local function scan(packs)
+    for _, pack in ipairs(packs or {}) do
+      local data = V.Ensure and V.Ensure(pack)
+      local map = data and type(data.gossipVoice) == "table" and data.gossipVoice
+      local clips = data and type(data.clips) == "table" and data.clips
+      if map and clips then
+        for _, fp in ipairs(fps) do
+          local clipId = map[fp]
+          local hash = isGossipClip(clipId) and clips[clipId]
+          if type(hash) == "string" and hash ~= "" and (not accept or accept(clipId, hash, fp)) then
+            local ownText = type(data.gossipText) == "table" and type(data.gossipText[clipId]) == "string"
+              and data.gossipText[clipId] ~= "" and data.gossipText[clipId] or nil
+            return clipId, hash, ownText
+          end
+        end
+      end
     end
   end
-  return nil
+  local cid, h, ownText = scan(givers)
+  if cid then return cid, h, ownText end
+  return scan(narrators)
 end
 
 -- Returns `(clipId, hash)` when Lore Forever has a recorded/shipped clip for this gossip page (even without a voice pack).
 function GV.RecordedClip(npcName, rawText)
-  return findRecorded(npcName, rawText)
+  local cid, h = findRecorded(npcName, rawText, nil, true)
+  if cid then return cid, h end
+  return nil
 end
 
 function GV.ResolveClip()
@@ -252,13 +427,14 @@ function GV.ResolveClip()
   local npcName = call(_G.UnitName, "npc")
   if not usable(npcName) or type(npcName) ~= "string" or not npcName:find("%S") then return nil end
 
-  local clipId = findRecorded(npcName, rawText, function(id, hash)
-    return GV.PathsFor(id, hash, true) ~= nil
+  local clipId, _, ownText = findRecorded(npcName, rawText, function(id, hash, fp)
+    return GV.PathsFor(id, hash, true, fp) ~= nil
   end)
   if not clipId then return nil end
   local npcId, resolvedName
   if V.GossipNpc then npcId, resolvedName = V.GossipNpc() end
-  return { id = clipId, key = clipId, label = npcName, text = rawText,
+  local subtitle = ownText or (V.gossipWords and V.gossipWords[clipId]) or rawText
+  return { id = clipId, key = clipId, label = npcName, text = subtitle,
     npcId = npcId, npcName = resolvedName or npcName }
 end
 

@@ -1,8 +1,8 @@
 ## Interface: 16001
-## Title: Lore Forever: quest dialogue (male narrator) - Português (Brasil)
+## Title: Lore Forever: quest dialogue, levels 1-20 (male narrator) - Português (Brasil)
 ## Notes: Recorded narration for Lore Forever.
 ## Author: Mike
-## Version: 1.41.0
+## Version: 1.43.0
 ## Dependencies: LoreForever
 ## LoadOnDemand: 1
 ## X-LoreForever-Pack: voice
