@@ -155,9 +155,28 @@ def quest_dialogue(folder: str) -> bool:
         r"LoreForever_Voice_(Default|Female)_Quests[234]?(?:_[a-z]{2}[A-Z]{2})?", folder))
 
 
+def own_locale_packs(path: Path | None = None) -> dict[str, str]:
+    """Client locale -> our own unfrozen i18n pack id from release/curseforge.json (stdlib-only for public workflows)."""
+    cfg = path or CONFIG
+    raw = json.loads(cfg.read_text(encoding="utf-8")).get("own_locale_pack")
+    if raw is None:
+        return {}
+    if not isinstance(raw, dict) or not all(isinstance(k, str) and isinstance(v, str) and k and v for k, v in raw.items()):
+        raise Failure(f"{cfg.name}: own_locale_pack must map non-empty locale strings to pack ids")
+    return dict(raw)
+
+
+def own_pack_name(locale: str, packs: dict[str, str] | None = None) -> str:
+    """Language add-on folder for our own pack of a client locale (ruRU -> LoreForever_Lang_ruRU_LF)."""
+    mapping = own_locale_packs() if packs is None else packs
+    loc, _, name = mapping.get(locale, locale).partition("-")
+    return f"LoreForever_Lang_{loc}" + (f"_{name.upper()}" if name else "")
+
+
 def load_config(path: Path | None = None) -> list[dict]:
     """The projects in release/curseforge.json, checked."""
     path = path or CONFIG
+    own_locale_packs(path)
     projects = json.loads(path.read_text(encoding="utf-8")).get("projects")
     if not isinstance(projects, list):
         raise Failure(f"{path.name}: no 'projects' list")
@@ -344,6 +363,7 @@ def fingerprint(zip_path: Path) -> str:
 
 def source_fingerprints(projects: list[dict], files: dict[str, Path], version: str) -> dict:
     """Fingerprint each project's exact selected files without repacking its immutable source archives."""
+    packs = own_locale_packs()
     result = {}
     for project in projects:
         wanted = sources(project, version)
@@ -355,7 +375,7 @@ def source_fingerprints(projects: list[dict], files: dict[str, Path], version: s
                 keep = set(project['folders']) & available
                 found.update(keep)
                 locales = {m.group(1) for f in keep if (m := re.search(r'_([a-z]{2}[A-Z]{2})$', f))}
-                keep.update('LoreForever_Lang_' + loc for loc in locales if 'LoreForever_Lang_' + loc in available)
+                keep.update(own_pack_name(loc, packs) for loc in locales if own_pack_name(loc, packs) in available)
                 for info in z.infolist():
                     if info.is_dir() or info.filename.split('/')[0] not in keep:
                         continue
@@ -576,6 +596,7 @@ def prepare(projects: list[dict], source_dir: Path, work: Path, version: str,
     `every` is the whole config: a bundle looks up what it brings there, since `projects` may hold only the changed
     ones (1.0.0's upload failed on a bundle whose female-horde project hadn't changed)."""
     every = every or projects
+    packs = own_locale_packs()
     steps = []
     for p in projects:
         if not p.get("id"):
@@ -603,8 +624,8 @@ def prepare(projects: list[dict], source_dir: Path, work: Path, version: str,
                     # component zips include their matching language add-on. Older releases did not (their main
                     # zip already carried it), so an absent language folder remains backwards compatible.
                     locales = {m.group(1) for f in keep if (m := re.search(r"_([a-z]{2}[A-Z]{2})$", f))}
-                    keep += [f"LoreForever_Lang_{loc}" for loc in sorted(locales)
-                             if f"LoreForever_Lang_{loc}" in available and f"LoreForever_Lang_{loc}" not in keep]
+                    keep += [own_pack_name(loc, packs) for loc in sorted(locales)
+                             if own_pack_name(loc, packs) in available and own_pack_name(loc, packs) not in keep]
                     parts.append(subset(src, work / f"part{i}-{out.name}", keep=keep))
             found = {f for part in parts for f in tops(part)}
             lacking = [f for f in p["folders"] if f not in found]
@@ -999,8 +1020,9 @@ def _manifest_project_fingerprint(project: dict, zips: dict[str, dict]) -> str |
     if not isinstance(fp, str) or not fp or not isinstance(folders, list) or not folders:
         return None
     own = set(project["folders"])
+    packs = own_locale_packs()
     locales = {m.group(1) for f in own if (m := re.search(r"_([a-z]{2}[A-Z]{2})$", f))}
-    allowed = own | {f"LoreForever_Lang_{loc}" for loc in locales}
+    allowed = own | {own_pack_name(loc, packs) for loc in locales}
     entry_folders = set(folders)
     if not (own <= entry_folders <= allowed):
         return None
