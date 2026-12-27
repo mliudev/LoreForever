@@ -3816,6 +3816,62 @@
       "slug": null,
       "live": false,
       "min_days": 1
+    },
+    {
+      "key": "male-gossip-kokr",
+      "name": "Lore Forever - Korean Narration: NPC Gossip (Male Narrator)",
+      "about": "the male narrator in Korean: what NPCs say when you speak with them across Azeroth",
+      "from": "LoreForever_Voice_Default_Gossip_koKR.zip",
+      "folders": ["LoreForever_Voice_Default_Gossip_koKR"],
+      "file": "Lore Forever NPC gossip (male narrator), Korean {v}",
+      "core": "optional",
+      "requires": [],
+      "id": null,
+      "slug": null,
+      "live": false,
+      "min_days": 1
+    },
+    {
+      "key": "female-gossip-kokr",
+      "name": "Lore Forever - Korean Narration: NPC Gossip (Female Narrator)",
+      "about": "the female narrator in Korean: what NPCs say when you speak with them across Azeroth",
+      "from": "LoreForever_Voice_Female_Gossip_koKR.zip",
+      "folders": ["LoreForever_Voice_Female_Gossip_koKR"],
+      "file": "Lore Forever NPC gossip (female narrator), Korean {v}",
+      "core": "optional",
+      "requires": [],
+      "id": null,
+      "slug": null,
+      "live": false,
+      "min_days": 1
+    },
+    {
+      "key": "male-books-kokr",
+      "name": "Lore Forever - Korean Narration: In-World Books (Male Narrator)",
+      "about": "the male narrator in Korean: in-world books, letters and plaques read aloud",
+      "from": "LoreForever_Voice_Default_Books_koKR.zip",
+      "folders": ["LoreForever_Voice_Default_Books_koKR"],
+      "file": "Lore Forever in-world books (male narrator), Korean {v}",
+      "core": "optional",
+      "requires": [],
+      "id": null,
+      "slug": null,
+      "live": false,
+      "min_days": 1
+    },
+    {
+      "key": "female-books-kokr",
+      "name": "Lore Forever - Korean Narration: In-World Books (Female Narrator)",
+      "about": "the female narrator in Korean: in-world books, letters and plaques read aloud",
+      "from": "LoreForever_Voice_Female_Books_koKR.zip",
+      "folders": ["LoreForever_Voice_Female_Books_koKR"],
+      "file": "Lore Forever in-world books (female narrator), Korean {v}",
+      "core": "optional",
+      "requires": [],
+      "id": null,
+      "slug": null,
+      "live": false,
+      "min_days": 1
     }
   ]
 }
