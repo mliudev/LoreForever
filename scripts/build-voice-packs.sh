@@ -74,6 +74,7 @@ root = Path(sys.argv[1])
 sys.path.insert(0, str(root / "scripts"))
 from transport_assets import TransportError, pause_split_report, validate as validate_transport
 from load_order import LoadError, addon_files
+from ops.manifest import own_locale_pack, own_pack_name
 from pack_zip import AUDIO, deflated, level, write_zip, zip_files   # what a zip holds and its bytes: the zip cache keys on that file
 import build_jobs   # sized by free memory too, so builds started together can't take it all (scripts/build_jobs.py)
 SPLIT_WORKER_MB = 400
@@ -354,9 +355,19 @@ DOWNLOADS = {
     # Brazilian Portuguese (LOR-567): both recast in native voices; the male narrator is back 10/19, the female one 10/21.
     "LoreForever_Voice_Default_ptBR": (["LoreForever_Voice_Default_ptBR"], "Male narrator: Português {v}"),
     "LoreForever_Voice_Female_ptBR": (["LoreForever_Voice_Female_ptBR"], "Female narrator: Português {v}"),
-    # Korean MVP (LOR-1859): standalone core packs (male + female narrators).
+    # Korean (LOR-1859 + Phase 2): every story, split in six parts (LOCALE_MORE).
     "LoreForever_Voice_Default_koKR": (["LoreForever_Voice_Default_koKR"], "Male narrator: 한국어 {v}"),
     "LoreForever_Voice_Female_koKR": (["LoreForever_Voice_Female_koKR"], "Female narrator: 한국어 {v}"),
+    "LoreForever_Voice_Default_MorePeople_koKR": (["LoreForever_Voice_Default_MorePeople_koKR"], "Male narrator: more people, 한국어 {v}"),
+    "LoreForever_Voice_Female_MorePeople_koKR": (["LoreForever_Voice_Female_MorePeople_koKR"], "Female narrator: more people, 한국어 {v}"),
+    "LoreForever_Voice_Default_MoreItems_koKR": (["LoreForever_Voice_Default_MoreItems_koKR"], "Male narrator: item stories, 한국어 {v}"),
+    "LoreForever_Voice_Female_MoreItems_koKR": (["LoreForever_Voice_Female_MoreItems_koKR"], "Female narrator: item stories, 한국어 {v}"),
+    "LoreForever_Voice_Default_MoreQuests1_koKR": (["LoreForever_Voice_Default_MoreQuests1_koKR"], "Male narrator: quest stories 1-19, 한국어 {v}"),
+    "LoreForever_Voice_Female_MoreQuests1_koKR": (["LoreForever_Voice_Female_MoreQuests1_koKR"], "Female narrator: quest stories 1-19, 한국어 {v}"),
+    "LoreForever_Voice_Default_MoreQuests2_koKR": (["LoreForever_Voice_Default_MoreQuests2_koKR"], "Male narrator: quest stories 20-39, 한국어 {v}"),
+    "LoreForever_Voice_Female_MoreQuests2_koKR": (["LoreForever_Voice_Female_MoreQuests2_koKR"], "Female narrator: quest stories 20-39, 한국어 {v}"),
+    "LoreForever_Voice_Default_MoreQuests3_koKR": (["LoreForever_Voice_Default_MoreQuests3_koKR"], "Male narrator: quest stories 40+, 한국어 {v}"),
+    "LoreForever_Voice_Female_MoreQuests3_koKR": (["LoreForever_Voice_Female_MoreQuests3_koKR"], "Female narrator: quest stories 40+, 한국어 {v}"),
     # Latin American Spanish (esMX): every story, split in six parts (LOCALE_MORE). Skipped until recorded.
     "LoreForever_Voice_Default_esMX": (["LoreForever_Voice_Default_esMX"], "Male narrator: Español (Latinoamérica) {v}"),
     "LoreForever_Voice_Female_esMX": (["LoreForever_Voice_Female_esMX"], "Female narrator: Español (Latinoamérica) {v}"),
@@ -370,6 +381,32 @@ DOWNLOADS = {
     "LoreForever_Voice_Female_MoreQuests2_esMX": (["LoreForever_Voice_Female_MoreQuests2_esMX"], "Female narrator: quest stories 20-39, Español (Latinoamérica) {v}"),
     "LoreForever_Voice_Default_MoreQuests3_esMX": (["LoreForever_Voice_Default_MoreQuests3_esMX"], "Male narrator: quest stories 40+, Español (Latinoamérica) {v}"),
     "LoreForever_Voice_Female_MoreQuests3_esMX": (["LoreForever_Voice_Female_MoreQuests3_esMX"], "Female narrator: quest stories 40+, Español (Latinoamérica) {v}"),
+    # Traditional Chinese (zhTW, Phase 2): every story, split in six parts (LOCALE_MORE). Skipped until recorded.
+    "LoreForever_Voice_Default_zhTW": (["LoreForever_Voice_Default_zhTW"], "Male narrator: 繁體中文 {v}"),
+    "LoreForever_Voice_Female_zhTW": (["LoreForever_Voice_Female_zhTW"], "Female narrator: 繁體中文 {v}"),
+    "LoreForever_Voice_Default_MorePeople_zhTW": (["LoreForever_Voice_Default_MorePeople_zhTW"], "Male narrator: more people, 繁體中文 {v}"),
+    "LoreForever_Voice_Female_MorePeople_zhTW": (["LoreForever_Voice_Female_MorePeople_zhTW"], "Female narrator: more people, 繁體中文 {v}"),
+    "LoreForever_Voice_Default_MoreItems_zhTW": (["LoreForever_Voice_Default_MoreItems_zhTW"], "Male narrator: item stories, 繁體中文 {v}"),
+    "LoreForever_Voice_Female_MoreItems_zhTW": (["LoreForever_Voice_Female_MoreItems_zhTW"], "Female narrator: item stories, 繁體中文 {v}"),
+    "LoreForever_Voice_Default_MoreQuests1_zhTW": (["LoreForever_Voice_Default_MoreQuests1_zhTW"], "Male narrator: quest stories 1-19, 繁體中文 {v}"),
+    "LoreForever_Voice_Female_MoreQuests1_zhTW": (["LoreForever_Voice_Female_MoreQuests1_zhTW"], "Female narrator: quest stories 1-19, 繁體中文 {v}"),
+    "LoreForever_Voice_Default_MoreQuests2_zhTW": (["LoreForever_Voice_Default_MoreQuests2_zhTW"], "Male narrator: quest stories 20-39, 繁體中文 {v}"),
+    "LoreForever_Voice_Female_MoreQuests2_zhTW": (["LoreForever_Voice_Female_MoreQuests2_zhTW"], "Female narrator: quest stories 20-39, 繁體中文 {v}"),
+    "LoreForever_Voice_Default_MoreQuests3_zhTW": (["LoreForever_Voice_Default_MoreQuests3_zhTW"], "Male narrator: quest stories 40+, 繁體中文 {v}"),
+    "LoreForever_Voice_Female_MoreQuests3_zhTW": (["LoreForever_Voice_Female_MoreQuests3_zhTW"], "Female narrator: quest stories 40+, 繁體中文 {v}"),
+    # Russian (ruRU-lf, Phase 2): every story, split in six parts (LOCALE_MORE). Skipped until recorded.
+    "LoreForever_Voice_Default_ruRU": (["LoreForever_Voice_Default_ruRU"], "Male narrator: Русский {v}"),
+    "LoreForever_Voice_Female_ruRU": (["LoreForever_Voice_Female_ruRU"], "Female narrator: Русский {v}"),
+    "LoreForever_Voice_Default_MorePeople_ruRU": (["LoreForever_Voice_Default_MorePeople_ruRU"], "Male narrator: more people, Русский {v}"),
+    "LoreForever_Voice_Female_MorePeople_ruRU": (["LoreForever_Voice_Female_MorePeople_ruRU"], "Female narrator: more people, Русский {v}"),
+    "LoreForever_Voice_Default_MoreItems_ruRU": (["LoreForever_Voice_Default_MoreItems_ruRU"], "Male narrator: item stories, Русский {v}"),
+    "LoreForever_Voice_Female_MoreItems_ruRU": (["LoreForever_Voice_Female_MoreItems_ruRU"], "Female narrator: item stories, Русский {v}"),
+    "LoreForever_Voice_Default_MoreQuests1_ruRU": (["LoreForever_Voice_Default_MoreQuests1_ruRU"], "Male narrator: quest stories 1-19, Русский {v}"),
+    "LoreForever_Voice_Female_MoreQuests1_ruRU": (["LoreForever_Voice_Female_MoreQuests1_ruRU"], "Female narrator: quest stories 1-19, Русский {v}"),
+    "LoreForever_Voice_Default_MoreQuests2_ruRU": (["LoreForever_Voice_Default_MoreQuests2_ruRU"], "Male narrator: quest stories 20-39, Русский {v}"),
+    "LoreForever_Voice_Female_MoreQuests2_ruRU": (["LoreForever_Voice_Female_MoreQuests2_ruRU"], "Female narrator: quest stories 20-39, Русский {v}"),
+    "LoreForever_Voice_Default_MoreQuests3_ruRU": (["LoreForever_Voice_Default_MoreQuests3_ruRU"], "Male narrator: quest stories 40+, Русский {v}"),
+    "LoreForever_Voice_Female_MoreQuests3_ruRU": (["LoreForever_Voice_Female_MoreQuests3_ruRU"], "Female narrator: quest stories 40+, Русский {v}"),
     # Their quest dialogue in those languages, the game's own quest text (LOR-226): one zip per narrator and language
     # (~320-390 MB at 48 kbps; lore.voicepack quests --locale refuses one over the limit). Skipped until recorded.
     "LoreForever_Voice_Default_Quests_deDE": (["LoreForever_Voice_Default_Quests_deDE"],
@@ -560,6 +597,30 @@ DOWNLOADS = {
                                              "Male narrator: in-world books, Español (Latinoamérica) {v}"),
     "LoreForever_Voice_Female_Books_esMX": (["LoreForever_Voice_Female_Books_esMX"],
                                             "Female narrator: in-world books, Español (Latinoamérica) {v}"),
+    "LoreForever_Voice_Default_Gossip_zhTW": (["LoreForever_Voice_Default_Gossip_zhTW"],
+                                              "Male narrator: NPC gossip, 繁體中文 {v}"),
+    "LoreForever_Voice_Female_Gossip_zhTW": (["LoreForever_Voice_Female_Gossip_zhTW"],
+                                             "Female narrator: NPC gossip, 繁體中文 {v}"),
+    "LoreForever_Voice_Default_Books_zhTW": (["LoreForever_Voice_Default_Books_zhTW"],
+                                             "Male narrator: in-world books, 繁體中文 {v}"),
+    "LoreForever_Voice_Female_Books_zhTW": (["LoreForever_Voice_Female_Books_zhTW"],
+                                            "Female narrator: in-world books, 繁體中文 {v}"),
+    "LoreForever_Voice_Default_Gossip_ruRU": (["LoreForever_Voice_Default_Gossip_ruRU"],
+                                              "Male narrator: NPC gossip, Русский {v}"),
+    "LoreForever_Voice_Female_Gossip_ruRU": (["LoreForever_Voice_Female_Gossip_ruRU"],
+                                             "Female narrator: NPC gossip, Русский {v}"),
+    "LoreForever_Voice_Default_Books_ruRU": (["LoreForever_Voice_Default_Books_ruRU"],
+                                             "Male narrator: in-world books, Русский {v}"),
+    "LoreForever_Voice_Female_Books_ruRU": (["LoreForever_Voice_Female_Books_ruRU"],
+                                            "Female narrator: in-world books, Русский {v}"),
+    "LoreForever_Voice_Default_Gossip_koKR": (["LoreForever_Voice_Default_Gossip_koKR"],
+                                              "Male narrator: NPC gossip, 한국어 {v}"),
+    "LoreForever_Voice_Female_Gossip_koKR": (["LoreForever_Voice_Female_Gossip_koKR"],
+                                             "Female narrator: NPC gossip, 한국어 {v}"),
+    "LoreForever_Voice_Default_Books_koKR": (["LoreForever_Voice_Default_Books_koKR"],
+                                             "Male narrator: in-world books, 한국어 {v}"),
+    "LoreForever_Voice_Female_Books_koKR": (["LoreForever_Voice_Female_Books_koKR"],
+                                            "Female narrator: in-world books, 한국어 {v}"),
 }
 # The answers packs (LOR-227, LoreForever_Voice_<Default|Female>_Answers_<Part>[_<locale>]) are retired (LOR-547,
 # LOR-561; Mike 2026-10-15): Willo reads the short answers aloud, so they're no longer built or published. Copies
@@ -658,7 +719,8 @@ if CACHE and not ONLY and core:
 @functools.cache   # each language goes in several zips; its checks (a secret scan over ~35 MB) hold for all
 def language_files(locale):
     """Only the language add-on's client-loaded files, checked against this release's core and lore data."""
-    folder = f"LoreForever_Lang_{locale}"
+    pack_id = own_locale_pack(locale)
+    folder = own_pack_name(locale)
     src = addons / folder
     try:
         meta, lua, xml = addon_files(src)
@@ -692,7 +754,7 @@ def language_files(locale):
         index = addons / "LoreForever" / "Data" / "Index.lua"
         m = re.search(r'ns\.DB\s*=\s*\{\s*version\s*=\s*"([^"]+)"', index.read_text(encoding="utf-8"))
         if not m or meta.get("X-LoreForever-DataVersion") != m.group(1):
-            sys.exit(f"build-voice-packs: {folder} was built from different lore data; rebuild with compile_lua --lang {locale}")
+            sys.exit(f"build-voice-packs: {folder} was built from different lore data; rebuild with compile_lua --lang {pack_id}")
     listed = list(dict.fromkeys([f"{folder}.toc", *xml, *lua]))
     # These language files previously received build-release.sh's secret scan inside the main zip. Keep the guard
     # when moving them into voice downloads, along with the restricted list of client-loaded files.

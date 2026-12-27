@@ -549,8 +549,8 @@ end
 -- string's own width (a label measured in a narrow tab comes back cut, so the tab stays too narrow for it).
 function T.TextWidth(fs)
   if not fs then return nil end
-  if fs.GetUnboundedStringWidth then return tonumber(fs:GetUnboundedStringWidth()) end
-  return fs.GetStringWidth and tonumber(fs:GetStringWidth()) or nil
+  if fs.GetUnboundedStringWidth then return tonumber((fs:GetUnboundedStringWidth())) end
+  return fs.GetStringWidth and tonumber((fs:GetStringWidth())) or nil
 end
 
 -- Borders. window: the game's gold dialog frame; popup: a slim gold-edged box (type-ahead, menus, the floating
@@ -670,7 +670,7 @@ local function popupPlaces(make)
 end
 
 local function screenSize()
-  local w, h = tonumber(UIParent:GetWidth()), tonumber(UIParent:GetHeight())
+  local w, h = tonumber((UIParent:GetWidth())), tonumber((UIParent:GetHeight()))
   if w and h and w > 0 and h > 0 then return w, h end
 end
 
@@ -1135,7 +1135,7 @@ function T.PaperScroll(sf, x)
   bar:SetPoint("TOPLEFT", sf, "TOPRIGHT", x or 4, -2)
   bar:SetPoint("BOTTOMLEFT", sf, "BOTTOMRIGHT", x or 4, 2)
   local function fit(self)
-    local r = self.GetVerticalScrollRange and tonumber(self:GetVerticalScrollRange()) or 0
+    local r = self.GetVerticalScrollRange and tonumber((self:GetVerticalScrollRange())) or 0
     bar:SetShown(r >= 1)
   end
   sf:HookScript("OnScrollRangeChanged", fit)
@@ -1276,7 +1276,7 @@ function T.SetStopButton(b, playing, idleLabel, idleStyle)
   playing = playing and true or false
   local fs = b.GetFontString and b:GetFontString()
   if not b._idleWidth then
-    b._idleWidth = tonumber(b:GetWidth()) or 70
+    b._idleWidth = tonumber((b:GetWidth())) or 70
   end
   if not b.stopMark then
     local sq = b:CreateTexture(nil, "ARTWORK")
@@ -2073,7 +2073,7 @@ local TileMixin = {}
 -- The dashed edge: 3px dashes, 3px gaps, laid out for the tile's size.
 local function tileDashes(b)
   local fallback = classicParchment() and 36 or 40
-  local w, h = tonumber(b:GetWidth()) or fallback, tonumber(b:GetHeight()) or fallback
+  local w, h = tonumber((b:GetWidth())) or fallback, tonumber((b:GetHeight())) or fallback
   b.dashes = b.dashes or {}
   local n = 0
   local function dash(x, y, across, len)
@@ -2268,7 +2268,7 @@ local MeterMixin = {}
 function MeterMixin:SetValue(v)
   v = math.max(0, math.min(1, tonumber(v) or 0))
   self.value = v
-  local w = (tonumber(self:GetWidth()) or 100) - 2
+  local w = (tonumber((self:GetWidth())) or 100) - 2
   self.fill:SetShown(v > 0)
   if v > 0 then self.fill:SetWidth(math.max(2, math.floor(w * v + 0.5))) end
 end
@@ -2334,7 +2334,7 @@ local SEAL_KINDS = {
 local SealMixin = {}
 
 function SealMixin:Layout()
-  local size = math.min(tonumber(self:GetWidth()) or 14, tonumber(self:GetHeight()) or 14)
+  local size = math.min(tonumber((self:GetWidth())) or 14, tonumber((self:GetHeight())) or 14)
   local spec = SEAL_KINDS[self.kind] or SEAL_KINDS.wax
   -- One size, earned or not, so a row's marks don't jump (Design Lead, 11/4): an empty seal is the ring it fills.
   local inset = (self.filled and spec.rim and T.HasTexture(T.DISC)) and 1

@@ -300,7 +300,7 @@ function Companion.ShowGetWillo(question, via)
     willo.text:SetText(string.format(L["%s is Lore Forever's free companion app: a little wisp beside your game who answers anything about WoW: Forever, out loud."], name))
   end
   -- Title bar, the two paragraphs, the link and the note under it.
-  willo:SetHeight(100 + (tonumber(willo.text:GetStringHeight()) or 30) + (tonumber(willo.hint:GetStringHeight()) or 24))
+  willo:SetHeight(100 + (tonumber((willo.text:GetStringHeight())) or 30) + (tonumber((willo.hint:GetStringHeight())) or 24))
   willo:Show()
   willo.fill()   -- again once shown: the Forever client drops text set on a box that isn't visible yet
   willo.eb:SetFocus()

@@ -71,7 +71,7 @@ local L = ns.L
 -- 2026"), as the dates read before. The month's short name is the client's own. nil for no time.
 function Lang.Date(t, how)
   if type(t) ~= "number" then return nil end
-  local ok, month, day = pcall(function() return date("%b", t), tonumber(date("%d", t)) end)
+  local ok, month, day = pcall(function() return date("%b", t), tonumber((date("%d", t))) end)
   if not (ok and month and day) then return nil end
   local loc = (ns.lang and ns.lang.locale) or Lang.ClientLocale()
   local us = loc == "enUS"

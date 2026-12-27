@@ -21,7 +21,7 @@ local MINI_ROW_COMPACT_H = 22
 local MINI_LIST_MAX_H = 154   -- room for ~4.5-5 rows before scrolling, keeping total height compact (~256px max)
 
 local function fitButton(b, min, max)
-  local tw = b.GetTextWidth and tonumber(b:GetTextWidth())
+  local tw = b.GetTextWidth and tonumber((b:GetTextWidth()))
   local w = math.max(min, (tw or min - 20) + 20)
   if max then w = math.min(max, w) end
   b:SetWidth(w)
@@ -30,11 +30,11 @@ end
 function UI.PlaceMiniQueue()
   local mp, mini = UI.miniQueue, UI.mini
   if not (mp and mini and mp:IsShown() and mini:IsShown()) then return end
-  local w = tonumber(mp:GetWidth()) or MINI_QUEUE_W
-  local h = tonumber(mp:GetHeight()) or 180
+  local w = tonumber((mp:GetWidth())) or MINI_QUEUE_W
+  local h = tonumber((mp:GetHeight())) or 180
   local sw, sh = screenSize()
-  local top = mini.GetTop and tonumber(mini:GetTop())
-  local left = mini.GetLeft and tonumber(mini:GetLeft())
+  local top = mini.GetTop and tonumber((mini:GetTop()))
+  local left = mini.GetLeft and tonumber((mini:GetLeft()))
   local above = not (top and sh and (top + h + 12 > sh))
   local rightAlign = left and sw and (left + w + 8 > sw)
   local ptV, relV, dy = above and "BOTTOM" or "TOP", above and "TOP" or "BOTTOM", above and 6 or -6

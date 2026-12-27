@@ -134,7 +134,7 @@ local function rect(r)
   if not (ok and type(l) == "number" and type(b) == "number" and type(w) == "number" and type(h) == "number") then
     return nil
   end
-  local s = r.GetEffectiveScale and tonumber(r:GetEffectiveScale()) or 1
+  local s = r.GetEffectiveScale and tonumber((r:GetEffectiveScale())) or 1
   return { l * s, b * s, (l + w) * s, (b + h) * s }
 end
 
@@ -475,7 +475,7 @@ check("panel", {
   function(c)
     local UI, f = ns.UI, ns.UI.frame
     local why = problem(f, rect(UIParent))
-    local w, h = tonumber(f:GetWidth()), tonumber(f:GetHeight())
+    local w, h = tonumber((f:GetWidth())), tonumber((f:GetHeight()))
     if not why and w and h and (w < 400 or h < 400 or w > 1600 or h > 1200) then
       why = string.format("odd size %dx%d", w, h)
     end
@@ -733,7 +733,7 @@ check("Options", {
       string.format("saved %s, shows %s; recordings play on %s%s", tostring(saved), tostring(named), V.Channel(),
         V.SoundOff() == "channel" and " (the game has " .. key .. " switched off)" or ""))
     local pct, known = V.Volume()
-    local shown = v and v.volume and v.volume.GetValue and tonumber(v.volume:GetValue())
+    local shown = v and v.volume and v.volume.GetValue and tonumber((v.volume:GetValue()))
     expect("Options: Voice volume is that channel's volume", known and shown ~= nil and math.floor(shown + 0.5) == pct,
       known and string.format("slider at %s%%, the game's %s %d%%", tostring(shown), tostring(named), pct)
         or ("the game doesn't say its " .. key .. " volume"))
@@ -763,8 +763,8 @@ check("buttons", {
           -- On a round minimap: the saved angle, half the minimap's size out from its centre plus 5 (Core.lua).
           local want = tonumber(s.minimapAngle) or 200
           local a = math.rad(want)
-          local wx = math.cos(a) * ((tonumber(Minimap:GetWidth()) or 140) / 2 + 5)
-          local wy = math.sin(a) * ((tonumber(Minimap:GetHeight()) or 140) / 2 + 5)
+          local wx = math.cos(a) * ((tonumber((Minimap:GetWidth())) or 140) / 2 + 5)
+          local wy = math.sin(a) * ((tonumber((Minimap:GetHeight())) or 140) / 2 + 5)
           where = string.format("at %d degrees (saved: %d), %d,%d from the minimap's centre",
             math.deg(math.atan2(y, x)) % 360, want, x, y)
           if rel ~= Minimap then

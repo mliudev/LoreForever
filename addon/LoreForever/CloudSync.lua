@@ -55,7 +55,7 @@ local function copyOf(v)
 end
 
 local function generateOrigin()
-  local parts = { "lf", tostring(math.floor(tonumber(try(time)) or 0)) }
+  local parts = { "lf", tostring(math.floor(tonumber((try(time))) or 0)) }
   for _ = 1, 6 do
     parts[#parts + 1] = string.format("%04x", math.random(0, 65535))
   end

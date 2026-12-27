@@ -143,6 +143,16 @@ RELEASE_PACKS: tuple[str, ...] = (
     "LoreForever_Voice_Female_MoreQuests3_zhCN",
     "LoreForever_Voice_Default_koKR",
     "LoreForever_Voice_Female_koKR",
+    "LoreForever_Voice_Default_MorePeople_koKR",
+    "LoreForever_Voice_Female_MorePeople_koKR",
+    "LoreForever_Voice_Default_MoreItems_koKR",
+    "LoreForever_Voice_Female_MoreItems_koKR",
+    "LoreForever_Voice_Default_MoreQuests1_koKR",
+    "LoreForever_Voice_Female_MoreQuests1_koKR",
+    "LoreForever_Voice_Default_MoreQuests2_koKR",
+    "LoreForever_Voice_Female_MoreQuests2_koKR",
+    "LoreForever_Voice_Default_MoreQuests3_koKR",
+    "LoreForever_Voice_Female_MoreQuests3_koKR",
     "LoreForever_Voice_Default_esMX",
     "LoreForever_Voice_Female_esMX",
     "LoreForever_Voice_Default_MorePeople_esMX",
@@ -155,6 +165,30 @@ RELEASE_PACKS: tuple[str, ...] = (
     "LoreForever_Voice_Female_MoreQuests2_esMX",
     "LoreForever_Voice_Default_MoreQuests3_esMX",
     "LoreForever_Voice_Female_MoreQuests3_esMX",
+    "LoreForever_Voice_Default_zhTW",
+    "LoreForever_Voice_Female_zhTW",
+    "LoreForever_Voice_Default_MorePeople_zhTW",
+    "LoreForever_Voice_Female_MorePeople_zhTW",
+    "LoreForever_Voice_Default_MoreItems_zhTW",
+    "LoreForever_Voice_Female_MoreItems_zhTW",
+    "LoreForever_Voice_Default_MoreQuests1_zhTW",
+    "LoreForever_Voice_Female_MoreQuests1_zhTW",
+    "LoreForever_Voice_Default_MoreQuests2_zhTW",
+    "LoreForever_Voice_Female_MoreQuests2_zhTW",
+    "LoreForever_Voice_Default_MoreQuests3_zhTW",
+    "LoreForever_Voice_Female_MoreQuests3_zhTW",
+    "LoreForever_Voice_Default_ruRU",
+    "LoreForever_Voice_Female_ruRU",
+    "LoreForever_Voice_Default_MorePeople_ruRU",
+    "LoreForever_Voice_Female_MorePeople_ruRU",
+    "LoreForever_Voice_Default_MoreItems_ruRU",
+    "LoreForever_Voice_Female_MoreItems_ruRU",
+    "LoreForever_Voice_Default_MoreQuests1_ruRU",
+    "LoreForever_Voice_Female_MoreQuests1_ruRU",
+    "LoreForever_Voice_Default_MoreQuests2_ruRU",
+    "LoreForever_Voice_Female_MoreQuests2_ruRU",
+    "LoreForever_Voice_Default_MoreQuests3_ruRU",
+    "LoreForever_Voice_Female_MoreQuests3_ruRU",
     "LoreForever_Voice_Default_Quests_deDE",
     "LoreForever_Voice_Female_Quests_deDE",
     "LoreForever_Voice_Default_Quests_esES",
@@ -247,6 +281,18 @@ RELEASE_PACKS: tuple[str, ...] = (
     "LoreForever_Voice_Female_Gossip_esMX",
     "LoreForever_Voice_Default_Books_esMX",
     "LoreForever_Voice_Female_Books_esMX",
+    "LoreForever_Voice_Default_Gossip_zhTW",
+    "LoreForever_Voice_Female_Gossip_zhTW",
+    "LoreForever_Voice_Default_Books_zhTW",
+    "LoreForever_Voice_Female_Books_zhTW",
+    "LoreForever_Voice_Default_Gossip_ruRU",
+    "LoreForever_Voice_Female_Gossip_ruRU",
+    "LoreForever_Voice_Default_Books_ruRU",
+    "LoreForever_Voice_Female_Books_ruRU",
+    "LoreForever_Voice_Default_Gossip_koKR",
+    "LoreForever_Voice_Female_Gossip_koKR",
+    "LoreForever_Voice_Default_Books_koKR",
+    "LoreForever_Voice_Female_Books_koKR",
     "LoreForever_Voice_NpcGreetings",
 )
 
@@ -345,6 +391,26 @@ _PUBLIC_AND_CATALOG_BUILD_INPUTS: tuple[str, ...] = (
 ADDON_IN_THE_BUILD: tuple[str, ...] = tuple(
     dict.fromkeys((*_PUBLIC_AND_CATALOG_BUILD_INPUTS, *CROSS_BOUNDARY_BUILD_INPUTS))
 )
+
+# Client locale -> our own unfrozen i18n pack id (ruRU's community pack is frozen; our own translation is ruRU-lf).
+OWN_LOCALE_PACK: dict[str, str] = {"ruRU": "ruRU-lf"}
+
+
+def pack_name(pack_id: str) -> str:
+    """Return the language add-on folder for an i18n pack id (deDE -> LoreForever_Lang_deDE, ruRU-lf -> LoreForever_Lang_ruRU_LF)."""
+    loc, _, name = pack_id.partition("-")
+    return f"LoreForever_Lang_{loc}" + (f"_{name.upper()}" if name else "")
+
+
+def own_locale_pack(locale: str) -> str:
+    """Return our own unfrozen i18n pack id for a client locale (ruRU -> ruRU-lf; all others unchanged)."""
+    return OWN_LOCALE_PACK.get(locale, locale)
+
+
+def own_pack_name(locale: str) -> str:
+    """Return the language add-on folder for our own pack of a client locale (ruRU -> LoreForever_Lang_ruRU_LF)."""
+    return pack_name(own_locale_pack(locale))
+
 
 def is_not_addon_input(name: str, dev_scripts: frozenset[str] = frozenset()) -> bool:
     """Return True when a repo-relative path does not affect add-on release builds."""

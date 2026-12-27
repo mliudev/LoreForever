@@ -47,7 +47,7 @@ end
 
 -- A raid lockout for this instance with a boss already down (a run that began before this one was seen).
 local function lockedWithKills(name)
-  local n = tonumber(try(GetNumSavedInstances)) or 0
+  local n = tonumber((try(GetNumSavedInstances))) or 0
   for i = 1, n do
     local saved = { try(GetSavedInstanceInfo, i) }
     -- name, id, reset, difficulty, locked, extended, idMostSig, isRaid, maxPlayers, difficultyName, numEncounters,
@@ -69,12 +69,12 @@ end
 local function grouped()
   local inGroup = try(IsInGroup)
   if inGroup ~= nil then return inGroup and true or false end
-  return (tonumber(try(GetNumGroupMembers)) or 0) > 0
+  return (tonumber((try(GetNumGroupMembers))) or 0) > 0
 end
 
 local function inRaidGroup()
   if try(IsInRaid) then return true end
-  return (tonumber(try(GetNumGroupMembers)) or 0) > 5
+  return (tonumber((try(GetNumGroupMembers))) or 0) > 5
 end
 
 local function subzoneCrc()

@@ -75,9 +75,9 @@ local function beadLevel(c, f)
   local level = manager and manager.GetValidFrameLevel and tonumber((try(manager.GetValidFrameLevel, manager,
     "PIN_FRAME_LEVEL_WAYPOINT_LOCATION")))
   if not level then
-    level = (tonumber(c:GetFrameLevel()) or 1) + 20
+    level = (tonumber((c:GetFrameLevel())) or 1) + 20
     for _, child in ipairs({ c:GetChildren() }) do
-      if not child.pin then level = math.max(level, (tonumber(child:GetFrameLevel()) or 0) + 1) end
+      if not child.pin then level = math.max(level, (tonumber((child:GetFrameLevel())) or 0) + 1) end
     end
   end
   return math.min(level, 9000)   -- under the game's cap (10000), where nothing takes a click
@@ -87,8 +87,8 @@ function WorldPins.RefreshWorld()
   local c, f = canvas()
   if not c then return 0 end
   local m = f.GetMapID and try(f.GetMapID, f)
-  local w, h = tonumber(c:GetWidth()) or 0, tonumber(c:GetHeight()) or 0
-  local scale = f.GetCanvasScale and tonumber(try(f.GetCanvasScale, f)) or 1
+  local w, h = tonumber((c:GetWidth())) or 0, tonumber((c:GetHeight())) or 0
+  local scale = f.GetCanvasScale and tonumber((try(f.GetCanvasScale, f))) or 1
   if scale <= 0 then scale = 1 end
   world.mapID, world.scale, world.w, world.h = m, scale, w, h
   local level = beadLevel(c, f)
@@ -137,9 +137,9 @@ watchWorld = function()
   world.driver = CreateFrame("Frame", nil, c)
   world.driver:SetScript("OnUpdate", function()
     local m = f.GetMapID and try(f.GetMapID, f)
-    local scale = f.GetCanvasScale and tonumber(try(f.GetCanvasScale, f)) or 1
-    if m ~= world.mapID or scale ~= world.scale or (tonumber(c:GetWidth()) or 0) ~= world.w
-        or (tonumber(c:GetHeight()) or 0) ~= world.h then
+    local scale = f.GetCanvasScale and tonumber((try(f.GetCanvasScale, f))) or 1
+    if m ~= world.mapID or scale ~= world.scale or (tonumber((c:GetWidth())) or 0) ~= world.w
+        or (tonumber((c:GetHeight())) or 0) ~= world.h then
       WorldPins.RefreshWorld()
     end
   end)
@@ -314,7 +314,7 @@ end
 
 function WorldPins.RefreshMinimap()
   if not Minimap then return 0 end
-  local size = tonumber(Minimap:GetWidth()) or 140
+  local size = tonumber((Minimap:GetWidth())) or 140
   local n = 0
   for _, pin in ipairs(pins()) do
     local x, y, far = onMinimap(pin.spot, size)
@@ -323,7 +323,7 @@ function WorldPins.RefreshMinimap()
       local b = mini.beads[n] or bead(Minimap, MINI_PIN, MINI_PIN_HOVER, MINI_HIT)
       mini.beads[n] = b
       b.pin = pin
-      b:SetFrameLevel((tonumber(Minimap:GetFrameLevel()) or 1) + 5)
+      b:SetFrameLevel((tonumber((Minimap:GetFrameLevel())) or 1) + 5)
       b:ClearAllPoints()
       b:SetPoint("CENTER", Minimap, "CENTER", x, y)
       b:SetAlpha(far and 0.55 or 1)
@@ -374,9 +374,10 @@ end
 local function isValidTomTomPin(p)
   local s = type(p) == "table" and type(p.spot) == "table" and p.spot or nil
   return s ~= nil
-    and type(s.zone) == "number"
+    and type(s.zone) == "number" and s.zone == s.zone and s.zone > 0
     and type(s.zx) == "number" and s.zx >= 0 and s.zx <= 1
     and type(s.zy) == "number" and s.zy >= 0 and s.zy <= 1
+    and not (s.zx < 0.0005 and s.zy < 0.0005)
 end
 
 local function pickTomTomTarget(list)

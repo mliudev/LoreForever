@@ -190,7 +190,7 @@ function TalkMark.Update(counted)
     mark:ClearAllPoints()
     mark:SetPoint("LEFT", at, "RIGHT", 4, 0)
     mark:SetFrameStrata(try(at.GetFrameStrata, at) or "MEDIUM")
-    mark:SetFrameLevel((tonumber(try(at.GetFrameLevel, at)) or 1) + 5)
+    mark:SetFrameLevel((tonumber((try(at.GetFrameLevel, at))) or 1) + 5)
     mark.at = at
   end
   mark:Show()

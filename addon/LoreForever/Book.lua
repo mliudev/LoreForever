@@ -73,22 +73,22 @@ local function tileSize() return (ns.Appearance and ns.Appearance.ClassicParchme
 local function tileBuffer() return tileSize() + GAP end   -- one row above and below the viewport
 local FALLBACK_VIEW_H = 350                    -- viewport fallback before ScrollFrame height resolves
 local function resolvedPaneWidth()
-  local w = Book.frame and tonumber(Book.frame:GetWidth())
+  local w = Book.frame and tonumber((Book.frame:GetWidth()))
   if w and w > 0 then return w end
-  local uw = ns.UI and ns.UI.frame and tonumber(ns.UI.frame:GetWidth())
+  local uw = ns.UI and ns.UI.frame and tonumber((ns.UI.frame:GetWidth()))
   return (uw and uw > 0) and math.max(240, uw - (ns.UI.CHAT_X - 4) - ns.UI.BOOK_R) or nil
 end
 local function paneWidth() return resolvedPaneWidth() or 480 end
 local function scrollWidth()
-  local pw = Book.frame and tonumber(Book.frame:GetWidth())
+  local pw = Book.frame and tonumber((Book.frame:GetWidth()))
   if pw then return math.max(200, (pw > 0 and pw or paneWidth()) - PAD - 30) end
-  local w = Book.scroll and tonumber(Book.scroll:GetWidth())
+  local w = Book.scroll and tonumber((Book.scroll:GetWidth()))
   return (w and w > 0) and w or math.max(200, paneWidth() - PAD - 30)
 end
 local function chipsWidth()
-  local pw = Book.frame and tonumber(Book.frame:GetWidth())
+  local pw = Book.frame and tonumber((Book.frame:GetWidth()))
   if pw then return math.max(240, (pw > 0 and pw or paneWidth()) - 2 * PAD) end
-  local w = Book.chips and tonumber(Book.chips:GetWidth())
+  local w = Book.chips and tonumber((Book.chips:GetWidth()))
   return (w and w > 0) and math.max(240, w) or math.max(240, paneWidth() - 2 * PAD)
 end
 local function widthDrifted()
@@ -593,7 +593,7 @@ function Book.ClearHint(view, sf, note)
   if note.SetWordWrap then note:SetWordWrap(true) end
   note:SetWidth(ns.UI.SIDE_W - 40)
   local function layout()
-    local h = tonumber(note:GetStringHeight()) or 0
+    local h = tonumber((note:GetStringHeight())) or 0
     if h < 14 then h = 14 end
     sf:SetPoint("BOTTOMRIGHT", view, "BOTTOMLEFT", ns.UI.SIDE_W - 26, ns.UI.DOCK_H + 8 + math.ceil(h) + 8)
   end
@@ -984,11 +984,11 @@ function Book.Create(f)
       Book.RefreshPage()
       if expanding and Book.scroll and Book.layout and (Book.layout.blankY or 0) > 0 then
         local sf = Book.scroll
-        local top = tonumber(sf:GetVerticalScroll()) or 0
-        local vh = tonumber(sf:GetHeight()) or FALLBACK_VIEW_H
+        local top = tonumber((sf:GetVerticalScroll())) or 0
+        local vh = tonumber((sf:GetHeight())) or FALLBACK_VIEW_H
         if vh <= 0 then vh = FALLBACK_VIEW_H end
         if Book.layout.blankY > top + vh - 40 then
-          local range = math.max(0, tonumber(sf:GetVerticalScrollRange()) or 0)
+          local range = math.max(0, tonumber((sf:GetVerticalScrollRange())) or 0)
           sf:SetVerticalScroll(math.min(range, math.max(0, Book.layout.blankY - 8)))
         end
       end
@@ -1091,8 +1091,8 @@ function Book.Create(f)
   Book.cards, Book.blankTiles = {}, {}
   if sf.EnableMouseWheel then sf:EnableMouseWheel(true) end
   sf:SetScript("OnMouseWheel", function(self, delta)
-    local cur = tonumber(self:GetVerticalScroll()) or 0
-    local max = math.max(0, tonumber(self:GetVerticalScrollRange()) or 0)
+    local cur = tonumber((self:GetVerticalScroll())) or 0
+    local max = math.max(0, tonumber((self:GetVerticalScrollRange())) or 0)
     local step = (Book.layout and Book.layout.mode == "cards" and ns.BookCards)
       and ns.BookCards.CARD_STEP or (2 * (tileSize() + GAP))
     self:SetVerticalScroll(math.max(0, math.min(max, cur - (tonumber(delta) or 0) * step)))
@@ -1435,8 +1435,8 @@ function Book.UpdateFigures()
     return ns.BookCards.UpdateFigures()
   end
   if ns.BookCards then ns.BookCards.ReleaseFigures() end
-  local top = tonumber(sf:GetVerticalScroll()) or 0
-  local height = tonumber(sf:GetHeight()) or 0
+  local top = tonumber((sf:GetVerticalScroll())) or 0
+  local height = tonumber((sf:GetHeight())) or 0
   local bottom = height > 0 and top + height or math.huge
   local tSize = tileSize()
   local need = {}
@@ -1495,8 +1495,8 @@ renderVisible = function(force)
   local layout = Book.layout
   if not (layout and Book.Visible()) then return end
   local sf = Book.scroll
-  local top = sf and tonumber(sf:GetVerticalScroll()) or 0
-  local height = sf and tonumber(sf:GetHeight()) or 0
+  local top = sf and tonumber((sf:GetVerticalScroll())) or 0
+  local height = sf and tonumber((sf:GetHeight())) or 0
   local viewH = height > 0 and height or FALLBACK_VIEW_H
   local buf = tileBuffer()
   local minTop, maxBottom = top - buf, top + viewH + buf
@@ -2004,7 +2004,7 @@ local function refreshStoryline(ck)
       card.body:SetWidth(math.max(120, cw - 20))
       card.body:SetText(esc(recapText))
       card.body:Show()
-      local bh = tonumber(card.body:GetStringHeight()) or 36
+      local bh = tonumber((card.body:GetStringHeight())) or 36
       cardH = 28 + bh + 10
     else
       card.body:Hide()

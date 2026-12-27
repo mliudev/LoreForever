@@ -329,7 +329,7 @@ local function trackedQuest()
   if QL and QL.GetQuestIDForQuestWatchIndex then
     return int(try(QL.GetQuestIDForQuestWatchIndex, 1), 0xFFFFFF) or 0
   end
-  if (tonumber(try(GetNumQuestWatches)) or 0) < 1 then return 0 end
+  if (tonumber((try(GetNumQuestWatches))) or 0) < 1 then return 0 end
   local line = try(GetQuestIndexForWatch, 1)
   local info = line and QL and QL.GetInfo and try(QL.GetInfo, line)
   if type(info) == "table" then return int(info.questID, 0xFFFFFF) or 0 end

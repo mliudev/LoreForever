@@ -445,7 +445,7 @@ local function spot()
   local x, y
   if type(pos) == "table" then x, y = try(pos.GetXY, pos) end
   if not (ns.Context.Usable(x) and ns.Context.Usable(y)) or type(x) ~= "number" or type(y) ~= "number"
-      or (x == 0 and y == 0) then
+      or (x < 0.0005 and y < 0.0005) then
     return nil
   end
   return try(string.format, "%d:%d:%d", m, math.floor(x * 1000 + 0.5), math.floor(y * 1000 + 0.5))
@@ -812,7 +812,7 @@ do
   local timeAt, cachedZone = nil, nil
 
   local function readSlot(slot)
-    local id = tonumber(try(GetInventoryItemID, "player", slot))
+    local id = tonumber((try(GetInventoryItemID, "player", slot)))
     if not id or id <= 0 or not ns.Context.Usable(id) then return nil end
     local link = try(GetInventoryItemLink, "player", slot)
     local name = (_G.C_Item and try(C_Item.GetItemNameByID, id)) or try(GetItemInfo, id)
@@ -1754,11 +1754,10 @@ do
   -- trail's nearest point within SPOT_GAP, for moments from before spots were saved). nil when neither says, and for
   -- dungeon moments, whose trail points are outside.
   function Journey.Spot(e, c)
-    c = c or char
-    if type(e) ~= "table" then return nil end
+    c = c or char; if type(e) ~= "table" then return nil end
     if type(e.at) == "string" then
-      local m, x, y = e.at:match("^(%d+):(%d+):(%d+)$")
-      if m then return tonumber(m), tonumber(x) / 1000, tonumber(y) / 1000, "at" end
+      local nm, nx, ny = e.at:match("^(%d+):(%d+):(%d+)$"); nm, nx, ny = tonumber(nm), tonumber(nx), tonumber(ny)
+      if nm and nm > 0 and nx and ny and nx >= 0 and nx <= 1000 and ny >= 0 and ny <= 1000 and not (nx == 0 and ny == 0) then return nm, nx / 1000, ny / 1000, "at" end
     end
     if ns.DungeonMap and ns.DungeonMap.SpotForEvent then
       local dm, dx, dy = ns.DungeonMap.SpotForEvent(e)
@@ -1771,7 +1770,8 @@ do
       if type(pts) == "table" then
         for _, p in ipairs(pts) do
           local d = type(p) == "table" and math.abs((tonumber(p.t) or 0) - t)
-          if d and d <= SPOT_GAP and (not gap or d < gap) and tonumber(p.m) then best, gap = p, d end
+          local pm, px, py = type(p) == "table" and tonumber(p.m), type(p) == "table" and tonumber(p.x), type(p) == "table" and tonumber(p.y)
+          if d and d <= SPOT_GAP and (not gap or d < gap) and pm and pm > 0 and px and py and px >= 0 and px <= 1 and py >= 0 and py <= 1 and not (px < 0.0005 and py < 0.0005) then best, gap = p, d end
         end
       end
     end
@@ -2209,9 +2209,9 @@ do
   -- The page's width and height: its own once it's laid out, else the panel's less the sidebar.
   local function pageSize()
     local p = Journey.page
-    local w, h = p and tonumber(p:GetWidth()), p and tonumber(p:GetHeight())
-    local fw = ns.UI.frame and tonumber(ns.UI.frame:GetWidth())
-    local fh = ns.UI.frame and tonumber(ns.UI.frame:GetHeight())
+    local w, h = p and tonumber((p:GetWidth())), p and tonumber((p:GetHeight()))
+    local fw = ns.UI.frame and tonumber((ns.UI.frame:GetWidth()))
+    local fh = ns.UI.frame and tonumber((ns.UI.frame:GetHeight()))
     w = (w and w > 0) and w or (((fw and fw > 0) and fw or 820) - ns.UI.CHAT_X - 8)
     h = (h and h > 0) and h or (((fh and fh > 0) and fh or 560) - 108)
     return w, h
@@ -2549,7 +2549,7 @@ do
         for _, p in ipairs(list) do
           local x, y = tonumber(type(p) == "table" and p.x), tonumber(type(p) == "table" and p.y)
           local m = x and y and Map and type(p.z) == "string" and Map.ZoneNamed(p.z)
-          local spot = m and x >= 0 and x <= 100 and y >= 0 and y <= 100 and Map.Place(m, x / 100, y / 100) or nil
+          local spot = m and x >= 0 and x <= 100 and y >= 0 and y <= 100 and not (x < 0.05 and y < 0.05) and Map.Place(m, x / 100, y / 100) or nil
           local key = spot and Journey.PinKey(p)
           if spot and type(p.n) == "string" and p.n ~= "" and not cleared.keys[key] and not seen[key] then
             seen[key] = true
@@ -2664,8 +2664,8 @@ do
     if not (m and sf and sf.SetVerticalScroll) then return end
     for _, r in ipairs(Journey.rows) do
       if r:IsShown() and r.moment == m and r.top then
-        local cur, h = tonumber(sf:GetVerticalScroll()) or 0, tonumber(sf:GetHeight()) or 0
-        local range = tonumber(sf:GetVerticalScrollRange()) or 0
+        local cur, h = tonumber((sf:GetVerticalScroll())) or 0, tonumber((sf:GetHeight())) or 0
+        local range = tonumber((sf:GetVerticalScrollRange())) or 0
         if r.top < cur then
           sf:SetVerticalScroll(math.max(0, r.top - 4))
         elseif h > 0 and r.top + ROW_H > cur + h then
@@ -2991,7 +2991,7 @@ do
     c.when:SetText(t and esc(joined(ns.Lang.Date(t, "time"), lv and string.format(L["level %d"], lv))) or "")
     local rel = m and Journey.Related(m)
     c.rel:SetText(rel and esc(joined(rel.label, rel.where, rel.t and ns.Lang.Date(rel.t, "time"))) or "")
-    local room = tonumber(c:GetWidth())
+    local room = tonumber((c:GetWidth()))
     room = (room and room > 0) and room or nil
     -- A picture moment: its picture at the right, as large as fits (at most 160 wide and 0.45 of the card) in its own
     -- shape. One the game hasn't loaded has no empty border or click target; keep the moment and show reload guidance.
@@ -3065,7 +3065,7 @@ do
   function Journey.ShowBigMap()
     if not (Journey.focus and Journey.mapMoments and #Journey.mapMoments > 0) then return end
     local win = Journey.CreateBigMap()
-    local sw, sh = tonumber(UIParent:GetWidth()) or 1024, tonumber(UIParent:GetHeight()) or 768
+    local sw, sh = tonumber((UIParent:GetWidth())) or 1024, tonumber((UIParent:GetHeight())) or 768
     local w = math.floor(math.max(400, math.min(sw - 80, (sh - 60 - 76) / ASPECT)))
     ns.JourneyMap.SetWidth(win.map, w)
     win:SetSize(w + 28, math.floor(w * ASPECT) + 76)
@@ -3178,7 +3178,7 @@ do
       if not p then return false end
       local win = viewer()
       if not Journey.SetPicture(win.pic, p) then win:Hide(); return false end
-      local sw, sh = tonumber(UIParent:GetWidth()) or 1024, tonumber(UIParent:GetHeight()) or 768
+      local sw, sh = tonumber((UIParent:GetWidth())) or 1024, tonumber((UIParent:GetHeight())) or 768
       local _, screenH
       if GetPhysicalScreenSize then _, screenH = GetPhysicalScreenSize() end
       local real = p.scale * sh / (tonumber(screenH) or sh)   -- (the screen's pixels are smaller than the UI's units)
@@ -3193,7 +3193,7 @@ do
       local textH = 0
       for _, fs in ipairs({ win.where, win.when, p.cap and win.cap or nil }) do
         fs:SetWidth(w)
-        local fh = tonumber(fs:GetStringHeight())
+        local fh = tonumber((fs:GetStringHeight()))
         textH = textH + ((fh and fh > 0) and fh or 14)
       end
       win:SetSize(w + 32, h + 34 + 10 + 4 + (p.cap and 8 or 0) + textH + 16)
@@ -3328,7 +3328,7 @@ do
         local modeText = willo and L["Synced automatically by Willo"]
           or ((ns.Lang and ns.Lang.Keys and ns.Lang.Keys(L["1-step Ctrl+C · loreforeverwow.com/account"]))
             or L["1-step Ctrl+C · loreforeverwow.com/account"])
-        local subW = b.sub.GetWidth and tonumber(b.sub:GetWidth())
+        local subW = b.sub.GetWidth and tonumber((b.sub:GetWidth()))
         local room = (pw and pw > 0) and math.max(80, pw - ctaW - 72) or (subW and subW > 0 and subW) or nil
         local dot = ns.Lang.Dotted(" · ")
         local picked = modeText
@@ -3712,7 +3712,7 @@ local function onBookPage()
   if not book then return end
   -- Letters players wrote have a creator (known by now); they're private, not lore.
   if try(ItemTextGetCreator) then book = nil return end
-  local text, page = try(ItemTextGetText), tonumber(try(ItemTextGetPage)) or 1
+  local text, page = try(ItemTextGetText), tonumber((try(ItemTextGetPage))) or 1
   if not usable(text) then return end
   text = scrub(text)
   local books = LoreForeverDB.texts.books
@@ -3915,7 +3915,7 @@ local function onLearned(id)
   learned[id] = true
   local S = _G.C_Spell
   local rank = (S and try(S.GetSpellSubtext, id)) or try(GetSpellSubtext, id)
-  rank = type(rank) == "string" and tonumber(rank:match("%d+"))
+  rank = type(rank) == "string" and tonumber((rank:match("%d+")))
   if rank and rank > 1 then return end
   local z, s = here()
   add("spell", { id = id, n = name, z = z, s = s })
@@ -4139,7 +4139,7 @@ local function onQuestComplete()
   for kind, count in pairs({ reward = try(GetNumQuestRewards) or 0, choice = try(GetNumQuestChoices) or 0 }) do
     for i = 1, tonumber(count) or 0 do
       local link = try(GetQuestItemLink, kind, i)
-      local item = type(link) == "string" and tonumber(link:match("|Hitem:(%d+)"))
+      local item = type(link) == "string" and tonumber((link:match("|Hitem:(%d+)")))
       if item then rewards[item] = qid end
     end
   end
@@ -4172,7 +4172,7 @@ local function lootKind(msg)
 end
 
 local function quality(msg, id)
-  local q = tonumber(msg:match("|cnIQ(%d):"))   -- newer clients colour links by quality
+  local q = tonumber((msg:match("|cnIQ(%d):")))   -- newer clients colour links by quality
   if q then return q end
   local I = _G.C_Item
   q = I and try(I.GetItemQualityByID, id)
@@ -4186,7 +4186,7 @@ end
 local function onLoot(msg)
   if not usable(msg) then return end
   local kind = lootKind(msg)
-  local id = kind and tonumber(msg:match("|Hitem:(%d+)"))
+  local id = kind and tonumber((msg:match("|Hitem:(%d+)")))
   local name = id and msg:match("|h%[(.-)%]|h")
   if not usable(name) then return end
   local ql, at = quality(msg, id) or 0, try(GetTime) or 0
@@ -4254,7 +4254,7 @@ local function look()
   local x, y
   if type(pos) == "table" then x, y = try(pos.GetXY, pos) end
   if not (ns.Context.Usable(x) and ns.Context.Usable(y)) or type(x) ~= "number" or type(y) ~= "number"
-      or (x == 0 and y == 0) then
+      or (x < 0.0005 and y < 0.0005) then
     return nil
   end
   return { m = m, x = x, y = y }
@@ -4582,7 +4582,7 @@ do
       local n = tonumber(try(QL.GetNumQuestWatches) or try(GetNumQuestWatches)) or 0
       for i = 1, n do keep(try(QL.GetQuestIDForQuestWatchIndex, i)) end
     else
-      for i = 1, (tonumber(try(GetNumQuestWatches)) or 0) do   -- older clients: by the quest's line in the log
+      for i = 1, (tonumber((try(GetNumQuestWatches))) or 0) do   -- older clients: by the quest's line in the log
         local line = try(GetQuestIndexForWatch, i)
         local info = line and QL and try(QL.GetInfo, line)
         local r = line and not info and { pcall(GetQuestLogTitle, line) }

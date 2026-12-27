@@ -49,7 +49,7 @@ end
 
 -- An item link's id (the first link in a loot line), when this character wants it; else nil.
 local function wantedItem(link)
-  local id = type(link) == "string" and tonumber(link:match("|Hitem:(%d+)"))
+  local id = type(link) == "string" and tonumber((link:match("|Hitem:(%d+)")))
   local w = id and watch()
   return w and listed(w.items, id) and id or nil
 end
