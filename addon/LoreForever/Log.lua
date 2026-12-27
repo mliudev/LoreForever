@@ -205,7 +205,7 @@ end
 -- Today's level range, voice, languages and key settings (at login and logout).
 function Log.Snapshot()
   pcall(function()
-    local level = UnitLevel and tonumber(UnitLevel("player"))
+    local level = UnitLevel and tonumber((UnitLevel("player")))
     if level and level > 0 then Log.Mark("lv", tostring(math.min(60, math.floor(level / 10) * 10))) end
     local ok, voice = pcall(voiceKind)
     if ok and voice then Log.Mark("voice", voice) end

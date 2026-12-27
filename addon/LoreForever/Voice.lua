@@ -188,7 +188,7 @@ local function channel() return Voice.Channel() end
 -- The chosen channel's volume (or `key`'s) as a whole percent, and whether the client said (100, its default, when
 -- it doesn't).
 function Voice.Volume(key)
-  local v = tonumber(cvar((CHANNELS[key or Voice.ChannelChoice()] or CHANNELS.Dialog).volume))
+  local v = tonumber((cvar((CHANNELS[key or Voice.ChannelChoice()] or CHANNELS.Dialog).volume)))
   if not v then return 100, false end
   return math.max(0, math.min(100, math.floor(v * 100 + 0.5))), true
 end
@@ -2427,14 +2427,14 @@ local function activeQuestMatches(qid)
   local t = UI and UI.activeTarget
   if t then
     if tonumber(t.quest) == qid then return true end
-    local idQ = tonumber(tostring(t.id or ""):match("^questtext:(%d+):"))
-    local keyQ = tonumber(tostring(t.key or ""):match("^quest:(%d+)#"))
-    local stQ = tonumber(tostring(t.story or ""):match("^quest:(%d+)$"))
+    local idQ = tonumber((tostring(t.id or ""):match("^questtext:(%d+):")))
+    local keyQ = tonumber((tostring(t.key or ""):match("^quest:(%d+)#")))
+    local stQ = tonumber((tostring(t.story or ""):match("^quest:(%d+)$")))
     if idQ == qid or keyQ == qid or stQ == qid then return true end
   end
-  if UI and tonumber(tostring(UI.playingId or ""):match("^questtext:(%d+):")) == qid then return true end
+  if UI and tonumber((tostring(UI.playingId or ""):match("^questtext:(%d+):"))) == qid then return true end
   local c = Voice.lastClip
-  if c and tonumber(tostring(c.id or ""):match("^quest:(%d+)#")) == qid then return true end
+  if c and tonumber((tostring(c.id or ""):match("^quest:(%d+)#"))) == qid then return true end
   return false
 end
 
@@ -3447,7 +3447,7 @@ Voice.foundOnFlight = {}
 local function giverRecorded(key)
   local qids, idx = {}, ns.DB and ns.DB.index and ns.DB.index.quest
   for qid, k in pairs(idx or {}) do if k == key then qids[#qids + 1] = qid end end
-  local n = tonumber(key:match("^quest:(%d+)$"))
+  local n = tonumber((key:match("^quest:(%d+)$")))
   if n then qids[#qids + 1] = n end
   for _, qid in ipairs(qids) do
     for _, kind in ipairs({ "detail", "progress", "complete" }) do
@@ -4783,7 +4783,7 @@ function Voice.ToggleAutoplay()
   if Voice.RefreshWaitingUI then Voice.RefreshWaitingUI() end
   local tab = p and p.tabFrames and p.tabFrames.audio
   if tab and tab.sf and tab.sf.IsShown and tab.sf:IsShown() and tab.layout then
-    local w = tab.sf.GetWidth and tonumber(tab.sf:GetWidth())
+    local w = tab.sf.GetWidth and tonumber((tab.sf:GetWidth()))
     tab.layout(w and w > 0 and w or 580)
   end
   return on

@@ -769,7 +769,7 @@ end
 
 local function createPopover(parent, w)
   local pop = T.Backdrop(CreateFrame("Frame", nil, parent, T.BACKDROP_TEMPLATE), "paper")
-  pop:SetFrameLevel((tonumber(parent:GetFrameLevel()) or 1) + 12)
+  pop:SetFrameLevel((tonumber((parent:GetFrameLevel())) or 1) + 12)
   pop:EnableMouse(true)
   local bg = pop:CreateTexture(nil, "BACKGROUND", nil, 0)
   bg:SetColorTexture(0.933, 0.875, 0.737, 0.97)
@@ -934,7 +934,7 @@ function DM.CreateWidget(parent, opts)
   -- Pin layer over map surface
   w.pinsLayer = CreateFrame("Frame", nil, m.surface)
   w.pinsLayer:SetAllPoints()
-  w.pinsLayer:SetFrameLevel((tonumber(m.surface:GetFrameLevel()) or 1) + 6)
+  w.pinsLayer:SetFrameLevel((tonumber((m.surface:GetFrameLevel())) or 1) + 6)
   w.pinsLayer:SetScript("OnSizeChanged", function() DM.PlacePins(w) end)
 
   -- Popover
@@ -1224,7 +1224,7 @@ function DM.RefreshBigMap()
   local ck = win.widget.ck or (ns.Road and ns.Road.chapter)
   local chData = DM.ForChapter(ck)
   if not chData then win:Hide(); return end
-  local sw, sh = tonumber(UIParent:GetWidth()) or 1024, tonumber(UIParent:GetHeight()) or 768
+  local sw, sh = tonumber((UIParent:GetWidth())) or 1024, tonumber((UIParent:GetHeight())) or 768
   local mapW = math.floor(math.max(420, math.min(sw - 100, (sh - 180) / ASPECT)))
   local topPad = (#chData.floors > 1) and 86 or 58
   local winW = mapW + 28

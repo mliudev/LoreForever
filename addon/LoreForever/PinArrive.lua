@@ -103,7 +103,7 @@ end
 local function fill(title, note, said)
   card.title:SetText(GOLD .. (said or string.format(L["You reached %s's pin: %s"], ns.COMPANION_NAME or "Willo", title)) .. "|r")
   card.note:SetText(note or "")
-  local h = 14 + (tonumber(card.title:GetStringHeight()) or 14) + (note and 4 + (tonumber(card.note:GetStringHeight()) or 12) or 0)
+  local h = 14 + (tonumber((card.title:GetStringHeight())) or 14) + (note and 4 + (tonumber((card.note:GetStringHeight())) or 12) or 0)
   card:SetHeight(math.max(92, h + 14 + 22 + 14))
 end
 

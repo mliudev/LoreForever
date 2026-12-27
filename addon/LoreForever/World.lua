@@ -428,7 +428,7 @@ local function onEnd(enc, name, diff, _, success)
   local old = d.kills[key]
   if old == nil then room(d, d.kills, d.korder, MAX_KILLS, "kill", key) end
   local n, oldName = 0, ""
-  if type(old) == "string" then n, oldName = tonumber(old:match("^(%d+)")) or 0, old:match("^[^;]*;[^;]*;(.*)$") or "" end
+  if type(old) == "string" then n, oldName = tonumber((old:match("^(%d+)"))) or 0, old:match("^[^;]*;[^;]*;(.*)$") or "" end
   local kept = keptName(name)
   set(d, d.kills, "kill", key,
     (n + 1) .. ";" .. (usable(diff) and tonumber(diff) or 0) .. ";" .. (kept ~= "" and kept or oldName))

@@ -602,24 +602,24 @@ local function layout(story)
   m:SetWidth(inner)
   f.words:SetWidth(inner)
   m:SetText("Ag")
-  local lineH = tonumber(m:GetStringHeight()) or FONT_SIZE
+  local lineH = tonumber((m:GetStringHeight())) or FONT_SIZE
   if lineH <= 0 then lineH = FONT_SIZE end
   local function lines(a, b)
     m:SetText(esc(join(words, a, b)))
-    local n = m.GetNumLines and tonumber(m:GetNumLines())
-    if not n or n < 1 then n = math.floor((tonumber(m:GetStringHeight()) or lineH) / lineH + 0.5) end
+    local n = m.GetNumLines and tonumber((m:GetNumLines()))
+    if not n or n < 1 then n = math.floor((tonumber((m:GetStringHeight())) or lineH) / lineH + 0.5) end
     return n
   end
   story.pages = Sub.Paginate(words, function(a, b) return lines(a, b) <= MAX_LINES end)
   local most = 1
   for _, p in ipairs(story.pages) do most = math.max(most, lines(p[1], p[2])) end
   m:SetText(string.rep("Ag\n", most - 1) .. "Ag")
-  local wordsH = tonumber(m:GetStringHeight()) or most * lineH
+  local wordsH = tonumber((m:GetStringHeight())) or most * lineH
   m:SetText("")   -- before the frame draws: nothing to show even where its alpha doesn't hold (LOR-1195)
   f.title:SetWidth(inner)
   f.title:SetText(T.code.gold .. esc(story.title or "") .. "|r" .. (story.speaker
     and (T.code.grey .. "  " .. (ns.Lang and ns.Lang.dot or "·") .. "  " .. esc(story.speaker) .. "|r") or ""))
-  local titleH = (story.title or "") ~= "" and (tonumber(f.title:GetStringHeight()) or 15) or 0
+  local titleH = (story.title or "") ~= "" and (tonumber((f.title:GetStringHeight())) or 15) or 0
   f.title:SetShown(titleH > 0)
   f.words:ClearAllPoints()
   if titleH > 0 then f.words:SetPoint("TOP", f.title, "BOTTOM", 0, -ROW_GAP)
@@ -800,7 +800,7 @@ function Sub.Tick(elapsed)
     if at < words[i].t0 then i = 1 end
     while i < #words and words[i].t1 <= at do i = i + 1 end
     draw(story, i)
-    f.fill:SetWidth(math.max(1, (tonumber(f.track:GetWidth()) or 1) * share))
+    f.fill:SetWidth(math.max(1, (tonumber((f.track:GetWidth())) or 1) * share))
     f:SetAlpha(math.min(1, (f:GetAlpha() or 0) + elapsed / SHOW_IN))
     if f.wordsIn then
       f.wordsIn = f.wordsIn + elapsed

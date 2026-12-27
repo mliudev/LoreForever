@@ -144,13 +144,13 @@ local function setBorderColor(lines, c)
 end
 
 local function strHeight(fs, fallback)
-  local h = fs and fs.GetStringHeight and tonumber(fs:GetStringHeight())
+  local h = fs and fs.GetStringHeight and tonumber((fs:GetStringHeight()))
   if h and h > 0 then return h end
   return fallback or 14
 end
 
 local function strWidth(fs, fallback)
-  local w = T.TextWidth and T.TextWidth(fs) or (fs and fs.GetStringWidth and tonumber(fs:GetStringWidth()))
+  local w = T.TextWidth and T.TextWidth(fs) or (fs and fs.GetStringWidth and tonumber((fs:GetStringWidth())))
   if w and w > 0 then return w end
   return fallback or 80
 end
@@ -922,7 +922,7 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
     r.packs:SetPoint("TOPRIGHT", r, "TOPRIGHT", 0, -(VROW - 26) / 2 - 26)
     wrapRegion(r.packs)
     function r.Layout(w)
-      w = (type(w) == "number" and w > 0) and w or (tonumber(box:GetWidth()) or 260)
+      w = (type(w) == "number" and w > 0) and w or (tonumber((box:GetWidth())) or 260)
       r:SetWidth(w)
       local hasBtn = (r.sample and r.sample:IsShown()) or (r.forget and r.forget:IsShown())
       local rightAnchor = hasBtn and r.sample or r.up
@@ -932,7 +932,7 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
       r.stats:ClearAllPoints()
       r.stats:SetPoint("TOPLEFT", r.name, "BOTTOMLEFT", 0, -2)
       r.stats:SetPoint("RIGHT", rightAnchor, "LEFT", -8, 0)
-      local btnW = hasBtn and ((tonumber(r.sample:GetWidth()) or 70) + 6) or 0
+      local btnW = hasBtn and ((tonumber((r.sample:GetWidth())) or 70) + 6) or 0
       local textW = math.max(80, w - 24 - (42 + btnW + 8))
       r.name:SetWidth(textW)
       r.stats:SetWidth(textW)
@@ -988,7 +988,7 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
     r.packs:SetTextColor(T.rgba(T.color.muted))
     r.packs:SetShown(line ~= nil)
     r:Show()
-    return r.Layout(tonumber(box:GetWidth()) or 260)
+    return r.Layout(tonumber((box:GetWidth())) or 260)
   end
 
   function section.Update()
@@ -1403,7 +1403,7 @@ local function makeResetHeardRow(parent, relayoutFn)
         return 22
       end
       resetBtn:Hide()
-      local bw = tonumber(undoBtn:GetWidth()) or 60
+      local bw = tonumber((undoBtn:GetWidth())) or 60
       local nw = undo and math.max(80, math.min(130, w - 30 - bw - 10)) or math.max(80, w - 30 - 16)
       note:Show(); note:ClearAllPoints(); note:SetWidth(nw)
       local h = math.max(12, strHeight(note, 12))
@@ -1490,7 +1490,7 @@ local function makeSummaryRow(parent, actions)
     local x, y, rowH = 0, sh + 6, 22
     for _, b in ipairs(btns) do
       if b:IsShown() then
-        local bw = tonumber(b:GetWidth()) or 90
+        local bw = tonumber((b:GetWidth())) or 90
         if x > 0 and x + bw > w then
           x = 0
           y = y + rowH + 4
@@ -1799,7 +1799,7 @@ local function makeSwatchPairRow(parent, tomeCard, classicCard)
   local row = CreateFrame("Frame", nil, parent)
   tomeCard:SetParent(row)
   classicCard:SetParent(row)
-  local h = math.max(tonumber(tomeCard:GetHeight()) or 40, tonumber(classicCard:GetHeight()) or 40)
+  local h = math.max(tonumber((tomeCard:GetHeight())) or 40, tonumber((classicCard:GetHeight())) or 40)
   row:SetHeight(h)
   function row.Layout(w)
     local cw = math.max(96, math.floor((w - 8) / 2))
@@ -2098,7 +2098,7 @@ function Options.Create()
 
   local function placeHeaderButtons()
     whatsNewBtn:ClearAllPoints()
-    local rightX = reload:IsShown() and -(16 + (tonumber(reload:GetWidth()) or 120) + 8) or -16
+    local rightX = reload:IsShown() and -(16 + (tonumber((reload:GetWidth())) or 120) + 8) or -16
     whatsNewBtn:SetPoint("TOPRIGHT", header, "TOPRIGHT", rightX, -16)
   end
   placeHeaderButtons()
@@ -2125,7 +2125,7 @@ function Options.Create()
   p.tabs, p.tabList, p.tabFrames = {}, {}, {}
 
   local function layoutTabs(barW)
-    local w = (type(barW) == "number" and barW > 0) and barW or (tabBar.GetWidth and tonumber(tabBar:GetWidth())) or 600
+    local w = (type(barW) == "number" and barW > 0) and barW or (tabBar.GetWidth and tonumber((tabBar:GetWidth()))) or 600
     if not w or w <= 0 then w = 600 end
     local n = #p.tabList
     local each = math.max(56, math.floor((w - 16) / n))
@@ -2258,7 +2258,7 @@ function Options.Create()
       local x, y, rowH = 0, 0, 24
       for _, b in ipairs(btns) do
         if b:IsShown() then
-          local bw = tonumber(b:GetWidth()) or 120
+          local bw = tonumber((b:GetWidth())) or 120
           if x > 0 and x + bw > w then
             x = 0
             y = y + rowH + 6
@@ -2279,7 +2279,7 @@ function Options.Create()
   local function relayout(key)
     local tab = p.tabFrames[key]
     if not tab or not tab.layout then return end
-    local w = tab.sf.GetWidth and tonumber(tab.sf:GetWidth())
+    local w = tab.sf.GetWidth and tonumber((tab.sf:GetWidth()))
     if not w or w <= 0 then w = 580 end
     tab.layout(w)
   end
@@ -2866,7 +2866,7 @@ function Options.Create()
       willoOnly = willoOnly,
     }
     function entry.Layout(w)
-      local aw = which and (tonumber(actionCol:GetWidth()) or 66) or math.min(math.max(60, w - 70), strWidth(actionCol, 76))
+      local aw = which and (tonumber((actionCol:GetWidth())) or 66) or math.min(math.max(60, w - 70), strWidth(actionCol, 76))
       local kw = math.max(54, math.min(115, strWidth(shown, 42) + 16))
       badge:SetSize(kw, 22)
       local sideLw = w - aw - kw - 18

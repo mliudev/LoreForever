@@ -1016,7 +1016,7 @@ local function pinMarker(f, i)
   local b = f.pinMarkers[i]
   if b then return b end
   b = T.CreateWilloPin(f.pins, { kind = "Button", size = PIN, hoverSize = PIN_HOVER, hitSize = PIN_HIT })
-  b:SetFrameLevel((tonumber(f.pins:GetFrameLevel()) or 1) + 3)
+  b:SetFrameLevel((tonumber((f.pins:GetFrameLevel())) or 1) + 3)
   f.pinMarkers[i] = b
   return b
 end
@@ -1068,8 +1068,8 @@ local function ease(t) return 1 - (1 - t) ^ 3 end
 
 local function cursorIn(f)
   local x, y = try(GetCursorPosition)
-  local s = tonumber(f.canvas:GetEffectiveScale()) or 1
-  local left, top = tonumber(f.canvas:GetLeft()), tonumber(f.canvas:GetTop())
+  local s = tonumber((f.canvas:GetEffectiveScale())) or 1
+  local left, top = tonumber((f.canvas:GetLeft())), tonumber((f.canvas:GetTop()))
   if not (x and y and left and top and s > 0) then return nil end
   return x / s - left, top - y / s
 end

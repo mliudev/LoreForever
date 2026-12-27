@@ -656,8 +656,8 @@ function ns.MinimapButton()
     local x, y = math.cos(a), math.sin(a)
     local q = 1 + (x < 0 and 1 or 0) + (y > 0 and 2 or 0)
     local shape = MINIMAP_SHAPES[(GetMinimapShape and GetMinimapShape()) or "ROUND"] or MINIMAP_SHAPES.ROUND
-    local w = (tonumber(Minimap:GetWidth()) or 140) / 2 + 5
-    local h = (tonumber(Minimap:GetHeight()) or 140) / 2 + 5
+    local w = (tonumber((Minimap:GetWidth())) or 140) / 2 + 5
+    local h = (tonumber((Minimap:GetHeight())) or 140) / 2 + 5
     if shape[q] then
       x, y = x * w, y * h
     else
@@ -1151,12 +1151,12 @@ SlashCmdList.LOREFOREVER = function(msg)
         qid = ns.Voice.questOpen or (GetQuestID and GetQuestID())
         if not qid or qid == 0 then
           local t = ns.UI and ns.UI.activeTarget
-          qid = t and (tonumber(t.quest) or tonumber(tostring(t.id or ""):match("^questtext:(%d+):"))
-            or tonumber(tostring(t.key or ""):match("^quest:(%d+)#")))
+          qid = t and (tonumber(t.quest) or tonumber((tostring(t.id or ""):match("^questtext:(%d+):")))
+            or tonumber((tostring(t.key or ""):match("^quest:(%d+)#"))))
         end
         if not qid or qid == 0 then
           local c = ns.Voice.lastClip
-          qid = c and tonumber(tostring(c.id or ""):match("^quest:(%d+)#"))
+          qid = c and tonumber((tostring(c.id or ""):match("^quest:(%d+)#")))
         end
       end
       if qid and qid > 0 then

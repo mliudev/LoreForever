@@ -520,7 +520,7 @@ function Capture.Init()
   local version, build, _, toc = call(_G.GetBuildInfo)
   c.build = (type(version) == "string" and version or "") .. (build and ("." .. tostring(build)) or "")
   c.game, c.toc, c.project = Capture.Game(version), tonumber(toc), tonumber(_G.WOW_PROJECT_ID)
-  c.season = _G.C_Seasons and tonumber(call(_G.C_Seasons.GetActiveSeason)) or nil
+  c.season = _G.C_Seasons and tonumber((call(_G.C_Seasons.GetActiveSeason))) or nil
   if ns.Log.PlaceQuestLanguages then pcall(ns.Log.PlaceQuestLanguages, c.locale) end   -- older kept text (LOR-1607)
   c.locale = call(_G.GetLocale) or c.locale or "enUS"
   c.version = ns.Log.Version()
@@ -779,7 +779,7 @@ end
 function Capture.BookLine()
   local title = call(_G.ItemTextGetItem)
   if not usable(title) or call(_G.ItemTextGetCreator) then return nil end   -- a letter a player wrote
-  local raw, page = call(_G.ItemTextGetText), tonumber(call(_G.ItemTextGetPage)) or 1
+  local raw, page = call(_G.ItemTextGetText), tonumber((call(_G.ItemTextGetPage))) or 1
   if not readable(raw) or ns.Voice.BookPageRecorded() then return nil end   -- (Mike, 11/9: not beside what we've recorded)
   title = ns.Log.ScrubName(title)   -- the key texts.books has it under (Journey.lua)
   return shareable({ kind = "book", id = title, part = page, text = Capture.Placeholders(raw),

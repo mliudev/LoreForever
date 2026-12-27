@@ -294,7 +294,7 @@ end
 -- An item's entry by its item id when there is one, else by its name.
 function Collection.ItemKey(name, id) return keyOfId("itemId", id, ITEM) or keyOfKind(name, ITEM) end
 
-local function linkId(link) return type(link) == "string" and tonumber(link:match("item:(%d+)")) or nil end
+local function linkId(link) return type(link) == "string" and tonumber((link:match("item:(%d+)"))) or nil end
 
 -- Every item in the bags with a story of its own.
 local function bagItemKeys()

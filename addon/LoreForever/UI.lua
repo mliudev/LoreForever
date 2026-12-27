@@ -292,7 +292,7 @@ function UI.SearchBox(parent, width, onChange, scroll, ink)
         box.savedScroll = nil
         onChange(box.words, box)
         if back then
-          local max = scroll.GetVerticalScrollRange and tonumber(scroll:GetVerticalScrollRange())
+          local max = scroll.GetVerticalScrollRange and tonumber((scroll:GetVerticalScrollRange()))
           scroll:SetVerticalScroll(max and math.max(0, math.min(max, back)) or back)
         end
         return
@@ -388,8 +388,8 @@ end
 
 -- The screen in UIParent units, or nil when the client can't say (saved places are then used as they are).
 local function screenSize()
-  local w = UIParent.GetWidth and tonumber(UIParent:GetWidth())
-  local h = UIParent.GetHeight and tonumber(UIParent:GetHeight())
+  local w = UIParent.GetWidth and tonumber((UIParent:GetWidth()))
+  local h = UIParent.GetHeight and tonumber((UIParent:GetHeight()))
   if w and h and w > 0 and h > 0 then return w, h end
 end
 
@@ -412,7 +412,7 @@ function UI.RestoreWindow()
   if w and h then f:SetSize(math.max(MIN_W, math.min(1500, w)), math.max(MIN_H, math.min(1100, h))) end
   local x, y = tonumber(win.x), tonumber(win.y)
   if x and y then
-    local fw, fh = (tonumber(f:GetWidth()) or W) * scale, (tonumber(f:GetHeight()) or H) * scale
+    local fw, fh = (tonumber((f:GetWidth())) or W) * scale, (tonumber((f:GetHeight())) or H) * scale
     local left, bottom = UI.ClampToScreen(x, y - fh, fw, fh)
     if left ~= x or bottom + fh ~= y then
       x, y = left, bottom + fh
@@ -492,12 +492,12 @@ function UI.Create(engine)
       GameTooltip:Hide()
       anchorTopLeft(f)
       local startCX, startCY = GetCursorPosition()
-      local startW, startH = tonumber(f:GetWidth()) or W, tonumber(f:GetHeight()) or H
+      local startW, startH = tonumber((f:GetWidth())) or W, tonumber((f:GetHeight())) or H
       if type(startCX) ~= "number" or type(startCY) ~= "number" then return end
       dragElapsed = 0
       grip:SetScript("OnUpdate", function(_, elapsed)
         dragElapsed = dragElapsed + (tonumber(elapsed) or 0)
-        local eff = f.GetEffectiveScale and tonumber(f:GetEffectiveScale())
+        local eff = f.GetEffectiveScale and tonumber((f:GetEffectiveScale()))
         if not eff or eff <= 0 then return end
         local cx, cy = GetCursorPosition()
         if type(cx) ~= "number" or type(cy) ~= "number" then return end
@@ -505,7 +505,7 @@ function UI.Create(engine)
         local dy = (startCY - cy) / eff
         local maxW, maxH = 1500, 1100
         local sw, sh = screenSize()
-        local scale = tonumber(f:GetScale()) or 1
+        local scale = tonumber((f:GetScale())) or 1
         local left, top = f:GetLeft(), f:GetTop()
         if sw and sh and scale > 0 and type(left) == "number" and type(top) == "number" then
           maxW = math.max(MIN_W, math.min(1500, math.max(startW, sw / scale - left)))
@@ -553,7 +553,7 @@ function UI.Create(engine)
     local b = PanelButton(f, kind)
     b:SetHeight(24)
     b:SetText(label)
-    local tw = b.GetTextWidth and tonumber(b:GetTextWidth())
+    local tw = b.GetTextWidth and tonumber((b:GetTextWidth()))
     b:SetWidth(math.max(64, (tw or 50) + 24))
     if anchor then b:SetPoint("RIGHT", anchor, "LEFT", -6, 0) else b:SetPoint("TOPRIGHT", -14, -29) end
     b:SetScript("OnClick", onClick)
@@ -640,7 +640,7 @@ function UI.Create(engine)
     b:SetHeight(22)
     b:SetFrameLevel((chatPage:GetFrameLevel() or 1) + 4)
     b:SetText(label)
-    local tw = b.GetTextWidth and tonumber(b:GetTextWidth())
+    local tw = b.GetTextWidth and tonumber((b:GetTextWidth()))
     b:SetWidth(math.max(58, (tw or 46) + 20))
     if anchor then
       b:SetPoint("RIGHT", anchor, "LEFT", -6, 0)
@@ -909,7 +909,7 @@ function UI.Create(engine)
   end
   local fadeTop, fadeFoot = fade(true), fade(false)
   local function edges(self)
-    local v, r = tonumber(self:GetVerticalScroll()) or 0, tonumber(self:GetVerticalScrollRange()) or 0
+    local v, r = tonumber((self:GetVerticalScroll())) or 0, tonumber((self:GetVerticalScrollRange())) or 0
     fadeTop:SetShown(v > 1)
     fadeFoot:SetShown(r - v > 1)
   end
@@ -1091,7 +1091,7 @@ end
 function UI.FitRibbons()
   local f, tabs = UI.frame, UI.tabs
   if not (f and tabs and #tabs > 1) then return end
-  local fh = tonumber(f:GetHeight()) or H
+  local fh = tonumber((f:GetHeight())) or H
   local room = fh - (BOOK_TOP + 10) - DOCK_H - 4
   local sum = T.RIBBON_H * #tabs
   local gap = math.max(1, math.min(6, math.floor((room - sum) / (#tabs - 1))))
@@ -1184,12 +1184,12 @@ end
 function UI.LayoutCompletion()
   local c = UI.completion
   if not c then return end
-  local width = math.max(240, (tonumber(UI.frame:GetWidth()) or W) - CHAT_X - 40 - SHIFT_R)
+  local width = math.max(240, (tonumber((UI.frame:GetWidth())) or W) - CHAT_X - 40 - SHIFT_R)
   c:SetWidth(width)
   c:ClearAllPoints()
   c:SetPoint("BOTTOMLEFT", UI.frame, "BOTTOMLEFT", CHAT_X, 48 + FOOT)
   local y, seen, stories, clipped = 6, {}, false, false
-  local maxHeight = (tonumber(UI.frame:GetHeight()) or H) - 84
+  local maxHeight = (tonumber((UI.frame:GetHeight())) or H) - 84
   for _, head in pairs(c.headers) do head:Hide() end
   for i, b in ipairs(c.rows) do b:SetShown(i <= (c.itemCount or 0)) end
   for _, b in ipairs(c.rows) do
@@ -1216,10 +1216,10 @@ function UI.LayoutCompletion()
       local subtitle = kind == "story" and (playable and ("\n" .. GREY .. esc(L["Narration"]) .. "|r") or "")
         or ("  " .. GREY .. esc(b.name) .. "|r")
       b.text:SetText(WHITE .. esc(b.q) .. "|r" .. subtitle)
-      local th = tonumber(b.text:GetStringHeight()) or 28
+      local th = tonumber((b.text:GetStringHeight())) or 28
       local rowHeight = th + (kind == "story" and 34 or 8)
       if kind == "story" then
-        b.read:SetWidth(math.max(54, (tonumber(b.read.text:GetStringWidth()) or 42) + 16))
+        b.read:SetWidth(math.max(54, (tonumber((b.read.text:GetStringWidth())) or 42) + 16))
         b.read:ClearAllPoints()
         b.read:SetPoint("TOPLEFT", 6, -th - 6)
         b.read:Show()
@@ -1582,7 +1582,7 @@ function UI.UpdateListen()
       local recorded = ns.Voice.HasAudio(t.key) and ns.Voice.CanPlay(t.key)
       local playing = UI.IsPlayingTarget(t)
       b.listen:SetText(playing and L["Stop"] or L["Listen"])
-      local lw = b.listen.GetTextWidth and tonumber(b.listen:GetTextWidth())
+      local lw = b.listen.GetTextWidth and tonumber((b.listen:GetTextWidth()))
       b.listen:SetWidth(math.max(84, (lw or 64) + 20))   -- a translation can run wider than the English
       -- An answer with no recording stays text: no Listen, and Willo isn't asked to read it (Mike, 10/23: "hide listen").
       b.listen:SetShown(recorded)
@@ -1595,7 +1595,7 @@ function UI.UpdateListen()
       b.queue:SetShown(can and b.listen:IsShown() or false)
       if can then
         b.queue:SetText(action == "remove" and L["Remove from playlist"] or L["Add to playlist"])
-        local qw = b.queue.GetTextWidth and tonumber(b.queue:GetTextWidth())
+        local qw = b.queue.GetTextWidth and tonumber((b.queue:GetTextWidth()))
         b.queue:SetWidth(math.max(90, (qw or 90) + 20))
       end
     elseif b.queue then
@@ -1838,7 +1838,7 @@ local function layoutRows(b, m, w, h)
     r:SetWidth(w - 2 * PAD + 8)
     r.text:SetWidth(w - 2 * PAD - 70)
     r.text:SetText(GREY .. j .. ".|r " .. GOLD .. esc(row.name) .. "|r " .. WHITE .. esc(row.hook or "") .. "|r")
-    local rh = math.max(22, (tonumber(r.text:GetStringHeight()) or 14) + 6)
+    local rh = math.max(22, (tonumber((r.text:GetStringHeight())) or 14) + 6)
     r:SetHeight(rh)
     r:ClearAllPoints()
     r:SetPoint("TOPLEFT", b.frame, "TOPLEFT", PAD - 6, -y)
@@ -1853,7 +1853,7 @@ end
 -- Lay out every message as a bubble: your questions on the right, lore on the left, notes centred in grey.
 -- Conversation width for the current window size.
 local function chatW()
-  local w = UI.frame and UI.frame.GetWidth and tonumber(UI.frame:GetWidth())
+  local w = UI.frame and UI.frame.GetWidth and tonumber((UI.frame:GetWidth()))
   return (w and w > 0) and (w - CHAT_X - 40 - SHIFT_R) or CHAT_W
 end
 
@@ -1932,7 +1932,7 @@ function UI.Render(keepScroll)
       b.head:ClearAllPoints()
       b.head:SetPoint("TOPLEFT", f, "TOPLEFT", PAD, -PAD)
       b.head:Show()
-      top = PAD + (tonumber(b.head:GetStringHeight()) or 16) + 4
+      top = PAD + (tonumber((b.head:GetStringHeight())) or 16) + 4
       -- (the pill stands taller than one title line: the text starts under it)
       if b.icons then top = math.max(top, PILL_TOP + b.pill.h + 2) end
     else
@@ -1955,7 +1955,7 @@ function UI.Render(keepScroll)
       chips:SetWidth(w - 2 * PAD)
       chips:SetText(UI.ChipText(off))
       chips:SetPoint("TOPLEFT", f, "TOPLEFT", PAD, -(h - PAD + 6))
-      h = h + (tonumber(chips:GetStringHeight()) or 12) + 6
+      h = h + (tonumber((chips:GetStringHeight())) or 12) + 6
       chips:SetShown(not (m.animate and not m.revealed))
     else
       chips:Hide()
@@ -2133,17 +2133,17 @@ end
 function UI.PlaceNext()
   local label, sf, content = UI.nextLabel, UI.scroll, UI.content
   if not (label and sf and content and UI.frame) then return end
-  local gap = math.floor(math.max(0, (tonumber(sf:GetHeight()) or 0) - (tonumber(content:GetHeight()) or 0)))
+  local gap = math.floor(math.max(0, (tonumber((sf:GetHeight())) or 0) - (tonumber((content:GetHeight())) or 0)))
   label:ClearAllPoints()
   label:SetPoint("BOTTOMLEFT", CHAT_X + 2, 110 + FOOT + gap)
   -- The invitation over the welcome's questions is a long sentence, longer still in some languages: where it doesn't
   -- fit the column (a narrow panel), the short heading stands in rather than running off the panel (ptBR, 10/18).
   if UI.nextFull then
     label:SetText(UI.nextFull)
-    local w, room = T.TextWidth(label), (tonumber(UI.frame:GetWidth()) or W) - CHAT_X - 40 - SHIFT_R
+    local w, room = T.TextWidth(label), (tonumber((UI.frame:GetWidth())) or W) - CHAT_X - 40 - SHIFT_R
     if w and w > room then label:SetText(L["Suggested:"]) end
   end
-  local level = (tonumber(content:GetFrameLevel()) or 0) + 2   -- over the chat's empty space they now sit in
+  local level = (tonumber((content:GetFrameLevel())) or 0) + 2   -- over the chat's empty space they now sit in
   for i, b in ipairs(UI.nextButtons) do
     b:ClearAllPoints()
     b:SetPoint("BOTTOMLEFT", UI.frame, "BOTTOMLEFT", CHAT_X, 108 - i * 22 + FOOT + gap)
@@ -2180,7 +2180,7 @@ function UI.Refresh()
   UI.hereHeader:SetText(string.format(L["Here: %s"], esc(placeName or "?")))
   -- The Here list flows top to bottom: stories and questions, the dungeon's bosses, then your quests, stopping
   -- just above the player at the bottom (the panel can be resized taller for more).
-  local fh = tonumber(UI.frame:GetHeight()) or H
+  local fh = tonumber((UI.frame:GetHeight())) or H
   local bottom = -(fh - 8 - DOCK_H)
   local y = -(HERE_TOP + 24)   -- (under the heading's rule, as Your quests' rows are: the first row hid it; 11/4)
   for i, b in ipairs(UI.suggestions) do

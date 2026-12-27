@@ -238,7 +238,7 @@ local function onItemTooltip(tooltip)
     local ok, n, link = pcall(tooltip.GetItem, tooltip)
     if ok then
       name = n
-      id = link and tonumber(link:match("item:(%d+)"))
+      id = link and tonumber((link:match("item:(%d+)")))
     end
   end
   if not ns.Context.Usable(name) then return end
@@ -426,7 +426,7 @@ local function rowWidth(...)
   local w = 0
   for i = 1, select("#", ...) do
     local b = select(i, ...)
-    if b and b:IsShown() then w = w + (tonumber(b:GetWidth()) or 0) + (w > 0 and ROW_GAP or 0) end
+    if b and b:IsShown() then w = w + (tonumber((b:GetWidth())) or 0) + (w > 0 and ROW_GAP or 0) end
   end
   return w
 end
@@ -448,8 +448,8 @@ end
 local function savedQuestRow(width)
   local p = S().questButtonPos
   if type(p) ~= "table" or type(p.x) ~= "number" or type(p.y) ~= "number" then return nil end
-  local w = tonumber(QuestFrame:GetWidth()) or 0
-  local h = tonumber(QuestFrame:GetHeight()) or 0
+  local w = tonumber((QuestFrame:GetWidth())) or 0
+  local h = tonumber((QuestFrame:GetHeight())) or 0
   local x, y = p.x, p.y
   if w > 0 then x = math.max(60 - w, math.min(0, x)) end
   if h > 0 then y = math.max(ROW_H / 2 - h, math.min(QUEST_MID, y)) end
@@ -533,17 +533,17 @@ local function logMetrics(bar, details)
   local dl, db, dr = rectIn(details, scale)
   local mid = (bb and bt) and ((bb + bt) / 2) or (bar.GetCenter and select(2, bar:GetCenter()))
   if not br then
-    local w = tonumber(details:GetWidth()) or tonumber(bar:GetWidth()) or 308
-    local h = tonumber(details:GetHeight()) or 502
-    br = tonumber(bar.GetRight and bar:GetRight()) or tonumber(bar:GetWidth()) or 307
+    local w = tonumber((details:GetWidth())) or tonumber((bar:GetWidth())) or 308
+    local h = tonumber((details:GetHeight())) or 502
+    br = tonumber(bar.GetRight and bar:GetRight()) or tonumber((bar:GetWidth())) or 307
     dl = tonumber(details.GetLeft and details:GetLeft()) or 0
     dr = tonumber(details.GetRight and details:GetRight()) or (dl + w)
     db = tonumber(details.GetBottom and details:GetBottom()) or 0
-    mid = tonumber(mid) or (h - (tonumber(bar:GetHeight()) or 52) / 2)
+    mid = tonumber(mid) or (h - (tonumber((bar:GetHeight())) or 52) / 2)
   else
     dl = dl or bl
     dr = dr or br
-    db = db or (bt - (tonumber(details:GetHeight()) or 502))
+    db = db or (bt - (tonumber((details:GetHeight())) or 502))
   end
   return scale, br, dl, db, dr, mid
 end
@@ -573,7 +573,7 @@ local function logButtonStates(old)
   local contribOn = contrib and (contrib.line ~= nil or (not tight and contrib:IsShown())) or false
   local w = 0
   local function add(b, on)
-    if b and on then w = w + (tonumber(b:GetWidth()) or 0) + (w > 0 and ROW_GAP or 0) end
+    if b and on then w = w + (tonumber((b:GetWidth())) or 0) + (w > 0 and ROW_GAP or 0) end
   end
   add(lore, loreOn); add(play, playOn); add(contrib, contribOn)
   return lore, play, contrib, loreOn, playOn, contribOn, w
@@ -629,7 +629,7 @@ function Hooks.PlaceLogRow(look)
         row = { x = x, y = LOG_MID, how = x == LOG_END and "usual" or "clear" }
       else
         local sole = (loreOn and lore) or (playOn and play) or (contribOn and contrib)
-        local soleW = sole and (tonumber(sole:GetWidth()) or 0) or 0
+        local soleW = sole and (tonumber((sole:GetWidth())) or 0) or 0
         local keepSole = look == "keep" and old and old.tight and old.x or nil
         local sx = soleW > 0 and soleW < width and clearEnd(details, bar, LOG_END, mid + LOG_MID, 0, soleW, keepSole) or nil
         if sx then
@@ -682,10 +682,10 @@ function Hooks.DragQuestRow(b)
   local grab = b and b.grab
   if not (grab and _G.QuestFrame) then return end
   local cx, cy = cursorOn(QuestFrame)
-  local w, h = tonumber(QuestFrame:GetWidth()) or 0, tonumber(QuestFrame:GetHeight()) or 0
-  local bw = tonumber(b:GetWidth()) or 60
-  local x = cx - grab[1] - (tonumber(QuestFrame:GetRight()) or 0)
-  local y = cy - grab[2] - (tonumber(QuestFrame:GetTop()) or 0)
+  local w, h = tonumber((QuestFrame:GetWidth())) or 0, tonumber((QuestFrame:GetHeight())) or 0
+  local bw = tonumber((b:GetWidth())) or 60
+  local x = cx - grab[1] - (tonumber((QuestFrame:GetRight())) or 0)
+  local y = cy - grab[2] - (tonumber((QuestFrame:GetTop())) or 0)
   x = math.max(bw - w, math.min(0, x))
   y = math.max(ROW_H / 2 - h, math.min(QUEST_MID, y))   -- (no higher than the band: the title bar draws over it)
   local width = rowWidth(Hooks.questDialogButton, Hooks.questDialogPlay, contribute("quest"))
@@ -701,7 +701,7 @@ function Hooks.DragLogRow(b)
   if not (grab and bar and details) then return end
   local cx, cy = cursorOn(bar)
   local _, br, _, _, _, mid = logMetrics(bar, details)
-  local bw = tonumber(b:GetWidth()) or 60
+  local bw = tonumber((b:GetWidth())) or 60
   local x = cx - grab[1] - br
   local y = cy - grab[2] - mid
   local _, play, contrib, loreOn, playOn, contribOn, width = logButtonStates(Hooks.logRow)
@@ -722,8 +722,8 @@ local function dragTarget(b, isLog)
   end
   if not _G.QuestFrame then return nil end
   local row = Hooks.questRow or { x = QUEST_END, y = QUEST_MID }
-  return QuestFrame, (tonumber(QuestFrame:GetRight()) or 0) + row.x,
-    (tonumber(QuestFrame:GetTop()) or 0) + row.y, Hooks.DragQuestRow
+  return QuestFrame, (tonumber((QuestFrame:GetRight())) or 0) + row.x,
+    (tonumber((QuestFrame:GetTop())) or 0) + row.y, Hooks.DragQuestRow
 end
 
 -- Shift-drag moves the Lore button along the window (a plain drag does nothing, so a click that slips isn't a move;
@@ -1003,7 +1003,7 @@ local function placeStory(parent, title, id)
   end
   local fs = s.fs
   fs:SetTextColor(storyGold(title))
-  fs:SetWidth(tonumber(title:GetWidth()) or 285)
+  fs:SetWidth(tonumber((title:GetWidth())) or 285)
   fs:SetText(text)
   fs:ClearAllPoints()
   fs:SetPoint("TOPLEFT", title, "BOTTOMLEFT", 0, -STORY_GAP)
@@ -1331,7 +1331,7 @@ local MODIFIER = { LSHIFT = true, RSHIFT = true, LCTRL = true, RCTRL = true, LAL
 -- The keys Willo can hear from outside the game (companion/lore_companion/talk/ptt.py WOW_KEYS), with no Shift, Ctrl
 -- or Alt: Ask Willo on any other key would show the sky while she never hears the question.
 local WILLO_KEYS = { BUTTON3 = true, BUTTON4 = true, BUTTON5 = true, ["`"] = true, CAPSLOCK = true, SCROLLLOCK = true,
-  PAUSE = true, INSERT = true, HOME = true, PAGEUP = true, PAGEDOWN = true }
+  INSERT = true, HOME = true, PAGEUP = true, PAGEDOWN = true }
 for n = 5, 24 do WILLO_KEYS["F" .. n] = true end
 -- /lore key willo stays on single keys, because an older Willo doesn't hear a combination the add-on saved (the
 -- Architect's #4113 review). A combination her Settings take is never refused here: the prompt sends it to Willo's own
@@ -1348,7 +1348,7 @@ local MAINS = { UP = true, DOWN = true, LEFT = true, RIGHT = true, DELETE = true
   F3 = true, F4 = true }
 for k in pairs(TYPES) do MAINS[k] = true end
 for k in pairs(WILLO_KEYS) do MAINS[k] = true end
-local MAC_UNHEARD = { SCROLLLOCK = true, PAUSE = true, INSERT = true, F21 = true, F22 = true, F23 = true, F24 = true }
+local MAC_UNHEARD = { SCROLLLOCK = true, INSERT = true, F21 = true, F22 = true, F23 = true, F24 = true }
 local MAC_CTRL = { UP = true, DOWN = true, LEFT = true, RIGHT = true, SPACE = true }
 
 -- Whether Willo's Settings would take this combination (ptt.py refusal), so the prompt sends only those there: never a

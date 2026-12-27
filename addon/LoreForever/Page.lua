@@ -345,7 +345,7 @@ end
 -- Where the pages sit: side by side, half the frame each. Returns the width each page's text has.
 function Page.Place()
   local UI, p, lp, rp = ns.UI, Page.frame, Page.left, Page.right
-  local pw = tonumber(p:GetWidth()) or 0
+  local pw = tonumber((p:GetWidth())) or 0
   if pw <= 0 then pw = (tonumber(UI.frame and UI.frame:GetWidth()) or 820) - 44 end
   local half = math.floor(pw / 2)
   lp:ClearAllPoints()
@@ -690,9 +690,9 @@ function Page.Layout()
   local lcontent, rcontent = Page.content, Page.rcontent
   local left, right = Page.left, Page.right
   -- Anchor Listen / Unvoiced below whichever reaches lower: Page.icon (y = -60) or Page.sub bottom (-8px).
-  local lpTop = left.GetTop and tonumber(left:GetTop())
-  local iconBot = Page.icon and Page.icon.GetBottom and tonumber(Page.icon:GetBottom())
-  local subBot = Page.sub.GetBottom and tonumber(Page.sub:GetBottom())
+  local lpTop = left.GetTop and tonumber((left:GetTop()))
+  local iconBot = Page.icon and Page.icon.GetBottom and tonumber((Page.icon:GetBottom()))
+  local subBot = Page.sub.GetBottom and tonumber((Page.sub:GetBottom()))
   local underIcon = (lpTop and iconBot) and (lpTop - iconBot) or 60
   local titleH = math.max(18, tonumber(Page.title.GetStringHeight and Page.title:GetStringHeight()) or 18)
   local subText = Page.sub.GetText and Page.sub:GetText() or ""
@@ -704,7 +704,7 @@ function Page.Layout()
   Page.unvoiced:ClearAllPoints()
   Page.unvoiced:SetPoint("TOPLEFT", left, "TOPLEFT", PAD, -headBottom)
   Page.unvoiced:SetPoint("RIGHT", left, "RIGHT", -PAD - 8, 0)
-  local pillH = tonumber(Page.listen:GetHeight()) or 24
+  local pillH = tonumber((Page.listen:GetHeight())) or 24
   local unvoicedText = Page.unvoiced.GetText and Page.unvoiced:GetText() or ""
   local hasListen = Page.listen:IsShown()
   local unvoicedH = (not hasListen and unvoicedText ~= ""

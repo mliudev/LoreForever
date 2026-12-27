@@ -259,7 +259,7 @@ function Voice.OpenBook()
         if data and type(data.bookVoice) == "table" and type(data.clips) == "table" then
           for key, entry in pairs(data.bookVoice) do
             if type(key) == "string" and key:sub(1, #prefix) == prefix then
-              local n = tonumber(key:sub(#prefix + 1))
+              local n = tonumber((key:sub(#prefix + 1)))
               if n and n >= 1 and n <= BOOK_MOST_PAGES and n == math.floor(n) and not seen[n]
                   and type(entry) == "table" and isBookText(entry[1]) and type(entry[2]) == "string" and entry[2] ~= "" then
                 seen[n] = true

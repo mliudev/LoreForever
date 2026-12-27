@@ -86,7 +86,7 @@ end
 local function entryNumericId(key, e)
   local id = e and e.m and tonumber(e.m.id)
   if id and id > 0 then return id end
-  return tonumber(tostring(key or ""):match(":(%d+)$"))
+  return tonumber((tostring(key or ""):match(":(%d+)$")))
 end
 
 local function cardSubtitle(key, e, ck, disambigCtx, disambigId)
@@ -463,8 +463,8 @@ function BookCards.UpdateFigures()
     BookCards.ReleaseFigures()
     return
   end
-  local top = tonumber(sf:GetVerticalScroll()) or 0
-  local height = tonumber(sf:GetHeight()) or 0
+  local top = tonumber((sf:GetVerticalScroll())) or 0
+  local height = tonumber((sf:GetHeight())) or 0
   local bottom = height > 0 and top + height or math.huge
   local need = {}
   for _, c in ipairs(Book.cards or {}) do
@@ -497,8 +497,8 @@ function BookCards.Render(force)
   local layout = Book.layout
   if not (layout and layout.mode == "cards" and Book.Visible()) then return end
   local sf = Book.scroll
-  local top = sf and tonumber(sf:GetVerticalScroll()) or 0
-  local height = sf and tonumber(sf:GetHeight()) or 0
+  local top = sf and tonumber((sf:GetVerticalScroll())) or 0
+  local height = sf and tonumber((sf:GetHeight())) or 0
   local viewH = height > 0 and height or FALLBACK_VIEW_H
   local minTop, maxBottom = top - BUFFER, top + viewH + BUFFER
 

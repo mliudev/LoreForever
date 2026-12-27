@@ -462,7 +462,7 @@ function Road.RefreshSide()
   note:ClearAllPoints()
   note:SetPoint("TOPLEFT", l.content, "TOPLEFT", 6, -(y + 4))
   note:SetShown(chapters[1] ~= nil)
-  finish(l, n, chapters[1] and y + 4 + (tonumber(note:GetStringHeight()) or 28) + 6 or y)
+  finish(l, n, chapters[1] and y + 4 + (tonumber((note:GetStringHeight())) or 28) + 6 or y)
   l.sig, l.rowCount = sig, n
 end
 
@@ -501,7 +501,7 @@ local function ink(parent, font, role, justify)
 end
 
 local function textH(fs, fallback)
-  local h = fs.GetStringHeight and tonumber(fs:GetStringHeight())
+  local h = fs.GetStringHeight and tonumber((fs:GetStringHeight()))
   return (h and h > 0) and h or fallback or 14
 end
 
@@ -639,7 +639,7 @@ local function makeMap(c)
   c.wash:SetColorTexture(T.rgba(WASH))
   c.dots = CreateFrame("Frame", nil, m.surface)
   c.dots:SetAllPoints()
-  c.dots:SetFrameLevel((tonumber(m.surface:GetFrameLevel()) or 1) + 5)
+  c.dots:SetFrameLevel((tonumber((m.surface:GetFrameLevel())) or 1) + 5)
   c.dotPool = {}
   c.dots:SetScript("OnSizeChanged", function() Road.PlaceDots() end)
   c.map = m
@@ -722,7 +722,7 @@ local function build()
   local J = ns.Journey
   local p = CreateFrame("Frame", "LoreForeverRoadChapter", J.page)
   p:SetAllPoints()
-  p:SetFrameLevel((tonumber(J.page:GetFrameLevel()) or 1) + 5)
+  p:SetFrameLevel((tonumber((J.page:GetFrameLevel())) or 1) + 5)
   p:EnableMouse(true)   -- the timeline under it takes no clicks
   T.Parchment(p, "right")
   p:Hide()
@@ -1000,7 +1000,7 @@ end
 function Road.LayoutMoments(c, ck, zoneName, y, w)
   local p, J = c.frame, ns.Journey
   local engine = ns.UI.engine
-  local most, room = MOMENTS, tonumber(p:GetHeight())
+  local most, room = MOMENTS, tonumber((p:GetHeight()))
   if room and room > 0 then most = math.max(1, math.min(MOMENTS, math.floor((room - y - 19 - 26 - 8) / 34))) end
   local ch = J.Char and J.Char() or nil
   local mSig = table.concat({ tostring(ck), tostring(ch), ch and ch.events and #ch.events or 0,

@@ -7,6 +7,15 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.45.0 (2026-12-27)
+
+- Corrected lore in 1 entry.
+- Corrected lore in 2 entries.
+
+- **Full narration in Traditional Chinese, Russian, and Korean:** added voiced stories, quest dialogue, NPC gossip, and in-world books across all three languages.
+- **Smoother gameplay and playback stability:** fixed an add-on number-parsing error and improved pause handling and voice playback reliability.
+- **Fresh community lore updates:** added new community-contributed lines and accuracy fixes across zones and quests.
+
 ## 1.44.0 (2026-12-25)
 
 - Corrected lore in 2 entries.

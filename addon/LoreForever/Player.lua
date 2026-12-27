@@ -35,9 +35,9 @@ local ROW_GAP = 4
 local QUEUE_SEARCH_FROM = 6   -- the queue gets a search box once it holds more than this
 
 local function queuePaneWidth()
-  local w = UI.plView and tonumber(UI.plView:GetWidth()) or 0
+  local w = UI.plView and tonumber((UI.plView:GetWidth())) or 0
   if w <= 0 then
-    local fw = UI.frame and tonumber(UI.frame:GetWidth()) or 820
+    local fw = UI.frame and tonumber((UI.frame:GetWidth())) or 820
     w = fw - ((UI.CHAT_X or (SIDE_W + 14)) - 4) - (UI.BOOK_R or 36)
   end
   return math.max(320, w)
@@ -186,7 +186,7 @@ function UI.CreatePlaylist(view)
   local clear = PanelButton(view, "paper")
   clear:SetHeight(20)
   clear:SetText(L["Clear all"])
-  local cw = clear.GetTextWidth and tonumber(clear:GetTextWidth())
+  local cw = clear.GetTextWidth and tonumber((clear:GetTextWidth()))
   clear:SetWidth(math.max(66, math.min(140, (cw or 46) + 22)))   -- "Alles löschen" runs wider than the English
   clear:SetPoint("TOPRIGHT", view, "TOPRIGHT", -14, -117)
   clear:SetScript("OnClick", function() UI.QueueClearAll() end)
@@ -224,7 +224,7 @@ function UI.CreatePlaylist(view)
   local go = PanelButton(empty, "paper")
   go:SetHeight(24)
   go:SetText(L["Open Found"])
-  local gw = go.GetTextWidth and tonumber(go:GetTextWidth())
+  local gw = go.GetTextWidth and tonumber((go:GetTextWidth()))
   go:SetWidth(math.max(120, math.min(220, (gw or 96) + 24)))
   go:SetPoint("TOP", e2, "BOTTOM", 0, -16)
   go:SetScript("OnClick", function() UI.ShowTab("found") end)
@@ -326,7 +326,7 @@ function UI.RowTag(it, done, stopped)
   elseif it.flight then tag = L["Flying over"]
   elseif it.how == "arrival" then tag = L["You arrived"]
   elseif it.how == "book" then   -- the page it reads: the bar says so when another page is on screen (#4375)
-    local page = tonumber(tostring(it.id):match("#(%d+)$"))
+    local page = tonumber((tostring(it.id):match("#(%d+)$")))
     tag = page and string.format(L["Page %d"], page) or L["Book page"]
   elseif it.how == "gossip" then tag = L["Gossip"]
   elseif it.how == "recap" then tag = L["Storyline recap"]
@@ -390,7 +390,7 @@ local function updateNowBar(P)
   P.nowTrack:SetShown(show)
   P.nowFill:SetShown(show)
   if not show then return end
-  local w = tonumber(P.nowTrack:GetWidth()) or 0
+  local w = tonumber((P.nowTrack:GetWidth())) or 0
   if w <= 2 then w = math.max(100, queuePaneWidth() - 170) end
   P.nowFill:SetWidth(math.max(1, w * math.min(1, math.max(0, share))))
 end
@@ -401,7 +401,7 @@ function UI.RefreshPlaylist()
   -- Update contextual back button ("‹ Back to Found" etc.) and keep it neatly sized for every locale.
   local backText = queueBackLabel()
   P.close:SetText(backText)
-  local bw = P.close.GetTextWidth and tonumber(P.close:GetTextWidth())
+  local bw = P.close.GetTextWidth and tonumber((P.close:GetTextWidth()))
   P.close:SetWidth(math.max(76, math.min(240, (bw or 80) + 22)))
 
   local n, cur = #pl.items, pl.items[pl.pos]
@@ -452,13 +452,13 @@ function UI.RefreshPlaylist()
     local zt = UI.ZoneTarget and UI.ZoneTarget()
     local canZone = zt and zt.label and ns.Voice and ns.Voice.HasAudio and ns.Voice.HasAudio(zt.key)
     P.playZone:SetShown(canZone and true or false)
-    local gw = P.go.GetTextWidth and tonumber(P.go:GetTextWidth())
+    local gw = P.go.GetTextWidth and tonumber((P.go:GetTextWidth()))
     local goW = math.max(110, math.min(200, (gw or 90) + 24))
     P.go:SetWidth(goW)
     P.go:ClearAllPoints()
     if canZone then
       P.playZone:SetText(string.format(L["Play %s"], esc(zt.label)))
-      local pw = P.playZone.GetTextWidth and tonumber(P.playZone:GetTextWidth())
+      local pw = P.playZone.GetTextWidth and tonumber((P.playZone:GetTextWidth()))
       local playW = math.max(110, math.min(240, (pw or 110) + 24))
       P.playZone:SetWidth(playW)
       local totalW = playW + 10 + goW
@@ -498,7 +498,7 @@ function UI.RefreshPlaylist()
     local lbl, tip = UI.NowPlayLabelAndTip()
     P.nowPlay:SetText(lbl)
     P.nowPlay.tip = tip
-    local nw = P.nowPlay.GetTextWidth and tonumber(P.nowPlay:GetTextWidth())
+    local nw = P.nowPlay.GetTextWidth and tonumber((P.nowPlay:GetTextWidth()))
     P.nowPlay:SetWidth(math.max(64, math.min(130, (nw or 46) + 22)))
   end
 
@@ -726,7 +726,7 @@ end
 -- speaks ({ quest = id }), or a story or answer played by hand ({ key, idx }). The playlist's own item is in it.
 local function playerShows()
   if not (UI.speaking and UI.pl.state ~= "playing") then return nil end
-  local qid = tonumber(tostring(UI.playingId or ""):match("^questtext:(%d+):"))
+  local qid = tonumber((tostring(UI.playingId or ""):match("^questtext:(%d+):")))
   if qid then return { quest = qid } end
   local key, idx = UI.QueueRef({ key = UI.playingId, story = UI.playingStory })
   if key and UI.engine.db.entries[key] then return { key = key, idx = idx } end
@@ -769,16 +769,16 @@ local function menuQuestId(t, cur, last)
   local function qidFrom(v)
     if type(v) ~= "table" then return nil end
     return tonumber(v.quest)
-      or tonumber(tostring(v.id or ""):match("^questtext:(%d+):"))
-      or tonumber(tostring(v.key or ""):match("^quest:(%d+)#"))
-      or tonumber(tostring(v.id or ""):match("^quest:(%d+)#"))
-      or tonumber(tostring(v.story or ""):match("^quest:(%d+)$"))
+      or tonumber((tostring(v.id or ""):match("^questtext:(%d+):")))
+      or tonumber((tostring(v.key or ""):match("^quest:(%d+)#")))
+      or tonumber((tostring(v.id or ""):match("^quest:(%d+)#")))
+      or tonumber((tostring(v.story or ""):match("^quest:(%d+)$")))
   end
-  local q = qidFrom(t) or (UI.speaking and tonumber(tostring(UI.playingId or ""):match("^questtext:(%d+):")))
+  local q = qidFrom(t) or (UI.speaking and tonumber((tostring(UI.playingId or ""):match("^questtext:(%d+):"))))
     or qidFrom(cur)
   if q then return q end
   if lastMatches(t, cur, last) then
-    return tonumber(tostring(last.id or ""):match("^quest:(%d+)#"))
+    return tonumber((tostring(last.id or ""):match("^quest:(%d+)#")))
   end
   return nil
 end
@@ -896,7 +896,7 @@ local function playerMenu(p)
   for _, b in ipairs(m.items) do
     if b:IsShown() then
       visible[#visible + 1] = b
-      local tw = (T.TextWidth and T.TextWidth(b.text)) or (b.text.GetStringWidth and tonumber(b.text:GetStringWidth())) or 0
+      local tw = (T.TextWidth and T.TextWidth(b.text)) or (b.text.GetStringWidth and tonumber((b.text:GetStringWidth()))) or 0
       if tw and tw + 12 > maxW then maxW = math.ceil(tw + 12) end
     end
   end
@@ -927,7 +927,7 @@ local function placeMini(p)
     local point, rel, x, y = pos[1], pos[2] or pos[1], tonumber(pos[3]) or 0, tonumber(pos[4]) or 0
     local sw, sh = screenSize()
     if sw then
-      local w, h = tonumber(p:GetWidth()) or SIDE_W - 8, tonumber(p:GetHeight()) or PLAYER_H
+      local w, h = tonumber((p:GetWidth())) or SIDE_W - 8, tonumber((p:GetHeight())) or PLAYER_H
       local rx, ry = pointFraction(rel)
       local px, py = pointFraction(point)
       local left, bottom = rx * sw + x - px * w, ry * sh + y - py * h
@@ -1291,8 +1291,8 @@ end
 function UI.SetPlayerBar(p, share)
   p.fill:SetShown(share ~= nil)
   if share == nil then return end
-  local w = (tonumber(p:GetWidth()) or SIDE_W - 8) - 18
-  if p.mid then w = (tonumber(p.mid:GetWidth()) or 0) > 2 and tonumber(p.mid:GetWidth()) - 2 or w - 270 end
+  local w = (tonumber((p:GetWidth())) or SIDE_W - 8) - 18
+  if p.mid then w = (tonumber((p.mid:GetWidth())) or 0) > 2 and tonumber((p.mid:GetWidth())) - 2 or w - 270 end
   p.fill:SetWidth(math.max(1, w * math.min(1, math.max(0, share))))
 end
 
@@ -1339,7 +1339,7 @@ local function updatePlayer(p)
   local tfs = p.title.text
   tfs:SetFontObject(T.font.control)
   tfs:SetText(title)
-  local tw, room = T.TextWidth(tfs), tonumber(tfs:GetWidth())
+  local tw, room = T.TextWidth(tfs), tonumber((tfs:GetWidth()))
   local small = tw and room and room > 0 and tw > room
   if small then tfs:SetFontObject(T.font.label) end
   local twoLines = small and (T.TextWidth(tfs) or 0) > room
@@ -1351,7 +1351,7 @@ local function updatePlayer(p)
     -- The queue's line goes on its own full-width line under the buttons, its title cut first so the count and the
     -- reason stay whole; with nothing to say the line hides and the player keeps its height (Design Lead, #3600).
     local line = UI.QueueLine()
-    local room = (tonumber(p:GetWidth()) or SIDE_W - 8) - 20
+    local room = (tonumber((p:GetWidth())) or SIDE_W - 8) - 20
     if line then
       p.status:SetText(line)
       local limit = 40
@@ -1388,7 +1388,7 @@ local function updatePlayer(p)
   -- says "1 of 4". Design Lead, 11/4)
   p.queue:SetText(L["Playlist"])
   local qfs = p.queue.GetFontString and p.queue:GetFontString()
-  local tw = (qfs and T.TextWidth(qfs)) or (p.queue.GetTextWidth and tonumber(p.queue:GetTextWidth())) or 46
+  local tw = (qfs and T.TextWidth(qfs)) or (p.queue.GetTextWidth and tonumber((p.queue:GetTextWidth()))) or 46
   p.queue:SetWidth(math.max(72, math.ceil(tw + 28)))
   local open = (p.floating and UI.miniQueue and UI.miniQueue:IsShown())
     or (not p.floating and UI.plView and UI.plView:IsShown())

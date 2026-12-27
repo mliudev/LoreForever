@@ -139,10 +139,10 @@ function WN.Show()
       UI.Render(true)
       local scrollY = i == 1 and 0 or math.max(0, (m.y or 0) - 4)
       if UI.scroll and UI.scroll.SetVerticalScroll then
-        local range = UI.scroll.GetVerticalScrollRange and tonumber(UI.scroll:GetVerticalScrollRange()) or scrollY
+        local range = UI.scroll.GetVerticalScrollRange and tonumber((UI.scroll:GetVerticalScrollRange())) or scrollY
         UI.scroll:SetVerticalScroll(math.max(0, math.min(range, scrollY)))
         C_Timer.After(0, function()
-          local r = UI.scroll.GetVerticalScrollRange and tonumber(UI.scroll:GetVerticalScrollRange()) or scrollY
+          local r = UI.scroll.GetVerticalScrollRange and tonumber((UI.scroll:GetVerticalScrollRange())) or scrollY
           UI.scroll:SetVerticalScroll(math.max(0, math.min(r, scrollY)))
         end)
       end
