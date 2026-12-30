@@ -17,7 +17,7 @@
 # workflow never runs for it (its tag filter is v[0-9]*, and its prepare job would refuse a tag that doesn't match the
 # add-on's .toc anyway).
 name: Willo
-run-name: Willo ${{ inputs.version }}${{ !inputs.publish && ' (rehearsal)' || '' }}
+run-name: Willo ${{ inputs.version }}${{ inputs.promote_run_id != '' && format(' (promote {0})', inputs.platforms) || (!inputs.publish && ' (staged)' || '') }}
 
 on:
   workflow_dispatch:
@@ -33,9 +33,9 @@ on:
         required: false
         default: ''
       publish:
-        description: "Publish the release (off: build, sign and test-install only)"
+        description: "Publish the release (off: build, sign and stage artifact only; Windows publish requires promote_run_id)"
         type: boolean
-        default: true
+        default: false
       notary_submission_id:
         description: "Optional Apple notarization submission UUID override when retrying polling in this run"
         required: false
@@ -48,14 +48,34 @@ on:
           - win
           - mac
         default: both
+      promote_run_id:
+        description: "Staged willo.yml run ID whose signed artifact(s) to publish without rebuilding (required for Windows publish, LOR-1984)"
+        required: false
+        default: ''
+      promote_run_attempt:
+        description: "Current run_attempt of promote_run_id (preserves same_binding across split platform promotes and --finish)"
+        required: false
+        default: ''
+      expected_win_sha256:
+        description: "Required 64-hex SHA-256 of the exact signed Willo-Setup.exe verified by pre-exposure remote_willo_qa.py"
+        required: false
+        default: ''
+      qa_receipt_sha256:
+        description: "Required 64-hex SHA-256 of the passing pre-exposure remote-qa-summary.json receipt"
+        required: false
+        default: ''
+      expected_mac_sha256:
+        description: "Optional 64-hex SHA-256 of the staged Willo-mac.dmg when promoting Mac"
+        required: false
+        default: ''
 
 permissions:
   contents: write
   actions: read
 
-# Per version: a late Mac job of one release never holds the next release's run.
+# Per version & phase: promote runs never queue behind a long-running Mac build/notarization in the stage run.
 concurrency:
-  group: willo-release-${{ inputs.version }}
+  group: willo-release-${{ inputs.version }}-${{ inputs.promote_run_id != '' && format('promote-{0}', inputs.platforms) || 'build' }}
   cancel-in-progress: false
 
 env:
@@ -64,7 +84,7 @@ env:
 
 jobs:
   willo:
-    if: ${{ inputs.platforms != 'mac' }}
+    if: ${{ inputs.platforms != 'mac' && inputs.promote_run_id == '' }}
     runs-on: windows-latest
     # The release environment's signing login (Azure OIDC) and COMPANION_SOURCE_TOKEN, as the Release workflow's.
     environment: release
@@ -79,7 +99,12 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           VERSION: ${{ inputs.version }}
           REF: ${{ inputs.companion_ref }}
+          PUBLISH: ${{ inputs.publish }}
         run: |
+          if ($env:PUBLISH -eq 'true') {
+            "::error::Direct Windows publish without staged same-artifact pre-exposure QA is disabled (LOR-1984). Run publish=false first, verify signed Willo-Setup.exe on gcp-win-ci, then promote with promote_run_id + expected_win_sha256 + qa_receipt_sha256."
+            exit 1
+          }
           if ($env:VERSION -notmatch '^\d+\.\d+\.\d+$') { "::error::version must look like 0.37.0, not '$env:VERSION'"; exit 1 }
           if ($env:REF -notmatch '^[0-9a-f]{40}$') { "::error::companion_ref must be a full commit id"; exit 1 }
           # The tag reaches jq through env, not quotes: pwsh passed \" as two arguments, so this never matched before.
@@ -218,7 +243,7 @@ jobs:
   # release environment, or when Apple is still notarizing after 10 minutes, the job fails (red, so "Re-run failed jobs"
   # picks it up): Windows has gone out on its own already, and the site keeps the last Mac until this one lands.
   willo-mac:
-    if: ${{ inputs.platforms != 'win' }}
+    if: ${{ inputs.platforms != 'win' && inputs.promote_run_id == '' }}
     runs-on: macos-15
     environment: release
     timeout-minutes: 35
@@ -233,7 +258,13 @@ jobs:
         env:
           VERSION: ${{ inputs.version }}
           REF: ${{ inputs.companion_ref }}
+          PUBLISH: ${{ inputs.publish }}
+          PLATFORMS: ${{ inputs.platforms }}
         run: |
+          if [ "$PUBLISH" = "true" ] && [ "$PLATFORMS" != "mac" ]; then
+            echo "::error::Direct platforms=$PLATFORMS publish without staged pre-exposure QA is disabled (LOR-1984). Use publish=false to stage both platforms, or platforms=mac for Mac-only."
+            exit 1
+          fi
           [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::version must look like 0.37.0"; exit 1; }
           [[ "$REF" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::companion_ref must be a full commit id"; exit 1; }
       - id: go
@@ -372,12 +403,12 @@ jobs:
         if: steps.build.outputs.built == 'true'
         run: echo "ready=true" >> "$GITHUB_OUTPUT"
 
-  # Each platform publishes on its own, as soon as its build left a proof: Windows here, the Mac in publish-mac below.
-  # Both run scripts/publish_willo_platform.sh (release_staging.py willo-release), which creates the release or adds
-  # this platform's file to it, one at a time per version (the lock), so the two never rewrite the manifest at once.
+  # Each platform publishes on its own, as soon as its build left a proof (and for Windows, after exact-bytes
+  # pre-exposure signed QA on gcp-win-ci, LOR-1984): Windows here, the Mac in publish-mac below.
+  # Both run scripts/willo/publish_willo_platform.sh (release_staging.py willo-release), which creates the release or
+  # adds this platform's file to it, one at a time per version (the lock), so the two never rewrite the manifest at once.
   publish:
-    needs: willo
-    if: ${{ !cancelled() && inputs.platforms != 'mac' && needs.willo.result == 'success' && inputs.publish }}
+    if: ${{ !cancelled() && inputs.platforms != 'mac' && inputs.publish && inputs.promote_run_id != '' }}
     runs-on: ubuntu-24.04
     environment: release
     concurrency:
@@ -387,6 +418,19 @@ jobs:
       contents: write
       actions: read
     steps:
+      - name: Validate Windows promote inputs (LOR-1984)
+        env:
+          VERSION: ${{ inputs.version }}
+          REF: ${{ inputs.companion_ref }}
+          PROMOTE_RUN_ID: ${{ inputs.promote_run_id }}
+          EXPECTED_WIN_SHA256: ${{ inputs.expected_win_sha256 }}
+          QA_RECEIPT_SHA256: ${{ inputs.qa_receipt_sha256 }}
+        run: |
+          [[ "$VERSION" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "::error::invalid version '$VERSION'"; exit 1; }
+          [[ "$REF" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::invalid companion_ref '$REF'"; exit 1; }
+          [[ "$PROMOTE_RUN_ID" =~ ^[0-9]+$ ]] || { echo "::error::invalid promote_run_id '$PROMOTE_RUN_ID'"; exit 1; }
+          [[ "$EXPECTED_WIN_SHA256" =~ ^[0-9a-fA-F]{64}$ ]] || { echo "::error::Windows promote requires 64-hex expected_win_sha256"; exit 1; }
+          [[ "$QA_RECEIPT_SHA256" =~ ^[0-9a-fA-F]{64}$ ]] || { echo "::error::Windows promote requires 64-hex qa_receipt_sha256"; exit 1; }
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           sparse-checkout: scripts/willo
@@ -398,24 +442,72 @@ jobs:
           path: companion-src
           sparse-checkout: scripts/release_staging.py
           sparse-checkout-cone-mode: false
-      # Every attempt's, in folders of their own: a rerun of a failed job reuses the others' (the newest is taken).
+      # Download exact signed bytes from the staged run (zero rebuild, zero re-signing).
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           pattern: willo-${{ inputs.version }}-*
           path: dist/willo
+          run-id: ${{ inputs.promote_run_id }}
+          github-token: ${{ github.token }}
+      - name: Fetch trusted pre-exposure QA receipt from private repo (LOR-1984)
+        env:
+          VERSION: ${{ inputs.version }}
+          REF: ${{ inputs.companion_ref }}
+          SOURCE_RUN_ID: ${{ inputs.promote_run_id }}
+          SOURCE_RUN_ATTEMPT: ${{ inputs.promote_run_attempt }}
+        run: |
+          PROOF_ATTEMPT="$(python3 - dist/willo "$VERSION" "$SOURCE_RUN_ATTEMPT" <<'PY'
+          import json, pathlib, re, sys
+          root, ver, req_att = pathlib.Path(sys.argv[1]), sys.argv[2], sys.argv[3].strip()
+          pat = re.compile(rf"^[^/]+-{re.escape(ver)}-(\d+)$")
+          hits = sorted(((int(m.group(1)), e) for e in root.iterdir() if e.is_dir() and (m := pat.fullmatch(e.name))), key=lambda x: x[0]) if root.is_dir() else []
+          folder = hits[-1][1] if hits else root
+          proof = json.loads((folder / "willo-proof.json").read_text(encoding="utf-8-sig"))
+          att = str((proof.get("binding") or {}).get("runAttempt") or "").strip()
+          if not att.isdigit():
+              sys.exit(f"invalid proof runAttempt: {att!r}")
+          if hits and int(att) != hits[-1][0]:
+              sys.exit(f"proof runAttempt ({att}) != artifact folder attempt ({hits[-1][0]})")
+          if req_att and (not req_att.isdigit() or int(req_att) < int(att)):
+              sys.exit(f"promote_run_attempt ({req_att}) < proof runAttempt ({att})")
+          print(att)
+          PY
+          )"
+          QA_TAG="willo-qa-pass-${SOURCE_RUN_ID}-a${PROOF_ATTEMPT}"
+          git -C companion-src fetch --no-tags --depth=1 origin "+refs/tags/${QA_TAG}:refs/tags/${QA_TAG}"
+          TAG_COMMIT="$(git -C companion-src rev-parse --verify "refs/tags/${QA_TAG}^{commit}")"
+          if [ "${TAG_COMMIT,,}" != "${REF,,}" ]; then
+            echo "::error::Trusted QA tag ${QA_TAG} points to ${TAG_COMMIT}, not companion_ref ${REF}"
+            exit 1
+          fi
+          mkdir -p dist/qa
+          python3 - companion-src "$QA_TAG" dist/qa/remote-qa-summary.json <<'PY'
+          import pathlib, subprocess, sys
+          repo, tag, out = sys.argv[1:4]
+          raw = subprocess.check_output(["git", "-C", repo, "cat-file", "tag", f"refs/tags/{tag}"])
+          sep = raw.find(b"\n\n")
+          if sep < 0:
+              sys.exit(f"malformed annotated tag {tag}")
+          pathlib.Path(out).write_bytes(raw[sep + 2:])
+          PY
       - name: Publish Willo-Setup.exe ${{ inputs.version }} (not Latest)
         env:
           GH_TOKEN: ${{ github.token }}
           NOTES: ${{ inputs.notes }}
           REF: ${{ inputs.companion_ref }}
-          RELEASE_STAGING_PY: companion-src/scripts/release_staging.py
+          RELEASE_STAGING_PY: scripts/willo/release_staging.py
           VERSION: ${{ inputs.version }}
           SIGNED: ${{ vars.SIGNING_PROFILE != '' }}
+          SOURCE_RUN_ID: ${{ inputs.promote_run_id }}
+          SOURCE_RUN_ATTEMPT: ${{ inputs.promote_run_attempt }}
+          EXPECTED_SHA256: ${{ inputs.expected_win_sha256 }}
+          QA_RECEIPT_FILE: dist/qa/remote-qa-summary.json
+          QA_RECEIPT_SHA256: ${{ inputs.qa_receipt_sha256 }}
         run: bash scripts/willo/publish_willo_platform.sh win dist/willo willo-proof.json Willo-Setup.exe
 
   publish-mac:
     needs: willo-mac
-    if: ${{ !cancelled() && inputs.platforms != 'win' && needs.willo-mac.outputs.ready == 'true' && inputs.publish }}
+    if: ${{ !cancelled() && inputs.platforms != 'win' && inputs.publish && ((inputs.promote_run_id != '' && needs.willo-mac.result == 'skipped') || (inputs.promote_run_id == '' && needs.willo-mac.result == 'success' && needs.willo-mac.outputs.ready == 'true')) }}
     runs-on: ubuntu-24.04
     environment: release
     concurrency:
@@ -437,15 +529,26 @@ jobs:
           sparse-checkout: scripts/release_staging.py
           sparse-checkout-cone-mode: false
       - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        if: ${{ inputs.promote_run_id == '' }}
         with:
           pattern: mac-${{ inputs.version }}-*
           path: dist/mac
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
+        if: ${{ inputs.promote_run_id != '' }}
+        with:
+          pattern: mac-${{ inputs.version }}-*
+          path: dist/mac
+          run-id: ${{ inputs.promote_run_id }}
+          github-token: ${{ github.token }}
       - name: Publish Willo-mac.dmg ${{ inputs.version }} (not Latest)
         env:
           GH_TOKEN: ${{ github.token }}
           NOTES: ${{ inputs.notes }}
           REF: ${{ inputs.companion_ref }}
-          RELEASE_STAGING_PY: companion-src/scripts/release_staging.py
+          RELEASE_STAGING_PY: scripts/willo/release_staging.py
           VERSION: ${{ inputs.version }}
           SIGNED: ${{ vars.SIGNING_PROFILE != '' }}
+          SOURCE_RUN_ID: ${{ inputs.promote_run_id }}
+          SOURCE_RUN_ATTEMPT: ${{ inputs.promote_run_attempt }}
+          EXPECTED_SHA256: ${{ inputs.expected_mac_sha256 }}
         run: bash scripts/willo/publish_willo_platform.sh mac dist/mac mac-proof.json Willo-mac.dmg
