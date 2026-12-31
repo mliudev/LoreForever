@@ -490,18 +490,56 @@ def core(zip_path: Path, outdir: Path, projects: list[dict]) -> tuple[Path, dict
 
 # --- the projects' own files ---------------------------------------------------------------------------------------
 
-def changelog(version: str, parts: list[tuple[str, str, int]], before: dict | None) -> str:
+def _legacy_built_for(version: str) -> str | None:
+    """Only legacy coupled 4-part pack versions (< 2.0.0, e.g. 1.45.0.2) encode core in their first 3 segments."""
+    parsed = parse_version(version)
+    if parsed and len(parsed) == 4 and parsed[0] < 2:
+        return ".".join(str(x) for x in parsed[:3])
+    return None
+
+
+def _entry_built_for(entry: dict | None, doc: dict | None = None, *, fallback_version: str = "",
+                     toc: Path | None = None) -> str | None:
+    for src in (entry, doc):
+        if isinstance(src, dict):
+            for key in ("built_for", "core"):
+                raw = src.get(key)
+                if isinstance(raw, str):
+                    cleaned = raw.strip().removeprefix("v")
+                    p = parse_version(cleaned)
+                    if p and len(p) == 3:
+                        return ".".join(str(x) for x in p)
+    legacy = _legacy_built_for(fallback_version)
+    if legacy:
+        return legacy
+    core_toc = toc or CORE_TOC
+    if core_toc.is_file():
+        try:
+            v = toc_field(core_toc, "Version").strip().removeprefix("v")
+            p = parse_version(v)
+            if p and len(p) == 3:
+                return ".".join(str(x) for x in p)
+        except Failure:
+            pass
+    return None
+
+
+def changelog(version: str, parts: list[tuple[str, str, int]], before: dict | None, *,
+              built_for: str | None = None) -> str:
     """The upload's notes: what's in it, with the change in each part's count since the last upload."""
     if all(f.startswith("LoreForever_Lang_") for f, _, _ in parts):
-        built_for = ".".join(version.split(".")[:3])   # 1.9.0.2: the second update since 1.9.0, built for it
-        heading = (f"Translations update {version}, for Lore Forever {built_for}." if version != built_for
+        target = built_for or _legacy_built_for(version)
+        heading = (f"Translations update {version}, for Lore Forever {target}." if target and version != target
                    else f"Translations for Lore Forever {version}.")
         return "\n".join([heading, "",
                           *[f"- {title}" for _, title, _ in parts], "",
                           "Needs Lore Forever (the CurseForge app installs it too). In game, type /reload after "
                           "installing, then choose your language in Options."])
     total = sum(n for _, _, n in parts)
-    lines = [f"Narration for Lore Forever {version}: {total:,} recordings.", ""]
+    heading = (f"Narration {version} (for Lore Forever {built_for}): {total:,} recordings."
+               if built_for and version != built_for
+               else f"Narration for Lore Forever {version}: {total:,} recordings.")
+    lines = [heading, ""]
     for folder, title, n in parts:
         was = (before or {}).get(folder)
         diff = "" if was is None or was == n else f" ({n - was:+,})"
@@ -1146,7 +1184,7 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
         manifest_ver = doc.get("version") if parse_version(doc.get("version")) else (
             newest[len("narration-"):-len(".json")] if newest.startswith("narration-") and newest.endswith(".json") else ""
         )
-        groups, pre_steps, absent, want, want_meta, project_versions = {}, {}, [], {}, {}, {}
+        groups, pre_steps, absent, want, want_meta, project_versions, project_built_for = {}, {}, [], {}, {}, {}, {}
         for p in todo:
             if p.get("bundle"):
                 continue
@@ -1154,15 +1192,20 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
             if r2_ver:
                 version = r2_ver
                 known_fp = None
+                built_for = _entry_built_for(None, doc, fallback_version=version, toc=toc)
             else:
                 mine = [zips[s] for s in sources(p) if s in zips]
                 if len(mine) < len(sources(p)):   # a file from some of its downloads would drop the others' narration
                     absent.append({"project": p, "absent": f"{', '.join(s for s in sources(p) if s not in zips)} not in "
                                    f"{newest} (it still ships with the add-on's releases)", "action": "absent"})
                     continue
-                version = max((e["version"] for e in mine), key=parse_version)
+                newest_entry = max(mine, key=lambda e: parse_version(e["version"]) or ())
+                version = newest_entry["version"]
                 known_fp = _manifest_project_fingerprint(p, zips)
+                built_for = _entry_built_for(newest_entry, doc, fallback_version=version, toc=toc)
             project_versions[p["key"]] = version
+            if built_for:
+                project_built_for[p["key"]] = built_for
             last = state.get(str(p.get("id") or ""))
             if is_older_version(version, last):
                 pre_steps.setdefault(version, []).append({"project": p, "action": "older", "last": last})
@@ -1250,8 +1293,13 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
         for version in sorted(set(pre_steps) | set(groups), key=lambda v: (parse_version(v) or (), v)):
             steps = list(pre_steps.get(version, []))
             if version in groups:
-                steps.extend(plan(prepare(groups[version], source_dir, Path(tmp, "files", version), version, projects,
-                                          toc=toc), state, now=now, version=version))
+                prepared = plan(prepare(groups[version], source_dir, Path(tmp, "files", version), version, projects,
+                                        toc=toc), state, now=now, version=version)
+                for s in prepared:
+                    bf = project_built_for.get(s["project"]["key"])
+                    if bf:
+                        s["built_for"] = bf
+                steps.extend(prepared)
             failed |= send(steps, projects, state, version, token, args.dry_run, source=NARRATION_TAG, toc=toc)
         return failed
 
@@ -1296,11 +1344,14 @@ def upload_languages(args, todo: list[dict], projects: list[dict], token: str, *
                 names.discard(newest(names))
             manifest_path = source_dir / (newest(names) or "manifest.json")
             manifest = (whole(manifest_path) or {}) if manifest_path.is_file() else {}
-        groups, absent = {}, []
+        groups, absent, project_built_for = {}, [], {}
         for p in todo:
             entry = manifest.get(project_locale(p) or "")
             if entry and entry.get("version"):
                 groups.setdefault(entry["version"], []).append(p)
+                bf = _entry_built_for(entry, None, fallback_version=entry["version"], toc=toc)
+                if bf:
+                    project_built_for[p["key"]] = bf
             else:
                 absent.append({"project": p, "absent": "no released pack (publish-language-packs.sh)", "action": "absent"})
         if args.from_release:
@@ -1311,9 +1362,13 @@ def upload_languages(args, todo: list[dict], projects: list[dict], token: str, *
                              expected_sha256=entry.get("sha256"))
         failed = send(absent, projects, state, "", token, args.dry_run, source=LANGUAGES_TAG, state_file="languages.json",
                       toc=toc)
-        for version, group in sorted(groups.items()):
+        for version, group in sorted(groups.items(), key=lambda kv: (parse_version(kv[0]) or (), kv[0])):
             steps = plan(prepare(group, source_dir, Path(tmp, "files", version), version, projects, toc=toc), state,
                          version=version)
+            for s in steps:
+                bf = project_built_for.get(s["project"]["key"])
+                if bf:
+                    s["built_for"] = bf
             failed |= send(steps, projects, state, version, token, args.dry_run, source=LANGUAGES_TAG,
                            state_file="languages.json", toc=toc)
         return failed
@@ -1353,7 +1408,8 @@ def send(steps: list[dict], projects: list[dict], state: dict, version: str, tok
             for s in todo:
                 p, parts = s["project"], contents(s["zip"])
                 notes = (bundle_changelog(p, projects) if p.get("bundle")
-                         else changelog(version, parts, (s["last"] or {}).get("counts")))
+                         else changelog(version, parts, (s["last"] or {}).get("counts"),
+                                        built_for=s.get("built_for")))
                 meta = metadata(p, projects, version, game, notes)
                 if dry_run:
                     print(f"{p['key']}: would upload {s['zip'].name} ({s['zip'].stat().st_size // MB} MB) to CurseForge "

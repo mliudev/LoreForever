@@ -206,7 +206,7 @@ def fetch_narration_and_smoke(voices_url, repo, packs_dir, manifest_out, *, held
     manifest_name = latest.get('manifest')
     manifest_sha = latest.get('sha256')
     manifest_size = latest.get('size')
-    if (not isinstance(nm_version, str) or not re.fullmatch(r'\d+\.\d+\.\d+\.\d+', nm_version)
+    if (not isinstance(nm_version, str) or not re.fullmatch(r'\d+\.\d+\.\d+(?:\.\d+)?', nm_version)
             or manifest_name != f'narration-{nm_version}.json'
             or not isinstance(manifest_sha, str) or not re.fullmatch(r'[0-9a-f]{64}', manifest_sha)):
         raise ValueError('Invalid narration-latest.json pointer fields')
@@ -295,7 +295,7 @@ def _add_manifest_downloads(packs, output, result, narration_manifest, voices_ur
     if not isinstance(nm_data, dict) or not isinstance(nm_data.get('zips'), dict):
         raise ValueError('Invalid narration manifest schema')
     nm_version = nm_data.get('version')
-    if not isinstance(nm_version, str) or not re.fullmatch(r'\d+\.\d+\.\d+\.\d+', nm_version):
+    if not isinstance(nm_version, str) or not re.fullmatch(r'\d+\.\d+\.\d+(?:\.\d+)?', nm_version):
         raise ValueError('Invalid narration manifest version: ' + repr(nm_version))
     result['narrationManifest'] = f'narration-{nm_version}.json'
     result['narrationVersion'] = nm_version
