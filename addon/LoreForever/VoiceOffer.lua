@@ -12,6 +12,104 @@ local VoiceOffer = {}
 ns.VoiceOffer = VoiceOffer
 
 local function S() return LoreForeverDB.settings end
+local function sameLang(a, b) return (a or "enUS"):sub(1, 2) == (b or "enUS"):sub(1, 2) end
+
+-- True when loreforeverwow.com/downloads has live house voice packs for `locale` (from ns.DB.livePacks).
+function VoiceOffer.HasLocaleDownloads(locale)
+  local live = ns.DB and ns.DB.livePacks
+  if type(live) ~= "table" or type(locale) ~= "string" or sameLang(locale, "enUS") then return false end
+  return (live["LoreForever_Voice_Default_" .. locale] or live["LoreForever_Voice_Female_" .. locale]) and true or false
+end
+
+-- Non-English locale to pre-select on /downloads?lang=<locale>, or nil for ordinary English sessions / editions.
+function VoiceOffer.TargetLocale()
+  if ns.lang and ns.lang.edition then return nil end
+  local reading = (ns.Voice and ns.Voice.ReadingLocale and ns.Voice.ReadingLocale()) or (ns.lang and ns.lang.locale) or "enUS"
+  if not sameLang(reading, "enUS") then return reading end
+  local wanted = ns.Lang and ns.Lang.Wanted and ns.Lang.Wanted()
+  if wanted and not sameLang(wanted, "enUS") and VoiceOffer.HasLocaleDownloads(wanted) then return wanted end
+  return nil
+end
+
+-- Downloads page URL: pre-selects the player's foreign language when applicable, stays bare for English.
+function VoiceOffer.DownloadsUrl(locale)
+  local base = (ns.Voice and ns.Voice.DOWNLOADS) or "loreforeverwow.com/downloads"
+  local loc = locale or VoiceOffer.TargetLocale()
+  if loc and not sameLang(loc, "enUS") then return base .. "?lang=" .. loc end
+  return base
+end
+
+-- True when any installed voice pack belongs to `locale` (exact match so esES/esMX and zhCN/zhTW stay distinct).
+local function hasVoiceForLocale(locale)
+  if not (ns.Packs and ns.Packs.List) then return false end
+  for _, rec in ipairs(ns.Packs.List("voice")) do
+    if rec.locale == locale and rec.loadable ~= false and not rec.name:find("_Transport_", 1, true) then return true end
+  end
+  return false
+end
+
+-- Foreign-language equivalent of Voice.PackGaps: compares installed packs against all live packs for (base, locale)
+-- in ns.DB.livePacks so partial CurseForge installs never falsely read "Complete" and trigger the Willo 1-click tip.
+function VoiceOffer.ForeignPackGaps(base, locale)
+  local live = ns.DB and ns.DB.livePacks
+  if type(live) ~= "table" or type(base) ~= "string" or type(locale) ~= "string" then return nil end
+  local tail = "_" .. locale
+  local total, missing = 0, 0
+  for folder, ok in pairs(live) do
+    if ok and folder:sub(1, #base) == base and folder:sub(-#tail) == tail then
+      local mid = folder:sub(#base + 1, #folder - #tail)
+      if mid == "" or mid:sub(1, 1) == "_" then
+        total = total + 1
+        if not (ns.Packs and ns.Packs.Get(folder)) then missing = missing + 1 end
+      end
+    end
+  end
+  if total == 0 then return nil end
+  if missing == 0 then return {}, nil end
+  return { string.format(L["More packs at %s"], VoiceOffer.DownloadsUrl(locale)) }, nil
+end
+
+-- Foreign-language equivalent of Voice.StoryDownload: resolves the authoritative localized pack part from
+-- ns.DB.localeClipPack (pack_builder.LOCALE_MORE + localePack overrides) / ns.DB.clipPack, falling back to the
+-- locale's base pack only when that locale doesn't ship a split pack for the part (e.g. single-pack ukUA).
+function VoiceOffer.ForeignStoryDownload(voice, locale, key)
+  local live = ns.DB and ns.DB.livePacks
+  if type(live) ~= "table" or type(voice) ~= "string" or type(locale) ~= "string" then return false end
+  if not (ns.DB.clipHash and ns.DB.clipHash[key]) then return false end
+  local function need(folder) return live[folder] and not (ns.Packs and ns.Packs.Get(folder)) end
+  local part = ns.DB.localeClipPack and ns.DB.localeClipPack[key]
+  if part == nil then part = ns.DB.clipPack and ns.DB.clipPack[key] end
+  if type(part) == "string" then
+    local split = voice .. "_" .. part .. "_" .. locale
+    if live[split] then return need(split) and true or false end
+  end
+  return need(voice .. "_" .. locale) and true or false
+end
+
+-- True when a foreign-language player lacks voice packs in their language (keeps Options' Willo tip visible).
+function VoiceOffer.HasForeignGaps()
+  local loc = VoiceOffer.TargetLocale()
+  return loc and VoiceOffer.HasLocaleDownloads(loc) and not hasVoiceForLocale(loc) or false
+end
+
+-- Once per account per foreign locale: tell players on a foreign WoW client with zero voice packs for their language
+-- where to download them (respecting Narration pack hints, narration off, and contributor editions).
+function VoiceOffer.NoticeForeignClient()
+  if ns.lang and ns.lang.edition then return end
+  if ns.Voice and (ns.Voice.toldLanguage or (ns.Voice.LanguageGap and ns.Voice.LanguageGap())) then return end
+  local s = S()
+  if not s or s.packHints == false then return end
+  if ns.Voice and ns.Voice.Current and ns.Voice.Current() == "none" then return end
+  local loc = VoiceOffer.TargetLocale()
+  if not (loc and VoiceOffer.HasLocaleDownloads(loc)) then return end
+  if hasVoiceForLocale(loc) then return end
+  if s.foreignVoiceNoted == loc then return end
+  s.foreignVoiceNoted = loc
+  local name = (ns.Voice and ns.Voice.LanguageName and ns.Voice.LanguageName(loc)) or loc
+  ns.Voice._say(string.format(
+    L["%s voices are free at %s (or install all packs in one click with Willo: /lore willo)."],
+    name, VoiceOffer.DownloadsUrl(loc)))
+end
 
 function VoiceOffer.Enabled() return S().voiceOffers ~= false end
 
@@ -76,7 +174,7 @@ local function createBox()
   eb:SetAutoFocus(false)
   T.SetChatFont(eb)
   local function fill()
-    eb:SetText(ns.Voice.DOWNLOADS)
+    eb:SetText(VoiceOffer.DownloadsUrl())
     eb:SetCursorPosition(0)
     eb:HighlightText()
   end

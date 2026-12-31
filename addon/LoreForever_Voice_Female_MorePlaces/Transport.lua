@@ -1,6 +1,22 @@
 local P = LoreForeverPacks.Begin("LoreForever_Voice_Female_MorePlaces")
 P.transportVersion = 1
 P.transport = {}
+P.transport["dungeon:hyjal-summit"] = {
+  hash = "c2db13",
+  fullHash = "c2db13",
+  text = "Hyjal Summit. High atop Mount Hyjal, Hyjal Summit has fallen to the Wild King and his Blackthorne Pact. Twenty champions must breach thirteen perilous encounters to break the apostate druids' grip on the sacred heights. Bitter over losing their immortality at the end of the Third War, apostate druids rallied behind a figure calling himself the Wild King. His Blackthorne Pact seized Hyjal Summit and forged soul-prisons with the Ashen Reign to siphon power from Azeroth's Wild Gods.\n\nLoyal Guardians of Hyjal hold the perimeter below, knowing that if the Wild King is not stopped, Mount Hyjal's natural balance may shatter. Great war bands of twenty heroes face Bandalar at the entrance before the mountain opens into branching paths. Along the western route wait the Time-Lost Battalion, Old Gloomlurker and Kathris the Haunted. The central way pits defenders against Elder Minderel, the Council of Thorns and The Wild King.\n\nTo the east stand Ancient of Decay, Sylvestris Dusksong and Gharalis the Abyssal. High above, Anara Chillwind and Tracker Stillwind bar the upper ascent toward Nythus the Dreambound. Victory over all thirteen wins the title Conqueror of the Wilds.",
+  ["1"] = {
+    {file = "Audio/Transport/full_dungeon_hyjal-summit-dbdca297e6d3e203a11e/1-0000.mp3", duration = 88.1371429, start = 0},
+  },
+}
+P.transport["dungeon:the-barrow-deeps"] = {
+  hash = "96d517",
+  fullHash = "96d517",
+  text = "The Barrow Deeps. Beneath Mount Hyjal, The Barrow Deeps wind through ancient prisons where madness now stirs. Ten champions gather to face eight formidable foes while the Watchers outside ask for help restoring order below. For ten thousand years, Illidan Stormrage lay chained in these subterranean halls until Tyrande Whisperwind freed him during the Third War. Generations of Druids of the Claw also slumbered here in bear form, bound to the Emerald Dream.\n\nToday, the Watchers guard the approach under Nelanna Keeneye. She grants shelter to newcomers yet withholds full aid unless they brave the caverns to restore order. Only well-armed bands of ten heroes survive the warrens deep beneath the mountain. Amethrax and Chillhowl prowl the outer passages alongside Elder Tangleclaw. Khalith the Dreadspinner and the Well of Sorrow wait deeper in the hollowed caverns.\n\nBehind the sealed vault stand Del'lynar Songwood, Sonya Darkhallow and the twin threat of Ravus and Darlissa. Those who defeat all eight earn the title Conqueror of the Deeps.",
+  ["1"] = {
+    {file = "Audio/Transport/full_dungeon_the-barrow-deeps-3a81b64539473232306b/1-0000.mp3", duration = 75.3371429, start = 0},
+  },
+}
 P.transport["subzone:agmond-s-end"] = {
   hash = "43c5d2",
   fullHash = "43c5d2",
@@ -55,6 +71,14 @@ P.transport["subzone:balia-mah-ruins"] = {
   text = "Balia'mah Ruins. Skullsplitter warriors hold the Balia'mah Ruins in northern Stranglethorn Vale. Across the river east of Grom'gol Base Camp, the old Gurubashi settlement's stone tiers crumble under the jungle. Balia'mah's stone terraces recall the Gurubashi Empire, which once ruled much of the southern Eastern Kingdoms. When its ancient capital fell, Gurubashi lands split among warring factions. Now the Skullsplitter tribe holds the ruins. They defend them from beasts, ogres from the Mosh'Ogg mound, and outsiders crossing the river.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_balia-mah-ruins-89ec8b600696afc7e088/1-0000.mp3", duration = 35.6571429, start = 0},
+  },
+}
+P.transport["subzone:barkskin-burrow"] = {
+  hash = "3623bc",
+  fullHash = "3623bc",
+  text = "Barkskin Burrow. Deep in Mount Hyjal, Barkskin Burrow shelters the last uncorrupted furbolgs on the mountain. Unlike the Deadwood tribe, the Barkskin still stand free of demonic rot, though they guard their home fiercely against outsiders. Winding earthen tunnels beneath the mountain trees house the Barkskin tribe. Elder Mistpaw and Elder Pinespeaker counsel their kin to honor the mountain and heed what it says. Warriors such as Brerufa stand watch at the approach, wary of tricks from strangers.\n\nOutsiders find cold welcomes at first, yet patience opens the burrow's doors. Travelers win trust by bringing bear berries for Osi Mistpaw, gathering Moonveil Moss for Suma Mossmane, and driving back Deadwood raiders.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_barkskin-burrow-a444f0901d70e869fbdf/1-0000.mp3", duration = 50.1812245, start = 0},
   },
 }
 P.transport["subzone:bay-of-storms"] = {
@@ -449,6 +473,14 @@ P.transport["subzone:corrahn-s-dagger"] = {
     {file = "Audio/Transport/full_subzone_corrahn-s-dagger-e73354c0a11c22994eb6/1-0000.mp3", duration = 25.1559184, start = 0},
   },
 }
+P.transport["subzone:cradle-of-tranquility"] = {
+  hash = "c60db8",
+  fullHash = "c60db8",
+  text = "Cradle of Tranquility. High in Mount Hyjal, the Cradle of Tranquility holds scarred ruins beside mountain waters. Burned Alliance buildings and a wrecked lumbermill recall the Third War, while an old bridge hides a crow effigy. Near a quiet fishing pond, the charred remains of an Alliance lumbermill mark where defenders built fortifications during the war. Burned timber and rusted nails still litter the ground and supply scouts such as Johun Dillas.\n\nAcross the gorge, an old bridge overlooks the hollow. Touching the crow effigy set upon its stone calls forth Jereman, the mischievous Wild God known to mortals as the Queen of Corvids.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_cradle-of-tranquility-3e4d29b0bc41aafe9b5e/1-0000.mp3", duration = 43.6244898, start = 0},
+  },
+}
 P.transport["subzone:crown-guard-tower"] = {
   hash = "52760c",
   fullHash = "52760c",
@@ -511,6 +543,14 @@ P.transport["subzone:dabyrie-s-farmstead"] = {
   text = "Dabyrie's Farmstead. In northern Arathi, the Dabyries keep their farm against the dangers around them. Kenata Dabyrie holds fast with her sons, loyal to Stromgarde and the Alliance in a realm broken by the Third War. Kenata Dabyrie does not keep the land alone. Fardel and Marcel work the fields while a local family militia guards the grounds. Few human homesteads still endure in the broken kingdom of Stromgarde. Aggressive wildlife and bandits threaten the farm, and the Forsaken press from the north. The Dabyries keep their home in a land where few human settlements remain.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_dabyrie-s-farmstead-980e753c006a3d9d1a43/1-0000.mp3", duration = 41.3257143, start = 0},
+  },
+}
+P.transport["subzone:dae-gun"] = {
+  hash = "2ddef5",
+  fullHash = "2ddef5",
+  text = "Dae'gun. Along the road to Hyjal's summit, Dae'gun's ruined Horde stronghold lies under demonic rule. Tattered banners mark where warriors fell beside Azgalor's ashes while Burning Legion forces hold the stones. During the Battle of Mount Hyjal, Horde defenders fought fiercely along this mountain ridge. Azgalor fell here during the war and left his ashes in the center of the ruins. Felguard Sentinels and Defiling Hounds now prowl among fallen Horde flags.\n\nTwo lone fighters refuse to yield the ground. Blademaster Yashiro lights bonfires to draw out demon commanders, while Maerion Thaelemaches strikes from a crumbling mage tower above the ash.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_dae-gun-fbeeccd366f4ca0964e5/1-0000.mp3", duration = 45.844898, start = 0},
   },
 }
 P.transport["subzone:dalaran"] = {
@@ -607,6 +647,14 @@ P.transport["subzone:deadmines"] = {
   text = "Deadmines. Beneath ruined Moonbrook, the Deadmines lie quiet, though rumors speak of danger in their forgotten shafts. Once the greatest gold producer in human lands, the mines fell silent during the First War. Gold once poured from the Deadmines, the richest mines in human lands. Whitestone oak supplied their timber and supports. When the orcish Horde pushed north, the miners fled in haste.\n\nDuring the First War, Sir Anduin Lothar entered the treacherous depths to recover the sacred Tome of Divinity. Subterranean ogres held him captive for twenty months before rescuers freed him. After the kingdom fell, the shafts went quiet, and people came to say they were cursed.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_deadmines-120e47fc4835f446064d/1-0000.mp3", duration = 50.6253061, start = 0},
+  },
+}
+P.transport["subzone:deadwood-den"] = {
+  hash = "f9ce93",
+  fullHash = "f9ce93",
+  text = "Deadwood Den. Inside Deadwood Den, corrupted furbolgs brew foul magic and hold Barkskin captives. Chieftain Deeproar commands wardens and death mystics from dark tunnels around a tainted pool, while a pure snowmelt pond lies outside. Unlike the Barkskin tribe, the Deadwood gave way to rage and fel corruption. Inside their den, Deadwood Death Mystics tend bubbling cauldrons and foul the water flowing from the cavern depths. Heavily armed wardens guard iron cages holding Barkskin mothers and cubs.\n\nBarkskin warriors call on travelers to strike at the den's heart. Slaying the mystics, purifying the water, and bringing down Chieftain Deeproar eases the pressure on the mountain's true guardians.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_deadwood-den-3fd51a230e54fce5a6fa/1-0000.mp3", duration = 51.0171429, start = 0},
   },
 }
 P.transport["subzone:deadwood-village"] = {
@@ -785,6 +833,14 @@ P.transport["subzone:eastwall-tower"] = {
     {file = "Audio/Transport/full_subzone_eastwall-tower-1d638244016872e3372a/1-0000.mp3", duration = 47.7518367, start = 0},
   },
 }
+P.transport["subzone:elderwild"] = {
+  hash = "c1cc14",
+  fullHash = "c1cc14",
+  text = "Elderwild. Tucked in northwestern Mount Hyjal, Elderwild shelters veterans stranded since the Third War. Alliance and Horde survivors built walls from scrap and held out for five years against Scourge raids. When the Battle of Mount Hyjal ended, pockets of Alliance and Horde soldiers remained cut off in the northwest hills. Led by figures such as Sefira Everbright and Ortak Lomgok, they raised tents and stone walls from whatever they could salvage. Crafters such as Trigg Ironhand, Hnaz Blunderflame, and Zet'gan keep weapons and armor mended.\n\nFor five years, Scourge remnants raided their gates while druids at the summit stayed silent by Fandral's order. Today, fresh travelers finally bring word and aid from below.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_elderwild-a965a1e24166df00860f/1-0000.mp3", duration = 53.3681633, start = 0},
+  },
+}
 P.transport["subzone:eldreth-row"] = {
   hash = "9a4861",
   fullHash = "9a4861",
@@ -839,6 +895,14 @@ P.transport["subzone:feathermoon-stronghold-classic"] = {
   text = "Feathermoon Stronghold. On Sardor Isle, Feathermoon Stronghold guards Feralas's western shore. General Shandris Feathermoon established it as the Alliance's main staging ground and military anchor in southern Kalimdor. Feathermoon Stronghold guards Sardor Isle, just off the Forgotten Coast. General Shandris Feathermoon built the fortress to carry Sentinel power deep into southern Kalimdor. Tyrande Whisperwind has trusted Shandris as her lieutenant for ten thousand years. The island shields the stronghold from beasts, ogres, and Horde forces crossing mainland Feralas. Boats and hippogryphs link Feathermoon Stronghold to the mainland and distant Alliance hubs. A passenger boat crosses the channel between Sardor Isle and the Forgotten Coast dock. For longer journeys, a hippogryph roost connects the stronghold with Thalanaar on the Thousand Needles border, Nijel's Point in the Desolace highlands, and Auberdine in the north.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_feathermoon-stronghold-classic-0bbe4718a4f25e85082f/1-0000.mp3", duration = 68.3102041, start = 0},
+  },
+}
+P.transport["subzone:felblood-scar"] = {
+  hash = "27b494",
+  fullHash = "27b494",
+  text = "Felblood Scar. On Mount Hyjal's slopes, Felblood Scar marks earth poisoned by the Third War. When Archimonde fell at Nordrassil, burning ash and demonic taint rained across the mountain and seared the ground. Mount Hyjal still bears the physical scars of Archimonde's defeat at the World Tree. Fel-tainted ash settled across the slopes, soaking into soil and runoff water that even reaches Felwood below. Caretakers such as Ketharas work slowly to help nature recover, though the taint endures across scarred hollows like this one.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_felblood-scar-7cf05467a676f9287d1c/1-0000.mp3", duration = 35.8138776, start = 0},
   },
 }
 P.transport["subzone:felpaw-village"] = {
@@ -1175,6 +1239,14 @@ P.transport["subzone:hearthglen"] = {
   text = "Hearthglen. In the northern hills of the Western Plaguelands, Hearthglen holds firm. Its walls survived Lordaeron's fall, and the Scarlet Crusade now uses the settlement and its farmlands as a northern stronghold and training ground. Hearthglen still looks like a living town of Lordaeron, while nearby Andorhal lies in skeletal ruin. Its lumber mill, scout towers, stables, and working mine are still here. Lord Tirion Fordring once governed from Mardenholde Keep. During the Second War, Hearthglen prospered and stood staunchly defended.\n\nWhen the Plague of Undeath swept Lordaeron during the Third War, Prince Arthas Menethil intercepted tainted grain here. He purged the infected townsfolk and joined Uther the Lightbringer to repel a massive Scourge siege. Hearthglen's formidable walls survived intact. After the kingdom's collapse, the Silver Hand fell into disarray. Tirion's son, Taelan Fordring, renounced the order and joined the Scarlet Crusade. Grief and zealotry soon consumed the fortress. Scarlet crusaders now patrol Hearthglen's approaches and man its ramparts. They execute any outsider, living or undead, who trespasses on their land.\n\nHighlord Taelan Fordring rules from Mardenholde Keep. From there, he serves the Crusade's uncompromising war against the Plaguelands.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_hearthglen-175f8f0ca2c2763dfa71/1-0000.mp3", duration = 109.400816, start = 0},
+  },
+}
+P.transport["subzone:hermit-s-abode"] = {
+  hash = "b9b67b",
+  fullHash = "b9b67b",
+  text = "Hermit's Abode. Sheltered inside a mountain cavern, Hermit's Abode is the quiet refuge of Ketharas. The druid hermit welcomes peaceful travelers climbing the long road up Mount Hyjal and tends the scarred wilds around his cave. Far from the politics of the druidic orders, Ketharas chose this cavern as a modest shelter. Travelers arriving from Winterspring or Felwood find warmth here before braving the higher slopes. Nearby standing stones serve for rites of respect that return unused remains to the mountain.\n\nFrom his cave, Ketharas gathers untainted seeds and nurtures abandoned owl eggs. He also watches for strange threats rising toward the summit.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_hermit-s-abode-d168f30784ecffbb7bfd/1-0000.mp3", duration = 46.3673469, start = 0},
   },
 }
 P.transport["subzone:hetaera-s-clutch"] = {
@@ -1529,6 +1601,14 @@ P.transport["subzone:maker-s-terrace"] = {
     {file = "Audio/Transport/full_subzone_maker-s-terrace-b84015e30f484c333af8/1-0000.mp3", duration = 62.72, start = 0},
   },
 }
+P.transport["subzone:malorne-s-retreat"] = {
+  hash = "ae1edc",
+  fullHash = "ae1edc",
+  text = "Malorne's Retreat. High in Mount Hyjal, Malorne's Retreat bears the name of the ancient stag Wild God. Demons struck down Malorne's shrine monuments during the Third War, leaving quiet ground watched by mountain spirits. Mount Hyjal holds deep ties to Azeroth's Wild Gods and the druids who revere them. During the Burning Legion's assault in the Third War, demons toppled a statue of Malorne from its mountain shrine and cast its crystal bauble down toward Felwood. Peaceful glades such as Malorne's Retreat preserve his name amid the mountain's slow healing.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_malorne-s-retreat-19aa897176503d56e70d/1-0000.mp3", duration = 37.9036735, start = 0},
+  },
+}
 P.transport["subzone:mannoroc-coven"] = {
   hash = "779786",
   fullHash = "779786",
@@ -1711,6 +1791,14 @@ P.transport["subzone:mosshide-fen"] = {
   text = "Mosshide Fen. In eastern Wetlands, the Mosshide gnolls keep travelers from their hunting grounds. Their camps lie far from the main trade roads, where danger waits in the marsh. Rough lean-tos and bone-strewn camps mark the Mosshide gnolls’ territory in eastern Wetlands. Gnawbone and the other pack leaders command the tribe. Their hunters ambush travelers, scouts, and prospectors who enter the tangled marsh, then devour them.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_mosshide-fen-b52e069fad66c3002e9d/1-0000.mp3", duration = 24.9991837, start = 0},
+  },
+}
+P.transport["subzone:mourning-s-rest"] = {
+  hash = "b376c2",
+  fullHash = "b376c2",
+  text = "Mourning's Rest. At Mourning's Rest, a broken cannon and ruined tower recall a desperate Third War stand. Restless echoes linger along the southeastern cliff where a frost wyrm shattered the defenders' line. During the retreat up Mount Hyjal, riflemen and siege crews tried to hold back the Scourge beneath a cliffside watchtower. A massive frost wyrm descended from dark clouds to block their escape path up the mountain. Gunners fired every last powder charge into the beast, bringing the tower crashing down onto its bones.\n\nSoldiers such as Tobin perished in the collapse. Years later, a spectral veteran still walks Mourning's Rest beside the broken cannon and wyrm bones, seeking peace for his fallen friend.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_mourning-s-rest-ab0cdabae3cd07a14609/1-0000.mp3", duration = 50.5730612, start = 0},
   },
 }
 P.transport["subzone:nat-s-landing"] = {
@@ -2361,6 +2449,14 @@ P.transport["subzone:shifting-mire"] = {
     {file = "Audio/Transport/full_subzone_shifting-mire-7a0cfd1b93462b5e54ff/1-0000.mp3", duration = 37.8253061, start = 0},
   },
 }
+P.transport["subzone:shrine-of-aviana"] = {
+  hash = "9eb2d0",
+  fullHash = "9eb2d0",
+  text = "Shrine of Aviana. Perched on a high plateau, the Shrine of Aviana honors the Matron of the Skies. Hostile Wormwing harpies have seized much of the terrace, leaving Phoebe Highfeather and Skylord Omnuron to defend it. Normally the Shrine of Aviana welcomes the Highfeathers and the Druids of the Talon. Wormwing harpies now nest across the plateau and reject Aviana's grace. Their presence spreads rot into the surrounding trees, leaving Phoebe Highfeather and Skylord Omnuron as its last defenders.\n\nEven embattled, the shrine keeps ties to the skies. Young Highfeather Mavericks offer Aviana's brief blessing so friendly travelers can glide safely down the mountainside.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_shrine-of-aviana-ca1571c91fcdfaa54dd6/1-0000.mp3", duration = 48.2742857, start = 0},
+  },
+}
 P.transport["subzone:slag-pit"] = {
   hash = "56eff8",
   fullHash = "56eff8",
@@ -2593,6 +2689,14 @@ P.transport["subzone:stromgarde-keep"] = {
     {file = "Audio/Transport/full_subzone_stromgarde-keep-33baf570499f34a085ed/1-0000.mp3", duration = 97.3061224, start = 0},
   },
 }
+P.transport["subzone:summit-of-eternity"] = {
+  hash = "09a790",
+  fullHash = "09a790",
+  text = "Summit of Eternity. At the crown of Mount Hyjal, the Summit of Eternity surrounds Nordrassil and the Well of Eternity. Loyal druids hold an embattled camp here while the Blackthorne Pact threatens the Wild Gods above. After falling back from Nordrassil Lodge, the Guardians of Hyjal established a forward camp near the peak. Flight Master Fayran Elthas links the camp to the foothills below. Innkeeper Sebelia, smith Toron Rockhoof and Lenedil Moonwing tend weary defenders there.\n\nTiala Whitemane, Thisalee Crow and Marn Euhorn lead the struggle against apostate druids calling themselves the Blackthorne Pact. While wards and thorn barricades hold the camp, defenders tend Nordrassil's roots and soothe Archimonde's lingering dread.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_summit-of-eternity-504afae44e654cbf8d9c/1-0000.mp3", duration = 51.435102, start = 0},
+  },
+}
 P.transport["subzone:sundown-marsh"] = {
   hash = "0ce79f",
   fullHash = "0ce79f",
@@ -2639,6 +2743,14 @@ P.transport["subzone:tahonda-ruins"] = {
   text = "Tahonda Ruins. Salt and sand cover Tahonda Ruins, where Saltstone basilisks stalk the remains of an ancient tauren settlement in the Shimmering Flats. Tahonda Ruins lie in the southern Shimmering Flats, near the pass into Tanaris. Salt crusts cover the weathered remains of this abandoned tauren village, and strange marks scar the surviving structures.\n\nTwo sets of three parallel tears cut through the leather of a ruined lodge. No one knows whether Saltstone basilisks drove the villagers away. The marks point to a violent end at the claws of powerful predators or hostile invaders, before the desert claimed what remained.",
   ["1"] = {
     {file = "Audio/Transport/full_subzone_tahonda-ruins-c7e3054dc30834ca1261/1-0000.mp3", duration = 47.5428571, start = 0},
+  },
+}
+P.transport["subzone:tainted-foothills"] = {
+  hash = "0f7171",
+  fullHash = "0f7171",
+  text = "Tainted Foothills. Along Mount Hyjal's lower slopes, the Tainted Foothills blend scarred wreckage with stubborn new growth. Ancients and dryads guard the approach while a flight post and an engineer's workshop greet travelers from Winterspring. Ruined flying machines, ballistae and catapults still rust across these hills long after the Battle of Mount Hyjal. Poisoned shrubbery twists near the road, while Flight Mistress Bluebell links arrivals from Everlook with the Summit of Eternity.\n\nNear the foot of the slope, the dryad Hyacinth tends the burned ancient Fraxinus with medicinal soil and leaves. Higher in the hills, Kaylaena Springwhisper scavenges war debris to rebuild a Glaive Thrower and drive off the fel chimaera Ghansurok.",
+  ["1"] = {
+    {file = "Audio/Transport/full_subzone_tainted-foothills-24cc05287689750fc855/1-0000.mp3", duration = 49.9983673, start = 0},
   },
 }
 P.transport["subzone:tainted-scar"] = {

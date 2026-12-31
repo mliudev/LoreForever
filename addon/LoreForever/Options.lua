@@ -91,9 +91,9 @@ Options.DEFAULTS = {
 local L = ns.L
 local T = ns.Theme
 
-local VOICES_URL = "loreforeverwow.com/downloads"
+local VOICES_URL = function() return ns.VoiceOffer and ns.VoiceOffer.DownloadsUrl and ns.VoiceOffer.DownloadsUrl() or "loreforeverwow.com/downloads" end
 local WILLO_SITE_URL = "loreforeverwow.com"
-local LANGUAGES_URL = "loreforeverwow.com/translate"
+local LANGUAGES_URL = function() local loc = ns.VoiceOffer and ns.VoiceOffer.TargetLocale and ns.VoiceOffer.TargetLocale(); return loc and ns.VoiceOffer.DownloadsUrl(loc) or "loreforeverwow.com/translate" end
 
 -- Session-only tab memory: Audio opens on first entry; reopening Settings in the same play session returns to the
 -- last tab. Never stored in LoreForeverDB so opening/switching tabs causes zero SavedVariables mutation.
@@ -394,11 +394,12 @@ local function urlRow(parent, label, address)
   T.SetChatFont(url)
   url:SetTextColor(T.rgba(T.color.url))
   local function fill()
-    url:SetText(address)
+    local a = type(address) == "function" and address() or address
+    url:SetText(a)
     url:SetCursorPosition(0)
   end
   fill()
-  url:SetScript("OnTextChanged", function(self) if self:GetText() ~= address then self:SetText(address) end end)
+  url:SetScript("OnTextChanged", function(self) local a = type(address) == "function" and address() or address; if self:GetText() ~= a then self:SetText(a) end end)
   url:SetScript("OnEditFocusGained", function(self) self:HighlightText() end)
   url:SetScript("OnEscapePressed", function(self) self:ClearFocus() end)
   url:HookScript("OnShow", fill)
@@ -410,14 +411,14 @@ local function urlRow(parent, label, address)
     if lw + 12 + 190 <= w then
       text:SetWidth(lw + 4)
       url:SetPoint("LEFT", text, "RIGHT", 10, 0)
-      url:SetWidth(math.max(150, math.min(230, w - lw - 14)))
+      url:SetWidth(math.max(150, math.min(270, w - lw - 14)))
       row:SetSize(w, math.max(24, strHeight(text, 14) + 6))
       return math.max(24, strHeight(text, 14) + 6)
     else
       text:SetWidth(w)
       local th = strHeight(text, 14)
       url:SetPoint("TOPLEFT", text, "BOTTOMLEFT", 4, -4)
-      url:SetWidth(math.max(150, math.min(240, w - 8)))
+      url:SetWidth(math.max(150, math.min(270, w - 8)))
       local h = th + 28
       row:SetSize(w, h)
       return h
@@ -799,6 +800,7 @@ function Options.VoiceSection(parent, onLayout, onPreviewError)
     if not (ns.Companion and ns.Companion.OFFER_WILLO) then return false end
     if ns.lang and ns.lang.edition then return false end
     if not (ns.Voice and ns.Voice.chain and ns.Voice.chain[1]) then return true end
+    if ns.VoiceOffer and ns.VoiceOffer.HasForeignGaps and ns.VoiceOffer.HasForeignGaps() then return true end
     for _, it in ipairs(items or {}) do
       if it.lacking and #it.lacking > 0 then return true end
     end

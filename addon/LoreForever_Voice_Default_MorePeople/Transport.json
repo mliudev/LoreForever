@@ -1248,6 +1248,32 @@
       },
       "text": "Brave Moonhorn. At the Barrens' southern border, Brave Moonhorn watches the Great Lift into Thousand Needles. From its heights, he warns travelers of dangers ahead. Brave Moonhorn guards the boundary between the northern plains and the canyonlands. From above Thousand Needles, he watches the canyon floor for threats, especially hostile centaur clans. Travelers often meet him before descending into the needles. He warns them of danger before they step onto the Great Lift's massive platforms. Brave Moonhorn distrusts the Grimtotem tauren. He tells traveling Horde allies to keep their distance because the tribe acts erratically and suspiciously around Thousand Needles. To help defend the region, he sends couriers to Freewind Post with warnings for Cliffwatcher Longhorn."
     },
+    "npc:brerufa": {
+      "1": [
+        {
+          "duration": 61.62285714285714,
+          "file": "Audio/Transport/full_npc_brerufa-af260a10d9d22b87406c/1-0000.mp3",
+          "sha256": "084509ff09e2caaf6c606840134bfe1002a153adaf327089bf9d1ad098cc6fc8",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "bcf8b8",
+      "generation": "ea459b467abbb701c604",
+      "hash": "bcf8b8",
+      "source": {
+        "duration": 61.64898,
+        "file": null,
+        "sha256": "af260a10d9d22b87406c9d67e4807eefda60fa70e5292e029c8c4b0aaaf9a21c"
+      },
+      "text": "Brerufa. Standing guard outside Barkskin Burrow, Brerufa tests strangers who approach her furbolg tribe. She holds the line against Deadwood raiders and slowly grants trust to outsiders who prove true. Brerufa knows that outsiders lump all furbolgs together as foul beasts, so her kin strike first out of fear of tricks. Yet the Barkskin stand free of the Deadwood rot, fighting to survive on fragile roots.\n\nRather than offer empty words, Brerufa watches deeds. When a traveler escorts the matriarch Goma and her cub back to safety, she shares their scent of trust. To prove friendship to skeptical elders, Brerufa bids allies hunt Deadwood Den Guardians and bring back the carved beads Deadwood wear for rank. Each victory eases the odds against her tribe.\n\nOnce an outsider shows steady resolve, Brerufa sends them inside Barkskin Burrow to speak with Osi Mistpaw."
+    },
     "npc:brewmeister-bilger": {
       "1": [
         {
@@ -3327,6 +3353,32 @@
         "sha256": "d48faee5359bd2d81b5ba3f65a51b3a1e74835869b3f5aa2fe386d7c09b021ee"
       },
       "text": "Elder Graveborn. Near Brill, Elder Graveborn welcomes travelers for the Lunar Festival. This ancestral spirit honors them and directs pilgrims to other elders across northern Lordaeron. Elder Graveborn keeps his festival watch just southeast of Brill. The spectral elder stands in the haunted woods of Tirisfal Glades, with the Forsaken town nearby. Though the kingdom is troubled, Graveborn offers pilgrims peaceful greetings and ancestral wisdom. He also directs them to spirits in the Undercity, the Sepulcher, and across the Plaguelands."
+    },
+    "npc:elder-mistpaw": {
+      "1": [
+        {
+          "duration": 60.368979591836734,
+          "file": "Audio/Transport/full_npc_elder-mistpaw-d6a113d7ce365afa4611/1-0000.mp3",
+          "sha256": "3091280b828b5c743d6802a3b49ffc38dca5fe4d39b89ef3a359546c417ff854",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "d6d987",
+      "generation": "31abd401035ab2620967",
+      "hash": "d6d987",
+      "source": {
+        "duration": 60.395102,
+        "file": null,
+        "sha256": "d6a113d7ce365afa461188aa957715acf895618871de5192758e419843727f56"
+      },
+      "text": "Elder Mistpaw. Within Barkskin Burrow, Elder Mistpaw guides his furbolg tribe with quiet patience. He teaches that survival comes from honoring Mount Hyjal and demands steady proof before calling outsiders friends. Elder Mistpaw shares leadership inside Barkskin Burrow alongside Elder Pinespeaker. When newcomers arrive bearing the sweet aroma of bear berries, he sniffs carefully and reminds them that trust grows slowly, step by step.\n\nSurvival for the Barkskin rests on listening closely to the mountain rather than rushing into battle. Patient as he is, Elder Mistpaw does not hesitate when ancient or Deadwood threats press close. He dispatches proven allies to shatter Eternal Sentry gargoyles lingering in ruined Alliance camps and to confront Chieftain Deeproar in Deadwood Den.\n\nOnly after allies stand beside young and old alike does the elder promise deeper fellowship."
     },
     "npc:elder-morningdew": {
       "1": [
@@ -5876,6 +5928,32 @@
       },
       "text": "Jennea Cannon. In Stormwind's Mage Quarter, Jennea Cannon teaches new mages from the Wizard's Sanctum. She urges caution and self-control, investigates disturbances in local arcane energies, and sends promising apprentices beyond the city to test their studies. At the top of the Wizard's Sanctum's spiral walkway, Jennea Cannon teaches those who come to Stormwind to study the arcane. She teaches more than spells. Caution and self-control matter just as much. Even those who do not study magic hear her warning: without training, magic can burn its wielder. Jennea sends promising apprentices beyond the city walls to test what they have learned. At Mirror Lake in Elwynn Forest, they study how natural water sources meet arcane resonance. As their studies advance, she sends them to investigate disturbances at the Blue Recluse or gather volatile reagents for their first true wizard's implements. When an apprentice has outgrown Jennea's lessons, she points the way to greater masters. Those who show true potential may continue up the Sanctum's hierarchy with High Sorcerer Andromath. Others may travel beyond the kingdom to practitioners such as Tabetha, deep in the Dustwallow Marsh."
     },
+    "npc:jereman": {
+      "1": [
+        {
+          "duration": 39.627755102040815,
+          "file": "Audio/Transport/full_npc_jereman-99cb88cfd92d35853bb4/1-0000.mp3",
+          "sha256": "5e044b83b09b4cb4cfcb71ad9f89777448ce332218bc3819e998c237644e5913",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "26348c",
+      "generation": "f65c181c3618cca09e6c",
+      "hash": "26348c",
+      "source": {
+        "duration": 39.653878,
+        "file": null,
+        "sha256": "99cb88cfd92d35853bb4628c96931a7cf0d6e9399fe69c62d7e19293fa3260ce"
+      },
+      "text": "Jereman. Known to mortals as the Queen of Corvids, Jereman is a sharp-witted Wild God of Mount Hyjal. She takes crow form, shuns solemn duties, and watches quietly over the mountain's shifting dangers. Capable of wearing many shapes, Jereman delights in mortal nicknames and speaks of herself with playful pride. Though she fought both when the world was sundered and in the Battle of Mount Hyjal, she prefers staying in the footnotes of history. Around the mountain, she enjoys following Shalla'kal's mischievous kittens.\n\nAt the Cradle of Tranquility, touching a crow effigy on the old bridge calls her forth."
+    },
     "npc:jocaste": {
       "1": [
         {
@@ -5927,6 +6005,32 @@
         "sha256": "81b0394a617117026b12b5b08350d1ce6d27ac88b74f32349d1c21e824723827"
       },
       "text": "John J. Keeshan. In the Redridge fighting, Corporal John J. Keeshan was taken prisoner by the Blackrock orcs. After the battle around Stonewatch, they dragged him deep into Render's Rock. Corporal John J. Keeshan serves Stormwind in the Redridge Mountains. He was posted there as Blackrock orcs pressed against Lakeshire and its defenders. When fighting flared around Stonewatch Keep, Keeshan stood with the soldiers holding the line for the kingdom."
+    },
+    "npc:johun-punchy-dillas": {
+      "1": [
+        {
+          "duration": 62.24979591836735,
+          "file": "Audio/Transport/full_npc_johun-punchy-dillas-90d4965d28cf0467bc27/1-0000.mp3",
+          "sha256": "ece31a31fc9468c7ef7e14f2a38c93bcfc8d41e7f9af4ec388435ab2a6d29e72",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "567add",
+      "generation": "c954e27cbbc183faa013",
+      "hash": "567add",
+      "source": {
+        "duration": 62.249796,
+        "file": null,
+        "sha256": "90d4965d28cf0467bc2740aa45717b6c3f444aacf00e5d112ca7b3a145547506"
+      },
+      "text": "Johun \"Punchy\" Dillas. From a foxhole on Mount Hyjal, Johun \"Punchy\" Dillas scouts enemy movements for Stormwind. Between fending off foxes and skunks near his crates, he tracks Blackthorne Pact and demon positions. Every time Johun looks up from his dug-in camp, another traveler stops by or local wildlife raids his supplies. Rustleaf foxes burrowed under nearby boulders to pilfer his gear while skunks nested behind his equipment crates.\n\nTo shore up defenses, he also sends scouts into the Cradle of Tranquility for metal brackets and nails from burned buildings. Beneath his wry humor, Johun runs dangerous reconnaissance across Mount Hyjal. He orders scouting passes over demon-held Dae'gun and watches Blackthorne Pact reinforcement points guarding the summit road.\n\nWhen intelligence is gathered, he sends messengers straight to Master Mathias Shaw in Stormwind and equips Alliance specialists to strike from the shadows."
     },
     "npc:jorah-annison": {
       "1": [
@@ -6240,6 +6344,32 @@
       },
       "text": "Katie Hunter. At the Eastvale Logging Camp stables, Katie Hunter tends horses for Stormwind and trusted Alliance champions. With Randal Hunter, she keeps travelers and soldiers mounted on the kingdom’s roads. In eastern Elwynn Forest, Katie Hunter tends the horses at the Eastvale Logging Camp. As lumberjacks cut timber for Stormwind’s reconstruction, she raises dependable pintos, mares, and swift steeds for riders. Her horses carry people along the kingdom’s roads and the dangerous routes of southern Azeroth."
     },
+    "npc:kaylaena-springwhisper": {
+      "1": [
+        {
+          "duration": 63.477551020408164,
+          "file": "Audio/Transport/full_npc_kaylaena-springwhisper-1e84347c99f4c750aba0/1-0000.mp3",
+          "sha256": "67ed0990fee1e387d662d9517bbc19cf1d344bb4558df86166f84b0a11e7c6c1",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "f1c94c",
+      "generation": "fda7ff1cdbefca48a586",
+      "hash": "f1c94c",
+      "source": {
+        "duration": 63.503673,
+        "file": null,
+        "sha256": "1e84347c99f4c750aba078fbd808f155704f4aa1902f04ec58f6a1782c1f8b8d"
+      },
+      "text": "Kaylaena Springwhisper. In the Tainted Foothills, Kaylaena Springwhisper runs a cluttered hillside workshop. The elven tinker salvages Third War wreckage to finish her late mentor Yaely's remotely piloted Glaive Thrower. Before the Battle of Mount Hyjal, an engineer named Yaely kept gyrocopters and flying machines flying while urging conservation against overlogging. Kaylaena supported her forestry efforts and learned engineering in return. When Yaely died defending the front lines, Kaylaena buried her to the east and kept the shop alive.\n\nSpare parts from ruined war machines and shipments from Nami in Everlook keep the workbench humming. Though the workshop looks disorderly without Yaely to tidy it, Kaylaena stayed focused on her mentor's last blueprint. She wired battery cells, gears, and a console to steer an enhanced Glaive Thrower from cover.\n\nWhen the fel chimaera Ghansurok terrorized travelers along the ridge, Kaylaena used that artillery to drive the beast away."
+    },
     "npc:kaymard-copperpinch": {
       "1": [
         {
@@ -6473,6 +6603,32 @@
         "sha256": "8ec628dfa10fb3a162cd409e982adc1a6b87dc2c768fee08dc407ad26d621c3c"
       },
       "text": "Keryn Sylvius. On the second floor of Goldshire’s Lion’s Pride Inn, Keryn Sylvius trains young rogues. In the reading room, she teaches stealth and bladecraft and quietly guides promising operatives toward Stormwind’s intelligence service. Keryn Sylvius keeps to the reading room above the Lion’s Pride Inn. Below, travelers and town guards fill the common room. Upstairs, she listens to the steady flow of gossip from the road. She mentors rogues learning their trade in Elwynn Forest.\n\nWhen promising operatives outgrow petty theft and roadside skulduggery, Sylvius quietly sends them to Stormwind City. There, they can seek out SI:7."
+    },
+    "npc:ketharas": {
+      "1": [
+        {
+          "duration": 75.25877551020409,
+          "file": "Audio/Transport/full_npc_ketharas-f7d2c724d2ad544a0fa4/1-0000.mp3",
+          "sha256": "5649883b845ce4d540dea814c9402b55c0e852e8681e2b67ae199cc6277d2d62",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "b58176",
+      "generation": "b8a7045de1ed0762a89d",
+      "hash": "b58176",
+      "source": {
+        "duration": 75.284898,
+        "file": null,
+        "sha256": "f7d2c724d2ad544a0fa4251c238c40e0f6e835f23f569f009474fb829a92a2fa"
+      },
+      "text": "Ketharas. Inside a shelter cave on Mount Hyjal, Ketharas tends the scarred mountain alone. The hermit druid left order politics behind yet welcomes peaceful travelers and fights new corruption. After Archimonde's destruction rained fel-tainted ash across Mount Hyjal, Ketharas stayed behind to rehabilitate the land. Gathering untainted seeds, sheltering abandoned owl eggs, and burying unused remains at standing stones fill his quiet days. He also helps plants grow back over rusting Third War siege engines.\n\nThough Greta Mosshoof in Felwood remembers him as a recluse, Ketharas never turns away travelers who come in peace. When a dying Wild God's corrupted branch reaches his cave through a Curious Crow, Ketharas senses dark trouble above. He sends word to Dendrite Starblaze in Nighthaven and gathers rare reagents across Hyjal.\n\nUsing Azgalor's ashes, stolen life essence and the Jewel of the Horizon, Ketharas infuses the Staff of the Mountain. He entrusts it to Tiala Whitemane at the summit to shatter Blackthorne Pact wards."
     },
     "npc:khelden-bremen": {
       "1": [
@@ -7046,6 +7202,32 @@
       },
       "text": "Lelanai. In Darnassus, Lelanai tends the saber mounts kept in the Cenarion Enclave. Night elves and trusted allies may earn a mount from her. Lelanai tends Kalimdor’s great cats in the Cenarion Enclave, beside Jartsam, the riding instructor. Night elves have long bonded with the fierce predators of northern forests. They train nightsabers and frostsabers to carry sentinels and scouts across rugged ground with a predator’s grace. In Darnassus, Lelanai provides these mounts to riders. Lelanai offers saber mounts to skilled night elves, while outsiders must meet a higher bar. The kaldorei hold the cats sacred and keep their distance from strangers. She entrusts a mount to a non-night elf only after they earn the highest respect and renown with Darnassus."
     },
+    "npc:leonid-barthalomew-the-revered": {
+      "1": [
+        {
+          "duration": 143.0987755102041,
+          "file": "Audio/Transport/full_npc_leonid-barthalomew-the-revered-e83e3f65e6a0d35c300b/1-0000.mp3",
+          "sha256": "922d76b4454cb43599dc3d51e122ef8a7ac5da00ae7efb2ff394c4b6f7fee7cb",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "7c3040",
+      "generation": "2445cea0108920673d81",
+      "hash": "7c3040",
+      "source": {
+        "duration": 143.124898,
+        "file": null,
+        "sha256": "e83e3f65e6a0d35c300b37f55ccfb88312ff3778dd26ab3cb8ec5066ededd50e"
+      },
+      "text": "Leonid Barthalomew the Revered. At Light's Hope Chapel, Leonid Barthalomew the Revered stands among the Argent Dawn against the Scourge. Raised into undeath after Lordaeron fell, the veteran warrior views his condition as an illness to treat and a weapon to turn back on the dead. Few in the Eastern Plaguelands earn the quiet respect shown to Leonid Barthalomew the Revered. Though undead, he walks freely inside Light's Hope Chapel and serves the Argent Dawn without seeking acclaim. He regards his affliction as a malady in need of treatment, yet turns that same curse against Kel'Thuzad's minions. From the chapel, he sends travelers into burning Stratholme to reclaim surplus holy water for the order.\n\nHis hatred for the Scourge is rooted in what he witnessed under its thrall. He watched Ras Frostwhisper pledge his soul to the Lich King and cut his own throat inside a pentagram to rise as a lich. That memory still shakes the old soldier, and he shares what he knows of Menethil's Gift with those sworn to end Frostwhisper. Years earlier, the Argent Dawn sent Leonid to Tirisfal Glades to watch the Scarlet Crusade. When Scarlets attacked Brill, he defended the town beside Garek Bandarion and Dark Ranger Anya, then joined them to aid Sylvanas Windrunner against Scarlet forces. When Naxxramas later assaulted the Undercity, he fought alongside Danitha Morr, Garek and Glix Xizzix. He also boarded the necropolis with Garek and Anya, where Garek sacrificed himself to shatter its central crystal.\n\nDespite that shared fight, Leonid keeps outside the Undercity's gates today. Citing a colorful history with Lady Sylvanas Windrunner, he trusts a neutral courier to carry his letter to Glix Xizzix in the Trade Quarter instead. In western Tirisfal Glades, Leonid still visits the fortress the Argent Dawn once held against Scourge raids. After the order moved east, Danitha Morr and her Forsaken paladins claimed its walls and named it Bandarion Keep. Leonid believes Garek Bandarion may have been the first Forsaken to wield the Holy Light again as a paladin. After honoring his fallen comrade's legacy, the veteran returns to Light's Hope Chapel."
+    },
     "npc:lieutenant-haggerdin": {
       "1": [
         {
@@ -7592,6 +7774,32 @@
       },
       "text": "Magus Tirth. At the Mirage Raceway, Magus Tirth tends chickens, serves drinks, and stakes books on the races. The human wizard lives on the Shimmering Flats, where he torments his apprentice and has wagered away valuable works. Magus Tirth makes his home beside the roaring Shimmering Flats. Mages of his skill often study in Dalaran or Stormwind, but he sells chickens and drinks to passersby. He gambles and watches the rocket cars race.\n\nHis apprentice, 'Plucky' Johnson, lives under a curse that has turned him into a chicken. Beneath Tirth’s odd habits lies true arcane mastery. He wrote esoteric books on magical power, then lost them in reckless wagers at the speedway."
     },
+    "npc:maerion-thaelemaches": {
+      "1": [
+        {
+          "duration": 60.865306122448985,
+          "file": "Audio/Transport/full_npc_maerion-thaelemaches-7d01798bc86dad90f27d/1-0000.mp3",
+          "sha256": "71603624225dc23d77adca574ac29267f7dfcecd760a0e0535ee76d86d2b7c8d",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "94d7f1",
+      "generation": "b71fe1714fa34fc8b114",
+      "hash": "94d7f1",
+      "source": {
+        "duration": 60.891429,
+        "file": null,
+        "sha256": "7d01798bc86dad90f27df5b2ac3fbf2317134adc03ff1c84573608bf680759c7"
+      },
+      "text": "Maerion Thaelemaches. Abandoned in Dae'gun during the Third War, Maerion Thaelemaches lives on for vengeance. Cursed to watch demons ravage the ruins, he turns runic fire and felhound spikes against the Burning Legion. Thrown aside bleeding so a retreating army could buy moments of escape, Maerion was meant to perish on Mount Hyjal. Instead, he endured in silence, watching ever-burning demons finish what mortal steel could not.\n\nEven as Horde and Alliance forces return to the mountain, he guards his bitterness closely and warns that defeat's full depth would consume the unwary. Seeing war stir anew, Maerion binds spikes taken from Defiling Hounds with runic fire to craft Explosive Runeshards. He leads trusted allies up the ruined Horde Mage Tower overlooking Dae'gun.\n\nWhen the first shard falls from the tower's height, Maerion launches his ambush from the shadows and shatters demon armor below."
+    },
     "npc:magga": {
       "1": [
         {
@@ -7929,6 +8137,32 @@
         "sha256": "1f735dcf53f69ebe074ffcff8ee9c9990d32e61a84f645f69c738ca4ea10fc0a"
       },
       "text": "Marleth Barleybrew. At Brewnall Village, Marleth Barleybrew works to prove her family’s ale can rival Thunder Ale. The Thunderbrew clan’s hold on local beer trade frustrates her, and she seeks to put Barleybrew brew before drinkers. In Dun Morogh, beer matters as much as steel, and the Barleybrew and Thunderbrew rivalry is legendary. Ragnar Thunderbrew and his kin control nearly all the beer trade from their Kharanos distillery. Marleth Barleybrew believes her family’s brew is just as strong, but she will not challenge the Thunderbrews openly. Instead, she recruits travelers to secretly replace Kharanos tavern casks with Barleybrew kegs."
+    },
+    "npc:marn-euhorn": {
+      "1": [
+        {
+          "duration": 83.48734693877552,
+          "file": "Audio/Transport/full_npc_marn-euhorn-1482c53d073b5f5830f9/1-0000.mp3",
+          "sha256": "d2ef914cb3db98487206f97bc947f1d66d883c9044ee5119525d983b0b267ccd",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "ed9164",
+      "generation": "5a3e9d16614e85b4f7b4",
+      "hash": "ed9164",
+      "source": {
+        "duration": 83.513469,
+        "file": null,
+        "sha256": "1482c53d073b5f5830f9ed305204ead81e08cfa5d37230b65cf5c0ea1e2b82ea"
+      },
+      "text": "Marn Euhorn. At the Summit of Eternity, Marn Euhorn works alongside Tiala Whitemane and Thisalee Crow to defend Nordrassil against the Blackthorne Pact. The tauren defender tests the Well of Eternity for taint and brews incense to calm dread around Archimonde's remains. After Guardians of Hyjal fell back to the mountain's crown, Marn Euhorn helped rebuild a foothold near the World Tree. While Galvinquam Leafsyre completes ceremonies below and sends tools ahead, Marn prepares a welcome for Galvinquam, mindful of how much the mountain asks of one raised on the low plains.\n\nDeep beneath Nordrassil, demonic venom threatens the roots. Marn sends allies into the Well of Eternity both to examine Nordrassil's roots and to soak the chimaera Ghansurok's venomous heart in the waters to learn whether balance can still be restored. Lingering terror clings to Archimonde's fallen form high on the mountain. To counter that dread, Marn gathers hippogryph feathers and chimaera hair from the highest unspoiled air currents and binds them into pungent resin.\n\nAllies carry his prepared incense to the remains and speak an incantation as the smoke rises. Rather than banishing what lies there, Marn's ritual steadies the spirit so defenders remember the victory."
     },
     "npc:marryk-nurribit": {
       "1": [
@@ -9567,6 +9801,32 @@
         "sha256": "0ad420bd233797d0fba9e3898af9c106fcb559d08a3c99f96e4670de7fa43d70"
       },
       "text": "Parqual Fintallas. In the Undercity's Apothecarium, Parqual Fintallas keeps his love of Lordaeron's history. Though once human, he now lives among the Forsaken and greets travelers with courtesy, sharing his deep knowledge of ancient lore. Parqual studied Lordaeron's history as a respected human scholar, surrounded by the kingdom's records. The plague of undeath killed him and raised him among its many victims. Under Lady Sylvanas Windrunner, he eventually broke free. Many Forsaken embrace cold pragmatism and turn from their former lives. Parqual keeps his scholarly passion and pleasant manners, though the knowledge he seeks has changed since his human life. Parqual lives among the bubbling vats and alchemists of the Undercity's Apothecarium. Its grim surroundings do not lessen his knowledge of Azeroth's history. Travelers facing difficult trials of the mind, including the elusive Test of Lore, are sent to him. He directs them to the Scarlet Monastery's library to find a book, then puts a question of his own to them."
+    },
+    "npc:phoebe-highfeather": {
+      "1": [
+        {
+          "duration": 60.44734693877551,
+          "file": "Audio/Transport/full_npc_phoebe-highfeather-5d6df640d053fd623e69/1-0000.mp3",
+          "sha256": "4b2c4fd5ab2753dc3694db20e0f79da032d7a419b3aa5e3ebb0915f0e845100a",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "c216e1",
+      "generation": "c80770a3a0e5e4afbec4",
+      "hash": "c216e1",
+      "source": {
+        "duration": 60.447347,
+        "file": null,
+        "sha256": "5d6df640d053fd623e69e40be216f5149094637b6e6d094de50d72324e175a00"
+      },
+      "text": "Phoebe Highfeather. At the Shrine of Aviana, Phoebe Highfeather fights to preserve her sky goddess's terrace. One of the last Highfeathers, she stands beside Skylord Omnuron against invading Wormwing harpies. Guided by devotion to Aviana and friendship with the Druids of the Talon, Phoebe Highfeather refuses to abandon the shrine. Her cousin Lisbael directs travelers past harpy territory to reach her on the plateau.\n\nWith her sisters and matrons gone, Phoebe and Skylord Omnuron remain the sanctuary's final defenders. Wormwing harpies reject Aviana and foul the surrounding trees, letting green corruption spread deep beneath the bark. Phoebe gathers allies to thin the Wormwing flocks and lance corrupted knots from stricken trunks before the blight kills the grove.\n\nThough she hopes the harpies might someday atone, she meets their raids with unwavering steel."
     },
     "npc:pilot-bellowfiz": {
       "1": [
@@ -12584,6 +12844,32 @@
       },
       "text": "Thunderaan. In Silithus, Thunderaan's scattered bindings may open the way to his return. Ragnaros struck down the Prince of Air and sealed away the essence he could not consume. Highlord Demitrian waits for those who recover both halves. During the Elemental Sundering, fire and air warred deep within Azeroth for five thousand years. Ragnaros sought Thunderaan's destruction and power. Baron Geddon and Garr, his lieutenants, ambushed and betrayed the Prince. Then Ragnaros struck him down with Sulfuras, the Firelord's hammer. Thunderaan's essence was too mighty for Ragnaros to consume in full. Ragnaros could not devour all of the Prince of Air's essence. He sealed what remained in a talisman of elemental binding, then shattered it into two flawless halves so Thunderaan could not reform. Baron Geddon received one half and Garr the other. Both were hidden in the volcanic depths of the Molten Core beneath Blackrock Mountain."
     },
+    "npc:tiala-whitemane": {
+      "1": [
+        {
+          "duration": 41.926530612244896,
+          "file": "Audio/Transport/full_npc_tiala-whitemane-10790a65eaf33b7c8345/1-0000.mp3",
+          "sha256": "2686092d17dae98276f5a37afd526889da5fcff33e21c05132800c352db84450",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "c256d1",
+      "generation": "341ed5cadeeed6ca6947",
+      "hash": "c256d1",
+      "source": {
+        "duration": 41.952653,
+        "file": null,
+        "sha256": "10790a65eaf33b7c8345e836228661aa0363cde4eece40f40edc92b6fdd1b757"
+      },
+      "text": "Tiala Whitemane. Atop the Summit of Eternity, Tiala Whitemane leads loyalist druids defending Mount Hyjal. She commands the Guardians of Hyjal camp against the Blackthorne Pact and protects the peaks for Kalimdor. Serving alongside the Cenarion Circle and Guardians of Hyjal, Tiala Whitemane guards the snow-packed heights that feed Kalimdor's rivers. She grows living thorn barricades around the summit camp and reactivates sentinel stones across the hills to track Blackthorne patrols.\n\nEven amid siege and strife, she accepts naturalists' sketches from afar for the druids' libraries."
+    },
     "npc:tommy-joe-stonefield": {
       "1": [
         {
@@ -13779,6 +14065,32 @@
         "sha256": "eb4b8d284f00ef4c52fdedb04b084217f759278fc03a7e1f921f2c9dc034320b"
       },
       "text": "Xavathras. Among the ruins at Constellas, Xavathras directs the Jadefire satyrs' work. He serves Xavaric and corrupts an ancient moonwell in Felwood. Xavathras holds sway over the Jadefire satyrs on ground that belonged to the night elves long ago. Their tents stand among old elven stonework, beside a moonwell he seeks to defile for Xavaric, another satyr. Xavathras poisons its pure waters with demonic energy, deepening the corruption gripping the forest. Night elves such as Eridan Bluewind seek his death, for his work threatens any effort to restore the woodland."
+    },
+    "npc:yashiro": {
+      "1": [
+        {
+          "duration": 60.865306122448985,
+          "file": "Audio/Transport/full_npc_yashiro-27a81eeb631d27dc133e/1-0000.mp3",
+          "sha256": "1078e8732b188e47f507776d6eee88c4a67b4c09c0c7cc3d07ca450063c07365",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "82d517",
+      "generation": "5fe21f78ea15b41ca83c",
+      "hash": "82d517",
+      "source": {
+        "duration": 60.891429,
+        "file": null,
+        "sha256": "27a81eeb631d27dc133e963ca233fb4e062763d01391c85d4a1c2b6e6b8af0bb"
+      },
+      "text": "Yashiro. Among the ruins of Dae'gun, the blademaster Yashiro wages war against lingering demons. Arriving too late for the Battle of Mount Hyjal, he refuses to let the Legion profane Horde graves. When Yashiro answered the call of his clans, the battle on Mount Hyjal had already ended in ash. Searching for a path up the mountain's spine toward the fallen stronghold, he found Burning Legion forces trampling fallen warriors' resting places.\n\nDetermined to forge a new purpose, he swore not to tolerate demons desecrating his kin's remains. Yashiro tests potential comrades by asking them to light two bonfires in Dae'gun, knowing the scent of flame will lure out demon commanders. Once the commanders show themselves, he charges beside proven allies to cleave through their ranks.\n\nAfter a commander falls, Yashiro honors clan custom by gifting a blade before walking his own road onward."
     },
     "npc:yeh-kinya": {
       "1": [
@@ -15305,6 +15617,16 @@
     "07b7406b59d5c51a7273eb315bca7cfc0f083fd77860aad47137b93b288f4e43": [
       258
     ],
+    "084509ff09e2caaf6c606840134bfe1002a153adaf327089bf9d1ad098cc6fc8": [
+      271,
+      519,
+      852,
+      1094,
+      1264,
+      1527,
+      1901,
+      2038
+    ],
     "084a3ddff13c2e1b3cc6f8cee06352cc1985f94e17beb29c225ad2897695facf": [
       284,
       512,
@@ -15491,6 +15813,17 @@
       1007,
       1185,
       1372
+    ],
+    "1078e8732b188e47f507776d6eee88c4a67b4c09c0c7cc3d07ca450063c07365": [
+      255,
+      511,
+      754,
+      929,
+      1140,
+      1411,
+      1635,
+      1770,
+      2015
     ],
     "10dc7e20d5d398e92a1c36eda6f963643799e3e1e4a67b519492b9b534268a51": [
       491
@@ -16115,6 +16448,13 @@
       1772,
       2020
     ],
+    "2686092d17dae98276f5a37afd526889da5fcff33e21c05132800c352db84450": [
+      269,
+      565,
+      746,
+      952,
+      1323
+    ],
     "26bc2c9d55b94b7eb62eeaceae0a47e3665109066b30ea3fb94ea2da1d8d2749": [
       507
     ],
@@ -16348,6 +16688,15 @@
       246,
       395,
       677
+    ],
+    "3091280b828b5c743d6802a3b49ffc38dca5fe4d39b89ef3a359546c417ff854": [
+      234,
+      542,
+      764,
+      1142,
+      1630,
+      1893,
+      2051
     ],
     "31923c423415692786acf1e94912d83c0553a3b5d543a7f33425dc2a2d262ddb": [
       298,
@@ -16864,6 +17213,15 @@
       677,
       818
     ],
+    "4b2c4fd5ab2753dc3694db20e0f79da032d7a419b3aa5e3ebb0915f0e845100a": [
+      246,
+      706,
+      841,
+      1067,
+      1353,
+      1686,
+      2056
+    ],
     "4c03b3ada42769186f0306698dd5a818d3c63df86d9b57cc8121b5c27a4de92f": [
       629
     ],
@@ -17135,6 +17493,18 @@
       677,
       943
     ],
+    "5649883b845ce4d540dea814c9402b55c0e852e8681e2b67ae199cc6277d2d62": [
+      238,
+      527,
+      721,
+      1225,
+      1437,
+      1598,
+      1743,
+      1946,
+      2306,
+      2521
+    ],
     "5717f7ec6ba7ebd7eab6186e689dd29b29137e16fc48a2ed3958118e95cc5e58": [
       263,
       661,
@@ -17375,6 +17745,12 @@
     "5dd0bab6296108439a9b77db9dbdf9851e63795326db166cf5df5714ea622caa": [
       400
     ],
+    "5e044b83b09b4cb4cfcb71ad9f89777448ce332218bc3819e998c237644e5913": [
+      260,
+      519,
+      1080,
+      1274
+    ],
     "5e7a3894ef261c394eb5f0bc83923fa86820050fb0939b1d9068dd6624e20b3f": [
       280,
       502,
@@ -17542,6 +17918,18 @@
       715,
       862,
       1052
+    ],
+    "67ed0990fee1e387d662d9517bbc19cf1d344bb4558df86166f84b0a11e7c6c1": [
+      213,
+      481,
+      823,
+      1003,
+      1261,
+      1527,
+      1673,
+      1819,
+      2083,
+      2270
     ],
     "680dca6c6526d1375a401e04a1b8f6b9dc330596bc25c7ddde6f0baf79c7dbe4": [
       375,
@@ -17810,6 +18198,16 @@
       1767,
       2000,
       2245
+    ],
+    "71603624225dc23d77adca574ac29267f7dfcecd760a0e0535ee76d86d2b7c8d": [
+      237,
+      510,
+      685,
+      1042,
+      1185,
+      1435,
+      1778,
+      2002
     ],
     "716dd7750ae1cae0e78a19454600493b16592a91040570ed78cd06925a4a389d": [
       568,
@@ -18433,6 +18831,28 @@
       1191,
       1527,
       1729
+    ],
+    "922d76b4454cb43599dc3d51e122ef8a7ac5da00ae7efb2ff394c4b6f7fee7cb": [
+      274,
+      630,
+      907,
+      1144,
+      1278,
+      1425,
+      1698,
+      1874,
+      2202,
+      2545,
+      2798,
+      3055,
+      3244,
+      3451,
+      3825,
+      4037,
+      4411,
+      4700,
+      4986,
+      5250
     ],
     "92563d9c630f2c8876d8898de0129b0eca8ca665d02e540771e086e6dae1eb84": [
       272,
@@ -19963,6 +20383,18 @@
       1167,
       1405
     ],
+    "d2ef914cb3db98487206f97bc947f1d66d883c9044ee5119525d983b0b267ccd": [
+      387,
+      689,
+      840,
+      984,
+      1487,
+      1655,
+      2112,
+      2279,
+      2647,
+      2908
+    ],
     "d323e4aed7f88843a42fcac328de2d7255650c0d148414e4802939767c0008b2": [
       253,
       435,
@@ -20538,6 +20970,12 @@
       625,
       933,
       1194
+    ],
+    "ece31a31fc9468c7ef7e14f2a38c93bcfc8d41e7f9af4ec388435ab2a6d29e72": [
+      1098,
+      1428,
+      1648,
+      1985
     ],
     "ed2624ea9c78db69514927f136cbcf9b57c0f17f0e5b5ead6af3700a6503f704": [
       210,
@@ -21145,6 +21583,10 @@
     "07038b1a87b51922c47cad7a6f54fb1e798f7fac7928bc366843b92bba4e4a60": {
       "403": 1
     },
+    "084509ff09e2caaf6c606840134bfe1002a153adaf327089bf9d1ad098cc6fc8": {
+      "1527": 2,
+      "519": 1
+    },
     "084a3ddff13c2e1b3cc6f8cee06352cc1985f94e17beb29c225ad2897695facf": {
       "512": 1
     },
@@ -21219,6 +21661,10 @@
     "102380cea5a02fe589c8beb9cff2093fb1faae876d59f9b92ccf7fb8c8cc1cc4": {
       "1007": 2,
       "291": 1
+    },
+    "1078e8732b188e47f507776d6eee88c4a67b4c09c0c7cc3d07ca450063c07365": {
+      "1411": 2,
+      "511": 1
     },
     "114f3c81abd35e8f27bf46a3edbdb2ef4d2f95ba56b422f33e2fa0baf2b242cd": {
       "267": 1
@@ -21419,6 +21865,9 @@
       "1329": 2,
       "587": 1
     },
+    "2686092d17dae98276f5a37afd526889da5fcff33e21c05132800c352db84450": {
+      "565": 1
+    },
     "26f6dbefc66ece920c0731b2bf1837ce72ee7d57a4223dce210e13c4ea259c38": {
       "1454": 2,
       "630": 1
@@ -21502,6 +21951,9 @@
     },
     "305eca7b5ba8c37e4542afcd132a808d0b28343945b9ea439e3a3652237131e1": {
       "246": 1
+    },
+    "3091280b828b5c743d6802a3b49ffc38dca5fe4d39b89ef3a359546c417ff854": {
+      "542": 1
     },
     "31923c423415692786acf1e94912d83c0553a3b5d543a7f33425dc2a2d262ddb": {
       "1366": 2,
@@ -21680,6 +22132,9 @@
     "4b12274a94f7b7830b0b4d54e011c651e8d46c1f4fb918ca8dc2723b02a8726a": {
       "481": 1
     },
+    "4b2c4fd5ab2753dc3694db20e0f79da032d7a419b3aa5e3ebb0915f0e845100a": {
+      "1353": 2
+    },
     "4c59e147a37632ce7c2ec61a25698b21af2fee848b735a21e9dfb787c040bc4a": {
       "522": 1
     },
@@ -21770,6 +22225,10 @@
     "560dba73e82be024f8ea93da0085c86652951d195b7a5caf7b09fae54c2c44ce": {
       "477": 1
     },
+    "5649883b845ce4d540dea814c9402b55c0e852e8681e2b67ae199cc6277d2d62": {
+      "1743": 2,
+      "527": 1
+    },
     "5717f7ec6ba7ebd7eab6186e689dd29b29137e16fc48a2ed3958118e95cc5e58": {
       "1379": 2,
       "661": 1
@@ -21850,6 +22309,9 @@
       "1371": 2,
       "471": 1
     },
+    "5e044b83b09b4cb4cfcb71ad9f89777448ce332218bc3819e998c237644e5913": {
+      "519": 1
+    },
     "5e7a3894ef261c394eb5f0bc83923fa86820050fb0939b1d9068dd6624e20b3f": {
       "917": 1
     },
@@ -21909,6 +22371,10 @@
     },
     "67738074fb1110ebe34a05762b7e0777d439764916a4ae6159961ca40b922b96": {
       "501": 1
+    },
+    "67ed0990fee1e387d662d9517bbc19cf1d344bb4558df86166f84b0a11e7c6c1": {
+      "1527": 2,
+      "481": 1
     },
     "680dca6c6526d1375a401e04a1b8f6b9dc330596bc25c7ddde6f0baf79c7dbe4": {
       "631": 1
@@ -21998,6 +22464,10 @@
     "715ecf8c8ffe7e8ee2d6cbdc189192818547db4d305b01f2ada275e5d693091b": {
       "1570": 2,
       "545": 1
+    },
+    "71603624225dc23d77adca574ac29267f7dfcecd760a0e0535ee76d86d2b7c8d": {
+      "1435": 2,
+      "510": 1
     },
     "727c81535e43f6582b8f2b6b5561069657ec22f268de302036d41cc128a741ea": {
       "451": 1
@@ -22211,6 +22681,11 @@
     "91e26f2fff522a7c782f9ef593090022f894c0e9f9b1c09efd763e788cb470a2": {
       "1191": 2,
       "409": 1
+    },
+    "922d76b4454cb43599dc3d51e122ef8a7ac5da00ae7efb2ff394c4b6f7fee7cb": {
+      "2545": 2,
+      "4411": 3,
+      "630": 1
     },
     "92563d9c630f2c8876d8898de0129b0eca8ca665d02e540771e086e6dae1eb84": {
       "518": 1
@@ -22738,6 +23213,10 @@
     "d287e0c7781a7a3384cca11fd365d1ec4ac279c815c8e482eb9e9fadb1f43bee": {
       "517": 1
     },
+    "d2ef914cb3db98487206f97bc947f1d66d883c9044ee5119525d983b0b267ccd": {
+      "2112": 3,
+      "689": 1
+    },
     "d323e4aed7f88843a42fcac328de2d7255650c0d148414e4802939767c0008b2": {
       "1730": 2,
       "3405": 3,
@@ -22926,6 +23405,9 @@
     },
     "ecc6bd48715c70406d9151275e2a9dbb28533ea03b50c5b3a4ea1830f307550b": {
       "464": 1
+    },
+    "ece31a31fc9468c7ef7e14f2a38c93bcfc8d41e7f9af4ec388435ab2a6d29e72": {
+      "1428": 2
     },
     "ed2624ea9c78db69514927f136cbcf9b57c0f17f0e5b5ead6af3700a6503f704": {
       "448": 1

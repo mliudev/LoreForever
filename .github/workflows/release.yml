@@ -50,12 +50,12 @@ jobs:
       published: ${{ steps.metadata.outputs.published }}
       zip_sha256: ${{ steps.metadata.outputs.zip_sha256 }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ env.TAG }}
           sparse-checkout: addon/LoreForever
       # The orchestration helper comes from this workflow revision, including dispatches for an older tag.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           path: ci
           sparse-checkout: |
@@ -73,10 +73,10 @@ jobs:
     outputs:
       version: ${{ steps.version.outputs.version }}
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ needs.prepare.outputs.source_commit }}
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           path: ci
           sparse-checkout: |
@@ -134,7 +134,7 @@ jobs:
         run: |
           python3 ci/scripts/release_staging.py --commit "${{ needs.prepare.outputs.source_commit }}" handover \
             --core dist/LoreForever.zip --extras dist/extra --output dist/windows
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: installer-inputs-${{ github.run_attempt }}
           path: dist/windows/
@@ -156,7 +156,7 @@ jobs:
           python3 ci/scripts/release_staging.py --commit "${{ needs.prepare.outputs.source_commit }}" stage \
             --manifest dist/core-proof.json --root dist/LoreForever.zip --root dist/extra/transport-downloads.json
       # Preserve the existing published-tag rebuild contract; only this exceptional path transfers full artifacts.
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         if: needs.prepare.outputs.published == 'true'
         with:
           name: core-payload-${{ github.run_attempt }}
@@ -164,7 +164,7 @@ jobs:
             dist/LoreForever.zip
             dist/extra/transport-downloads.json
           compression-level: 0
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: core-proof-${{ github.run_attempt }}
           path: dist/core-proof.json
@@ -184,11 +184,11 @@ jobs:
     steps:
       # Only what this job reads (release/installer, and release/logo.ico, which comes with it): the rest of the tree
       # is ~1 GB of recordings, and this job takes those from the zip.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ needs.prepare.outputs.source_commit }}
           sparse-checkout: release/installer
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           path: ci
           sparse-checkout: |
@@ -225,14 +225,14 @@ jobs:
       # SIGNING_ACCOUNT, SIGNING_PROFILE.
       - name: Azure login
         if: vars.SIGNING_PROFILE != ''
-        uses: azure/login@v3
+        uses: azure/login@dd104cccd42cbd608de2c6d3d0c5822097a29b4e # v3
         with:
           client-id: ${{ vars.AZURE_CLIENT_ID }}
           tenant-id: ${{ vars.AZURE_TENANT_ID }}
           subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
       - name: Sign the installer
         if: vars.SIGNING_PROFILE != ''
-        uses: azure/artifact-signing-action@v2
+        uses: azure/artifact-signing-action@c7ab2a863ab5f9a846ddb8265964877ef296ee82 # v2
         with:
           endpoint: ${{ vars.SIGNING_ENDPOINT }}
           signing-account-name: ${{ vars.SIGNING_ACCOUNT }}
@@ -324,12 +324,12 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: python ci/scripts/release_staging.py --commit "${{ needs.prepare.outputs.source_commit }}" stage --if-draft --manifest dist/installer-proof.json --root dist
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: installer-payload-${{ github.run_attempt }}
           path: dist/LoreForever-Setup.exe
           compression-level: 0
-      - uses: actions/upload-artifact@v7
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: installer-proof-${{ github.run_attempt }}
           path: dist/installer-proof.json
@@ -346,20 +346,20 @@ jobs:
     needs: [prepare, zip]
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ needs.prepare.outputs.source_commit }}
           sparse-checkout: |
             scripts
             release
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           path: ci
           sparse-checkout: |
             scripts
             release
       # Keep proof directories disjoint so failed-job retries can reuse their successful earlier producer.
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           pattern: '*-proof-*'
           path: dist/proofs
@@ -396,17 +396,17 @@ jobs:
     if: ${{ !cancelled() && needs.release.result == 'success' && needs.installer.result == 'success' }}
     runs-on: ubuntu-24.04
     steps:
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ needs.prepare.outputs.source_commit }}
           sparse-checkout: release
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           path: ci
           sparse-checkout: |
             scripts
             release
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           pattern: '*-proof-*'
           path: dist/proofs
@@ -435,7 +435,7 @@ jobs:
       VERSION: ${{ needs.zip.outputs.version }}
     steps:
       # CHANGELOG.md, scripts/changelog.py and the core's .toc
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           ref: ${{ env.TAG }}
           sparse-checkout: |
@@ -443,14 +443,14 @@ jobs:
             addon/LoreForever
       # scripts/curseforge_voices.py and release/curseforge.json from this run's own commit, like this file: the tag on
       # a push, main on Run workflow, so a rerun for an older tag goes by today's narration projects.
-      - uses: actions/checkout@v7
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           path: ci
           sparse-checkout: |
             scripts
             release
             addon/LoreForever
-      - uses: actions/download-artifact@v8
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           pattern: 'core-proof-*'
           path: dist/proofs

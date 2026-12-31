@@ -1099,6 +1099,21 @@ def willo_release(args):
     ref = companion(args).get('companionRef')
     if not ref or mine.get('companionRef') != ref:
         raise Failure(name + ' was built from ' + str(mine.get('companionRef')) + ', not the release\'s commit ' + str(ref))
+    willo_qa = None
+    if args.platform == 'win':
+        qa_rsha = (args.qa_receipt_sha256 or '').strip().lower()
+        qa_psha = (args.qa_proof_sha256 or '').strip().lower()
+        qa_att = (args.qa_run_attempt or '').strip()
+        if not re.fullmatch(r'[0-9a-f]{64}', qa_rsha):
+            raise Failure('Windows willo-release requires 64-hex --qa-receipt-sha256 (LOR-1984)')
+        actual_psha = sha(args.manifest)
+        if not re.fullmatch(r'[0-9a-f]{64}', qa_psha) or qa_psha != actual_psha:
+            raise Failure('Windows willo-release --qa-proof-sha256 must match willo-proof.json')
+        mine_att = str((mine.get('binding') or {}).get('runAttempt') or '').strip()
+        if not qa_att.isdigit() or qa_att != mine_att:
+            raise Failure(f'Windows willo-release --qa-run-attempt ({qa_att!r}) must match proof runAttempt ({mine_att!r})')
+        willo_qa = {'companionRef': ref, 'installerSha256': rows[0]['sha256'], 'proofSha256': qa_psha,
+                    'receiptSha256': qa_rsha, 'runAttempt': qa_att, 'runId': bound['runId']}
     title = 'Willo ' + args.tag.removeprefix('willo-').removeprefix('v')
     release = get_release(args.repo, args.tag)
     if release is not None and not release['draft']:
@@ -1123,16 +1138,20 @@ def willo_release(args):
         # Published already: the same build is a rerun, which only puts back a manifest or SHA256SUMS.txt that a died
         # job left missing or stale; another build (a full re-run rebuilt it) never replaces a file players may be
         # downloading, nor the sizes the site's feed froze.
-        if there != rows[0] or existing.get(key) != mine['signature']:
+        if there != rows[0] or existing.get(key) != mine['signature'] or (willo_qa is not None and existing.get('willoQa') != willo_qa):
             raise Failure(name + ' on published release ' + args.tag + ' is another build of this run; not replacing it')
         proof = existing
     else:
         other = [r for r in (existing or {}).get('assets', []) if r['name'] != name]
         proof = {'version': 1, 'binding': bound, 'assets': sorted(other + rows, key=lambda r: r['name']),
                  'willoOnly': True, 'companionRef': ref, key: mine['signature']}
+        if willo_qa is not None:
+            proof['willoQa'] = willo_qa
         for k in {'willoSignature', 'macSignature'} - {key}:
             if any(r['name'] == {'willoSignature': WILLO, 'macSignature': WILLO_MAC}[k] for r in other):
                 proof[k] = existing[k]
+                if k == 'willoSignature' and 'willoQa' in existing:
+                    proof['willoQa'] = existing['willoQa']
     if release is None:
         run('release', 'create', args.tag, '-R', args.repo, '--draft', '--target', args.commit, '--latest=false',
             '--title', title, '--notes', 'Release preparation in progress.')
@@ -1282,6 +1301,9 @@ def main():
     p.add_argument('--output', type=Path, required=True)
     p.add_argument('--notes', type=Path)
     p.add_argument('--signed', action='store_true')
+    p.add_argument('--qa-receipt-sha256', help='verified pre-exposure signed QA receipt SHA-256 (required for --platform win)')
+    p.add_argument('--qa-proof-sha256', help='verified willo-proof.json SHA-256 bound to QA receipt (required for --platform win)')
+    p.add_argument('--qa-run-attempt', help='verified build runAttempt bound to QA receipt (required for --platform win)')
     args = parser.parse_args()
     try:
         if not args.repo or not re.fullmatch(r'[A-Za-z0-9_.-]+/[A-Za-z0-9_.-]+', args.repo):

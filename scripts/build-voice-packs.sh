@@ -716,6 +716,27 @@ if CACHE and not ONLY and core:
         if not old.name.startswith(f"{core}-"):
             old.unlink(missing_ok=True)
 
+def ver_parts(v):
+    return tuple(int(x) for x in str(v or "").split(".")) if re.fullmatch(r"\d+(?:\.\d+)*", str(v or "")) else None
+
+
+def is_decoupled_pack_version(v):
+    parts = ver_parts(v)
+    return parts is not None and len(parts) == 3 and parts[0] >= 2
+
+
+ALLOW_COMPAT_LANG = os.environ.get("LORE_ALLOW_COMPAT_LANG") == "1"
+LANG_INFO = {}
+_lang_info_path = os.environ.get("LORE_LANG_INFO")
+if _lang_info_path and Path(_lang_info_path).is_file():
+    try:
+        _loaded_lang_info = json.loads(Path(_lang_info_path).read_text(encoding="utf-8"))
+        if isinstance(_loaded_lang_info, dict):
+            LANG_INFO = _loaded_lang_info
+    except (OSError, ValueError) as e:
+        sys.exit(f"build-voice-packs: invalid LORE_LANG_INFO {_lang_info_path}: {e}")
+
+
 @functools.cache   # each language goes in several zips; its checks (a secret scan over ~35 MB) hold for all
 def language_files(locale):
     """Only the language add-on's client-loaded files, checked against this release's core and lore data."""
@@ -726,21 +747,37 @@ def language_files(locale):
         meta, lua, xml = addon_files(src)
     except (LoadError, OSError) as e:
         sys.exit(f"build-voice-packs: {folder}: {e}")
-    # A language pack released on its own carries <core>.<n> (scripts/publish-language-packs.sh): the add-on version
-    # it's built for, then its own release number. In compat mode (release-narration.sh), older compatible cores stay usable.
-    built_for = ".".join(str(meta.get("Version") or "").split(".")[:3])
-    allow_compat = os.environ.get("LORE_ALLOW_COMPAT_LANG") == "1"
-    ver_parts = lambda v: tuple(int(x) for x in str(v or "").split(".")) if re.fullmatch(r"\d+(?:\.\d+)*", str(v or "")) else None
+    # A language pack released on its own carries an independent 3-part SemVer >= 2.0.0 (or legacy <core>.<n>)
+    # (scripts/publish-language-packs.sh). In compat mode (release-narration.sh), older compatible cores stay usable
+    # without adding core-churning headers to .toc files (which would bust curseforge_voices.fingerprint()).
+    raw_ver = str(meta.get("Version") or "")
+    built_for = ".".join(raw_ver.split(".")[:3])
     for field, expected, got in (("Interface", "16001", meta.get("Interface")),
                                  ("Dependencies", "LoreForever", meta.get("Dependencies")),
                                  ("X-LoreForever-Pack", "lang", meta.get("X-LoreForever-Pack")),
                                  ("X-LoreForever-Locale", locale, meta.get("X-LoreForever-Locale"))):
         if expected is None or got != expected:
             sys.exit(f"build-voice-packs: {folder}.toc has {field} {meta.get(field)!r}, expected {expected!r}")
-    if allow_compat:
-        core_t, built_t = ver_parts(core), ver_parts(built_for)
-        if not core_t or not built_t or built_t > core_t:
-            sys.exit(f"build-voice-packs: {folder}.toc has Version {meta.get('Version')!r}, expected <= {core!r}")
+    if ALLOW_COMPAT_LANG:
+        core_t = ver_parts(core)
+        info = LANG_INFO.get(pack_id) if pack_id != locale else (LANG_INFO.get(pack_id) or LANG_INFO.get(locale))
+        if not isinstance(info, dict):
+            info = {}
+        info_built_for = info.get("built_for") or info.get("core")
+        if info_built_for:
+            info_ver = info.get("version")
+            if info_ver and raw_ver != str(info_ver):
+                sys.exit(f"build-voice-packs: {folder}.toc has Version {meta.get('Version')!r}, expected {info_ver!r} from LORE_LANG_INFO")
+            built_t = ver_parts(info_built_for)
+            if not core_t or not built_t or built_t > core_t:
+                sys.exit(f"build-voice-packs: {folder} built_for {info_built_for!r}, expected <= {core!r}")
+        elif is_decoupled_pack_version(raw_ver):
+            if not core_t:
+                sys.exit(f"build-voice-packs: invalid core version {core!r} for decoupled {folder}.toc ({raw_ver!r})")
+        else:
+            built_t = ver_parts(built_for)
+            if not core_t or not built_t or built_t > core_t:
+                sys.exit(f"build-voice-packs: {folder}.toc has Version {meta.get('Version')!r}, expected <= {core!r}")
         fmt_raw = meta.get("X-LoreForever-Format")
         if fmt_raw is not None:
             try:
@@ -917,9 +954,14 @@ for name, (folders, display) in DOWNLOADS.items():
         continue
     v = version(folders[0])
     for f in folders:
-        # A pack released on its own carries <core>.<n> (scripts/release-narration.sh): built for this core is what counts.
-        if core and ".".join(version(f).split(".")[:3]) != core:
-            sys.exit(f"build-voice-packs: {f}.toc has ## Version {version(f)}; released packs follow the core ({core})")
+        fv = version(f)
+        # Standalone narration releases stamp decoupled 3-part SemVer >= 2.0.0 (LORE_ALLOW_COMPAT_LANG=1); every folder
+        # in a bundle must match the same stamped version. Core builds and legacy < 2.0.0 packs still follow core.
+        if ALLOW_COMPAT_LANG and (is_decoupled_pack_version(v) or is_decoupled_pack_version(fv)):
+            if not is_decoupled_pack_version(fv) or fv != v:
+                sys.exit(f"build-voice-packs: {f}.toc has ## Version {fv}; expected {v} to match {folders[0]}.toc")
+        elif core and ".".join(fv.split(".")[:3]) != core:
+            sys.exit(f"build-voice-packs: {f}.toc has ## Version {fv}; released packs follow the core ({core})")
     path = out / (f"{name}-{v}.zip" if VERSIONED else f"{name}.zip")
     locale = re.search(r"_([a-z]{2}[A-Z]{2})(?:-complete)?$", name)
     lang = language_files(locale.group(1)) if locale and locale.group(1) != "enUS" else None

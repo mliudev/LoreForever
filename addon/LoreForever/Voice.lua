@@ -64,6 +64,7 @@ local NATIVE_NAMES = { enUS = "English", enGB = "English", deDE = "Deutsch", frF
 local LANGUAGES = setmetatable({}, { __index = function(_, locale)
   if NATIVE_NAMES[locale] then return ns.Packs.LanguageName(locale, NATIVE_NAMES[locale]) end
 end })
+Voice.LanguageName = function(loc) return LANGUAGES[loc] or loc end
 
 local function readingLocale() return ns.readingLocale or "enUS" end
 -- Same language, whatever the region: enGB recordings suit English text (the clip hashes still decide per clip).
@@ -449,6 +450,10 @@ function Voice.LanguageGap()
   if not recorded then return nil end
   local shown = (ns.lang and ns.lang.locale == readingLocale() and ns.lang.name) or LANGUAGES[readingLocale()]
     or readingLocale()
+  if ns.VoiceOffer and ns.VoiceOffer.HasLocaleDownloads and ns.VoiceOffer.HasLocaleDownloads(readingLocale()) then
+    return string.format(L["Your narration voices are recorded in %s, while Lore Forever shows %s. Get %s voices at %s (or switch to %s in Options > General > Language and reload)."],
+      recorded, shown, shown, ns.VoiceOffer.DownloadsUrl(readingLocale()), recorded)
+  end
   return string.format(tr(
     "Your narration voices are recorded in %s and Lore Forever shows %s, so they can't play. To hear them, choose %s in Options > General > Language and reload.",
     "Your narration voices are recorded in %s and Lore Forever shows %s, so they can't play. To hear them, choose %s in Options > Language and reload."),
@@ -1400,8 +1405,12 @@ end
 -- stories only, never quest dialogue (it's off by default), and decided by the packs in the add-on list, as the quest
 -- band hint is. WoW can't open a web page, so the names are what to search for in the CurseForge app.
 function Voice.PackGaps(key)
+  if ns.lang and ns.lang.edition then return nil end
+  if not sameLanguage(readingLocale(), "enUS") and ns.VoiceOffer and ns.VoiceOffer.ForeignPackGaps then
+    return ns.VoiceOffer.ForeignPackGaps(Voice.KeyOf(key == AUTO and DEFAULT_PACK or key), readingLocale())
+  end
   local db = ns.DB and ns.DB.narratorPacks
-  if type(db) ~= "table" or (ns.lang and ns.lang.edition) then return nil end
+  if type(db) ~= "table" then return nil end
   local byLocale = db[Voice.KeyOf(key == AUTO and DEFAULT_PACK or key)]
   if type(byLocale) ~= "table" then return nil end
   local want
@@ -1440,7 +1449,7 @@ local function noticeMissing()
     say(string.format(({ L["voice pack %s isn't installed; using the default voice."],
       L["voice pack %s isn't installed; using no narration."],
       L["voice pack %s isn't installed; using %s."] })[fallback], title, nextTitle))
-    say(string.format(L["Get it again at %s, then type /reload."], Voice.DOWNLOADS))
+    say(string.format(L["Get it again at %s, then type /reload."], (ns.VoiceOffer and ns.VoiceOffer.DownloadsUrl and ns.VoiceOffer.DownloadsUrl()) or Voice.DOWNLOADS))
   elseif why then
     say(string.format(({ L["voice pack %s can't be used: %s; using the default voice."],
       L["voice pack %s can't be used: %s; using no narration."],
@@ -1553,7 +1562,7 @@ function Voice.NoticeOutdated()
   local msg = #titles == 1
     and L["%d recorded stories show as text because %s has outdated recordings. Update the pack in the CurseForge app, Willo, or at %s, then type /reload."]
     or L["%d recorded stories show as text because %s have outdated recordings. Update the packs in the CurseForge app, Willo, or at %s, then type /reload."]
-  say(string.format(msg, count, table.concat(titles, ", "), Voice.DOWNLOADS))
+  say(string.format(msg, count, table.concat(titles, ", "), (ns.VoiceOffer and ns.VoiceOffer.DownloadsUrl and ns.VoiceOffer.DownloadsUrl()) or Voice.DOWNLOADS))
 end
 
 -- At login: find the installed packs and load the chosen voice.
@@ -1573,6 +1582,7 @@ function Voice.Init()
   end
   noticeUnused()
   noticeMissingText()
+  if ns.VoiceOffer and ns.VoiceOffer.NoticeForeignClient then ns.VoiceOffer.NoticeForeignClient() end
   if C_Timer and C_Timer.After then C_Timer.After(10, function() pcall(Voice.NoticeOutdated) end) end
   Voice.CheckSpoken()
   Voice.CheckQuestVoices()
@@ -1676,7 +1686,7 @@ function Voice.Status(loreCounts)
   if Voice.deferred then lines[#lines + 1] = L["Some voices load after combat."] end
   if not first then
     lines[#lines + 1] = Voice.LanguageGap()
-      or string.format(L["No recorded narrations installed. Get a voice at %s, then type /reload."], Voice.DOWNLOADS)
+      or string.format(L["No recorded narrations installed. Get a voice at %s, then type /reload."], (ns.VoiceOffer and ns.VoiceOffer.DownloadsUrl and ns.VoiceOffer.DownloadsUrl()) or Voice.DOWNLOADS)
     return table.concat(lines, " ")
   end
   if Voice.SoundOff() == "all" then lines[#lines + 1] = L["The game's sound is off, so recorded narrations can't play (System > Sound)."] end
@@ -4630,8 +4640,8 @@ local function narratorPackHint(level)
 end
 
 -- What a free download really has, for the quiet voice button (VoiceOffer.lua, LOR-1348). The English narrator in use,
--- when the player reads in English: nil for a language or edition whose downloads the add-on's data doesn't list, and
--- for narration off. ns.DB.livePacks (lore.voicepack.live_voice_packs) is the English packs out on the Downloads page.
+-- when the player reads in English (foreign languages delegate to VoiceOffer.ForeignStoryDownload); nil for editions or
+-- narration off. ns.DB.livePacks (lore.voicepack.live_voice_packs) lists live house narrator packs (English & foreign).
 local function offerVoice()
   local db = ns.DB or {}
   if (ns.lang and ns.lang.edition) or not sameLanguage(readingLocale(), "enUS") or type(db.livePacks) ~= "table" then
@@ -4648,9 +4658,15 @@ local function toDownload(folder) return ns.DB.livePacks[folder] and not ns.Pack
 -- Whether a download has this story (an entry's key) in the narrator's voice, and no voice in use has it.
 -- ns.DB.clipPack names the optional pack each story's recording is in.
 function Voice.StoryDownload(key)
+  if type(key) ~= "string" or key:find("#", 1, true) then return false end
+  if not sameLanguage(readingLocale(), "enUS") then
+    if (ns.lang and ns.lang.edition) or Voice.Current() == "none" or not (ns.VoiceOffer and ns.VoiceOffer.ForeignStoryDownload) then return false end
+    if not Voice.ready then Voice.Refresh() end
+    if Voice.provided[key] then return false end
+    return ns.VoiceOffer.ForeignStoryDownload(Voice.KeyOf(Voice.Current() == AUTO and DEFAULT_PACK or Voice.Current()), readingLocale(), key)
+  end
   local voice = offerVoice()
-  if not (voice and type(key) == "string") or key:find("#", 1, true) then return false end
-  local suffix = ns.DB.clipPack and ns.DB.clipPack[key]
+  local suffix = voice and ns.DB.clipPack and ns.DB.clipPack[key]
   if not suffix then return false end
   if not Voice.ready then Voice.Refresh() end
   if Voice.provided[key] then return false end

@@ -516,11 +516,114 @@ local function loadedAddons()
   while #list > 40 do table.remove(list) end
   return list
 end
+local function equipmentSets()
+  local out, es = {}, _G.C_EquipmentSet
+  local function readSlotMap(itemIDs, ignored)
+    if type(itemIDs) ~= "table" then return nil end
+    local items = {}
+    for slot = 1, 19 do
+      local ign = type(ignored) == "table" and ignored[slot] or nil
+      if not (ns.Context.Usable(ign) and ign) then
+        local id = number(itemIDs[slot])
+        if id and id == math.floor(id) and id > 1 then items[slot] = id end
+      end
+    end
+    return next(items) ~= nil and items or nil
+  end
+  if es and type(es.GetEquipmentSetIDs) == "function" and type(es.GetEquipmentSetInfo) == "function"
+      and type(es.GetItemIDs) == "function" then
+    local ids = try(es.GetEquipmentSetIDs)
+    for _, setID in ipairs(type(ids) == "table" and ids or {}) do
+      if #out >= 20 then break end
+      local id = number(setID)
+      if id then
+        local name, _, _, isEquipped = all(es.GetEquipmentSetInfo, id)
+        if type(name) == "string" and ns.Context.Usable(name) and name ~= "" then
+          local eq = ns.Context.Usable(isEquipped) and isEquipped == true or nil
+          local items = readSlotMap(try(es.GetItemIDs, id), es.GetIgnoredSlots and try(es.GetIgnoredSlots, id))
+          if items then out[#out + 1] = { name = cutText(name, 48), eq = eq, items = items } end
+        end
+      end
+    end
+  elseif type(_G.GetNumEquipmentSets) == "function" and type(_G.GetEquipmentSetInfo) == "function"
+      and type(_G.GetEquipmentSetItemIDs) == "function" then
+    local n = number(try(GetNumEquipmentSets)) or 0
+    for i = 1, n do
+      if #out >= 20 then break end
+      local name, _, _, isEquipped = all(GetEquipmentSetInfo, i)
+      if type(name) == "string" and ns.Context.Usable(name) and name ~= "" then
+        local eq = ns.Context.Usable(isEquipped) and isEquipped == true or nil
+        local items = readSlotMap(try(GetEquipmentSetItemIDs, name), nil)
+        if items then out[#out + 1] = { name = cutText(name, 48), eq = eq, items = items } end
+      end
+    end
+  end
+  return out[1] and out or nil
+end
+
+local function gearStats(worn)
+  local T = _G.C_TooltipInfo
+  if not (T and type(T.GetInventoryItem) == "function") then return nil end
+  if _G.InCombatLockdown and try(_G.InCombatLockdown) then return nil end
+  local loc = _G.GetLocale and try(_G.GetLocale) or nil
+  if loc ~= "enUS" and loc ~= "enGB" then return nil end
+  local function clean(s)
+    if type(s) ~= "string" or not ns.Context.Usable(s) then return "" end
+    return (s:gsub("|c%x%x%x%x%x%x%x%x", ""):gsub("|r", ""):gsub("|T.-|t", ""):gsub("[\r\n]+", " "):gsub("^%s+", ""):gsub("%s+$", ""))
+  end
+  local function keepStat(s)
+    if s == "" then return false end
+    if s:match("^\"") then return false end
+    return s:match("[%d,]+%s*%-%s*[%d,]+%s+%a*%s*[Dd]amage") ~= nil
+      or s:match("^Speed%s+[%d%.]+") ~= nil
+      or s:match("^%(?[%d%.]+%s+damage per second%)?$") ~= nil
+      or s:match("^[%d,]+%s+[Aa]rmor$") ~= nil
+      or s:match("^[%d,]+%s+[Bb]lock$") ~= nil
+      or s:match("^[%+%-]%d+%%?%s+%a") ~= nil
+      or s:match("^Equip:") ~= nil
+      or s:match("^Use:") ~= nil
+      or s:match("^Chance on hit:") ~= nil
+  end
+  local out, count = {}, 0
+  for slot = 1, 19 do
+    local entry = type(worn) == "table" and worn[slot]
+    local id = type(entry) == "table" and number(entry[1])
+    if id and id > 0 and not out[id] and count < 19 then
+      local tip = try(T.GetInventoryItem, "player", slot)
+      local lines = type(tip) == "table" and type(tip.lines) == "table" and tip.lines
+      if lines then
+        local text = ""
+        local function addLine(s)
+          if not keepStat(s) then return end
+          if text == "" then
+            text = cutText(s, 240)
+          elseif #text + 2 + #s <= 240 then
+            text = text .. "; " .. s
+          end
+        end
+        for i, line in ipairs(lines) do
+          if i > 1 and type(line) == "table" then
+            addLine(clean(line.leftText))
+            addLine(clean(line.rightText))
+          end
+        end
+        if text ~= "" then
+          out[id] = text
+          count = count + 1
+        end
+      end
+    end
+  end
+  return next(out) ~= nil and out or nil
+end
+
 local function partsNow()
   local tRead, tReady = talents()
   local tValid = hasSpentTalents(tRead) or tReady
+  local worn = gear()
   return { money = number(try(GetMoney)), xp = number(try(UnitXP, "player")), xpMax = number(try(UnitXPMax, "player")),
-    riding = riding(), skills = skills(), gear = gear(), bags = bags(), ready = readyNow(), bars = actionBars(),
+    riding = riding(), skills = skills(), gear = worn, gear_stats = gearStats(worn), sets = equipmentSets(),
+    bags = bags(), ready = readyNow(), bars = actionBars(),
     questLog = questLog(), addons = loadedAddons(),
     talents = tValid and tRead or nil, talentsValid = tValid, talents_t = tValid and time() or nil }
 end
@@ -530,10 +633,14 @@ local function readLater()
   C_Timer.After(1, function()
     readDue = false
     local prevT, prevValid, prevTT = inWorld and inWorld.talents, inWorld and inWorld.talentsValid, inWorld and inWorld.talents_t
+    local prevStats = inWorld and inWorld.gear_stats
     local ok, parts = pcall(partsNow)
     if ok then
       if not parts.talentsValid and prevValid then
         parts.talents, parts.talentsValid, parts.talents_t = prevT, prevValid, prevTT
+      end
+      if not parts.gear_stats and prevStats and _G.InCombatLockdown and try(_G.InCombatLockdown) then
+        parts.gear_stats = prevStats
       end
       inWorld = parts
     end
@@ -562,7 +669,7 @@ end
 
 local watch = CreateFrame and CreateFrame("Frame")
 if watch then
-  for _, e in ipairs({ "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "UNIT_INVENTORY_CHANGED", "PLAYER_MONEY", "PLAYER_XP_UPDATE",
+  for _, e in ipairs({ "BAG_UPDATE_DELAYED", "PLAYER_EQUIPMENT_CHANGED", "EQUIPMENT_SETS_CHANGED", "UNIT_INVENTORY_CHANGED", "PLAYER_MONEY", "PLAYER_XP_UPDATE",
     "PLAYER_LEVEL_UP", "SKILL_LINES_CHANGED", "BAG_UPDATE_COOLDOWN", "ACTIONBAR_SLOT_CHANGED", "QUEST_LOG_UPDATE",
     "PLAYER_TALENT_UPDATE", "CHARACTER_POINTS_CHANGED", "TRAIT_CONFIG_UPDATED", "ACTIVE_TALENT_GROUP_CHANGED",
     "BANKFRAME_OPENED", "BANKFRAME_CLOSED", "PLAYERBANKSLOTS_CHANGED", "BAG_UPDATE",
@@ -624,7 +731,7 @@ function Stock.Take(char, leaving)
     if not ((parts.riding or 0) > 0) and inWorld.riding then parts.riding = inWorld.riding end
     -- Their cooldowns went with their bags: an empty read of both is the logout's, not nothing running.
     if not some(parts.bags) and inWorld.ready then parts.ready = inWorld.ready end
-    for _, k in ipairs({ "skills", "gear", "bags", "bars", "questLog" }) do
+    for _, k in ipairs({ "skills", "gear", "gear_stats", "sets", "bags", "bars", "questLog" }) do
       if not some(parts[k]) and inWorld[k] then parts[k] = inWorld[k] end
     end
   elseif not leaving then
@@ -648,7 +755,7 @@ function Stock.Take(char, leaving)
   local read, talentsReady = parts.talents, parts.talentsValid
   local keepTalents = hasSpentTalents(read) or (talentsReady and not leaving)
   char.stock = { t = now, level = level, xp = xp, xpMax = xpMax, money = money, riding = parts.riding,
-    skills = parts.skills, rep = reputations(), gear = parts.gear,
+    skills = parts.skills, rep = reputations(), gear = parts.gear, gear_stats = parts.gear_stats, sets = parts.sets,
     talents = keepTalents and read or (hadValid and had or nil),
     talents_t = keepTalents and now or (hadValid and hadT or nil),
     bags = parts.bags, ready = parts.ready, bars = parts.bars, questLog = parts.questLog, addons = parts.addons,

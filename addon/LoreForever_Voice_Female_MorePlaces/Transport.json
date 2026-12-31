@@ -1,5 +1,57 @@
 {
   "clips": {
+    "dungeon:hyjal-summit": {
+      "1": [
+        {
+          "duration": 88.13714285714286,
+          "file": "Audio/Transport/full_dungeon_hyjal-summit-dbdca297e6d3e203a11e/1-0000.mp3",
+          "sha256": "42a63f5812e53d04dbc84368ba0200be787b935b7ced4c3851a4b9b67c667a82",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "c2db13",
+      "generation": "823848d1eb8c051271e3",
+      "hash": "c2db13",
+      "source": {
+        "duration": 88.163265,
+        "file": null,
+        "sha256": "dbdca297e6d3e203a11e49a9444e7412ebfdc29c53085f7bef90707e75b34201"
+      },
+      "text": "Hyjal Summit. High atop Mount Hyjal, Hyjal Summit has fallen to the Wild King and his Blackthorne Pact. Twenty champions must breach thirteen perilous encounters to break the apostate druids' grip on the sacred heights. Bitter over losing their immortality at the end of the Third War, apostate druids rallied behind a figure calling himself the Wild King. His Blackthorne Pact seized Hyjal Summit and forged soul-prisons with the Ashen Reign to siphon power from Azeroth's Wild Gods.\n\nLoyal Guardians of Hyjal hold the perimeter below, knowing that if the Wild King is not stopped, Mount Hyjal's natural balance may shatter. Great war bands of twenty heroes face Bandalar at the entrance before the mountain opens into branching paths. Along the western route wait the Time-Lost Battalion, Old Gloomlurker and Kathris the Haunted. The central way pits defenders against Elder Minderel, the Council of Thorns and The Wild King.\n\nTo the east stand Ancient of Decay, Sylvestris Dusksong and Gharalis the Abyssal. High above, Anara Chillwind and Tracker Stillwind bar the upper ascent toward Nythus the Dreambound. Victory over all thirteen wins the title Conqueror of the Wilds."
+    },
+    "dungeon:the-barrow-deeps": {
+      "1": [
+        {
+          "duration": 75.33714285714287,
+          "file": "Audio/Transport/full_dungeon_the-barrow-deeps-3a81b64539473232306b/1-0000.mp3",
+          "sha256": "481f93023b94d86ca0e9252d089d8922f9ccce20e9e844a2a7549da927f4e2d2",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "96d517",
+      "generation": "58530dba489f8b72fef5",
+      "hash": "96d517",
+      "source": {
+        "duration": 75.363265,
+        "file": null,
+        "sha256": "3a81b64539473232306bd7f0b4fba5740417f9dbb0a81b4e3dd5e9c1e46eeb54"
+      },
+      "text": "The Barrow Deeps. Beneath Mount Hyjal, The Barrow Deeps wind through ancient prisons where madness now stirs. Ten champions gather to face eight formidable foes while the Watchers outside ask for help restoring order below. For ten thousand years, Illidan Stormrage lay chained in these subterranean halls until Tyrande Whisperwind freed him during the Third War. Generations of Druids of the Claw also slumbered here in bear form, bound to the Emerald Dream.\n\nToday, the Watchers guard the approach under Nelanna Keeneye. She grants shelter to newcomers yet withholds full aid unless they brave the caverns to restore order. Only well-armed bands of ten heroes survive the warrens deep beneath the mountain. Amethrax and Chillhowl prowl the outer passages alongside Elder Tangleclaw. Khalith the Dreadspinner and the Well of Sorrow wait deeper in the hollowed caverns.\n\nBehind the sealed vault stand Del'lynar Songwood, Sonya Darkhallow and the twin threat of Ravus and Darlissa. Those who defeat all eight earn the title Conqueror of the Deeps."
+    },
     "subzone:agmond-s-end": {
       "1": [
         {
@@ -181,6 +233,32 @@
         "sha256": "89ec8b600696afc7e088466a1327ceb7cac7e7c91b7485c4b15f5dfeabbfd9ce"
       },
       "text": "Balia'mah Ruins. Skullsplitter warriors hold the Balia'mah Ruins in northern Stranglethorn Vale. Across the river east of Grom'gol Base Camp, the old Gurubashi settlement's stone tiers crumble under the jungle. Balia'mah's stone terraces recall the Gurubashi Empire, which once ruled much of the southern Eastern Kingdoms. When its ancient capital fell, Gurubashi lands split among warring factions. Now the Skullsplitter tribe holds the ruins. They defend them from beasts, ogres from the Mosh'Ogg mound, and outsiders crossing the river."
+    },
+    "subzone:barkskin-burrow": {
+      "1": [
+        {
+          "duration": 50.18122448979592,
+          "file": "Audio/Transport/full_subzone_barkskin-burrow-a444f0901d70e869fbdf/1-0000.mp3",
+          "sha256": "3b17356b0db2b1b5bba0d03fc83118e514325d0de4c72a4700b12d98a26d20e4",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "3623bc",
+      "generation": "023c0e86e5775dfe8bd8",
+      "hash": "3623bc",
+      "source": {
+        "duration": 50.181224,
+        "file": null,
+        "sha256": "a444f0901d70e869fbdf6547638eefebe6f51f54e0a8702ec589d1aafa7ee8ce"
+      },
+      "text": "Barkskin Burrow. Deep in Mount Hyjal, Barkskin Burrow shelters the last uncorrupted furbolgs on the mountain. Unlike the Deadwood tribe, the Barkskin still stand free of demonic rot, though they guard their home fiercely against outsiders. Winding earthen tunnels beneath the mountain trees house the Barkskin tribe. Elder Mistpaw and Elder Pinespeaker counsel their kin to honor the mountain and heed what it says. Warriors such as Brerufa stand watch at the approach, wary of tricks from strangers.\n\nOutsiders find cold welcomes at first, yet patience opens the burrow's doors. Travelers win trust by bringing bear berries for Osi Mistpaw, gathering Moonveil Moss for Suma Mossmane, and driving back Deadwood raiders."
     },
     "subzone:bay-of-storms": {
       "1": [
@@ -1456,6 +1534,32 @@
       },
       "text": "Corrahn's Dagger. Syndicate cutthroats hold Corrahn's Dagger, the second ridge among northern Hillsbrad's four rocky fingers. From its heights, they watch the valley and keep a hideout. In northern Hillsbrad Foothills, Corrahn's Dagger is the second of four rocky ridges called the fingers of Hillsbrad. Syndicate cutthroats overrun the ridge and use its high ground to watch the valley below."
     },
+    "subzone:cradle-of-tranquility": {
+      "1": [
+        {
+          "duration": 43.62448979591837,
+          "file": "Audio/Transport/full_subzone_cradle-of-tranquility-3e4d29b0bc41aafe9b5e/1-0000.mp3",
+          "sha256": "1d4cc3223ebe8e64b8da4c6fbfb2117a3aa15e2f8f3d5e20a1fb14b2aa2d7602",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "c60db8",
+      "generation": "5669f516830d6375dd50",
+      "hash": "c60db8",
+      "source": {
+        "duration": 43.650612,
+        "file": null,
+        "sha256": "3e4d29b0bc41aafe9b5e372bf4dd1a82f8dba1a7f65b2927760f2742423418f5"
+      },
+      "text": "Cradle of Tranquility. High in Mount Hyjal, the Cradle of Tranquility holds scarred ruins beside mountain waters. Burned Alliance buildings and a wrecked lumbermill recall the Third War, while an old bridge hides a crow effigy. Near a quiet fishing pond, the charred remains of an Alliance lumbermill mark where defenders built fortifications during the war. Burned timber and rusted nails still litter the ground and supply scouts such as Johun Dillas.\n\nAcross the gorge, an old bridge overlooks the hollow. Touching the crow effigy set upon its stone calls forth Jereman, the mischievous Wild God known to mortals as the Queen of Corvids."
+    },
     "subzone:crown-guard-tower": {
       "1": [
         {
@@ -1663,6 +1767,32 @@
         "sha256": "980e753c006a3d9d1a4383ebed68aa2072ec52e30c29acf776b7f308113691a7"
       },
       "text": "Dabyrie's Farmstead. In northern Arathi, the Dabyries keep their farm against the dangers around them. Kenata Dabyrie holds fast with her sons, loyal to Stromgarde and the Alliance in a realm broken by the Third War. Kenata Dabyrie does not keep the land alone. Fardel and Marcel work the fields while a local family militia guards the grounds. Few human homesteads still endure in the broken kingdom of Stromgarde. Aggressive wildlife and bandits threaten the farm, and the Forsaken press from the north. The Dabyries keep their home in a land where few human settlements remain."
+    },
+    "subzone:dae-gun": {
+      "1": [
+        {
+          "duration": 45.844897959183676,
+          "file": "Audio/Transport/full_subzone_dae-gun-fbeeccd366f4ca0964e5/1-0000.mp3",
+          "sha256": "09f90a2a949d154e97d953832a4338ed6b047eec22b8e94618927eafab08e4b3",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "2ddef5",
+      "generation": "cc37b289d5c6e3cf8c70",
+      "hash": "2ddef5",
+      "source": {
+        "duration": 45.87102,
+        "file": null,
+        "sha256": "fbeeccd366f4ca0964e59b00feebc744f3e56198740211551b8ab8a018b429b5"
+      },
+      "text": "Dae'gun. Along the road to Hyjal's summit, Dae'gun's ruined Horde stronghold lies under demonic rule. Tattered banners mark where warriors fell beside Azgalor's ashes while Burning Legion forces hold the stones. During the Battle of Mount Hyjal, Horde defenders fought fiercely along this mountain ridge. Azgalor fell here during the war and left his ashes in the center of the ruins. Felguard Sentinels and Defiling Hounds now prowl among fallen Horde flags.\n\nTwo lone fighters refuse to yield the ground. Blademaster Yashiro lights bonfires to draw out demon commanders, while Maerion Thaelemaches strikes from a crumbling mage tower above the ash."
     },
     "subzone:dalaran": {
       "1": [
@@ -1975,6 +2105,32 @@
         "sha256": "120e47fc4835f446064d89f72ecfe5572e6913948c7822c08370aa7ca6f93524"
       },
       "text": "Deadmines. Beneath ruined Moonbrook, the Deadmines lie quiet, though rumors speak of danger in their forgotten shafts. Once the greatest gold producer in human lands, the mines fell silent during the First War. Gold once poured from the Deadmines, the richest mines in human lands. Whitestone oak supplied their timber and supports. When the orcish Horde pushed north, the miners fled in haste.\n\nDuring the First War, Sir Anduin Lothar entered the treacherous depths to recover the sacred Tome of Divinity. Subterranean ogres held him captive for twenty months before rescuers freed him. After the kingdom fell, the shafts went quiet, and people came to say they were cursed."
+    },
+    "subzone:deadwood-den": {
+      "1": [
+        {
+          "duration": 51.01714285714286,
+          "file": "Audio/Transport/full_subzone_deadwood-den-3fd51a230e54fce5a6fa/1-0000.mp3",
+          "sha256": "8aad68903a9b90da1293b5d1f65870e940ff1bcf132b6b593b1821792ac59bca",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "f9ce93",
+      "generation": "967a60bf67059122c5a2",
+      "hash": "f9ce93",
+      "source": {
+        "duration": 51.043265,
+        "file": null,
+        "sha256": "3fd51a230e54fce5a6fac682031ee63a240adb445594b9fc9ea0aa6719f21adb"
+      },
+      "text": "Deadwood Den. Inside Deadwood Den, corrupted furbolgs brew foul magic and hold Barkskin captives. Chieftain Deeproar commands wardens and death mystics from dark tunnels around a tainted pool, while a pure snowmelt pond lies outside. Unlike the Barkskin tribe, the Deadwood gave way to rage and fel corruption. Inside their den, Deadwood Death Mystics tend bubbling cauldrons and foul the water flowing from the cavern depths. Heavily armed wardens guard iron cages holding Barkskin mothers and cubs.\n\nBarkskin warriors call on travelers to strike at the den's heart. Slaying the mystics, purifying the water, and bringing down Chieftain Deeproar eases the pressure on the mountain's true guardians."
     },
     "subzone:deadwood-village": {
       "1": [
@@ -2548,6 +2704,32 @@
       },
       "text": "Eastwall Tower. On the eastern road, Eastwall Tower watches over a wilderness still infested with Scourge. Built as a scout tower for Lordaeron, it fell when the Scourge swept across the kingdom during the Third War. Eastwall Tower's broken ramparts look down on roads through Scourge-infested countryside. Built to guard Lordaeron's border, it watched travelers bound for the far reaches of the realm. When the Scourge invaded during the Third War, the outpost fell with the settlements around it. Shattered stone arches and burnt timber remain.\n\nThe Lich King's armies still infest the region. From its high ground, the ruined tower overlooks the eastern roads."
     },
+    "subzone:elderwild": {
+      "1": [
+        {
+          "duration": 53.36816326530612,
+          "file": "Audio/Transport/full_subzone_elderwild-a965a1e24166df00860f/1-0000.mp3",
+          "sha256": "3cd5ca95db65f88aa2306afb7d14d67302e7406c44381d2414e8337195692e28",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "c1cc14",
+      "generation": "c3ec0a0413449c177b66",
+      "hash": "c1cc14",
+      "source": {
+        "duration": 53.394286,
+        "file": null,
+        "sha256": "a965a1e24166df00860f06cbba4930124ab0e22e9364293056ca79b8c44b1b13"
+      },
+      "text": "Elderwild. Tucked in northwestern Mount Hyjal, Elderwild shelters veterans stranded since the Third War. Alliance and Horde survivors built walls from scrap and held out for five years against Scourge raids. When the Battle of Mount Hyjal ended, pockets of Alliance and Horde soldiers remained cut off in the northwest hills. Led by figures such as Sefira Everbright and Ortak Lomgok, they raised tents and stone walls from whatever they could salvage. Crafters such as Trigg Ironhand, Hnaz Blunderflame, and Zet'gan keep weapons and armor mended.\n\nFor five years, Scourge remnants raided their gates while druids at the summit stayed silent by Fandral's order. Today, fresh travelers finally bring word and aid from below."
+    },
     "subzone:eldreth-row": {
       "1": [
         {
@@ -2729,6 +2911,32 @@
         "sha256": "0bbe4718a4f25e85082f9f50645996940f596e36bbcd4cd8b0a07e7aa2381573"
       },
       "text": "Feathermoon Stronghold. On Sardor Isle, Feathermoon Stronghold guards Feralas's western shore. General Shandris Feathermoon established it as the Alliance's main staging ground and military anchor in southern Kalimdor. Feathermoon Stronghold guards Sardor Isle, just off the Forgotten Coast. General Shandris Feathermoon built the fortress to carry Sentinel power deep into southern Kalimdor. Tyrande Whisperwind has trusted Shandris as her lieutenant for ten thousand years. The island shields the stronghold from beasts, ogres, and Horde forces crossing mainland Feralas. Boats and hippogryphs link Feathermoon Stronghold to the mainland and distant Alliance hubs. A passenger boat crosses the channel between Sardor Isle and the Forgotten Coast dock. For longer journeys, a hippogryph roost connects the stronghold with Thalanaar on the Thousand Needles border, Nijel's Point in the Desolace highlands, and Auberdine in the north."
+    },
+    "subzone:felblood-scar": {
+      "1": [
+        {
+          "duration": 35.81387755102041,
+          "file": "Audio/Transport/full_subzone_felblood-scar-7cf05467a676f9287d1c/1-0000.mp3",
+          "sha256": "081a686c54a3bdc59bf55b6867ac1d56b9466071e4fcd8096e474dd0c6f73576",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "27b494",
+      "generation": "952ffc14d7d95732c08f",
+      "hash": "27b494",
+      "source": {
+        "duration": 35.84,
+        "file": null,
+        "sha256": "7cf05467a676f9287d1c64c01ed21fd44ee1b17491733489cbf858448657c7e1"
+      },
+      "text": "Felblood Scar. On Mount Hyjal's slopes, Felblood Scar marks earth poisoned by the Third War. When Archimonde fell at Nordrassil, burning ash and demonic taint rained across the mountain and seared the ground. Mount Hyjal still bears the physical scars of Archimonde's defeat at the World Tree. Fel-tainted ash settled across the slopes, soaking into soil and runoff water that even reaches Felwood below. Caretakers such as Ketharas work slowly to help nature recover, though the taint endures across scarred hollows like this one."
     },
     "subzone:felpaw-village": {
       "1": [
@@ -3821,6 +4029,32 @@
         "sha256": "175f8f0ca2c2763dfa71768e9bb3d8eb25750a09b793aad20bace71c5bce407f"
       },
       "text": "Hearthglen. In the northern hills of the Western Plaguelands, Hearthglen holds firm. Its walls survived Lordaeron's fall, and the Scarlet Crusade now uses the settlement and its farmlands as a northern stronghold and training ground. Hearthglen still looks like a living town of Lordaeron, while nearby Andorhal lies in skeletal ruin. Its lumber mill, scout towers, stables, and working mine are still here. Lord Tirion Fordring once governed from Mardenholde Keep. During the Second War, Hearthglen prospered and stood staunchly defended.\n\nWhen the Plague of Undeath swept Lordaeron during the Third War, Prince Arthas Menethil intercepted tainted grain here. He purged the infected townsfolk and joined Uther the Lightbringer to repel a massive Scourge siege. Hearthglen's formidable walls survived intact. After the kingdom's collapse, the Silver Hand fell into disarray. Tirion's son, Taelan Fordring, renounced the order and joined the Scarlet Crusade. Grief and zealotry soon consumed the fortress. Scarlet crusaders now patrol Hearthglen's approaches and man its ramparts. They execute any outsider, living or undead, who trespasses on their land.\n\nHighlord Taelan Fordring rules from Mardenholde Keep. From there, he serves the Crusade's uncompromising war against the Plaguelands."
+    },
+    "subzone:hermit-s-abode": {
+      "1": [
+        {
+          "duration": 46.36734693877551,
+          "file": "Audio/Transport/full_subzone_hermit-s-abode-d168f30784ecffbb7bfd/1-0000.mp3",
+          "sha256": "8b8db0d653b5114363d61512f309a59ade139e173f49ca7875690ccfd969a238",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "b9b67b",
+      "generation": "b6b9396a50761af37d31",
+      "hash": "b9b67b",
+      "source": {
+        "duration": 46.393469,
+        "file": null,
+        "sha256": "d168f30784ecffbb7bfd6b0d08b910d310134d790a801244a3cbe97160d150bd"
+      },
+      "text": "Hermit's Abode. Sheltered inside a mountain cavern, Hermit's Abode is the quiet refuge of Ketharas. The druid hermit welcomes peaceful travelers climbing the long road up Mount Hyjal and tends the scarred wilds around his cave. Far from the politics of the druidic orders, Ketharas chose this cavern as a modest shelter. Travelers arriving from Winterspring or Felwood find warmth here before braving the higher slopes. Nearby standing stones serve for rites of respect that return unused remains to the mountain.\n\nFrom his cave, Ketharas gathers untainted seeds and nurtures abandoned owl eggs. He also watches for strange threats rising toward the summit."
     },
     "subzone:hetaera-s-clutch": {
       "1": [
@@ -4966,6 +5200,32 @@
       },
       "text": "Maker's Terrace. At the Badlands' northern edge, Dark Iron dwarves hold the Maker's Terrace beside the pass from Loch Modan. Their open-air dig guards the way into Uldaman. From the pass out of Loch Modan, you cross trenches and scaffolds spread across the northern Badlands. The dig fronts Uldaman's entrance, an ancient vault built by the Makers. Travelers cross this exposed ground before reaching the halls below. Rival factions contest the approach as they seek a way into the ruins. Dark Iron dwarves patrol the ditches and perimeter, keeping outsiders from the dig. They seek the Makers' relics and power to dominate what lies beneath the earth. Their crews search the hillside for armaments, records, and other relics left by the ancient Makers. The sentries guard the route into Uldaman, and travelers who try to pass meet a hostile welcome."
     },
+    "subzone:malorne-s-retreat": {
+      "1": [
+        {
+          "duration": 37.903673469387755,
+          "file": "Audio/Transport/full_subzone_malorne-s-retreat-19aa897176503d56e70d/1-0000.mp3",
+          "sha256": "08d8e27602aaeb84935d99ad03d4936d76bbf72231654b8d70c3e730362d866a",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "ae1edc",
+      "generation": "82671b38db2852cd92d6",
+      "hash": "ae1edc",
+      "source": {
+        "duration": 37.929796,
+        "file": null,
+        "sha256": "19aa897176503d56e70d68cc281e747b9e5bcb687f44095a43c7a2645a285f66"
+      },
+      "text": "Malorne's Retreat. High in Mount Hyjal, Malorne's Retreat bears the name of the ancient stag Wild God. Demons struck down Malorne's shrine monuments during the Third War, leaving quiet ground watched by mountain spirits. Mount Hyjal holds deep ties to Azeroth's Wild Gods and the druids who revere them. During the Burning Legion's assault in the Third War, demons toppled a statue of Malorne from its mountain shrine and cast its crystal bauble down toward Felwood. Peaceful glades such as Malorne's Retreat preserve his name amid the mountain's slow healing."
+    },
     "subzone:mannoroc-coven": {
       "1": [
         {
@@ -5563,6 +5823,32 @@
         "sha256": "b52e069fad66c3002e9d652bae8d53c79ab7f18832ed27ba6b891f1991842794"
       },
       "text": "Mosshide Fen. In eastern Wetlands, the Mosshide gnolls keep travelers from their hunting grounds. Their camps lie far from the main trade roads, where danger waits in the marsh. Rough lean-tos and bone-strewn camps mark the Mosshide gnolls’ territory in eastern Wetlands. Gnawbone and the other pack leaders command the tribe. Their hunters ambush travelers, scouts, and prospectors who enter the tangled marsh, then devour them."
+    },
+    "subzone:mourning-s-rest": {
+      "1": [
+        {
+          "duration": 50.5730612244898,
+          "file": "Audio/Transport/full_subzone_mourning-s-rest-ab0cdabae3cd07a14609/1-0000.mp3",
+          "sha256": "a8f193ae69df7b41ccd4bb632cd9c95a6957b43965cbbd92fa2d15cc1068ced5",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "b376c2",
+      "generation": "a6f7d0cf5a13f270ca8f",
+      "hash": "b376c2",
+      "source": {
+        "duration": 50.599184,
+        "file": null,
+        "sha256": "ab0cdabae3cd07a1460951f16ff3b6c03733f61602d84d7185d13466a7a143d5"
+      },
+      "text": "Mourning's Rest. At Mourning's Rest, a broken cannon and ruined tower recall a desperate Third War stand. Restless echoes linger along the southeastern cliff where a frost wyrm shattered the defenders' line. During the retreat up Mount Hyjal, riflemen and siege crews tried to hold back the Scourge beneath a cliffside watchtower. A massive frost wyrm descended from dark clouds to block their escape path up the mountain. Gunners fired every last powder charge into the beast, bringing the tower crashing down onto its bones.\n\nSoldiers such as Tobin perished in the collapse. Years later, a spectral veteran still walks Mourning's Rest beside the broken cannon and wyrm bones, seeking peace for his fallen friend."
     },
     "subzone:nat-s-landing": {
       "1": [
@@ -7670,6 +7956,32 @@
       },
       "text": "Shifting Mire. In the Swamp of Sorrows, the Shifting Mire spreads west of the Pool of Tears. Beneath its murky water, strange silt drifts and gathers under an unseen force. The Shifting Mire covers the swamp’s central reaches, where firm ground is scarce. Along the bog floor, fine silt shifts and gathers under a strange energy in the peat. Predators prowl the drifting mud: swamp jaguars, massive sorrow spinners, and hungry sawtooth crocolisks. Bands of broken draenei called the Lost Ones stalk the sunken paths."
     },
+    "subzone:shrine-of-aviana": {
+      "1": [
+        {
+          "duration": 48.27428571428572,
+          "file": "Audio/Transport/full_subzone_shrine-of-aviana-ca1571c91fcdfaa54dd6/1-0000.mp3",
+          "sha256": "48261279216c2ff9a99ac511fa208bb7d3d1b7f2c44ecd815b47f2748ed832f5",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "9eb2d0",
+      "generation": "98cfcbda21a2064c3449",
+      "hash": "9eb2d0",
+      "source": {
+        "duration": 48.300408,
+        "file": null,
+        "sha256": "ca1571c91fcdfaa54dd658ee7a2b376e992a39ea5f4b66e9650bbabf60eebc88"
+      },
+      "text": "Shrine of Aviana. Perched on a high plateau, the Shrine of Aviana honors the Matron of the Skies. Hostile Wormwing harpies have seized much of the terrace, leaving Phoebe Highfeather and Skylord Omnuron to defend it. Normally the Shrine of Aviana welcomes the Highfeathers and the Druids of the Talon. Wormwing harpies now nest across the plateau and reject Aviana's grace. Their presence spreads rot into the surrounding trees, leaving Phoebe Highfeather and Skylord Omnuron as its last defenders.\n\nEven embattled, the shrine keeps ties to the skies. Young Highfeather Mavericks offer Aviana's brief blessing so friendly travelers can glide safely down the mountainside."
+    },
     "subzone:slag-pit": {
       "1": [
         {
@@ -8424,6 +8736,32 @@
       },
       "text": "Stromgarde Keep. In the Arathi Highlands, Stromgarde Keep is divided between its royal defenders, the Syndicate and Boulderfist ogres. The fallen kingdom's battered capital holds only part of its fortress. Strom began as the first capital of the unified human empire of Arathor. King Thoradin founded it nearly three millennia ago. From this fortress, humanity prepared its victory over the forest trolls. Here, high elven magi taught the first hundred human spellcasters and began the long history of human wizardry.\n\nDalaran, Lordaeron and Stormwind rose as younger sister kingdoms while Strom's influence waned. The stubborn Trollbane dynasty remained and renamed the city Stromgarde. Through the Second War, it stood as a proud warrior bastion and an anchor of the Alliance of Lordaeron against the Orcish Horde. The devastation of the Third War brought mounting disasters and treachery, and Stromgarde finally broke. Its majestic stone city is now split into three warring sectors. Aristocratic Syndicate traitors hold the grand inner keep, while Boulderfist ogres have overrun the former sanctum of the mage district.\n\nPrince Galen Trollbane and the battered Stromgarde military hold the remaining quarter. They wage a hard, bloody war on several fronts to keep their ancestral home from vanishing into memory."
     },
+    "subzone:summit-of-eternity": {
+      "1": [
+        {
+          "duration": 51.435102040816325,
+          "file": "Audio/Transport/full_subzone_summit-of-eternity-504afae44e654cbf8d9c/1-0000.mp3",
+          "sha256": "4c0266bfbe43a8333ffa8c8e18bdd8b1017a9d8876c32dada63bf041e12dd1e6",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "09a790",
+      "generation": "c8aaf97f6a434f69d6dc",
+      "hash": "09a790",
+      "source": {
+        "duration": 51.461224,
+        "file": null,
+        "sha256": "504afae44e654cbf8d9c7438d3327a76d723d769170c30bee65633a8b444429a"
+      },
+      "text": "Summit of Eternity. At the crown of Mount Hyjal, the Summit of Eternity surrounds Nordrassil and the Well of Eternity. Loyal druids hold an embattled camp here while the Blackthorne Pact threatens the Wild Gods above. After falling back from Nordrassil Lodge, the Guardians of Hyjal established a forward camp near the peak. Flight Master Fayran Elthas links the camp to the foothills below. Innkeeper Sebelia, smith Toron Rockhoof and Lenedil Moonwing tend weary defenders there.\n\nTiala Whitemane, Thisalee Crow and Marn Euhorn lead the struggle against apostate druids calling themselves the Blackthorne Pact. While wards and thorn barricades hold the camp, defenders tend Nordrassil's roots and soothe Archimonde's lingering dread."
+    },
     "subzone:sundown-marsh": {
       "1": [
         {
@@ -8579,6 +8917,32 @@
         "sha256": "c7e3054dc30834ca12611ed5edec0d3a2f648d21baa3d3f7c04e67f01bdef7a3"
       },
       "text": "Tahonda Ruins. Salt and sand cover Tahonda Ruins, where Saltstone basilisks stalk the remains of an ancient tauren settlement in the Shimmering Flats. Tahonda Ruins lie in the southern Shimmering Flats, near the pass into Tanaris. Salt crusts cover the weathered remains of this abandoned tauren village, and strange marks scar the surviving structures.\n\nTwo sets of three parallel tears cut through the leather of a ruined lodge. No one knows whether Saltstone basilisks drove the villagers away. The marks point to a violent end at the claws of powerful predators or hostile invaders, before the desert claimed what remained."
+    },
+    "subzone:tainted-foothills": {
+      "1": [
+        {
+          "duration": 49.99836734693878,
+          "file": "Audio/Transport/full_subzone_tainted-foothills-24cc05287689750fc855/1-0000.mp3",
+          "sha256": "bf30c0d12d94cf5f19946e9fc8c99901d5a154836d7b6deb49ab861209146d5f",
+          "start": 0
+        }
+      ],
+      "config": {
+        "bitrate": "48k",
+        "mode": "whole-recording-v1",
+        "rates": [
+          "1"
+        ]
+      },
+      "fullHash": "0f7171",
+      "generation": "57fa799ca65026721bc5",
+      "hash": "0f7171",
+      "source": {
+        "duration": 50.02449,
+        "file": null,
+        "sha256": "24cc05287689750fc85589a6dc856dc3c94e0847469a36ee05f5a342497b3fd4"
+      },
+      "text": "Tainted Foothills. Along Mount Hyjal's lower slopes, the Tainted Foothills blend scarred wreckage with stubborn new growth. Ancients and dryads guard the approach while a flight post and an engineer's workshop greet travelers from Winterspring. Ruined flying machines, ballistae and catapults still rust across these hills long after the Battle of Mount Hyjal. Poisoned shrubbery twists near the road, while Flight Mistress Bluebell links arrivals from Everlook with the Summit of Eternity.\n\nNear the foot of the slope, the dryad Hyacinth tends the burned ancient Fraxinus with medicinal soil and leaves. Higher in the hills, Kaylaena Springwhisper scavenges war debris to rebuild a Glaive Thrower and drive off the fel chimaera Ghansurok."
     },
     "subzone:tainted-scar": {
       "1": [
@@ -10808,6 +11172,12 @@
       2488,
       2706
     ],
+    "081a686c54a3bdc59bf55b6867ac1d56b9466071e4fcd8096e474dd0c6f73576": [
+      246,
+      537,
+      755,
+      1065
+    ],
     "083ef409899dbd78b2f15e8732fc0adb5d1e9b49a8f026f448b2ea020b034d92": [
       433,
       905,
@@ -10841,6 +11211,12 @@
       1310,
       1509
     ],
+    "08d8e27602aaeb84935d99ad03d4936d76bbf72231654b8d70c3e730362d866a": [
+      281,
+      587,
+      823,
+      1213
+    ],
     "0931ed6ef0073f0b7a4c1fcd7e1cd4446b5fe25b33cacb66d27bbcf6a03010cd": [
       470
     ],
@@ -10849,6 +11225,14 @@
     ],
     "09df428775723848a65b11f705017aca1420bc339bfb59a43fff1bedba13e279": [
       911
+    ],
+    "09f90a2a949d154e97d953832a4338ed6b047eec22b8e94618927eafab08e4b3": [
+      271,
+      560,
+      776,
+      971,
+      1194,
+      1343
     ],
     "0acaac2ed6cc534b03f5932604435dc151c94836002f9edc1dedfe2c91f16a46": [
       285,
@@ -11105,6 +11489,14 @@
       741,
       924,
       1269
+    ],
+    "1d4cc3223ebe8e64b8da4c6fbfb2117a3aa15e2f8f3d5e20a1fb14b2aa2d7602": [
+      254,
+      520,
+      847,
+      1108,
+      1270,
+      1465
     ],
     "1d9b8655eaa604b76426f048464a3c82245033dd0e152fff91e214c67f49e5c6": [
       361,
@@ -11608,6 +12000,13 @@
       3385,
       3727
     ],
+    "3b17356b0db2b1b5bba0d03fc83118e514325d0de4c72a4700b12d98a26d20e4": [
+      273,
+      603,
+      1269,
+      1515,
+      1693
+    ],
     "3b45b383e6b78201925eeb9dfc985ac70dc5baf1fb0c948ea8765d3d4be44d01": [
       231,
       530,
@@ -11645,6 +12044,14 @@
       2362,
       2704,
       3061
+    ],
+    "3cd5ca95db65f88aa2306afb7d14d67302e7406c44381d2414e8337195692e28": [
+      285,
+      655,
+      863,
+      1211,
+      1503,
+      1842
     ],
     "3cf10b0bffb13a472d696f1341f4136f72185319ca3e76a55dd5a416aa83281d": [
       282,
@@ -11794,6 +12201,19 @@
     "42593345471358a540fbdd97fb671f10a320e2c30195377f587cf77f195ad298": [
       655
     ],
+    "42a63f5812e53d04dbc84368ba0200be787b935b7ced4c3851a4b9b67c667a82": [
+      279,
+      586,
+      756,
+      969,
+      1361,
+      1501,
+      1743,
+      2174,
+      2567,
+      2759,
+      3143
+    ],
     "43595c5d24f7e8afac330f6929a5fa921b3bfe62e1fd7a5fe3a1273a793f3019": [
       234,
       499,
@@ -11913,6 +12333,29 @@
       1064,
       1302
     ],
+    "481f93023b94d86ca0e9252d089d8922f9ccce20e9e844a2a7549da927f4e2d2": [
+      285,
+      611,
+      843,
+      988,
+      1167,
+      1440,
+      1718,
+      1925,
+      2136,
+      2355,
+      2494,
+      2685
+    ],
+    "48261279216c2ff9a99ac511fa208bb7d3d1b7f2c44ecd815b47f2748ed832f5": [
+      261,
+      415,
+      578,
+      788,
+      1007,
+      1348,
+      1514
+    ],
     "4881d9469c71551ce59552e9718ea76806492e5bad39ee6ec4bb74515c326df1": [
       321,
       753
@@ -11953,6 +12396,13 @@
     "4bf8c1ca65b6179158e671cd42c8d3929f9165d350a7641012cd119bbfbf9e44": [
       779,
       1324
+    ],
+    "4c0266bfbe43a8333ffa8c8e18bdd8b1017a9d8876c32dada63bf041e12dd1e6": [
+      271,
+      518,
+      950,
+      1229,
+      1621
     ],
     "4c0867dbfa4ba2495df1a6b8d6a5918b4c5ca11a9db03c6e636bb4ef8cf84923": [
       248,
@@ -12985,6 +13435,14 @@
       1474,
       1612
     ],
+    "8aad68903a9b90da1293b5d1f65870e940ff1bcf132b6b593b1821792ac59bca": [
+      297,
+      675,
+      873,
+      1179,
+      1395,
+      1575
+    ],
     "8ac6658e5ca20b584da92b7345d63a8a4d29551afd44753f68fbbeadbaa04eae": [
       337,
       500,
@@ -13000,6 +13458,14 @@
     "8b2806561957c20b47cca331b58d28802916d9a0238e01d0118611d17e24dfc7": [
       621,
       923
+    ],
+    "8b8db0d653b5114363d61512f309a59ade139e173f49ca7875690ccfd969a238": [
+      252,
+      579,
+      815,
+      1071,
+      1335,
+      1612
     ],
     "8bfc5c41fca7571662fbe5aeee73e55b46b2d5b98c64f70f4b359131ee325bec": [
       362
@@ -13529,6 +13995,13 @@
       2685,
       2821
     ],
+    "a8f193ae69df7b41ccd4bb632cd9c95a6957b43965cbbd92fa2d15cc1068ced5": [
+      280,
+      549,
+      1357,
+      1510,
+      1660
+    ],
     "a90b23566ac046990d336a506e1793864bf57ec8cfa49e70ba61a18596f9c39b": [
       356,
       734,
@@ -13892,6 +14365,13 @@
       1830,
       1980,
       2187
+    ],
+    "bf30c0d12d94cf5f19946e9fc8c99901d5a154836d7b6deb49ab861209146d5f": [
+      292,
+      586,
+      890,
+      1221,
+      1534
     ],
     "bf63a7c32769696b09436d21aec37aeb4460ce78b3e41d68429c7b728282abe3": [
       178,
@@ -15088,6 +15568,9 @@
       "2033": 2,
       "700": 1
     },
+    "081a686c54a3bdc59bf55b6867ac1d56b9466071e4fcd8096e474dd0c6f73576": {
+      "537": 1
+    },
     "083ef409899dbd78b2f15e8732fc0adb5d1e9b49a8f026f448b2ea020b034d92": {
       "1133": 1,
       "2463": 2,
@@ -15095,6 +15578,12 @@
     },
     "0857e758f4f892eab259b8c2b0883926e79eb4cd5808ccf3d517eb74f5028311": {
       "608": 1
+    },
+    "08d8e27602aaeb84935d99ad03d4936d76bbf72231654b8d70c3e730362d866a": {
+      "587": 1
+    },
+    "09f90a2a949d154e97d953832a4338ed6b047eec22b8e94618927eafab08e4b3": {
+      "560": 1
     },
     "0acaac2ed6cc534b03f5932604435dc151c94836002f9edc1dedfe2c91f16a46": {
       "1628": 2,
@@ -15171,6 +15660,9 @@
     },
     "1ce95c83db4852f77bbe7b382234c2f92ea0129a92d079f84e6e736b12f8544c": {
       "559": 1
+    },
+    "1d4cc3223ebe8e64b8da4c6fbfb2117a3aa15e2f8f3d5e20a1fb14b2aa2d7602": {
+      "520": 1
     },
     "1ec33f6680afc59acc9515768f8449aed9ad4cb2f6c84663d65cdba7cfe295e7": {
       "431": 1
@@ -15323,6 +15815,9 @@
       "3177": 3,
       "772": 1
     },
+    "3b17356b0db2b1b5bba0d03fc83118e514325d0de4c72a4700b12d98a26d20e4": {
+      "603": 1
+    },
     "3b45b383e6b78201925eeb9dfc985ac70dc5baf1fb0c948ea8765d3d4be44d01": {
       "952": 1
     },
@@ -15382,6 +15877,10 @@
       "1861": 2,
       "596": 1
     },
+    "42a63f5812e53d04dbc84368ba0200be787b935b7ced4c3851a4b9b67c667a82": {
+      "1743": 2,
+      "586": 1
+    },
     "43595c5d24f7e8afac330f6929a5fa921b3bfe62e1fd7a5fe3a1273a793f3019": {
       "1520": 2,
       "499": 1
@@ -15416,6 +15915,13 @@
     "47e20b37f34a644608cbcae1e7a6df400d3452c8cedc569286d346d49ea0e4cc": {
       "557": 1
     },
+    "481f93023b94d86ca0e9252d089d8922f9ccce20e9e844a2a7549da927f4e2d2": {
+      "1718": 2,
+      "611": 1
+    },
+    "48261279216c2ff9a99ac511fa208bb7d3d1b7f2c44ecd815b47f2748ed832f5": {
+      "578": 1
+    },
     "495c27961d529def223757c1e5ee0d702f8a2cdad2f0938ef6f3801516b3ef59": {
       "1704": 2,
       "621": 1
@@ -15426,6 +15932,9 @@
     "4b04e34ae56726dd710131ad4852ada842f17f71d27c25bb2921cc658591fa30": {
       "1339": 2,
       "395": 1
+    },
+    "4c0266bfbe43a8333ffa8c8e18bdd8b1017a9d8876c32dada63bf041e12dd1e6": {
+      "518": 1
     },
     "4c0867dbfa4ba2495df1a6b8d6a5918b4c5ca11a9db03c6e636bb4ef8cf84923": {
       "469": 1
@@ -15762,9 +16271,15 @@
       "1230": 2,
       "225": 1
     },
+    "8aad68903a9b90da1293b5d1f65870e940ff1bcf132b6b593b1821792ac59bca": {
+      "675": 1
+    },
     "8ac6658e5ca20b584da92b7345d63a8a4d29551afd44753f68fbbeadbaa04eae": {
       "1414": 2,
       "500": 1
+    },
+    "8b8db0d653b5114363d61512f309a59ade139e173f49ca7875690ccfd969a238": {
+      "579": 1
     },
     "8cf4ecfd05d380907d7d4c78454e16aa3de27132056a6a4850cd50f7828e645e": {
       "980": 1
@@ -15937,6 +16452,9 @@
       "2043": 2,
       "833": 1
     },
+    "a8f193ae69df7b41ccd4bb632cd9c95a6957b43965cbbd92fa2d15cc1068ced5": {
+      "549": 1
+    },
     "a90b23566ac046990d336a506e1793864bf57ec8cfa49e70ba61a18596f9c39b": {
       "734": 1
     },
@@ -16056,6 +16574,9 @@
     "bf2589304f96f2e53d29788833ecbcff65a8a837e72b32ca1a795d4a2b2acc1c": {
       "1575": 2,
       "637": 1
+    },
+    "bf30c0d12d94cf5f19946e9fc8c99901d5a154836d7b6deb49ab861209146d5f": {
+      "586": 1
     },
     "bf63a7c32769696b09436d21aec37aeb4460ce78b3e41d68429c7b728282abe3": {
       "764": 1

@@ -7,6 +7,13 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.46.0 (2026-12-31)
+
+- Corrected lore in 1 entry.
+- Corrected lore in 3 entries.
+
+- **Easier voice downloads in every language:** non-English players now get direct language-matched links to `loreforeverwow.com/downloads`, dimmed story download buttons, and accurate narrator pack status in Options.
+
 ## 1.45.0 (2026-12-27)
 
 - Corrected lore in 1 entry.

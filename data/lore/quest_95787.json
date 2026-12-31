@@ -11,11 +11,11 @@
   "wiki": null,
   "harvested": true
  },
- "summary": "Loremaster Dibbs asks you to gather legends from the Drowned City, where he believes the lost troll city of I\u2019lalai has risen. He calls it possibly the archaeological discovery of the century.",
+ "summary": "Loremaster Dibbs asks you to gather legends from the Drowned City, where he believes the lost troll city of I’lalai has risen. He calls it possibly the archaeological discovery of the century.",
  "sections": [
   {
-   "title": "Dibbs\u2019s Discovery",
-   "body": "Loremaster Dibbs has read a scouting report and troll legends that suggest I\u2019lalai, a lost troll city, has risen off Stranglethorn\u2019s coast. He asks you to bring back legends from the Drowned City. The discovery could change what is known of the ancient ruins.",
+   "title": "Dibbs’s Discovery",
+   "body": "Loremaster Dibbs has read a scouting report and troll legends that suggest I’lalai, a lost troll city, has risen off Stranglethorn’s coast. He asks you to bring back legends from the Drowned City. The discovery could change what is known of the ancient ruins.",
    "spoiler": 0
   },
   {
@@ -41,7 +41,7 @@
     "what city",
     "underwater troll city"
    ],
-   "answer": "Dibbs believes it may be the lost troll city of I\u2019lalai, risen off Stranglethorn\u2019s coast."
+   "answer": "Dibbs believes it may be the lost troll city of I’lalai, risen off Stranglethorn’s coast."
   },
   {
    "q": "What does Dibbs want me to bring back?",
@@ -59,16 +59,16 @@
     "dibbs research",
     "what is he studying"
    ],
-   "answer": "He believes the scouting report and troll legends may point to the lost city of I\u2019lalai."
+   "answer": "He believes the scouting report and troll legends may point to the lost city of I’lalai."
   },
   {
-   "q": "Where might I\u2019lalai be?",
+   "q": "Where might I’lalai be?",
    "aliases": [
     "where is ilalai",
     "i'lalai location",
     "lost troll city"
    ],
-   "answer": "Dibbs believes I\u2019lalai has risen just off the coast of Stranglethorn."
+   "answer": "Dibbs believes I’lalai has risen just off the coast of Stranglethorn."
   }
  ],
  "angles": [],
@@ -83,7 +83,6 @@
   "zandali"
  ],
  "related": [
-  "quest:95775",
   "topic:troll"
  ],
  "style": 2,

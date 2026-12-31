@@ -385,6 +385,14 @@ P.transport["npc:brave-moonhorn"] = {
     {file = "Audio/Transport/full_npc_brave-moonhorn-86eb6c9ce57115612cc6/1-0000.mp3", duration = 50.3379592, start = 0},
   },
 }
+P.transport["npc:brerufa"] = {
+  hash = "bcf8b8",
+  fullHash = "bcf8b8",
+  text = "Brerufa. Standing guard outside Barkskin Burrow, Brerufa tests strangers who approach her furbolg tribe. She holds the line against Deadwood raiders and slowly grants trust to outsiders who prove true. Brerufa knows that outsiders lump all furbolgs together as foul beasts, so her kin strike first out of fear of tricks. Yet the Barkskin stand free of the Deadwood rot, fighting to survive on fragile roots.\n\nRather than offer empty words, Brerufa watches deeds. When a traveler escorts the matriarch Goma and her cub back to safety, she shares their scent of trust. To prove friendship to skeptical elders, Brerufa bids allies hunt Deadwood Den Guardians and bring back the carved beads Deadwood wear for rank. Each victory eases the odds against her tribe.\n\nOnce an outsider shows steady resolve, Brerufa sends them inside Barkskin Burrow to speak with Osi Mistpaw.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_brerufa-0ad7689626313e46fd9f/1-0000.mp3", duration = 63.8171429, start = 0},
+  },
+}
 P.transport["npc:brewmeister-bilger"] = {
   hash = "ab7259",
   fullHash = "ab7259",
@@ -1023,6 +1031,14 @@ P.transport["npc:elder-graveborn"] = {
   text = "Elder Graveborn. Near Brill, Elder Graveborn welcomes travelers for the Lunar Festival. This ancestral spirit honors them and directs pilgrims to other elders across northern Lordaeron. Elder Graveborn keeps his festival watch just southeast of Brill. The spectral elder stands in the haunted woods of Tirisfal Glades, with the Forsaken town nearby. Though the kingdom is troubled, Graveborn offers pilgrims peaceful greetings and ancestral wisdom. He also directs them to spirits in the Undercity, the Sepulcher, and across the Plaguelands.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_elder-graveborn-2d5d2a31251c49489384/1-0000.mp3", duration = 45.4008163, start = 0},
+  },
+}
+P.transport["npc:elder-mistpaw"] = {
+  hash = "d6d987",
+  fullHash = "d6d987",
+  text = "Elder Mistpaw. Within Barkskin Burrow, Elder Mistpaw guides his furbolg tribe with quiet patience. He teaches that survival comes from honoring Mount Hyjal and demands steady proof before calling outsiders friends. Elder Mistpaw shares leadership inside Barkskin Burrow alongside Elder Pinespeaker. When newcomers arrive bearing the sweet aroma of bear berries, he sniffs carefully and reminds them that trust grows slowly, step by step.\n\nSurvival for the Barkskin rests on listening closely to the mountain rather than rushing into battle. Patient as he is, Elder Mistpaw does not hesitate when ancient or Deadwood threats press close. He dispatches proven allies to shatter Eternal Sentry gargoyles lingering in ruined Alliance camps and to confront Chieftain Deeproar in Deadwood Den.\n\nOnly after allies stand beside young and old alike does the elder promise deeper fellowship.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_elder-mistpaw-1fda3917733a7c6c52f7/1-0000.mp3", duration = 64.5485714, start = 0},
   },
 }
 P.transport["npc:elder-morningdew"] = {
@@ -1809,6 +1825,14 @@ P.transport["npc:jennea-cannon"] = {
     {file = "Audio/Transport/full_npc_jennea-cannon-51451269827a4feb91d5/1-0000.mp3", duration = 86.7526531, start = 0},
   },
 }
+P.transport["npc:jereman"] = {
+  hash = "26348c",
+  fullHash = "26348c",
+  text = "Jereman. Known to mortals as the Queen of Corvids, Jereman is a sharp-witted Wild God of Mount Hyjal. She takes crow form, shuns solemn duties, and watches quietly over the mountain's shifting dangers. Capable of wearing many shapes, Jereman delights in mortal nicknames and speaks of herself with playful pride. Though she fought both when the world was sundered and in the Battle of Mount Hyjal, she prefers staying in the footnotes of history. Around the mountain, she enjoys following Shalla'kal's mischievous kittens.\n\nAt the Cradle of Tranquility, touching a crow effigy on the old bridge calls her forth.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_jereman-7065b0d3b62b2e7e3394/1-0000.mp3", duration = 42.24, start = 0},
+  },
+}
 P.transport["npc:jocaste"] = {
   hash = "ce1db5",
   fullHash = "ce1db5",
@@ -1823,6 +1847,14 @@ P.transport["npc:john-j-keeshan"] = {
   text = "John J. Keeshan. In the Redridge fighting, Corporal John J. Keeshan was taken prisoner by the Blackrock orcs. After the battle around Stonewatch, they dragged him deep into Render's Rock. Corporal John J. Keeshan serves Stormwind in the Redridge Mountains. He was posted there as Blackrock orcs pressed against Lakeshire and its defenders. When fighting flared around Stonewatch Keep, Keeshan stood with the soldiers holding the line for the kingdom.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_john-j-keeshan-ea05801b6eff62f422a4/1-0000.mp3", duration = 31.3208163, start = 0},
+  },
+}
+P.transport["npc:johun-punchy-dillas"] = {
+  hash = "567add",
+  fullHash = "567add",
+  text = "Johun \"Punchy\" Dillas. From a foxhole on Mount Hyjal, Johun \"Punchy\" Dillas scouts enemy movements for Stormwind. Between fending off foxes and skunks near his crates, he tracks Blackthorne Pact and demon positions. Every time Johun looks up from his dug-in camp, another traveler stops by or local wildlife raids his supplies. Rustleaf foxes burrowed under nearby boulders to pilfer his gear while skunks nested behind his equipment crates.\n\nTo shore up defenses, he also sends scouts into the Cradle of Tranquility for metal brackets and nails from burned buildings. Beneath his wry humor, Johun runs dangerous reconnaissance across Mount Hyjal. He orders scouting passes over demon-held Dae'gun and watches Blackthorne Pact reinforcement points guarding the summit road.\n\nWhen intelligence is gathered, he sends messengers straight to Master Mathias Shaw in Stormwind and equips Alliance specialists to strike from the shadows.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_johun-punchy-dillas-6713d80345975cfdedc6/1-0000.mp3", duration = 67.6832653, start = 0},
   },
 }
 P.transport["npc:jorah-annison"] = {
@@ -1921,6 +1953,14 @@ P.transport["npc:katie-hunter"] = {
     {file = "Audio/Transport/full_npc_katie-hunter-5e6ca3a07d93991e27da/1-0000.mp3", duration = 35.5787755, start = 0},
   },
 }
+P.transport["npc:kaylaena-springwhisper"] = {
+  hash = "f1c94c",
+  fullHash = "f1c94c",
+  text = "Kaylaena Springwhisper. In the Tainted Foothills, Kaylaena Springwhisper runs a cluttered hillside workshop. The elven tinker salvages Third War wreckage to finish her late mentor Yaely's remotely piloted Glaive Thrower. Before the Battle of Mount Hyjal, an engineer named Yaely kept gyrocopters and flying machines flying while urging conservation against overlogging. Kaylaena supported her forestry efforts and learned engineering in return. When Yaely died defending the front lines, Kaylaena buried her to the east and kept the shop alive.\n\nSpare parts from ruined war machines and shipments from Nami in Everlook keep the workbench humming. Though the workshop looks disorderly without Yaely to tidy it, Kaylaena stayed focused on her mentor's last blueprint. She wired battery cells, gears, and a console to steer an enhanced Glaive Thrower from cover.\n\nWhen the fel chimaera Ghansurok terrorized travelers along the ridge, Kaylaena used that artillery to drive the beast away.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_kaylaena-springwhisper-aa446d39f2e8d2b25ea3/1-0000.mp3", duration = 68.2840816, start = 0},
+  },
+}
 P.transport["npc:kaymard-copperpinch"] = {
   hash = "8712d6",
   fullHash = "8712d6",
@@ -1991,6 +2031,14 @@ P.transport["npc:keryn-sylvius"] = {
   text = "Keryn Sylvius. On the second floor of Goldshire’s Lion’s Pride Inn, Keryn Sylvius trains young rogues. In the reading room, she teaches stealth and bladecraft and quietly guides promising operatives toward Stormwind’s intelligence service. Keryn Sylvius keeps to the reading room above the Lion’s Pride Inn. Below, travelers and town guards fill the common room. Upstairs, she listens to the steady flow of gossip from the road. She mentors rogues learning their trade in Elwynn Forest.\n\nWhen promising operatives outgrow petty theft and roadside skulduggery, Sylvius quietly sends them to Stormwind City. There, they can seek out SI:7.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_keryn-sylvius-9d7f59b1352a8d42283f/1-0000.mp3", duration = 46.2889796, start = 0},
+  },
+}
+P.transport["npc:ketharas"] = {
+  hash = "b58176",
+  fullHash = "b58176",
+  text = "Ketharas. Inside a shelter cave on Mount Hyjal, Ketharas tends the scarred mountain alone. The hermit druid left order politics behind yet welcomes peaceful travelers and fights new corruption. After Archimonde's destruction rained fel-tainted ash across Mount Hyjal, Ketharas stayed behind to rehabilitate the land. Gathering untainted seeds, sheltering abandoned owl eggs, and burying unused remains at standing stones fill his quiet days. He also helps plants grow back over rusting Third War siege engines.\n\nThough Greta Mosshoof in Felwood remembers him as a recluse, Ketharas never turns away travelers who come in peace. When a dying Wild God's corrupted branch reaches his cave through a Curious Crow, Ketharas senses dark trouble above. He sends word to Dendrite Starblaze in Nighthaven and gathers rare reagents across Hyjal.\n\nUsing Azgalor's ashes, stolen life essence and the Jewel of the Horizon, Ketharas infuses the Staff of the Mountain. He entrusts it to Tiala Whitemane at the summit to shatter Blackthorne Pact wards.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_ketharas-8933a0d6a4c3d41c543e/1-0000.mp3", duration = 79.1510204, start = 0},
   },
 }
 P.transport["npc:khelden-bremen"] = {
@@ -2169,6 +2217,14 @@ P.transport["npc:lelanai"] = {
     {file = "Audio/Transport/full_npc_lelanai-592096049297a8878ebd/1-0000.mp3", duration = 57.4955102, start = 0},
   },
 }
+P.transport["npc:leonid-barthalomew-the-revered"] = {
+  hash = "7c3040",
+  fullHash = "7c3040",
+  text = "Leonid Barthalomew the Revered. At Light's Hope Chapel, Leonid Barthalomew the Revered stands among the Argent Dawn against the Scourge. Raised into undeath after Lordaeron fell, the veteran warrior views his condition as an illness to treat and a weapon to turn back on the dead. Few in the Eastern Plaguelands earn the quiet respect shown to Leonid Barthalomew the Revered. Though undead, he walks freely inside Light's Hope Chapel and serves the Argent Dawn without seeking acclaim. He regards his affliction as a malady in need of treatment, yet turns that same curse against Kel'Thuzad's minions. From the chapel, he sends travelers into burning Stratholme to reclaim surplus holy water for the order.\n\nHis hatred for the Scourge is rooted in what he witnessed under its thrall. He watched Ras Frostwhisper pledge his soul to the Lich King and cut his own throat inside a pentagram to rise as a lich. That memory still shakes the old soldier, and he shares what he knows of Menethil's Gift with those sworn to end Frostwhisper. Years earlier, the Argent Dawn sent Leonid to Tirisfal Glades to watch the Scarlet Crusade. When Scarlets attacked Brill, he defended the town beside Garek Bandarion and Dark Ranger Anya, then joined them to aid Sylvanas Windrunner against Scarlet forces. When Naxxramas later assaulted the Undercity, he fought alongside Danitha Morr, Garek and Glix Xizzix. He also boarded the necropolis with Garek and Anya, where Garek sacrificed himself to shatter its central crystal.\n\nDespite that shared fight, Leonid keeps outside the Undercity's gates today. Citing a colorful history with Lady Sylvanas Windrunner, he trusts a neutral courier to carry his letter to Glix Xizzix in the Trade Quarter instead. In western Tirisfal Glades, Leonid still visits the fortress the Argent Dawn once held against Scourge raids. After the order moved east, Danitha Morr and her Forsaken paladins claimed its walls and named it Bandarion Keep. Leonid believes Garek Bandarion may have been the first Forsaken to wield the Holy Light again as a paladin. After honoring his fallen comrade's legacy, the veteran returns to Light's Hope Chapel.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_leonid-barthalomew-the-revered-0b3bae0d6f67d169aeb2/1-0000.mp3", duration = 149.629388, start = 0},
+  },
+}
 P.transport["npc:lieutenant-haggerdin"] = {
   hash = "9c1279",
   fullHash = "9c1279",
@@ -2337,6 +2393,14 @@ P.transport["npc:mad-magus-tirth"] = {
     {file = "Audio/Transport/full_npc_mad-magus-tirth-ec430a4c70920f4265e3/1-0000.mp3", duration = 48.0130612, start = 0},
   },
 }
+P.transport["npc:maerion-thaelemaches"] = {
+  hash = "94d7f1",
+  fullHash = "94d7f1",
+  text = "Maerion Thaelemaches. Abandoned in Dae'gun during the Third War, Maerion Thaelemaches lives on for vengeance. Cursed to watch demons ravage the ruins, he turns runic fire and felhound spikes against the Burning Legion. Thrown aside bleeding so a retreating army could buy moments of escape, Maerion was meant to perish on Mount Hyjal. Instead, he endured in silence, watching ever-burning demons finish what mortal steel could not.\n\nEven as Horde and Alliance forces return to the mountain, he guards his bitterness closely and warns that defeat's full depth would consume the unwary. Seeing war stir anew, Maerion binds spikes taken from Defiling Hounds with runic fire to craft Explosive Runeshards. He leads trusted allies up the ruined Horde Mage Tower overlooking Dae'gun.\n\nWhen the first shard falls from the tower's height, Maerion launches his ambush from the shadows and shatters demon armor below.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_maerion-thaelemaches-39dbf9a68f84de48719a/1-0000.mp3", duration = 65.044898, start = 0},
+  },
+}
 P.transport["npc:magga"] = {
   hash = "d455aa",
   fullHash = "d455aa",
@@ -2439,6 +2503,14 @@ P.transport["npc:marleth-barleybrew"] = {
   text = "Marleth Barleybrew. At Brewnall Village, Marleth Barleybrew works to prove her family’s ale can rival Thunder Ale. The Thunderbrew clan’s hold on local beer trade frustrates her, and she seeks to put Barleybrew brew before drinkers. In Dun Morogh, beer matters as much as steel, and the Barleybrew and Thunderbrew rivalry is legendary. Ragnar Thunderbrew and his kin control nearly all the beer trade from their Kharanos distillery. Marleth Barleybrew believes her family’s brew is just as strong, but she will not challenge the Thunderbrews openly. Instead, she recruits travelers to secretly replace Kharanos tavern casks with Barleybrew kegs.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_marleth-barleybrew-e82049592e5c77749cd6/1-0000.mp3", duration = 46.8114286, start = 0},
+  },
+}
+P.transport["npc:marn-euhorn"] = {
+  hash = "ed9164",
+  fullHash = "ed9164",
+  text = "Marn Euhorn. At the Summit of Eternity, Marn Euhorn works alongside Tiala Whitemane and Thisalee Crow to defend Nordrassil against the Blackthorne Pact. The tauren defender tests the Well of Eternity for taint and brews incense to calm dread around Archimonde's remains. After Guardians of Hyjal fell back to the mountain's crown, Marn Euhorn helped rebuild a foothold near the World Tree. While Galvinquam Leafsyre completes ceremonies below and sends tools ahead, Marn prepares a welcome for Galvinquam, mindful of how much the mountain asks of one raised on the low plains.\n\nDeep beneath Nordrassil, demonic venom threatens the roots. Marn sends allies into the Well of Eternity both to examine Nordrassil's roots and to soak the chimaera Ghansurok's venomous heart in the waters to learn whether balance can still be restored. Lingering terror clings to Archimonde's fallen form high on the mountain. To counter that dread, Marn gathers hippogryph feathers and chimaera hair from the highest unspoiled air currents and binds them into pungent resin.\n\nAllies carry his prepared incense to the remains and speak an incantation as the smoke rises. Rather than banishing what lies there, Marn's ritual steadies the spirit so defenders remember the victory.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_marn-euhorn-8d0e3a864b69ff395a27/1-0000.mp3", duration = 89.5216327, start = 0},
   },
 }
 P.transport["npc:marryk-nurribit"] = {
@@ -2943,6 +3015,14 @@ P.transport["npc:parqual-fintallas"] = {
   text = "Parqual Fintallas. In the Undercity's Apothecarium, Parqual Fintallas keeps his love of Lordaeron's history. Though once human, he now lives among the Forsaken and greets travelers with courtesy, sharing his deep knowledge of ancient lore. Parqual studied Lordaeron's history as a respected human scholar, surrounded by the kingdom's records. The plague of undeath killed him and raised him among its many victims. Under Lady Sylvanas Windrunner, he eventually broke free. Many Forsaken embrace cold pragmatism and turn from their former lives. Parqual keeps his scholarly passion and pleasant manners, though the knowledge he seeks has changed since his human life. Parqual lives among the bubbling vats and alchemists of the Undercity's Apothecarium. Its grim surroundings do not lessen his knowledge of Azeroth's history. Travelers facing difficult trials of the mind, including the elusive Test of Lore, are sent to him. He directs them to the Scarlet Monastery's library to find a book, then puts a question of his own to them.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_parqual-fintallas-5394155059eeb232f219/1-0000.mp3", duration = 81.9983673, start = 0},
+  },
+}
+P.transport["npc:phoebe-highfeather"] = {
+  hash = "c216e1",
+  fullHash = "c216e1",
+  text = "Phoebe Highfeather. At the Shrine of Aviana, Phoebe Highfeather fights to preserve her sky goddess's terrace. One of the last Highfeathers, she stands beside Skylord Omnuron against invading Wormwing harpies. Guided by devotion to Aviana and friendship with the Druids of the Talon, Phoebe Highfeather refuses to abandon the shrine. Her cousin Lisbael directs travelers past harpy territory to reach her on the plateau.\n\nWith her sisters and matrons gone, Phoebe and Skylord Omnuron remain the sanctuary's final defenders. Wormwing harpies reject Aviana and foul the surrounding trees, letting green corruption spread deep beneath the bark. Phoebe gathers allies to thin the Wormwing flocks and lance corrupted knots from stricken trunks before the blight kills the grove.\n\nThough she hopes the harpies might someday atone, she meets their raids with unwavering steel.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_phoebe-highfeather-ccf4461a206afb2a0274/1-0000.mp3", duration = 65.5934694, start = 0},
   },
 }
 P.transport["npc:pilot-bellowfiz"] = {
@@ -3873,6 +3953,14 @@ P.transport["npc:thunderaan"] = {
     {file = "Audio/Transport/full_npc_thunderaan-f7b1462f551bc99525e2/1-0000.mp3", duration = 70.6873469, start = 0},
   },
 }
+P.transport["npc:tiala-whitemane"] = {
+  hash = "c256d1",
+  fullHash = "c256d1",
+  text = "Tiala Whitemane. Atop the Summit of Eternity, Tiala Whitemane leads loyalist druids defending Mount Hyjal. She commands the Guardians of Hyjal camp against the Blackthorne Pact and protects the peaks for Kalimdor. Serving alongside the Cenarion Circle and Guardians of Hyjal, Tiala Whitemane guards the snow-packed heights that feed Kalimdor's rivers. She grows living thorn barricades around the summit camp and reactivates sentinel stones across the hills to track Blackthorne patrols.\n\nEven amid siege and strife, she accepts naturalists' sketches from afar for the druids' libraries.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_tiala-whitemane-d3340aa5a1a64317e256/1-0000.mp3", duration = 44.0685714, start = 0},
+  },
+}
 P.transport["npc:tommy-joe-stonefield"] = {
   hash = "9645ca",
   fullHash = "9645ca",
@@ -4239,6 +4327,14 @@ P.transport["npc:xavathras"] = {
   text = "Xavathras. Among the ruins at Constellas, Xavathras directs the Jadefire satyrs' work. He serves Xavaric and corrupts an ancient moonwell in Felwood. Xavathras holds sway over the Jadefire satyrs on ground that belonged to the night elves long ago. Their tents stand among old elven stonework, beside a moonwell he seeks to defile for Xavaric, another satyr. Xavathras poisons its pure waters with demonic energy, deepening the corruption gripping the forest. Night elves such as Eridan Bluewind seek his death, for his work threatens any effort to restore the woodland.",
   ["1"] = {
     {file = "Audio/Transport/full_npc_xavathras-f77b48f455230b131fb2/1-0000.mp3", duration = 42.9453061, start = 0},
+  },
+}
+P.transport["npc:yashiro"] = {
+  hash = "82d517",
+  fullHash = "82d517",
+  text = "Yashiro. Among the ruins of Dae'gun, the blademaster Yashiro wages war against lingering demons. Arriving too late for the Battle of Mount Hyjal, he refuses to let the Legion profane Horde graves. When Yashiro answered the call of his clans, the battle on Mount Hyjal had already ended in ash. Searching for a path up the mountain's spine toward the fallen stronghold, he found Burning Legion forces trampling fallen warriors' resting places.\n\nDetermined to forge a new purpose, he swore not to tolerate demons desecrating his kin's remains. Yashiro tests potential comrades by asking them to light two bonfires in Dae'gun, knowing the scent of flame will lure out demon commanders. Once the commanders show themselves, he charges beside proven allies to cleave through their ranks.\n\nAfter a commander falls, Yashiro honors clan custom by gifting a blade before walking his own road onward.",
+  ["1"] = {
+    {file = "Audio/Transport/full_npc_yashiro-48f70d21f5ec3018f482/1-0000.mp3", duration = 64.9142857, start = 0},
   },
 }
 P.transport["npc:yeh-kinya"] = {
