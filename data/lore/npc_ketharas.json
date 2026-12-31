@@ -56,10 +56,7 @@
   "zone:hyjal",
   "subzone:hermit-s-abode",
   "npc:tiala-whitemane",
-  "npc:jereman",
-  "quest:91952",
-  "quest:90487",
-  "quest:90647"
+  "npc:jereman"
  ],
  "attribution": [
   "In-game lore: Ketharas"

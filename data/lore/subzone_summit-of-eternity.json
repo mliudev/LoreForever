@@ -51,11 +51,8 @@
   "zone:hyjal",
   "dungeon:hyjal-summit",
   "npc:tiala-whitemane",
-  "quest:90647",
   "quest:92169",
-  "quest:92833",
-  "quest:96302",
-  "quest:96303"
+  "quest:92833"
  ],
  "attribution": [
   "In-game lore: Summit of Eternity"

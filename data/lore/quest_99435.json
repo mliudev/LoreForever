@@ -73,8 +73,7 @@
  "related": [
   "subzone:stormwind-keep",
   "npc:onyxia",
-  "npc:deathwing",
-  "quest:6501"
+  "npc:deathwing"
  ],
  "style": 2,
  "attribution": [

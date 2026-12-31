@@ -3,13 +3,11 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.45.0",
-  released = "2026-12-27",
+  version = "1.46.0",
+  released = "2026-12-31",
   items = {
     { "", "Corrected lore in 1 entry.", "" },
-    { "", "Corrected lore in 2 entries.", "" },
-    { "Full narration in Traditional Chinese, Russian, and Korean", "added voiced stories, quest dialogue, NPC gossip, and in-world books across all three languages.", "Full narration in Traditional Chinese, Russian, and Korean:" },
-    { "Smoother gameplay and playback stability", "fixed an add-on number-parsing error and improved pause handling and voice playback reliability.", "Smoother gameplay and playback stability:" },
-    { "Fresh community lore updates", "added new community-contributed lines and accuracy fixes across zones and quests.", "Fresh community lore updates:" },
+    { "", "Corrected lore in 3 entries.", "" },
+    { "Easier voice downloads in every language", "non-English players now get direct language-matched links to loreforeverwow.com/downloads, dimmed story download buttons, and accurate narrator pack status in Options.", "Easier voice downloads in every language:" },
   },
 }

@@ -373,6 +373,7 @@ ADDON_NOT_INPUT_PREFIXES: tuple[str, ...] = (
     "pipeline/tests/",
     "site/",
     "release/narration-index.json",
+    "AGENTS.md",
     "CLAUDE.md",
     "CONTRIBUTING.md",
     "README.md",

@@ -65,12 +65,7 @@
  "related": [
   "zone:hyjal",
   "subzone:summit-of-eternity",
-  "npc:tiala-whitemane",
-  "quest:92016",
-  "quest:92017",
-  "quest:96301",
-  "quest:96302",
-  "quest:96991"
+  "npc:tiala-whitemane"
  ],
  "attribution": [
   "In-game lore: Marn Euhorn"
