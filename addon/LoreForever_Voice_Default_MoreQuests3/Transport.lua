@@ -369,14 +369,6 @@ P.transport["quest:1190"] = {
     {file = "Audio/Transport/full_quest_1190-060a9ea3fcc8bdc0f486/1-0000.mp3", duration = 40.3591837, start = 0},
   },
 }
-P.transport["quest:1191"] = {
-  hash = "04afec",
-  fullHash = "04afec",
-  text = "Zamek's Distraction. In Thousand Needles, Zamek's Distraction can draw Rizzle away while you work through Keeping Pace. You cannot finish Keeping Pace without it. While you work through Keeping Pace, Zamek draws Rizzle from his hut. The Indurium plans remain behind.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_1191-a2209c854bbc3af96208/1-0000.mp3", duration = 16.9534694, start = 0},
-  },
-}
 P.transport["quest:1192"] = {
   hash = "5fa4a2",
   fullHash = "5fa4a2",
@@ -2503,14 +2495,6 @@ P.transport["quest:3625"] = {
   text = "Enchanted Azsharite Fel Weaponry. In Stranglethorn Vale, Galvan the Ancient prepares enchanted arms against a powerful demon. Their Felcurse is meant to weaken Razelikh the Defiler and his servitors. Just south of the path into Zul'Gurub, Galvan the Ancient works with care. Forging a blade, staff, or dagger takes patience, and haste risks a flaw. Each weapon bears the Felcurse, which can be unleashed from time to time against Razelikh the Defiler and his demonic underlings. Its weakening effect lasts for different lengths of time.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_3625-2334d74495bc7f14c460/1-0000.mp3", duration = 40.0195918, start = 0},
-  },
-}
-P.transport["quest:3626"] = {
-  hash = "473156",
-  fullHash = "473156",
-  text = "Return to the Blasted Lands. Galvan the Ancient sends you back to the Blasted Lands with your newly forged weapons. The Fallen Hero of the Horde waits there, ready to ask if you will face Razelikh. Galvan the Ancient says your hour of redemption has come. Your enchanted weapons are complete, so you carry them back to the Blasted Lands to find the Fallen Hero of the Horde. The ghostly warrior asks if you are ready to face Razelikh and his minions.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_3626-c3cf60d542e8412d1375/1-0000.mp3", duration = 32.1306122, start = 0},
   },
 }
 P.transport["quest:3633"] = {
@@ -5103,22 +5087,6 @@ P.transport["quest:97539"] = {
   text = "Silky Sutures. At Hammerfall, Doctor Gregory Victor is turning to spider silk as infirmary supplies dwindle. Siege damage remains unrepaired, and the outpost's guards and laborers still need care. Hammerfall endures in the Arathi Highlands, though siege damage still mars its defenses. Doctor Gregory Victor, the outpost's physician, sees the neglect as official policy. With little support and crumbling fortifications around him, he keeps the infirmary running. Its care helps laborers and sentinel guards stay on their feet and ready for conflict. Medical supplies are running low at Hammerfall, so Doctor Victor seeks another way to stitch wounds. Tough highland spider silk can be twisted into resilient sutures when bandages and ordinary thread are scarce. Victor jokes that infection is the least of a wounded soldier's worries. The silk gives the infirmary thread to patch up defenders in hostile territory. Doctor Gregory Victor greets travelers with dry jokes about grave prognoses and stitches made from spider silk. His humor masks the hard truth of running a frontline clinic while Hammerfall remains isolated. Regular aid is rare in the highlands, and travelers can help keep the clinic supplied. Victor relies on improvised remedies and determination to care for the wounded as the outpost decays around him.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_97539-5a253e376aca124bddd2/1-0000.mp3", duration = 93.7012245, start = 0},
-  },
-}
-P.transport["quest:98248"] = {
-  hash = "106e41",
-  fullHash = "106e41",
-  text = "Shipping Label. A torn manifest points couriers toward Durotar Supply and Logistics in the Barrens. The company depends on travelers to recover lost crates and return paperwork to its post west of the Crossroads, keeping supplies and trade moving across central Kalimdor. A torn manifest is fixed to a freshly restocked cargo crate. Its recipient's name has worn away, but the heading names Durotar Supply and Logistics, a freight company in Horde territory. Beside the writing, a rough map points couriers toward the company's staging grounds in the central plains. The notice welcomes travelers bringing stray containers, damaged goods, or proof of salvage to the trade outpost west of the Crossroads. Durotar Supply and Logistics depends on independent haulers to recover scattered freight across the Barrens. Those who help keep regional supplies moving receive compensation.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98248-278c031519eea426f234/1-0000.mp3", duration = 56.3461224, start = 0},
-  },
-}
-P.transport["quest:98297"] = {
-  hash = "e99774",
-  fullHash = "e99774",
-  text = "Stopping the Cycle. At the Dragonmaw Gates, warlocks are trying to enslave a red dragonspawn. Howin Kindfeather returns from a test flight with troubling news, and the Wildhammer will not let it happen again. Howin Kindfeather asks you to face the subdued dragonspawn at the Dragonmaw Gates. First, kill the warlocks holding it down. That should free it. Then put the dragonspawn out of its misery. Howin expects you to bring friends, for the Wildhammer will not let the Dragonmaw stand in their way.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98297-d883b5040813c1eb6d98/1-0000.mp3", duration = 32.8359184, start = 0},
   },
 }
 P.transport["quest:98895"] = {

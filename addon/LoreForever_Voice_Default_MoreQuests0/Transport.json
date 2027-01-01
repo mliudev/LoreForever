@@ -1,31 +1,5 @@
 {
   "clips": {
-    "quest:1050": {
-      "1": [
-        {
-          "duration": 39.732244897959184,
-          "file": "Audio/Transport/full_quest_1050-ddeca75b7e3ba392dbb0/1-0000.mp3",
-          "sha256": "6a11ab05d5251846cd760883da1330ba52ae166bd297526b12794337954155e5",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "a604c0",
-      "generation": "1df5b16adfd7b0b101ca",
-      "hash": "a604c0",
-      "source": {
-        "duration": 39.758367,
-        "file": null,
-        "sha256": "ddeca75b7e3ba392dbb0639a9c09c3f4ca51354e93d4c61e8d00e7830b3a857f"
-      },
-      "text": "Mythology of the Titans. In Ironforge, Librarian Mae Paledust seeks Mythology of the Titans, a book said to have rested in Tirisfal's old Monastery. Its study may show what the past can teach about the unknown ahead. Before trouble came to Lordaeron, the old Monastery in Tirisfal Glades kept a library of knowledge. Mae asks you to bring her a book called Mythology of the Titans. It is said to be there, and she hopes its study will uncover secrets of the past."
-    },
     "quest:106": {
       "1": [
         {
@@ -208,32 +182,6 @@
       },
       "text": "Collecting Kelp. In Goldshire, Maybell Maclure seeks to visit Tommy Joe Stonefield unseen. William Pestle needs rare crystal kelp to brew her an invisibility liquor. The feud between the Stonefield and Maclure families keeps Maybell Maclure and Tommy Joe Stonefield from meeting openly. Maybell wants to see the one she loves without bringing their kin into an armed clash. So she seeks a way to cross the valley unseen. William Pestle, an herbalist and apothecary at the Lion's Pride Inn in Goldshire, plans to brew an invisibility liquor, but its rare ingredients are not in the inn's cupboards. William Pestle needs crystal kelp as the catalyst for his brew. Its fronds usually grow far out in saltwater oceans, but tribal murlocs have carried stashes inland to their crude camps along Crystal Lake, just east of Goldshire. Their peculiar instincts draw them to haul the marine plants to the freshwater shore. You need to recover enough fronds from the murlocs before returning to Goldshire with them."
     },
-    "quest:1136": {
-      "1": [
-        {
-          "duration": 30.458775510204084,
-          "file": "Audio/Transport/full_quest_1136-7ca5eed6620d90b6b9d2/1-0000.mp3",
-          "sha256": "822e01f27c1b07227e8d987fc5d555f8b36188443b3da1090d0ec2c71c8aca60",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "d355c4",
-      "generation": "241e15ef0efbf55ef021",
-      "hash": "d355c4",
-      "source": {
-        "duration": 30.484898,
-        "file": null,
-        "sha256": "7ca5eed6620d90b6b9d226db1aa333484b92920f2f558a0f12687ce31758cffa"
-      },
-      "text": "Frostmaw. In the Alterac Mountains, a rare yeti hunt calls you far from home. Melor Stonehoof sends you after Frostmaw and awaits his mane in Thunder Bluff. Melor Stonehoof sends you far from home to hunt Frostmaw in the Alterac Mountains. The yeti’s white coat blends with the mountain snow, and he rarely shows himself. Melor gives you a scroll explaining how to lure him. Bring Frostmaw’s mane back to Melor in Thunder Bluff, and your journey will be complete."
-    },
     "quest:114": {
       "1": [
         {
@@ -259,32 +207,6 @@
         "sha256": "f1a6c14b05fd89815cadf6469b3881eeefbbd6088462d0439c9001f73e8bc7f9"
       },
       "text": "The Escape. Maybell Maclure seeks a way to leave her family and meet Tommy Joe Stonefield. You bring her William Pestle's Invisibility Liquor, brewed with crystal kelp gathered across the region. The Maclures and Stonefields have feuded for generations, leaving no room for courtship. Gramma Stonefield asks William Pestle, an alchemist at the Lion's Pride Inn in Goldshire, for help. Crystal kelp from nearby lakes gives Pestle what he needs to brew Invisibility Liquor. The brew can hide Maybell's escape from the Maclure homestead."
-    },
-    "quest:1164": {
-      "1": [
-        {
-          "duration": 34.716734693877555,
-          "file": "Audio/Transport/full_quest_1164-b7048938af95017d43dd/1-0000.mp3",
-          "sha256": "168f07135f3c910d34c2469896ab7b87f70de56187c2a07bb4428b7e9e2fa4a2",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "e27851",
-      "generation": "a43eaa6708243daa30d4",
-      "hash": "e27851",
-      "source": {
-        "duration": 34.742857,
-        "file": null,
-        "sha256": "b7048938af95017d43dd24e0e88cdf334f90a181719384121f75c608b32632fe"
-      },
-      "text": "To Steal From Thieves. Genavie Callow in Undercity asks you to confront the Dabyrie family at their farmstead in Arathi. Her grievance turns a dispute over stolen belongings into a demand for vengeance. Genavie Callow says the plague took her family and the war left her estate looted and burned. She accuses Kenata and her children of taking the few belongings she still treasured. Now she asks you to bring her the heads of Kenata, Fardel, and Marcel Dabyrie from the Dabyrie Farmstead in Arathi."
     },
     "quest:1174": {
       "1": [
@@ -337,32 +259,6 @@
         "sha256": "ab8b9a197597a0daa90d542f1011fe611d9feb574375f7cb1d853b915a3c9f6b"
       },
       "text": "The Collector. In Elwynn Forest, gold shipments leave the abandoned mines under cover of gnoll raids. An intercepted dispatch names their overseer as 'The Collector' and points to an organized operation near Stormwind's garrison. Riverpaw gnolls in western Elwynn Forest carry a parchment called the Gold Pickup Schedule. It sets dates and times for gold taken from local mines. The intercepted note directs each shipment to an overseer known only as 'The Collector.' At the Lion's Pride Inn, Marshal Dughan learns that gold is still being mined and moved. Official mines across Elwynn have been closed for months because of gnoll attacks, kobold infestations, and roaming bandits. Gnolls with shipping schedules point to an organized criminal network stealing the kingdom's wealth."
-    },
-    "quest:1265": {
-      "1": [
-        {
-          "duration": 38.79183673469388,
-          "file": "Audio/Transport/full_quest_1265-3f5c8230019bc2a48bb4/1-0000.mp3",
-          "sha256": "3f721ec559768a833a49592877f96107532af154e48ec87625972859fb0892b3",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "0efff2",
-      "generation": "14527afd5483bd87d5f9",
-      "hash": "0efff2",
-      "source": {
-        "duration": 38.817959,
-        "file": null,
-        "sha256": "3f5c8230019bc2a48bb40bc55e67a43839a980003b87b25c5b8ae031ae9bdbe0"
-      },
-      "text": "The Missing Diplomat. Elling sends you to find Private Hendel, and a local officer fears the reason may be troubling. Hendel was stationed at Sentry Point, the first tower outside Theramore, where you are asked to seek signs of him. A local officer knows Private Hendel and says he was stationed at Sentry Point, the first tower outside Theramore. The officer fears Elling sent you there first because your business may be troubling. Tell the officer what you can share. The watch must protect these lands, so any disturbance matters."
     },
     "quest:1462": {
       "1": [
@@ -909,32 +805,6 @@
         "sha256": "8686295aa739de73c74efd42db4611582ab17e97f3541da028dd09d1099efcc6"
       },
       "text": "Call of Earth. In Mulgore, a young tauren shaman returns to Camp Narache bearing a gift from the earth. The Earth Sapta lets the initiate speak with a spirit and receive raw stone, beginning the path through the four elements. After drinking the Earth Sapta, you meet the Minor Manifestation of Earth on the crags near Red Cloud Mesa. The spirit gives you Rough Quartz, a plain stone that marks your pact with the element and its endurance. Patience and strength are the virtues earth demands. Through mutual respect, the spirit promises harmony with the land. At Camp Narache, Seer Ravenfeather shapes the gifted quartz into your first Earth Totem. More than a mark of status, it is a lasting anchor for body and spirit. Through this carved focus, you channel the earth’s grounding and protective magic. It is your first true step along the fourfold elemental path."
-    },
-    "quest:1522": {
-      "1": [
-        {
-          "duration": 14.968163265306123,
-          "file": "Audio/Transport/full_quest_1522-50e3299e315d8e5bcd0a/1-0000.mp3",
-          "sha256": "1d4e33466a393c977d96792d2527a6b1c87b4f9d605124731c9116baa9dc5c4b",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "16ab73",
-      "generation": "1c7c0344a468b39d7a2c",
-      "hash": "16ab73",
-      "source": {
-        "duration": 14.994286,
-        "file": null,
-        "sha256": "50e3299e315d8e5bcd0ab925cbecc367e122ca6d805a08126dbfefd5d2420f74"
-      },
-      "text": "Call of Fire. A shaman sees your strength in earth and sends you north to Kranal Fiss. There, you can learn the ways of fire. Kranal Fiss lives north of the Crossroads. The shaman says he is easy to find, but warns you not to go too far, lest you reach the elves' lands."
     },
     "quest:1581": {
       "1": [
@@ -1924,32 +1794,6 @@
       },
       "text": "Mennet Carkad. In the Undercity, Marion Call sends you to report to Mennet Carkad. Deep in the Rogues' Quarter, he tests promising operatives for the Deathstalkers. Your name has reached the ears of Mennet Carkad. In the Undercity, higher leaders notice covert operatives, and Marion carries word when a scout or assassin is called to report. The Forsaken's intelligence arm is feared for its deadly work. Ignoring its orders is no real choice. Mennet Carkad waits in the Rogues' Quarter, where he watches recruits and judges their readiness. Those who answer his call face tests for entry into the Deathstalkers, the Forsaken's feared arm of espionage and assassination. To serve the Dark Lady from the shadows, obedience comes first."
     },
-    "quest:1947": {
-      "1": [
-        {
-          "duration": 16.64,
-          "file": "Audio/Transport/full_quest_1947-aab460ede8674487f5fe/1-0000.mp3",
-          "sha256": "a15ef81f0860b5f278352318e8e77ded0731b0a2c1fbff6b067599e4400ff7d8",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "a13542",
-      "generation": "5f69ef42d1bf28049c4d",
-      "hash": "a13542",
-      "source": {
-        "duration": 16.666122,
-        "file": null,
-        "sha256": "aab460ede8674487f5fe784336ee3d55ac4a208dc3e1d220d7bb79d0c61d0f2b"
-      },
-      "text": "Journey to the Marsh. Your class sends you to Dustwallow Marsh, where Tabetha’s knowledge can help you earn your wand. West of Theramore and just north of the Stonemaul Ruins, Tabetha lives in a cottage. Your class asks you to speak with the hermit and learn from her vast knowledge."
-    },
     "quest:21": {
       "1": [
         {
@@ -2236,58 +2080,6 @@
       },
       "text": "Coldridge Valley Mail Delivery. In Coldridge Valley, a dispatch travels from Talin Keeneye's post to Grelin Whitebeard's camp. You carry it down the southeastern road, keeping the mountaineers in touch with Ironforge. Anvilmar is Coldridge Valley's center of rule. From there, field scouts and sentries carry dispatches along the trails between the high passes and Ironforge. Grelin Whitebeard keeps a small camp southeast of Talin Keeneye's post. Veteran mountaineers at these remote watchpoints face freezing drifts and steady trogg harassment. Regular letters keep them abreast of affairs across Dun Morogh and the kingdom beyond."
     },
-    "quest:2360": {
-      "1": [
-        {
-          "duration": 29.648979591836735,
-          "file": "Audio/Transport/full_quest_2360-3dee3a2d5f51018d26b3/1-0000.mp3",
-          "sha256": "3075edfb64341c8937d286e47794649fdb89f177762ad8048aba2a8ea2c2b627",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "33351c",
-      "generation": "bf7526da6179230a2366",
-      "hash": "33351c",
-      "source": {
-        "duration": 29.675102,
-        "file": null,
-        "sha256": "3dee3a2d5f51018d26b374ae642ae2ef39e2c7cccd5c2b960ac806bae255a695"
-      },
-      "text": "Mathias and the Defias. In Westfall, SI:7 has found the Defias unusually active. You are sent to Agent Kearnen near an abandoned Alliance watch tower for a debriefing. The Defias have seized an abandoned Alliance watch tower southeast of Sentinel Hill. SI:7 reports they use it as a base to smuggle goods from the Redridge supply route. You are sent to Westfall to find Agent Kearnen, hidden near the tower, and hear her debriefing."
-    },
-    "quest:2383": {
-      "1": [
-        {
-          "duration": 14.994285714285715,
-          "file": "Audio/Transport/full_quest_2383-3454ba74c899d2cd301e/1-0000.mp3",
-          "sha256": "9eda74b28637eb1ea495925855c28e1e2b66fe877e6f61e016e40c6b154df7ba",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "224cec",
-      "generation": "8945c904c457dd300eb9",
-      "hash": "224cec",
-      "source": {
-        "duration": 15.020408,
-        "file": null,
-        "sha256": "3454ba74c899d2cd301ea1a9128647097a7baee50907e92e078cf2d14442d386"
-      },
-      "text": "Simple Parchment. A message waits for you in the Valley of Trials, sent while you were away. Frang, your class trainer, is outside the Den. The parchment asks you to read its words and speak with Frang. Your class trainer waits outside the Den in the Valley of Trials."
-    },
     "quest:239": {
       "1": [
         {
@@ -2547,84 +2339,6 @@
         "sha256": "18a2d4bf516af954879f1098d6f5fed1abe3b0940a12fb20b89424a62730b5d1"
       },
       "text": "Senir's Observations. Grelin Whitebeard sends you east to Kharanos with his report for his brother Senir. Troggs have overrun the tunnel from Coldridge Valley, where Mountaineer Thalos guards the way. Grelin Whitebeard's report tells of Frostmane troll activity around Coldridge Valley. The trolls stole his journal, and you recovered it. Grelin judged the findings too important for an inexperienced apprentice to carry. So he entrusts the report to you, to deliver directly to his brother Senir in Kharanos. Troggs have overrun the eastern tunnel from Coldridge Valley into the rest of Dun Morogh. Mountaineer Thalos guards the entrance to keep civilians from danger. He lets travelers through only when they carry urgent official business."
-    },
-    "quest:284": {
-      "1": [
-        {
-          "duration": 18.886530612244897,
-          "file": "Audio/Transport/full_quest_284-d263bc1e6259f5af3ca4/1-0000.mp3",
-          "sha256": "e2dc21f8dd650ba4c5d742245f049d6d821032c6c59d897c4ab9b163ac204777",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "32b735",
-      "generation": "7c83570c207ed16e52b3",
-      "hash": "32b735",
-      "source": {
-        "duration": 18.912653,
-        "file": null,
-        "sha256": "d263bc1e6259f5af3ca46918e9f7bbf97f4b524cdd244f94f53728841eeb6cfb"
-      },
-      "text": "The Search Continues. The search for the Menethil Statuette continues among nearby Murloc hovels. These shelters hold no sign of it, so you turn to two more. You search this cluster of Murloc hovels, but find no trace of the Menethil Statuette. Two nearby shelters to the north and northeast may hold clues."
-    },
-    "quest:285": {
-      "1": [
-        {
-          "duration": 17.005714285714287,
-          "file": "Audio/Transport/full_quest_285-06bc30c6d9c93a850634/1-0000.mp3",
-          "sha256": "12f90de041589ea9e7b95f0baef2a36919be0c65798e9444d4b05d22a8be2590",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "205b07",
-      "generation": "562ece9244728a2b16bd",
-      "hash": "205b07",
-      "source": {
-        "duration": 17.031837,
-        "file": null,
-        "sha256": "06bc30c6d9c93a85063446a46b32493533e3524c6d1824989900ec608058b859"
-      },
-      "text": "Search More Hovels. Among the Murloc hovels, you have found no sign of the Menethil Statuette. So you press farther north, seeking the next clue. You believe the Menethil Statuette lies in one of the hovels to the north. So you continue your search among the Murloc dwellings."
-    },
-    "quest:286": {
-      "1": [
-        {
-          "duration": 28.44734693877551,
-          "file": "Audio/Transport/full_quest_286-d6e0b87c3d5733f3c5d7/1-0000.mp3",
-          "sha256": "ea40b4d72d2ad8e2fcb701b1e785d486b99fab872a1913f9b0664951f98ed447",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "4ec4ac",
-      "generation": "b567a2abf0c37cc2132b",
-      "hash": "4ec4ac",
-      "source": {
-        "duration": 28.473469,
-        "file": null,
-        "sha256": "d6e0b87c3d5733f3c5d77fefe8126aa8d0cfae28cc4ee05c8be571106387b835"
-      },
-      "text": "Return the Statuette. Karl Boran in Menethil Harbor needs the Menethil Statuette brought back. It was found inside a barrel pulled from the muck, and its return will ease the Blind Princess's captain. The statuette lay packed in fine straw inside the barrel. It shows a young, long-haired Paladin raising a hammer. Karl Boran in Menethil Harbor is waiting for it. The Blind Princess's captain will be relieved to know the cargo is safe."
     },
     "quest:287": {
       "1": [
@@ -8424,58 +8138,6 @@
       },
       "text": "Marla's Last Wish. In Deathknell, Marla's Last Wish brings a husband and wife together in death. Novice Elreth asks you to find Samuel Fipps, still bound to the Scourge, so he may be buried beside Marla. The Forsaken honor the ties of life and set themselves apart from the Scourge. Before the Third War, Marla and Samuel Fipps were husband and wife in Lordaeron. The war devastated their home, and when the plague swept through their lands, Samuel succumbed. He rose as a mindless thrall of the Scourge. Marla escaped undeath, but Samuel killed her in his frenzy. She bore him no hatred. Novice Elreth remembers Marla's final wish: to rest beside Samuel in the Deathknell graveyard. Novice Elreth sends you northeast of Deathknell, where Samuel Fipps still wanders among a ruined campsite. Ending his torment removes a Scourge minion from the valley. Then his remains can be carried back to Marla's resting place. Elreth believes that honoring the dead and their final wishes sets the newly freed Forsaken apart from the Scourge."
     },
-    "quest:65601": {
-      "1": [
-        {
-          "duration": 22.935510204081634,
-          "file": "Audio/Transport/full_quest_65601-30d10c4938ad0a752cb1/1-0000.mp3",
-          "sha256": "8542cc0b742a3012f04baa239400ba339bd9d209715e1abe62d8ad77d58d7a65",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "da33e9",
-      "generation": "6027abaeaf37c5f9ed2e",
-      "hash": "da33e9",
-      "source": {
-        "duration": 22.961633,
-        "file": null,
-        "sha256": "30d10c4938ad0a752cb1d5bc0d522587131f559b1b110fcd62c80059dd319ddd"
-      },
-      "text": "Love Hurts. Gan'rul sends you along Orgrimmar's main drag to find Magar. His longing for Krilge may reveal the object Gan'rul needs to lure an incubus into the world. East of the Cleft of Shadow, Magar longs for Krilge to return. He asks you to search for something precious. Bring that object to Gan'rul, who needs a token of love and devotion to summon an incubus."
-    },
-    "quest:65610": {
-      "1": [
-        {
-          "duration": 41.03836734693878,
-          "file": "Audio/Transport/full_quest_65610-20f29e9d59d8560e6a66/1-0000.mp3",
-          "sha256": "57e4333cb16cc889aa9a61e4405ce76ea2e310910d6bf551c1475ad656689e46",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "daaa0e",
-      "generation": "8e0bcdf9dbd16f6684e0",
-      "hash": "daaa0e",
-      "source": {
-        "duration": 41.06449,
-        "file": null,
-        "sha256": "20f29e9d59d8560e6a66133561de477aefe91c3f9b1e0c1281902e1fdcc00e9b"
-      },
-      "text": "Wish You Were Here. A mooncloth maker in Ashenvale asks you to find Krilge, who vanished while guarding civilians. His comrades call him a deserter, but the maker believes he held his post. A mooncloth maker met Krilge while making mooncloth in Ashenvale. Krilge was stationed there to protect civilians, then disappeared. They often met at Fallen Sky Lake, until aggressive bog beasts overran it. The maker still hopes to learn what became of him. You are asked to search Fallen Sky Lake and report your findings to Gan'rul Bloodeye in Orgrimmar. Krilge's comrades have stopped looking for him. Perhaps the lake still holds a sign of what became of him."
-    },
     "quest:7": {
       "1": [
         {
@@ -9282,32 +8944,6 @@
       },
       "text": "Journey into Thunder Bluff. The spirits send you from Mulgore to Thunder Bluff after the Rites of the Earthmother. Cairne Bloodhoof, High Chieftain of the tauren, awaits you there. Across Mulgore, the Rites of the Earthmother test your strength, vision, and wisdom. The trials lead across the plains and through the land’s ancestral sites. When the Ancestral Spirit acknowledges your final rite, you have proved yourself worthy to enter Thunder Bluff as a defender of the tauren people. From the sacred ground where spirits wander, you travel upward to Thunder Bluff. The city crowns red stone mesas, joined by rope bridges and great wooden elevators. Cairne Bloodhoof, High Chieftain of the tauren, awaits you on the High Rise, ready to greet those who have followed the ancestors’ path."
     },
-    "quest:7792": {
-      "1": [
-        {
-          "duration": 23.56244897959184,
-          "file": "Audio/Transport/full_quest_7792-053fa52bcb0de330def5/1-0000.mp3",
-          "sha256": "8c34c0cbcca9572e8c8866efaa81fd06c955e2c3fccc620afad5ca56c17ba43c",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "f26c51",
-      "generation": "8943672ab108a6a4629b",
-      "hash": "f26c51",
-      "source": {
-        "duration": 23.588571,
-        "file": null,
-        "sha256": "053fa52bcb0de330def544d3433694d0061f104aa81993cd6d48e5525bf0a10d"
-      },
-      "text": "A Donation of Wool. In Darnassus, wool cloth is gathered to support the city's stores. Your sixty pieces earn recognition for your generosity. Darnassus needs sixty pieces of wool cloth from you. Others across the realm are expected to provide the rest of its stores. Your donation earns full recognition for your generosity."
-    },
     "quest:780": {
       "1": [
         {
@@ -9333,32 +8969,6 @@
         "sha256": "b1873c92061c4381db56e0dd8d1a92e3313958c4279edff1bcf48c7ae77aedac"
       },
       "text": "The Battleboars. At Camp Narache, young tauren hunt battleboars to guard their lands and feed the tribe's youth. East of Red Cloud Mesa, Brambleblade Ravine lies in Bristleback quilboar hands. Tensions between the Shu'halo and the quilboar have grown into open war. The Bristlebacks train vicious battleboars to test tauren borders and trouble their old hunting grounds. Left unchecked, the beasts endanger game trails and Camp Narache alike. Hunting keeps the tauren safe and feeds the tribe. Grull Hawkwind asks the young hunters to bring back the battleboars' snouts and flanks. Even these beasts, trained by quilboar hands, are put to use. Their meat and gristle go into stew for the tribe's youth, turning a quilboar weapon into food for the next generation of tauren defenders."
-    },
-    "quest:7802": {
-      "1": [
-        {
-          "duration": 20.74122448979592,
-          "file": "Audio/Transport/full_quest_7802-0477d10f7f86556e9447/1-0000.mp3",
-          "sha256": "c73141bebe76fb53a3572351d5d357cc375811e41c0a8478485bec66c1c30c16",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "a09841",
-      "generation": "ccc2f3d36382752a8c05",
-      "hash": "a09841",
-      "source": {
-        "duration": 20.767347,
-        "file": null,
-        "sha256": "0477d10f7f86556e94473a812cf796038834f91dffee4b6dca99ea2c067c3ed1"
-      },
-      "text": "A Donation of Wool. At Ironforge, wool donations help support its stores. Sixty pieces bring full recognition for your generosity. Ironforge asks you for sixty pieces of wool cloth. Its stores need only that much from you. Others are expected to give enough to support the drive."
     },
     "quest:781": {
       "1": [
@@ -9386,136 +8996,6 @@
       },
       "text": "Attack on Camp Narache. At Camp Narache, you carry a warning that could give the tauren time to call for aid. The Bristleback quilboar are planning a siege, and Chief Hawkwind needs to know. In Brambleblade Ravine, you find a crude map on the cavern floor. Its dirt-stained markings reveal the Bristleback quilboar plan a long siege against Camp Narache. This is more than a string of scattered attacks. You bring the attack plans to Chief Hawkwind at Camp Narache. Few defenders guard the camp, which shelters young initiates, so Hawkwind prepares to send word to Bloodhoof Village for reinforcements. Your warning gives the camp time to prepare for the siege."
     },
-    "quest:78127": {
-      "1": [
-        {
-          "duration": 18.65142857142857,
-          "file": "Audio/Transport/full_quest_78127-599ff7d97fcd8e09b3e7/1-0000.mp3",
-          "sha256": "c532a10a8287477ee5e66a03db0f2569075992924fda14f907937c51017deebc",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "faa798",
-      "generation": "98644811697887b3afd2",
-      "hash": "faa798",
-      "source": {
-        "duration": 18.677551,
-        "file": null,
-        "sha256": "599ff7d97fcd8e09b3e77dcc09c9d6fce2f941746ed1085da5a3d1faeedd642d"
-      },
-      "text": "The Dalaran Digest. The librarian asks you to bring magical works for the collection. Each book adds knowledge to the library. The librarian welcomes magical works that may benefit the library. You bring a book to join the collection, helping its knowledge grow."
-    },
-    "quest:78142": {
-      "1": [
-        {
-          "duration": 18.442448979591838,
-          "file": "Audio/Transport/full_quest_78142-649e92444cdfec7a35f8/1-0000.mp3",
-          "sha256": "d09e56547c68fde6c86c1447252711a89fa5da9a29af1c27eecb6991a2bbd251",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "230181",
-      "generation": "96483536f4b7cf44d4a6",
-      "hash": "230181",
-      "source": {
-        "duration": 18.468571,
-        "file": null,
-        "sha256": "649e92444cdfec7a35f894fa082d25c8f2e72b297b2939ad6fb09eb0f70229f2"
-      },
-      "text": "Bewitchments and Glamours. A library is seeking magical works for its shelves. You can help its keepers widen their knowledge by bringing in books that may benefit the collection. Bring magical works to the library, where each addition can broaden what its keepers know."
-    },
-    "quest:78146": {
-      "1": [
-        {
-          "duration": 17.78938775510204,
-          "file": "Audio/Transport/full_quest_78146-80c575f8b77fa0739c62/1-0000.mp3",
-          "sha256": "7f0e5add20384f38fe5e114d10fb93b3eb593bd03963301bb3793aed887b56ee",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "db5a79",
-      "generation": "4d88dd8e6ba472998e5e",
-      "hash": "db5a79",
-      "source": {
-        "duration": 17.81551,
-        "file": null,
-        "sha256": "80c575f8b77fa0739c624002921abb0a12d598a1e967a84b801e1fc357ab7e04"
-      },
-      "text": "Goaz Scrolls. The librarian asks you to bring Goaz Scrolls for the collection. Your contribution adds to the library’s knowledge. The librarian thanks you for contributing Goaz Scrolls. More magical works could help the library too, and the librarian welcomes them."
-    },
-    "quest:7820": {
-      "1": [
-        {
-          "duration": 25.547755102040817,
-          "file": "Audio/Transport/full_quest_7820-ffc464a5afd560efc453/1-0000.mp3",
-          "sha256": "2a26544c3f782f957b8da358dcaf430619a0063ca69bab7c44cd6c12be325ea8",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "4cbef8",
-      "generation": "c3a641cd4e23a0924636",
-      "hash": "4cbef8",
-      "source": {
-        "duration": 25.573878,
-        "file": null,
-        "sha256": "ffc464a5afd560efc4538196e0e8941c36f644d0b8505cd012822ab87d2b53ed"
-      },
-      "text": "A Donation of Wool. Thunder Bluff seeks wool cloth, and you can earn its full recognition by giving sixty pieces. Other donors are expected to bring enough supplies to support the drive. Thunder Bluff is gathering wool cloth. Give sixty pieces to earn full recognition for your generosity. Other donors in the realm are expected to bring enough to support the drive."
-    },
-    "quest:7826": {
-      "1": [
-        {
-          "duration": 25.70448979591837,
-          "file": "Audio/Transport/full_quest_7826-b24eecd8fd6015c5911f/1-0000.mp3",
-          "sha256": "86e54c1322c13f56f6c263acb2b0d0876437207e262e9e76b95efd2c4e291391",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "3bc418",
-      "generation": "0873ce76bdcafd2e3b6f",
-      "hash": "3bc418",
-      "source": {
-        "duration": 25.730612,
-        "file": null,
-        "sha256": "b24eecd8fd6015c5911f6c8df1a1f11262206cc65aa77da731c3c160e1b3eae0"
-      },
-      "text": "A Donation of Wool. In Orgrimmar, A Donation of Wool asks for help gathering cloth. The city has wool in its stores and expects more donors to bring in enough for the drive. Orgrimmar asks you to give sixty pieces of wool cloth. In return, the city promises recognition. Its stores already hold some wool, and other donors are expected to help support the drive."
-    },
     "quest:783": {
       "1": [
         {
@@ -9541,32 +9021,6 @@
         "sha256": "db16af35bd43285b6fb0aa32d4e821c94f0b44ad260080152b496d43fcc81ea0"
       },
       "text": "A Threat Within. In Northshire Valley, volunteers answer Stormwind's call as local defenses falter. At Northshire Abbey, Marshal McBride directs the response, and you begin serving on the threatened grounds. Northshire Valley once gave people quiet for prayer, farming, and monastic study. Now it is Elwynn Forest's first defense against unrest at home. Few guards remain nearby, so the Stormwind Guard calls on each willing volunteer who reaches the abbey. Trouble spreads across the surrounding countryside. From Northshire Abbey, Marshal McBride directs the valley's defenses as danger grows. Bandits, vermin, and pests from below ground threaten the people nearby. You begin by clearing the ground around the abbey, where these threats press close to the valley's defenders and the place they protect."
-    },
-    "quest:7833": {
-      "1": [
-        {
-          "duration": 22.33469387755102,
-          "file": "Audio/Transport/full_quest_7833-ed4fad04b75a2963bfc6/1-0000.mp3",
-          "sha256": "74bee61885321e9a53bc641a6caa0d05ec663e9c32b1be0dd2c858e17a074d45",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "d2dbe4",
-      "generation": "3d22ba06024b41eac6cd",
-      "hash": "d2dbe4",
-      "source": {
-        "duration": 22.360816,
-        "file": null,
-        "sha256": "ed4fad04b75a2963bfc66395ee07134d4c7d49acb4bdafcffdb86ec35a446265"
-      },
-      "text": "A Donation of Wool. A Darkspear troll gathers wool donations, and your sixty pieces of Wool Cloth join a larger collection. The Darkspear trolls are gathering Wool Cloth to replenish their stores. The collector can take your sixty pieces now, while help from others is expected to complete the collection."
     },
     "quest:784": {
       "1": [
@@ -10270,32 +9724,6 @@
       },
       "text": "Encroachment. At Razor Hill in central Durotar, Gar'Thok sends you west against Razormane camps. Their fortified dens still threaten the young orc homeland. When Thrall brought the orcs to Kalimdor and founded Durotar, the Razormane already ranged across much of the harsh, arid land. These aggressive, boar-like quilboar became a constant danger to the new settlement. The Horde drove most of them back through sustained military efforts. Yet fortified pockets remain in thorned redoubts west of Razor Hill. Gar'Thok, an officer at Razor Hill, leads the effort to remove the remaining Razormane. He sends seasoned defenders into the western bramble camps to kill their scouts, warriors, and dustrunners. Gar'Thok and the Horde leadership fear any quilboar foothold near Razor Hill could bring disaster. They see this strike as the first step toward securing Kalimdor. Once the quilboar defenders are gone, Horde forces can burn the bramble dens and keep the Razormane from reclaiming the western foothills. The fire destroys an enduring menace and secures Durotar's western perimeter. It also protects the vital supply roads between Razor Hill and the wider realm."
     },
-    "quest:8373": {
-      "1": [
-        {
-          "duration": 22.98775510204082,
-          "file": "Audio/Transport/full_quest_8373-6fc1b9fb9a54c7f2db95/1-0000.mp3",
-          "sha256": "bd8b2086c13251e7f04b346a55a4b379a139d989b0f6e372e99c31afba9f2ca5",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "d34e27",
-      "generation": "950c6f672a9ab3ca9769",
-      "hash": "d34e27",
-      "source": {
-        "duration": 23.013878,
-        "file": null,
-        "sha256": "6fc1b9fb9a54c7f2db9590deb2508b3f029eb301db8632bcd456506b881b6332"
-      },
-      "text": "The Power of Pine. During Hallow’s End, Sergeant Hartman asks you to clear Forsaken stink bombs from Southshore. A pine-scented cleaner helps keep the village clean. During Hallow’s End, the Forsaken foul Southshore with stink bombs. The bombs mar the celebration of liberation. Sergeant Hartman asks you to remove any that have landed in the village with a Stink Bomb Cleaner."
-    },
     "quest:84": {
       "1": [
         {
@@ -10452,32 +9880,6 @@
       },
       "text": "The Hunter's Way. In Mulgore, young adventurers follow The Hunter's Way under Skorn Whitecloud's guidance. You hunt flatland prowlers and take their claws to Melor Stonehoof on Thunder Bluff's Hunter Rise, proving your skill and respect for the wild. Among the tauren, hunting is one of the highest honors. It asks for patience, care for the Earth Mother's balance, and respect for the beasts of the plains. Elder Skorn Whitecloud tracked across Kalimdor for decades before coming to rest in Mulgore. Seeing young adventurers eager to roam, he gives them a traditional trial to turn ambition into discipline. Flatland prowlers test a candidate's tracking skill. Great cats, they move swiftly and quietly through Mulgore's high grass, then ambush their prey. Bring four sets of claws to show you can find a predator before it finds you. Then turn its own ferocity against it. With the claws gathered, you climb the wooden towers and bridges to Hunter Rise in Thunder Bluff. Melor Stonehoof receives the trophies there. A master tracker, Melor values Skorn Whitecloud's ancient wisdom. He accepts the claws as proof that you have the spirit to learn more of Kalimdor's hunting ways."
     },
-    "quest:86576": {
-      "1": [
-        {
-          "duration": 36.989387755102044,
-          "file": "Audio/Transport/full_quest_86576-80a6d6ac05660c4c6bc7/1-0000.mp3",
-          "sha256": "fc747827c754983e8ad0f404a2ed4148d3f3417797fb2723cc6a6ed6a8194ec0",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "baa357",
-      "generation": "686d6bdb8ee0d1c2b593",
-      "hash": "baa357",
-      "source": {
-        "duration": 37.01551,
-        "file": null,
-        "sha256": "80a6d6ac05660c4c6bc79a694339a980688655820c0cf7f1577f6a21343fb7e3"
-      },
-      "text": "Bloodfury Trinkets. Mor'rogal asks you to bring him sunstones from the Bloodfury harpies in the Charred Vale. He says they are bound to the lights of the skies. The Bloodfury harpies gather shiny things, among them golden-yellow sunstones. Mor'rogal is up on the hills above you and has mentioned using them. He asks you to bring him any Glittering Sunstones you find. Mor'rogal says sunstones reflect the sun's majesty. They can adorn shrines and homes with small motes of light. At night, the moon lends them its silver beauty. To him, they recall a bond with the lights of the skies."
-    },
     "quest:86667": {
       "1": [
         {
@@ -10581,32 +9983,6 @@
         "sha256": "d31616fc66244e4696cc319a41c26c5119db1294a7e76bb7c6c254ea45a37627"
       },
       "text": "Soft Saber Pelts. Across Azeroth, Soft Saber Pelts come from cats that threaten travelers on the roads. Their thick coats make warm blankets and shawls. Saber cats prowl the roads used by couriers, merchants, and lone travelers across Azeroth. People may admire their grace, yet growing numbers near trade routes bring sudden attacks. Hunters keep those roads safe for everyone who depends on them. The hunt yields more than pelts. Frontier camps value saber cats’ dense coats for their warmth and strength. Skilled hands make the pelts into shawls and heavy blankets, giving shelter from harsh weather."
-    },
-    "quest:87491": {
-      "1": [
-        {
-          "duration": 25.939591836734696,
-          "file": "Audio/Transport/full_quest_87491-ab4fb364890956a99c16/1-0000.mp3",
-          "sha256": "2fd42872c529c591a0fb509f80f6a712371ec6f582915fcdd45f3486858ed4b6",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "28f0db",
-      "generation": "1f300fc00a6db5068f3f",
-      "hash": "28f0db",
-      "source": {
-        "duration": 25.965714,
-        "file": null,
-        "sha256": "ab4fb364890956a99c1678c89a9d23d048decadcd131adad22708abf91cfec6b"
-      },
-      "text": "Spark of Freedom. The fire elemental has spent its strength in a blazing display. The Dark Irons held its attention, and the rest of the group is relieved it never turned on them. The fire elemental's display leaves the onlooker amazed, then relieved when the creature runs out of strength. The Dark Irons had drawn its attention. Had it turned on the rest of the group, they too could have been in danger."
     },
     "quest:88": {
       "1": [
@@ -10841,58 +10217,6 @@
         "sha256": "9a3f825f12bc30e921f2c9dcb80b7cc6c76e95a0f8dfb6f292fba67a11535b84"
       },
       "text": "Touring the Grounds. Breton asks you to walk Bandarion Keep after the murloc attacks come under control. Meeting Danitha Morr is your first step toward settling among the residents. Breton asks you to meet Bandarion Keep’s residents and look around the stronghold. Once you have finished, Danitha Morr can help you settle in. The keep is still small, but its people call it home. Danitha Morr introduces herself as the closest thing Bandarion Keep has to a commander. She welcomes those seeking fellowship with people still loyal to the Light. The keep needs help before it can be fully established."
-    },
-    "quest:91316": {
-      "1": [
-        {
-          "duration": 25.75673469387755,
-          "file": "Audio/Transport/full_quest_91316-d863a05d3b3a8fdca016/1-0000.mp3",
-          "sha256": "a5fd351cfa8c56d1843a8a0724d434a84e89479b74236d89e646d7f04a33b2ad",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "0123ec",
-      "generation": "2651bd224abbd9f67d6b",
-      "hash": "0123ec",
-      "source": {
-        "duration": 25.782857,
-        "file": null,
-        "sha256": "d863a05d3b3a8fdca01624e3f50553ba94d79d961e290a5e9f34310754b7d69b"
-      },
-      "text": "Making Repairs. At the fortress, a shortage of building materials has made restoration difficult. You are sent to Shadowvale to search for lumber. Shadowvale is a ruined village in the Whispering Forest, southwest of the fortress. Search an old root cellar in one of its buildings for usable materials. The fortress lies far from settled lands, so bringing in supplies is difficult. Its repairs depend on what can be found there."
-    },
-    "quest:91317": {
-      "1": [
-        {
-          "duration": 47.804081632653066,
-          "file": "Audio/Transport/full_quest_91317-ea378faa2b0b6052883e/1-0000.mp3",
-          "sha256": "d14ba1b8d397b1a9c0497ef0a0b4582d1563bece547e3aafd3e7a6d6ec059fb1",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "542b02",
-      "generation": "eb603abfbbe8d4b867fe",
-      "hash": "542b02",
-      "source": {
-        "duration": 47.830204,
-        "file": null,
-        "sha256": "ea378faa2b0b6052883e7a673f133beaff6c18115cdc1c75b65573114ed0ac75"
-      },
-      "text": "The Tarnished. At Shadowvale in Tirisfal Glades, the Tarnished threaten a fledgling order's place among the Forsaken. Their attacks deepen mistrust and put the order's future at risk. Some risen still bear prejudices from their former lives, and now attack their fellow Forsaken. The Tarnished have gathered at Shadowvale, southwest of here. Their violence must end, and Commander Rudolph Gelhardt’s head must be brought back. The Tarnished’s attacks give those who distrust the order more reason to turn against it. Stopping them may help the order earn a place among the Forsaken. Acceptance could still take years or decades."
     },
     "quest:916": {
       "1": [
@@ -11440,32 +10764,6 @@
       },
       "text": "Timberling Seeds. At Lake Al'Ameth, botanist Denalan studies the growing hostility of Teldrassil's nature elementals. He seeks Timberling Seeds to test whether enriched soil can help them grow calmer. His work joins the quiet efforts of night elf herbalists to understand the subtle afflictions troubling the World Tree. Timberlings are nature elementals native to Teldrassil's boughs, bound closely to the health of the surrounding flora. Usually they reflect the forest's balance in peaceful form. Their recent hostility alarms the local night elves, though no cause is known. Botanist Denalan seeks to learn what stirred them before choosing to cull them. Denalan suspects the blemish lies deep in the ground. He hopes to raise a gentler generation of timberlings in enriched, carefully treated loam. By gathering seeds from wandering timberlings near Lake Al'Ameth, he will test whether the land's corruption can be countered from the roots up."
     },
-    "quest:91899": {
-      "1": [
-        {
-          "duration": 48.692244897959185,
-          "file": "Audio/Transport/full_quest_91899-6ff5a721095a7ec04525/1-0000.mp3",
-          "sha256": "71d33a957f1fd6e0c39e10324f0f7018c72ae69e3af0c2779a8c927dabd58e80",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "5820fb",
-      "generation": "b9654d235aef0a7d8be0",
-      "hash": "5820fb",
-      "source": {
-        "duration": 48.718367,
-        "file": null,
-        "sha256": "6ff5a721095a7ec0452597006913c1ea60f9063a9ecf1fac2c7867a8e007e51c"
-      },
-      "text": "A Sealed Crate. Trade handlers seek lost cargo as bandits disrupt the roads. You can recover sealed crates from the wilderness and outlaw camps to help keep supplies moving. Highway crime has risen of late. Organized bandits and rogue thieves prey on trade routes, ambushing wagons, pack trains, and lone couriers. Their cargo is scattered across wilderness roads or carried off to outlaw camps. These raids threaten the supply lines between settlements. Traders and cargo handlers rely on independent adventurers to recover lost freight and keep supplies moving. Sealed crates rescued from bandits or found abandoned in the brush can be brought to trade handlers. There, the goods help secure supplies, curb illicit trade, and restore safety to regional commerce."
-    },
     "quest:919": {
       "1": [
         {
@@ -11518,58 +10816,6 @@
       },
       "text": "A Sealed Crate. Bandits and thieves are raiding the roads, and lost shipments lie scattered across the wilds. Local merchants will pay you to bring a sealed crate back. Caravans and couriers now face ambushes along the old trade highways. Many leave wagons and crates behind when they flee, and the goods sit in the brush until someone finds them. Merchants and depot keepers depend on travelers to bring that cargo home. Carry a sealed crate to a receiving depot and you earn a bounty on the spot. Handlers sort the freight and send it on its way, so commerce keeps moving despite the brigands. While the roads stay contested, lost cargo remains steady work for any traveler passing through."
     },
-    "quest:91904": {
-      "1": [
-        {
-          "duration": 37.7469387755102,
-          "file": "Audio/Transport/full_quest_91904-f67368944cfb6f2356bf/1-0000.mp3",
-          "sha256": "4fa0338f65af20b326f774ae0920411c2a6d17338b442ed3cbd31932ce89ee53",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "1e8252",
-      "generation": "5453e1eecf09c6034f09",
-      "hash": "1e8252",
-      "source": {
-        "duration": 37.773061,
-        "file": null,
-        "sha256": "f67368944cfb6f2356bfe9b6f982467e71131e0e70999ffff620dabfd511f956"
-      },
-      "text": "A Sealed Crate. Trade caravans lose sealed crates to thieves along the roads. Merchants seek the missing goods and pay to have them returned, restoring regional supplies. Bandits and thieves strike trade caravans on roads and shipping lanes. Haulers and couriers can lose their shipments in an ambush, leaving sealed crates beside wild roads and paths until someone finds them. Merchants and supply coordinators pay for merchandise returned safely. Bring recovered crates to regional collection points, and the goods can flow through disrupted supply lines again. You are paid for protecting trade."
-    },
-    "quest:91905": {
-      "1": [
-        {
-          "duration": 45.06122448979592,
-          "file": "Audio/Transport/full_quest_91905-72ef11857e0a2f7e6ab4/1-0000.mp3",
-          "sha256": "a9b6b777062ca8bf0f3ab1da99955dace14e9c2054bc1615e5e19963458e1a20",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "57f500",
-      "generation": "c1bc8ce31f3d3a11ff7d",
-      "hash": "57f500",
-      "source": {
-        "duration": 45.087347,
-        "file": null,
-        "sha256": "72ef11857e0a2f7e6ab41c1866a32e1f6ac8c07bda1d0e213b1c2c14e199a946"
-      },
-      "text": "A Sealed Crate. Trade recipients seek A Sealed Crate after bandits disrupt the roads. Recovered cargo helps keep local stores supplied and out of outlaw hands. Bandits and thieves have struck established trade routes, leaving merchant cargo scattered. Their ambushes put caravans and supply lines at risk. Across contested lands, lost shipments are a common sight. Recovering the crates helps local trade endure the lawlessness. Merchants and handlers rely on couriers to bring lost goods back to storage depots. Each returned crate adds to local stores and denies outlaws the gains of highway robbery. In return, salvage workers receive fair pay for facing dangerous roads."
-    },
     "quest:920": {
       "1": [
         {
@@ -11621,32 +10867,6 @@
         "sha256": "613889d9c4f5c3b4428298d81117dbdced01c1fe56cf88db08af13f91add812b"
       },
       "text": "Crown of the Earth. At Aldrassil, Tenaron Stormgrip prepares young night elves for their departure from Shadowglen. They draw sacred water in a rite that recalls Mount Hyjal and the immortality their people surrendered there. Before young night elves leave Shadowglen, their elders teach them what their people lost. At Mount Hyjal, the kaldorei sacrificed the World Tree Nordrassil to defeat Archimonde and banish the Burning Legion. The blast took their ageless immortality and sacred shield. Tenaron Stormgrip teaches this history through a rite, so the novices leave with humility and purpose in a changing world. You draw water from the moonwell north of Aldrassil with a crystal phial. Moonwell waters bear remnants of the ancient Well of Eternity. Druids channel their restorative power into the wild, while Sentinels honor the wells as tranquil shrines to Elune. The kaldorei remain wary of arcane sorcery, which is forbidden. The wellspring sustains their land, yet recalls the reckless magic that nearly broke the world."
-    },
-    "quest:92110": {
-      "1": [
-        {
-          "duration": 21.995102040816327,
-          "file": "Audio/Transport/full_quest_92110-1bdd724016e95567de64/1-0000.mp3",
-          "sha256": "bace1ffe736307566a570064119780b64a561487f88a82e17608095bcfe002e7",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "36ee96",
-      "generation": "c721509ca202f3a0babb",
-      "hash": "36ee96",
-      "source": {
-        "duration": 22.021224,
-        "file": null,
-        "sha256": "1bdd724016e95567de643bd25d17e8b1ff65b0947ae714354febaa20f84277a2"
-      },
-      "text": "My First Real Potion. A child asks you to bring murloc eyes for My First Real Potion. She is eager to mix it herself. The child is glad to see the murloc eyes. While you were away, she gathered more herbs and found empty vials downstairs. Now she asks you to mix the ingredients as she watches. The potion turns sickly orange when the eyes go in."
     },
     "quest:92124": {
       "1": [
@@ -11725,32 +10945,6 @@
         "sha256": "7a6e22fd318c7235857cc0854c0cc8c795d7eb528527eb39dd1542c6911a5bbe"
       },
       "text": "Tumors. In Darnassus, the Cenarion Circle works to contain the sickness spreading through Teldrassil. You are sent to Wellspring Lake to gather mossy tumors from afflicted timberlings, so druids can study the poison and burn the growths safely. A strange affliction is twisting Teldrassil’s native plants and animals. Its timberlings, usually placid nature spirits with bark for skin, have grown hostile and erratic. Grotesque mossy tumors spread across their living wood and pulse with unnatural poison. Cenarion scholars Denalan and Rellian Greenspyre search for the cause. Timberlings already lost to the sickness must be culled to protect the rest of the boughs. Wellspring Lake in northern Teldrassil has become a focal point of the outbreak. Its timberlings are among the most tainted on the World Tree. Rellian Greenspyre asks you to kill these corrupted guardians and cut away their tumors. Bring the growths to the druids in Darnassus, where they can be burned safely. The night elves hope this will slow the contagion while they search for the disease’s source."
-    },
-    "quest:92457": {
-      "1": [
-        {
-          "duration": 38.00816326530612,
-          "file": "Audio/Transport/full_quest_92457-7684ba304ced61f522b4/1-0000.mp3",
-          "sha256": "5f6c77c81dfac0539d790d837b52605e257d443959c9a85369847bf151271934",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "a3e44c",
-      "generation": "1e7741a77d90278049f7",
-      "hash": "a3e44c",
-      "source": {
-        "duration": 38.008163,
-        "file": null,
-        "sha256": "7684ba304ced61f522b4bc5dac952ee3c97fc616d538c8ebeb9e772edb8ec225"
-      },
-      "text": "Starving Arcane. Archmage Modera asks you to clear rogue elementals from the City of Dalaran. A breach has unsettled the city's enchantments and defenses, and the Kirin Tor needs room to tend its wards. Walk Dalaran's streets and the damage shows. The breach has disturbed factotums and enchantments across the city, some of them part of its defenses, and the arcane energy they shed now drifts free. It has drawn Seeking Remnants, Saturated Remnants and Mana Echoes, which gather to fill themselves on the loose magic. Each one you put down leaves less of that magic for the next to feed on."
     },
     "quest:92458": {
       "1": [
@@ -13390,32 +12584,6 @@
       },
       "text": "Infiltrating the Cult. In Shen'dar Village, Sania Silverstream draws followers as its uneasy peace begins to fray. The village asks a newcomer to approach her and learn what the Order of the Al'Aketh intends for the settlement. In Shen'dar Village, an uneasy truce with the Order of the Al'Aketh is starting to unravel. Local authorities have long tolerated Sania Silverstream, a self-proclaimed missionary living among them. The Order claims to be a peaceful religious movement and sends gentle recruiters to draw in unsuspecting followers. Village leaders let Sania recruit to keep the cult from open conflict. Now that fragile peace is wearing thin."
     },
-    "quest:93089": {
-      "1": [
-        {
-          "duration": 34.32489795918367,
-          "file": "Audio/Transport/full_quest_93089-cdb7848b29019f0f5c5a/1-0000.mp3",
-          "sha256": "22a8ea0bdcb40bd042585932f132a58525cb122e15b7b700a89e1002110adadf",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "714db2",
-      "generation": "940388516dbfb047b373",
-      "hash": "714db2",
-      "source": {
-        "duration": 34.35102,
-        "file": null,
-        "sha256": "cdb7848b29019f0f5c5a6770b40f7ad01e98026e10100e1869b658146e0dea87"
-      },
-      "text": "What Comes Next. On Zephras Isle, the High Order seeks your blessing before departing with its Kirin Tor allies. Their expedition depends on finding an arcane answer to the island’s instability. High Elder Shadowsong has blessed the expedition, and its preparations are ready. Ansirem has worked to establish skycutter travel between Dalaran and Zephras Isle. Now the vanguard is preparing to depart. Speak with Elaadrin Evengale when you are ready to leave the island."
-    },
     "quest:931": {
       "1": [
         {
@@ -14066,32 +13234,6 @@
       },
       "text": "The Skybreaker Bulwark. At the Shrine of Akir, Zaal Stormshield holds the Skybreaker Bulwark. The last of the Skybreakers seeks its return from the cultist who took it. On Zephras Isle, the Al'Aketh have slain the Skybreakers, leaving one survivor. The last of the family bears deep sorrow and bitter shame over the loss of their greatest heirloom. The cultist Zaal Stormshield took the Skybreaker Bulwark and now lurks at the Shrine of Akir. By family tradition, the Skybreaker Bulwark protects anyone truly worthy to wield it. The last Skybreaker believes Zaal unworthy of its divine favor. So the survivor seeks an adventurer to strike down the thief at the Shrine of Akir and reclaim the ancestral shield. In return, the Skybreaker offers training in the Skybreaker Defense technique."
     },
-    "quest:94007": {
-      "1": [
-        {
-          "duration": 23.980408163265306,
-          "file": "Audio/Transport/full_quest_94007-eb6e2bc676cd10aa3482/1-0000.mp3",
-          "sha256": "04cb18f451b2edbb49e087036e7a936fbcd794fb6bd67c29e906fc7f0815a59c",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "d1c38c",
-      "generation": "4f769d0ee59afcad9b87",
-      "hash": "d1c38c",
-      "source": {
-        "duration": 24.006531,
-        "file": null,
-        "sha256": "eb6e2bc676cd10aa3482fdeeef05a693f987ac01ee3f34d537188dccc5276299"
-      },
-      "text": "Taming the Beast. In Valanaar, Quel'ana Quickgale can teach you to tame a beast. Your time in the highlands has prepared you to seek an animal companion. Your host believes you are ready to seek an animal companion after your time in the highlands. Go to Valanaar and speak with Quel'ana Quickgale. He will teach you the art of beast taming."
-    },
     "quest:94013": {
       "1": [
         {
@@ -14143,84 +13285,6 @@
         "sha256": "4bdc03bcb5e72848f145ed8dafe6f615a54df1121297f12287af1ea7d95dabbb"
       },
       "text": "Training the Beast. In Valanaar, you meet Quel'dora Quickgale to learn how to train your pet. Her teaching helps you care for and guide it. Your fellow hunter sends you to his sister, Quel'dora Quickgale, in Valanaar. You already know how to tame a pet. Now Quel'dora can teach you to train your companion. Quel'dora teaches you to guide your pet, teach it new abilities, feed it, and revive it if it falls in battle. She urges you to respect the balance and remain in awe of the nature around you."
-    },
-    "quest:94222": {
-      "1": [
-        {
-          "duration": 19.382857142857144,
-          "file": "Audio/Transport/full_quest_94222-4e801e4a49c8a1813bcd/1-0000.mp3",
-          "sha256": "bc3294ef9e5bff6269977a45ff7f8ea449f5ead26705b8b7beac4f605f755457",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "331a9a",
-      "generation": "ed7710ccbba058c641eb",
-      "hash": "331a9a",
-      "source": {
-        "duration": 19.40898,
-        "file": null,
-        "sha256": "4e801e4a49c8a1813bcdb20eff231a4853fe9f74e17f4e66d65d0da378fdcb47"
-      },
-      "text": "Craftsman's Writ: Iridescent Hammer. A customer awaits one Iridescent Hammer, with delivery and payment details set down in a writ. Its transferable mark lets the holder complete the exchange. The customer asks for one Iridescent Hammer. Bring the writ to complete the exchange at the marked location."
-    },
-    "quest:94243": {
-      "1": [
-        {
-          "duration": 17.946122448979594,
-          "file": "Audio/Transport/full_quest_94243-03340dbbedce4de1df54/1-0000.mp3",
-          "sha256": "d68a7fbe56d5165a6ca419d4e459ee4a956881cd500c6359c6ff2927ba11c320",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "6f7ac4",
-      "generation": "6e87b6a0d708aea4c827",
-      "hash": "6f7ac4",
-      "source": {
-        "duration": 17.972245,
-        "file": null,
-        "sha256": "03340dbbedce4de1df549acd0deaffe53bfefc29d794e79e3cb84fcccb15fd2f"
-      },
-      "text": "Craftsman's Writ: Heavy Quiver. A faded Craftsman's Writ: Heavy Quiver asks you to bring one Heavy Quiver to a marked location and gives payment details. The note asks you to acquire one Heavy Quiver and bring it to the place marked on your map. Keep the writ with you to complete the exchange."
-    },
-    "quest:94253": {
-      "1": [
-        {
-          "duration": 23.58857142857143,
-          "file": "Audio/Transport/full_quest_94253-5df14adebf3ca6d07aed/1-0000.mp3",
-          "sha256": "8d3e8d88947f6c260799e05c9d76499195e7cbc56aa620926d48b9e63a97e2e1",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "9cf24b",
-      "generation": "70ffa3920c59d408e777",
-      "hash": "9cf24b",
-      "source": {
-        "duration": 23.614694,
-        "file": null,
-        "sha256": "5df14adebf3ca6d07aedc76b307a1114f520da4ae507e63da2d6a2b9cf1e64b2"
-      },
-      "text": "Craftsman's Writ: Colorful Kilt. A customer seeks a disguise for slipping into Zul'Gurub, and Craftsman's Writ: Colorful Kilt names the garment they want. The transferable writ asks you to bring one Colorful Kilt to the marked location. The customer plans to pass through Zul'Gurub's gates dressed as one of its ritualists, and says the kilt suits the disguise."
     },
     "quest:94369": {
       "1": [
@@ -14430,110 +13494,6 @@
       },
       "text": "A Lesson in Divinity. Your order sends you to Tanis Alderwood in Undercity’s Trade Quarter. There, a chance to show grace comes through good deeds. Your order teaches that divinity means doing good for its own sake, not seeking godhood. It says tragedy brought you here. Now it asks you to find Tanis Alderwood in Undercity’s Trade Quarter. Tanis is in need and may benefit from your grace."
     },
-    "quest:94434": {
-      "1": [
-        {
-          "duration": 21.995102040816327,
-          "file": "Audio/Transport/full_quest_94434-937e1ab724dfd7fc4a2e/1-0000.mp3",
-          "sha256": "05d760048258b43df61abf5516aad5a6567e091a5e2396b73310410b382f27d5",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "0319ea",
-      "generation": "18424ad3d38248396be9",
-      "hash": "0319ea",
-      "source": {
-        "duration": 22.021224,
-        "file": null,
-        "sha256": "937e1ab724dfd7fc4a2e1e37ac1f8b392202065f3b207a078c03e79da860ccee"
-      },
-      "text": "A Lesson in Divinity. In the Undercity, Tanis Alderwood asks you for fresh cloth. His wife is falling apart, and he hopes to wrap her until an apothecary is free. The apothecaries are occupied with the Dark Lady's business. So Tanis asks you to bring linen for his wife. He hopes the cloth will hold her together while they wait for help."
-    },
-    "quest:94435": {
-      "1": [
-        {
-          "duration": 28.96979591836735,
-          "file": "Audio/Transport/full_quest_94435-56a364abb463cfc4b235/1-0000.mp3",
-          "sha256": "bfd07740ed2c2a8a4d0f8c9c1111677a09776cb65a5cb6f0e75cb7e273c51080",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "45401f",
-      "generation": "3e2ed7c0f70b319bf584",
-      "hash": "45401f",
-      "source": {
-        "duration": 28.995918,
-        "file": null,
-        "sha256": "56a364abb463cfc4b2359e9945f39f5e38101001d03d9268423a20bf903c1a49"
-      },
-      "text": "A Lesson in Divinity. Tanis Alderwood thanks you for your help and calls you a friend. Danitha Morr sees this small act of service as a way to strengthen the Forsaken’s connection to the Light. Danitha Morr says your help may strengthen the Forsaken’s connection to the Light. Mistrust and conspiracies linger among the Dark Lady’s followers. The Forsaken must meet that fear with courage and righteousness. Danitha gives you a symbol for what comes next."
-    },
-    "quest:94436": {
-      "1": [
-        {
-          "duration": 37.92979591836735,
-          "file": "Audio/Transport/full_quest_94436-183a48bc6b5615a98eb0/1-0000.mp3",
-          "sha256": "b8de4580702f8b19645820f67df661df5d5e96202567901dd0ba7736e3397393",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "f924f3",
-      "generation": "5771b511d4d677455fae",
-      "hash": "f924f3",
-      "source": {
-        "duration": 37.955918,
-        "file": null,
-        "sha256": "183a48bc6b5615a98eb06fcb327c783106ae72a60e2e92ddee4c616db8df5ecc"
-      },
-      "text": "A Lesson in Divinity. In A Lesson in Divinity, Danitha Morr asks you to show what a priest can do with the Symbol of Life. Deathguard Billmuth at Bandarion Keep has come seeking aid for a friend. Billmuth says the priests turned him away, and his friend may have no one else to turn to. He is not proud to ask you, but he needs aid for the Forsaken. The Symbol of Life is meant to show your ability to channel the Light. Handling it may cause discomfort. Its power can still be your ally and guide, even to the Forsaken, whose creation is tied to a force opposed to the Light."
-    },
-    "quest:94438": {
-      "1": [
-        {
-          "duration": 25.70448979591837,
-          "file": "Audio/Transport/full_quest_94438-1800b58acbd2b9df04f1/1-0000.mp3",
-          "sha256": "7f0c819f9a4b852ddf2dea623c34fd4724b4b1f6f02e77742dec847b100949c9",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "1a0738",
-      "generation": "d105211773e25e4c13c0",
-      "hash": "1a0738",
-      "source": {
-        "duration": 25.730612,
-        "file": null,
-        "sha256": "1800b58acbd2b9df04f13065348cc11cfd804f81f4b8f24a4b5652faabc6517a"
-      },
-      "text": "A Lesson in Divinity. Danitha Morr sends you to Venomweb Vale to find Deathguard Falgan. He and his companion were separated after learning the Scarlet Crusade plans an attack on Brill. Deathguard Falgan went with Billmuth to scout Scarlet activity in Venomweb Vale. They learned the Scarlet Crusade plans some kind of attack. Now Falgan asks whether you will help the Forsaken further."
-    },
     "quest:94440": {
       "1": [
         {
@@ -14611,32 +13571,6 @@
         "sha256": "6c3288ea17344db26c7d7f519d956062fa8ba00f91210dcc31e4100d3877f2a7"
       },
       "text": "Call of Fire. In Dun Morogh, an elder sends shaman initiates to Bruegs Kindleborn to test their readiness for the fire sapta. They have already learned patience and grounding through earth. After proving patience and grounding through earth, shamans face a more volatile force: the fire elemental spirit. Stone holds steady, but fire promises chaos, ruin, and fierce energy. So an elder sends the initiate across Dun Morogh’s snow-laden peaks to seek guidance before trying to harness its wild heat. Bruegs Kindleborn keeps watch in a secluded cave high in the mountains above South Gate Outpost. When an initiate arrives with an elder’s recommendation, Bruegs prepares them for the sapta of fire. He warns that flame’s hunger to burn and consume is easily stirred. To master it, a shaman must know when to hold back."
-    },
-    "quest:94493": {
-      "1": [
-        {
-          "duration": 35.631020408163266,
-          "file": "Audio/Transport/full_quest_94493-d8743e55099daf581dc6/1-0000.mp3",
-          "sha256": "31d1116b3086afcffa91e6f52a9905521d80d034199db9e87fa734260854590d",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "abe5a7",
-      "generation": "90f94bcfed7f99f4e507",
-      "hash": "abe5a7",
-      "source": {
-        "duration": 35.657143,
-        "file": null,
-        "sha256": "d8743e55099daf581dc6b94e59171da8a86bc702e206b8d4a9eb3c96f00e4f67"
-      },
-      "text": "A Sacrifice in Vain. Elegael Thornpaw fears the Al'Aketh Cultists will overwhelm the wounded in her den. A message meant for Valanaar has not reached them, leaving her to ask for help. The Al'Aketh Cultists fell upon Elegael Thornpaw's fellows with almost no warning. Many in her den are wounded or dying, and she does not know how long they can survive the attack. She had tried to send word to Valanaar, but the message did not get through. With no reinforcements in sight, Elegael asks you to help."
     },
     "quest:94792": {
       "1": [
@@ -14742,58 +13676,6 @@
       },
       "text": "Taming the Beast. In Elwynn Forest, hunters face Taming the Beast, the final trial Josephine Carson oversees. After taming a boar and a wolf, each hunter uses a Taming Rod to earn a Young Forest Bear’s trust. The test deepens the hunter’s bond with beasts and teaches respect for the woodland’s balance. Hunters in Elwynn Forest learn to live among the wild creatures around them. After taming a wolf and a boar, they face one last test of courage and patience. Josephine Carson sends each hunter to a Young Forest Bear, the strongest of the forest’s common predators. The hunter must endure the bear’s strength and earn its trust, rather than force it to submit. Taming wildlife in Elwynn calls for respect, not dominion. Forest bears embody the woodland’s strength and vitality, and help keep its natural order. With a Taming Rod, hunters learn to calm a bear’s aggression and form a bond through understanding. Earning the trust of such a powerful animal deepens a hunter’s bond with the wild and completes the first lessons Josephine Carson oversees."
     },
-    "quest:94911": {
-      "1": [
-        {
-          "duration": 25.6,
-          "file": "Audio/Transport/full_quest_94911-a2bdb2574f3f84b0a72f/1-0000.mp3",
-          "sha256": "b76990f26e934b80806e6f60fcc899cb5cb45f5105f878d05e2e0f7624744eae",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "b92daa",
-      "generation": "de1615d2021f4754e6bd",
-      "hash": "b92daa",
-      "source": {
-        "duration": 25.626122,
-        "file": null,
-        "sha256": "a2bdb2574f3f84b0a72f6b2bbe356adcc671d10bee55ad1c2b6a5b4580ed8c00"
-      },
-      "text": "Child of Nature. A fellow Skyborne sees promise in your druidic arts and points you toward Turak Runetotem in Thunder Bluff. He can teach you how to reach the Cenarion Circle’s stronghold in Moonglade. Your teacher believes the druids of the Cenarion Circle will welcome you and share their knowledge. Turak Runetotem in Thunder Bluff can show you how to reach their stronghold in Moonglade."
-    },
-    "quest:94912": {
-      "1": [
-        {
-          "duration": 26.122448979591837,
-          "file": "Audio/Transport/full_quest_94912-799ec7b36c41b61b54a1/1-0000.mp3",
-          "sha256": "bd7e6977e6a43eb2c669759b645ed55fe6e071c4106607a707c9162275b0fb1f",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "aa5aee",
-      "generation": "a08a98a56b4839ebf49c",
-      "hash": "aa5aee",
-      "source": {
-        "duration": 26.148571,
-        "file": null,
-        "sha256": "799ec7b36c41b61b54a1d1090595edd6fbb06004f7fb09912fe68635898d0500"
-      },
-      "text": "Child of Nature. In Stormwind, Sheldras Moontree can show you the way to Moonglade. There, the Cenarion Circle’s druids have wisdom to share with a child of nature. Sheldras Moontree, a night elf in Stormwind, can show you how to reach Moonglade on Kalimdor. The Cenarion Circle keeps its stronghold there. It is an ancient order of naturalists and druids, with much to teach you."
-    },
     "quest:94914": {
       "1": [
         {
@@ -14819,84 +13701,6 @@
         "sha256": "1d3ba41e342ea098292c0e46225478080fc80db4f2d92ed008896c81d30921b2"
       },
       "text": "Moonglade. Your teacher opens a way to Moonglade, where Dendrite Starblaze awaits. There, you can speak with him about the path you have begun. Your teacher welcomes druids to Moonglade. Keeper Remulos watches over those who rest there. You receive Teleport: Moonglade, a spell that carries you there when you seek knowledge or solace. Your first lesson is to speak with Dendrite Starblaze in Nighthaven about the path you now follow."
-    },
-    "quest:94946": {
-      "1": [
-        {
-          "duration": 44.51265306122449,
-          "file": "Audio/Transport/full_quest_94946-93a49e31dcabb07c4556/1-0000.mp3",
-          "sha256": "a628d4179f2704ed03382272d73b0102c6a6169fa18ff7081fb0b5e0a1a481f6",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "e6eaf8",
-      "generation": "721a04d82ecb54b52432",
-      "hash": "e6eaf8",
-      "source": {
-        "duration": 44.538776,
-        "file": null,
-        "sha256": "93a49e31dcabb07c4556b1128b64fe7b23a22dd3cc91ff342febfd204dd4d4b4"
-      },
-      "text": "The Magical City of Dalaran. A mage in Valanaar sends you from Zephras Isle to Dalaran City, where several mages await your people's arrival. The city offers a place to begin exploring Azeroth, but the lands beyond can be dangerous without preparation and experience. Recent events with the cult keep the speaker in Valanaar for now. Several mages wait in Dalaran for your people, so you are sent to the dock outside the lodge. There, you board a skycutter bound for Dalaran City.\n\nWhen you arrive, speak with Danaaris Stargale. Your people are still making their home in the city, and the country beyond its safety can prove dangerous."
-    },
-    "quest:94978": {
-      "1": [
-        {
-          "duration": 23.04,
-          "file": "Audio/Transport/full_quest_94978-01030b5be04c67dfb52f/1-0000.mp3",
-          "sha256": "914ee8dafbf3061e38cd4a711f8e0ea0a0f6ebf830fcee8bda027d66c161de61",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "1a6b28",
-      "generation": "b7aad92b6aa3b2766a95",
-      "hash": "1a6b28",
-      "source": {
-        "duration": 23.066122,
-        "file": null,
-        "sha256": "01030b5be04c67dfb52f59e5fa40d1677a797ce5bb188997500e2be6ff3e7d53"
-      },
-      "text": "Taming the Beast. Quel'ana Quickgale teaches you the bond between beast and master. You begin by taming a Windsong Crawler near the waters of Zephras. You have the Taming Rod and a Windsong Crawler to tame. Find one near a body of water and practice your skills. Then return the rod to Quel'ana Quickgale in Valanaar. This creature is your first step toward mastery."
-    },
-    "quest:94979": {
-      "1": [
-        {
-          "duration": 28.630204081632655,
-          "file": "Audio/Transport/full_quest_94979-7576324402d60a300567/1-0000.mp3",
-          "sha256": "fdf5948878c09e3c12c51b4dbcd7d657dc0a2f821eb329136b8d6983edfa647d",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "00f20b",
-      "generation": "5b9fe1b7551dcf189a02",
-      "hash": "00f20b",
-      "source": {
-        "duration": 28.656327,
-        "file": null,
-        "sha256": "7576324402d60a3005677c9c229a72c5f349031634c0732e54ccfee2ee3caf08"
-      },
-      "text": "Taming the Beast. In the Gustberry Lowlands, Quel'ana Quickgale asks you to tame a galestrider. Your skill on open ground will prepare you for trials ahead. You've already shown you can tame the river's crawler. Now Quel'ana Quickgale gives you a Taming Rod and sends you to the lowlands of Zephras. There, a proud, winged galestrider runs swiftly across the plains. Earn its trust and practice your skill. Then bring the rod back to Quel'ana in Valanaar."
     },
     "quest:95041": {
       "1": [
@@ -14975,32 +13779,6 @@
         "sha256": "360979dc6aec136c45dfe91a433876bd326aef2c24bd9a604da27aab65ed3088"
       },
       "text": "An Underrated Talent. In Silverpine Forest, Trevan Rol gives Ott a chance to make a blade to your design. Ott’s simple weapons have earned praise from smiths in the Undercity. Trevan Rol asks you to carry materials to Ott in Tarren Mill and offer him a commission. Ott sells simple blades to travelers. Trevan bought one and later took it to the Undercity for maintenance. There, local smiths praised its quality and mistook it for the work of a famous master. Now Ott has the chance to forge a blade to your specifications."
-    },
-    "quest:95125": {
-      "1": [
-        {
-          "duration": 15.986938775510204,
-          "file": "Audio/Transport/full_quest_95125-15e9f549cc98ca679c9d/1-0000.mp3",
-          "sha256": "d63e468798daeaff037afab3d733a0d313cd271815270dbeac8d9d5671aadcd2",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "c7b702",
-      "generation": "1a062d242ecbb7d015a1",
-      "hash": "c7b702",
-      "source": {
-        "duration": 16.013061,
-        "file": null,
-        "sha256": "15e9f549cc98ca679c9d430c4d240c130fb1d940a9db5a088c05765884d4406f"
-      },
-      "text": "Ott's Masterwork. Ott is ready to forge a blade for you from fine materials. You may watch him at work. Ott values the fine materials and hopes his work will meet your expectations. He forges a blade for you, then offers it for your travels."
     },
     "quest:95126": {
       "1": [
@@ -15210,58 +13988,6 @@
       },
       "text": "Whispering Horror Residue. Beneath the Whispering Forest, Whispering Horror Residue is carried to Undercity for study. Father Lankester awaits it in the War Quarter. The twitching remains of a strange beast are what you recover. The unsettling material is carried to Undercity, where researchers may study it. In Undercity’s War Quarter, Father Lankester receives the remains. He says the Whispering Forest has long been touched by the void. Its physical traces may help him study the mysteries of shadow."
     },
-    "quest:95507": {
-      "1": [
-        {
-          "duration": 20.506122448979593,
-          "file": "Audio/Transport/full_quest_95507-3aa6470595e30dd23fa1/1-0000.mp3",
-          "sha256": "237e7cc93a9d8f58546a21514afdd323be73130c9e107cd2927c8fae60e8d9e5",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "0ff5b2",
-      "generation": "e2b7f3b468669846eb55",
-      "hash": "0ff5b2",
-      "source": {
-        "duration": 20.506122,
-        "file": null,
-        "sha256": "3aa6470595e30dd23fa143e6aa0983af287a9b28f125a7bf500b89eb77cb6fc7"
-      },
-      "text": "Vrang's Game. Vrang sends you across a valley in the Barrens to check his traps. The small game they catch can help him, though other wildlife makes the area dangerous. Vrang has traps scattered across the valley, and he wants you to bring back any small game they have caught. Keep your attention on the wildlife too, for it can make the area dangerous."
-    },
-    "quest:95508": {
-      "1": [
-        {
-          "duration": 8.463673469387755,
-          "file": "Audio/Transport/full_quest_95508-9768ec046c6e3b94fcd3/1-0000.mp3",
-          "sha256": "8a730f1194ebd1598675a19b53fccec522cdcfe15280c8038fb041e3c1fa2c30",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "f328bb",
-      "generation": "dc71f9c9b4607380e124",
-      "hash": "f328bb",
-      "source": {
-        "duration": 8.463673,
-        "file": null,
-        "sha256": "9768ec046c6e3b94fcd35c033a1b7ea4b510fe1a1036d5ca2b2c3692bd83dd6a"
-      },
-      "text": "Unwelcome Guests. You helped someone survive an encounter with unwelcome guests, and they are grateful. What brought you together remains unclear."
-    },
     "quest:95646": {
       "1": [
         {
@@ -15313,32 +14039,6 @@
         "sha256": "ab714fdc88845e0aa92de94910e2a0c76aad32fba9665f3f7b0a6f7047518764"
       },
       "text": "Lost in the Thicket Things. Ardin Grassman is missing near an excavation site after following word of towering grasses. His alchemist wife asks travelers to find him, as dangerous wildlife has attacked the crew. Ardin Grassman's alchemist wife asks you to find her missing husband. He has a keen sense for nature and often braves cliffs and distant wilds to gather herbs and plants for her work. When an excavation crew spoke of towering grasses unlike any they had seen, Ardin's curiosity drew him toward the site."
-    },
-    "quest:95737": {
-      "1": [
-        {
-          "duration": 30.040816326530614,
-          "file": "Audio/Transport/full_quest_95737-6de757a1829a5aa1e47d/1-0000.mp3",
-          "sha256": "7837a17380de070b7ff38a03e6b5b2f1088f5d4cc75f2f84b74cf5d3623609f3",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "fbe866",
-      "generation": "5336b1b6b8c6b083093c",
-      "hash": "fbe866",
-      "source": {
-        "duration": 30.066939,
-        "file": null,
-        "sha256": "6de757a1829a5aa1e47ddd345363a4bc18a3de3bb10fccae24358c9b05baeff6"
-      },
-      "text": "Seeking Caitlin. An alchemist waits for word about a rare grass. She asks you to find Caitlin Grassman in Menethil Harbor, whose husband has not reported back from an excavation. The alchemist heard from Caitlin that her husband's excavation team found signs of a primordial grass. Caitlin does not know how much they found or whether it can be reached.\n\nNow the alchemist asks you to speak with Caitlin in Menethil Harbor. Both women are waiting to learn what happened to the promised seeds."
     },
     "quest:95772": {
       "1": [
@@ -15730,32 +14430,6 @@
       },
       "text": "The Great Outdoors. Raan welcomes new wanderers and shows them how to endure the wild. Rest by his basic campfire to gain Boosted Rest, then visit nearby trade trainers to learn practical professions. Raan has traveled the wilds and teaches others how to survive beyond settlement walls. Ambition and steel alone will not carry you through harsh weather; practical campcraft matters. He welcomes those seeking fortune and glory, and offers guidance to anyone willing to learn. Raan asks you to sit beside his basic campfire and rest until you gain Boosted Rest. Across Azeroth's wild places, knowing when to pause, make camp, and recover can mean the difference between life and death.\n\nAfter the lesson, Raan directs you to nearby village trainers. There you can learn a trade and craft specialized fixtures for your campsite."
     },
-    "quest:96102": {
-      "1": [
-        {
-          "duration": 23.01387755102041,
-          "file": "Audio/Transport/full_quest_96102-88d74422703cac95921d/1-0000.mp3",
-          "sha256": "5c162fc49e89620c031c9f3beaa9171edd3ebf135dbd112e8e4f0c37c53c4a01",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "7b6457",
-      "generation": "3f2db926358e1b4dbf27",
-      "hash": "7b6457",
-      "source": {
-        "duration": 23.04,
-        "file": null,
-        "sha256": "88d74422703cac95921d4fd8f93242b759837ed3f412a19b43e95552349c412b"
-      },
-      "text": "Camping 101: Tailoring. Tailoring training teaches you to make a Rallying Banner. Its test belongs in the wilderness, where a camp needs a campfire. You can now craft a Rallying Banner, and its completion note calls for a wilderness test. A camp needs a campfire before you set it up. Most cooks can teach you to make one, so ask a cooking trainer for the basics if you have not learned them."
-    },
     "quest:96130": {
       "1": [
         {
@@ -15937,32 +14611,6 @@
         "sha256": "67a05fe41a2ccddb62767b8dfe11cd8fc9f0f7495964da073e4e958ad26b554c"
       },
       "text": "The Great Outdoors. Beyond city walls, The Great Outdoors teaches you to meet the wild with care. Seasoned travelers begin with a campfire and the habits that make each journey safer. A sharp blade or potent magic will not save you if you neglect the basics. Near roadside clearings, seasoned wanderers teach travelers leaving their home valleys to rest by a campfire. Its warmth eases sore boots, settles the mind, and prepares you for the harsh road ahead. Rest and preparation improve your chance of surviving long enough to find fortune and glory. Your instructors also send you to town tradesfolk, because a field camp needs more than an ember and a bedroll. You can forge replacement rivets, cook trail rations, or stitch torn gear beneath the stars. Each profession offers camp fixtures that help turn a bare hillside into a self-sufficient outpost."
-    },
-    "quest:96608": {
-      "1": [
-        {
-          "duration": 38.53061224489796,
-          "file": "Audio/Transport/full_quest_96608-0ae1a49bd4cadef58141/1-0000.mp3",
-          "sha256": "0754bc0e8b2570a94d068c3b40d7fd1e992cc4e9018fdb869d8c2e0f41543a92",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "78a509",
-      "generation": "b37886d90a7584a330e4",
-      "hash": "78a509",
-      "source": {
-        "duration": 38.556735,
-        "file": null,
-        "sha256": "0ae1a49bd4cadef581410376b27e9aca7a5bf30b2688efdb2f981ff94f08139d"
-      },
-      "text": "The Great Outdoors. Eric waits by his campfire to teach travelers how to rest in the wild. Beyond settled places, ambition and a weapon or holy symbol are not enough. You need to know how to rest amid the elements. Eric has traveled far, and he welcomes you beside his campfire. There, he teaches why proper rest matters before you face the wilds. A campfire begins a useful campsite for a long journey. Once you have learned how to recover in the wild, visit tradeskill trainers in nearby settlements. They can teach you to make camp fixtures for your trade. Then your craft can support your travels wherever the road leads."
     },
     "quest:96626": {
       "1": [
@@ -16328,32 +14976,6 @@
       },
       "text": "Camping 101: Cooking. In Bloodhoof Village, Pyall Silentstride begins your lessons in cooking and campfires. Across Kalimdor, those skills help you make a campsite and prepare meals from hunted game. When night falls, a campfire gives you a place to return to. Across Kalimdor, basic cooking teaches you to build a fire in the wild. It also shows you how to prepare nourishing meals from hunted game, making cooking part of surviving outdoors. In Bloodhoof Village, Mulgore, Pyall Silentstride teaches you the basics of cooking. With that training, you can kindle a campfire and pitch a simple camp in the wilderness. As your cooking skill grows, you learn to build larger fires. Other crafts can furnish your outpost."
     },
-    "quest:96800": {
-      "1": [
-        {
-          "duration": 19.017142857142858,
-          "file": "Audio/Transport/full_quest_96800-fecfc09b1e04530b0da5/1-0000.mp3",
-          "sha256": "4aa7e3fd24452a00f9fc81a24b780340e6129fa2fe85fdc3f0564f54d4387da7",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "430856",
-      "generation": "2a99ce4faa130fb41c81",
-      "hash": "430856",
-      "source": {
-        "duration": 19.043265,
-        "file": null,
-        "sha256": "fecfc09b1e04530b0da583d4a9b5ab434b81f5cb6e1af6f63423d9334750bfc5"
-      },
-      "text": "Past Due. A scholar needs a missing tome from the Scarlet Monastery to study Grim Batol’s ancient Wildhammer runemasters. The old Dalaran library’s ledgers show that Arcanist Doan borrowed the tome before the Third War and never returned it."
-    },
     "quest:96821": {
       "1": [
         {
@@ -16509,32 +15131,6 @@
         "sha256": "a52c9b81ac35f324822d91d72ad9162815eafc7c86278b0c32c390a9977494b3"
       },
       "text": "Ukor's Lost Pack. In southern Durotar, Ukor's Lost Pack lies abandoned in the wilds. Its owner fled a huge spider and left his supplies behind. In southern Durotar, you find a traveling bag with Ukor's name crudely stitched across its flap. In these harsh lands, discarded gear may point to trouble nearby. Ukor receives his pack in southern Durotar and tells how he lost it. A huge spider ambushed him, and he fled in panic, certain his supplies were gone. Finding the bag intact earns you Ukor's heartfelt gratitude and praise."
-    },
-    "quest:96986": {
-      "1": [
-        {
-          "duration": 25.31265306122449,
-          "file": "Audio/Transport/full_quest_96986-7e5d0647223b6ecc4ff1/1-0000.mp3",
-          "sha256": "8d702300c07b4de1b675ca7c059b9c2120154c1141b9e6c3a61ac7041d0cc01c",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "447d2b",
-      "generation": "cbe53c3338600d505f8e",
-      "hash": "447d2b",
-      "source": {
-        "duration": 25.338776,
-        "file": null,
-        "sha256": "7e5d0647223b6ecc4ff169236201b8556c697c96b4768d71f8135fa1c9c566dc"
-      },
-      "text": "The Grave Knight. In Tarren Mill, Melisara sends you after Atrexis, who raises the dead beneath Dalaran. She sees his work as an affront to the Forsaken. Melisara calls Atrexis a traitor to the Forsaken. Beneath Dalaran, he raises an undead army. She asks you to defeat him, though she cares little for the mage city's fate. No one is beyond the Dark Lady's reach."
     },
     "quest:97223": {
       "1": [
@@ -16796,32 +15392,6 @@
       },
       "text": "Wayward Weapons. At the Valley of Trials, Gornek sends fresh arrivals to recover weapons for the encampment. Young warriors keep coming to serve the Horde, and Kzan Thornslash needs old arms returned to use. Young recruits face harsh trials in Durotar's red wastes. Many arrive ready to pledge their blades to the warchief, leaving the encampment short of weapons. Weaponsmith Kzan Thornslash struggles to meet demand. Early lessons can end in death or humiliation for those unready. Overseer Gornek turns the shortage into a practical trial. He sends fresh arrivals to recover abandoned blades and blunt training weapons left by recruits who fell or fled. Kzan can repair and temper the recovered arms for the next wave. The recruits learn that survival in the Horde calls for scavenging as well as swinging steel."
     },
-    "quest:97286": {
-      "1": [
-        {
-          "duration": 11.833469387755102,
-          "file": "Audio/Transport/full_quest_97286-98725fda98266867f2f2/1-0000.mp3",
-          "sha256": "880039e578cbbb521fc401e27551ada36448fe6315a0f18b0cdafdd1112478a3",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "093b12",
-      "generation": "f3fd1c5c7e6494c06327",
-      "hash": "093b12",
-      "source": {
-        "duration": 11.859592,
-        "file": null,
-        "sha256": "98725fda98266867f2f26d996363cb85384beaa97a8839b1675ff85011398f67"
-      },
-      "text": "Research Access. Your actions have earned you a place in the library. Its doors are open for your study. You have earned access to the library for your studies. Its doors are open to you."
-    },
     "quest:97583": {
       "1": [
         {
@@ -16848,58 +15418,6 @@
       },
       "text": "WRIGGLE.. In Undercity, WRIGGLE. dances with travelers, then tires and needs special sludge to recover. After feeding, it follows a new friend. In Undercity, WRIGGLE. joins the dances of friendly travelers. The little slime starts full of energy, but soon tires and needs food to regain its strength. You can buy Nutritious Slime Sludge in Undercity's rancid canals. WRIGGLE. absorbs the foul treat and regains its energy. Then it bonds with the one who fed it and is ready to follow its new friend."
     },
-    "quest:97900": {
-      "1": [
-        {
-          "duration": 25.75673469387755,
-          "file": "Audio/Transport/full_quest_97900-edaaf57e44f825d54af4/1-0000.mp3",
-          "sha256": "361220e510904792814ed771fc806b78a0360cc7935758011dea93ea5df71b5c",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "03ee71",
-      "generation": "c9a55a58932319a10560",
-      "hash": "03ee71",
-      "source": {
-        "duration": 25.782857,
-        "file": null,
-        "sha256": "edaaf57e44f825d54af495c331129f106a4798b365d4984b10b9757e6d2489ba"
-      },
-      "text": "Camping 101: Blacksmithing. In Razor Hill, Dwukk can teach you a camp craft suited to your blacksmithing skill. A Sharpening Wheel gives nearby fighters a way to hone their weapons. Dwukk teaches you to craft a Sharpening Wheel once you show skill in blacksmithing. Set it up at a wilderness camp, where nearby fighters and rogues can hone their weapons.\n\nYou need a campfire to start your camp. Cooks can teach you how to make one."
-    },
-    "quest:97901": {
-      "1": [
-        {
-          "duration": 17.423673469387754,
-          "file": "Audio/Transport/full_quest_97901-0038f092e138e7c48deb/1-0000.mp3",
-          "sha256": "f2de3f09aec42b79c8c68c7faf518316d02d484d31869723b3fb738f64456be0",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "f53803",
-      "generation": "2f6cfade80ccf834e85a",
-      "hash": "f53803",
-      "source": {
-        "duration": 17.449796,
-        "file": null,
-        "sha256": "0038f092e138e7c48deb8983c5237694043060bbf9eb035fa49e7325dc34f216"
-      },
-      "text": "Camping 101: Enchanting. You can make an Enchanted Lute, but townsfolk dislike camps in town centers. To set up camp in the wilderness, you need a fire. A campfire gives you the basis for your camp. Most cooks can show you how to make one, so seek a cooking trainer if you have not learned the basics."
-    },
     "quest:97903": {
       "1": [
         {
@@ -16925,32 +15443,6 @@
         "sha256": "be16e9cc52c861451e7bf0227e7aaff15de91cd693fa502209fc09a33789d784"
       },
       "text": "Camping 101: First Aid. At Rawrk's camp in Razor Hill, capable travelers learn to make a First Aid Kit for the wilderness. The lesson covers where to camp and why a fire matters. Rawrk would not send a traveler into the wild without a First Aid Kit. With one, you can tend wounds far from an apothecary or infirmary, where help may be hard to find. Rawrk warns you against pitching a tent in the middle of Razor Hill or another settlement. Find an open place in the wild instead. A camp also needs a fire to see you through the night. Learn basic firemaking from a cooking instructor before you set out."
-    },
-    "quest:97904": {
-      "1": [
-        {
-          "duration": 25.051428571428573,
-          "file": "Audio/Transport/full_quest_97904-2a7ec1bae9eea6fd4898/1-0000.mp3",
-          "sha256": "f1a4287a49af4d5ade8adcf9d4c8b77ead1eecb72d51678751159700d9e43722",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "fa8bf3",
-      "generation": "16a20e8c42a88a8b60e7",
-      "hash": "fa8bf3",
-      "source": {
-        "duration": 25.077551,
-        "file": null,
-        "sha256": "2a7ec1bae9eea6fd4898359129d33a7f86b7dca682f4c3d57c529e33265f7fec"
-      },
-      "text": "Camping 101: Fishing. At your camp, fishing can bring comfort to you and your companions. Near Sen'jin Village, Lau'Tiki can teach you to make a Fish Bowl. Once you have shown skill in fishing, speak with Lau'Tiki near Sen'jin Village. Lau'Tiki can teach you to make a Fish Bowl, a fixture for camp meant to bring joy to you and your fellow adventurers. A happier camp, the giver hopes, makes for stronger fighters."
     },
     "quest:97905": {
       "1": [
@@ -17290,58 +15782,6 @@
       },
       "text": "Making Do. Auberdine waits for word from Stormwind, but no aid is coming. Making Do carries Alexston's Reply across the sea to Elder Thundris Windweaver. You carry Alexston's Reply across the sea to Elder Thundris Windweaver in Auberdine. The letter brings no troops or relief. Stormwind's representative explains that the kingdom's treasury is nearly empty. What wealth remains must stretch across its own struggling territories."
     },
-    "quest:97928": {
-      "1": [
-        {
-          "duration": 23.45795918367347,
-          "file": "Audio/Transport/full_quest_97928-33a7461b1dbb75c3b46e/1-0000.mp3",
-          "sha256": "7e033c184b9c3b3e1dbba05d3324b879e51f597aeccdbd5e77c0a0fd1f5f6b15",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "2ba8d0",
-      "generation": "fd9733cdfefc0c2debc3",
-      "hash": "2ba8d0",
-      "source": {
-        "duration": 23.484082,
-        "file": null,
-        "sha256": "33a7461b1dbb75c3b46e60108cc8c2189312ee219ef98f59bca2d34a9cd8a4dc"
-      },
-      "text": "Camping 101: Blacksmithing. You’re ready to make a Sharpening Wheel and try it in the wilderness. First, you’ll need a campfire to set up camp. You can now craft a Sharpening Wheel. Take it into the wilderness to try it out, where you can set up camp away from the center of town. Bring a campfire along. A cook can teach you how to make one."
-    },
-    "quest:97931": {
-      "1": [
-        {
-          "duration": 18.62530612244898,
-          "file": "Audio/Transport/full_quest_97931-cb00625278dbfcc7fa65/1-0000.mp3",
-          "sha256": "d9f63d312520fdfe3755115a9e95f3c7602af0612086aa19b74c50bbb6572b7e",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "204236",
-      "generation": "7ccb5c3bb96c6be30a80",
-      "hash": "204236",
-      "source": {
-        "duration": 18.651429,
-        "file": null,
-        "sha256": "cb00625278dbfcc7fa659ecef7e916deb872826bbe35bbb0fc4a4297740c98c1"
-      },
-      "text": "Camping 101: First Aid. You are ready to make a First Aid Kit, and now you need a place to try it. You can make the kit, but most people would rather not camp in the middle of town. So take it out into the wilderness. Before you set up camp, you need a campfire. Most cooks can teach you how to make one."
-    },
     "quest:97932": {
       "1": [
         {
@@ -17628,58 +16068,6 @@
       },
       "text": "Camping 101: Skinning. Out in the wilds, you learn to make a Camp Chair and prepare a campsite. You need hides, open ground away from town, and a campfire. Hides gathered on the road can be put to use. With the materials at hand, you learn to make a portable Camp Chair for journeys through Azeroth. Townsfolk object when travelers pitch camp in city centers, so take this craft into the open wilds. A campfire is the first need at a campsite in the wild. Its flames bring warmth and shelter from the elements. If you have not learned basic cooking, visit a cooking trainer to learn how to kindle a fire in the field."
     },
-    "quest:97951": {
-      "1": [
-        {
-          "duration": 22.648163265306124,
-          "file": "Audio/Transport/full_quest_97951-5bd9001e7d48124a18d1/1-0000.mp3",
-          "sha256": "2f5656059d7b0010eeaec074f7c805093b0552bde755802cb28d5d19994fe27a",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "6e4e6a",
-      "generation": "87e960b2bd6396ace6f3",
-      "hash": "6e4e6a",
-      "source": {
-        "duration": 22.674286,
-        "file": null,
-        "sha256": "5bd9001e7d48124a18d18886a8bfee4e1eab0bcbe13adf551586a1a0330fa77b"
-      },
-      "text": "Camping 101: Alchemy. At your camp, alchemists can learn to craft a Mana Well. Carolai Anise in Brill teaches the craft once you have shown skill in alchemy. Carolai Anise in Brill teaches alchemists to craft a Mana Well for their camp. Once you know the craft, you can make camp in the wilderness. First, you need a campfire, which cooks can teach you to make."
-    },
-    "quest:97953": {
-      "1": [
-        {
-          "duration": 17.867755102040817,
-          "file": "Audio/Transport/full_quest_97953-1f4d5c0f8ce082271ad8/1-0000.mp3",
-          "sha256": "1de8177cb8f6be7b2c6124fe3ef9544061e0fbf115f531065197174be625e67a",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "c51bf3",
-      "generation": "877ba8a372d0f2669f8f",
-      "hash": "c51bf3",
-      "source": {
-        "duration": 17.893878,
-        "file": null,
-        "sha256": "1f4d5c0f8ce082271ad8ef9c7113b3c063bce510e7e542f393ef92068bb51026"
-      },
-      "text": "Camping 101: Enchanting. At Brill, Vance Undergloom teaches enchanters to make an Enchanted Lute for camp. First, show proficiency in your skill. At a camp in the wilds, enchanters can learn to make an Enchanted Lute. Bring it along to lend some entertainment to your time away from the trail."
-    },
     "quest:97955": {
       "1": [
         {
@@ -17706,32 +16094,6 @@
       },
       "text": "Camping 101: First Aid. At wilderness camps, Camping 101: First Aid helps healers prepare for injuries. In Brill, Nurse Neela teaches skilled practitioners to make a First Aid Kit for treating wounds far from settled lands. Beyond guarded settlements, beasts and rival factions put travelers in danger. A healer trained in First Aid can learn to assemble a First Aid Kit for a wilderness camp. With it, travelers can tend wounds far from settled lands. In Brill, Nurse Neela teaches travelers to put their medical skill to work at camp. Those skilled in bandaging and treatment can learn to make a portable First Aid Kit. First, travelers need a wilderness site and a basic campfire. Cooking instructors can teach them how to build one."
     },
-    "quest:97956": {
-      "1": [
-        {
-          "duration": 24.346122448979592,
-          "file": "Audio/Transport/full_quest_97956-7926d1d85bdb68bd6ec7/1-0000.mp3",
-          "sha256": "26d7641fb747fa87252974ae0a67c493c035b17328e322fa70acaedc64e1adcd",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "7b02d2",
-      "generation": "4ce0f38d9369828cafbf",
-      "hash": "7b02d2",
-      "source": {
-        "duration": 24.372245,
-        "file": null,
-        "sha256": "7926d1d85bdb68bd6ec77d9aade11ecc372c02cd278d2651fe8a80b76a635858"
-      },
-      "text": "Camping 101: Fishing. In Brill, someone hopes your fishing skill will bring cheer to camp. Clyde Kellen can teach you to make a fishbowl for it. Your fishing may brighten the camp. Once you've proved your skill, speak with Clyde Kellen in Brill. He can teach you to make a fishbowl for the camp.\n\nThe giver believes cheerful adventurers fight more strongly. They hope the fishbowl will bring joy to you and the others."
-    },
     "quest:97957": {
       "1": [
         {
@@ -17757,32 +16119,6 @@
         "sha256": "85b62a1399b414d61e4102369acc9640d35527e6a5c99eddbdda9bfa1899a31b"
       },
       "text": "Camping 101: Herbalism. In Tirisfal, Eleanor Shackleton sends new herbalists to Faruza in Brill to learn a useful craft. Incense Candles help spellcasters rest at camps in the wild. Herbalism gives alchemists their first materials. Travelers also rely on gathered roots and blossoms. Across the regions, master herbalists teach foragers to prepare Incense Candles. In Tirisfal Glades, Eleanor Shackleton sends promising foragers to Faruza in Brill once they show basic skill. Long journeys wear on spellcasters and spiritualists. Incense Candles release restorative fragrances that lift spirits and soothe tired minds. Gatherers infuse dried plants into the candles, helping healers and mages whose magical reserves falter on the road."
-    },
-    "quest:97959": {
-      "1": [
-        {
-          "duration": 18.991020408163266,
-          "file": "Audio/Transport/full_quest_97959-1424ce8aeb3de3a3592e/1-0000.mp3",
-          "sha256": "3347917f0f40c64b7acae2a7fee509ba03e51154e7c568ca8b8ea17ac929f2e7",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "cb28fa",
-      "generation": "8f4ae1cabd09e7480286",
-      "hash": "cb28fa",
-      "source": {
-        "duration": 18.99102,
-        "file": null,
-        "sha256": "1424ce8aeb3de3a3592e767d4a065e05f58d13d10c3230f900380786bd4b83f9"
-      },
-      "text": "Camping 101: Mining. You can now make a Lodestone and prepare to camp in the wilderness. You can now craft your own Lodestone. Try it in the wilderness, where folk are less likely to mind a camp. Before you start, you will also need a campfire. A cook can teach you how to make one."
     },
     "quest:97960": {
       "1": [
@@ -18044,32 +16380,6 @@
       },
       "text": "Thundering Hearts. In Thousand Needles, the researcher seeks Stormheart’s massive heart for work on an abomination. A researcher studying abomination creation believes the work calls for a massive heart. Stormheart, a thunder lizard said to patrol the canyon edge in Thousand Needles, seems large enough. But Stormheart is not docile."
     },
-    "quest:98069": {
-      "1": [
-        {
-          "duration": 25.338775510204083,
-          "file": "Audio/Transport/full_quest_98069-7bc8b9f8bce0f2f07b8e/1-0000.mp3",
-          "sha256": "348ef1f4edb2b6af0889c32f5f885163f93d25ec95e80e297370b5badcd0df7e",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "7edaba",
-      "generation": "4141d9dcd1a3cb4253f7",
-      "hash": "7edaba",
-      "source": {
-        "duration": 25.364898,
-        "file": null,
-        "sha256": "7bc8b9f8bce0f2f07b8e5ed4d5005e80d1a40c08cacb650beecb1a6f917c0add"
-      },
-      "text": "Stolen Freewind Supplies. At Freewind Post, Jandia needs the harpies' stolen supplies back. The post has enough for now, but it will soon run short without another shipment. The harpies struck the last caravan bound for Freewind Post. Jandia says the post can manage for now, though its stores will not last without more supplies. The harpies' lair lies west of the post, along the cliff base and in a cave above."
-    },
     "quest:98070": {
       "1": [
         {
@@ -18095,136 +16405,6 @@
         "sha256": "4f0d9fbf239eab78e9c926b5dbb1e7ecadfef966521d79bf8b7875f24c52f37c"
       },
       "text": "Stop the Screeching. In Screeching Canyon, harpies ambush supply caravans bound for Freewind Post. Their attacks may keep those caravans from traveling there. A supplier fears the harpy attacks will stop caravans from traveling to Freewind Post. You are asked to slay Screeching Harpies, Screeching Roguefeather Harpies, and Screeching Windcallers. Until then, caravans that brave the canyon remain in danger."
-    },
-    "quest:98072": {
-      "1": [
-        {
-          "duration": 17.47591836734694,
-          "file": "Audio/Transport/full_quest_98072-659afc5b33055cf08994/1-0000.mp3",
-          "sha256": "0928997bcaa33e37329c8c096397e482cb5820b351cc0dff1aa9dc7f3d975bd9",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "104b0b",
-      "generation": "ac83d94dc561b887b0f5",
-      "hash": "104b0b",
-      "source": {
-        "duration": 17.502041,
-        "file": null,
-        "sha256": "659afc5b33055cf08994290b5b1a28092724bb531959c0698d6cdf0b9a1e3b74"
-      },
-      "text": "Crocs of the Sky. James asks if you have the scales, then praises your skill. He offers you work if you leave adventuring behind. James calls you a natural talent and invites you back if you take a break from adventuring. He jokes that you may be older by then."
-    },
-    "quest:98094": {
-      "1": [
-        {
-          "duration": 31.738775510204082,
-          "file": "Audio/Transport/full_quest_98094-8865c5dcc4c319415006/1-0000.mp3",
-          "sha256": "1acd7bdcc50a976024c4c13bb8c99a3f28d56777871efe58926362b1e7600a3f",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "a2a469",
-      "generation": "35e64ca4c5475140ff60",
-      "hash": "a2a469",
-      "source": {
-        "duration": 31.764898,
-        "file": null,
-        "sha256": "8865c5dcc4c3194150066589085a769a79110a64953f546111869c91f4fddd36"
-      },
-      "text": "Scout Support. South of Tarren Mill, you carry new orders from High Executor Darthalia to Deathstalker Masoj. The Forsaken press on with their plan to take control of these lands. High Executor Darthalia trusts you with word for the forward spies. She gives you updated orders for Deathstalker Masoj, who waits on high ground north of Nethander Stead and outside Dun Garok. The Forsaken plan to take control of these lands continues, and Masoj is waiting for your delivery."
-    },
-    "quest:98095": {
-      "1": [
-        {
-          "duration": 41.27346938775511,
-          "file": "Audio/Transport/full_quest_98095-ed6c483b48800b68e426/1-0000.mp3",
-          "sha256": "5896b64b5992a109636aa463d8fa9a437c2b3a8925a22a3f4b4ca87670156461",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "282d59",
-      "generation": "ce1eda25e9ee553738bc",
-      "hash": "282d59",
-      "source": {
-        "duration": 41.299592,
-        "file": null,
-        "sha256": "ed6c483b48800b68e4266dca946ae953879bc91954b2eb5fc9cdc5e1b9aa3d21"
-      },
-      "text": "Valuable Vantages. Around Hillsbrad Foothills, Deathstalker Masoj needs you to restore three signaling marks. Bat riders use those points to guide strategic troops to their drop-off sites. You carry Apothecary Vials to three high places: the hills beside Dun Garok, the plateau above Dunholde Keep, and the Headland ridge above Hillsbrad. Their vapors draw bats back to the marks. Then Masoj's high command can guide its troops through the foothills. Masoj asks you to search for crushed, empty vials and renew the marks at all three places. He says this work serves plans advancing under the Deathstalkers' banner."
-    },
-    "quest:98189": {
-      "1": [
-        {
-          "duration": 22.961632653061226,
-          "file": "Audio/Transport/full_quest_98189-3b593ccc7f2775eeb6cb/1-0000.mp3",
-          "sha256": "59e30b1d093267340284099f7d71ee08b1292b68a4b5eec9e8eebd1a60a2abf5",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "669ede",
-      "generation": "6e2231c5c74c99c83770",
-      "hash": "669ede",
-      "source": {
-        "duration": 22.961633,
-        "file": null,
-        "sha256": "3b593ccc7f2775eeb6cba20bfb448a9697076b3af94d798d42560aa2ffbe053b"
-      },
-      "text": "Return the Statuette. A statuette's delivery to Menethil Harbor was interrupted by tragedy. You are asked to bring it to Captain Stoutfist at Menethil Keep. The statuette was meant for Menethil Harbor, where Captain Stoutfist at Menethil Keep was expected to sign for it. Now you are asked to finish the delivery."
-    },
-    "quest:98219": {
-      "1": [
-        {
-          "duration": 35.08244897959184,
-          "file": "Audio/Transport/full_quest_98219-fd21edf8bbbeae8c4df9/1-0000.mp3",
-          "sha256": "9cdb4d424fe1520554cfb68d9263eef2d897b40b993e171e08cf2c0c5b8d2777",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "59b6ed",
-      "generation": "d976c710afc9483def06",
-      "hash": "59b6ed",
-      "source": {
-        "duration": 35.108571,
-        "file": null,
-        "sha256": "fd21edf8bbbeae8c4df9c4201117ddd63208a99bc073ced5339b50d3bf5a6460"
-      },
-      "text": "The Shamed Lieutenant. A Stormwind guard asks you to check on Lieutenant Farren Orinelle in Southshore. His reassignment is meant to teach him a lesson, but the guard hopes he can still succeed. You've safely delivered the statuette. Now your contact asks you to speak with Lieutenant Farren Orinelle, a city guard sent to Southshore in Hillsbrad Foothills. Farren's father was a friend of the guard, who believes he could benefit from help. If you are passing through, a boat bound for Southshore leaves from Menethil Harbor."
     },
     "quest:98286": {
       "1": [
@@ -18277,32 +16457,6 @@
         "sha256": "0aae41254cfec5f4347ff2cbc812dfd7041cc2986cac142b7341a7e4584ddf5f"
       },
       "text": "Buzzbox 827. Along Darkshore's coast, repairs are needed at Buzzbox 827. Wizbang Cranktoggle built it as the first link in a chain of voice relays, each made to use parts from local wildlife. Restoring it lets Wizbang test his network from Auberdine. In Auberdine, gnomish engineer Wizbang Cranktoggle is linking Darkshore's wild coast with a chain of voice relays called Buzzboxes. Their levers and gears carry speech across great distances, a sharp contrast with the ancient ruins and somber forests around them. The machines break down often, so each needs constant care to keep working. Buzzbox 827 lies on the shore just south of Auberdine. Wizbang built each relay to use parts from nearby wildlife, so repairs do not depend on carrying refined iron gears and copper pins through the wilderness. This unit takes the sturdy, jointed legs of local tide and reef crawlers. Put the legs in its receiver hopper, and the machine assembles itself and carries Wizbang's voice through its speakers."
-    },
-    "quest:98313": {
-      "1": [
-        {
-          "duration": 22.04734693877551,
-          "file": "Audio/Transport/full_quest_98313-09ccedd7290bcdebe1e1/1-0000.mp3",
-          "sha256": "eeac59eed06c1a46142cef8693a70dfd5032520d6887103128404b87a9d68d97",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "4c508b",
-      "generation": "e0a6c83cdfac0c7a4e61",
-      "hash": "4c508b",
-      "source": {
-        "duration": 22.073469,
-        "file": null,
-        "sha256": "09ccedd7290bcdebe1e1cd248bd1dad056e0780f24762c5eb9dfb5a25650b3aa"
-      },
-      "text": "For Further Study. Historian Karnik awaits a package in Ironforge, tied to something epic. What has been seen so far makes further study worthwhile. You are carrying the Whelgar Relic Package to Historian Karnik in the Hall of Explorers. He is usually in the library, reading at the back."
     },
     "quest:98319": {
       "1": [
@@ -18512,58 +16666,6 @@
       },
       "text": "The Sisterhood of Elune. In Darnassus, the Sisterhood of Elune needs help with urgent troubles in night elf lands. Sister Aquinne receives those who come to aid the priestesses. You are sent to Darnassus to meet Sister Aquinne. When urgent matters threaten their people and sacred lands, the priestesses of Elune call on trusted champions for aid. Sister Aquinne welcomes you in Darnassus, relieved by your prompt arrival. The priestesses face growing demands, so they seek help beyond their cloistered ranks."
     },
-    "quest:98424": {
-      "1": [
-        {
-          "duration": 27.87265306122449,
-          "file": "Audio/Transport/full_quest_98424-48d514d0a00cee8f2344/1-0000.mp3",
-          "sha256": "65a17f74f0d5cb3e38c20477fef40e0f5584d3eff6ef933dccf5c557adb92cbc",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "8f0116",
-      "generation": "205bf0c4a08449c996eb",
-      "hash": "8f0116",
-      "source": {
-        "duration": 27.898776,
-        "file": null,
-        "sha256": "48d514d0a00cee8f23441fa58e983f1a418c7eae19036cd2297bef4c21bf8972"
-      },
-      "text": "Fizsprocket's Notes. In the Venture Co. mine, Morin Cloudstalker seeks the notebook pages still missing. They hold important information about the company's schemes in the region. Morin Cloudstalker waits at Bloodhoof Village for the pages still missing from Fizsprocket’s notebook. You have found folded pages in Fizsprocket’s pocket, and the remaining notes lie in the Venture Co. mine. Their information can guide what comes next."
-    },
-    "quest:98427": {
-      "1": [
-        {
-          "duration": 34.95183673469388,
-          "file": "Audio/Transport/full_quest_98427-0614873da30dd020ed0a/1-0000.mp3",
-          "sha256": "a3748fb0916757873424c2403c58f82999b0ffcdf929325ba332de713719c287",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "e26edd",
-      "generation": "dbe861181c2a1cc99fdc",
-      "hash": "e26edd",
-      "source": {
-        "duration": 34.977959,
-        "file": null,
-        "sha256": "0614873da30dd020ed0aad281cc5ddf1d3ac0f69cd8ef5e8d21b62ac1b4614e8"
-      },
-      "text": "Ceasing Operations. Morin Cloudstalker calls on you to stop the shredder before it fells another tree. He asks you to gather allies, return to the mine in the northeast, and stop it from cutting more trees. One of Fizsprocket's pages speaks of a shredder, and Morin has seen such machines on his travels. They can bring down a forest far faster than axes and muscle. Groves that sheltered the children of the Earth Mother for ages can vanish in days. Morin will not let that happen so close to where the young ones take their first steps. Bring the Clearcutter Key back to him outside Bloodhoof Village."
-    },
     "quest:98430": {
       "1": [
         {
@@ -18589,32 +16691,6 @@
         "sha256": "ff06d85b44daeaf0ae1251e84206110639d9120bedbb032e293b28f90d9a64cb"
       },
       "text": "The Longwalkers. At Palemane Rock, Perith Stormhoof is trapped after a peace effort with the gnolls turned violent. Cairne Bloodhoof sent the scout, and his safe return matters to the Tauren people. Cairne Bloodhoof sent Perith Stormhoof to meet the gnolls settled here. Perith is one of Cairne’s Longwalkers, so he cannot speak of the full mission. The attempt at peace turned violent, and he fears the gnolls will eat him if he stays through the night. You are asked to help him escape Palemane Rock and report his safety to Cairne in Thunder Bluff."
-    },
-    "quest:98435": {
-      "1": [
-        {
-          "duration": 28.57795918367347,
-          "file": "Audio/Transport/full_quest_98435-64d93002a2b27bdc08e1/1-0000.mp3",
-          "sha256": "2455d1f795f463a3f65f6a480ca1c519c7443d9d9cb91b4ebf6887b02ad56ab8",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "c515fc",
-      "generation": "1e43ff6f2aacb65b795b",
-      "hash": "c515fc",
-      "source": {
-        "duration": 28.604082,
-        "file": null,
-        "sha256": "64d93002a2b27bdc08e1f0debef5c1f406c6c50f1e5515a619714253bd4d3900"
-      },
-      "text": "Thunderhorn's Report. Mull Thunderhorn sends you to carry his report to Archdruid Hamuul Runetotem in Thunder Bluff. The elders need to hear what your help has accomplished. Mull Thunderhorn’s report concerns the springs of Mulgore. Archdruid Hamuul Runetotem is on the Elder Rise in eastern Thunder Bluff, where those waters sustain the tauren and the animals they rely on for food, clothing, and companionship."
     },
     "quest:98574": {
       "1": [
@@ -18953,84 +17029,6 @@
         "sha256": "8f200cdfb83cad8066858368e04c0bc486fdf43b8c780c006b13d78d7b89391e"
       },
       "text": "Drive Them Out. Baine Bloodhoof asks you to clear the Galak centaurs from the village’s path. Their defeat could give the children a measure of safety. Six Galak centaurs and four Galak outrunners must fall, and Herak the Pillager’s head must come back to Baine. The village’s safety is at stake."
-    },
-    "quest:99081": {
-      "1": [
-        {
-          "duration": 28.760816326530612,
-          "file": "Audio/Transport/full_quest_99081-e9b1c6d4d2b912d34c1c/1-0000.mp3",
-          "sha256": "d570f52f479bcdeca734271a675818b40ae4e72ebf0a94115c21bd563c9a5389",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "811f5f",
-      "generation": "eb15c63c91661da31512",
-      "hash": "811f5f",
-      "source": {
-        "duration": 28.786939,
-        "file": null,
-        "sha256": "e9b1c6d4d2b912d34c1c5ce80b3b3d2c4cf91560ef5447dd4cd099eeab9f07ae"
-      },
-      "text": "Grim Tidings. Malah’s report carries word of a new centaur camp in Mulgore. Brave Wildrunner needs to know what happened to her, who killed her, and why the camp points to a small raiding party entering the land. You bring Malah’s report to Brave Wildrunner in Bloodhoof Village. He needs to know what happened to Malah and who killed her. Her report brings troubling news, and Baine must hear it at once."
-    },
-    "quest:99082": {
-      "1": [
-        {
-          "duration": 20.89795918367347,
-          "file": "Audio/Transport/full_quest_99082-a445672359e67e574e47/1-0000.mp3",
-          "sha256": "79250e742e7fde96d4d36fdbd59ed353e7ae99f61b3a74ec1c9d343327a3f37d",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "5dd933",
-      "generation": "6cb15a9dac12a4ee78ed",
-      "hash": "5dd933",
-      "source": {
-        "duration": 20.897959,
-        "file": null,
-        "sha256": "a445672359e67e574e476d904a0924116bb771fef4ac41ea36cd6c8ddeb3abad"
-      },
-      "text": "The High Chieftain. Cairne Bloodhoof’s son sends you to Thunder Bluff to seek his father’s audience. Your defense of your people has earned recognition. Cairne Bloodhoof and the young Warchief Thrall led the effort to reclaim these plains from the centaurs. As High Chieftain, Cairne can recognize your part in defending your people."
-    },
-    "quest:99101": {
-      "1": [
-        {
-          "duration": 7.706122448979592,
-          "file": "Audio/Transport/full_quest_99101-f8eff6b0389c967eaa6f/1-0000.mp3",
-          "sha256": "a3b0fbd119d0450032901d95dc8d52d85e1248f58493acaebe653ece7f77bdac",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "8ec2dd",
-      "generation": "4a9fef8a2c173796c41f",
-      "hash": "8ec2dd",
-      "source": {
-        "duration": 7.732245,
-        "file": null,
-        "sha256": "f8eff6b0389c967eaa6f654706a48c359769ba679ef0818bc1227b6feaf2dc8d"
-      },
-      "text": "Our Ancient Enemy. Malah's report has reached Baine Bloodhoof, and his answer is grim. The matter will not go unanswered."
     },
     "quest:99108": {
       "1": [
@@ -19500,58 +17498,6 @@
       },
       "text": "Treacherous Cold. In Dun Morogh, snow and ice slides bury Ironforge mountaineers in the high passes. You search for their inscribed rifles so their families can learn who fell. In Dun Morogh, sudden avalanches and falling ice threaten travelers and soldiers. Even Ironforge's hardened mountaineers can be overwhelmed. When winter strikes without warning, novice recruits may pay with their lives. Mountain slides can bury patrols, and each search through the hazardous terrain races against time. Elemental activity across the region has grown more intense, making rescue parties perilous to send out. Scouts ask you to search the drifts for fallen mountaineers and recover their inscribed rifles before snow hides them forever. Ironforge mountaineers carve their names into their rifle stocks. Recovering those weapons from the drifts helps identify the fallen, so their families in Ironforge can learn of their service."
     },
-    "quest:99191": {
-      "1": [
-        {
-          "duration": 20.819591836734695,
-          "file": "Audio/Transport/full_quest_99191-57b1e21fdf8beac58908/1-0000.mp3",
-          "sha256": "69082aad974182a6e997c9d6f43405a59599ba7db0ae17cd3a0c075e4a3ff42f",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "e0524f",
-      "generation": "1d69abe8ae48c75d52df",
-      "hash": "e0524f",
-      "source": {
-        "duration": 20.845714,
-        "file": null,
-        "sha256": "57b1e21fdf8beac58908755a0c3d2f7be5c590bfe8e30daf2223ea0cff18d4a0"
-      },
-      "text": "A Donation of Wool. The High Order is taking wool cloth from those who seek its full recognition. Sixty pieces meet its current need. The High Order is accepting wool cloth, and sixty pieces meet its current needs. The giver can take your donation now. In return, the order grants you full recognition."
-    },
-    "quest:99196": {
-      "1": [
-        {
-          "duration": 15.77795918367347,
-          "file": "Audio/Transport/full_quest_99196-8e25a47cd4cce0aec68b/1-0000.mp3",
-          "sha256": "4790462b54326c84c689e7256abd7ff4e1ce912abeecde6c6cacd067a1d23552",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "67dc4a",
-      "generation": "5c166f488592bd59584f",
-      "hash": "67dc4a",
-      "source": {
-        "duration": 15.804082,
-        "file": null,
-        "sha256": "8e25a47cd4cce0aec68bed08bcfc2414e6a51891b997eb3b4cb40c2522a22a7f"
-      },
-      "text": "A Donation of Wool. The Windshapers are taking wool cloth donations, and sixty pieces will earn their full recognition. The Windshapers accept wool cloth from you. When you are ready to give, their representative can take sixty pieces."
-    },
     "quest:99260": {
       "1": [
         {
@@ -19861,11 +17807,6 @@
       1030,
       1255
     ],
-    "04cb18f451b2edbb49e087036e7a936fbcd794fb6bd67c29e906fc7f0815a59c": [
-      213,
-      413,
-      648
-    ],
     "05626fd1f4d2a04960d82f36ed05a30656aef061aaf43a64ff12279bbb1928cc": [
       217,
       502,
@@ -19904,11 +17845,6 @@
       1805,
       2030,
       2167
-    ],
-    "05d760048258b43df61abf5516aad5a6567e091a5e2396b73310410b382f27d5": [
-      182,
-      403,
-      558
     ],
     "0629590ef8ea506cb31804159673afedede6400c5af960ff0fe0a33daa438be0": [
       209,
@@ -19964,14 +17900,6 @@
       1574,
       1740
     ],
-    "0754bc0e8b2570a94d068c3b40d7fd1e992cc4e9018fdb869d8c2e0f41543a92": [
-      198,
-      398,
-      653,
-      842,
-      982,
-      1203
-    ],
     "07714ee9781d5bfb7bc83fa21cb7e78d0d192420f4a500da92243bf4c5521940": [
       213,
       351,
@@ -20001,10 +17929,6 @@
       2287,
       2424,
       2587
-    ],
-    "0928997bcaa33e37329c8c096397e482cb5820b351cc0dff1aa9dc7f3d975bd9": [
-      181,
-      327
     ],
     "095183a894ceee64a1d4db58789b0e9a37a81091ba580d325b7a5cdc4e2b5e84": [
       238,
@@ -20308,10 +18232,6 @@
       811,
       948
     ],
-    "12f90de041589ea9e7b95f0baef2a36919be0c65798e9444d4b05d22a8be2590": [
-      189,
-      331
-    ],
     "133e970eaa335113e4ed0717368d7a8af7d4062fe0d1c9dde0a8115187a599ae": [
       227,
       563,
@@ -20397,12 +18317,6 @@
       1890,
       2046
     ],
-    "168f07135f3c910d34c2469896ab7b87f70de56187c2a07bb4428b7e9e2fa4a2": [
-      283,
-      531,
-      796,
-      1006
-    ],
     "1754b8f0d43de62e6b35a69c64b050cb76fb560160f296743799183590c4a608": [
       228,
       486,
@@ -20457,12 +18371,6 @@
       1282,
       1455
     ],
-    "1acd7bdcc50a976024c4c13bb8c99a3f28d56777871efe58926362b1e7600a3f": [
-      272,
-      452,
-      637,
-      973
-    ],
     "1be40da0adfdd113375f9f11b0a329ee70c5e9318d2dec9ad62a4ee64a960eac": [
       265,
       408,
@@ -20500,13 +18408,6 @@
       1444,
       1879,
       2057
-    ],
-    "1d4e33466a393c977d96792d2527a6b1c87b4f9d605124731c9116baa9dc5c4b": [
-      258
-    ],
-    "1de8177cb8f6be7b2c6124fe3ef9544061e0fbf115f531065197174be625e67a": [
-      340,
-      520
     ],
     "1df42bcf9225201d552244b74b6bc7eb6f4081038319555312fb14b7e9deb181": [
       272,
@@ -20628,17 +18529,6 @@
       1860,
       2095
     ],
-    "22a8ea0bdcb40bd042585932f132a58525cb122e15b7b700a89e1002110adadf": [
-      309,
-      543,
-      684,
-      1015
-    ],
-    "237e7cc93a9d8f58546a21514afdd323be73130c9e107cd2927c8fae60e8d9e5": [
-      159,
-      374,
-      605
-    ],
     "238c3722522cf2bb7bcaa5528d5ba732f1ba9998b704bf5f5b85f538bc62b8ea": [
       186,
       328,
@@ -20669,12 +18559,6 @@
       1276,
       1619,
       1782
-    ],
-    "2455d1f795f463a3f65f6a480ca1c519c7443d9d9cb91b4ebf6887b02ad56ab8": [
-      279,
-      422,
-      591,
-      803
     ],
     "248c5b2f529e01600f332ba656a9942a664310ce45b1cf82f523923a1417f53f": [
       222,
@@ -20740,10 +18624,6 @@
       289,
       542,
       782
-    ],
-    "26d7641fb747fa87252974ae0a67c493c035b17328e322fa70acaedc64e1adcd": [
-      301,
-      546
     ],
     "26feea1b8c959ed1cbb02edd7fa22111b16343f0daa4cdc8c19d084eaa830206": [
       206,
@@ -20830,11 +18710,6 @@
       1538,
       1673,
       1953
-    ],
-    "2a26544c3f782f957b8da358dcaf430619a0063ca69bab7c44cd6c12be325ea8": [
-      274,
-      471,
-      790
     ],
     "2a527e756a555434d6f7bf606463ccc978cefc8eedfffba3bf8cf8f35c0bdb71": [
       322,
@@ -20993,17 +18868,6 @@
       1841,
       2013
     ],
-    "2f5656059d7b0010eeaec074f7c805093b0552bde755802cb28d5d19994fe27a": [
-      157,
-      369,
-      578
-    ],
-    "2fd42872c529c591a0fb509f80f6a712371ec6f582915fcdd45f3486858ed4b6": [
-      174,
-      412,
-      570,
-      704
-    ],
     "2fd56620ceabeebfc5a29f75ebb2593f675c7a45c623dc9eb7548fbbe7c42a0c": [
       195,
       376,
@@ -21012,12 +18876,6 @@
       915,
       1212,
       1364
-    ],
-    "3075edfb64341c8937d286e47794649fdb89f177762ad8048aba2a8ea2c2b627": [
-      215,
-      429,
-      649,
-      887
     ],
     "30ea68b216205efc91d9b1ad66971d5e7aae6acabed71996d4c177402182e665": [
       293,
@@ -21047,13 +18905,6 @@
       1792,
       2047
     ],
-    "31d1116b3086afcffa91e6f52a9905521d80d034199db9e87fa734260854590d": [
-      255,
-      487,
-      727,
-      980,
-      1179
-    ],
     "320a32194b62ccef8c6f5174b721ddce49f9e0615220cc68b9ddd4d10772fd0e": [
       182,
       375,
@@ -21073,10 +18924,6 @@
       1176,
       1365,
       1620
-    ],
-    "3347917f0f40c64b7acae2a7fee509ba03e51154e7c568ca8b8ea17ac929f2e7": [
-      202,
-      487
     ],
     "34010849824352f15a3698a8b0222af62e64cdbeddfef4d8eedea927b7df4f59": [
       245,
@@ -21119,12 +18966,6 @@
       3485,
       3772,
       3957
-    ],
-    "348ef1f4edb2b6af0889c32f5f885163f93d25ec95e80e297370b5badcd0df7e": [
-      180,
-      377,
-      535,
-      765
     ],
     "34afd822c6579f0e5df9485582a46e03ae1ed2cc830dc2d82bc85cd5b4abbce3": [
       220,
@@ -21186,12 +19027,6 @@
       1016,
       1207,
       1441
-    ],
-    "361220e510904792814ed771fc806b78a0360cc7935758011dea93ea5df71b5c": [
-      214,
-      392,
-      580,
-      804
     ],
     "3696b7f539a804fe8b4f0ce05293a8a5ebe8c1a342231405b1ce66576d585fdc": [
       276,
@@ -21415,12 +19250,6 @@
       1955,
       2254
     ],
-    "3f721ec559768a833a49592877f96107532af154e48ec87625972859fb0892b3": [
-      277,
-      618,
-      848,
-      1196
-    ],
     "3ffe58ac9030789c6077e68325f2345497b8f77a111ad9ad01728570e83d9fe9": [
       229,
       386,
@@ -21615,10 +19444,6 @@
       1877,
       2106
     ],
-    "4790462b54326c84c689e7256abd7ff4e1ce912abeecde6c6cacd067a1d23552": [
-      144,
-      285
-    ],
     "47ce4f3dbb2e0ec6e9fbd2164345614406fa9161dd4af705adee86d470bb0e71": [
       134,
       338,
@@ -21727,9 +19552,6 @@
       507,
       648
     ],
-    "4aa7e3fd24452a00f9fc81a24b780340e6129fa2fe85fdc3f0564f54d4387da7": [
-      368
-    ],
     "4aebb62716d0325d24d3bbefeab673fd95e6d830085f39836964c54ffcc28672": [
       239,
       442,
@@ -21810,13 +19632,6 @@
       1414,
       1632,
       1784
-    ],
-    "4fa0338f65af20b326f774ae0920411c2a6d17338b442ed3cbd31932ce89ee53": [
-      168,
-      418,
-      596,
-      931,
-      1104
     ],
     "50086c4c0d27faf40726dc9ab7735b51563dd70863be8061d664419a1970df72": [
       191,
@@ -21978,14 +19793,6 @@
       2361,
       2523
     ],
-    "57e4333cb16cc889aa9a61e4405ce76ea2e310910d6bf551c1475ad656689e46": [
-      259,
-      447,
-      611,
-      776,
-      1108,
-      1329
-    ],
     "58663e6b7c3140eead8ab69cdfc626c757a528057fc7cd40ad00bc1dacecb91d": [
       254,
       417,
@@ -21997,15 +19804,6 @@
       1597,
       1939,
       2203
-    ],
-    "5896b64b5992a109636aa463d8fa9a437c2b3a8925a22a3f4b4ca87670156461": [
-      260,
-      453,
-      591,
-      758,
-      963,
-      1137,
-      1388
     ],
     "59197e9212a3f284315c8ec9a6e26f0f3d8c56324f55b490529dfb2742c6e142": [
       268,
@@ -22054,10 +19852,6 @@
       1881,
       2051,
       2366
-    ],
-    "59e30b1d093267340284099f7d71ee08b1292b68a4b5eec9e8eebd1a60a2abf5": [
-      232,
-      426
     ],
     "5a09e606a05aa563da866949f8b7e24b422d1c8d085a91f1643e8dd3c1663a86": [
       273,
@@ -22129,11 +19923,6 @@
       917,
       1211
     ],
-    "5c162fc49e89620c031c9f3beaa9171edd3ebf135dbd112e8e4f0c37c53c4a01": [
-      142,
-      325,
-      536
-    ],
     "5d1c328fa3fcd0768f0a0ecb2377c5ac4f62c8413f06119fff2acd5808bc36c4": [
       147,
       525,
@@ -22168,13 +19957,6 @@
       1135,
       1329,
       1590
-    ],
-    "5f6c77c81dfac0539d790d837b52605e257d443959c9a85369847bf151271934": [
-      217,
-      367,
-      514,
-      995,
-      1282
     ],
     "5f812ce388162674e5e8b4fcf52e3b2fe2b150575163ff0dbc13776199937ac6": [
       229,
@@ -22341,12 +20123,6 @@
       1588,
       1858
     ],
-    "65a17f74f0d5cb3e38c20477fef40e0f5584d3eff6ef933dccf5c557adb92cbc": [
-      242,
-      421,
-      678,
-      823
-    ],
     "65a248e6784dd4b9f66fc8bb4e679b09d9a026cacac25cdbdeaee3fc2ab3d357": [
       232,
       466,
@@ -22415,9 +20191,6 @@
       1623,
       1767
     ],
-    "69082aad974182a6e997c9d6f43405a59599ba7db0ae17cd3a0c075e4a3ff42f": [
-      326
-    ],
     "69643078842da5c815b470a76ecd76f58bcf357bab36f219dad2b246c81247e0": [
       182,
       345,
@@ -22452,12 +20225,6 @@
       1024,
       1225,
       1368
-    ],
-    "6a11ab05d5251846cd760883da1330ba52ae166bd297526b12794337954155e5": [
-      482,
-      710,
-      1070,
-      1266
     ],
     "6a6edbaf50910a06ea13d49f98cd629286cce706ad0d3769bf6c8e4df2ac1421": [
       244,
@@ -22657,15 +20424,6 @@
       2078,
       2453
     ],
-    "71d33a957f1fd6e0c39e10324f0f7018c72ae69e3af0c2779a8c927dabd58e80": [
-      167,
-      379,
-      756,
-      953,
-      1108,
-      1362,
-      1600
-    ],
     "726302ea4dd5c53965699c6ec5387b4c8f3a338e277c6f8b281f3546143d8209": [
       197,
       415,
@@ -22751,11 +20509,6 @@
       979,
       1134
     ],
-    "74bee61885321e9a53bc641a6caa0d05ec663e9c32b1be0dd2c858e17a074d45": [
-      149,
-      347,
-      567
-    ],
     "75c3f4e28644a9358b9722524430263a50bb898a9720242eb7a75580e7ab026e": [
       340,
       613,
@@ -22787,12 +20540,6 @@
       1769,
       1941,
       2187
-    ],
-    "7837a17380de070b7ff38a03e6b5b2f1088f5d4cc75f2f84b74cf5d3623609f3": [
-      407,
-      661,
-      834,
-      989
     ],
     "783fcf8f7d0e01a1892563241feae862f6650524bd1e61c74b82d69637f10974": [
       166,
@@ -22837,11 +20584,6 @@
       814,
       1062,
       1323
-    ],
-    "79250e742e7fde96d4d36fdbd59ed353e7ae99f61b3a74ec1c9d343327a3f37d": [
-      206,
-      343,
-      602
     ],
     "79335768711049328b2743bb820f6f25898c0b3be435c0448580af2f4f80e879": [
       211,
@@ -23013,11 +20755,6 @@
       1494,
       1654
     ],
-    "7e033c184b9c3b3e1dbba05d3324b879e51f597aeccdbd5e77c0a0fd1f5f6b15": [
-      181,
-      333,
-      709
-    ],
     "7e0f9b8ccc799f1fa66bda099e005732629644a220f74ebaca672a86b651e512": [
       190,
       329,
@@ -23066,17 +20803,6 @@
       1636,
       1849,
       2176
-    ],
-    "7f0c819f9a4b852ddf2dea623c34fd4724b4b1f6f02e77742dec847b100949c9": [
-      203,
-      456,
-      677,
-      830
-    ],
-    "7f0e5add20384f38fe5e114d10fb93b3eb593bd03963301bb3793aed887b56ee": [
-      177,
-      314,
-      475
     ],
     "7f257c071cc5368d7db6de6ffffb6afb30a122f2fd6c88ed8ea3fde1ff1c11b3": [
       237,
@@ -23190,13 +20916,6 @@
       2016,
       2252
     ],
-    "822e01f27c1b07227e8d987fc5d555f8b36188443b3da1090d0ec2c71c8aca60": [
-      197,
-      415,
-      629,
-      825,
-      960
-    ],
     "826b732d9e833053989374482f5c86dc54436d7c4af2f31285fc2b41a9f3cb48": [
       202,
       647,
@@ -23221,11 +20940,6 @@
       918,
       1133,
       1405
-    ],
-    "8542cc0b742a3012f04baa239400ba339bd9d209715e1abe62d8ad77d58d7a65": [
-      163,
-      390,
-      561
     ],
     "85ea36556d5811e0d7d7e0c32ee9b9cba9f6b2bf7b6999eae170ffa384abc941": [
       228,
@@ -23273,11 +20987,6 @@
       1146,
       1423
     ],
-    "86e54c1322c13f56f6c263acb2b0d0876437207e262e9e76b95efd2c4e291391": [
-      219,
-      448,
-      606
-    ],
     "874fbe8c25da46382888aee4677437efac601dcf6e09764644a4649e902f0b9c": [
       189,
       331,
@@ -23324,9 +21033,6 @@
       857,
       1241,
       1543
-    ],
-    "880039e578cbbb521fc401e27551ada36448fe6315a0f18b0cdafdd1112478a3": [
-      234
     ],
     "88031d549a2af90877e8724d44386c2d216733cd79575371d162b79f6f24dfd9": [
       262,
@@ -23433,9 +21139,6 @@
       1634,
       1781
     ],
-    "8a730f1194ebd1598675a19b53fccec522cdcfe15280c8038fb041e3c1fa2c30": [
-      160
-    ],
     "8aa881480bcda8d78b5ffe461515337866697d975887b4dcf7faaf9cb19834bb": [
       217,
       559,
@@ -23488,27 +21191,11 @@
       1287,
       1676
     ],
-    "8c34c0cbcca9572e8c8866efaa81fd06c955e2c3fccc620afad5ca56c17ba43c": [
-      217,
-      392,
-      551,
-      731
-    ],
-    "8d3e8d88947f6c260799e05c9d76499195e7cbc56aa620926d48b9e63a97e2e1": [
-      162,
-      359,
-      575
-    ],
     "8d589c7e5ce30a386836f90dbcf82f8ace43fafd8991e29bb9b7eb48f7f9b397": [
       163,
       490,
       660,
       910
-    ],
-    "8d702300c07b4de1b675ca7c059b9c2120154c1141b9e6c3a61ac7041d0cc01c": [
-      246,
-      395,
-      539
     ],
     "8d9d4056e21ab9d79f672e8d02e4840dc6712b955eaabe7c7be4a1c64f81e5e0": [
       207,
@@ -23652,12 +21339,6 @@
       395,
       588,
       874
-    ],
-    "914ee8dafbf3061e38cd4a711f8e0ea0a0f6ebf830fcee8bda027d66c161de61": [
-      169,
-      350,
-      486,
-      622
     ],
     "91647b1888b397da4e58915ac2b9321d95cab0af22216fd646a8f90e16be627d": [
       287,
@@ -24014,12 +21695,6 @@
       1179,
       1402
     ],
-    "9cdb4d424fe1520554cfb68d9263eef2d897b40b993e171e08cf2c0c5b8d2777": [
-      257,
-      493,
-      932,
-      1127
-    ],
     "9ceb6bdf28ff90ec8991a721e41eb0c9f905f4b053df6b01b1d22f3b84f02c79": [
       415,
       630,
@@ -24113,10 +21788,6 @@
       352,
       596
     ],
-    "9eda74b28637eb1ea495925855c28e1e2b66fe877e6f61e016e40c6b154df7ba": [
-      157,
-      293
-    ],
     "9f4445710b012cf615b9da113eb0349c3df6060de0e30b4b4b39519ede8b0f74": [
       253,
       422,
@@ -24166,10 +21837,6 @@
       1765,
       1938,
       2110
-    ],
-    "a15ef81f0860b5f278352318e8e77ded0731b0a2c1fbff6b067599e4400ff7d8": [
-      233,
-      381
     ],
     "a19dc374275f3494f91aa271a17e107f363ef2b75e2fe867d1e70037ec51ce60": [
       397,
@@ -24223,12 +21890,6 @@
       838,
       1077,
       1269
-    ],
-    "a3748fb0916757873424c2403c58f82999b0ffcdf929325ba332de713719c287": [
-      206,
-      469,
-      827,
-      1009
     ],
     "a38c92f77e3c0455b2093d58a3413f7ab09591780e187a2d50d15418ad3ede8b": [
       199,
@@ -24303,20 +21964,6 @@
       2416,
       2663
     ],
-    "a5fd351cfa8c56d1843a8a0724d434a84e89479b74236d89e646d7f04a33b2ad": [
-      328,
-      524,
-      687
-    ],
-    "a628d4179f2704ed03382272d73b0102c6a6169fa18ff7081fb0b5e0a1a481f6": [
-      197,
-      463,
-      657,
-      847,
-      1099,
-      1281,
-      1436
-    ],
     "a6cca99059037f5ed4600133f883f6ccf3b1eda5e0363e7d707f8b10e6987488": [
       162,
       395,
@@ -24386,16 +22033,6 @@
       1192,
       1326,
       1477
-    ],
-    "a9b6b777062ca8bf0f3ab1da99955dace14e9c2054bc1615e5e19963458e1a20": [
-      205,
-      400,
-      614,
-      752,
-      921,
-      1095,
-      1295,
-      1512
     ],
     "a9bd96985158368d2a6b1af2c84a4b71523b1e052e12a537de7e1c835c56c387": [
       401,
@@ -24709,12 +22346,6 @@
       1968,
       2218
     ],
-    "b76990f26e934b80806e6f60fcc899cb5cb45f5105f878d05e2e0f7624744eae": [
-      169,
-      321,
-      518,
-      758
-    ],
     "b778c8fbafadd14c81e4df97aa9cac0bf6766d2b5935a6349861f304dd1f69c5": [
       214,
       366,
@@ -24725,13 +22356,6 @@
       1447,
       1703,
       1868
-    ],
-    "b8de4580702f8b19645820f67df661df5d5e96202567901dd0ba7736e3397393": [
-      329,
-      530,
-      740,
-      900,
-      1053
     ],
     "b92fb28d275bf679a74a3a344d5618bbff493c4c226e818dbd5377dac9e77dd5": [
       341,
@@ -24801,10 +22425,6 @@
       1548,
       1787
     ],
-    "bace1ffe736307566a570064119780b64a561487f88a82e17608095bcfe002e7": [
-      270,
-      570
-    ],
     "bae26d66306e5ba4562f45d0b74727d06872dc1cb6d261cf932299b9a43ea958": [
       284,
       555,
@@ -24812,10 +22432,6 @@
       1015,
       1433,
       1703
-    ],
-    "bc3294ef9e5bff6269977a45ff7f8ea449f5ead26705b8b7beac4f605f755457": [
-      260,
-      458
     ],
     "bcfdda183a1a904edc730f034ac4ae543038e8c4cb826f619b459e69c7eacce5": [
       222,
@@ -24833,17 +22449,6 @@
       1367,
       1647,
       1802
-    ],
-    "bd7e6977e6a43eb2c669759b645ed55fe6e071c4106607a707c9162275b0fb1f": [
-      197,
-      423,
-      569,
-      808
-    ],
-    "bd8b2086c13251e7f04b346a55a4b379a139d989b0f6e372e99c31afba9f2ca5": [
-      234,
-      376,
-      561
     ],
     "be07a7a6873be78c975416315beb183fda6630c5404eff88e6b82048412eb8bd": [
       356,
@@ -24925,12 +22530,6 @@
       1458,
       1773,
       2009
-    ],
-    "bfd07740ed2c2a8a4d0f8c9c1111677a09776cb65a5cb6f0e75cb7e273c51080": [
-      158,
-      442,
-      641,
-      826
     ],
     "c05364fd9324a5f7ed9e678e6051551dc03c61325182834988ee7ceec238da24": [
       266,
@@ -25036,10 +22635,6 @@
       1342,
       1518
     ],
-    "c532a10a8287477ee5e66a03db0f2569075992924fda14f907937c51017deebc": [
-      322,
-      527
-    ],
     "c5a05755524479cdaceb555e312940b827b1ef1c9ec88ef55e38eb7c9ffff36f": [
       213,
       448,
@@ -25084,11 +22679,6 @@
       997,
       1197,
       1485
-    ],
-    "c73141bebe76fb53a3572351d5d357cc375811e41c0a8478485bec66c1c30c16": [
-      192,
-      368,
-      531
     ],
     "c741720d0a7af620eefc1776e2eb8296c44042cf1649a0adb3dac3132ed2bd9c": [
       219,
@@ -25377,10 +22967,6 @@
       1398,
       1659
     ],
-    "d09e56547c68fde6c86c1447252711a89fa5da9a29af1c27eecb6991a2bbd251": [
-      233,
-      469
-    ],
     "d0c4499019d4b4bd54fdf72fe0183f85b69c5a1286e292135710773cf0a69c46": [
       250,
       484,
@@ -25407,15 +22993,6 @@
       1399,
       1545,
       1856
-    ],
-    "d14ba1b8d397b1a9c0497ef0a0b4582d1563bece547e3aafd3e7a6d6ec059fb1": [
-      138,
-      320,
-      527,
-      691,
-      988,
-      1241,
-      1395
     ],
     "d20b9b898cb9a3e49d2441993f5a8332341630e7dde05183d6fe2f513a1a4118": [
       339,
@@ -25539,13 +23116,6 @@
       968,
       1111
     ],
-    "d570f52f479bcdeca734271a675818b40ae4e72ebf0a94115c21bd563c9a5389": [
-      198,
-      378,
-      568,
-      749,
-      904
-    ],
     "d5751c5befc178475c2a5eb29e58df281bb1240b14b8b6456e60ca325f9b1dec": [
       246,
       439,
@@ -25569,10 +23139,6 @@
       534,
       715
     ],
-    "d63e468798daeaff037afab3d733a0d313cd271815270dbeac8d9d5671aadcd2": [
-      237,
-      454
-    ],
     "d6826a116926de39483472dc28f3a877c2129ebf8c762166209ec1fa519713da": [
       266,
       549,
@@ -25585,10 +23151,6 @@
       2156,
       2372,
       2560
-    ],
-    "d68a7fbe56d5165a6ca419d4e459ee4a956881cd500c6359c6ff2927ba11c320": [
-      176,
-      348
     ],
     "d6c6a0dc66151b20b7dfdfa2cc90410e8522d0b1f9f07e71e1090273a2860f96": [
       233,
@@ -25678,10 +23240,6 @@
       1226,
       1399,
       1535
-    ],
-    "d9f63d312520fdfe3755115a9e95f3c7602af0612086aa19b74c50bbb6572b7e": [
-      203,
-      395
     ],
     "da34af1b2cce8df33cb6c36c376bf97bb1c04afc1733accf5acca968fe2ba0c7": [
       192,
@@ -25964,11 +23522,6 @@
       664,
       950
     ],
-    "e2dc21f8dd650ba4c5d742245f049d6d821032c6c59d897c4ab9b163ac204777": [
-      190,
-      351,
-      565
-    ],
     "e36359d837d4eea8923f5d02ae3e5ad139b4631322189d9b5e544df2fe96b545": [
       223,
       404,
@@ -26170,12 +23723,6 @@
       1819,
       2028
     ],
-    "ea40b4d72d2ad8e2fcb701b1e785d486b99fab872a1913f9b0664951f98ed447": [
-      208,
-      483,
-      639,
-      788
-    ],
     "eae444fcfb8ccd51546e1a33afbc73ccdf5bed257cfa416ba72d9201bab08d0e": [
       171,
       549,
@@ -26293,10 +23840,6 @@
       1765,
       1928
     ],
-    "eeac59eed06c1a46142cef8693a70dfd5032520d6887103128404b87a9d68d97": [
-      164,
-      435
-    ],
     "eeb23e7ed275218a48d0fa714ae419f4ccfa32b80da2ca5b6342fafe64e4cfeb": [
       254,
       522,
@@ -26408,12 +23951,6 @@
     "f11fab089c6fe57bff6900cc2b834306ab54d65eb353b982f10ae7a04b4da1f0": [
       508
     ],
-    "f1a4287a49af4d5ade8adcf9d4c8b77ead1eecb72d51678751159700d9e43722": [
-      171,
-      345,
-      538,
-      790
-    ],
     "f20082f67be1b6b4f4b58c38ca2d1d840287909b246617b087d5539a42ae50bf": [
       187,
       437,
@@ -26423,9 +23960,6 @@
       1251,
       1472,
       1657
-    ],
-    "f2de3f09aec42b79c8c68c7faf518316d02d484d31869723b3fb738f64456be0": [
-      327
     ],
     "f308558c5c36b68736cb21de2a06cebd3d76fa1d2d10de7ada5d28a1288f323f": [
       226,
@@ -26681,14 +24215,6 @@
       2081,
       2293
     ],
-    "fc747827c754983e8ad0f404a2ed4148d3f3417797fb2723cc6a6ed6a8194ec0": [
-      341,
-      555,
-      707,
-      872,
-      1009,
-      1143
-    ],
     "fc803e4cac36ea44249657fd5e99a5a5a5c8262b5a856cc14aedf60c1df902fa": [
       418
     ],
@@ -26721,12 +24247,6 @@
       1712,
       1891,
       2176
-    ],
-    "fdf5948878c09e3c12c51b4dbcd7d657dc0a2f821eb329136b8d6983edfa647d": [
-      208,
-      363,
-      584,
-      869
     ],
     "fe414930e06dc5b55fa427475841a539240b2be24cd06c36bb1a2166583234fc": [
       237,
@@ -26810,9 +24330,6 @@
     "04c3506b9d4397e5a5a8abbc5feeaf908c133d0fbd21668a78193e08596b23a4": {
       "542": 1
     },
-    "04cb18f451b2edbb49e087036e7a936fbcd794fb6bd67c29e906fc7f0815a59c": {
-      "413": 1
-    },
     "05626fd1f4d2a04960d82f36ed05a30656aef061aaf43a64ff12279bbb1928cc": {
       "1144": 2,
       "502": 1
@@ -26829,9 +24346,6 @@
       "1101": 2,
       "1805": 3,
       "482": 1
-    },
-    "05d760048258b43df61abf5516aad5a6567e091a5e2396b73310410b382f27d5": {
-      "403": 1
     },
     "0629590ef8ea506cb31804159673afedede6400c5af960ff0fe0a33daa438be0": {
       "1492": 2,
@@ -26854,10 +24368,6 @@
       "1320": 2,
       "449": 1
     },
-    "0754bc0e8b2570a94d068c3b40d7fd1e992cc4e9018fdb869d8c2e0f41543a92": {
-      "198": 1,
-      "842": 2
-    },
     "07714ee9781d5bfb7bc83fa21cb7e78d0d192420f4a500da92243bf4c5521940": {
       "351": 1,
       "838": 2
@@ -26869,9 +24379,6 @@
     "07f203344652308af9232100a7584d5540b9708d03813d0616a70b0f8b2289b2": {
       "1729": 2,
       "683": 1
-    },
-    "0928997bcaa33e37329c8c096397e482cb5820b351cc0dff1aa9dc7f3d975bd9": {
-      "327": 1
     },
     "095183a894ceee64a1d4db58789b0e9a37a81091ba580d325b7a5cdc4e2b5e84": {
       "1276": 2,
@@ -26991,9 +24498,6 @@
     "118bcda081d78726706314ba5340536d80e6609d6d3f5f5e9686179f8e0cc2c5": {
       "448": 1
     },
-    "12f90de041589ea9e7b95f0baef2a36919be0c65798e9444d4b05d22a8be2590": {
-      "331": 1
-    },
     "133e970eaa335113e4ed0717368d7a8af7d4062fe0d1c9dde0a8115187a599ae": {
       "1356": 2,
       "563": 1
@@ -27027,9 +24531,6 @@
       "1435": 2,
       "519": 1
     },
-    "168f07135f3c910d34c2469896ab7b87f70de56187c2a07bb4428b7e9e2fa4a2": {
-      "531": 1
-    },
     "1754b8f0d43de62e6b35a69c64b050cb76fb560160f296743799183590c4a608": {
       "486": 1
     },
@@ -27052,9 +24553,6 @@
       "1282": 2,
       "516": 1
     },
-    "1acd7bdcc50a976024c4c13bb8c99a3f28d56777871efe58926362b1e7600a3f": {
-      "452": 1
-    },
     "1be40da0adfdd113375f9f11b0a329ee70c5e9318d2dec9ad62a4ee64a960eac": {
       "1181": 2,
       "408": 1
@@ -27070,12 +24568,6 @@
       "1040": 2,
       "1879": 3,
       "443": 1
-    },
-    "1d4e33466a393c977d96792d2527a6b1c87b4f9d605124731c9116baa9dc5c4b": {
-      "258": 1
-    },
-    "1de8177cb8f6be7b2c6124fe3ef9544061e0fbf115f531065197174be625e67a": {
-      "340": 1
     },
     "1df42bcf9225201d552244b74b6bc7eb6f4081038319555312fb14b7e9deb181": {
       "1404": 2,
@@ -27128,12 +24620,6 @@
       "1618": 3,
       "414": 1
     },
-    "22a8ea0bdcb40bd042585932f132a58525cb122e15b7b700a89e1002110adadf": {
-      "543": 1
-    },
-    "237e7cc93a9d8f58546a21514afdd323be73130c9e107cd2927c8fae60e8d9e5": {
-      "374": 1
-    },
     "238c3722522cf2bb7bcaa5528d5ba732f1ba9998b704bf5f5b85f538bc62b8ea": {
       "1119": 2,
       "561": 1
@@ -27145,9 +24631,6 @@
     "243148415bf06fe24eb800b7d2bc2ec11f8b42703cd7a1686b4df68d7af926f6": {
       "1276": 2,
       "412": 1
-    },
-    "2455d1f795f463a3f65f6a480ca1c519c7443d9d9cb91b4ebf6887b02ad56ab8": {
-      "422": 1
     },
     "248c5b2f529e01600f332ba656a9942a664310ce45b1cf82f523923a1417f53f": {
       "491": 1
@@ -27176,9 +24659,6 @@
     },
     "25f195f7f69116cd323c58116c7c04db79a5fd93f82a973467c70fa9f89dc288": {
       "542": 1
-    },
-    "26d7641fb747fa87252974ae0a67c493c035b17328e322fa70acaedc64e1adcd": {
-      "301": 1
     },
     "26feea1b8c959ed1cbb02edd7fa22111b16343f0daa4cdc8c19d084eaa830206": {
       "1047": 2,
@@ -27218,9 +24698,6 @@
       "1538": 3,
       "428": 1,
       "980": 2
-    },
-    "2a26544c3f782f957b8da358dcaf430619a0063ca69bab7c44cd6c12be325ea8": {
-      "471": 1
     },
     "2a527e756a555434d6f7bf606463ccc978cefc8eedfffba3bf8cf8f35c0bdb71": {
       "491": 1,
@@ -27285,18 +24762,9 @@
       "1252": 2,
       "399": 1
     },
-    "2f5656059d7b0010eeaec074f7c805093b0552bde755802cb28d5d19994fe27a": {
-      "369": 1
-    },
-    "2fd42872c529c591a0fb509f80f6a712371ec6f582915fcdd45f3486858ed4b6": {
-      "412": 1
-    },
     "2fd56620ceabeebfc5a29f75ebb2593f675c7a45c623dc9eb7548fbbe7c42a0c": {
       "376": 1,
       "915": 2
-    },
-    "3075edfb64341c8937d286e47794649fdb89f177762ad8048aba2a8ea2c2b627": {
-      "429": 1
     },
     "30ea68b216205efc91d9b1ad66971d5e7aae6acabed71996d4c177402182e665": {
       "1654": 2,
@@ -27310,9 +24778,6 @@
       "1568": 2,
       "655": 1
     },
-    "31d1116b3086afcffa91e6f52a9905521d80d034199db9e87fa734260854590d": {
-      "487": 1
-    },
     "320a32194b62ccef8c6f5174b721ddce49f9e0615220cc68b9ddd4d10772fd0e": {
       "1141": 2,
       "534": 1
@@ -27320,9 +24785,6 @@
     "3239c5e86d03405b1964365d07e8b73d65bc4e430b037d22a05392d6c3829bc8": {
       "1176": 2,
       "449": 1
-    },
-    "3347917f0f40c64b7acae2a7fee509ba03e51154e7c568ca8b8ea17ac929f2e7": {
-      "202": 1
     },
     "34010849824352f15a3698a8b0222af62e64cdbeddfef4d8eedea927b7df4f59": {
       "1357": 2,
@@ -27340,9 +24802,6 @@
       "1888": 2,
       "3033": 3,
       "648": 1
-    },
-    "348ef1f4edb2b6af0889c32f5f885163f93d25ec95e80e297370b5badcd0df7e": {
-      "377": 1
     },
     "34afd822c6579f0e5df9485582a46e03ae1ed2cc830dc2d82bc85cd5b4abbce3": {
       "1160": 2,
@@ -27370,9 +24829,6 @@
     "36003d98e2d79354b091bea1c4cb49ab6477deaa522ba55c4c9d5ac1779fc33f": {
       "1016": 2,
       "396": 1
-    },
-    "361220e510904792814ed771fc806b78a0360cc7935758011dea93ea5df71b5c": {
-      "392": 1
     },
     "3696b7f539a804fe8b4f0ce05293a8a5ebe8c1a342231405b1ce66576d585fdc": {
       "1714": 2,
@@ -27461,9 +24917,6 @@
       "1608": 2,
       "716": 1
     },
-    "3f721ec559768a833a49592877f96107532af154e48ec87625972859fb0892b3": {
-      "618": 1
-    },
     "3ffe58ac9030789c6077e68325f2345497b8f77a111ad9ad01728570e83d9fe9": {
       "1243": 2,
       "2092": 3,
@@ -27542,9 +24995,6 @@
       "1546": 2,
       "719": 1
     },
-    "4790462b54326c84c689e7256abd7ff4e1ce912abeecde6c6cacd067a1d23552": {
-      "285": 1
-    },
     "47ce4f3dbb2e0ec6e9fbd2164345614406fa9161dd4af705adee86d470bb0e71": {
       "1470": 2,
       "617": 1
@@ -27588,9 +25038,6 @@
     "4a0e395c801d0c91b1ca81adef1b3fb865d8b7fe8c1467996953313c0d5d8862": {
       "507": 1
     },
-    "4aa7e3fd24452a00f9fc81a24b780340e6129fa2fe85fdc3f0564f54d4387da7": {
-      "368": 1
-    },
     "4aebb62716d0325d24d3bbefeab673fd95e6d830085f39836964c54ffcc28672": {
       "239": 1,
       "997": 2
@@ -27622,10 +25069,6 @@
     "4f04f7426565a4b64665f2bcfa9503edad8227d93f3ddb9b999d55516da83f89": {
       "1214": 2,
       "496": 1
-    },
-    "4fa0338f65af20b326f774ae0920411c2a6d17338b442ed3cbd31932ce89ee53": {
-      "418": 1,
-      "931": 2
     },
     "50086c4c0d27faf40726dc9ab7735b51563dd70863be8061d664419a1970df72": {
       "1332": 2,
@@ -27688,18 +25131,10 @@
       "1776": 2,
       "700": 1
     },
-    "57e4333cb16cc889aa9a61e4405ce76ea2e310910d6bf551c1475ad656689e46": {
-      "1108": 2,
-      "447": 1
-    },
     "58663e6b7c3140eead8ab69cdfc626c757a528057fc7cd40ad00bc1dacecb91d": {
       "1227": 2,
       "1939": 3,
       "417": 1
-    },
-    "5896b64b5992a109636aa463d8fa9a437c2b3a8925a22a3f4b4ca87670156461": {
-      "1137": 2,
-      "453": 1
     },
     "59197e9212a3f284315c8ec9a6e26f0f3d8c56324f55b490529dfb2742c6e142": {
       "461": 1
@@ -27719,9 +25154,6 @@
     "59dfec4eae0cd5139b5a9e1baf19fa25e07812149e3d18549b40d259409e3904": {
       "1514": 2,
       "676": 1
-    },
-    "59e30b1d093267340284099f7d71ee08b1292b68a4b5eec9e8eebd1a60a2abf5": {
-      "426": 1
     },
     "5a09e606a05aa563da866949f8b7e24b422d1c8d085a91f1643e8dd3c1663a86": {
       "1146": 2,
@@ -27748,9 +25180,6 @@
     "5be5187804b5ca9e2c7f5ae7aec81e3e3e75dd708c97ae339a3dbbfc0ca96d96": {
       "656": 1
     },
-    "5c162fc49e89620c031c9f3beaa9171edd3ebf135dbd112e8e4f0c37c53c4a01": {
-      "325": 1
-    },
     "5d1c328fa3fcd0768f0a0ecb2377c5ac4f62c8413f06119fff2acd5808bc36c4": {
       "1223": 2,
       "525": 1
@@ -27766,9 +25195,6 @@
     "5e4ed6c99b69d0fb4618569d40534d00a8359a6571499fc62e6d7e96d7bc4fd1": {
       "1135": 2,
       "592": 1
-    },
-    "5f6c77c81dfac0539d790d837b52605e257d443959c9a85369847bf151271934": {
-      "514": 1
     },
     "5f812ce388162674e5e8b4fcf52e3b2fe2b150575163ff0dbc13776199937ac6": {
       "1251": 2,
@@ -27836,9 +25262,6 @@
       "1206": 2,
       "522": 1
     },
-    "65a17f74f0d5cb3e38c20477fef40e0f5584d3eff6ef933dccf5c557adb92cbc": {
-      "421": 1
-    },
     "65a248e6784dd4b9f66fc8bb4e679b09d9a026cacac25cdbdeaee3fc2ab3d357": {
       "1060": 2,
       "466": 1
@@ -27867,9 +25290,6 @@
       "1142": 2,
       "543": 1
     },
-    "69082aad974182a6e997c9d6f43405a59599ba7db0ae17cd3a0c075e4a3ff42f": {
-      "326": 1
-    },
     "69643078842da5c815b470a76ecd76f58bcf357bab36f219dad2b246c81247e0": {
       "1169": 2,
       "345": 1
@@ -27884,9 +25304,6 @@
     "69f963a09e14545dff51767e8b29469d2f1e2bb030fa0f74cc127aa82f2eacfb": {
       "422": 1,
       "883": 2
-    },
-    "6a11ab05d5251846cd760883da1330ba52ae166bd297526b12794337954155e5": {
-      "710": 1
     },
     "6a6edbaf50910a06ea13d49f98cd629286cce706ad0d3769bf6c8e4df2ac1421": {
       "1407": 2,
@@ -27964,10 +25381,6 @@
       "1647": 2,
       "497": 1
     },
-    "71d33a957f1fd6e0c39e10324f0f7018c72ae69e3af0c2779a8c927dabd58e80": {
-      "1108": 2,
-      "379": 1
-    },
     "726302ea4dd5c53965699c6ec5387b4c8f3a338e277c6f8b281f3546143d8209": {
       "1325": 2,
       "415": 1
@@ -28004,9 +25417,6 @@
       "471": 1,
       "979": 2
     },
-    "74bee61885321e9a53bc641a6caa0d05ec663e9c32b1be0dd2c858e17a074d45": {
-      "347": 1
-    },
     "75c3f4e28644a9358b9722524430263a50bb898a9720242eb7a75580e7ab026e": {
       "1571": 2,
       "613": 1
@@ -28018,9 +25428,6 @@
     "781718240a68186e4f620df0769987f89246080576b4fa635485c9da872493af": {
       "1564": 2,
       "694": 1
-    },
-    "7837a17380de070b7ff38a03e6b5b2f1088f5d4cc75f2f84b74cf5d3623609f3": {
-      "407": 1
     },
     "783fcf8f7d0e01a1892563241feae862f6650524bd1e61c74b82d69637f10974": {
       "429": 1,
@@ -28041,9 +25448,6 @@
     "791296959cca4fbe955fd8afa5daf79e24aeef687fc5b82e987f94d3dc21b7bd": {
       "290": 1,
       "814": 2
-    },
-    "79250e742e7fde96d4d36fdbd59ed353e7ae99f61b3a74ec1c9d343327a3f37d": {
-      "343": 1
     },
     "79335768711049328b2743bb820f6f25898c0b3be435c0448580af2f4f80e879": {
       "1570": 2,
@@ -28113,9 +25517,6 @@
       "1359": 2,
       "607": 1
     },
-    "7e033c184b9c3b3e1dbba05d3324b879e51f597aeccdbd5e77c0a0fd1f5f6b15": {
-      "333": 1
-    },
     "7e0f9b8ccc799f1fa66bda099e005732629644a220f74ebaca672a86b651e512": {
       "506": 1
     },
@@ -28134,12 +25535,6 @@
     "7f0957ce6f611cde88da0e4e0d9b40f1070679280eb93841b2917903ef863977": {
       "1636": 2,
       "644": 1
-    },
-    "7f0c819f9a4b852ddf2dea623c34fd4724b4b1f6f02e77742dec847b100949c9": {
-      "456": 1
-    },
-    "7f0e5add20384f38fe5e114d10fb93b3eb593bd03963301bb3793aed887b56ee": {
-      "314": 1
     },
     "7f257c071cc5368d7db6de6ffffb6afb30a122f2fd6c88ed8ea3fde1ff1c11b3": {
       "1131": 2,
@@ -28188,9 +25583,6 @@
       "1559": 2,
       "585": 1
     },
-    "822e01f27c1b07227e8d987fc5d555f8b36188443b3da1090d0ec2c71c8aca60": {
-      "415": 1
-    },
     "826b732d9e833053989374482f5c86dc54436d7c4af2f31285fc2b41a9f3cb48": {
       "1266": 2,
       "647": 1
@@ -28202,9 +25594,6 @@
     "85418173c7c98eaffda7975c8707647e0a0c965dd8d9a45ebc38829a62175200": {
       "395": 1,
       "918": 2
-    },
-    "8542cc0b742a3012f04baa239400ba339bd9d209715e1abe62d8ad77d58d7a65": {
-      "390": 1
     },
     "85ea36556d5811e0d7d7e0c32ee9b9cba9f6b2bf7b6999eae170ffa384abc941": {
       "1148": 2,
@@ -28226,9 +25615,6 @@
       "1146": 2,
       "517": 1
     },
-    "86e54c1322c13f56f6c263acb2b0d0876437207e262e9e76b95efd2c4e291391": {
-      "448": 1
-    },
     "874fbe8c25da46382888aee4677437efac601dcf6e09764644a4649e902f0b9c": {
       "331": 1,
       "868": 2
@@ -28247,9 +25633,6 @@
     "87f07a683ccc28cd755bf874082f8b70174b092cc3ea8ac209059425fbb728a1": {
       "1241": 2,
       "447": 1
-    },
-    "880039e578cbbb521fc401e27551ada36448fe6315a0f18b0cdafdd1112478a3": {
-      "234": 1
     },
     "88031d549a2af90877e8724d44386c2d216733cd79575371d162b79f6f24dfd9": {
       "575": 1
@@ -28315,17 +25698,8 @@
       "1287": 2,
       "556": 1
     },
-    "8c34c0cbcca9572e8c8866efaa81fd06c955e2c3fccc620afad5ca56c17ba43c": {
-      "392": 1
-    },
-    "8d3e8d88947f6c260799e05c9d76499195e7cbc56aa620926d48b9e63a97e2e1": {
-      "359": 1
-    },
     "8d589c7e5ce30a386836f90dbcf82f8ace43fafd8991e29bb9b7eb48f7f9b397": {
       "490": 1
-    },
-    "8d702300c07b4de1b675ca7c059b9c2120154c1141b9e6c3a61ac7041d0cc01c": {
-      "395": 1
     },
     "8d9d4056e21ab9d79f672e8d02e4840dc6712b955eaabe7c7be4a1c64f81e5e0": {
       "377": 1,
@@ -28388,9 +25762,6 @@
     },
     "914b98cd716c907c04f11b027b6b51fa24a26d564ea6a80cbb311aefa3c4704a": {
       "395": 1
-    },
-    "914ee8dafbf3061e38cd4a711f8e0ea0a0f6ebf830fcee8bda027d66c161de61": {
-      "350": 1
     },
     "91647b1888b397da4e58915ac2b9321d95cab0af22216fd646a8f90e16be627d": {
       "1750": 2,
@@ -28545,9 +25916,6 @@
     "9cb90db2da20b3db03bf8f91bd4d9e914348817808f6c80fe292496dddeafc3a": {
       "732": 1
     },
-    "9cdb4d424fe1520554cfb68d9263eef2d897b40b993e171e08cf2c0c5b8d2777": {
-      "493": 1
-    },
     "9ceb6bdf28ff90ec8991a721e41eb0c9f905f4b053df6b01b1d22f3b84f02c79": {
       "1141": 2,
       "415": 1
@@ -28585,9 +25953,6 @@
       "1488": 2,
       "614": 1
     },
-    "9eda74b28637eb1ea495925855c28e1e2b66fe877e6f61e016e40c6b154df7ba": {
-      "293": 1
-    },
     "9f4445710b012cf615b9da113eb0349c3df6060de0e30b4b4b39519ede8b0f74": {
       "422": 1,
       "867": 2
@@ -28610,9 +25975,6 @@
       "1765": 2,
       "732": 1
     },
-    "a15ef81f0860b5f278352318e8e77ded0731b0a2c1fbff6b067599e4400ff7d8": {
-      "233": 1
-    },
     "a1b0188c090afc8409e6a42a429c3fa688307c4c2938d25b482428890ce18098": {
       "1681": 2,
       "585": 1
@@ -28634,9 +25996,6 @@
     "a20d28ff0652603b1bde0fdba67fdb9d657d2c26b8681985794c91aff7759d6f": {
       "280": 1,
       "838": 2
-    },
-    "a3748fb0916757873424c2403c58f82999b0ffcdf929325ba332de713719c287": {
-      "469": 1
     },
     "a38c92f77e3c0455b2093d58a3413f7ab09591780e187a2d50d15418ad3ede8b": {
       "1298": 2,
@@ -28661,12 +26020,6 @@
       "1270": 2,
       "2074": 3,
       "495": 1
-    },
-    "a5fd351cfa8c56d1843a8a0724d434a84e89479b74236d89e646d7f04a33b2ad": {
-      "328": 1
-    },
-    "a628d4179f2704ed03382272d73b0102c6a6169fa18ff7081fb0b5e0a1a481f6": {
-      "657": 1
     },
     "a6cca99059037f5ed4600133f883f6ccf3b1eda5e0363e7d707f8b10e6987488": {
       "550": 1
@@ -28693,10 +26046,6 @@
     "a9637c3486a16b5acf4387384a1c7a3dead11a31f8330387e35b77682e6877a9": {
       "1192": 2,
       "524": 1
-    },
-    "a9b6b777062ca8bf0f3ab1da99955dace14e9c2054bc1615e5e19963458e1a20": {
-      "1095": 2,
-      "400": 1
     },
     "a9bd96985158368d2a6b1af2c84a4b71523b1e052e12a537de7e1c835c56c387": {
       "401": 1,
@@ -28821,15 +26170,9 @@
       "1759": 2,
       "662": 1
     },
-    "b76990f26e934b80806e6f60fcc899cb5cb45f5105f878d05e2e0f7624744eae": {
-      "518": 1
-    },
     "b778c8fbafadd14c81e4df97aa9cac0bf6766d2b5935a6349861f304dd1f69c5": {
       "1447": 2,
       "603": 1
-    },
-    "b8de4580702f8b19645820f67df661df5d5e96202567901dd0ba7736e3397393": {
-      "530": 1
     },
     "b92fb28d275bf679a74a3a344d5618bbff493c4c226e818dbd5377dac9e77dd5": {
       "1343": 2,
@@ -28859,15 +26202,9 @@
       "1305": 2,
       "414": 1
     },
-    "bace1ffe736307566a570064119780b64a561487f88a82e17608095bcfe002e7": {
-      "270": 1
-    },
     "bae26d66306e5ba4562f45d0b74727d06872dc1cb6d261cf932299b9a43ea958": {
       "1433": 2,
       "555": 1
-    },
-    "bc3294ef9e5bff6269977a45ff7f8ea449f5ead26705b8b7beac4f605f755457": {
-      "458": 1
     },
     "bcfdda183a1a904edc730f034ac4ae543038e8c4cb826f619b459e69c7eacce5": {
       "442": 1,
@@ -28876,12 +26213,6 @@
     "bd65d08bfc0f3b79bb99a41c6d4ec84c577c7f65aaa8b06fc4d8118d71a30e93": {
       "1367": 2,
       "513": 1
-    },
-    "bd7e6977e6a43eb2c669759b645ed55fe6e071c4106607a707c9162275b0fb1f": {
-      "423": 1
-    },
-    "bd8b2086c13251e7f04b346a55a4b379a139d989b0f6e372e99c31afba9f2ca5": {
-      "376": 1
     },
     "be07a7a6873be78c975416315beb183fda6630c5404eff88e6b82048412eb8bd": {
       "511": 1,
@@ -28913,9 +26244,6 @@
     "bfd0586dbb4dcc1016d4b9a1f0cb86caec7a20a0f65a12269f5f52949e0303e7": {
       "1318": 2,
       "590": 1
-    },
-    "bfd07740ed2c2a8a4d0f8c9c1111677a09776cb65a5cb6f0e75cb7e273c51080": {
-      "442": 1
     },
     "c05364fd9324a5f7ed9e678e6051551dc03c61325182834988ee7ceec238da24": {
       "1348": 2,
@@ -28956,9 +26284,6 @@
     "c526d6ac5bd5783e32a2d459e9c6452c278ec058f65027e8416ca1324526e8b2": {
       "714": 1
     },
-    "c532a10a8287477ee5e66a03db0f2569075992924fda14f907937c51017deebc": {
-      "322": 1
-    },
     "c5a05755524479cdaceb555e312940b827b1ef1c9ec88ef55e38eb7c9ffff36f": {
       "1078": 2,
       "448": 1
@@ -28978,9 +26303,6 @@
     "c6bb34be6fdca8bbafc44442f61b748d8ff5c835bac8a57d1ad12af844dd0cc5": {
       "401": 1,
       "997": 2
-    },
-    "c73141bebe76fb53a3572351d5d357cc375811e41c0a8478485bec66c1c30c16": {
-      "368": 1
     },
     "c741720d0a7af620eefc1776e2eb8296c44042cf1649a0adb3dac3132ed2bd9c": {
       "1187": 2,
@@ -29098,9 +26420,6 @@
       "1035": 2,
       "273": 1
     },
-    "d09e56547c68fde6c86c1447252711a89fa5da9a29af1c27eecb6991a2bbd251": {
-      "469": 1
-    },
     "d0c4499019d4b4bd54fdf72fe0183f85b69c5a1286e292135710773cf0a69c46": {
       "1394": 2,
       "2442": 3,
@@ -29109,10 +26428,6 @@
     "d1435a73bc26c5f83ea6f80af6fd8a0ee1ae3a3253e57209a8458a23e1e64e96": {
       "1399": 2,
       "560": 1
-    },
-    "d14ba1b8d397b1a9c0497ef0a0b4582d1563bece547e3aafd3e7a6d6ec059fb1": {
-      "1241": 2,
-      "527": 1
     },
     "d20b9b898cb9a3e49d2441993f5a8332341630e7dde05183d6fe2f513a1a4118": {
       "666": 1
@@ -29165,9 +26480,6 @@
       "285": 1,
       "775": 2
     },
-    "d570f52f479bcdeca734271a675818b40ae4e72ebf0a94115c21bd563c9a5389": {
-      "568": 1
-    },
     "d5751c5befc178475c2a5eb29e58df281bb1240b14b8b6456e60ca325f9b1dec": {
       "1050": 2,
       "439": 1
@@ -29179,16 +26491,10 @@
     "d6010a2a456341769e16a5e0e3a04b005a1ed68fb1ca5e6f7541011f73823039": {
       "374": 1
     },
-    "d63e468798daeaff037afab3d733a0d313cd271815270dbeac8d9d5671aadcd2": {
-      "237": 1
-    },
     "d6826a116926de39483472dc28f3a877c2129ebf8c762166209ec1fa519713da": {
       "1342": 2,
       "2156": 3,
       "549": 1
-    },
-    "d68a7fbe56d5165a6ca419d4e459ee4a956881cd500c6359c6ff2927ba11c320": {
-      "348": 1
     },
     "d6c6a0dc66151b20b7dfdfa2cc90410e8522d0b1f9f07e71e1090273a2860f96": {
       "575": 1
@@ -29223,9 +26529,6 @@
     "d9f0b17cfb0774a4a5e081a8d8394087b9117d30000765d68e04fbd8b37a5046": {
       "1226": 2,
       "359": 1
-    },
-    "d9f63d312520fdfe3755115a9e95f3c7602af0612086aa19b74c50bbb6572b7e": {
-      "203": 1
     },
     "da34af1b2cce8df33cb6c36c376bf97bb1c04afc1733accf5acca968fe2ba0c7": {
       "444": 1,
@@ -29343,9 +26646,6 @@
     "e287c17a20bc26aca9544aec7edf74177b97ae0e9fcd373cbfe4f82fbef4dfce": {
       "425": 1
     },
-    "e2dc21f8dd650ba4c5d742245f049d6d821032c6c59d897c4ab9b163ac204777": {
-      "351": 1
-    },
     "e36359d837d4eea8923f5d02ae3e5ad139b4631322189d9b5e544df2fe96b545": {
       "1333": 2,
       "574": 1
@@ -29432,9 +26732,6 @@
       "1392": 2,
       "616": 1
     },
-    "ea40b4d72d2ad8e2fcb701b1e785d486b99fab872a1913f9b0664951f98ed447": {
-      "483": 1
-    },
     "eae444fcfb8ccd51546e1a33afbc73ccdf5bed257cfa416ba72d9201bab08d0e": {
       "1523": 2,
       "549": 1
@@ -29483,9 +26780,6 @@
       "1303": 2,
       "610": 1
     },
-    "eeac59eed06c1a46142cef8693a70dfd5032520d6887103128404b87a9d68d97": {
-      "435": 1
-    },
     "eeb23e7ed275218a48d0fa714ae419f4ccfa32b80da2ca5b6342fafe64e4cfeb": {
       "1360": 2,
       "522": 1
@@ -29526,15 +26820,9 @@
       "1816": 2,
       "813": 1
     },
-    "f1a4287a49af4d5ade8adcf9d4c8b77ead1eecb72d51678751159700d9e43722": {
-      "345": 1
-    },
     "f20082f67be1b6b4f4b58c38ca2d1d840287909b246617b087d5539a42ae50bf": {
       "1251": 2,
       "437": 1
-    },
-    "f2de3f09aec42b79c8c68c7faf518316d02d484d31869723b3fb738f64456be0": {
-      "327": 1
     },
     "f308558c5c36b68736cb21de2a06cebd3d76fa1d2d10de7ada5d28a1288f323f": {
       "473": 1,
@@ -29643,10 +26931,6 @@
       "1479": 2,
       "653": 1
     },
-    "fc747827c754983e8ad0f404a2ed4148d3f3417797fb2723cc6a6ed6a8194ec0": {
-      "341": 1,
-      "872": 2
-    },
     "fd159a852594c7b928303e5c3db7e60cc90bd65857507a2dc8d3cdc6698789b4": {
       "1241": 2,
       "570": 1
@@ -29658,9 +26942,6 @@
     "fddc396e8aedb235a9fb256fdc66a818c2421ccfb49c912cdd809b3b30705c5e": {
       "1712": 2,
       "654": 1
-    },
-    "fdf5948878c09e3c12c51b4dbcd7d657dc0a2f821eb329136b8d6983edfa647d": {
-      "363": 1
     },
     "fe414930e06dc5b55fa427475841a539240b2be24cd06c36bb1a2166583234fc": {
       "1445": 2,

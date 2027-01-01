@@ -1196,32 +1196,6 @@
       },
       "text": "Keeping Pace. Pozzik suspects the Brassbolts brothers have found a new material for their cars. Their designs and run data are unchanged, yet the cars go faster. Rizzle Brassbolts keeps close to his plans, and Zamek can distract him so you can take them. This follows News for Fizzle. The Brassbolts brothers' cars have grown faster, and Pozzik can find only one explanation: a new building material. Their designs and the data from their runs remain unchanged. Rizzle Brassbolts has been absorbed in plans for this discovery almost constantly. Zamek can distract Rizzle while you take his plans. Pozzik is waiting for them on the Shimmering Flats."
     },
-    "quest:1191": {
-      "1": [
-        {
-          "duration": 16.953469387755103,
-          "file": "Audio/Transport/full_quest_1191-a2209c854bbc3af96208/1-0000.mp3",
-          "sha256": "65f776330344eff8958c88df600049feff3219ddace8ce18fbd0b5edbdecf1e8",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "04afec",
-      "generation": "1227e06696a66d5560db",
-      "hash": "04afec",
-      "source": {
-        "duration": 16.979592,
-        "file": null,
-        "sha256": "a2209c854bbc3af9620837d6cc627f0ff518d780d178d1e5f1d30c0a684d0b23"
-      },
-      "text": "Zamek's Distraction. In Thousand Needles, Zamek's Distraction can draw Rizzle away while you work through Keeping Pace. You cannot finish Keeping Pace without it. While you work through Keeping Pace, Zamek draws Rizzle from his hut. The Indurium plans remain behind."
-    },
     "quest:1192": {
       "1": [
         {
@@ -8137,32 +8111,6 @@
         "sha256": "2334d74495bc7f14c460a985a755981927437c47b8ad7c261c5d8497ca4f844b"
       },
       "text": "Enchanted Azsharite Fel Weaponry. In Stranglethorn Vale, Galvan the Ancient prepares enchanted arms against a powerful demon. Their Felcurse is meant to weaken Razelikh the Defiler and his servitors. Just south of the path into Zul'Gurub, Galvan the Ancient works with care. Forging a blade, staff, or dagger takes patience, and haste risks a flaw. Each weapon bears the Felcurse, which can be unleashed from time to time against Razelikh the Defiler and his demonic underlings. Its weakening effect lasts for different lengths of time."
-    },
-    "quest:3626": {
-      "1": [
-        {
-          "duration": 32.13061224489796,
-          "file": "Audio/Transport/full_quest_3626-c3cf60d542e8412d1375/1-0000.mp3",
-          "sha256": "ef4097fe0adc44bcd4157802590a8b451b037eb8be0c8877ba5145d302460498",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "473156",
-      "generation": "facd5298cd93b4c2d5f8",
-      "hash": "473156",
-      "source": {
-        "duration": 32.156735,
-        "file": null,
-        "sha256": "c3cf60d542e8412d1375213eccfa4fc2b24467b152366947311b35ed1b0bb685"
-      },
-      "text": "Return to the Blasted Lands. Galvan the Ancient sends you back to the Blasted Lands with your newly forged weapons. The Fallen Hero of the Horde waits there, ready to ask if you will face Razelikh. Galvan the Ancient says your hour of redemption has come. Your enchanted weapons are complete, so you carry them back to the Blasted Lands to find the Fallen Hero of the Horde. The ghostly warrior asks if you are ready to face Razelikh and his minions."
     },
     "quest:3633": {
       "1": [
@@ -16588,58 +16536,6 @@
       },
       "text": "Silky Sutures. At Hammerfall, Doctor Gregory Victor is turning to spider silk as infirmary supplies dwindle. Siege damage remains unrepaired, and the outpost's guards and laborers still need care. Hammerfall endures in the Arathi Highlands, though siege damage still mars its defenses. Doctor Gregory Victor, the outpost's physician, sees the neglect as official policy. With little support and crumbling fortifications around him, he keeps the infirmary running. Its care helps laborers and sentinel guards stay on their feet and ready for conflict. Medical supplies are running low at Hammerfall, so Doctor Victor seeks another way to stitch wounds. Tough highland spider silk can be twisted into resilient sutures when bandages and ordinary thread are scarce. Victor jokes that infection is the least of a wounded soldier's worries. The silk gives the infirmary thread to patch up defenders in hostile territory. Doctor Gregory Victor greets travelers with dry jokes about grave prognoses and stitches made from spider silk. His humor masks the hard truth of running a frontline clinic while Hammerfall remains isolated. Regular aid is rare in the highlands, and travelers can help keep the clinic supplied. Victor relies on improvised remedies and determination to care for the wounded as the outpost decays around him."
     },
-    "quest:98248": {
-      "1": [
-        {
-          "duration": 56.34612244897959,
-          "file": "Audio/Transport/full_quest_98248-278c031519eea426f234/1-0000.mp3",
-          "sha256": "b9910393d1e2f845359b39112ef0a18bb9b91f4a8080ce7a7007e861ba95ea5b",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "106e41",
-      "generation": "0f7d64b65c5f9f79d22e",
-      "hash": "106e41",
-      "source": {
-        "duration": 56.372245,
-        "file": null,
-        "sha256": "278c031519eea426f2342ef0def4f32636d9c9648cb4088447abffad87953a5a"
-      },
-      "text": "Shipping Label. A torn manifest points couriers toward Durotar Supply and Logistics in the Barrens. The company depends on travelers to recover lost crates and return paperwork to its post west of the Crossroads, keeping supplies and trade moving across central Kalimdor. A torn manifest is fixed to a freshly restocked cargo crate. Its recipient's name has worn away, but the heading names Durotar Supply and Logistics, a freight company in Horde territory. Beside the writing, a rough map points couriers toward the company's staging grounds in the central plains. The notice welcomes travelers bringing stray containers, damaged goods, or proof of salvage to the trade outpost west of the Crossroads. Durotar Supply and Logistics depends on independent haulers to recover scattered freight across the Barrens. Those who help keep regional supplies moving receive compensation."
-    },
-    "quest:98297": {
-      "1": [
-        {
-          "duration": 32.83591836734694,
-          "file": "Audio/Transport/full_quest_98297-d883b5040813c1eb6d98/1-0000.mp3",
-          "sha256": "b31bb20bd3fea428f9959185269befc2e8882ae447e7bd7f507360dacd9b706e",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "e99774",
-      "generation": "44822f99c7630fba37eb",
-      "hash": "e99774",
-      "source": {
-        "duration": 32.862041,
-        "file": null,
-        "sha256": "d883b5040813c1eb6d98912c32e3c2fd50ed43d92d90cd0d0ee2d27617905357"
-      },
-      "text": "Stopping the Cycle. At the Dragonmaw Gates, warlocks are trying to enslave a red dragonspawn. Howin Kindfeather returns from a test flight with troubling news, and the Wildhammer will not let it happen again. Howin Kindfeather asks you to face the subdued dragonspawn at the Dragonmaw Gates. First, kill the warlocks holding it down. That should free it. Then put the dragonspawn out of its misery. Howin expects you to bring friends, for the Wildhammer will not let the Dragonmaw stand in their way."
-    },
     "quest:98895": {
       "1": [
         {
@@ -19995,9 +19891,6 @@
       350,
       631
     ],
-    "65f776330344eff8958c88df600049feff3219ddace8ce18fbd0b5edbdecf1e8": [
-      368
-    ],
     "66966af7333ccd135a907bb816052f9bcc19045acc6ce2083ffbaf565c84d422": [
       372,
       865
@@ -22478,12 +22371,6 @@
       290,
       531
     ],
-    "b31bb20bd3fea428f9959185269befc2e8882ae447e7bd7f507360dacd9b706e": [
-      213,
-      505,
-      727,
-      905
-    ],
     "b327848ef89401a910be3517ad14d2097330144dcfb64b501716a49a1990af56": [
       265,
       535,
@@ -22654,16 +22541,6 @@
     ],
     "b939fd9992c0c2d6aa4d4b53a17deb63ead024d13d2d13e73c8c3d7602f7c5ef": [
       624
-    ],
-    "b9910393d1e2f845359b39112ef0a18bb9b91f4a8080ce7a7007e861ba95ea5b": [
-      238,
-      511,
-      674,
-      837,
-      1163,
-      1426,
-      1748,
-      1995
     ],
     "b9957cf2a773ee9bdc226b052316235e911ba935d89d00f5e04cb2c9da797e61": [
       302
@@ -24367,12 +24244,6 @@
       849,
       1136
     ],
-    "ef4097fe0adc44bcd4157802590a8b451b037eb8be0c8877ba5145d302460498": [
-      249,
-      514,
-      688,
-      1019
-    ],
     "ef454808b808dbeed588f484814949b0299bbbb9bd0c419a0b964413bbf46fc8": [
       311,
       587,
@@ -25723,9 +25594,6 @@
     "65a96ba0552765285ebb57daf9ea3982a144fafaf2349cbc1d8657787765d8f3": {
       "469": 1
     },
-    "65f776330344eff8958c88df600049feff3219ddace8ce18fbd0b5edbdecf1e8": {
-      "368": 1
-    },
     "66cc2ebadf3c0bbdeffdfcfe792bc50034132d8ebf7418246c42042ffcffa2c1": {
       "429": 1
     },
@@ -26427,9 +26295,6 @@
       "1177": 2,
       "496": 1
     },
-    "b31bb20bd3fea428f9959185269befc2e8882ae447e7bd7f507360dacd9b706e": {
-      "505": 1
-    },
     "b327848ef89401a910be3517ad14d2097330144dcfb64b501716a49a1990af56": {
       "535": 1
     },
@@ -26469,10 +26334,6 @@
     },
     "b91dc5421467b04316f42f7b99a2edc5905ce8717f4ed4d4aa1f9e73d7f823d0": {
       "524": 1
-    },
-    "b9910393d1e2f845359b39112ef0a18bb9b91f4a8080ce7a7007e861ba95ea5b": {
-      "1426": 2,
-      "674": 1
     },
     "b9957cf2a773ee9bdc226b052316235e911ba935d89d00f5e04cb2c9da797e61": {
       "302": 1
@@ -26914,9 +26775,6 @@
     },
     "eea8f77ca7bc3ac373f816338c60436d063f7e9b30984673af26a6de2b7faa99": {
       "415": 1
-    },
-    "ef4097fe0adc44bcd4157802590a8b451b037eb8be0c8877ba5145d302460498": {
-      "514": 1
     },
     "ef454808b808dbeed588f484814949b0299bbbb9bd0c419a0b964413bbf46fc8": {
       "587": 1

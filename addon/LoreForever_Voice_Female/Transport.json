@@ -4267,9 +4267,9 @@
     "zone:ironforge": {
       "1": [
         {
-          "duration": 167.86285714285714,
-          "file": "Audio/Transport/full_zone_ironforge-76ba2e110461b2efa630/1-0000.mp3",
-          "sha256": "90520d825514ca45d6d49aefa9381741d388a0057171595498e82df9a5e6424f",
+          "duration": 157.85795918367347,
+          "file": "Audio/Transport/full_zone_ironforge-ede2e1f1b1a947a6f9ec/1-0000.mp3",
+          "sha256": "af572ddc77f8314a265ea988b8b29174072f5a08ce56f9cd084be4f746ecb3b5",
           "start": 0
         }
       ],
@@ -4281,12 +4281,12 @@
         ]
       },
       "fullHash": "e70a4a",
-      "generation": "7e8ce75694ffa4c530b7",
+      "generation": "e81ddcfec3125e13d726",
       "hash": "48033d",
       "source": {
-        "duration": 167.88898,
+        "duration": 157.831833,
         "file": null,
-        "sha256": "76ba2e110461b2efa630ce7d4a768f570d681bee384c9930dfe9470eb0eb7564"
+        "sha256": "ede2e1f1b1a947a6f9ec7d7ac3287d3159350cfe4a99ae06ee3738443e1959dc"
       },
       "text": "Ironforge. Ironforge is carved into the heart of a mountain, in the snows of Dun Morogh. It is the ancient capital of the Bronzebeard dwarves, and one of the Alliance's strongest bulwarks. At its center burns the Great Forge. Here King Magni Bronzebeard rules, and now his halls also shelter the gnomes who lost Gnomeregan. Twenty-five centuries ago, the first dwarves awoke in Uldaman. Westward they journeyed, into the jagged peaks of Dun Morogh, and delved into the tallest mountain. There they raised a shrine to their maker, the titan Khaz'goroth, and beside it the Great Forge. And ever since, the city has grown outward in rings around that fiery hearth.\n\nNo city above the ground is like it. Ironforge lies wholly beneath stone, warmed by roaring hearths and by rivers of molten rock. Its fortified gates and deep halls have held through centuries of war. For generations, three dwarven clans shared the mountain. The Bronzebeards lived beside the Wildhammers and the Dark Irons. When High King Modimus Anvilmar died, a bitter civil war broke out for rule of Ironforge. The Bronzebeards won it, and drove their rivals out.\n\nThen Sorcerer-Thane Thaurissan led the Dark Irons back for vengeance. His siege reached the very heart of Ironforge, before the Bronzebeards threw it back. In the south, by mischance, Thaurissan then summoned Ragnaros the Firelord. The Firelord's coming shattered the Redridge Mountains, and doomed Thaurissan's own host. Ever since, the Bronzebeards have held Ironforge unchallenged. In the Second War, the Bleeding Hollow clan overran much of Khaz Modan. But Ironforge held firm behind its sealed gates, until the Alliance of Lordaeron broke the siege. For that debt of honor, King Magni Bronzebeard pledged Ironforge to the Alliance forever. He stood by it even when Gilneas and Quel'Thalas walked away. In the Third War, Magni mourned his brother Muradin, lost in Northrend. When Gnomeregan fell, the king opened his gates to thousands of gnome refugees. Under High Tinker Gelbin Mekkatorque, they carved out Tinker Town within the stone city. And the Deeprun Tram now runs beneath the earth, straight to Stormwind. So Ironforge has become a crossroads of dwarven steel and gnomish invention."
     },
@@ -6906,36 +6906,6 @@
       2178,
       2393
     ],
-    "90520d825514ca45d6d49aefa9381741d388a0057171595498e82df9a5e6424f": [
-      221,
-      466,
-      685,
-      856,
-      1053,
-      1217,
-      1421,
-      1602,
-      1823,
-      2060,
-      2242,
-      2447,
-      2633,
-      2832,
-      3087,
-      3256,
-      3498,
-      3747,
-      3984,
-      4430,
-      4638,
-      4910,
-      5124,
-      5310,
-      5465,
-      5612,
-      5771,
-      5998
-    ],
     "90b640731486da7b2489416a2fc2db6966071bf1d92e25d7c51a76dc0930a4e0": [
       214,
       440,
@@ -7286,6 +7256,30 @@
       2872,
       3128,
       3359
+    ],
+    "af572ddc77f8314a265ea988b8b29174072f5a08ce56f9cd084be4f746ecb3b5": [
+      225,
+      488,
+      860,
+      1039,
+      1378,
+      1550,
+      1772,
+      2156,
+      2338,
+      2494,
+      2667,
+      2920,
+      3084,
+      3458,
+      3802,
+      4204,
+      4392,
+      4646,
+      4871,
+      5037,
+      5237,
+      5660
     ],
     "b05238e05e892cbcc69a5753ee0771a755799e4055c6350e403057d59a4afefa": [
       203,
@@ -8723,12 +8717,6 @@
       "1579": 2,
       "575": 1
     },
-    "90520d825514ca45d6d49aefa9381741d388a0057171595498e82df9a5e6424f": {
-      "2447": 2,
-      "4430": 3,
-      "5310": 4,
-      "856": 1
-    },
     "90b640731486da7b2489416a2fc2db6966071bf1d92e25d7c51a76dc0930a4e0": {
       "440": 1
     },
@@ -8823,6 +8811,12 @@
       "1540": 2,
       "2498": 3,
       "596": 1
+    },
+    "af572ddc77f8314a265ea988b8b29174072f5a08ce56f9cd084be4f746ecb3b5": {
+      "2338": 2,
+      "4204": 3,
+      "5037": 4,
+      "860": 1
     },
     "b05238e05e892cbcc69a5753ee0771a755799e4055c6350e403057d59a4afefa": {
       "1504": 2,
@@ -9086,52 +9080,6 @@
   "pack": "LoreForever_Voice_Female",
   "rates": [
     "1"
-  ],
-  "retired": [
-    {
-      "file": "Audio/Transport/full_topic_argent-dawn-d47c1df9f0c746d2fd28/1-0000.mp3",
-      "sha256": "ad06ff91ed3347ba5e26db75b0bdcde7c7ed7de69872f0d1ab0dced3f7114b68"
-    },
-    {
-      "file": "Audio/Transport/full_topic_cult-of-the-damned-0641f7111acb151a1098/1-0000.mp3",
-      "sha256": "718bdfc2c82aa8d034db48fb351b4b5495bfd1ba3bbc56dcd0b89c7781b768e3"
-    },
-    {
-      "file": "Audio/Transport/full_topic_knights-of-the-silver-hand-b9327b6ed94b17a8f64c/1-0000.mp3",
-      "sha256": "3b9b9cc6c50a9fcd9c6e03868e69a06a2ecd2842759515b4d9f73cc06d9b018c"
-    },
-    {
-      "file": "Audio/Transport/full_topic_lordaeron-c7c18d52babe3e23d6fc/1-0000.mp3",
-      "sha256": "c90efd49af894cc887c860ab9990b6abb55fd219cfc7753b68cb2945a496246a"
-    },
-    {
-      "file": "Audio/Transport/full_topic_plague-of-undeath-632a5187f6d37d40d295/1-0000.mp3",
-      "sha256": "e7d32e5f0281799d11c8076d598afc7349fa4611caf64e3babb58451fe0485a5"
-    },
-    {
-      "file": "Audio/Transport/full_topic_scourge-cbb165891c489830018d/1-0000.mp3",
-      "sha256": "c462b8878cc80192c86817aa39d54cf98cb07f5e747d96ca8321a1908312d091"
-    },
-    {
-      "file": "Audio/Transport/full_topic_third-war-3d69faab8fd3a33686fc/1-0000.mp3",
-      "sha256": "b0001d90bdd2653129e52dfdeb0b0f3c22c5378389e36ec0f7570c4f7ecd5a37"
-    },
-    {
-      "file": "Audio/Transport/full_zone_easternplaguelands-850c9955c74eb931d0a1/1-0000.mp3",
-      "sha256": "5a317b66aa198225e97db158c6da50bf6909c0e7e2c55290ec7f58c32991620a"
-    },
-    {
-      "file": "Audio/Transport/full_zone_westernplaguelands-f13b12919c1e8c9714de/1-0000.mp3",
-      "sha256": "53370e3ab741b1ba9d56485a54d980d8e685ab1fa8853553300cf999f485ace5"
-    },
-    {
-      "file": "Audio/Transport/full_topic_stormwind-army-0a1b18fd4f34b25002c6/1-0000.mp3",
-      "sha256": "c8362b1deae14fe948d87aa40f774c0976390b9f4e0bbbb361a9a7871cf1fd35"
-    },
-    {
-      "file": "Audio/Transport/full_zone_shadowfang-9b67f97d19baebbe4742/1-0000.mp3",
-      "sha256": "03687f786f48fabf1daee1ef9f1d1c1e68784cfde713d1ba62a35c2e3bb38641"
-    }
   ],
   "version": 1
 }

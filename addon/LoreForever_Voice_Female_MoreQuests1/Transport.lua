@@ -2897,14 +2897,6 @@ P.transport["quest:882"] = {
     {file = "Audio/Transport/full_quest_882-c23fd97fc60e63f1eead/1-0000.mp3", duration = 91.0889796, start = 0},
   },
 }
-P.transport["quest:8846"] = {
-  hash = "5d8a60",
-  fullHash = "5d8a60",
-  text = "Five Signets for War Supplies. In Ironforge, Field Marshal Snowfall trades commendation signets for supplies bound for the Grand Alliance’s war effort. You can exchange them for field rations, bandages, and combat gear to keep those serving on the home front equipped for the conflicts ahead. Couriers and heroes bring Snowfall commendation signets earned through civic service. He trades them for survival rations and tactical gear bound for the fronts. Armies there need steady supplies as much as courage. Royal heralds offer public honor and civic standing for commendation signets. Snowfall offers another choice: five signets buy field gear, without pomp, glory, or official recognition. These goods help soldiers and volunteers stay alive as they march into hostile lands.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_8846-f3a75db387279c0e7848/1-0000.mp3", duration = 52.6628571, start = 0},
-  },
-}
 P.transport["quest:8851"] = {
   hash = "f8b2b8",
   fullHash = "f8b2b8",
@@ -3865,28 +3857,12 @@ P.transport["quest:96899"] = {
     {file = "Audio/Transport/full_quest_96899-6e6ec42109ca0ca8c4dd/1-0000.mp3", duration = 65.044898, start = 0},
   },
 }
-P.transport["quest:97220"] = {
-  hash = "a82e5c",
-  fullHash = "a82e5c",
-  text = "Philmor's Favor. A delicate shipment is bound for the Gatehouse in Stormwind under Philmor's Favor. With dockhands scarce, travelers carry it to a stockroom entrance above Trias' Cheese in the Trade District. Stormwind's freight handlers are short of dockhands, and ordinary cargo schedules are strained. They rely on trustworthy travelers to carry sensitive crates into the city's commercial quarter and keep deliveries moving. The Gatehouse shipment is bound for an unusual destination. Carry the crate to the second floor of Trias' Cheese in the Trade District, where a concealed entrance opens onto a stockroom. Supplies and ceremonial gifts for the guard's officers pass through there, beyond prying eyes.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97220-22212f57e8f936182752/1-0000.mp3", duration = 50.5469388, start = 0},
-  },
-}
 P.transport["quest:97222"] = {
   hash = "60e34f",
   fullHash = "60e34f",
   text = "Gatehouse Goods. In Stormwind, Gatehouse Goods moves from Trias' Cheese to the neighboring gatehouse. The route takes the shipment up the shop's stairs to a landing on the same floor, where guards can collect it outside the stockroom. Shared quarters link the city's shops and defenses. Couriers carry a gatehouse shipment up the stairs inside Trias' Cheese. The cheese shop is a separate business with its own inventory, yet its building shares a floor with the neighboring gatehouse. From the upper landing, couriers can move supplies between the two quarters without using the front avenues. The crate is left outside the stockroom door rather than carried inside. Gatehouse guards watch for deliveries and arrange for someone to collect each package when returning to their posts. The door opens inward, so a crate outside will not block the entry or hinder anyone inside.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_97222-cfde8967c6eb24cc2e88/1-0000.mp3", duration = 60.8914286, start = 0},
-  },
-}
-P.transport["quest:97234"] = {
-  hash = "511dd7",
-  fullHash = "511dd7",
-  text = "Reading Room. At Roy's Book Club, members trade older literature for newer works from the Stormwind library. Wrapped books carry the exchange between the club and the librarian. Roy's Book Club gathers readers in Stormwind to discuss classical legends and provocative writings. To keep those talks fresh, members rotate their reading. They trade older or less popular works for newer volumes from the city's library. Roy's Book Club keeps an established lending arrangement with the Stormwind library. Roy wraps the club's returned books in a distinctive way, and you carry them to the librarian. In return, the club receives a new list of modern tomes.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97234-8c9ac27c0a11356a2589/1-0000.mp3", duration = 48.3265306, start = 0},
   },
 }
 P.transport["quest:97237"] = {
@@ -4007,14 +3983,6 @@ P.transport["quest:98024"] = {
   text = "Journey to the Crossroads. A newly arrived traveler from the elemental plane is sent to the Crossroads in the Barrens. There, Thork calls for aid as the Horde faces the dangers of Kalimdor's frontier. You have come to Azeroth from the elemental plane. Mortal conflicts may seem small beside what you have known, but the Horde faces dangers of its own. Service on the frontier gives you a chance to grow formidable while aiding the realm. The Barrens lie southwest, and the Crossroads stands among its broad, sun-baked plains. This Horde outpost is a vital junction, though dangers press its defenders from every side. Report to Thork and join the settlement's defense.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_98024-0e91736b8a4c8ca34a65/1-0000.mp3", duration = 43.5983673, start = 0},
-  },
-}
-P.transport["quest:98025"] = {
-  hash = "9a71e0",
-  fullHash = "9a71e0",
-  text = "WANTED: Jai'vhanel. Near Auberdine, Jai'vhanel ambushes travelers on the coastal roads. The Auberdine Village Council has set a bounty for her death near the ruins of Ameth'Aran, with proof to be brought to Sentinel Glynda Nal'Shea. On Darkshore's coastal roads near Auberdine, travelers face danger from a mad owl. Jai'vhanel, known locally as Swordfeather, has turned on those who pass. She ambushes travelers and couriers near the settlement, leaving the roads unsafe. The Auberdine Village Council offers a bounty to make the roads safer. Jai'vhanel hunts north of the ruins of Ameth'Aran, along the mountain base. Bring one of her black feathers to Sentinel Glynda Nal'Shea in Auberdine as proof of the kill and to claim the reward.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98025-e6c0fe62c648b5003a42/1-0000.mp3", duration = 52.7412245, start = 0},
   },
 }
 P.transport["quest:98042"] = {
@@ -4143,14 +4111,6 @@ P.transport["quest:98512"] = {
   text = "Al'Aketh Assassins. A scout asks you to end the Al'Aketh Assassins' deadly threat. Your survival and aid will be recorded for Valanaar. Scouts in the field speak of the Al'Aketh as stone-cold killers. They move together with ruthless purpose, putting nearby scouts and travelers in grave danger. You face a perilous fight before they can strike their targets. After the Al'Aketh force is defeated, the scout is relieved to find you alive. Your timely aid will go into an official report for Valanaar.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_98512-1320a809f52247f2b10d/1-0000.mp3", duration = 37.9559184, start = 0},
-  },
-}
-P.transport["quest:98545"] = {
-  hash = "d85f0b",
-  fullHash = "d85f0b",
-  text = "Leonid's Letter. In Undercity, a sealed message from Leonid's Letter awaits delivery to Glix Xizzix. Leonid keeps away because of his strained past with Lady Sylvanas Windrunner, and entrusts the message to a neutral traveler bound for his old goblin acquaintance in the Trade Quarter. Leonid asks you to carry a sealed letter to an acquaintance in Undercity. Past friction with Lady Sylvanas Windrunner keeps him from entering the Forsaken capital himself. So he trusts a neutral traveler to pass the city's guards without raising alarm. Glix Xizzix does business in Undercity's Trade Quarter. The message recalls the time he and Leonid survived together beneath the Scourge citadel Naxxramas. Leonid promised compensation, to Glix's surprise and annoyance. So the goblin reluctantly pays with lost-and-found items left behind by careless undead customers.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98545-cfaebb84a319a34c269f/1-0000.mp3", duration = 66.6906122, start = 0},
   },
 }
 P.transport["quest:99"] = {

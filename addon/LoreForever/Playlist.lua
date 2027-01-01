@@ -462,13 +462,8 @@ local function startTarget(target, fromPlaylist, keepProgress)
   if not started and options and options.section then started = play(nil) end
   if not started then return false end
   target.leading = lead and true or nil
-  -- A quest giver's page started for a quest with a Chronicle page (target.story, its lore entry): that page is heard,
-  -- as a story is once its recording starts (Voice.Play). The page's own clip isn't kept (Voice.ForgetQuestPages), so
-  -- a quest's page stayed new and unticked however often its words played, from Play what's new too (LOR-1193).
-  local _, qpart = ns.Voice.ParseQuestClip(target.key)
-  if target.story and target.story ~= target.key and qpart then
-    ns.Voice.MarkHeard(target.story)
-  end
+  -- Mark quest page heard independently ("questtext:<qid>:<kind>", LOR-2083) and its Chronicle page (LOR-1193).
+  if ns.RepeatControl then ns.RepeatControl.MarkQuestPage(target) end
   if fresh then
     local kind = ns.Log.NarrationKind(target.key)
     target.started = byItself and "auto" or "user"   -- (watchPlayback counts its end the same way)
@@ -746,7 +741,7 @@ local function turnCheck(it)
     return L["muted"], true
   end
   if it.quest and ((ns.Voice.IsQuestExcluded and ns.Voice.IsQuestExcluded(it.quest))
-      or (settings().skipRepeatableQuests == true and it.repeatable == true)) then
+      or (it.repeatable == true and ns.RepeatControl and ns.RepeatControl.ShouldSkipPage(it.id, true, it.started))) then
     return L["muted"], true
   end
   -- Taken while its quest giver was still greeting you (Voice's keepWaiting): its turn waits out the greeting.

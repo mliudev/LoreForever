@@ -13520,32 +13520,6 @@
       },
       "text": "Washte Pawne. Across the southern Barrens, Washte Pawne's feather leaves hunters with a pain they carry to Jorn Skyseer at Camp Taurajo. For the tauren, the hunt becomes a trial of regret. Thunderhawks are hard to find in the Barrens, and the nomadic tribes honor them. In Taurahe, Washte Pawne means “Spirit Biter.” Its death is no ordinary hunt. Shamans whisper that striking down a thunderhawk may bring triumph or misfortune. After Washte Pawne falls, its feather burns against the skin with a pain that lingers. At Camp Taurajo, Jorn Skyseer explains that the ache is regret, not poison. Taking a magnificent life carries a burden. The hunter must face that sorrow and turn it into lasting wisdom."
     },
-    "quest:8852": {
-      "1": [
-        {
-          "duration": 54.15183673469388,
-          "file": "Audio/Transport/full_quest_8852-ca5ed1818e4defe7f185/1-0000.mp3",
-          "sha256": "10b7eb7fbc6c0d16ce6b687cf0202856e6e1c0fbf08ae75018c32d688274b4ee",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "377e0c",
-      "generation": "0bda58b5e6586968f885",
-      "hash": "377e0c",
-      "source": {
-        "duration": 54.177959,
-        "file": null,
-        "sha256": "ca5ed1818e4defe7f1850e12d9042b937f5f1f629f10a57606501e9e18a28f47"
-      },
-      "text": "Ten Signets for War Supplies. Warlord Gorchuk trades Horde Commendation Signets for war supplies in Orgrimmar. Champions exchange formal recognition for equipment to help keep soldiers supplied at the front. Warlord Gorchuk oversees the Horde's supplies in the Valley of Spirits. As the Horde gathers its legions, weapons, rations, and armor must reach the front. Champions who have proved their dedication can trade commendation signets for useful equipment from the army's reserves. Horde Commendation Signets prove a soldier's service and bring prestige with the leadership. Trading them for gear gives up that recognition for a better chance to survive the fighting. Gorchuk knows a satchel of supplies or a sturdy weapon can mean the difference between life and death when armies clash."
-    },
     "quest:889": {
       "1": [
         {
@@ -14403,32 +14377,6 @@
         "sha256": "4f89ec501fa6d41982bc9f5e8a19ad2c151b7044134095196b5442bd081211b0"
       },
       "text": "Sven's Revenge. In Sven's Revenge, grief drives Sven Yorgen from his ruined farm in southern Duskwood to hunt its killers. Now camped in the western hills, he asks travelers to return to the farmstead, where a stranger buried something near the barn. Hooded Dark Riders came from Deadwind Pass and attacked Sven Yorgen's farm in southeastern Duskwood. Sven was away, and they killed his family. When he returned to the slaughter, he saw an unknown figure skulking near the barn and hurriedly burying something. Sven left the object hidden and set out to hunt the killers. Sven Yorgen is camped in the western hills, consumed by wrath and seeking help at his farmstead. Between the farmhouse and ruined barn, a mound of loose dirt behind an old tree stump marks where something was hastily buried. Recovering it may explain why the shadowy riders targeted a quiet Duskwood farmer."
-    },
-    "quest:95036": {
-      "1": [
-        {
-          "duration": 27.820408163265306,
-          "file": "Audio/Transport/full_quest_95036-3404d3226a67fd0b28e4/1-0000.mp3",
-          "sha256": "0cd747d3c62360c5daee01b282a2df183ace764bade1f9be6bbeb28483834fca",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "f71951",
-      "generation": "cc6bb1c3b48cdcc3f1e9",
-      "hash": "f71951",
-      "source": {
-        "duration": 27.846531,
-        "file": null,
-        "sha256": "3404d3226a67fd0b28e483cd3218d3f06114cc2f6e18eb84339fc1a70aa5fac0"
-      },
-      "text": "A Moon-Kissed Blade. Trevan warns you that worgen threaten Silverpine Forest. Old Fire-Eye resists death through unknown magic, and Trevan asks you to learn what a special blade will require. Old Fire-Eye is the worgen who attacked Trevan and his companions. Trevan will give you a list of materials for a weapon against him. The materials are gathered, and Trevan believes he knows a smith who can craft the blade."
     },
     "quest:951": {
       "1": [
@@ -15288,32 +15236,6 @@
       },
       "text": "Swelling Forces. At the Grove of the Ancients, Arbal sends defenders against the Stormscale naga in the northeast ruins. These cursed former Highborne threaten the surrounding woodlands as their numbers grow. Arbal watches the northeast ruins from the Grove of the Ancients with grave concern. Cursed Highborne have become the serpent-like naga of the Stormscale tribe. They now occupy the remains of their old civilization, and their growing army could spread beyond the ruins into the wider forest. Arbal sends defenders there to cut down their numbers before that happens."
     },
-    "quest:98071": {
-      "1": [
-        {
-          "duration": 37.564081632653064,
-          "file": "Audio/Transport/full_quest_98071-0905ff3746a9bc0b6201/1-0000.mp3",
-          "sha256": "3f0533f306c3f6b4b29def9cb498fd20df4e0d5e3a8a39c9574f2264fecd70f0",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "2129b7",
-      "generation": "25308bff7818e7e636b8",
-      "hash": "2129b7",
-      "source": {
-        "duration": 37.590204,
-        "file": null,
-        "sha256": "0905ff3746a9bc0b62017d96005aa6b108f0876273afac29847dfb7b04cf8fa4"
-      },
-      "text": "Brewer's Trade. In Hillsbrad, you carry Fallrook Varietal to Dun Garok, where the brew-kin trade for Homebrew Hops. They miss the Fallrook family's vineyards, and cases of wine remain in the cellars. Fallrook wine still waits in the cellars, though most of the family's best bottled years are long gone. The brew-kin at Dun Garok miss those vineyards, so a trade has been arranged. You carry a case southeast to Dun Garok. The brew-kin gather beside the fireplace at the base of their fort. In return, you bring back a sack of their Homebrew Hops."
-    },
     "quest:981": {
       "1": [
         {
@@ -15573,32 +15495,6 @@
         "sha256": "3259af816723e67f1ee29d1a60570dd181bfe39b5bc8f2e3804672542dae5f44"
       },
       "text": "Carnage. In the Wetlands, Rethiel the Greenwarden asks you to draw Carnage from its lair. The Razormaw alpha's plague-driven frenzy has thrown the marshes out of balance. The Razormaw raptors once kept wild growth in check across the Wetlands. Now a bloodthirsty alpha named Carnage rules the pack. It slaughters without restraint and terrorizes its own kind. The marshes are in turmoil. Rethiel the Greenwarden watches over the Green Belt and believes corruption has taken hold of Carnage. Diseased Rotclaw bears came down from Loch Modan. You gather their malignant entrails and place the foul meat in Carnage's cave below Raptor Ridge. The frenzied alpha attacks, and its suffering can end."
-    },
-    "quest:98291": {
-      "1": [
-        {
-          "duration": 28.316734693877553,
-          "file": "Audio/Transport/full_quest_98291-3ac867140c4fd06f4a1e/1-0000.mp3",
-          "sha256": "1b0840a98ba51507d7f85993eb9fbbacc0a4bb42c8b9ccedddf3a241a09fae6f",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "ef18bf",
-      "generation": "c138f23bcd8429ac2baf",
-      "hash": "ef18bf",
-      "source": {
-        "duration": 28.342857,
-        "file": null,
-        "sha256": "3ac867140c4fd06f4a1e7d40dec94a664d1ddfd63c065d05242c5452724bb88e"
-      },
-      "text": "Death to the Dragonmaw. At Dragonmaw Retreat, Howin Kindfeather asks you to thin the Dragonmaw ranks. He hopes to reach Grim Batol and reclaim it for the Wildhammers, or learn more about it. Dragonmaw orcs have gathered along the retreat, where red dragons routed them before. Howin needs their numbers reduced before he can approach Grim Batol. He points you east along the road to find them."
     },
     "quest:98293": {
       "1": [
@@ -16379,13 +16275,6 @@
     "0ccc8ffedbd68ab2581ca88596fe2efa9a663442adf71cacbc54bf76649ba625": [
       387
     ],
-    "0cd747d3c62360c5daee01b282a2df183ace764bade1f9be6bbeb28483834fca": [
-      176,
-      328,
-      503,
-      696,
-      840
-    ],
     "0de15d95ef5a47e4e0d2242cc1c2dfd4b61d40144810f9b862fabebb303f488f": [
       271,
       525,
@@ -16455,14 +16344,6 @@
       1488,
       1642,
       1798
-    ],
-    "10b7eb7fbc6c0d16ce6b687cf0202856e6e1c0fbf08ae75018c32d688274b4ee": [
-      267,
-      538,
-      744,
-      1283,
-      1536,
-      1751
     ],
     "10dd10eff79bfc3778e05f1de07c5e72207531b3a9d2494bff0e810f614af222": [
       234,
@@ -16637,10 +16518,6 @@
       940,
       1116,
       1293
-    ],
-    "1b0840a98ba51507d7f85993eb9fbbacc0a4bb42c8b9ccedddf3a241a09fae6f": [
-      260,
-      518
     ],
     "1b288ca4d4f8ce3a837fe96e91085a5655e9749d0fdf62a3929645cd280ed992": [
       421
@@ -17590,13 +17467,6 @@
       728,
       968,
       1335
-    ],
-    "3f0533f306c3f6b4b29def9cb498fd20df4e0d5e3a8a39c9574f2264fecd70f0": [
-      185,
-      508,
-      777,
-      992,
-      1280
     ],
     "3fdf89fdd15504c735333d67007317d8450dd7ad14ef47ce3c36268bf4e83d41": [
       256,
@@ -22589,9 +22459,6 @@
       "1131": 2,
       "495": 1
     },
-    "0cd747d3c62360c5daee01b282a2df183ace764bade1f9be6bbeb28483834fca": {
-      "503": 1
-    },
     "0de15d95ef5a47e4e0d2242cc1c2dfd4b61d40144810f9b862fabebb303f488f": {
       "1638": 2,
       "525": 1
@@ -22620,10 +22487,6 @@
       "1488": 3,
       "381": 1,
       "985": 2
-    },
-    "10b7eb7fbc6c0d16ce6b687cf0202856e6e1c0fbf08ae75018c32d688274b4ee": {
-      "1283": 2,
-      "538": 1
     },
     "10dd10eff79bfc3778e05f1de07c5e72207531b3a9d2494bff0e810f614af222": {
       "1870": 2,
@@ -22683,9 +22546,6 @@
     },
     "197109b8131ed7fb0f465d84605ba32043267e1cfa409d17984d44eb56f7ce6b": {
       "618": 1
-    },
-    "1b0840a98ba51507d7f85993eb9fbbacc0a4bb42c8b9ccedddf3a241a09fae6f": {
-      "518": 1
     },
     "1b376c4bf58cdd725fde7b1ff81bd9ff10ca756c98f4dbcde407d70e03a70bd6": {
       "1331": 2,
@@ -23022,10 +22882,6 @@
     },
     "3efea1eb605fdfbb6a1a984ca84c0ea79bc63a40d99a3a9956ebc9c3b73c5847": {
       "516": 1
-    },
-    "3f0533f306c3f6b4b29def9cb498fd20df4e0d5e3a8a39c9574f2264fecd70f0": {
-      "508": 1,
-      "992": 2
     },
     "3fdf89fdd15504c735333d67007317d8450dd7ad14ef47ce3c36268bf4e83d41": {
       "1644": 2,

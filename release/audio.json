@@ -2,10 +2,10 @@
   "_readme": "Which zip on the public repo's \"audio\" release holds each voice pack's recordings, which aren't in its git history (LOR-133). scripts/release.sh writes it with each release (scripts/audio_assets.py manifest); the release workflow puts the recordings back from it (fetch). Don't edit it by hand.",
   "packs": {
     "LoreForever_Voice_Default": {
-      "asset": "LoreForever_Voice_Default-104790f62ff44783.zip",
-      "fingerprint": "104790f62ff4478328c4f6d158385be31e9aeb229ed763efbd29bbc2a30e07d5",
-      "files": 308,
-      "bytes": 144708147
+      "asset": "LoreForever_Voice_Default-cb74876ca92e20fa.zip",
+      "fingerprint": "cb74876ca92e20fa464968ac4706132f55f6279abd59c0890e1a8bd321695127",
+      "files": 299,
+      "bytes": 137695838
     },
     "LoreForever_Voice_Default_Alliance": {
       "asset": "LoreForever_Voice_Default_Alliance-563655233f078c92.zip",

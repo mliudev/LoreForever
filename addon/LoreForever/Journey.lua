@@ -4411,7 +4411,7 @@ do
     local heard = type(LoreForeverDB.heard) == "table" and LoreForeverDB.heard[(Journey.CharKey())]
     if type(heard) == "table" then
       local n = 0
-      for _ in pairs(heard) do n = n + 1 end
+      for id in pairs(heard) do if not (type(id) == "string" and id:find("^questtext:")) then n = n + 1 end end
       t.heard = n
     end
   end

@@ -9412,32 +9412,6 @@
       },
       "text": "Ishamuhale. At Camp Taurajo, Jorn Skyseer sends you after Ishamuhale, the fiercest sunscale raptor in the Barrens. The hunt tests your skill and respect for nature's deadliest predators. Sunscale raptors hunt the Barrens in cunning, vicious packs. Yet none inspires more dread than Speartooth. Jorn Skyseer says Ishamuhale kills by instinct and passion, not for food or territory. He hunts because killing is his nature. Facing him tests whether you can withstand a predator's unbridled ferocity. Ishamuhale will not be found resting in a nest. To draw him out, follow the plains' natural rhythm. Jorn tells you to kill a fresh zhevra and carry its carcass to a lone, withered dead tree on the plains northwest of Ratchet. The scent of blood on the arid wind brings Ishamuhale swiftly to claim his prey. When you bring Ishamuhale's fang back to Camp Taurajo, Jorn Skyseer sees a profound spiritual milestone, not merely a victory. Tauren belief holds that overcoming such a fierce predator lets you absorb some of its raw strength. Then the test turns inward. You must bear that might with temperance, honor, and restraint, rather than surrender to blind bloodlust."
     },
-    "quest:8846": {
-      "1": [
-        {
-          "duration": 51.5134693877551,
-          "file": "Audio/Transport/full_quest_8846-726f1f2825aeeda3c76f/1-0000.mp3",
-          "sha256": "7b838cd36214a63cfc25d04cb4526a7a5b25b2b1ce3b0688a74f6279a91c2bbb",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "5d8a60",
-      "generation": "b3366e11bdc21701eb0e",
-      "hash": "5d8a60",
-      "source": {
-        "duration": 51.539592,
-        "file": null,
-        "sha256": "726f1f2825aeeda3c76f06e6492b4c654308a1abb139008457819a38fbb8e3e6"
-      },
-      "text": "Five Signets for War Supplies. In Ironforge, Field Marshal Snowfall trades commendation signets for supplies bound for the Grand Alliance’s war effort. You can exchange them for field rations, bandages, and combat gear to keep those serving on the home front equipped for the conflicts ahead. Couriers and heroes bring Snowfall commendation signets earned through civic service. He trades them for survival rations and tactical gear bound for the fronts. Armies there need steady supplies as much as courage. Royal heralds offer public honor and civic standing for commendation signets. Snowfall offers another choice: five signets buy field gear, without pomp, glory, or official recognition. These goods help soldiers and volunteers stay alive as they march into hostile lands."
-    },
     "quest:8851": {
       "1": [
         {
@@ -12558,32 +12532,6 @@
       },
       "text": "Bandarion Keep. At Bandarion Keep, Commander Leonid Barthalomew waits for travelers in western Tirisfal Glades. The Argent Dawn once held the secluded fortress against the Scourge, and Danitha and her paladins now guard its walls. After you aid the Argent Dawn against Cult of the Damned activity, you are sent northwest across Tirisfal Glades. Commander Leonid Barthalomew waits at the fortress to speak with you about the order's ongoing crusade against darkness. The Argent Dawn once used the stronghold as a staging post against Scourge incursions across Tirisfal Glades. Then the order turned its focus to the Eastern and Western Plaguelands. The fort was left behind and began to decay, until Paladin Danitha and her companions took stewardship of its walls."
     },
-    "quest:97220": {
-      "1": [
-        {
-          "duration": 46.654693877551026,
-          "file": "Audio/Transport/full_quest_97220-21835f7554f690ee916c/1-0000.mp3",
-          "sha256": "7b753c087764022447c39eb4fc9ff313253f2a70db6016a39ccb9c2bdf71bcfc",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "a82e5c",
-      "generation": "56f9bd2c2d96b052d3bb",
-      "hash": "a82e5c",
-      "source": {
-        "duration": 46.680816,
-        "file": null,
-        "sha256": "21835f7554f690ee916c078535a524deca40e4fa6b3b9092fbf5d0b5f00ab77e"
-      },
-      "text": "Philmor's Favor. A delicate shipment is bound for the Gatehouse in Stormwind under Philmor's Favor. With dockhands scarce, travelers carry it to a stockroom entrance above Trias' Cheese in the Trade District. Stormwind's freight handlers are short of dockhands, and ordinary cargo schedules are strained. They rely on trustworthy travelers to carry sensitive crates into the city's commercial quarter and keep deliveries moving. The Gatehouse shipment is bound for an unusual destination. Carry the crate to the second floor of Trias' Cheese in the Trade District, where a concealed entrance opens onto a stockroom. Supplies and ceremonial gifts for the guard's officers pass through there, beyond prying eyes."
-    },
     "quest:97222": {
       "1": [
         {
@@ -12609,32 +12557,6 @@
         "sha256": "d2a02cecfee6d004c128ecb8310a48c8cfdb47e6e0a73421adb15e0d3181f206"
       },
       "text": "Gatehouse Goods. In Stormwind, Gatehouse Goods moves from Trias' Cheese to the neighboring gatehouse. The route takes the shipment up the shop's stairs to a landing on the same floor, where guards can collect it outside the stockroom. Shared quarters link the city's shops and defenses. Couriers carry a gatehouse shipment up the stairs inside Trias' Cheese. The cheese shop is a separate business with its own inventory, yet its building shares a floor with the neighboring gatehouse. From the upper landing, couriers can move supplies between the two quarters without using the front avenues. The crate is left outside the stockroom door rather than carried inside. Gatehouse guards watch for deliveries and arrange for someone to collect each package when returning to their posts. The door opens inward, so a crate outside will not block the entry or hinder anyone inside."
-    },
-    "quest:97234": {
-      "1": [
-        {
-          "duration": 48.79673469387755,
-          "file": "Audio/Transport/full_quest_97234-67276b548b45770c021c/1-0000.mp3",
-          "sha256": "9ea5e9349ca52f58bfe8006a5cc2bd7e809b90e1c2caabf8123b8e6c66bb80e4",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "511dd7",
-      "generation": "62a24c70442e9960f78a",
-      "hash": "511dd7",
-      "source": {
-        "duration": 48.822857,
-        "file": null,
-        "sha256": "67276b548b45770c021c8a45b232ea43ff510030f629cef984b7d94702160e05"
-      },
-      "text": "Reading Room. At Roy's Book Club, members trade older literature for newer works from the Stormwind library. Wrapped books carry the exchange between the club and the librarian. Roy's Book Club gathers readers in Stormwind to discuss classical legends and provocative writings. To keep those talks fresh, members rotate their reading. They trade older or less popular works for newer volumes from the city's library. Roy's Book Club keeps an established lending arrangement with the Stormwind library. Roy wraps the club's returned books in a distinctive way, and you carry them to the librarian. In return, the club receives a new list of modern tomes."
     },
     "quest:97237": {
       "1": [
@@ -13025,32 +12947,6 @@
         "sha256": "fc2e15b10ea105195dc32b7dd9e3df613fb0f24f690af968e9322dd3ce5588fc"
       },
       "text": "Journey to the Crossroads. A newly arrived traveler from the elemental plane is sent to the Crossroads in the Barrens. There, Thork calls for aid as the Horde faces the dangers of Kalimdor's frontier. You have come to Azeroth from the elemental plane. Mortal conflicts may seem small beside what you have known, but the Horde faces dangers of its own. Service on the frontier gives you a chance to grow formidable while aiding the realm. The Barrens lie southwest, and the Crossroads stands among its broad, sun-baked plains. This Horde outpost is a vital junction, though dangers press its defenders from every side. Report to Thork and join the settlement's defense."
-    },
-    "quest:98025": {
-      "1": [
-        {
-          "duration": 52.92408163265306,
-          "file": "Audio/Transport/full_quest_98025-9db7ca233b94867ef6df/1-0000.mp3",
-          "sha256": "ef41ec94e6d7c95a01bbb32a13635ddc09d28d3bf8f0dcbd7880cfc8c5b9eeb2",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "9a71e0",
-      "generation": "56969878b2afbb82557f",
-      "hash": "9a71e0",
-      "source": {
-        "duration": 52.950204,
-        "file": null,
-        "sha256": "9db7ca233b94867ef6dfeab66407fed644aa1505732e5a23227f55ec187ed636"
-      },
-      "text": "WANTED: Jai'vhanel. Near Auberdine, Jai'vhanel ambushes travelers on the coastal roads. The Auberdine Village Council has set a bounty for her death near the ruins of Ameth'Aran, with proof to be brought to Sentinel Glynda Nal'Shea. On Darkshore's coastal roads near Auberdine, travelers face danger from a mad owl. Jai'vhanel, known locally as Swordfeather, has turned on those who pass. She ambushes travelers and couriers near the settlement, leaving the roads unsafe. The Auberdine Village Council offers a bounty to make the roads safer. Jai'vhanel hunts north of the ruins of Ameth'Aran, along the mountain base. Bring one of her black feathers to Sentinel Glynda Nal'Shea in Auberdine as proof of the kill and to claim the reward."
     },
     "quest:98042": {
       "1": [
@@ -13467,32 +13363,6 @@
         "sha256": "d26521c80d60320481a022313108403aced5a93ef4c81e7f42977a9b3fe01e82"
       },
       "text": "Al'Aketh Assassins. A scout asks you to end the Al'Aketh Assassins' deadly threat. Your survival and aid will be recorded for Valanaar. Scouts in the field speak of the Al'Aketh as stone-cold killers. They move together with ruthless purpose, putting nearby scouts and travelers in grave danger. You face a perilous fight before they can strike their targets. After the Al'Aketh force is defeated, the scout is relieved to find you alive. Your timely aid will go into an official report for Valanaar."
-    },
-    "quest:98545": {
-      "1": [
-        {
-          "duration": 58.096326530612245,
-          "file": "Audio/Transport/full_quest_98545-2c6e437eb34abe165efe/1-0000.mp3",
-          "sha256": "b66600ed0d961dd115c24aca7750a73051d67284a2d86159f57058080f824372",
-          "start": 0
-        }
-      ],
-      "config": {
-        "bitrate": "48k",
-        "mode": "whole-recording-v1",
-        "rates": [
-          "1"
-        ]
-      },
-      "fullHash": "d85f0b",
-      "generation": "377376123a21dfd58792",
-      "hash": "d85f0b",
-      "source": {
-        "duration": 58.122449,
-        "file": null,
-        "sha256": "2c6e437eb34abe165efeeaf02b44fb5a429a7344868b598ba007e4216f5f4d84"
-      },
-      "text": "Leonid's Letter. In Undercity, a sealed message from Leonid's Letter awaits delivery to Glix Xizzix. Leonid keeps away because of his strained past with Lady Sylvanas Windrunner, and entrusts the message to a neutral traveler bound for his old goblin acquaintance in the Trade Quarter. Leonid asks you to carry a sealed letter to an acquaintance in Undercity. Past friction with Lady Sylvanas Windrunner keeps him from entering the Forsaken capital himself. So he trusts a neutral traveler to pass the city's guards without raising alarm. Glix Xizzix does business in Undercity's Trade Quarter. The message recalls the time he and Leonid survived together beneath the Scourge citadel Naxxramas. Leonid promised compensation, to Glix's surprise and annoyance. So the goblin reluctantly pays with lost-and-found items left behind by careless undead customers."
     },
     "quest:99": {
       "1": [
@@ -16917,24 +16787,6 @@
       1956,
       2325
     ],
-    "7b753c087764022447c39eb4fc9ff313253f2a70db6016a39ccb9c2bdf71bcfc": [
-      223,
-      532,
-      671,
-      1084,
-      1237,
-      1534
-    ],
-    "7b838cd36214a63cfc25d04cb4526a7a5b25b2b1ce3b0688a74f6279a91c2bbb": [
-      326,
-      689,
-      890,
-      1073,
-      1231,
-      1435,
-      1607,
-      1745
-    ],
     "7b869c7356c982ac42fabdfc3c820cd4b30fe899f4131a504bd3df6e156536f9": [
       330,
       472,
@@ -17757,15 +17609,6 @@
       2022,
       2334
     ],
-    "9ea5e9349ca52f58bfe8006a5cc2bd7e809b90e1c2caabf8123b8e6c66bb80e4": [
-      283,
-      480,
-      774,
-      946,
-      1183,
-      1415,
-      1576
-    ],
     "9f1ffca8959423bc1a3fdbabb7b24cc416dddbf0761bc75bf4b3196af7522d70": [
       432,
       686
@@ -18244,17 +18087,6 @@
     "b642cd50e194ad8841b2a5089287a376457daf3fd4e26e83b41a27fb3c84ba51": [
       459,
       881
-    ],
-    "b66600ed0d961dd115c24aca7750a73051d67284a2d86159f57058080f824372": [
-      242,
-      431,
-      700,
-      894,
-      1135,
-      1361,
-      1521,
-      1777,
-      1964
     ],
     "b6a169d49152a972c94665e33dd2970a975c233e15e7d0b31f16701aeaf79b37": [
       161,
@@ -19475,16 +19307,6 @@
       1770,
       2063,
       2282
-    ],
-    "ef41ec94e6d7c95a01bbb32a13635ddc09d28d3bf8f0dcbd7880cfc8c5b9eeb2": [
-      212,
-      435,
-      604,
-      741,
-      1084,
-      1320,
-      1503,
-      1709
     ],
     "ef65d76a3f408e7b88728d7fc9a36503b95bc372921ac58776522e6f2a07d452": [
       205,
@@ -20908,14 +20730,6 @@
       "1748": 2,
       "616": 1
     },
-    "7b753c087764022447c39eb4fc9ff313253f2a70db6016a39ccb9c2bdf71bcfc": {
-      "1084": 2,
-      "532": 1
-    },
-    "7b838cd36214a63cfc25d04cb4526a7a5b25b2b1ce3b0688a74f6279a91c2bbb": {
-      "1231": 2,
-      "689": 1
-    },
     "7b869c7356c982ac42fabdfc3c820cd4b30fe899f4131a504bd3df6e156536f9": {
       "330": 1,
       "989": 2
@@ -21172,10 +20986,6 @@
       "1554": 2,
       "568": 1
     },
-    "9ea5e9349ca52f58bfe8006a5cc2bd7e809b90e1c2caabf8123b8e6c66bb80e4": {
-      "1183": 2,
-      "480": 1
-    },
     "9f6b77b2711dd4c22487f7a506d856c020169cb1e6190852f02fca33b5159b1f": {
       "1526": 2,
       "576": 1
@@ -21319,10 +21129,6 @@
     "b60a47859e4f9f42b2beeb1f410684941d2ef55a6664e26fff280bcd84f2c2fa": {
       "1202": 2,
       "609": 1
-    },
-    "b66600ed0d961dd115c24aca7750a73051d67284a2d86159f57058080f824372": {
-      "1361": 2,
-      "700": 1
     },
     "b6a169d49152a972c94665e33dd2970a975c233e15e7d0b31f16701aeaf79b37": {
       "1280": 2,
@@ -21735,10 +21541,6 @@
     "ef362720489f903e0e81ad9e2c3eeff9c368a6e1dd5b34c22b711cc6551608c3": {
       "1416": 2,
       "646": 1
-    },
-    "ef41ec94e6d7c95a01bbb32a13635ddc09d28d3bf8f0dcbd7880cfc8c5b9eeb2": {
-      "1320": 2,
-      "604": 1
     },
     "ef65d76a3f408e7b88728d7fc9a36503b95bc372921ac58776522e6f2a07d452": {
       "1258": 2,

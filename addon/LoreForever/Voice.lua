@@ -1574,7 +1574,6 @@ function Voice.Init()
     ns.Collection.OnFound(function(key) Voice.OnPageFound(key) end)
   end
   if ns.lang and ns.lang.edition then Voice.Refresh(); return end
-  Voice.ForgetQuestPages()
   adoptAndRefresh()
   if not Voice.deferred then
     noticeMissing()
@@ -1961,8 +1960,8 @@ function Voice.Shutdown()
 end
 
 -- Heard: every narration this character has played, so arriving somewhere again doesn't replay it. Kept per
--- character in LoreForeverDB.heard = { ["Name-Realm"] = { [clip id] = time first heard } }. Quest dialogue isn't
--- kept: a quest giver speaks each time you open the page (Voice.OnQuestFrame).
+-- character in LoreForeverDB.heard = { ["Name-Realm"] = { [clip id] = time first heard } }. Quest dialogue pages
+-- are kept per page as "questtext:<qid>:<kind>" (LOR-2083) so hearing detail never silences progress or complete.
 local heardRev = 0
 local heardCacheAll, heardCacheWho, heardCacheTbl
 function Voice.HeardRevision() return heardRev end
@@ -2011,20 +2010,6 @@ function Voice.MarkHeard(id)
     t[id] = (time and time()) or 0
     heardRev = heardRev + 1
   end
-end
-
--- Quest pages that 0.7.0 kept as heard ("questtext:176:detail", "quest:176#detail") go, every character's: they
--- no longer mean anything, and they'd count as narrations in "Reset heard narrations". Voice.Init runs it.
-function Voice.ForgetQuestPages()
-  local all = type(LoreForeverDB) == "table" and LoreForeverDB.heard
-  for _, t in pairs(type(all) == "table" and all or {}) do
-    if type(t) == "table" then
-      for id in pairs(t) do
-        if type(id) == "string" and (id:find("^questtext:") or isQuestClip(id)) then t[id] = nil end
-      end
-    end
-  end
-  heardRev = heardRev + 1
 end
 
 -- Forget what this character has heard (Options' "Reset heard narrations"). Returns count forgotten and an undo snapshot.
@@ -2382,6 +2367,8 @@ local function questTitleOf(qid)
 end
 Voice.QuestTitle = questTitleOf
 
+function Voice.RepeatableQuestMode() return ns.RepeatControl.Mode() end
+
 function Voice.IsRepeatableQuest(qid)
   qid = tonumber(qid)
   if qid and qid <= 0 then return false end
@@ -2479,6 +2466,13 @@ local function stopExcludedQuest(qid)
     function(it) return tonumber(it.quest) == qid end
   )
 end
+
+local function stopAutoRepeatable()
+  stopAndPruneQueue(ns.RepeatControl.IsActiveAutoRepeatable,
+    function(it) return it.byItself == true and it.repeatable == true end)
+end
+function Voice.SetRepeatableQuestMode(mode) return ns.RepeatControl.SetMode(mode, stopAutoRepeatable) end
+function Voice.CycleRepeatableQuestMode() return ns.RepeatControl.Cycle(stopAutoRepeatable) end
 
 function Voice.SetQuestExcluded(qid, excluded)
   qid = tonumber(qid)
@@ -4372,7 +4366,7 @@ local function admitPage(qid, kind, target, closed, kept)
   if UI.playingId == target.id or UI.QueuedLine(target.id) then return end   -- playing or waiting already: never twice
   if autoPlayingNow() then UI.StopSolo() end   -- (a page that came by itself outside the list makes way; one in the list pauses: UI.Admit)
   local line = { id = target.id, key = target.story, quest = qid, label = target.label, target = target,
-    repeatable = target.repeatable == true or nil,
+    repeatable = target.repeatable == true,
     how = kind == "detail" and "newquest" or "handin" }
   if closed then
     -- It joins now, so the player sees it ("It still says Zephras Isle", Mike 11/11), and its turn waits out what is
@@ -4439,12 +4433,10 @@ function Voice.OnQuestFrame(kind, recorded, again)
   if not qid then return end
   Voice.questOpen = qid
   local isRepeatable = Voice.IsRepeatableQuest(qid)
-  if Voice.IsQuestExcluded(qid) or (S().skipRepeatableQuests == true and isRepeatable) then
-    return
-  end
+  local id = QUEST_PREFIX .. qid .. ":" .. kind
+  if Voice.IsQuestExcluded(qid) or ns.RepeatControl.ShouldSkipPage(id, isRepeatable, false) then return end
   local npcId, npcName = Voice.QuestNpc(qid, kind)
   if Voice.IsNpcMuted(npcId, npcName) then return end
-  local id = QUEST_PREFIX .. qid .. ":" .. kind
   if UI.playingId == id or UI.QueuedLine(id) then return end   -- playing or waiting already: never twice
   -- This quest's page before Continue may still speak: this one joins behind it (admitPage), and a page with nothing
   -- to play leaves it speaking (LOR-1480).
@@ -4455,7 +4447,7 @@ function Voice.OnQuestFrame(kind, recorded, again)
     if fresh then sayQuestPackHint(qid, kind) end
     return
   end
-  target.repeatable = isRepeatable and true or nil
+  target.repeatable = isRepeatable and true or false
   -- Nothing of a quest giver's plays yet: the NPC may still be greeting you. This page waits for that, then plays or
   -- queues, if it's still up. A quest giver already speaking: it queues behind (the greeting is over by its turn).
   local questSpeaking = UI.speaking and isQuestText(UI.playingId)
