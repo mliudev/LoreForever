@@ -109,8 +109,8 @@ class Failure(Exception):
 
 
 def sources(project: dict, version: str | None = None) -> list[str]:
-    """The release zips a project's folders come from ('from': one name, or a list; none for a bundle)."""
-    if project.get("bundle"):
+    """The release zips a project's folders come from ('from': one name, or a list; none for a bundle or packager_repo)."""
+    if project.get("bundle") or (project.get("packager_repo") and project.get("from") is None):
         return []
     names = [project["from"]] if isinstance(project["from"], str) else list(project["from"])
     return [s.format(v=version) for s in names] if version else names
@@ -190,6 +190,12 @@ def load_config(path: Path | None = None) -> list[dict]:
             raise Failure(f"{path.name}: {name}'s 'file' needs {{v}} for the version")
         if type(p.setdefault("bundle", False)) is not bool:
             raise Failure(f"{path.name}: {name}'s 'bundle' is true or false")
+        packager_repo = p.get("packager_repo")
+        if packager_repo is not None:
+            if not isinstance(packager_repo, str) or not re.fullmatch(r"[A-Za-z0-9._-]+/[A-Za-z0-9._-]+", packager_repo):
+                raise Failure(f"{path.name}: {name}'s 'packager_repo' must be 'owner/repo', not {packager_repo!r}")
+            if p["bundle"] or p.get("handover") or p.get("core") != "optional":
+                raise Failure(f"{path.name}: {name}: 'packager_repo' must be an optional non-bundle project without 'handover'")
         src = p.get("from")
         if p["bundle"]:
             if src is not None or p.get("handover") or not p.get("requires") or p.get("core") != "optional" or not (
@@ -197,6 +203,10 @@ def load_config(path: Path | None = None) -> list[dict]:
                     and re.fullmatch(r"LoreForever_Complete_\w+", str(p["folders"][0]))):
                 raise Failure(f"{path.name}: {name} is a bundle: one folder LoreForever_Complete_<narrator>, no 'from' "
                               "or 'handover', optional for the core, and the projects it brings in 'requires'")
+        elif packager_repo is not None:
+            if src is not None and not ((isinstance(src, str) and src.endswith(".zip")) or (isinstance(src, list) and src and all(
+                    isinstance(s, str) and s.endswith(".zip") for s in src) and len(set(src)) == len(src))):
+                raise Failure(f"{path.name}: {name}'s 'from' must be omitted or a release zip")
         elif not ((isinstance(src, str) and src.endswith(".zip")) or (isinstance(src, list) and src and all(
                 isinstance(s, str) and s.endswith(".zip") for s in src) and len(set(src)) == len(src))):
             raise Failure(f"{path.name}: {name}'s 'from' is a release zip, like LoreForever.zip, or a list of them")
@@ -243,8 +253,8 @@ def load_config(path: Path | None = None) -> list[dict]:
                 raise Failure(f"{path.name}: {name}'s 'r2_version' must be a non-empty string")
             if r2_ver in (".", "..") or "/" in r2_ver or "\\" in r2_ver or "{v}" in r2_ver or any(c.isspace() for c in r2_ver):
                 raise Failure(f"{path.name}: {name}'s 'r2_version' is invalid: {r2_ver!r}")
-            if p["bundle"] or language_project(p):
-                raise Failure(f"{path.name}: {name}: 'r2_version' is only for narration projects, not bundles or translations")
+            if p["bundle"] or language_project(p) or packager_repo is not None:
+                raise Failure(f"{path.name}: {name}: 'r2_version' is only for narration projects, not bundles, translations, or packager_repo")
             from_names = [src] if isinstance(src, str) else list(src)
             if any("{v}" in s for s in from_names):
                 raise Failure(f"{path.name}: {name}: 'r2_version' requires literal 'from' filenames without {{v}}")
@@ -637,7 +647,7 @@ def prepare(projects: list[dict], source_dir: Path, work: Path, version: str,
     packs = own_locale_packs()
     steps = []
     for p in projects:
-        if not p.get("id"):
+        if not p.get("id") or p.get("packager_repo"):
             continue
         if p.get("bundle"):
             if brings(p, every):
@@ -925,7 +935,7 @@ def cmd_upload(args) -> int:
     projects = load_config()
     todo = [
         p for p in projects
-        if p.get("id") and not p.get("paused") and language_project(p) == args.languages
+        if p.get("id") and not p.get("paused") and not p.get("packager_repo") and language_project(p) == args.languages
         and (not only_main or is_main_zip_project(p))
     ]
     if not todo:
@@ -1131,7 +1141,7 @@ def upload_narration(args, todo: list[dict], projects: list[dict], token: str, *
     is absent; one whose files match what was last sent is skipped."""
     now = now or datetime.now(timezone.utc)
     state = json.loads(Path(args.state).read_text(encoding="utf-8")) if args.state else load_state(STATE_FILE)
-    todo = [p for p in todo if not is_main_zip_project(p)]
+    todo = [p for p in todo if not is_main_zip_project(p) and not p.get("packager_repo")]
     has_r2_version = any(p.get("r2_version") for p in todo)
     newest = "narration-manifest"
     with tempfile.TemporaryDirectory() as tmp:
