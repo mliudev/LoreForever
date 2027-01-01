@@ -2217,7 +2217,7 @@
       "requires": [],
       "id": 1915659,
       "slug": "lore-forever-traditional-chinese-narration",
-      "live": false,
+      "live": true,
       "min_days": 1
     },
     {
@@ -2231,7 +2231,7 @@
       "requires": [],
       "id": 1915664,
       "slug": "lore-forever-russian-narration",
-      "live": false,
+      "live": true,
       "min_days": 1
     }
   ]
