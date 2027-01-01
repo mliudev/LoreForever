@@ -3,11 +3,11 @@
 
 local _, ns = ...
 ns.Notes = {
-  version = "1.46.0",
-  released = "2026-12-31",
+  version = "1.47.0",
+  released = "2027-01-01",
   items = {
-    { "", "Corrected lore in 1 entry.", "" },
-    { "", "Corrected lore in 3 entries.", "" },
-    { "Easier voice downloads in every language", "non-English players now get direct language-matched links to loreforeverwow.com/downloads, dimmed story download buttons, and accurate narrator pack status in Options.", "Easier voice downloads in every language:" },
+    { "Play-once repeatable quests and 3-state repeat control", "click the repeat icon to cycle between play-once, never auto-play, and always auto-play, automatically skipping repeatable quests you have already heard.", "Play-once repeatable quests and 3-state repeat control:" },
+    { "Upgraded Ironforge Dwarf voices and lighter quest packs", "refreshed Bronzebeard Dwarf narration, filled voice catalog and quest-giver gaps, and trimmed low-value quest clips to shrink download sizes.", "Upgraded Ironforge Dwarf voices and lighter quest packs:" },
+    { "Fresh community lore and UI translations", "added 113 community-contributed lines, a lore accuracy correction, and updated UI translations across six languages.", "Fresh community lore and UI translations:" },
   },
 }

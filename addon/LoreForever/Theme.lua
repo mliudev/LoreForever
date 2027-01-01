@@ -2643,7 +2643,7 @@ end
 
 local PILL_SIGN_CLASSIC = { [24] = 12, [18] = 10 }
 
-local function setClassicPill(p, playing, canAdd, queued, canPlay)
+local function setClassicPill(p, playing, canAdd, queued, canPlay, repeatMode)
   if playing ~= nil then p.playing = playing end
   if canAdd ~= nil then p.canAdd = canAdd end
   if queued ~= nil then p.queued = queued end
@@ -2652,56 +2652,34 @@ local function setClassicPill(p, playing, canAdd, queued, canPlay)
   local offer = p.offer and not p.playing
   local hasPlay = p.playing or p.canPlay ~= false or (offer and true or false)
   local hasAdd = p.canAdd and true or false
+  local repOff = ns.RepeatControl and ns.RepeatControl.Layout(p, hasPlay and not offer, repeatMode) or 0
   local two = hasPlay and hasAdd
-  local w = two and 2 * p.half or p.half
-  p:SetSize(w, h)
-  p.w = w
-  p.play:ClearAllPoints()
-  p.play:SetPoint("TOPLEFT")
-  p.play:SetWidth(p.half)
-  p.play:SetShown(hasPlay and not offer)
-  p.get:ClearAllPoints()
-  p.get:SetPoint("TOPLEFT")
-  p.get:SetShown(offer and true or false)
-  p.add:ClearAllPoints()
-  p.add:SetPoint("TOPRIGHT")
-  p.add:SetShown(hasAdd)
+  local pillW = two and 2 * p.half or p.half
+  local w = repOff + pillW
+  p:SetSize(w, h); p.w = w
+  p.play:ClearAllPoints(); p.play:SetPoint("TOPLEFT", repOff, 0); p.play:SetWidth(p.half); p.play:SetShown(hasPlay and not offer)
+  p.get:ClearAllPoints(); p.get:SetPoint("TOPLEFT", repOff, 0); p.get:SetShown(offer and true or false)
+  p.add:ClearAllPoints(); p.add:SetPoint("TOPRIGHT"); p.add:SetShown(hasAdd)
   p.play.icon = p.playing and "stop" or "play"
-
-  local fl, fm, fr = p.fill[1], p.fill[2], p.fill[3]
-  local el, em, er = p.edge[1], p.edge[2], p.edge[3]
-  for _, t in ipairs({ fl, el }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT"); t:SetSize(r, h) end
+  local fl, fm, fr, el, em, er = p.fill[1], p.fill[2], p.fill[3], p.edge[1], p.edge[2], p.edge[3]
+  for _, t in ipairs({ fl, el }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT", repOff, 0); t:SetSize(r, h) end
   for _, t in ipairs({ fr, er }) do t:ClearAllPoints(); t:SetPoint("TOPRIGHT"); t:SetSize(r, h) end
-  for _, t in ipairs({ fm, em }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT", r, 0); t:SetPoint("BOTTOMRIGHT", -r, 0) end
-  local run = w > h
-  p.divider:ClearAllPoints()
-  p.divider:SetSize(1, math.floor(h * 0.47 + 0.5))
-  p.divider:SetPoint("CENTER", p, "LEFT", p.half, 0)
-
+  for _, t in ipairs({ fm, em }) do t:ClearAllPoints(); t:SetPoint("TOPLEFT", repOff + r, 0); t:SetPoint("BOTTOMRIGHT", -r, 0) end
+  local run = pillW > h
+  p.divider:ClearAllPoints(); p.divider:SetSize(1, math.floor(h * 0.47 + 0.5)); p.divider:SetPoint("CENTER", p, "LEFT", repOff + p.half, 0)
   local C = T.color
   local edge, fill, sign
-  if p.stone then
-    edge, fill, sign = p.hover and C.rimHover or C.rim, C.button, C.gold
-  else
-    local o = C.inkAccent
-    edge, sign = p.hover and o or C.inkRim, o
-    fill = p.hover and { o[1], o[2], o[3], 0.08 } or nil
-  end
-  for _, t in ipairs(p.fill) do
-    if fill then pillTint(t, fill, t.file) else t:Hide() end
-  end
+  if p.stone then edge, fill, sign = p.hover and C.rimHover or C.rim, C.button, C.gold
+  else local o = C.inkAccent; edge, sign, fill = p.hover and o or C.inkRim, o, p.hover and { o[1], o[2], o[3], 0.08 } or nil end
+  for _, t in ipairs(p.fill) do if fill then pillTint(t, fill, t.file) else t:Hide() end end
   if not run then fm:Hide() end
   local ll, lm, lr = p.lit[1], p.lit[2], p.lit[3]
   for _, t in ipairs(p.lit) do t:Hide() end
   if p.playing then
-    ll:ClearAllPoints(); ll:SetPoint("TOPLEFT"); ll:SetSize(r, h); pillTint(ll, C.newMark, ll.file)
-    local reach = two and p.half or w - r
-    if reach > r then
-      lm:ClearAllPoints(); lm:SetPoint("TOPLEFT", r, 0); lm:SetSize(reach - r, h); pillTint(lm, C.newMark)
-    end
-    if not two then
-      lr:ClearAllPoints(); lr:SetPoint("TOPRIGHT"); lr:SetSize(r, h); pillTint(lr, C.newMark, lr.file)
-    end
+    ll:ClearAllPoints(); ll:SetPoint("TOPLEFT", repOff, 0); ll:SetSize(r, h); pillTint(ll, C.newMark, ll.file)
+    local reach = two and p.half or pillW - r
+    if reach > r then lm:ClearAllPoints(); lm:SetPoint("TOPLEFT", repOff + r, 0); lm:SetSize(reach - r, h); pillTint(lm, C.newMark) end
+    if not two then lr:ClearAllPoints(); lr:SetPoint("TOPRIGHT"); lr:SetSize(r, h); pillTint(lr, C.newMark, lr.file) end
   end
   for _, t in ipairs(p.edge) do pillTint(t, edge, t.file) end
   if not run then em:Hide() end
@@ -2726,6 +2704,7 @@ local function createClassicPill(parent, h, stone)
   local p = CreateFrame("Frame", nil, parent)
   p.h, p.half, p.stone, p._classicPill = h, h >= 24 and 28 or 22, stone and true or false, true
   p:SetSize(2 * p.half, h)
+  if ns.RepeatControl then ns.RepeatControl.Attach(p, h >= 24 and 24 or 20, true) end
   local disc = T.HasTexture(T.DISC) and T.DISC or nil
   local function piece(layer, sub, file, left, right)
     local t = p:CreateTexture(nil, layer, nil, sub)
@@ -2816,6 +2795,7 @@ function T.Pill(parent, h, stone)
   p.h, p.half, p.stone = ph, playW, stone and true or false
   p.playW, p.addW, p.gap = playW, addW, gap
   p:SetSize(playW + gap + addW, ph)
+  if ns.RepeatControl then ns.RepeatControl.Attach(p, addW, false) end
   local disc = T.HasTexture(T.DISC) and T.DISC or nil
 
   local function miniPlaque(w, style, hlColor)
@@ -2913,10 +2893,8 @@ end
 -- Sets a pill's state (any argument left out keeps what it was): playing, canAdd (the + is there at all), queued
 -- (the + is a tick) and canPlay (the play half is there; a row that can only be queued has none), then lays it out and
 -- colours it.
-function T.SetPill(p, playing, canAdd, queued, canPlay)
-  if p._classicPill or classicButtons() then
-    return setClassicPill(p, playing, canAdd, queued, canPlay)
-  end
+function T.SetPill(p, playing, canAdd, queued, canPlay, repeatMode)
+  if p._classicPill or classicButtons() then return setClassicPill(p, playing, canAdd, queued, canPlay, repeatMode) end
   if playing ~= nil then p.playing = playing end
   if canAdd ~= nil then p.canAdd = canAdd end
   if queued ~= nil then p.queued = queued end
@@ -2924,22 +2902,13 @@ function T.SetPill(p, playing, canAdd, queued, canPlay)
   local offer = p.offer and not p.playing
   local hasPlay = (p.playing or p.canPlay ~= false or offer) and true or false
   local hasAdd = p.canAdd and true or false
+  local repOff = ns.RepeatControl and ns.RepeatControl.Layout(p, hasPlay and not offer, repeatMode) or 0
   local two = hasPlay and hasAdd
-  local w = two and (p.playW + p.gap + p.addW) or (hasAdd and not hasPlay and p.addW) or p.playW
-  p:SetSize(w, p.h)
-  p.w = w   -- (its width, for callers laying text out beside it)
-  p.play:ClearAllPoints()
-  p.play:SetPoint("TOPLEFT")
-  p.play:SetSize(p.playW, p.h)
-  p.play:SetShown(hasPlay and not offer)
-  p.get:ClearAllPoints()
-  p.get:SetPoint("TOPLEFT")
-  p.get:SetSize(p.playW, p.h)
-  p.get:SetShown(offer and true or false)
-  p.add:ClearAllPoints()
-  p.add:SetPoint(two and "TOPRIGHT" or "TOPLEFT")
-  p.add:SetSize(p.addW, p.h)
-  p.add:SetShown(hasAdd)
+  local w = repOff + (two and (p.playW + p.gap + p.addW) or (hasAdd and not hasPlay and p.addW) or p.playW)
+  p:SetSize(w, p.h); p.w = w
+  p.play:ClearAllPoints(); p.play:SetPoint("TOPLEFT", repOff, 0); p.play:SetSize(p.playW, p.h); p.play:SetShown(hasPlay and not offer)
+  p.get:ClearAllPoints(); p.get:SetPoint("TOPLEFT", repOff, 0); p.get:SetSize(p.playW, p.h); p.get:SetShown(offer and true or false)
+  p.add:ClearAllPoints(); p.add:SetPoint(two and "TOPRIGHT" or "TOPLEFT", two and 0 or repOff, 0); p.add:SetSize(p.addW, p.h); p.add:SetShown(hasAdd)
   p.play.icon = p.playing and "stop" or "play"
 
   local C = T.color

@@ -1,14 +1,6 @@
 local P = LoreForeverPacks.Begin("LoreForever_Voice_Default_MoreQuests0")
 P.transportVersion = 1
 P.transport = {}
-P.transport["quest:1050"] = {
-  hash = "a604c0",
-  fullHash = "a604c0",
-  text = "Mythology of the Titans. In Ironforge, Librarian Mae Paledust seeks Mythology of the Titans, a book said to have rested in Tirisfal's old Monastery. Its study may show what the past can teach about the unknown ahead. Before trouble came to Lordaeron, the old Monastery in Tirisfal Glades kept a library of knowledge. Mae asks you to bring her a book called Mythology of the Titans. It is said to be there, and she hopes its study will uncover secrets of the past.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_1050-ddeca75b7e3ba392dbb0/1-0000.mp3", duration = 39.7322449, start = 0},
-  },
-}
 P.transport["quest:106"] = {
   hash = "71637f",
   fullHash = "71637f",
@@ -65,28 +57,12 @@ P.transport["quest:112"] = {
     {file = "Audio/Transport/full_quest_112-86c855c56718ea7cfd5d/1-0000.mp3", duration = 62.1714286, start = 0},
   },
 }
-P.transport["quest:1136"] = {
-  hash = "d355c4",
-  fullHash = "d355c4",
-  text = "Frostmaw. In the Alterac Mountains, a rare yeti hunt calls you far from home. Melor Stonehoof sends you after Frostmaw and awaits his mane in Thunder Bluff. Melor Stonehoof sends you far from home to hunt Frostmaw in the Alterac Mountains. The yeti’s white coat blends with the mountain snow, and he rarely shows himself. Melor gives you a scroll explaining how to lure him. Bring Frostmaw’s mane back to Melor in Thunder Bluff, and your journey will be complete.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_1136-7ca5eed6620d90b6b9d2/1-0000.mp3", duration = 30.4587755, start = 0},
-  },
-}
 P.transport["quest:114"] = {
   hash = "292bc5",
   fullHash = "292bc5",
   text = "The Escape. Maybell Maclure seeks a way to leave her family and meet Tommy Joe Stonefield. You bring her William Pestle's Invisibility Liquor, brewed with crystal kelp gathered across the region. The Maclures and Stonefields have feuded for generations, leaving no room for courtship. Gramma Stonefield asks William Pestle, an alchemist at the Lion's Pride Inn in Goldshire, for help. Crystal kelp from nearby lakes gives Pestle what he needs to brew Invisibility Liquor. The brew can hide Maybell's escape from the Maclure homestead.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_114-f1a6c14b05fd89815cad/1-0000.mp3", duration = 34.4816327, start = 0},
-  },
-}
-P.transport["quest:1164"] = {
-  hash = "e27851",
-  fullHash = "e27851",
-  text = "To Steal From Thieves. Genavie Callow in Undercity asks you to confront the Dabyrie family at their farmstead in Arathi. Her grievance turns a dispute over stolen belongings into a demand for vengeance. Genavie Callow says the plague took her family and the war left her estate looted and burned. She accuses Kenata and her children of taking the few belongings she still treasured. Now she asks you to bring her the heads of Kenata, Fardel, and Marcel Dabyrie from the Dabyrie Farmstead in Arathi.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_1164-b7048938af95017d43dd/1-0000.mp3", duration = 34.7167347, start = 0},
   },
 }
 P.transport["quest:1174"] = {
@@ -103,14 +79,6 @@ P.transport["quest:123"] = {
   text = "The Collector. In Elwynn Forest, gold shipments leave the abandoned mines under cover of gnoll raids. An intercepted dispatch names their overseer as 'The Collector' and points to an organized operation near Stormwind's garrison. Riverpaw gnolls in western Elwynn Forest carry a parchment called the Gold Pickup Schedule. It sets dates and times for gold taken from local mines. The intercepted note directs each shipment to an overseer known only as 'The Collector.' At the Lion's Pride Inn, Marshal Dughan learns that gold is still being mined and moved. Official mines across Elwynn have been closed for months because of gnoll attacks, kobold infestations, and roaming bandits. Gnolls with shipping schedules point to an organized criminal network stealing the kingdom's wealth.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_123-ab8b9a197597a0daa90d/1-0000.mp3", duration = 57.8089796, start = 0},
-  },
-}
-P.transport["quest:1265"] = {
-  hash = "0efff2",
-  fullHash = "0efff2",
-  text = "The Missing Diplomat. Elling sends you to find Private Hendel, and a local officer fears the reason may be troubling. Hendel was stationed at Sentry Point, the first tower outside Theramore, where you are asked to seek signs of him. A local officer knows Private Hendel and says he was stationed at Sentry Point, the first tower outside Theramore. The officer fears Elling sent you there first because your business may be troubling. Tell the officer what you can share. The watch must protect these lands, so any disturbance matters.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_1265-3f5c8230019bc2a48bb4/1-0000.mp3", duration = 38.7918367, start = 0},
   },
 }
 P.transport["quest:1462"] = {
@@ -279,14 +247,6 @@ P.transport["quest:1521"] = {
   text = "Call of Earth. In Mulgore, a young tauren shaman returns to Camp Narache bearing a gift from the earth. The Earth Sapta lets the initiate speak with a spirit and receive raw stone, beginning the path through the four elements. After drinking the Earth Sapta, you meet the Minor Manifestation of Earth on the crags near Red Cloud Mesa. The spirit gives you Rough Quartz, a plain stone that marks your pact with the element and its endurance. Patience and strength are the virtues earth demands. Through mutual respect, the spirit promises harmony with the land. At Camp Narache, Seer Ravenfeather shapes the gifted quartz into your first Earth Totem. More than a mark of status, it is a lasting anchor for body and spirit. Through this carved focus, you channel the earth’s grounding and protective magic. It is your first true step along the fourfold elemental path.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_1521-8686295aa739de73c74e/1-0000.mp3", duration = 53.6032653, start = 0},
-  },
-}
-P.transport["quest:1522"] = {
-  hash = "16ab73",
-  fullHash = "16ab73",
-  text = "Call of Fire. A shaman sees your strength in earth and sends you north to Kranal Fiss. There, you can learn the ways of fire. Kranal Fiss lives north of the Crossroads. The shaman says he is easy to find, but warns you not to go too far, lest you reach the elves' lands.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_1522-50e3299e315d8e5bcd0a/1-0000.mp3", duration = 14.9681633, start = 0},
   },
 }
 P.transport["quest:1581"] = {
@@ -593,14 +553,6 @@ P.transport["quest:1885"] = {
     {file = "Audio/Transport/full_quest_1885-ecd0c553439bb5ff61df/1-0000.mp3", duration = 51.1738776, start = 0},
   },
 }
-P.transport["quest:1947"] = {
-  hash = "a13542",
-  fullHash = "a13542",
-  text = "Journey to the Marsh. Your class sends you to Dustwallow Marsh, where Tabetha’s knowledge can help you earn your wand. West of Theramore and just north of the Stonemaul Ruins, Tabetha lives in a cottage. Your class asks you to speak with the hermit and learn from her vast knowledge.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_1947-aab460ede8674487f5fe/1-0000.mp3", duration = 16.64, start = 0},
-  },
-}
 P.transport["quest:21"] = {
   hash = "57a1eb",
   fullHash = "57a1eb",
@@ -689,22 +641,6 @@ P.transport["quest:234"] = {
     {file = "Audio/Transport/full_quest_234-374fc1fc7573a1001d62/1-0000.mp3", duration = 39.68, start = 0},
   },
 }
-P.transport["quest:2360"] = {
-  hash = "33351c",
-  fullHash = "33351c",
-  text = "Mathias and the Defias. In Westfall, SI:7 has found the Defias unusually active. You are sent to Agent Kearnen near an abandoned Alliance watch tower for a debriefing. The Defias have seized an abandoned Alliance watch tower southeast of Sentinel Hill. SI:7 reports they use it as a base to smuggle goods from the Redridge supply route. You are sent to Westfall to find Agent Kearnen, hidden near the tower, and hear her debriefing.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_2360-3dee3a2d5f51018d26b3/1-0000.mp3", duration = 29.6489796, start = 0},
-  },
-}
-P.transport["quest:2383"] = {
-  hash = "224cec",
-  fullHash = "224cec",
-  text = "Simple Parchment. A message waits for you in the Valley of Trials, sent while you were away. Frang, your class trainer, is outside the Den. The parchment asks you to read its words and speak with Frang. Your class trainer waits outside the Den in the Valley of Trials.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_2383-3454ba74c899d2cd301e/1-0000.mp3", duration = 14.9942857, start = 0},
-  },
-}
 P.transport["quest:239"] = {
   hash = "e93faa",
   fullHash = "e93faa",
@@ -783,30 +719,6 @@ P.transport["quest:282"] = {
   text = "Senir's Observations. Grelin Whitebeard sends you east to Kharanos with his report for his brother Senir. Troggs have overrun the tunnel from Coldridge Valley, where Mountaineer Thalos guards the way. Grelin Whitebeard's report tells of Frostmane troll activity around Coldridge Valley. The trolls stole his journal, and you recovered it. Grelin judged the findings too important for an inexperienced apprentice to carry. So he entrusts the report to you, to deliver directly to his brother Senir in Kharanos. Troggs have overrun the eastern tunnel from Coldridge Valley into the rest of Dun Morogh. Mountaineer Thalos guards the entrance to keep civilians from danger. He lets travelers through only when they carry urgent official business.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_282-18a2d4bf516af954879f/1-0000.mp3", duration = 51.3044898, start = 0},
-  },
-}
-P.transport["quest:284"] = {
-  hash = "32b735",
-  fullHash = "32b735",
-  text = "The Search Continues. The search for the Menethil Statuette continues among nearby Murloc hovels. These shelters hold no sign of it, so you turn to two more. You search this cluster of Murloc hovels, but find no trace of the Menethil Statuette. Two nearby shelters to the north and northeast may hold clues.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_284-d263bc1e6259f5af3ca4/1-0000.mp3", duration = 18.8865306, start = 0},
-  },
-}
-P.transport["quest:285"] = {
-  hash = "205b07",
-  fullHash = "205b07",
-  text = "Search More Hovels. Among the Murloc hovels, you have found no sign of the Menethil Statuette. So you press farther north, seeking the next clue. You believe the Menethil Statuette lies in one of the hovels to the north. So you continue your search among the Murloc dwellings.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_285-06bc30c6d9c93a850634/1-0000.mp3", duration = 17.0057143, start = 0},
-  },
-}
-P.transport["quest:286"] = {
-  hash = "4ec4ac",
-  fullHash = "4ec4ac",
-  text = "Return the Statuette. Karl Boran in Menethil Harbor needs the Menethil Statuette brought back. It was found inside a barrel pulled from the muck, and its return will ease the Blind Princess's captain. The statuette lay packed in fine straw inside the barrel. It shows a young, long-haired Paladin raising a hammer. Karl Boran in Menethil Harbor is waiting for it. The Blind Princess's captain will be relieved to know the cargo is safe.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_286-d6e0b87c3d5733f3c5d7/1-0000.mp3", duration = 28.4473469, start = 0},
   },
 }
 P.transport["quest:287"] = {
@@ -2593,22 +2505,6 @@ P.transport["quest:6395"] = {
     {file = "Audio/Transport/full_quest_6395-dd4ca1633415c5ddee4e/1-0000.mp3", duration = 76.0163265, start = 0},
   },
 }
-P.transport["quest:65601"] = {
-  hash = "da33e9",
-  fullHash = "da33e9",
-  text = "Love Hurts. Gan'rul sends you along Orgrimmar's main drag to find Magar. His longing for Krilge may reveal the object Gan'rul needs to lure an incubus into the world. East of the Cleft of Shadow, Magar longs for Krilge to return. He asks you to search for something precious. Bring that object to Gan'rul, who needs a token of love and devotion to summon an incubus.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_65601-30d10c4938ad0a752cb1/1-0000.mp3", duration = 22.9355102, start = 0},
-  },
-}
-P.transport["quest:65610"] = {
-  hash = "daaa0e",
-  fullHash = "daaa0e",
-  text = "Wish You Were Here. A mooncloth maker in Ashenvale asks you to find Krilge, who vanished while guarding civilians. His comrades call him a deserter, but the maker believes he held his post. A mooncloth maker met Krilge while making mooncloth in Ashenvale. Krilge was stationed there to protect civilians, then disappeared. They often met at Fallen Sky Lake, until aggressive bog beasts overran it. The maker still hopes to learn what became of him. You are asked to search Fallen Sky Lake and report your findings to Gan'rul Bloodeye in Orgrimmar. Krilge's comrades have stopped looking for him. Perhaps the lake still holds a sign of what became of him.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_65610-20f29e9d59d8560e6a66/1-0000.mp3", duration = 41.0383673, start = 0},
-  },
-}
 P.transport["quest:7"] = {
   hash = "778bdf",
   fullHash = "778bdf",
@@ -2857,28 +2753,12 @@ P.transport["quest:775"] = {
     {file = "Audio/Transport/full_quest_775-574303d537e7ac07d850/1-0000.mp3", duration = 56.0065306, start = 0},
   },
 }
-P.transport["quest:7792"] = {
-  hash = "f26c51",
-  fullHash = "f26c51",
-  text = "A Donation of Wool. In Darnassus, wool cloth is gathered to support the city's stores. Your sixty pieces earn recognition for your generosity. Darnassus needs sixty pieces of wool cloth from you. Others across the realm are expected to provide the rest of its stores. Your donation earns full recognition for your generosity.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_7792-053fa52bcb0de330def5/1-0000.mp3", duration = 23.562449, start = 0},
-  },
-}
 P.transport["quest:780"] = {
   hash = "1b24ef",
   fullHash = "1b24ef",
   text = "The Battleboars. At Camp Narache, young tauren hunt battleboars to guard their lands and feed the tribe's youth. East of Red Cloud Mesa, Brambleblade Ravine lies in Bristleback quilboar hands. Tensions between the Shu'halo and the quilboar have grown into open war. The Bristlebacks train vicious battleboars to test tauren borders and trouble their old hunting grounds. Left unchecked, the beasts endanger game trails and Camp Narache alike. Hunting keeps the tauren safe and feeds the tribe. Grull Hawkwind asks the young hunters to bring back the battleboars' snouts and flanks. Even these beasts, trained by quilboar hands, are put to use. Their meat and gristle go into stew for the tribe's youth, turning a quilboar weapon into food for the next generation of tauren defenders.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_780-b1873c92061c4381db56/1-0000.mp3", duration = 44.5910204, start = 0},
-  },
-}
-P.transport["quest:7802"] = {
-  hash = "a09841",
-  fullHash = "a09841",
-  text = "A Donation of Wool. At Ironforge, wool donations help support its stores. Sixty pieces bring full recognition for your generosity. Ironforge asks you for sixty pieces of wool cloth. Its stores need only that much from you. Others are expected to give enough to support the drive.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_7802-0477d10f7f86556e9447/1-0000.mp3", duration = 20.7412245, start = 0},
   },
 }
 P.transport["quest:781"] = {
@@ -2889,60 +2769,12 @@ P.transport["quest:781"] = {
     {file = "Audio/Transport/full_quest_781-3319b5890bb0ef3d986b/1-0000.mp3", duration = 41.1167347, start = 0},
   },
 }
-P.transport["quest:78127"] = {
-  hash = "faa798",
-  fullHash = "faa798",
-  text = "The Dalaran Digest. The librarian asks you to bring magical works for the collection. Each book adds knowledge to the library. The librarian welcomes magical works that may benefit the library. You bring a book to join the collection, helping its knowledge grow.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_78127-599ff7d97fcd8e09b3e7/1-0000.mp3", duration = 18.6514286, start = 0},
-  },
-}
-P.transport["quest:78142"] = {
-  hash = "230181",
-  fullHash = "230181",
-  text = "Bewitchments and Glamours. A library is seeking magical works for its shelves. You can help its keepers widen their knowledge by bringing in books that may benefit the collection. Bring magical works to the library, where each addition can broaden what its keepers know.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_78142-649e92444cdfec7a35f8/1-0000.mp3", duration = 18.442449, start = 0},
-  },
-}
-P.transport["quest:78146"] = {
-  hash = "db5a79",
-  fullHash = "db5a79",
-  text = "Goaz Scrolls. The librarian asks you to bring Goaz Scrolls for the collection. Your contribution adds to the library’s knowledge. The librarian thanks you for contributing Goaz Scrolls. More magical works could help the library too, and the librarian welcomes them.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_78146-80c575f8b77fa0739c62/1-0000.mp3", duration = 17.7893878, start = 0},
-  },
-}
-P.transport["quest:7820"] = {
-  hash = "4cbef8",
-  fullHash = "4cbef8",
-  text = "A Donation of Wool. Thunder Bluff seeks wool cloth, and you can earn its full recognition by giving sixty pieces. Other donors are expected to bring enough supplies to support the drive. Thunder Bluff is gathering wool cloth. Give sixty pieces to earn full recognition for your generosity. Other donors in the realm are expected to bring enough to support the drive.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_7820-ffc464a5afd560efc453/1-0000.mp3", duration = 25.5477551, start = 0},
-  },
-}
-P.transport["quest:7826"] = {
-  hash = "3bc418",
-  fullHash = "3bc418",
-  text = "A Donation of Wool. In Orgrimmar, A Donation of Wool asks for help gathering cloth. The city has wool in its stores and expects more donors to bring in enough for the drive. Orgrimmar asks you to give sixty pieces of wool cloth. In return, the city promises recognition. Its stores already hold some wool, and other donors are expected to help support the drive.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_7826-b24eecd8fd6015c5911f/1-0000.mp3", duration = 25.7044898, start = 0},
-  },
-}
 P.transport["quest:783"] = {
   hash = "6ff10a",
   fullHash = "6ff10a",
   text = "A Threat Within. In Northshire Valley, volunteers answer Stormwind's call as local defenses falter. At Northshire Abbey, Marshal McBride directs the response, and you begin serving on the threatened grounds. Northshire Valley once gave people quiet for prayer, farming, and monastic study. Now it is Elwynn Forest's first defense against unrest at home. Few guards remain nearby, so the Stormwind Guard calls on each willing volunteer who reaches the abbey. Trouble spreads across the surrounding countryside. From Northshire Abbey, Marshal McBride directs the valley's defenses as danger grows. Bandits, vermin, and pests from below ground threaten the people nearby. You begin by clearing the ground around the abbey, where these threats press close to the valley's defenders and the place they protect.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_783-db16af35bd43285b6fb0/1-0000.mp3", duration = 55.3273469, start = 0},
-  },
-}
-P.transport["quest:7833"] = {
-  hash = "d2dbe4",
-  fullHash = "d2dbe4",
-  text = "A Donation of Wool. A Darkspear troll gathers wool donations, and your sixty pieces of Wool Cloth join a larger collection. The Darkspear trolls are gathering Wool Cloth to replenish their stores. The collector can take your sixty pieces now, while help from others is expected to complete the collection.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_7833-ed4fad04b75a2963bfc6/1-0000.mp3", duration = 22.3346939, start = 0},
   },
 }
 P.transport["quest:784"] = {
@@ -3161,14 +2993,6 @@ P.transport["quest:837"] = {
     {file = "Audio/Transport/full_quest_837-20beaeb502916539239e/1-0000.mp3", duration = 72.8032653, start = 0},
   },
 }
-P.transport["quest:8373"] = {
-  hash = "d34e27",
-  fullHash = "d34e27",
-  text = "The Power of Pine. During Hallow’s End, Sergeant Hartman asks you to clear Forsaken stink bombs from Southshore. A pine-scented cleaner helps keep the village clean. During Hallow’s End, the Forsaken foul Southshore with stink bombs. The bombs mar the celebration of liberation. Sergeant Hartman asks you to remove any that have landed in the village with a Stink Bomb Cleaner.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_8373-6fc1b9fb9a54c7f2db95/1-0000.mp3", duration = 22.9877551, start = 0},
-  },
-}
 P.transport["quest:84"] = {
   hash = "a14f26",
   fullHash = "a14f26",
@@ -3217,14 +3041,6 @@ P.transport["quest:861"] = {
     {file = "Audio/Transport/full_quest_861-8cf1ae6e21659e19593e/1-0000.mp3", duration = 73.5085714, start = 0},
   },
 }
-P.transport["quest:86576"] = {
-  hash = "baa357",
-  fullHash = "baa357",
-  text = "Bloodfury Trinkets. Mor'rogal asks you to bring him sunstones from the Bloodfury harpies in the Charred Vale. He says they are bound to the lights of the skies. The Bloodfury harpies gather shiny things, among them golden-yellow sunstones. Mor'rogal is up on the hills above you and has mentioned using them. He asks you to bring him any Glittering Sunstones you find. Mor'rogal says sunstones reflect the sun's majesty. They can adorn shrines and homes with small motes of light. At night, the moon lends them its silver beauty. To him, they recall a bond with the lights of the skies.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_86576-80a6d6ac05660c4c6bc7/1-0000.mp3", duration = 36.9893878, start = 0},
-  },
-}
 P.transport["quest:86667"] = {
   hash = "74b1c3",
   fullHash = "74b1c3",
@@ -3255,14 +3071,6 @@ P.transport["quest:87288"] = {
   text = "Soft Saber Pelts. Across Azeroth, Soft Saber Pelts come from cats that threaten travelers on the roads. Their thick coats make warm blankets and shawls. Saber cats prowl the roads used by couriers, merchants, and lone travelers across Azeroth. People may admire their grace, yet growing numbers near trade routes bring sudden attacks. Hunters keep those roads safe for everyone who depends on them. The hunt yields more than pelts. Frontier camps value saber cats’ dense coats for their warmth and strength. Skilled hands make the pelts into shawls and heavy blankets, giving shelter from harsh weather.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_87288-d31616fc66244e4696cc/1-0000.mp3", duration = 32.8097959, start = 0},
-  },
-}
-P.transport["quest:87491"] = {
-  hash = "28f0db",
-  fullHash = "28f0db",
-  text = "Spark of Freedom. The fire elemental has spent its strength in a blazing display. The Dark Irons held its attention, and the rest of the group is relieved it never turned on them. The fire elemental's display leaves the onlooker amazed, then relieved when the creature runs out of strength. The Dark Irons had drawn its attention. Had it turned on the rest of the group, they too could have been in danger.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_87491-ab4fb364890956a99c16/1-0000.mp3", duration = 25.9395918, start = 0},
   },
 }
 P.transport["quest:88"] = {
@@ -3335,22 +3143,6 @@ P.transport["quest:91294"] = {
   text = "Touring the Grounds. Breton asks you to walk Bandarion Keep after the murloc attacks come under control. Meeting Danitha Morr is your first step toward settling among the residents. Breton asks you to meet Bandarion Keep’s residents and look around the stronghold. Once you have finished, Danitha Morr can help you settle in. The keep is still small, but its people call it home. Danitha Morr introduces herself as the closest thing Bandarion Keep has to a commander. She welcomes those seeking fellowship with people still loyal to the Light. The keep needs help before it can be fully established.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_91294-9a3f825f12bc30e921f2/1-0000.mp3", duration = 37.1722449, start = 0},
-  },
-}
-P.transport["quest:91316"] = {
-  hash = "0123ec",
-  fullHash = "0123ec",
-  text = "Making Repairs. At the fortress, a shortage of building materials has made restoration difficult. You are sent to Shadowvale to search for lumber. Shadowvale is a ruined village in the Whispering Forest, southwest of the fortress. Search an old root cellar in one of its buildings for usable materials. The fortress lies far from settled lands, so bringing in supplies is difficult. Its repairs depend on what can be found there.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_91316-d863a05d3b3a8fdca016/1-0000.mp3", duration = 25.7567347, start = 0},
-  },
-}
-P.transport["quest:91317"] = {
-  hash = "542b02",
-  fullHash = "542b02",
-  text = "The Tarnished. At Shadowvale in Tirisfal Glades, the Tarnished threaten a fledgling order's place among the Forsaken. Their attacks deepen mistrust and put the order's future at risk. Some risen still bear prejudices from their former lives, and now attack their fellow Forsaken. The Tarnished have gathered at Shadowvale, southwest of here. Their violence must end, and Commander Rudolph Gelhardt’s head must be brought back. The Tarnished’s attacks give those who distrust the order more reason to turn against it. Stopping them may help the order earn a place among the Forsaken. Acceptance could still take years or decades.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_91317-ea378faa2b0b6052883e/1-0000.mp3", duration = 47.8040816, start = 0},
   },
 }
 P.transport["quest:916"] = {
@@ -3521,14 +3313,6 @@ P.transport["quest:918"] = {
     {file = "Audio/Transport/full_quest_918-8bb726568662029bdc7c/1-0000.mp3", duration = 73.9787755, start = 0},
   },
 }
-P.transport["quest:91899"] = {
-  hash = "5820fb",
-  fullHash = "5820fb",
-  text = "A Sealed Crate. Trade handlers seek lost cargo as bandits disrupt the roads. You can recover sealed crates from the wilderness and outlaw camps to help keep supplies moving. Highway crime has risen of late. Organized bandits and rogue thieves prey on trade routes, ambushing wagons, pack trains, and lone couriers. Their cargo is scattered across wilderness roads or carried off to outlaw camps. These raids threaten the supply lines between settlements. Traders and cargo handlers rely on independent adventurers to recover lost freight and keep supplies moving. Sealed crates rescued from bandits or found abandoned in the brush can be brought to trade handlers. There, the goods help secure supplies, curb illicit trade, and restore safety to regional commerce.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_91899-6ff5a721095a7ec04525/1-0000.mp3", duration = 48.6922449, start = 0},
-  },
-}
 P.transport["quest:919"] = {
   hash = "52edfa",
   fullHash = "52edfa",
@@ -3545,22 +3329,6 @@ P.transport["quest:91900"] = {
     {file = "Audio/Transport/full_quest_91900-0d90187aaaced65efe5e/1-0000.mp3", duration = 43.0497959, start = 0},
   },
 }
-P.transport["quest:91904"] = {
-  hash = "1e8252",
-  fullHash = "1e8252",
-  text = "A Sealed Crate. Trade caravans lose sealed crates to thieves along the roads. Merchants seek the missing goods and pay to have them returned, restoring regional supplies. Bandits and thieves strike trade caravans on roads and shipping lanes. Haulers and couriers can lose their shipments in an ambush, leaving sealed crates beside wild roads and paths until someone finds them. Merchants and supply coordinators pay for merchandise returned safely. Bring recovered crates to regional collection points, and the goods can flow through disrupted supply lines again. You are paid for protecting trade.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_91904-f67368944cfb6f2356bf/1-0000.mp3", duration = 37.7469388, start = 0},
-  },
-}
-P.transport["quest:91905"] = {
-  hash = "57f500",
-  fullHash = "57f500",
-  text = "A Sealed Crate. Trade recipients seek A Sealed Crate after bandits disrupt the roads. Recovered cargo helps keep local stores supplied and out of outlaw hands. Bandits and thieves have struck established trade routes, leaving merchant cargo scattered. Their ambushes put caravans and supply lines at risk. Across contested lands, lost shipments are a common sight. Recovering the crates helps local trade endure the lawlessness. Merchants and handlers rely on couriers to bring lost goods back to storage depots. Each returned crate adds to local stores and denies outlaws the gains of highway robbery. In return, salvage workers receive fair pay for facing dangerous roads.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_91905-72ef11857e0a2f7e6ab4/1-0000.mp3", duration = 45.0612245, start = 0},
-  },
-}
 P.transport["quest:920"] = {
   hash = "b6fd52",
   fullHash = "b6fd52",
@@ -3575,14 +3343,6 @@ P.transport["quest:921"] = {
   text = "Crown of the Earth. At Aldrassil, Tenaron Stormgrip prepares young night elves for their departure from Shadowglen. They draw sacred water in a rite that recalls Mount Hyjal and the immortality their people surrendered there. Before young night elves leave Shadowglen, their elders teach them what their people lost. At Mount Hyjal, the kaldorei sacrificed the World Tree Nordrassil to defeat Archimonde and banish the Burning Legion. The blast took their ageless immortality and sacred shield. Tenaron Stormgrip teaches this history through a rite, so the novices leave with humility and purpose in a changing world. You draw water from the moonwell north of Aldrassil with a crystal phial. Moonwell waters bear remnants of the ancient Well of Eternity. Druids channel their restorative power into the wild, while Sentinels honor the wells as tranquil shrines to Elune. The kaldorei remain wary of arcane sorcery, which is forbidden. The wellspring sustains their land, yet recalls the reckless magic that nearly broke the world.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_921-613889d9c4f5c3b44282/1-0000.mp3", duration = 75.2065306, start = 0},
-  },
-}
-P.transport["quest:92110"] = {
-  hash = "36ee96",
-  fullHash = "36ee96",
-  text = "My First Real Potion. A child asks you to bring murloc eyes for My First Real Potion. She is eager to mix it herself. The child is glad to see the murloc eyes. While you were away, she gathered more herbs and found empty vials downstairs. Now she asks you to mix the ingredients as she watches. The potion turns sickly orange when the eyes go in.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_92110-1bdd724016e95567de64/1-0000.mp3", duration = 21.995102, start = 0},
   },
 }
 P.transport["quest:92124"] = {
@@ -3607,14 +3367,6 @@ P.transport["quest:923"] = {
   text = "Tumors. In Darnassus, the Cenarion Circle works to contain the sickness spreading through Teldrassil. You are sent to Wellspring Lake to gather mossy tumors from afflicted timberlings, so druids can study the poison and burn the growths safely. A strange affliction is twisting Teldrassil’s native plants and animals. Its timberlings, usually placid nature spirits with bark for skin, have grown hostile and erratic. Grotesque mossy tumors spread across their living wood and pulse with unnatural poison. Cenarion scholars Denalan and Rellian Greenspyre search for the cause. Timberlings already lost to the sickness must be culled to protect the rest of the boughs. Wellspring Lake in northern Teldrassil has become a focal point of the outbreak. Its timberlings are among the most tainted on the World Tree. Rellian Greenspyre asks you to kill these corrupted guardians and cut away their tumors. Bring the growths to the druids in Darnassus, where they can be burned safely. The night elves hope this will slow the contagion while they search for the disease’s source.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_923-7a6e22fd318c7235857c/1-0000.mp3", duration = 82.8604082, start = 0},
-  },
-}
-P.transport["quest:92457"] = {
-  hash = "a3e44c",
-  fullHash = "a3e44c",
-  text = "Starving Arcane. Archmage Modera asks you to clear rogue elementals from the City of Dalaran. A breach has unsettled the city's enchantments and defenses, and the Kirin Tor needs room to tend its wards. Walk Dalaran's streets and the damage shows. The breach has disturbed factotums and enchantments across the city, some of them part of its defenses, and the arcane energy they shed now drifts free. It has drawn Seeking Remnants, Saturated Remnants and Mana Echoes, which gather to fill themselves on the loose magic. Each one you put down leaves less of that magic for the next to feed on.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_92457-7684ba304ced61f522b4/1-0000.mp3", duration = 38.0081633, start = 0},
   },
 }
 P.transport["quest:92458"] = {
@@ -4121,14 +3873,6 @@ P.transport["quest:93036"] = {
     {file = "Audio/Transport/full_quest_93036-2fa351cda1ecf0b41b8f/1-0000.mp3", duration = 49.8938776, start = 0},
   },
 }
-P.transport["quest:93089"] = {
-  hash = "714db2",
-  fullHash = "714db2",
-  text = "What Comes Next. On Zephras Isle, the High Order seeks your blessing before departing with its Kirin Tor allies. Their expedition depends on finding an arcane answer to the island’s instability. High Elder Shadowsong has blessed the expedition, and its preparations are ready. Ansirem has worked to establish skycutter travel between Dalaran and Zephras Isle. Now the vanguard is preparing to depart. Speak with Elaadrin Evengale when you are ready to leave the island.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_93089-cdb7848b29019f0f5c5a/1-0000.mp3", duration = 34.324898, start = 0},
-  },
-}
 P.transport["quest:931"] = {
   hash = "7799a9",
   fullHash = "7799a9",
@@ -4329,14 +4073,6 @@ P.transport["quest:94003"] = {
     {file = "Audio/Transport/full_quest_94003-a372b22d391b5a3dc8d4/1-0000.mp3", duration = 54.3346939, start = 0},
   },
 }
-P.transport["quest:94007"] = {
-  hash = "d1c38c",
-  fullHash = "d1c38c",
-  text = "Taming the Beast. In Valanaar, Quel'ana Quickgale can teach you to tame a beast. Your time in the highlands has prepared you to seek an animal companion. Your host believes you are ready to seek an animal companion after your time in the highlands. Go to Valanaar and speak with Quel'ana Quickgale. He will teach you the art of beast taming.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94007-eb6e2bc676cd10aa3482/1-0000.mp3", duration = 23.9804082, start = 0},
-  },
-}
 P.transport["quest:94013"] = {
   hash = "83f8a2",
   fullHash = "83f8a2",
@@ -4351,30 +4087,6 @@ P.transport["quest:94050"] = {
   text = "Training the Beast. In Valanaar, you meet Quel'dora Quickgale to learn how to train your pet. Her teaching helps you care for and guide it. Your fellow hunter sends you to his sister, Quel'dora Quickgale, in Valanaar. You already know how to tame a pet. Now Quel'dora can teach you to train your companion. Quel'dora teaches you to guide your pet, teach it new abilities, feed it, and revive it if it falls in battle. She urges you to respect the balance and remain in awe of the nature around you.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_94050-4bdc03bcb5e72848f145/1-0000.mp3", duration = 34.9257143, start = 0},
-  },
-}
-P.transport["quest:94222"] = {
-  hash = "331a9a",
-  fullHash = "331a9a",
-  text = "Craftsman's Writ: Iridescent Hammer. A customer awaits one Iridescent Hammer, with delivery and payment details set down in a writ. Its transferable mark lets the holder complete the exchange. The customer asks for one Iridescent Hammer. Bring the writ to complete the exchange at the marked location.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94222-4e801e4a49c8a1813bcd/1-0000.mp3", duration = 19.3828571, start = 0},
-  },
-}
-P.transport["quest:94243"] = {
-  hash = "6f7ac4",
-  fullHash = "6f7ac4",
-  text = "Craftsman's Writ: Heavy Quiver. A faded Craftsman's Writ: Heavy Quiver asks you to bring one Heavy Quiver to a marked location and gives payment details. The note asks you to acquire one Heavy Quiver and bring it to the place marked on your map. Keep the writ with you to complete the exchange.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94243-03340dbbedce4de1df54/1-0000.mp3", duration = 17.9461224, start = 0},
-  },
-}
-P.transport["quest:94253"] = {
-  hash = "9cf24b",
-  fullHash = "9cf24b",
-  text = "Craftsman's Writ: Colorful Kilt. A customer seeks a disguise for slipping into Zul'Gurub, and Craftsman's Writ: Colorful Kilt names the garment they want. The transferable writ asks you to bring one Colorful Kilt to the marked location. The customer plans to pass through Zul'Gurub's gates dressed as one of its ritualists, and says the kilt suits the disguise.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94253-5df14adebf3ca6d07aed/1-0000.mp3", duration = 23.5885714, start = 0},
   },
 }
 P.transport["quest:94369"] = {
@@ -4441,38 +4153,6 @@ P.transport["quest:94427"] = {
     {file = "Audio/Transport/full_quest_94427-e32cac38e24d360b5855/1-0000.mp3", duration = 27.0106122, start = 0},
   },
 }
-P.transport["quest:94434"] = {
-  hash = "0319ea",
-  fullHash = "0319ea",
-  text = "A Lesson in Divinity. In the Undercity, Tanis Alderwood asks you for fresh cloth. His wife is falling apart, and he hopes to wrap her until an apothecary is free. The apothecaries are occupied with the Dark Lady's business. So Tanis asks you to bring linen for his wife. He hopes the cloth will hold her together while they wait for help.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94434-937e1ab724dfd7fc4a2e/1-0000.mp3", duration = 21.995102, start = 0},
-  },
-}
-P.transport["quest:94435"] = {
-  hash = "45401f",
-  fullHash = "45401f",
-  text = "A Lesson in Divinity. Tanis Alderwood thanks you for your help and calls you a friend. Danitha Morr sees this small act of service as a way to strengthen the Forsaken’s connection to the Light. Danitha Morr says your help may strengthen the Forsaken’s connection to the Light. Mistrust and conspiracies linger among the Dark Lady’s followers. The Forsaken must meet that fear with courage and righteousness. Danitha gives you a symbol for what comes next.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94435-56a364abb463cfc4b235/1-0000.mp3", duration = 28.9697959, start = 0},
-  },
-}
-P.transport["quest:94436"] = {
-  hash = "f924f3",
-  fullHash = "f924f3",
-  text = "A Lesson in Divinity. In A Lesson in Divinity, Danitha Morr asks you to show what a priest can do with the Symbol of Life. Deathguard Billmuth at Bandarion Keep has come seeking aid for a friend. Billmuth says the priests turned him away, and his friend may have no one else to turn to. He is not proud to ask you, but he needs aid for the Forsaken. The Symbol of Life is meant to show your ability to channel the Light. Handling it may cause discomfort. Its power can still be your ally and guide, even to the Forsaken, whose creation is tied to a force opposed to the Light.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94436-183a48bc6b5615a98eb0/1-0000.mp3", duration = 37.9297959, start = 0},
-  },
-}
-P.transport["quest:94438"] = {
-  hash = "1a0738",
-  fullHash = "1a0738",
-  text = "A Lesson in Divinity. Danitha Morr sends you to Venomweb Vale to find Deathguard Falgan. He and his companion were separated after learning the Scarlet Crusade plans an attack on Brill. Deathguard Falgan went with Billmuth to scout Scarlet activity in Venomweb Vale. They learned the Scarlet Crusade plans some kind of attack. Now Falgan asks whether you will help the Forsaken further.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94438-1800b58acbd2b9df04f1/1-0000.mp3", duration = 25.7044898, start = 0},
-  },
-}
 P.transport["quest:94440"] = {
   hash = "116238",
   fullHash = "116238",
@@ -4495,14 +4175,6 @@ P.transport["quest:94449"] = {
   text = "Call of Fire. In Dun Morogh, an elder sends shaman initiates to Bruegs Kindleborn to test their readiness for the fire sapta. They have already learned patience and grounding through earth. After proving patience and grounding through earth, shamans face a more volatile force: the fire elemental spirit. Stone holds steady, but fire promises chaos, ruin, and fierce energy. So an elder sends the initiate across Dun Morogh’s snow-laden peaks to seek guidance before trying to harness its wild heat. Bruegs Kindleborn keeps watch in a secluded cave high in the mountains above South Gate Outpost. When an initiate arrives with an elder’s recommendation, Bruegs prepares them for the sapta of fire. He warns that flame’s hunger to burn and consume is easily stirred. To master it, a shaman must know when to hold back.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_94449-6c3288ea17344db26c7d/1-0000.mp3", duration = 58.0963265, start = 0},
-  },
-}
-P.transport["quest:94493"] = {
-  hash = "abe5a7",
-  fullHash = "abe5a7",
-  text = "A Sacrifice in Vain. Elegael Thornpaw fears the Al'Aketh Cultists will overwhelm the wounded in her den. A message meant for Valanaar has not reached them, leaving her to ask for help. The Al'Aketh Cultists fell upon Elegael Thornpaw's fellows with almost no warning. Many in her den are wounded or dying, and she does not know how long they can survive the attack. She had tried to send word to Valanaar, but the message did not get through. With no reinforcements in sight, Elegael asks you to help.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94493-d8743e55099daf581dc6/1-0000.mp3", duration = 35.6310204, start = 0},
   },
 }
 P.transport["quest:94792"] = {
@@ -4537,52 +4209,12 @@ P.transport["quest:94864"] = {
     {file = "Audio/Transport/full_quest_94864-07d1a4aa93e6e3eac756/1-0000.mp3", duration = 66.3510204, start = 0},
   },
 }
-P.transport["quest:94911"] = {
-  hash = "b92daa",
-  fullHash = "b92daa",
-  text = "Child of Nature. A fellow Skyborne sees promise in your druidic arts and points you toward Turak Runetotem in Thunder Bluff. He can teach you how to reach the Cenarion Circle’s stronghold in Moonglade. Your teacher believes the druids of the Cenarion Circle will welcome you and share their knowledge. Turak Runetotem in Thunder Bluff can show you how to reach their stronghold in Moonglade.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94911-a2bdb2574f3f84b0a72f/1-0000.mp3", duration = 25.6, start = 0},
-  },
-}
-P.transport["quest:94912"] = {
-  hash = "aa5aee",
-  fullHash = "aa5aee",
-  text = "Child of Nature. In Stormwind, Sheldras Moontree can show you the way to Moonglade. There, the Cenarion Circle’s druids have wisdom to share with a child of nature. Sheldras Moontree, a night elf in Stormwind, can show you how to reach Moonglade on Kalimdor. The Cenarion Circle keeps its stronghold there. It is an ancient order of naturalists and druids, with much to teach you.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94912-799ec7b36c41b61b54a1/1-0000.mp3", duration = 26.122449, start = 0},
-  },
-}
 P.transport["quest:94914"] = {
   hash = "a90e98",
   fullHash = "a90e98",
   text = "Moonglade. Your teacher opens a way to Moonglade, where Dendrite Starblaze awaits. There, you can speak with him about the path you have begun. Your teacher welcomes druids to Moonglade. Keeper Remulos watches over those who rest there. You receive Teleport: Moonglade, a spell that carries you there when you seek knowledge or solace. Your first lesson is to speak with Dendrite Starblaze in Nighthaven about the path you now follow.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_94914-1d3ba41e342ea098292c/1-0000.mp3", duration = 29.3877551, start = 0},
-  },
-}
-P.transport["quest:94946"] = {
-  hash = "e6eaf8",
-  fullHash = "e6eaf8",
-  text = "The Magical City of Dalaran. A mage in Valanaar sends you from Zephras Isle to Dalaran City, where several mages await your people's arrival. The city offers a place to begin exploring Azeroth, but the lands beyond can be dangerous without preparation and experience. Recent events with the cult keep the speaker in Valanaar for now. Several mages wait in Dalaran for your people, so you are sent to the dock outside the lodge. There, you board a skycutter bound for Dalaran City.\n\nWhen you arrive, speak with Danaaris Stargale. Your people are still making their home in the city, and the country beyond its safety can prove dangerous.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94946-93a49e31dcabb07c4556/1-0000.mp3", duration = 44.5126531, start = 0},
-  },
-}
-P.transport["quest:94978"] = {
-  hash = "1a6b28",
-  fullHash = "1a6b28",
-  text = "Taming the Beast. Quel'ana Quickgale teaches you the bond between beast and master. You begin by taming a Windsong Crawler near the waters of Zephras. You have the Taming Rod and a Windsong Crawler to tame. Find one near a body of water and practice your skills. Then return the rod to Quel'ana Quickgale in Valanaar. This creature is your first step toward mastery.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94978-01030b5be04c67dfb52f/1-0000.mp3", duration = 23.04, start = 0},
-  },
-}
-P.transport["quest:94979"] = {
-  hash = "00f20b",
-  fullHash = "00f20b",
-  text = "Taming the Beast. In the Gustberry Lowlands, Quel'ana Quickgale asks you to tame a galestrider. Your skill on open ground will prepare you for trials ahead. You've already shown you can tame the river's crawler. Now Quel'ana Quickgale gives you a Taming Rod and sends you to the lowlands of Zephras. There, a proud, winged galestrider runs swiftly across the plains. Earn its trust and practice your skill. Then bring the rod back to Quel'ana in Valanaar.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_94979-7576324402d60a300567/1-0000.mp3", duration = 28.6302041, start = 0},
   },
 }
 P.transport["quest:95041"] = {
@@ -4607,14 +4239,6 @@ P.transport["quest:95111"] = {
   text = "An Underrated Talent. In Silverpine Forest, Trevan Rol gives Ott a chance to make a blade to your design. Ott’s simple weapons have earned praise from smiths in the Undercity. Trevan Rol asks you to carry materials to Ott in Tarren Mill and offer him a commission. Ott sells simple blades to travelers. Trevan bought one and later took it to the Undercity for maintenance. There, local smiths praised its quality and mistook it for the work of a famous master. Now Ott has the chance to forge a blade to your specifications.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_95111-360979dc6aec136c45df/1-0000.mp3", duration = 38.0081633, start = 0},
-  },
-}
-P.transport["quest:95125"] = {
-  hash = "c7b702",
-  fullHash = "c7b702",
-  text = "Ott's Masterwork. Ott is ready to forge a blade for you from fine materials. You may watch him at work. Ott values the fine materials and hopes his work will meet your expectations. He forges a blade for you, then offers it for your travels.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_95125-15e9f549cc98ca679c9d/1-0000.mp3", duration = 15.9869388, start = 0},
   },
 }
 P.transport["quest:95126"] = {
@@ -4681,22 +4305,6 @@ P.transport["quest:95328"] = {
     {file = "Audio/Transport/full_quest_95328-310e4eb1a3ee2a1fe3b8/1-0000.mp3", duration = 33.1493878, start = 0},
   },
 }
-P.transport["quest:95507"] = {
-  hash = "0ff5b2",
-  fullHash = "0ff5b2",
-  text = "Vrang's Game. Vrang sends you across a valley in the Barrens to check his traps. The small game they catch can help him, though other wildlife makes the area dangerous. Vrang has traps scattered across the valley, and he wants you to bring back any small game they have caught. Keep your attention on the wildlife too, for it can make the area dangerous.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_95507-3aa6470595e30dd23fa1/1-0000.mp3", duration = 20.5061224, start = 0},
-  },
-}
-P.transport["quest:95508"] = {
-  hash = "f328bb",
-  fullHash = "f328bb",
-  text = "Unwelcome Guests. You helped someone survive an encounter with unwelcome guests, and they are grateful. What brought you together remains unclear.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_95508-9768ec046c6e3b94fcd3/1-0000.mp3", duration = 8.46367347, start = 0},
-  },
-}
 P.transport["quest:95646"] = {
   hash = "8ec530",
   fullHash = "8ec530",
@@ -4711,14 +4319,6 @@ P.transport["quest:95647"] = {
   text = "Lost in the Thicket Things. Ardin Grassman is missing near an excavation site after following word of towering grasses. His alchemist wife asks travelers to find him, as dangerous wildlife has attacked the crew. Ardin Grassman's alchemist wife asks you to find her missing husband. He has a keen sense for nature and often braves cliffs and distant wilds to gather herbs and plants for her work. When an excavation crew spoke of towering grasses unlike any they had seen, Ardin's curiosity drew him toward the site.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_95647-ab714fdc88845e0aa92d/1-0000.mp3", duration = 32.0783673, start = 0},
-  },
-}
-P.transport["quest:95737"] = {
-  hash = "fbe866",
-  fullHash = "fbe866",
-  text = "Seeking Caitlin. An alchemist waits for word about a rare grass. She asks you to find Caitlin Grassman in Menethil Harbor, whose husband has not reported back from an excavation. The alchemist heard from Caitlin that her husband's excavation team found signs of a primordial grass. Caitlin does not know how much they found or whether it can be reached.\n\nNow the alchemist asks you to speak with Caitlin in Menethil Harbor. Both women are waiting to learn what happened to the promised seeds.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_95737-6de757a1829a5aa1e47d/1-0000.mp3", duration = 30.0408163, start = 0},
   },
 }
 P.transport["quest:95772"] = {
@@ -4841,14 +4441,6 @@ P.transport["quest:96101"] = {
     {file = "Audio/Transport/full_quest_96101-2f8d6f9d4e20a885e3e7/1-0000.mp3", duration = 53.8644898, start = 0},
   },
 }
-P.transport["quest:96102"] = {
-  hash = "7b6457",
-  fullHash = "7b6457",
-  text = "Camping 101: Tailoring. Tailoring training teaches you to make a Rallying Banner. Its test belongs in the wilderness, where a camp needs a campfire. You can now craft a Rallying Banner, and its completion note calls for a wilderness test. A camp needs a campfire before you set it up. Most cooks can teach you to make one, so ask a cooking trainer for the basics if you have not learned them.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_96102-88d74422703cac95921d/1-0000.mp3", duration = 23.0138776, start = 0},
-  },
-}
 P.transport["quest:96130"] = {
   hash = "055ef3",
   fullHash = "055ef3",
@@ -4903,14 +4495,6 @@ P.transport["quest:96607"] = {
   text = "The Great Outdoors. Beyond city walls, The Great Outdoors teaches you to meet the wild with care. Seasoned travelers begin with a campfire and the habits that make each journey safer. A sharp blade or potent magic will not save you if you neglect the basics. Near roadside clearings, seasoned wanderers teach travelers leaving their home valleys to rest by a campfire. Its warmth eases sore boots, settles the mind, and prepares you for the harsh road ahead. Rest and preparation improve your chance of surviving long enough to find fortune and glory. Your instructors also send you to town tradesfolk, because a field camp needs more than an ember and a bedroll. You can forge replacement rivets, cook trail rations, or stitch torn gear beneath the stars. Each profession offers camp fixtures that help turn a bare hillside into a self-sufficient outpost.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_96607-67a05fe41a2ccddb6276/1-0000.mp3", duration = 52.9763265, start = 0},
-  },
-}
-P.transport["quest:96608"] = {
-  hash = "78a509",
-  fullHash = "78a509",
-  text = "The Great Outdoors. Eric waits by his campfire to teach travelers how to rest in the wild. Beyond settled places, ambition and a weapon or holy symbol are not enough. You need to know how to rest amid the elements. Eric has traveled far, and he welcomes you beside his campfire. There, he teaches why proper rest matters before you face the wilds. A campfire begins a useful campsite for a long journey. Once you have learned how to recover in the wild, visit tradeskill trainers in nearby settlements. They can teach you to make camp fixtures for your trade. Then your craft can support your travels wherever the road leads.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_96608-0ae1a49bd4cadef58141/1-0000.mp3", duration = 38.5306122, start = 0},
   },
 }
 P.transport["quest:96626"] = {
@@ -5025,14 +4609,6 @@ P.transport["quest:96661"] = {
     {file = "Audio/Transport/full_quest_96661-c7a2fad42040641287d1/1-0000.mp3", duration = 45.5053061, start = 0},
   },
 }
-P.transport["quest:96800"] = {
-  hash = "430856",
-  fullHash = "430856",
-  text = "Past Due. A scholar needs a missing tome from the Scarlet Monastery to study Grim Batol’s ancient Wildhammer runemasters. The old Dalaran library’s ledgers show that Arcanist Doan borrowed the tome before the Third War and never returned it.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_96800-fecfc09b1e04530b0da5/1-0000.mp3", duration = 19.0171429, start = 0},
-  },
-}
 P.transport["quest:96821"] = {
   hash = "736f78",
   fullHash = "736f78",
@@ -5079,14 +4655,6 @@ P.transport["quest:96876"] = {
   text = "Ukor's Lost Pack. In southern Durotar, Ukor's Lost Pack lies abandoned in the wilds. Its owner fled a huge spider and left his supplies behind. In southern Durotar, you find a traveling bag with Ukor's name crudely stitched across its flap. In these harsh lands, discarded gear may point to trouble nearby. Ukor receives his pack in southern Durotar and tells how he lost it. A huge spider ambushed him, and he fled in panic, certain his supplies were gone. Finding the bag intact earns you Ukor's heartfelt gratitude and praise.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_96876-a52c9b81ac35f324822d/1-0000.mp3", duration = 36.3885714, start = 0},
-  },
-}
-P.transport["quest:96986"] = {
-  hash = "447d2b",
-  fullHash = "447d2b",
-  text = "The Grave Knight. In Tarren Mill, Melisara sends you after Atrexis, who raises the dead beneath Dalaran. She sees his work as an affront to the Forsaken. Melisara calls Atrexis a traitor to the Forsaken. Beneath Dalaran, he raises an undead army. She asks you to defeat him, though she cares little for the mage city's fate. No one is beyond the Dark Lady's reach.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_96986-7e5d0647223b6ecc4ff1/1-0000.mp3", duration = 25.3126531, start = 0},
   },
 }
 P.transport["quest:97223"] = {
@@ -5169,14 +4737,6 @@ P.transport["quest:97279"] = {
     {file = "Audio/Transport/full_quest_97279-34be376a8bfc4ec7ff4e/1-0000.mp3", duration = 51.8791837, start = 0},
   },
 }
-P.transport["quest:97286"] = {
-  hash = "093b12",
-  fullHash = "093b12",
-  text = "Research Access. Your actions have earned you a place in the library. Its doors are open for your study. You have earned access to the library for your studies. Its doors are open to you.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97286-98725fda98266867f2f2/1-0000.mp3", duration = 11.8334694, start = 0},
-  },
-}
 P.transport["quest:97583"] = {
   hash = "13aed1",
   fullHash = "13aed1",
@@ -5185,36 +4745,12 @@ P.transport["quest:97583"] = {
     {file = "Audio/Transport/full_quest_97583-cff849a71db93d28355c/1-0000.mp3", duration = 34.9257143, start = 0},
   },
 }
-P.transport["quest:97900"] = {
-  hash = "03ee71",
-  fullHash = "03ee71",
-  text = "Camping 101: Blacksmithing. In Razor Hill, Dwukk can teach you a camp craft suited to your blacksmithing skill. A Sharpening Wheel gives nearby fighters a way to hone their weapons. Dwukk teaches you to craft a Sharpening Wheel once you show skill in blacksmithing. Set it up at a wilderness camp, where nearby fighters and rogues can hone their weapons.\n\nYou need a campfire to start your camp. Cooks can teach you how to make one.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97900-edaaf57e44f825d54af4/1-0000.mp3", duration = 25.7567347, start = 0},
-  },
-}
-P.transport["quest:97901"] = {
-  hash = "f53803",
-  fullHash = "f53803",
-  text = "Camping 101: Enchanting. You can make an Enchanted Lute, but townsfolk dislike camps in town centers. To set up camp in the wilderness, you need a fire. A campfire gives you the basis for your camp. Most cooks can show you how to make one, so seek a cooking trainer if you have not learned the basics.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97901-0038f092e138e7c48deb/1-0000.mp3", duration = 17.4236735, start = 0},
-  },
-}
 P.transport["quest:97903"] = {
   hash = "6cd901",
   fullHash = "6cd901",
   text = "Camping 101: First Aid. At Rawrk's camp in Razor Hill, capable travelers learn to make a First Aid Kit for the wilderness. The lesson covers where to camp and why a fire matters. Rawrk would not send a traveler into the wild without a First Aid Kit. With one, you can tend wounds far from an apothecary or infirmary, where help may be hard to find. Rawrk warns you against pitching a tent in the middle of Razor Hill or another settlement. Find an open place in the wild instead. A camp also needs a fire to see you through the night. Learn basic firemaking from a cooking instructor before you set out.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_97903-be16e9cc52c861451e7b/1-0000.mp3", duration = 40.0457143, start = 0},
-  },
-}
-P.transport["quest:97904"] = {
-  hash = "fa8bf3",
-  fullHash = "fa8bf3",
-  text = "Camping 101: Fishing. At your camp, fishing can bring comfort to you and your companions. Near Sen'jin Village, Lau'Tiki can teach you to make a Fish Bowl. Once you have shown skill in fishing, speak with Lau'Tiki near Sen'jin Village. Lau'Tiki can teach you to make a Fish Bowl, a fixture for camp meant to bring joy to you and your fellow adventurers. A happier camp, the giver hopes, makes for stronger fighters.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97904-2a7ec1bae9eea6fd4898/1-0000.mp3", duration = 25.0514286, start = 0},
   },
 }
 P.transport["quest:97905"] = {
@@ -5321,22 +4857,6 @@ P.transport["quest:97926"] = {
     {file = "Audio/Transport/full_quest_97926-5fb7d59d8b86b6f55277/1-0000.mp3", duration = 29.3355102, start = 0},
   },
 }
-P.transport["quest:97928"] = {
-  hash = "2ba8d0",
-  fullHash = "2ba8d0",
-  text = "Camping 101: Blacksmithing. You’re ready to make a Sharpening Wheel and try it in the wilderness. First, you’ll need a campfire to set up camp. You can now craft a Sharpening Wheel. Take it into the wilderness to try it out, where you can set up camp away from the center of town. Bring a campfire along. A cook can teach you how to make one.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97928-33a7461b1dbb75c3b46e/1-0000.mp3", duration = 23.4579592, start = 0},
-  },
-}
-P.transport["quest:97931"] = {
-  hash = "204236",
-  fullHash = "204236",
-  text = "Camping 101: First Aid. You are ready to make a First Aid Kit, and now you need a place to try it. You can make the kit, but most people would rather not camp in the middle of town. So take it out into the wilderness. Before you set up camp, you need a campfire. Most cooks can teach you how to make one.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97931-cb00625278dbfcc7fa65/1-0000.mp3", duration = 18.6253061, start = 0},
-  },
-}
 P.transport["quest:97932"] = {
   hash = "e1f46c",
   fullHash = "e1f46c",
@@ -5425,22 +4945,6 @@ P.transport["quest:97949"] = {
     {file = "Audio/Transport/full_quest_97949-efc92dff4fd6606fc539/1-0000.mp3", duration = 38.5044898, start = 0},
   },
 }
-P.transport["quest:97951"] = {
-  hash = "6e4e6a",
-  fullHash = "6e4e6a",
-  text = "Camping 101: Alchemy. At your camp, alchemists can learn to craft a Mana Well. Carolai Anise in Brill teaches the craft once you have shown skill in alchemy. Carolai Anise in Brill teaches alchemists to craft a Mana Well for their camp. Once you know the craft, you can make camp in the wilderness. First, you need a campfire, which cooks can teach you to make.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97951-5bd9001e7d48124a18d1/1-0000.mp3", duration = 22.6481633, start = 0},
-  },
-}
-P.transport["quest:97953"] = {
-  hash = "c51bf3",
-  fullHash = "c51bf3",
-  text = "Camping 101: Enchanting. At Brill, Vance Undergloom teaches enchanters to make an Enchanted Lute for camp. First, show proficiency in your skill. At a camp in the wilds, enchanters can learn to make an Enchanted Lute. Bring it along to lend some entertainment to your time away from the trail.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97953-1f4d5c0f8ce082271ad8/1-0000.mp3", duration = 17.8677551, start = 0},
-  },
-}
 P.transport["quest:97955"] = {
   hash = "e371bb",
   fullHash = "e371bb",
@@ -5449,28 +4953,12 @@ P.transport["quest:97955"] = {
     {file = "Audio/Transport/full_quest_97955-8356aa3935b31082f51f/1-0000.mp3", duration = 47.5689796, start = 0},
   },
 }
-P.transport["quest:97956"] = {
-  hash = "7b02d2",
-  fullHash = "7b02d2",
-  text = "Camping 101: Fishing. In Brill, someone hopes your fishing skill will bring cheer to camp. Clyde Kellen can teach you to make a fishbowl for it. Your fishing may brighten the camp. Once you've proved your skill, speak with Clyde Kellen in Brill. He can teach you to make a fishbowl for the camp.\n\nThe giver believes cheerful adventurers fight more strongly. They hope the fishbowl will bring joy to you and the others.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97956-7926d1d85bdb68bd6ec7/1-0000.mp3", duration = 24.3461224, start = 0},
-  },
-}
 P.transport["quest:97957"] = {
   hash = "1e97c7",
   fullHash = "1e97c7",
   text = "Camping 101: Herbalism. In Tirisfal, Eleanor Shackleton sends new herbalists to Faruza in Brill to learn a useful craft. Incense Candles help spellcasters rest at camps in the wild. Herbalism gives alchemists their first materials. Travelers also rely on gathered roots and blossoms. Across the regions, master herbalists teach foragers to prepare Incense Candles. In Tirisfal Glades, Eleanor Shackleton sends promising foragers to Faruza in Brill once they show basic skill. Long journeys wear on spellcasters and spiritualists. Incense Candles release restorative fragrances that lift spirits and soothe tired minds. Gatherers infuse dried plants into the candles, helping healers and mages whose magical reserves falter on the road.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_97957-85b62a1399b414d61e41/1-0000.mp3", duration = 50.0767347, start = 0},
-  },
-}
-P.transport["quest:97959"] = {
-  hash = "cb28fa",
-  fullHash = "cb28fa",
-  text = "Camping 101: Mining. You can now make a Lodestone and prepare to camp in the wilderness. You can now craft your own Lodestone. Try it in the wilderness, where folk are less likely to mind a camp. Before you start, you will also need a campfire. A cook can teach you how to make one.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_97959-1424ce8aeb3de3a3592e/1-0000.mp3", duration = 18.9910204, start = 0},
   },
 }
 P.transport["quest:97960"] = {
@@ -5553,60 +5041,12 @@ P.transport["quest:97985"] = {
     {file = "Audio/Transport/full_quest_97985-3ab97e77b32d3fe3a856/1-0000.mp3", duration = 21.6293878, start = 0},
   },
 }
-P.transport["quest:98069"] = {
-  hash = "7edaba",
-  fullHash = "7edaba",
-  text = "Stolen Freewind Supplies. At Freewind Post, Jandia needs the harpies' stolen supplies back. The post has enough for now, but it will soon run short without another shipment. The harpies struck the last caravan bound for Freewind Post. Jandia says the post can manage for now, though its stores will not last without more supplies. The harpies' lair lies west of the post, along the cliff base and in a cave above.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98069-7bc8b9f8bce0f2f07b8e/1-0000.mp3", duration = 25.3387755, start = 0},
-  },
-}
 P.transport["quest:98070"] = {
   hash = "320237",
   fullHash = "320237",
   text = "Stop the Screeching. In Screeching Canyon, harpies ambush supply caravans bound for Freewind Post. Their attacks may keep those caravans from traveling there. A supplier fears the harpy attacks will stop caravans from traveling to Freewind Post. You are asked to slay Screeching Harpies, Screeching Roguefeather Harpies, and Screeching Windcallers. Until then, caravans that brave the canyon remain in danger.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_98070-4f0d9fbf239eab78e9c9/1-0000.mp3", duration = 26.1485714, start = 0},
-  },
-}
-P.transport["quest:98072"] = {
-  hash = "104b0b",
-  fullHash = "104b0b",
-  text = "Crocs of the Sky. James asks if you have the scales, then praises your skill. He offers you work if you leave adventuring behind. James calls you a natural talent and invites you back if you take a break from adventuring. He jokes that you may be older by then.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98072-659afc5b33055cf08994/1-0000.mp3", duration = 17.4759184, start = 0},
-  },
-}
-P.transport["quest:98094"] = {
-  hash = "a2a469",
-  fullHash = "a2a469",
-  text = "Scout Support. South of Tarren Mill, you carry new orders from High Executor Darthalia to Deathstalker Masoj. The Forsaken press on with their plan to take control of these lands. High Executor Darthalia trusts you with word for the forward spies. She gives you updated orders for Deathstalker Masoj, who waits on high ground north of Nethander Stead and outside Dun Garok. The Forsaken plan to take control of these lands continues, and Masoj is waiting for your delivery.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98094-8865c5dcc4c319415006/1-0000.mp3", duration = 31.7387755, start = 0},
-  },
-}
-P.transport["quest:98095"] = {
-  hash = "282d59",
-  fullHash = "282d59",
-  text = "Valuable Vantages. Around Hillsbrad Foothills, Deathstalker Masoj needs you to restore three signaling marks. Bat riders use those points to guide strategic troops to their drop-off sites. You carry Apothecary Vials to three high places: the hills beside Dun Garok, the plateau above Dunholde Keep, and the Headland ridge above Hillsbrad. Their vapors draw bats back to the marks. Then Masoj's high command can guide its troops through the foothills. Masoj asks you to search for crushed, empty vials and renew the marks at all three places. He says this work serves plans advancing under the Deathstalkers' banner.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98095-ed6c483b48800b68e426/1-0000.mp3", duration = 41.2734694, start = 0},
-  },
-}
-P.transport["quest:98189"] = {
-  hash = "669ede",
-  fullHash = "669ede",
-  text = "Return the Statuette. A statuette's delivery to Menethil Harbor was interrupted by tragedy. You are asked to bring it to Captain Stoutfist at Menethil Keep. The statuette was meant for Menethil Harbor, where Captain Stoutfist at Menethil Keep was expected to sign for it. Now you are asked to finish the delivery.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98189-3b593ccc7f2775eeb6cb/1-0000.mp3", duration = 22.9616327, start = 0},
-  },
-}
-P.transport["quest:98219"] = {
-  hash = "59b6ed",
-  fullHash = "59b6ed",
-  text = "The Shamed Lieutenant. A Stormwind guard asks you to check on Lieutenant Farren Orinelle in Southshore. His reassignment is meant to teach him a lesson, but the guard hopes he can still succeed. You've safely delivered the statuette. Now your contact asks you to speak with Lieutenant Farren Orinelle, a city guard sent to Southshore in Hillsbrad Foothills. Farren's father was a friend of the guard, who believes he could benefit from help. If you are passing through, a boat bound for Southshore leaves from Menethil Harbor.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98219-fd21edf8bbbeae8c4df9/1-0000.mp3", duration = 35.082449, start = 0},
   },
 }
 P.transport["quest:98286"] = {
@@ -5623,14 +5063,6 @@ P.transport["quest:983"] = {
   text = "Buzzbox 827. Along Darkshore's coast, repairs are needed at Buzzbox 827. Wizbang Cranktoggle built it as the first link in a chain of voice relays, each made to use parts from local wildlife. Restoring it lets Wizbang test his network from Auberdine. In Auberdine, gnomish engineer Wizbang Cranktoggle is linking Darkshore's wild coast with a chain of voice relays called Buzzboxes. Their levers and gears carry speech across great distances, a sharp contrast with the ancient ruins and somber forests around them. The machines break down often, so each needs constant care to keep working. Buzzbox 827 lies on the shore just south of Auberdine. Wizbang built each relay to use parts from nearby wildlife, so repairs do not depend on carrying refined iron gears and copper pins through the wilderness. This unit takes the sturdy, jointed legs of local tide and reef crawlers. Put the legs in its receiver hopper, and the machine assembles itself and carries Wizbang's voice through its speakers.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_983-0aae41254cfec5f4347f/1-0000.mp3", duration = 57.4693878, start = 0},
-  },
-}
-P.transport["quest:98313"] = {
-  hash = "4c508b",
-  fullHash = "4c508b",
-  text = "For Further Study. Historian Karnik awaits a package in Ironforge, tied to something epic. What has been seen so far makes further study worthwhile. You are carrying the Whelgar Relic Package to Historian Karnik in the Hall of Explorers. He is usually in the library, reading at the back.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98313-09ccedd7290bcdebe1e1/1-0000.mp3", duration = 22.0473469, start = 0},
   },
 }
 P.transport["quest:98319"] = {
@@ -5697,36 +5129,12 @@ P.transport["quest:98391"] = {
     {file = "Audio/Transport/full_quest_98391-2cae9a068d98a2cdf68a/1-0000.mp3", duration = 33.6195918, start = 0},
   },
 }
-P.transport["quest:98424"] = {
-  hash = "8f0116",
-  fullHash = "8f0116",
-  text = "Fizsprocket's Notes. In the Venture Co. mine, Morin Cloudstalker seeks the notebook pages still missing. They hold important information about the company's schemes in the region. Morin Cloudstalker waits at Bloodhoof Village for the pages still missing from Fizsprocket’s notebook. You have found folded pages in Fizsprocket’s pocket, and the remaining notes lie in the Venture Co. mine. Their information can guide what comes next.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98424-48d514d0a00cee8f2344/1-0000.mp3", duration = 27.8726531, start = 0},
-  },
-}
-P.transport["quest:98427"] = {
-  hash = "e26edd",
-  fullHash = "e26edd",
-  text = "Ceasing Operations. Morin Cloudstalker calls on you to stop the shredder before it fells another tree. He asks you to gather allies, return to the mine in the northeast, and stop it from cutting more trees. One of Fizsprocket's pages speaks of a shredder, and Morin has seen such machines on his travels. They can bring down a forest far faster than axes and muscle. Groves that sheltered the children of the Earth Mother for ages can vanish in days. Morin will not let that happen so close to where the young ones take their first steps. Bring the Clearcutter Key back to him outside Bloodhoof Village.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98427-0614873da30dd020ed0a/1-0000.mp3", duration = 34.9518367, start = 0},
-  },
-}
 P.transport["quest:98430"] = {
   hash = "6c7784",
   fullHash = "6c7784",
   text = "The Longwalkers. At Palemane Rock, Perith Stormhoof is trapped after a peace effort with the gnolls turned violent. Cairne Bloodhoof sent the scout, and his safe return matters to the Tauren people. Cairne Bloodhoof sent Perith Stormhoof to meet the gnolls settled here. Perith is one of Cairne’s Longwalkers, so he cannot speak of the full mission. The attempt at peace turned violent, and he fears the gnolls will eat him if he stays through the night. You are asked to help him escape Palemane Rock and report his safety to Cairne in Thunder Bluff.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_98430-ff06d85b44daeaf0ae12/1-0000.mp3", duration = 38.8440816, start = 0},
-  },
-}
-P.transport["quest:98435"] = {
-  hash = "c515fc",
-  fullHash = "c515fc",
-  text = "Thunderhorn's Report. Mull Thunderhorn sends you to carry his report to Archdruid Hamuul Runetotem in Thunder Bluff. The elders need to hear what your help has accomplished. Mull Thunderhorn’s report concerns the springs of Mulgore. Archdruid Hamuul Runetotem is on the Elder Rise in eastern Thunder Bluff, where those waters sustain the tauren and the animals they rely on for food, clothing, and companionship.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98435-64d93002a2b27bdc08e1/1-0000.mp3", duration = 28.5779592, start = 0},
   },
 }
 P.transport["quest:98574"] = {
@@ -5831,30 +5239,6 @@ P.transport["quest:99080"] = {
   text = "Drive Them Out. Baine Bloodhoof asks you to clear the Galak centaurs from the village’s path. Their defeat could give the children a measure of safety. Six Galak centaurs and four Galak outrunners must fall, and Herak the Pillager’s head must come back to Baine. The village’s safety is at stake.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_99080-8f200cdfb83cad806685/1-0000.mp3", duration = 21.5771429, start = 0},
-  },
-}
-P.transport["quest:99081"] = {
-  hash = "811f5f",
-  fullHash = "811f5f",
-  text = "Grim Tidings. Malah’s report carries word of a new centaur camp in Mulgore. Brave Wildrunner needs to know what happened to her, who killed her, and why the camp points to a small raiding party entering the land. You bring Malah’s report to Brave Wildrunner in Bloodhoof Village. He needs to know what happened to Malah and who killed her. Her report brings troubling news, and Baine must hear it at once.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_99081-e9b1c6d4d2b912d34c1c/1-0000.mp3", duration = 28.7608163, start = 0},
-  },
-}
-P.transport["quest:99082"] = {
-  hash = "5dd933",
-  fullHash = "5dd933",
-  text = "The High Chieftain. Cairne Bloodhoof’s son sends you to Thunder Bluff to seek his father’s audience. Your defense of your people has earned recognition. Cairne Bloodhoof and the young Warchief Thrall led the effort to reclaim these plains from the centaurs. As High Chieftain, Cairne can recognize your part in defending your people.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_99082-a445672359e67e574e47/1-0000.mp3", duration = 20.8979592, start = 0},
-  },
-}
-P.transport["quest:99101"] = {
-  hash = "8ec2dd",
-  fullHash = "8ec2dd",
-  text = "Our Ancient Enemy. Malah's report has reached Baine Bloodhoof, and his answer is grim. The matter will not go unanswered.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_99101-f8eff6b0389c967eaa6f/1-0000.mp3", duration = 7.70612245, start = 0},
   },
 }
 P.transport["quest:99108"] = {
@@ -5999,22 +5383,6 @@ P.transport["quest:99162"] = {
   text = "Treacherous Cold. In Dun Morogh, snow and ice slides bury Ironforge mountaineers in the high passes. You search for their inscribed rifles so their families can learn who fell. In Dun Morogh, sudden avalanches and falling ice threaten travelers and soldiers. Even Ironforge's hardened mountaineers can be overwhelmed. When winter strikes without warning, novice recruits may pay with their lives. Mountain slides can bury patrols, and each search through the hazardous terrain races against time. Elemental activity across the region has grown more intense, making rescue parties perilous to send out. Scouts ask you to search the drifts for fallen mountaineers and recover their inscribed rifles before snow hides them forever. Ironforge mountaineers carve their names into their rifle stocks. Recovering those weapons from the drifts helps identify the fallen, so their families in Ironforge can learn of their service.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_99162-87f51bebc66def064096/1-0000.mp3", duration = 61.9363265, start = 0},
-  },
-}
-P.transport["quest:99191"] = {
-  hash = "e0524f",
-  fullHash = "e0524f",
-  text = "A Donation of Wool. The High Order is taking wool cloth from those who seek its full recognition. Sixty pieces meet its current need. The High Order is accepting wool cloth, and sixty pieces meet its current needs. The giver can take your donation now. In return, the order grants you full recognition.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_99191-57b1e21fdf8beac58908/1-0000.mp3", duration = 20.8195918, start = 0},
-  },
-}
-P.transport["quest:99196"] = {
-  hash = "67dc4a",
-  fullHash = "67dc4a",
-  text = "A Donation of Wool. The Windshapers are taking wool cloth donations, and sixty pieces will earn their full recognition. The Windshapers accept wool cloth from you. When you are ready to give, their representative can take sixty pieces.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_99196-8e25a47cd4cce0aec68b/1-0000.mp3", duration = 15.7779592, start = 0},
   },
 }
 P.transport["quest:99260"] = {

@@ -17,6 +17,14 @@ function Log.Init()
   if db.settings.questDialogue == nil and not db.settings.questDialogueOn then
     db.settings.questDialogueOn, db.settings.questDialogueLine = 1, "new"
   end
+  -- LOR-2083: Migrate legacy binary skipRepeatableQuests to 3-state repeatableQuestMode before filling defaults.
+  if db.settings.repeatableQuestMode == nil then
+    db.settings.repeatableQuestMode = db.settings.skipRepeatableQuests == true and "never" or "once"
+  elseif db.settings.repeatableQuestMode ~= "once" and db.settings.repeatableQuestMode ~= "never"
+      and db.settings.repeatableQuestMode ~= "always" then
+    db.settings.repeatableQuestMode = "once"
+  end
+  db.settings.skipRepeatableQuests = nil
   for k, v in pairs(ns.Options and ns.Options.DEFAULTS or {}) do
     if db.settings[k] == nil then db.settings[k] = v end
   end

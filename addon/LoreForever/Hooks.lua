@@ -903,22 +903,20 @@ local function questPlayPill(parent, fromLog)
     GameTooltip:Show()
   end
   p.add.onLeave = b.onLeave
+  if ns.RepeatControl then ns.RepeatControl.WireQuestButton(p, fromLog, b.onLeave) end
   p:Hide()
   return p
 end
 
--- A pill follows its page and what plays. state: "listen" or "stop" for a recording; anything else has no play half.
--- page: the page that recording plays, which its + queues; with none, the + queues the quest as Shift-click on Lore
--- does (its other pages, or its story). kind: this page's kind and text: its words, for the quiet voice button when no
--- voice in use recorded the page but a free download did (text nil: the quest window's).
-local function setQuestPill(p, lore, state, page, kind, text)
+local function setQuestPill(p, lore, state, page, kind, text, repeatMode)
   local UI, quest = ns.UI, lore and lore.quest
   local recorded = state == "listen" or state == "stop"
   local can = quest ~= nil and (recorded or UI.CanAddQuest(quest))
   local offer = not recorded and quest and kind and ns.VoiceOffer.ForQuest(quest, kind, gameQuestLevel(quest), text) or nil
   p.page = recorded and page or nil
   ns.Theme.SetPillOffer(p, offer)
-  ns.Theme.SetPill(p, state == "stop", can, can and UI.QueuedIndex(UI.QuestItemId(quest)) ~= nil, recorded)
+  ns.Theme.SetPill(p, state == "stop", can, can and UI.QueuedIndex(UI.QuestItemId(quest)) ~= nil, recorded,
+    (recorded and not offer and repeatMode) or false)
   p:SetShown(recorded or can or offer ~= nil)
   if offer then ns.VoiceOffer.Showing(offer) end
 end
@@ -1220,10 +1218,9 @@ function Hooks.UpdateQuestPlayButton()
   local b = Hooks.questDialogPlay
   if not b then return end
   if _G.QuestFrame and QuestFrame:IsShown() then
-    setQuestPill(b, Hooks.questDialogButton, ns.Voice.QuestPageState(), ns.Voice.questKind, ns.Voice.questKind)
-  else
-    b:Hide()
-  end
+    setQuestPill(b, Hooks.questDialogButton, ns.Voice.QuestPageState(), ns.Voice.questKind, ns.Voice.questKind, nil,
+      ns.RepeatControl and ns.RepeatControl.ForQuestFrame() or false)
+  else b:Hide() end
   Hooks.PlaceQuestRow()
 end
 

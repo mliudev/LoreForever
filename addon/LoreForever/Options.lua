@@ -38,7 +38,7 @@ Options.DEFAULTS = {
   -- quest giver voices"); older installs are switched on once (Voice.SwitchQuestVoicesOnce).
   questDialogue = true,
   questObjectives = true,  -- narrate quest objectives right after the quest text (Voice.QuestObjectives)
-  skipRepeatableQuests = false, -- skip auto-playing daily, weekly, or repeatable quests (LOR-1844)
+  repeatableQuestMode = "once", -- "once" | "never" | "always" for daily, weekly, or repeatable quests (LOR-2083)
   narrationMuted = false,  -- reversible global narration mute via minimap or /lore mute (LOR-1846)
   -- A book, letter or plaque page's recording as it opens (Voice.ReadBookPage). Options has no switch for it; another
   -- add-on that reads books turns it off (Voice.CheckSpoken, Voice.CheckQuestVoices).
@@ -1511,24 +1511,19 @@ end
 
 local function buildSpokenQolControls(p, aL, aR, relayout, addCheck)
   -- Standalone CVar-backed checkbox (Sound_EnableSoundWhenGameIsInBG); never enters p.checks or mutates LoreForeverDB.
-  local bgSoundRow, bgSoundCb = makeCheckRow(aL, "bgSound", L["Keep narration playing when alt-tabbed"],
-    L["Keep game sound and narration playing while World of Warcraft is in the background."])
+  local bgSoundRow, bgSoundCb = makeCheckRow(aL, "bgSound", L["Keep narration playing when alt-tabbed"], L["Keep game sound and narration playing while World of Warcraft is in the background."])
   bgSoundCb.key = nil
   bgSoundCb:SetScript("OnClick", function(self)
-    local want = self:GetChecked() and true or false
-    if ns.Voice and ns.Voice.SetSoundInBackground then ns.Voice.SetSoundInBackground(want) end
+    if ns.Voice and ns.Voice.SetSoundInBackground then ns.Voice.SetSoundInBackground(self:GetChecked() and true or false) end
     self:SetChecked(ns.Voice and ns.Voice.SoundInBackground and ns.Voice.SoundInBackground() or false)
   end)
   p.bgSoundCb = bgSoundCb
+  local muteAllRow, muteAllCb = addCheck(aL, "narrationMuted", L["Mute all narration"], L["Silence all Lore Forever narration without changing your selected voices. Middle-click or Alt-click the minimap button to toggle."], nil, function(self)
+    if ns.Voice and ns.Voice.SetMuted then ns.Voice.SetMuted(self:GetChecked()) end
+  end)
 
-  local muteAllRow, muteAllCb = addCheck(aL, "narrationMuted", L["Mute all narration"],
-    L["Silence all Lore Forever narration without changing your selected voices. Middle-click or Alt-click the minimap button to toggle."],
-    nil, function(self)
-      if ns.Voice and ns.Voice.SetMuted then ns.Voice.SetMuted(self:GetChecked()) end
-    end)
-
-  local skipRepeatableRow = addCheck(aR, "skipRepeatableQuests", L["Skip repeatable and daily quests"],
-    L["Skip automatic quest dialogue on daily, weekly, and repeatable quests. You can still press Play."])
+  local repeatableMode = ns.RepeatControl.BuildOptionsRow(aR, { makeRadio = makeRadio, makeNote = makeNote, setTip = setTip, wrapRegion = wrapRegion, strWidth = strWidth, strHeight = strHeight }, function() relayout("audio") end)
+  p.repeatableMode = repeatableMode
 
   -- Standalone synced checkbox reflecting `not S().voiceMatchGender` (single source of truth in Voice.SetNarratorOnly).
   local narratorOnlyRow, narratorOnlyCb = makeCheckRow(aR, "narratorOnly", L["Narrator-only mode"],
@@ -1573,6 +1568,8 @@ local function buildSpokenQolControls(p, aL, aR, relayout, addCheck)
   p.mutedNpcsRow = mutedNpcsRow
   local mutedNpcsHint = makeNote(aR, L["Right-click the narration player while an NPC is speaking to mute them."])
   p.mutedNpcsHint = mutedNpcsHint
+
+  function p.SyncRepeatableMode() repeatableMode.Sync() end
 
   function p.SyncBgSound()
     bgSoundCb:SetChecked(ns.Voice and ns.Voice.SoundInBackground and ns.Voice.SoundInBackground() or false)
@@ -1632,7 +1629,7 @@ local function buildSpokenQolControls(p, aL, aR, relayout, addCheck)
   return {
     bgSoundRow = bgSoundRow,
     muteAllRow = muteAllRow,
-    skipRepeatableRow = skipRepeatableRow,
+    repeatableMode = repeatableMode,
     narratorOnlyRow = narratorOnlyRow,
     excludedQuestsRow = excludedQuestsRow,
     mutedNpcsRow = mutedNpcsRow,
@@ -2588,7 +2585,7 @@ function Options.Create()
     rowEntry(questObjectivesRow, nil, 0, 4),
     p.communityVoice and p.communityVoice.rowEntry or { shown = function() return false end },
     p.communityVoice and noteEntry(p.communityVoice.note, 0, 4, p.communityVoice.noteShown) or { shown = function() return false end },
-    rowEntry(qol.skipRepeatableRow, nil, 0, 4),
+    { frame = qol.repeatableMode.row, gapAfter = 6, place = function(y, w) qol.repeatableMode.row:Show(); qol.repeatableMode.row:ClearAllPoints(); qol.repeatableMode.row:SetPoint("TOPLEFT", 0, -y); return qol.repeatableMode.row.Layout(w) end },
     rowEntry(qol.narratorOnlyRow, nil, 0, 6),
     rowEntry(qol.excludedQuestsRow, nil, 2, 6),
     rowEntry(qol.mutedNpcsRow, nil, 2, 2),
@@ -3352,10 +3349,11 @@ function Options.Create()
       objReason = string.format(L["Available with %s."], questVoicesLabel)
     end
     questObjectivesRow.SetBlocked(objReason)
-    qol.skipRepeatableRow.SetBlocked(objReason)
+    qol.repeatableMode.SetBlocked(objReason)
 
     p.SyncBgSound()
     p.SyncMuted()
+    p.SyncRepeatableMode()
     p.SyncNarratorOnly()
     p.SyncQuestExclusions(true)
     p.SyncMutedNpcs(true)

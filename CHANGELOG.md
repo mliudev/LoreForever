@@ -7,6 +7,12 @@ wrap long bullets with an indented continuation line.
 
 ## Unreleased
 
+## 1.47.0 (2027-01-01)
+
+- **Play-once repeatable quests and 3-state repeat control:** click the repeat icon to cycle between play-once, never auto-play, and always auto-play, automatically skipping repeatable quests you have already heard.
+- **Upgraded Ironforge Dwarf voices and lighter quest packs:** refreshed Bronzebeard Dwarf narration, filled voice catalog and quest-giver gaps, and trimmed low-value quest clips to shrink download sizes.
+- **Fresh community lore and UI translations:** added 113 community-contributed lines, a lore accuracy correction, and updated UI translations across six languages.
+
 ## 1.46.0 (2026-12-31)
 
 - Corrected lore in 1 entry.
@@ -298,37 +304,8 @@ wrap long bullets with an indented continuation line.
 
 - A quest that opens in silence because its voices are a separate download now says which download, once.
 
-- **Quest givers know their quests:** talk to someone whose quest you carry and they know it's theirs, thank you for
-  ones you've finished, and let on when they have more work.
-
-- **Your pet and your demon:** ask your own pet and Willo answers for it. Your imp or succubus answers you itself, as
-  your demon.
-
 - **Quest givers' voices are now split by level at 25 and 50:** if you added packs one at a time on CurseForge and have
   only the first quest givers' pack, add the other two to keep hearing quest givers past level 25.
-
-Willo can find a quest item from a corrected short name and the dungeon you were discussing, without asking you to name it again when the record is clear.
-
-Willo can set her voice to the exact whole-number percentage you ask for, from 5% to 100%. Older versions keep their supported presets and point to the volume slider for other amounts.
-
-Willo distinguishes a known dungeon drop from an unknown drop rate, including items missing from her general item catalog.
-
-- **Clearer Live game info controls:** Willo explains that its stars carry the game data, so hiding every light and keeping that live data are linked. Turning off the between-question sky now says what still appears; moving it remains an option.
-
-- **Pop out a goal:** a goal now pops out over the game like a note, with its bar moving as you level and Done to
-  tick when you get there (Windows).
-
-- **Quest plans, choose-one steps:** a step where you pick one of two or three quests is one row naming each, and
-  once you've done one, the plan moves on to the next step.
-
-- **Quest plans, pointed out:** on Adventurer and Hero, asking Willo how to do a quest chain shows a small line under
-  her answer: Champion and Legend can make this a plan.
-
-- **After a misunderstood request:** a rejected suggestion no longer grants permission for a different app change on the next try. Willo checks the replacement against what you actually asked and can still answer the question when no change is authorized.
-
-Willo retains short lookup receipts with the conversation so a follow-up can name the sources she actually used, and can distinguish a recorded lookup with no saved links from one she did not need.
-
-- **Typed replies out loud:** choosing “You type, she answers out loud” now reads new replies in your chosen voice. Existing settings keep typed replies quiet until you choose it; Play still works.
 
 ## 1.15.0 (2026-11-19)
 

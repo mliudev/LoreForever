@@ -4161,14 +4161,6 @@ P.transport["quest:885"] = {
     {file = "Audio/Transport/full_quest_885-ad7780d45360da4873ab/1-0000.mp3", duration = 47.1510204, start = 0},
   },
 }
-P.transport["quest:8852"] = {
-  hash = "377e0c",
-  fullHash = "377e0c",
-  text = "Ten Signets for War Supplies. Warlord Gorchuk trades Horde Commendation Signets for war supplies in Orgrimmar. Champions exchange formal recognition for equipment to help keep soldiers supplied at the front. Warlord Gorchuk oversees the Horde's supplies in the Valley of Spirits. As the Horde gathers its legions, weapons, rations, and armor must reach the front. Champions who have proved their dedication can trade commendation signets for useful equipment from the army's reserves. Horde Commendation Signets prove a soldier's service and bring prestige with the leadership. Trading them for gear gives up that recognition for a better chance to survive the fighting. Gorchuk knows a satchel of supplies or a sturdy weapon can mean the difference between life and death when armies clash.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_8852-3603ccaeec8d55519c64/1-0000.mp3", duration = 50.9910204, start = 0},
-  },
-}
 P.transport["quest:889"] = {
   hash = "d56275",
   fullHash = "d56275",
@@ -4431,14 +4423,6 @@ P.transport["quest:95"] = {
   text = "Sven's Revenge. In Sven's Revenge, grief drives Sven Yorgen from his ruined farm in southern Duskwood to hunt its killers. Now camped in the western hills, he asks travelers to return to the farmstead, where a stranger buried something near the barn. Hooded Dark Riders came from Deadwind Pass and attacked Sven Yorgen's farm in southeastern Duskwood. Sven was away, and they killed his family. When he returned to the slaughter, he saw an unknown figure skulking near the barn and hurriedly burying something. Sven left the object hidden and set out to hunt the killers. Sven Yorgen is camped in the western hills, consumed by wrath and seeking help at his farmstead. Between the farmhouse and ruined barn, a mound of loose dirt behind an old tree stump marks where something was hastily buried. Recovering it may explain why the shadowy riders targeted a quiet Duskwood farmer.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_95-0d31f26e97e6b66fe1be/1-0000.mp3", duration = 59.2979592, start = 0},
-  },
-}
-P.transport["quest:95036"] = {
-  hash = "f71951",
-  fullHash = "f71951",
-  text = "A Moon-Kissed Blade. Trevan warns you that worgen threaten Silverpine Forest. Old Fire-Eye resists death through unknown magic, and Trevan asks you to learn what a special blade will require. Old Fire-Eye is the worgen who attacked Trevan and his companions. Trevan will give you a list of materials for a weapon against him. The materials are gathered, and Trevan believes he knows a smith who can craft the blade.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_95036-121915349ee4c57b544c/1-0000.mp3", duration = 27.1412245, start = 0},
   },
 }
 P.transport["quest:951"] = {
@@ -4705,14 +4689,6 @@ P.transport["quest:98013"] = {
     {file = "Audio/Transport/full_quest_98013-fd7b188962b37593b120/1-0000.mp3", duration = 35.2914286, start = 0},
   },
 }
-P.transport["quest:98071"] = {
-  hash = "2129b7",
-  fullHash = "2129b7",
-  text = "Brewer's Trade. In Hillsbrad, you carry Fallrook Varietal to Dun Garok, where the brew-kin trade for Homebrew Hops. They miss the Fallrook family's vineyards, and cases of wine remain in the cellars. Fallrook wine still waits in the cellars, though most of the family's best bottled years are long gone. The brew-kin at Dun Garok miss those vineyards, so a trade has been arranged. You carry a case southeast to Dun Garok. The brew-kin gather beside the fireplace at the base of their fort. In return, you bring back a sack of their Homebrew Hops.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98071-acc120bd43592927a2ca/1-0000.mp3", duration = 34.1420408, start = 0},
-  },
-}
 P.transport["quest:981"] = {
   hash = "a54cbb",
   fullHash = "a54cbb",
@@ -4791,14 +4767,6 @@ P.transport["quest:98283"] = {
   text = "Carnage. In the Wetlands, Rethiel the Greenwarden asks you to draw Carnage from its lair. The Razormaw alpha's plague-driven frenzy has thrown the marshes out of balance. The Razormaw raptors once kept wild growth in check across the Wetlands. Now a bloodthirsty alpha named Carnage rules the pack. It slaughters without restraint and terrorizes its own kind. The marshes are in turmoil. Rethiel the Greenwarden watches over the Green Belt and believes corruption has taken hold of Carnage. Diseased Rotclaw bears came down from Loch Modan. You gather their malignant entrails and place the foul meat in Carnage's cave below Raptor Ridge. The frenzied alpha attacks, and its suffering can end.",
   ["1"] = {
     {file = "Audio/Transport/full_quest_98283-154893837039e5b7fecb/1-0000.mp3", duration = 49.9983673, start = 0},
-  },
-}
-P.transport["quest:98291"] = {
-  hash = "ef18bf",
-  fullHash = "ef18bf",
-  text = "Death to the Dragonmaw. At Dragonmaw Retreat, Howin Kindfeather asks you to thin the Dragonmaw ranks. He hopes to reach Grim Batol and reclaim it for the Wildhammers, or learn more about it. Dragonmaw orcs have gathered along the retreat, where red dragons routed them before. Howin needs their numbers reduced before he can approach Grim Batol. He points you east along the road to find them.",
-  ["1"] = {
-    {file = "Audio/Transport/full_quest_98291-bf4c3de8a683a320a91e/1-0000.mp3", duration = 27.2718367, start = 0},
   },
 }
 P.transport["quest:98293"] = {
